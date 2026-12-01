@@ -149,7 +149,7 @@ function renderExplore(){
  '<div class="study-section"><h4>📚 Wander through subjects</h4><p class="study-note">Pick any subject to open its questions. No fixed order, follow your curiosity.</p><div class="topic-chips">'+subjects.map(s=>'<button class="topic-chip" data-topic="'+esc(s)+'">'+esc(s)+'</button>').join('')+'</div></div>';
  $("flashStart").onclick=()=>openFlashcards(false);$("recallStart").onclick=()=>openFlashcards(true);
  $("weakStart").onclick=()=>{if(focus){$("subjectFilter").value=focus.s;$("exam").value="all";$("difficulty").value="all";$("search").value="";setView("practice");filterQuestions()}};
- $("sprintStart").onclick=()=>{pool=[...bank].sort(()=>Math.random()-.5).slice(0,5);index=0;runAnswered=0;runCorrect=0;setView("practice");renderQuestion();$("qText").insertAdjacentHTML("beforebegin",'<div class="tag gold" style="display:inline-block;margin:8px 0">⚡ 5-question mini sprint</div>')};
+ $("sprintStart").onclick=()=>{setView("practice");pool=[...bank].sort(()=>Math.random()-.5).slice(0,5);index=0;runAnswered=0;runCorrect=0;renderQuestion();$("qMeta").insertAdjacentHTML("afterbegin",'<span class="tag gold">⚡ 5-question mini sprint</span>')};
  $("exploreContent").querySelectorAll("[data-topic]").forEach(b=>b.onclick=()=>{$("subjectFilter").value=b.dataset.topic;$("exam").value="all";$("difficulty").value="all";$("search").value="";setView("practice");filterQuestions()});
 }
 function openFlashcards(recall){
@@ -167,5 +167,5 @@ $("nextBtn").onclick=next;$("skipBtn").onclick=next;$("bookmarkBtn").onclick=()=
 ["exam","subjectFilter","difficulty","search"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",filterQuestions));
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";setView(b.dataset.view)});
 $("resetBtn").onclick=()=>{session=0;runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";updateStats();if(view==="challenge")startFreshSet("challenge");else{index=0;renderQuestion()}};
-fillSubjects();updateStats();renderQuestion();$("qText").addEventListener("click",e=>{if(e.target.id==="againBtn")startFreshSet("challenge");if(e.target.id==="reviewBtn"){runAnswered=0;runCorrect=0;setView("mistakes")}if(e.target.id==="practiceAgainBtn")startFreshSet("practice")});
+fillSubjects();updateStats();renderQuestion();$("qText").addEventListener("click",e=>{if(e.target.id==="againBtn"){if(pool.length===5){setView("practice");pool=[...bank].sort(()=>Math.random()-.5).slice(0,5);index=0;runAnswered=0;runCorrect=0;renderQuestion();$("qMeta").insertAdjacentHTML("afterbegin",'<span class="tag gold">⚡ 5-question mini sprint</span>')}else startFreshSet("challenge")}if(e.target.id==="reviewBtn"){runAnswered=0;runCorrect=0;setView("mistakes")}if(e.target.id==="practiceAgainBtn")startFreshSet("practice")});
 </script></body></html>
