@@ -62,6 +62,7 @@ select,.search{background:#0a1420;border-color:#2b4053;border-radius:12px;paddin
 @media(max-width:520px){.fl-controls{grid-template-columns:1fr}.fl-rate{grid-template-columns:repeat(2,1fr)}.fl-card{min-height:250px;padding:19px}.fl-kpi{padding:10px}.fl-kpi b{font-size:20px}}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 <body><main class="app">
 <header class="top"><div class="brand"><div class="logo">✚</div><div><h1>PONNU'S NEET PG PRACTICE STUDIO</h1></div></div><div class="pill">✦ YOUR DAILY EDGE</div></header>
@@ -415,15 +416,22 @@ function renderMockQuestion(){
  $("mockNext").onclick=()=>{if(mockIndex<mockQuestions.length-1){mockIndex++;renderMockQuestion()}};
  $("mockSubmit").onclick=()=>submitMockExam(false);
 }
-function emailMockReport(report){
- const recipient=prompt("Enter Ponnu’s email address:");
- if(!recipient)return;
- const email=recipient.trim();
- if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)){alert("Please enter a valid email address.");return;}
+async function sendMockReportAutomatically(report){
+ const status=$("mockEmailStatus");
+ const recipient=cloudUser?.email;
+ if(!recipient){
+  if(status)status.textContent="Report not sent: sign in with Ponnu’s own study account to receive reports by email.";
+  return;
+ }
+ if(!window.emailjs){
+  if(status)status.textContent="Email service did not load. Please refresh and try again.";
+  return;
+ }
  const date=new Date().toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"});
  const lines=[
   "PONNU’S NEET PG PRACTICE STUDIO · MOCK EXAM REPORT",
   "Date: "+date,
+  "Account: "+recipient,
   "",
   "OVERALL PERFORMANCE",
   "Score: "+report.score+" / "+report.max,
@@ -437,13 +445,18 @@ function emailMockReport(report){
   ...report.bySubject.map(x=>x.sub+": "+x.c+"/"+x.n+" correct ("+Math.round(x.c/x.n*100)+"%), "+x.w+" wrong, "+x.blank+" unanswered"),
   "",
   "QUESTIONS TO REVISIT",
-  ...(report.wrongItems.length?report.wrongItems.map(({q,i},n)=>(n+1)+". "+q.s+" · "+q.t+"\\n"+q.q+"\\nCorrect answer: "+q.o[q.a]+"\\nExplanation: "+q.x):["No incorrect answers in this mock. Great work!"]),
+  ...(report.wrongItems.length?report.wrongItems.map(({q,i},n)=>(n+1)+". "+q.s+" · "+q.t+"\n"+q.q+"\nYour answer: "+(mockAnswers[i]===undefined?"Not answered":q.o[mockAnswers[i]])+"\nCorrect answer: "+q.o[q.a]+"\nExplanation: "+q.x):["No incorrect answers in this mock. Great work!"]),
   "",
   "Keep going, one focused revision session at a time. 🌷"
  ];
- const subject="Ponnu’s NEET PG mock exam report · "+date;
- const url="mailto:"+encodeURIComponent(email)+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(lines.join("\\n"));
- window.location.href=url;
+ try{
+  if(status)status.textContent="Sending the full report to "+recipient+"…";
+  await emailjs.send("service_adumagn","template_rgv8ia7",{to_email:recipient,report_text:lines.join("\n")},{publicKey:"jxZz1SSmr7GIND85e"});
+  if(status)status.textContent="✓ Full mock exam report emailed to "+recipient+".";
+ }catch(error){
+  console.error("Mock report email failed:",error);
+  if(status)status.textContent="The report email could not be sent. Please check the EmailJS template and service settings.";
+ }
 }
 function submitMockExam(expired){
  if(mockSubmitted)return;
@@ -453,8 +466,8 @@ function submitMockExam(expired){
  const total=mockQuestions.length,correct=mockQuestions.filter((q,i)=>mockAnswers[i]===q.a).length,wrong=mockQuestions.filter((q,i)=>mockAnswers[i]!==undefined&&mockAnswers[i]!==q.a).length,blank=total-correct-wrong,score=correct*4-(mockNegative?wrong:0),max=total*4,accuracy=Math.round(correct/total*100),timeUsed=mockDurationSeconds-mockSeconds;
  const bySubject=subjects.map(sub=>{const qs=mockQuestions.map((q,i)=>({q,i})).filter(x=>x.q.s===sub);if(!qs.length)return null;const c=qs.filter(x=>mockAnswers[x.i]===x.q.a).length,w=qs.filter(x=>mockAnswers[x.i]!==undefined&&mockAnswers[x.i]!==x.q.a).length;return {sub,n:qs.length,c,w,blank:qs.length-c-w}}).filter(Boolean);
  const wrongItems=mockQuestions.map((q,i)=>({q,i})).filter(x=>mockAnswers[x.i]!==undefined&&mockAnswers[x.i]!==x.q.a);
- $("mockContent").innerHTML='<div class="eyebrow">MOCK EXAM RESULT</div><h3>'+(expired?'Time is up!':'Mock exam submitted!')+' 🎉</h3><p class="explore-intro">That is one full exam-hall practice run. Take a breath, then use the breakdown to decide what to revise.</p><div class="mock-result-grid"><div><strong>'+score+'</strong><small>SCORE / '+max+'</small></div><div><strong>'+correct+'</strong><small>CORRECT</small></div><div><strong>'+wrong+'</strong><small>INCORRECT</small></div><div><strong>'+accuracy+'%</strong><small>ACCURACY</small></div></div><div class="mock-rules"><div class="mock-rule"><b>'+blank+'</b><small>Unanswered</small></div><div class="mock-rule"><b>'+mockFormatTime(timeUsed)+'</b><small>Time used</small></div><div class="mock-rule"><b>'+Object.values(mockFlags).filter(Boolean).length+'</b><small>Marked for review</small></div></div><h4>Subject-wise performance</h4>'+bySubject.map(x=>'<div class="mock-subject-result"><b>'+esc(x.sub)+'</b><b>'+x.c+'/'+x.n+' correct</b><span style="color:var(--muted)">'+x.w+' wrong · '+x.blank+' blank</span><span style="color:var(--mint)">'+Math.round(x.c/x.n*100)+'%</span></div>').join('')+'<h4 style="margin-top:20px">Review incorrect answers ('+wrongItems.length+')</h4><div id="mockWrongReview">'+(wrongItems.length?wrongItems.map(({q,i})=>'<div class="mock-review-item"><b>'+esc(q.s)+' · '+esc(q.t)+'</b><p>'+esc(q.q)+'</p><p class="wrong-answer">Your answer: '+esc(q.o[mockAnswers[i]])+'</p><p class="right-answer">Correct answer: '+esc(q.o[q.a])+'</p><p>'+esc(q.x)+'</p></div>').join(''):'<div class="empty">No incorrect answers. Lovely work! 🌟</div>')+'</div><div class="study-actions"><button class="btn" id="mockEmailReport">✉️ Email full report</button><button class="btn secondary" id="mockAgain">Take another mock ↻</button><button class="btn secondary" id="mockHome">Back to study studio</button></div>';
- $("mockEmailReport").onclick=()=>emailMockReport({total,correct,wrong,blank,score,max,accuracy,timeUsed,bySubject,wrongItems});
+ $("mockContent").innerHTML='<div class="eyebrow">MOCK EXAM RESULT</div><h3>'+(expired?'Time is up!':'Mock exam submitted!')+' 🎉</h3><p class="explore-intro">That is one full exam-hall practice run. Take a breath, then use the breakdown to decide what to revise.</p><div class="mock-result-grid"><div><strong>'+score+'</strong><small>SCORE / '+max+'</small></div><div><strong>'+correct+'</strong><small>CORRECT</small></div><div><strong>'+wrong+'</strong><small>INCORRECT</small></div><div><strong>'+accuracy+'%</strong><small>ACCURACY</small></div></div><div class="mock-rules"><div class="mock-rule"><b>'+blank+'</b><small>Unanswered</small></div><div class="mock-rule"><b>'+mockFormatTime(timeUsed)+'</b><small>Time used</small></div><div class="mock-rule"><b>'+Object.values(mockFlags).filter(Boolean).length+'</b><small>Marked for review</small></div></div><h4>Subject-wise performance</h4>'+bySubject.map(x=>'<div class="mock-subject-result"><b>'+esc(x.sub)+'</b><b>'+x.c+'/'+x.n+' correct</b><span style="color:var(--muted)">'+x.w+' wrong · '+x.blank+' blank</span><span style="color:var(--mint)">'+Math.round(x.c/x.n*100)+'%</span></div>').join('')+'<h4 style="margin-top:20px">Review incorrect answers ('+wrongItems.length+')</h4><div id="mockWrongReview">'+(wrongItems.length?wrongItems.map(({q,i})=>'<div class="mock-review-item"><b>'+esc(q.s)+' · '+esc(q.t)+'</b><p>'+esc(q.q)+'</p><p class="wrong-answer">Your answer: '+esc(q.o[mockAnswers[i]])+'</p><p class="right-answer">Correct answer: '+esc(q.o[q.a])+'</p><p>'+esc(q.x)+'</p></div>').join(''):'<div class="empty">No incorrect answers. Lovely work! 🌟</div>')+'</div><div class="study-actions"><p id="mockEmailStatus" style="font-size:12px;color:var(--muted);margin:8px 0">Preparing your automatic email report…</p><button class="btn secondary" id="mockAgain">Take another mock ↻</button><button class="btn secondary" id="mockHome">Back to study studio</button></div>';
+ sendMockReportAutomatically({total,correct,wrong,blank,score,max,accuracy,timeUsed,bySubject,wrongItems});
  $("mockAgain").onclick=renderMockLauncher;$("mockHome").onclick=()=>{setView("practice");};
 }
 
