@@ -353,7 +353,7 @@ function nextVisualQuiz(){if(visualQuizIndex<visualQuizBank.length-1){visualQuiz
 
 
 /* Independent timed mock exam engine */
-let mockQuestions=[],mockAnswers={},mockFlags={},mockIndex=0,mockSeconds=0,mockTimer=null,mockStarted=false,mockSubmitted=false,mockNegative=true;
+let mockQuestions=[],mockAnswers={},mockFlags={},mockIndex=0,mockSeconds=0,mockDurationSeconds=0,mockTimer=null,mockStarted=false,mockSubmitted=false,mockNegative=true;
 function mockFormatTime(seconds){const n=Math.max(0,seconds|0),h=Math.floor(n/3600),m=Math.floor(n%3600/60),ss=n%60;return (h?String(h).padStart(2,"0")+":":"")+String(m).padStart(2,"0")+":"+String(ss).padStart(2,"0")}
 function renderMockLauncher(){
  const available=bank.length;
@@ -368,7 +368,7 @@ function startMockExam(){
  mockQuestions=[...bank].sort(()=>Math.random()-.5).slice(0,count);
  if(order==="subject")mockQuestions.sort((a,b)=>subjects.indexOf(a.s)-subjects.indexOf(b.s));
  mockAnswers={};mockFlags={};mockIndex=0;mockNegative=$("mockMarking").value==="negative";
- mockSeconds=count*Number($("mockPace").value);mockStarted=true;mockSubmitted=false;
+ mockDurationSeconds=count*Number($("mockPace").value);mockSeconds=mockDurationSeconds;mockStarted=true;mockSubmitted=false;
  if(mockTimer)clearInterval(mockTimer);
  renderMockQuestion();
  mockTimer=setInterval(()=>{if(mockSubmitted)return;mockSeconds--;const clock=$("mockClock");if(clock)clock.textContent=mockFormatTime(mockSeconds);if(mockSeconds<=0)submitMockExam(true)},1000);
@@ -390,7 +390,7 @@ function submitMockExam(expired){
  const unanswered=mockQuestions.length-Object.keys(mockAnswers).length;
  if(!expired&&!confirm("Submit this mock exam now? "+unanswered+" question(s) are unanswered."))return;
  mockSubmitted=true;if(mockTimer){clearInterval(mockTimer);mockTimer=null}
- const total=mockQuestions.length,correct=mockQuestions.filter((q,i)=>mockAnswers[i]===q.a).length,wrong=mockQuestions.filter((q,i)=>mockAnswers[i]!==undefined&&mockAnswers[i]!==q.a).length,blank=total-correct-wrong,score=correct*4-(mockNegative?wrong:0),max=total*4,accuracy=Math.round(correct/total*100),timeUsed=total*Number(document.getElementById("mockPace")?.value||63)-mockSeconds;
+ const total=mockQuestions.length,correct=mockQuestions.filter((q,i)=>mockAnswers[i]===q.a).length,wrong=mockQuestions.filter((q,i)=>mockAnswers[i]!==undefined&&mockAnswers[i]!==q.a).length,blank=total-correct-wrong,score=correct*4-(mockNegative?wrong:0),max=total*4,accuracy=Math.round(correct/total*100),timeUsed=mockDurationSeconds-mockSeconds;
  const bySubject=subjects.map(sub=>{const qs=mockQuestions.map((q,i)=>({q,i})).filter(x=>x.q.s===sub);if(!qs.length)return null;const c=qs.filter(x=>mockAnswers[x.i]===x.q.a).length,w=qs.filter(x=>mockAnswers[x.i]!==undefined&&mockAnswers[x.i]!==x.q.a).length;return {sub,n:qs.length,c,w,blank:qs.length-c-w}}).filter(Boolean);
  const wrongItems=mockQuestions.map((q,i)=>({q,i})).filter(x=>mockAnswers[x.i]!==undefined&&mockAnswers[x.i]!==x.q.a);
  $("mockContent").innerHTML='<div class="eyebrow">MOCK EXAM RESULT</div><h3>'+(expired?'Time is up!':'Mock exam submitted!')+' 🎉</h3><p class="explore-intro">That is one full exam-hall practice run. Take a breath, then use the breakdown to decide what to revise.</p><div class="mock-result-grid"><div><strong>'+score+'</strong><small>SCORE / '+max+'</small></div><div><strong>'+correct+'</strong><small>CORRECT</small></div><div><strong>'+wrong+'</strong><small>INCORRECT</small></div><div><strong>'+accuracy+'%</strong><small>ACCURACY</small></div></div><div class="mock-rules"><div class="mock-rule"><b>'+blank+'</b><small>Unanswered</small></div><div class="mock-rule"><b>'+mockFormatTime(timeUsed)+'</b><small>Time used</small></div><div class="mock-rule"><b>'+Object.values(mockFlags).filter(Boolean).length+'</b><small>Marked for review</small></div></div><h4>Subject-wise performance</h4>'+bySubject.map(x=>'<div class="mock-subject-result"><b>'+esc(x.sub)+'</b><b>'+x.c+'/'+x.n+' correct</b><span style="color:var(--muted)">'+x.w+' wrong · '+x.blank+' blank</span><span style="color:var(--mint)">'+Math.round(x.c/x.n*100)+'%</span></div>').join('')+'<h4 style="margin-top:20px">Review incorrect answers ('+wrongItems.length+')</h4><div id="mockWrongReview">'+(wrongItems.length?wrongItems.map(({q,i})=>'<div class="mock-review-item"><b>'+esc(q.s)+' · '+esc(q.t)+'</b><p>'+esc(q.q)+'</p><p class="wrong-answer">Your answer: '+esc(q.o[mockAnswers[i]])+'</p><p class="right-answer">Correct answer: '+esc(q.o[q.a])+'</p><p>'+esc(q.x)+'</p></div>').join(''):'<div class="empty">No incorrect answers. Lovely work! 🌟</div>')+'</div><div class="study-actions"><button class="btn" id="mockAgain">Take another mock ↻</button><button class="btn secondary" id="mockHome">Back to study studio</button></div>';
