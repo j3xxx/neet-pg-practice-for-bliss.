@@ -240,12 +240,44 @@ const visualQuizBank=[
 {title:"Neuroanatomy · dorsal column lesion",kind:"Pathway schematic",prompt:"A right-sided spinal cord lesion affects the dorsal column. Which deficit is expected below the lesion?",art:'<svg class="visual-quiz-art" viewBox="0 0 340 160" role="img" aria-label="Simplified spinal cord cross-section highlighting right dorsal column"><path d="M170 18 C110 18 74 48 76 83 C78 119 119 143 170 143 C221 143 262 119 264 83 C266 48 230 18 170 18Z" fill="#243b50" stroke="#8bb9d8" stroke-width="2"/><path d="M170 42 C145 42 131 62 141 81 L170 108 L199 81 C209 62 195 42 170 42Z" fill="#b18eaa"/><path d="M170 18 C145 18 124 28 111 43 L157 57 L170 53Z" fill="#80e5c5" stroke="#b6f2df" stroke-width="1.5"/><path d="M170 18 C195 18 216 28 229 43 L183 57 L170 53Z" fill="#34536a" stroke="#8bb9d8" stroke-width="1.5"/><text x="20" y="25">POSTERIOR</text><text x="16" y="153">Simplified cross-section · right side highlighted</text><text x="245" y="30">R</text></svg>',options:["Ipsilateral loss of vibration and proprioception","Contralateral loss of pain and temperature","Ipsilateral loss of pain and temperature","Bilateral loss of motor function"],answer:0,why:"Dorsal column fibres ascend ipsilaterally in the spinal cord and decussate in the caudal medulla. A right cord lesion therefore causes right-sided loss of vibration and conscious proprioception below the lesion."}
 ];
 let visualQuizIndex=0,visualQuizScore=0,visualQuizAnswered=false;
+let visualRoastDeck=[],lastVisualRoast="";
+const visualRoasts=[
+ "Ponnu… the image was right there and you still chose plot twist. 😭",
+ "Your clinical eye just went on a tea break. ☕",
+ "That answer needs admission… to the revision ward. 🏥",
+ "The distractor really said ‘pick me’ and you fell for it. 💀",
+ "The diagnosis has left the chat. 😂",
+ "Your neurons are buffering. Give them a second. 🧠",
+ "Even the diagram is asking you to look again. 👀",
+ "A bold answer. Unfortunately, medicine prefers evidence. 😭",
+ "That option needs a second opinion. Immediately. 🩺",
+ "Not you getting roasted by a drawing. 😭",
+ "The visual was giving clues, Ponnu. CLUES. 🔎",
+ "Your brain saw the pattern and chose freestyle. 🎨",
+ "A tiny miss today, a sharper clinical eye tomorrow. ❤️",
+ "The examiner just zoomed in on that answer. 😭",
+ "That choice belongs in the differential… of wrong answers. 😂"
+];
+const visualCheers=[
+ "YESSS! That clinical eye is getting sharper. 🔥",
+ "Correct! The pattern-recognition era has begun. 👀",
+ "Look at you reading the clues like a pro. 🌟",
+ "That’s the one! Your neurons understood the assignment. 🧠",
+ "Clinical detective Ponnu strikes again. 🕵️‍♀️"
+];
+function getVisualReaction(correct){
+ if(correct)return visualCheers[Math.floor(Math.random()*visualCheers.length)];
+ if(!visualRoastDeck.length)visualRoastDeck=[...visualRoasts].sort(()=>Math.random()-.5);
+ const choices=visualRoastDeck.filter(line=>line!==lastVisualRoast);
+ const reaction=choices[Math.floor(Math.random()*choices.length)]||visualRoastDeck[0]||visualRoasts[0];
+ lastVisualRoast=reaction;visualRoastDeck=visualRoastDeck.filter(line=>line!==reaction);return reaction;
+}
 function openVisualQuiz(){visualQuizIndex=0;visualQuizScore=0;visualQuizAnswered=false;$("homeStudyDetail").classList.remove("hidden");renderVisualQuiz();$("homeStudyDetail").scrollIntoView({behavior:"smooth",block:"nearest"})}
 function renderVisualQuiz(){
  const q=visualQuizBank[visualQuizIndex],box=$("homeStudyDetail");
  box.innerHTML='<button class="detail-close" id="closeVisualQuiz">Close ✕</button><div class="eyebrow">VISUAL QUIZ ROOM</div><h4>'+q.title+'</h4><div class="visual-quiz-meta"><span class="detail-pill">'+q.kind+'</span><span class="detail-pill">Question '+(visualQuizIndex+1)+' of '+visualQuizBank.length+'</span><span class="detail-pill">Score '+visualQuizScore+'/'+visualQuizBank.length+'</span></div>'+q.art+'<p><b>'+q.prompt+'</b></p><div class="visual-quiz-options">'+q.options.map((o,i)=>'<button data-vq="'+i+'" '+(visualQuizAnswered?'disabled':'')+'>'+String.fromCharCode(65+i)+'. '+o+'</button>').join('')+'</div><div id="visualQuizFeedback"></div><div class="study-actions">'+(visualQuizAnswered?'<button class="btn" id="visualQuizNext">Next visual →</button>':'')+'<button class="btn secondary" id="visualQuizExit">Back to study space</button></div><p class="study-note">These are original teaching schematics, not real ECGs, radiographs or pathology slides. Use standard references for full image-based interpretation.</p>';
  $("closeVisualQuiz").onclick=()=>box.classList.add("hidden");$("visualQuizExit").onclick=()=>box.classList.add("hidden");
- box.querySelectorAll("[data-vq]").forEach(b=>b.onclick=()=>{if(visualQuizAnswered)return;visualQuizAnswered=true;const chosen=Number(b.dataset.vq),correct=chosen===q.answer;if(correct)visualQuizScore++;box.querySelectorAll("[data-vq]").forEach((opt,i)=>{opt.disabled=true;if(i===q.answer)opt.classList.add("vq-right");else if(i===chosen)opt.classList.add("vq-wrong")});$("visualQuizFeedback").innerHTML='<div class="visual-feedback"><b>'+(correct?'That’s right! 🌟':'Not quite — let’s learn it. 💛')+'</b><p><b>Answer: '+q.options[q.answer]+'</b></p><p>'+q.why+'</p></div>';const actions=box.querySelector(".study-actions");actions.insertAdjacentHTML("afterbegin",'<button class="btn" id="visualQuizNext">'+(visualQuizIndex===visualQuizBank.length-1?'See my result →':'Next visual →')+'</button>');$("visualQuizNext").onclick=nextVisualQuiz});
+ box.querySelectorAll("[data-vq]").forEach(b=>b.onclick=()=>{if(visualQuizAnswered)return;visualQuizAnswered=true;const chosen=Number(b.dataset.vq),correct=chosen===q.answer;if(correct)visualQuizScore++;box.querySelectorAll("[data-vq]").forEach((opt,i)=>{opt.disabled=true;if(i===q.answer)opt.classList.add("vq-right");else if(i===chosen)opt.classList.add("vq-wrong")});const roast=getVisualReaction(correct);$("visualQuizFeedback").innerHTML='<div class="reaction-banner '+(correct?'good':'')+'">'+roast+'</div><div class="visual-feedback"><b>'+(correct?'That’s right! 🌟':'Not quite — let’s learn it. 💛')+'</b><p><b>Answer: '+q.options[q.answer]+'</b></p><p>'+q.why+'</p></div>';const actions=box.querySelector(".study-actions");actions.insertAdjacentHTML("afterbegin",'<button class="btn" id="visualQuizNext">'+(visualQuizIndex===visualQuizBank.length-1?'See my result →':'Next visual →')+'</button>');$("visualQuizNext").onclick=nextVisualQuiz});
 }
 function nextVisualQuiz(){if(visualQuizIndex<visualQuizBank.length-1){visualQuizIndex++;visualQuizAnswered=false;renderVisualQuiz()}else{const box=$("homeStudyDetail");box.innerHTML='<button class="detail-close" id="closeVisualQuiz">Close ✕</button><div class="eyebrow">VISUAL QUIZ COMPLETE</div><h4>You made it through all four! 🎉</h4><p style="font-size:25px;font-weight:900;color:var(--mint)">'+visualQuizScore+' / '+visualQuizBank.length+'</p><p>Revisit the explanations for any question you missed. The point is to build pattern recognition, one little step at a time.</p><div class="study-actions"><button class="btn" id="visualQuizAgain">Try again ↻</button></div>';$("closeVisualQuiz").onclick=()=>box.classList.add("hidden");$("visualQuizAgain").onclick=openVisualQuiz}box.scrollIntoView({behavior:"smooth",block:"nearest"})}
 
