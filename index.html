@@ -197,10 +197,7 @@ function renderExplore(){
  '<article class="explore-card"><div class="emoji">🧠</div><h4>Recall challenge</h4><p>Hide the options. Try to answer from memory before revealing the explanation.</p><button class="study-btn" id="recallStart">Test my recall →</button></article>'+
  '</div><div class="study-section"><h4>🌷 A gentle study plan for today</h4><div class="daily-plan"><div class="plan-row"><b>01</b><span>Warm up with 5 easy or moderate questions. Get your brain in study mode.</span></div><div class="plan-row"><b>02</b><span>Spend 15 minutes on '+(focus&&focus.done?esc(focus.s):'one topic that feels difficult')+'. Focus on understanding, not speed.</span></div><div class="plan-row"><b>03</b><span>Review every mistake and say the key concept out loud in your own words.</span></div><div class="plan-row"><b>04</b><span>Finish with 5 flashcards. Then take a proper break. You earned it. ❤️</span></div></div></div>'+
  '<div class="study-section"><h4>📚 Wander through subjects</h4><p class="study-note">Pick any subject to open its questions. No fixed order, follow your curiosity.</p><div class="topic-chips">'+subjects.map(s=>'<button class="topic-chip" data-topic="'+esc(s)+'">'+esc(s)+'</button>').join('')+'</div></div>';
- $("flashStart").onclick=()=>openFlashcards(false);$("recallStart").onclick=()=>openFlashcards(true);
- $("weakStart").onclick=()=>{if(focus){$("subjectFilter").value=focus.s;$("exam").value="all";$("difficulty").value="all";$("search").value="";setView("practice");filterQuestions()}};
- $("sprintStart").onclick=()=>{setView("practice");pool=[...bank].sort(()=>Math.random()-.5).slice(0,5);index=0;runAnswered=0;runCorrect=0;renderQuestion();$("qMeta").insertAdjacentHTML("afterbegin",'<span class="tag gold">⚡ 5-question mini sprint</span>')};
- $("exploreContent").querySelectorAll("[data-topic]").forEach(b=>b.onclick=()=>{$("subjectFilter").value=b.dataset.topic;$("exam").value="all";$("difficulty").value="all";$("search").value="";setView("practice");filterQuestions()});
+ // All Explore and homepage toolkit clicks are delegated through one handler.
 }
 function openFlashcards(recall){
  flashDeck=[...bank].sort(()=>Math.random()-.5);flashIndex=0;flashRevealed=false;renderFlashcard(recall);$("homeStudyDetail").classList.remove("hidden");$("homeStudyDetail").scrollIntoView({behavior:"smooth",block:"nearest"});
