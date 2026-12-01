@@ -43,11 +43,11 @@
 .mock-review-item p{font-size:12px;color:#c5d4e4;margin:6px 0}
 .mock-review-item .wrong-answer{color:#ff9eaa}.mock-review-item .right-answer{color:#9de8cf}
 @media(max-width:520px){.mock-config{grid-template-columns:1fr}.mock-nav{grid-template-columns:repeat(8,minmax(0,1fr))}.mock-result-grid{grid-template-columns:repeat(2,1fr)}}
-</style>
+.mock-home-cta{background:linear-gradient(110deg,#2c7968,#315d83);border:1px solid #5b9f91;box-shadow:0 8px 24px #07121c55}.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:17px}.hero-actions span{font-size:11px;color:var(--muted)}</style>
 </head>
 <body><main class="app">
 <header class="top"><div class="brand"><div class="logo">✚</div><div><h1>PONNU'S NEET PG PRACTICE STUDIO</h1></div></div><div class="pill">✦ YOUR DAILY EDGE</div></header>
-<section class="hero"><div class="eyebrow">A little space to learn, grow & glow</div><h2>Welcome to your<br>study corner, Ponnu. ☁️</h2><p>Take a breath. Pick a topic, test what you know, collect little wins and make the tough concepts feel familiar.</p></section>
+<section class="hero"><div class="eyebrow">A little space to learn, grow & glow</div><h2>Welcome to your<br>study corner, Ponnu. ☁️</h2><p>Take a breath. Pick a topic, test what you know, collect little wins and make the tough concepts feel familiar.</p><div class="hero-actions"><button class="btn mock-home-cta" id="homeMockBtn">📝 Start a timed mock exam</button><span>50-question exam · timer · negative marking</span></div></section>
 <section class="stats"><div class="stat"><strong id="attempted">0</strong><span>QUESTIONS ATTEMPTED</span></div><div class="stat"><strong id="accuracy">0%</strong><span>OVERALL ACCURACY</span></div><div class="stat"><strong id="bookmarks">0</strong><span>BOOKMARKED</span></div><div class="stat"><strong id="mistakes">0</strong><span>MISTAKE NOTEBOOK</span></div></section>
 <nav class="tabs"><button class="tab active" data-view="practice">Practice</button><button class="tab" data-view="challenge">Daily 20</button><button class="tab" data-view="bookmarks">Bookmarks</button><button class="tab" data-view="mistakes">Mistake notebook</button><button class="tab" data-view="review">Review due <span id="reviewDueCount"></span></button><button class="tab" data-view="mock">Mock exam 📝</button><button class="tab" data-view="progress">Progress</button><button class="tab" data-view="explore">Study tools ✨</button></nav>
 <div class="layout"><section class="panel" id="mainPanel">
@@ -434,6 +434,7 @@ function runHomeAction(a){
  openWeakSpotReport()
 }
 document.querySelectorAll("[data-home-action]").forEach(b=>b.addEventListener("click",()=>runHomeAction(b.dataset.homeAction)));
+$("homeMockBtn").addEventListener("click",()=>{setView("mock");$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"})});
 document.addEventListener("click",e=>{
  const module=e.target.closest("[data-module]");if(module){openRevisionModule(module.dataset.module);return}
  const topic=e.target.closest("[data-topic]");if(topic){chooseSubject(topic.dataset.topic);return}
