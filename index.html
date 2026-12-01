@@ -110,7 +110,7 @@ bank.forEach(x=>{
   if(x.s.toLowerCase()==="anatomy") x.e=["NEET PG","INI-CET"];
   else x.e=Array.isArray(x.e)?x.e:[x.e];
 });
-const KEY="bliss-neetpg-v1";let saved=JSON.parse(localStorage.getItem(KEY)||'{"attempts":{},"bookmarks":[],"mistakes":[],"seconds":0}');let view="practice",pool=[...bank],index=0,chosen=null,answered=false,session=0,startedAt=null,timerInt=null,runAnswered=0,runCorrect=0;
+localStorage.removeItem("bliss-neetpg-v1");const KEY="ponnu-neetpg-v2";let saved=JSON.parse(localStorage.getItem(KEY)||'{"attempts":{},"bookmarks":[],"mistakes":[],"seconds":0}');let view="practice",pool=[...bank],index=0,chosen=null,answered=false,session=0,startedAt=null,timerInt=null,runAnswered=0,runCorrect=0;
 const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function persist(){localStorage.setItem(KEY,JSON.stringify(saved));updateStats()}
 function updateStats(){let vals=Object.values(saved.attempts),right=vals.filter(x=>x).length;$("attempted").textContent=vals.length;$("accuracy").textContent=(vals.length?Math.round(right/vals.length):0)+"%";$("bookmarks").textContent=saved.bookmarks.length;$("mistakes").textContent=saved.mistakes.length;$("sessionCount").textContent=session+" / 20";$("sessionBar").style.width=Math.min(100,session/20*100)+"%"}
