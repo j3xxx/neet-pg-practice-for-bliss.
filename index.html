@@ -787,4 +787,71 @@ body{background:#111113;color:#f6f5f8}
   }
 })();
 </script>
+<script>
+(function () {
+  if (document.getElementById("blissAiLauncher")) return;
+  const css = [
+    "#blissAiLauncher{position:fixed;z-index:10020;right:18px;bottom:92px;border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:12px 17px;color:#20131d;font:700 14px system-ui;background:linear-gradient(100deg,#ffb25b,#ff6f9a 60%,#b46bff);box-shadow:0 10px 34px #0009;display:flex;align-items:center;gap:8px;cursor:pointer}",
+    "#blissAiLauncher .bai-spark{font-size:20px}",
+    "#blissAiPanel{position:fixed;z-index:10019;right:16px;bottom:151px;width:min(430px,calc(100vw - 28px));height:min(650px,calc(100dvh - 175px));min-height:360px;display:none;flex-direction:column;overflow:hidden;border:1px solid rgba(255,255,255,.15);border-radius:26px;background:rgba(23,23,29,.97);color:#f7f4f8;box-shadow:0 24px 80px #000b;backdrop-filter:blur(28px);-webkit-backdrop-filter:blur(28px)}",
+    "#blissAiPanel.open{display:flex}",
+    ".bai-head{padding:16px 17px 12px;border-bottom:1px solid #ffffff17;background:radial-gradient(90% 130% at 0 0,#6a385c88,transparent 70%)}",
+    ".bai-headrow{display:flex;align-items:center;justify-content:space-between;gap:10px}",
+    ".bai-brand{display:flex;align-items:center;gap:11px}.bai-mark{width:38px;height:38px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,#ff8a6b,#b46bff);font-size:21px;color:#fff}",
+    ".bai-name{font-size:16px;font-weight:800;letter-spacing:-.3px}.bai-sub{font-size:11px;color:#aaa7b3;margin-top:2px}",
+    ".bai-close,.bai-clear{border:1px solid #ffffff1e;background:#ffffff0c;color:#eee;border-radius:12px;padding:8px 10px;cursor:pointer}",
+    ".bai-modes{display:flex;gap:7px;overflow:auto;padding-top:13px;scrollbar-width:none}.bai-modes::-webkit-scrollbar{display:none}",
+    ".bai-mode{white-space:nowrap;border:1px solid #ffffff1c;background:#ffffff0a;color:#d8d4df;border-radius:999px;padding:7px 11px;font-size:11px;font-weight:700;cursor:pointer}",
+    ".bai-mode.active{background:linear-gradient(90deg,#ffb25b,#ff6f9a 60%,#b46bff);color:#241421;border-color:transparent}",
+    ".bai-messages{flex:1;min-height:0;overflow:auto;padding:16px 13px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth}",
+    ".bai-msg{max-width:91%;padding:11px 13px;border-radius:17px;font-size:13px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}",
+    ".bai-msg.assistant{align-self:flex-start;background:#2a2931;border:1px solid #ffffff0d;border-bottom-left-radius:5px;color:#f1eef4}",
+    ".bai-msg.user{align-self:flex-end;background:linear-gradient(120deg,#f4a66d,#ed83a8);color:#241520;border-bottom-right-radius:5px;font-weight:550}",
+    ".bai-msg.error{border-color:#a94d5b;color:#ffd9df}",
+    ".bai-typing{align-self:flex-start;color:#c5bdce;font-size:12px;padding:8px 12px}",
+    ".bai-quick{display:flex;gap:7px;overflow:auto;padding:0 13px 11px;scrollbar-width:none}.bai-quick button{white-space:nowrap;border:1px solid #ffffff1d;background:#ffffff09;color:#e9dce8;border-radius:999px;padding:8px 10px;font-size:11px;cursor:pointer}",
+    ".bai-compose{padding:11px 12px calc(12px + env(safe-area-inset-bottom));border-top:1px solid #ffffff17;background:#1b1a20}",
+    ".bai-inputrow{display:flex;align-items:flex-end;gap:8px}.bai-input{flex:1;min-width:0;max-height:110px;resize:none;border:1px solid #ffffff20!important;border-radius:16px!important;background:#292830!important;color:#fff!important;padding:12px!important;font:13px/1.4 system-ui!important;outline:none}.bai-send{height:43px;min-width:46px;border:0;border-radius:14px;background:linear-gradient(100deg,#ffb25b,#ff6f9a 60%,#b46bff);color:#241421;font-size:18px;font-weight:800;cursor:pointer}.bai-send:disabled{opacity:.45;cursor:wait}",
+    ".bai-footnote{text-align:center;color:#8e8996;font-size:10px;margin-top:7px}",
+    "@media(max-width:600px){#blissAiLauncher{right:13px;bottom:91px;padding:11px 14px}#blissAiPanel{right:8px;bottom:145px;width:calc(100vw - 16px);height:min(70dvh,620px);min-height:340px;border-radius:23px}.bai-head{padding:13px 13px 10px}.bai-messages{padding:12px 10px}.bai-compose{padding:9px 10px calc(10px + env(safe-area-inset-bottom))}}"
+  ].join("\\n");
+  const style=document.createElement("style");style.id="bliss-ai-styles";style.textContent=css;document.head.appendChild(style);
+  const launcher=document.createElement("button");launcher.id="blissAiLauncher";launcher.type="button";launcher.setAttribute("aria-expanded","false");launcher.setAttribute("aria-controls","blissAiPanel");launcher.innerHTML='<span class="bai-spark">✦</span><span>Bliss AI</span>';
+  const panel=document.createElement("section");panel.id="blissAiPanel";panel.setAttribute("aria-label","Bliss AI study assistant");panel.innerHTML=
+    '<header class="bai-head"><div class="bai-headrow"><div class="bai-brand"><div class="bai-mark">✦</div><div><div class="bai-name">Bliss AI</div><div class="bai-sub" id="baiStatus">Your NEET PG study companion</div></div></div><div style="display:flex;gap:6px"><button class="bai-clear" id="baiClear" type="button" aria-label="Clear chat" title="Clear chat">↺</button><button class="bai-close" id="baiClose" type="button" aria-label="Close assistant">✕</button></div></div><div class="bai-modes" role="group" aria-label="Assistant mode"><button class="bai-mode active" data-mode="ask" type="button">💬 Ask</button><button class="bai-mode" data-mode="teach" type="button">📚 Teach me</button><button class="bai-mode" data-mode="quiz" type="button">🧠 Quiz me</button><button class="bai-mode" data-mode="coach" type="button">✨ Study coach</button></div></header>'+
+    '<div class="bai-messages" id="baiMessages" aria-live="polite"></div><div class="bai-quick" id="baiQuick"><button type="button" data-prompt="Explain the vagus nerve, including its nuclei, course, branches and clinical relevance.">Vagus nerve</button><button type="button" data-prompt="Teach me the dorsal column pathway with a clinical lesion example.">Dorsal columns</button><button type="button" data-prompt="Give me one high-yield NEET PG clinical MCQ.">One clinical MCQ</button></div>'+
+    '<form class="bai-compose" id="baiForm"><div class="bai-inputrow"><textarea class="bai-input" id="baiInput" rows="1" maxlength="4000" placeholder="Ask a medical doubt…" aria-label="Message Bliss AI"></textarea><button class="bai-send" id="baiSend" type="submit" aria-label="Send message">➤</button></div><div class="bai-footnote">AI can make mistakes. Verify important medical facts with standard references.</div></form>';
+  document.body.append(launcher,panel);
+  let mode="ask",history=[],busy=false;
+  const messages=panel.querySelector("#baiMessages"),input=panel.querySelector("#baiInput"),send=panel.querySelector("#baiSend"),status=panel.querySelector("#baiStatus"),quick=panel.querySelector("#baiQuick");
+  function addMessage(role,text,isError){const node=document.createElement("div");node.className="bai-msg "+role+(isError?" error":"");node.textContent=text;messages.appendChild(node);messages.scrollTop=messages.scrollHeight;return node;}
+  function welcome(){messages.innerHTML="";addMessage("assistant","Hey Ponnu! 💜 I’m Bliss AI. Ask me a medical doubt, ask me to teach a topic, practise a question, or let me help plan your next study session. What are we tackling today?");}
+  function setMode(next){mode=next;panel.querySelectorAll(".bai-mode").forEach(b=>b.classList.toggle("active",b.dataset.mode===mode));const hints={ask:"Ask me any medical or exam-related doubt",teach:"I’ll break the topic down step by step",quiz:"I’ll ask one question at a time and wait for your answer",coach:"I’ll use your saved study stats to guide your next steps"};status.textContent=hints[mode];input.placeholder=mode==="quiz"?"Say ‘start’ to begin your quiz…":mode==="coach"?"Ask what to focus on next…":"Ask a medical doubt…";}
+  function studySummary(){try{if(typeof saved==="undefined")return "";const attempts=saved.attempts||{},ids=Object.keys(attempts),total=ids.length,correct=Object.values(attempts).filter(Boolean).length;const stats=(typeof subjects!=="undefined"?subjects:[]).map(s=>{const qs=(typeof bank!=="undefined"?bank:[]).filter(q=>q.s===s&&Object.prototype.hasOwnProperty.call(attempts,q.id));if(!qs.length)return null;const ok=qs.filter(q=>attempts[q.id]===true).length;return s+": "+ok+"/"+qs.length+" correct ("+Math.round(ok/qs.length*100)+"%)";}).filter(Boolean);const due=Object.values(saved.reviewCards||{}).filter(x=>x&&x.due<=Date.now()).length;const cases=Object.values(saved.clinicalCaseResults||{});const caseCount=cases.length;const mock=saved.mockHistory||[];return "Practice attempts recorded: "+total+". Overall accuracy: "+(total?Math.round(correct/total*100):0)+"%.\\nSubject performance: "+(stats.join("; ")||"No subject-level attempts yet.")+"\\nDue flashcards: "+due+".\\nClinical cases attempted: "+caseCount+".\\nRecorded mock exams: "+mock.length+".";}catch(_){return "";}}
+  function open(){panel.classList.add("open");launcher.setAttribute("aria-expanded","true");setTimeout(()=>input.focus(),80);}
+  function close(){panel.classList.remove("open");launcher.setAttribute("aria-expanded","false");}
+  launcher.addEventListener("click",()=>panel.classList.contains("open")?close():open());
+  panel.querySelector("#baiClose").addEventListener("click",close);
+  panel.querySelector("#baiClear").addEventListener("click",()=>{history=[];welcome();});
+  panel.querySelectorAll(".bai-mode").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.mode)));
+  quick.addEventListener("click",e=>{const b=e.target.closest("[data-prompt]");if(!b)return;input.value=b.dataset.prompt;quick.style.display="none";input.focus();});
+  panel.querySelector("#baiForm").addEventListener("submit",sendMessage);
+  input.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();panel.querySelector("#baiForm").requestSubmit();}});
+  async function sendMessage(e){if(e)e.preventDefault();const text=input.value.trim();if(!text||busy)return;input.value="";quick.style.display="none";addMessage("user",text);history.push({role:"user",content:text});history=history.slice(-12);busy=true;send.disabled=true;const typing=addMessage("typing","Bliss AI is thinking…");status.textContent="Thinking…";
+    try{
+      if(typeof cloudClient==="undefined"||!cloudClient)throw new Error("The secure sign-in service is still loading. Please wait a moment and try again.");
+      const result=await cloudClient.auth.getSession();const session=result.data&&result.data.session;
+      if(result.error||!session||!session.access_token)throw new Error("Please sign in to Ponnu’s study profile before using Bliss AI. Your chat is private to your signed-in session.");
+      if(typeof PONNU_SUPABASE_CONFIG==="undefined")throw new Error("Bliss AI connection is not configured yet.");
+      const response=await fetch(PONNU_SUPABASE_CONFIG.url+"/functions/v1/bliss-ai",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+session.access_token,"apikey":PONNU_SUPABASE_CONFIG.key},body:JSON.stringify({mode:mode,messages:history,studyContext:mode==="coach"?studySummary():""})});
+      const data=await response.json().catch(()=>({}));
+      if(!response.ok)throw new Error(data.error||"Bliss AI couldn't answer just now. Please try again.");
+      if(typeof data.answer!=="string"||!data.answer.trim())throw new Error("Bliss AI returned an empty reply. Please try again.");
+      typing.remove();addMessage("assistant",data.answer);history.push({role:"assistant",content:data.answer});history=history.slice(-12);status.textContent="Here for your next doubt ✨";
+    }catch(err){typing.remove();addMessage("assistant",err.message||"Something went wrong. Please try again.",true);status.textContent="Connection needs attention";}
+    finally{busy=false;send.disabled=false;input.focus();}
+  }
+  welcome();setMode("ask");
+})();
+</script>
 </body></html>
