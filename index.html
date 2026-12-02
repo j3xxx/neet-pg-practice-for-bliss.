@@ -535,17 +535,17 @@ function roadmapBuildDay(){
  tasks.push({id:"mcq",title:"Timed MCQ practice",detail:"Attempt 15 focused questions and review every explanation.",minutes:Math.min(35,Math.max(15,Math.round(mins*.25))),done:false,why:"Regular question practice builds recall and exam pacing."});
  if((saved.mockHistory||[]).length)tasks.push({id:"mockreview",title:"Review your latest mock",detail:"Revisit incorrect and unanswered questions from your latest mock.",minutes:20,done:false,why:"Mock review turns a score into specific learning actions."});
  else tasks.push({id:"mock",title:"Build exam stamina",detail:"Try a short timed mock when ready to establish a baseline.",minutes:20,done:false,why:"A baseline mock helps identify timing and knowledge gaps."});
-  const mood=saved.activeMood||"good";
- if(mood==="okay"||mood==="low"||mood==="stressed"||mood==="tired"){
-  const cap=mood==="okay"?4:3;
-  tasks=tasks.filter(t=>mood==="okay"||["due","weak","mistakes","case"].includes(t.id)).slice(0,cap);
-  if(mood==="low"){tasks=tasks.slice(0,2);tasks.forEach(t=>{t.minutes=Math.max(5,Math.round(t.minutes*.65));t.why="A gentler workload today. This task is optional progress, not pressure."});}
-  if(mood==="stressed"){tasks=tasks.slice(0,2);tasks.forEach(t=>{t.minutes=Math.max(5,Math.round(t.minutes*.6));t.why="Keep the day simple: one manageable task at a time."});}
-  if(mood==="tired"){tasks=tasks.slice(0,2);tasks.forEach(t=>{t.minutes=Math.max(5,Math.round(t.minutes*.5));t.title=t.id==="due"?"A few gentle flashcard reviews":t.title;t.why="Low-energy option. Rest is important; stop whenever you need to."});}
+  const roadmapMood=saved.activeMood||"good";
+ if(roadmapMood==="okay"||roadmapMood==="low"||roadmapMood==="stressed"||roadmapMood==="tired"){
+  const cap=roadmapMood==="okay"?4:3;
+  tasks=tasks.filter(t=>roadmapMood==="okay"||["due","weak","mistakes","case"].includes(t.id)).slice(0,cap);
+  if(roadmapMood==="low"){tasks=tasks.slice(0,2);tasks.forEach(t=>{t.minutes=Math.max(5,Math.round(t.minutes*.65));t.why="A gentler workload today. This task is optional progress, not pressure."});}
+  if(roadmapMood==="stressed"){tasks=tasks.slice(0,2);tasks.forEach(t=>{t.minutes=Math.max(5,Math.round(t.minutes*.6));t.why="Keep the day simple: one manageable task at a time."});}
+  if(roadmapMood==="tired"){tasks=tasks.slice(0,2);tasks.forEach(t=>{t.minutes=Math.max(5,Math.round(t.minutes*.5));t.title=t.id==="due"?"A few gentle flashcard reviews":t.title;t.why="Low-energy option. Rest is important; stop whenever you need to."});}
   if(!tasks.length)tasks=[{id:"gentle",title:"Take a proper reset",detail:"Step away, hydrate, stretch or rest. You can return when you're ready.",minutes:10,done:false,why:"Your wellbeing comes before a checklist."}];
- }else if(mood==="good"){tasks=tasks.slice(0,5);}
- else if(mood==="great"){tasks=tasks.slice(0,6);tasks.push({id:"bonus",title:"Optional extra question sprint",detail:"Try 10 extra mixed questions if you still feel fresh.",minutes:15,done:false,why:"An optional stretch goal for a high-energy day. Skip it freely."});}
- data.days[key]={tasks:tasks.slice(0,6),createdAt:Date.now(),mood};return data.days[key];
+ }else if(roadmapMood==="good"){tasks=tasks.slice(0,5);}
+ else if(roadmapMood==="great"){tasks=tasks.slice(0,6);tasks.push({id:"bonus",title:"Optional extra question sprint",detail:"Try 10 extra mixed questions if you still feel fresh.",minutes:15,done:false,why:"An optional stretch goal for a high-energy day. Skip it freely."});}
+ data.days[key]={tasks:tasks.slice(0,6),createdAt:Date.now(),mood:roadmapMood};return data.days[key];
 }
 function renderRoadmap(){
  const data=roadmapData(),day=roadmapBuildDay(),done=day.tasks.filter(t=>t.done).length,total=day.tasks.length,minutes=day.tasks.reduce((n,t)=>n+t.minutes,0),attempts=saved.attempts||[];
@@ -610,7 +610,7 @@ function renderMoodHistory(){const el=$("moodHistory");if(!el)return;const rows=
 function openMoodCheckin(){renderMoodHistory();$("moodResponse").classList.add("hidden");$("moodOverlay").classList.add("open");$("moodOverlay").setAttribute("aria-hidden","false");}
 function closeMoodCheckin(){ $("moodOverlay").classList.remove("open");$("moodOverlay").setAttribute("aria-hidden","true");}
 function saveMoodCheckin(mood){const key=moodDateKey(),m=moodChoices[mood];if(!m)return;saved.moodLog=saved.moodLog||{};saved.moodLog[key]={mood,updatedAt:new Date().toISOString()};saved.moodPromptDismissed="";saved.activeMood=mood;persist();renderMoodHome();renderMoodHistory();closeMoodCheckin();const result=$("moodResultOverlay");$("moodResultEmoji").textContent=m.emoji;$("moodResultTitle").textContent=({great:"Let's make the most of that energy!",good:"A steady day is a good day.",okay:"Small steps are enough today.",low:"Be gentle with yourself today.",stressed:"Let's take the pressure down a notch.",tired:"Rest is part of the plan too."})[mood];$("moodResultMessage").textContent=m.message;$("moodResultTip").textContent=m.tip;result.dataset.mood=mood;result.classList.add("open");}
-function applyMoodPlan(){const mood=$("moodResultOverlay").dataset.mood||saved.activeMood||"good";const data=roadmapData(),key=roadmapDateKey(),old=data.days[key]?.tasks||[];delete data.days[key];const next=roadmapBuildDay();old.filter(t=>t.done).forEach(t=>{const match=next.tasks.find(x=>x.id===t.id);if(match)match.done=true});persist();$("moodResultOverlay").classList.remove("open");setView("roadmap");$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"});}
+function applyMoodPlan(){const selectedMood=$("moodResultOverlay").dataset.mood||saved.activeMood||"good";const data=roadmapData(),key=roadmapDateKey(),old=data.days[key]?.tasks||[];delete data.days[key];const next=roadmapBuildDay();old.filter(t=>t.done).forEach(t=>{const match=next.tasks.find(x=>x.id===t.id);if(match)match.done=true});persist();$("moodResultOverlay").classList.remove("open");setView("roadmap");$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"});}
 function showDailyMoodCheckin(){saved.moodLog=saved.moodLog||{};renderMoodHome();const key=moodDateKey();if(!saved.moodLog[key]&&saved.moodPromptDismissed!==key)openMoodCheckin();}
 
 /* replaced mood check-in handler */
