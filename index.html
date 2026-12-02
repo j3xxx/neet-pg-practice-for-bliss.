@@ -524,7 +524,7 @@ function rateFlashLibrary(level){const c=flashLibDeck[flashLibIndex];if(!c)retur
 function roadmapDateKey(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function roadmapData(){saved.roadmap=saved.roadmap||{days:{},dailyMinutes:120,examDate:""};saved.roadmap.days=saved.roadmap.days||{};return saved.roadmap}
 function roadmapBuildDay(){
- const data=roadmapData(),key=roadmapDateKey();if(data.days[key])return data.days[key];
+ const data=roadmapData(),key=roadmapDateKey(),mood=saved.activeMood||"good";if(data.days[key]&&data.days[key].mood===mood)return data.days[key];if(data.days[key]&&data.days[key].mood!==mood){const completed=data.days[key].tasks.filter(t=>t.done).map(t=>t.id);delete data.days[key];}
  const attempts=saved.attempts||{},stats=subjects.map(sub=>{const qs=bank.filter(q=>q.s===sub&&Object.prototype.hasOwnProperty.call(attempts,q.id));return {sub,n:qs.length,wrong:qs.filter(q=>attempts[q.id]===false).length,accuracy:qs.length?Math.round(qs.filter(q=>attempts[q.id]===true).length/qs.length*100):null}}).filter(x=>x.n).sort((a,b)=>a.accuracy-b.accuracy||b.wrong-a.wrong);
  const weak=stats[0],due=Object.values(saved.reviewCards||{}).filter(v=>v.due<=Date.now()).length,missed=(saved.mistakes||[]).length,cases=clinicalCases.filter(c=>!(saved.clinicalCaseResults||{})[c.id]).length,mins=Math.max(30,Math.min(480,Number(data.dailyMinutes)||120));
  let tasks=[];
