@@ -61,3 +61,29 @@
 - No API secrets in frontend code.
 - No unverified claims that a feature is deployed or tested.
 - Work on the `bliss-2.0/dashboard-foundation` branch until changes have been reviewed.
+
+
+## Progress update — 2026-12-03
+### Dashboard foundation committed on `bliss-2.0/dashboard-foundation`
+- Added a dashboard section after the existing hero.
+- Reused the existing mood check-in and live question-stat elements rather than duplicating their state.
+- Added a daily planner summary, due-review count, mistake count, clinical-case history, subject focus areas, and quick actions.
+- Added direct dashboard actions for existing views and the Bliss AI launcher.
+- Focus areas are shown only for subjects with at least two recorded attempts; no scores or streaks are fabricated.
+- Corrected the planner's stale sync note to explain that the saved plan is included in the account backup when cloud sync is connected.
+- Added this implementation plan to the repository.
+
+### Static checks performed
+- All five inline JavaScript blocks pass syntax compilation.
+- All dashboard actions except the Bliss AI launcher map to existing application views.
+- New dashboard root and slot IDs are unique in the source.
+- The source-level duplicate-ID scan also finds repeated IDs in existing dynamic templates; these need runtime DOM verification rather than being treated as confirmed duplicate rendered elements.
+
+### Not yet verified
+- Live browser rendering and mobile interaction.
+- Authenticated cloud restore/save and multi-device conflict behavior.
+- Supabase table schema and Row Level Security policies.
+- Full accessibility, performance, and regression testing.
+- Production deployment.
+
+Do not merge or deploy this branch until the remaining checks are completed.
