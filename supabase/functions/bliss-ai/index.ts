@@ -1,11 +1,17 @@
 // Bliss AI — authenticated NEET PG study assistant.
 // Deploy with: supabase functions deploy bliss-ai --project-ref smnikuwcjoemszchzdhn
-const corsHeaders = {
-  "Access-Control-Allow-Origin": "https://j3xxx.github.io",
-  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
-  "Access-Control-Allow-Methods": "POST, OPTIONS",
-  "Vary": "Origin",
-};
+function isAllowedOrigin(origin: string): boolean {
+  return origin === "https://j3xxx.github.io" ||
+    /^https:\/\/neet-pg-practice-for-bliss-[a-z0-9-]+-keeprollin\.vercel\.app$/i.test(origin);
+}
+function corsHeadersFor(origin: string) {
+  return {
+    "Access-Control-Allow-Origin": isAllowedOrigin(origin) ? origin : "null",
+    "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
+    "Access-Control-Allow-Methods": "POST, OPTIONS",
+    "Vary": "Origin",
+  };
+}
 
 const modeGuidance: Record<string, string> = {
   ask: "Answer as a clear, friendly NEET PG and INI-CET medical tutor. Explain the underlying mechanism, distinguish commonly confused concepts, and finish with a concise exam takeaway when useful.",
@@ -33,14 +39,14 @@ function rateAllowed(userId: string): boolean {
 }
 
 Deno.serve(async (req: Request) => {
+  const origin = req.headers.get("origin") || "";
+  const corsHeaders = corsHeadersFor(origin);
   if (req.method === "OPTIONS") {
-    const origin = req.headers.get("origin") || "";
-    if (origin !== "https://j3xxx.github.io") return new Response("Forbidden", { status: 403 });
+    if (!isAllowedOrigin(origin)) return new Response("Forbidden", { status: 403, headers: corsHeaders });
     return new Response("ok", { headers: corsHeaders });
   }
   if (req.method !== "POST") return Response.json({ error: "Method not allowed." }, { status: 405, headers: corsHeaders });
-  const origin = req.headers.get("origin") || "";
-  if (origin !== "https://j3xxx.github.io") return Response.json({ error: "Origin not allowed." }, { status: 403, headers: corsHeaders });
+  if (!isAllowedOrigin(origin)) return Response.json({ error: "Origin not allowed." }, { status: 403, headers: corsHeaders });
 
   const authorization = req.headers.get("authorization") || "";
   const token = authorization.startsWith("Bearer ") ? authorization.slice(7) : "";
