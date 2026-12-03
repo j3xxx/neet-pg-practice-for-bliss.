@@ -22,6 +22,6 @@ jobs:
         with:
           version: latest
       - name: Deploy Bliss AI
-        run: supabase functions deploy bliss-ai --project-ref smnikuwcjoemszchzdhn
+        run: supabase functions deploy bliss-ai --project-ref smnikuwcjoemszchzdhn --yes
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
