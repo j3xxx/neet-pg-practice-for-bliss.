@@ -92,8 +92,20 @@ Deno.serve(async (req: Request) => {
     });
     const data = await upstream.json();
     if (!upstream.ok) {
-      console.error("OpenAI request failed:", upstream.status, data?.error?.type || "unknown");
-      return Response.json({ error: "Bliss AI couldn't reach its study engine just now. Please try again in a moment." }, { status: 502, headers: corsHeaders });
+      const upstreamError = data?.error || {};
+      const errorCode = typeof upstreamError.code === "string" ? upstreamError.code : "unknown";
+      console.error("OpenAI request failed:", upstream.status, upstreamError.type || "unknown", errorCode);
+      let message = "Bliss AI's study engine returned an unexpected error. Please try again shortly.";
+      if (errorCode === "invalid_api_key" || upstream.status === 401) {
+        message = "Bliss AI's server API key was rejected. The site owner needs to check the OpenAI API key saved in Supabase.";
+      } else if (errorCode === "insufficient_quota" || errorCode === "billing_hard_limit_reached") {
+        message = "Bliss AI has run out of OpenAI API quota. The site owner needs to check API billing and usage limits.";
+      } else if (errorCode === "rate_limit_exceeded" || upstream.status === 429) {
+        message = "Bliss AI is being rate-limited by OpenAI. Please wait a minute and try again.";
+      } else if (errorCode === "model_not_found") {
+        message = "Bliss AI's configured model is unavailable to this API account. The site owner needs to check the model setting.";
+      }
+      return Response.json({ error: message }, { status: 502, headers: corsHeaders });
     }
     const answer = typeof data.output_text === "string" ? data.output_text.trim() :
       (data.output || []).flatMap((item: any) => item.content || []).filter((part: any) => part.type === "output_text").map((part: any) => part.text).join("\n").trim();
