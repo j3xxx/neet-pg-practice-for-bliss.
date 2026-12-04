@@ -126,7 +126,7 @@ select,.search{background:#171920;border:1px solid #30323c;border-radius:13px;co
 <button class="library-card" data-module="pearls"><span>💡</span><b>High-yield pearls</b><small>Fast facts worth remembering</small></button>
 </div><div id="homeStudyDetail" class="home-study-detail hidden"></div>
 </section>
-<div class="foot">Question labels are kept honest: original practice questions are not presented as official PYQs. Your progress is saved on this device.</div>
+<div class="foot">Question labels are kept honest: original practice questions are not presented as official PYQs. Your progress is saved on this device and backed up to your account when cloud sync is connected.</div>
 </main><nav class="mobile-dock" aria-label="Quick navigation"><button type="button" data-dock-home><span class="dock-icon">⌂</span><span>Home</span></button><button type="button" data-dock-view="practice"><span class="dock-icon">✧</span><span>Practice</span></button><button type="button" data-dock-view="cases"><span class="dock-icon">🩺</span><span>Cases</span></button><button type="button" data-dock-view="roadmap"><span class="dock-icon">◷</span><span>Roadmap</span></button></nav><script>
 const subjects=["Anatomy","Physiology","Biochemistry","Pathology","Pharmacology","Microbiology","Forensic Medicine","Community Medicine","ENT","Ophthalmology","Medicine","Surgery","Obstetrics & Gynaecology","Paediatrics","Orthopaedics","Dermatology","Psychiatry","Anaesthesia","Radiology"];
 const bank=[
@@ -560,7 +560,7 @@ function renderRoadmap(){
 
 function plannerDateKey(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function plannerDay(){const key=plannerDateKey();saved.studyPlanner.days=saved.studyPlanner.days||{};if(!saved.studyPlanner.days[key])saved.studyPlanner.days[key]={tasks:[{id:"t1",text:"Revise one high-yield topic",done:false},{id:"t2",text:"Complete a focused MCQ practice set",done:false},{id:"t3",text:"Review today's mistakes",done:false}],goal:40};return saved.studyPlanner.days[key]}
-function renderPlanner(){const day=plannerDay(),tasks=day.tasks||[],done=tasks.filter(t=>t.done).length,goal=Math.max(1,Number(day.goal)||40),attempted=Number(day.mcqs)||0,pct=Math.min(100,Math.round(attempted/goal*100)),dateLabel=new Date().toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"});$("plannerContent").innerHTML='<div class="eyebrow">YOUR DAILY COMMAND CENTRE</div><h3>Today\'s study plan 📅</h3><p class="explore-intro">'+dateLabel+' · Small consistent steps add up.</p><div class="planner-hero"><div class="hub-heading"><div><div class="eyebrow">TODAY\'S PROGRESS</div><h3 style="margin:5px 0">You\'ve got this, Ponnu! 🌷</h3></div><span class="hub-sticker">✨</span></div><div class="planner-stats"><div class="planner-stat"><b>'+done+'/'+tasks.length+'</b><small>TASKS DONE</small></div><div class="planner-stat"><b>'+attempted+'/'+goal+'</b><small>MCQ TARGET</small></div><div class="planner-stat"><b>'+pct+'%</b><small>MCQ GOAL</small></div></div><div class="planner-progress"><i style="width:'+pct+'%"></i></div><small style="color:var(--muted)">MCQ count tracks answered questions in regular practice, not mock exams.</small></div><div class="planner-goal"><label for="plannerGoal">Daily MCQ target</label><input id="plannerGoal" type="number" min="1" max="500" value="'+goal+'"></div><div class="study-section"><h4>Today&#39;s checklist</h4><div id="plannerTasks">'+tasks.map(t=>'<label class="planner-task '+(t.done?'done':'')+'"><input type="checkbox" data-task-check="'+esc(t.id)+'" '+(t.done?'checked':'')+'><span>'+esc(t.text)+'</span><button class="planner-delete" type="button" data-task-delete="'+esc(t.id)+'" aria-label="Delete task">×</button></label>').join('')+'</div><form class="planner-form" id="plannerAddForm"><input id="plannerNewTask" maxlength="90" placeholder="Add a study task…"><button class="btn" type="submit">Add</button></form></div><p class="planner-tip">Your plan is saved on this device. A fresh checklist is created for each new calendar day. Progress does not sync across devices yet.</p>';$("plannerGoal").onchange=e=>{day.goal=Math.max(1,Math.min(500,Number(e.target.value)||40));persist()};$("plannerAddForm").onsubmit=e=>{e.preventDefault();const input=$("plannerNewTask"),value=input.value.trim();if(!value)return;day.tasks.push({id:"task-"+Date.now(),text:value,done:false});persist()};$("plannerTasks").querySelectorAll("[data-task-check]").forEach(el=>el.onchange=()=>{const t=day.tasks.find(x=>x.id===el.dataset.taskCheck);if(t){t.done=el.checked;persist()}});$("plannerTasks").querySelectorAll("[data-task-delete]").forEach(el=>el.onclick=()=>{day.tasks=day.tasks.filter(x=>x.id!==el.dataset.taskDelete);persist()})}
+function renderPlanner(){const day=plannerDay(),tasks=day.tasks||[],done=tasks.filter(t=>t.done).length,goal=Math.max(1,Number(day.goal)||40),attempted=Number(day.mcqs)||0,pct=Math.min(100,Math.round(attempted/goal*100)),dateLabel=new Date().toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"});$("plannerContent").innerHTML='<div class="eyebrow">YOUR DAILY COMMAND CENTRE</div><h3>Today\'s study plan 📅</h3><p class="explore-intro">'+dateLabel+' · Small consistent steps add up.</p><div class="planner-hero"><div class="hub-heading"><div><div class="eyebrow">TODAY\'S PROGRESS</div><h3 style="margin:5px 0">You\'ve got this, Ponnu! 🌷</h3></div><span class="hub-sticker">✨</span></div><div class="planner-stats"><div class="planner-stat"><b>'+done+'/'+tasks.length+'</b><small>TASKS DONE</small></div><div class="planner-stat"><b>'+attempted+'/'+goal+'</b><small>MCQ TARGET</small></div><div class="planner-stat"><b>'+pct+'%</b><small>MCQ GOAL</small></div></div><div class="planner-progress"><i style="width:'+pct+'%"></i></div><small style="color:var(--muted)">MCQ count tracks answered questions in regular practice, not mock exams.</small></div><div class="planner-goal"><label for="plannerGoal">Daily MCQ target</label><input id="plannerGoal" type="number" min="1" max="500" value="'+goal+'"></div><div class="study-section"><h4>Today&#39;s checklist</h4><div id="plannerTasks">'+tasks.map(t=>'<label class="planner-task '+(t.done?'done':'')+'"><input type="checkbox" data-task-check="'+esc(t.id)+'" '+(t.done?'checked':'')+'><span>'+esc(t.text)+'</span><button class="planner-delete" type="button" data-task-delete="'+esc(t.id)+'" aria-label="Delete task">×</button></label>').join('')+'</div><form class="planner-form" id="plannerAddForm"><input id="plannerNewTask" maxlength="90" placeholder="Add a study task…"><button class="btn" type="submit">Add</button></form></div><p class="planner-tip">Your plan is saved on this device. A fresh checklist is created for each new calendar day. Your plan is included in your account backup when cloud sync is connected.</p>';$("plannerGoal").onchange=e=>{day.goal=Math.max(1,Math.min(500,Number(e.target.value)||40));persist()};$("plannerAddForm").onsubmit=e=>{e.preventDefault();const input=$("plannerNewTask"),value=input.value.trim();if(!value)return;day.tasks.push({id:"task-"+Date.now(),text:value,done:false});persist()};$("plannerTasks").querySelectorAll("[data-task-check]").forEach(el=>el.onchange=()=>{const t=day.tasks.find(x=>x.id===el.dataset.taskCheck);if(t){t.done=el.checked;persist()}});$("plannerTasks").querySelectorAll("[data-task-delete]").forEach(el=>el.onclick=()=>{day.tasks=day.tasks.filter(x=>x.id!==el.dataset.taskDelete);persist()})}
 function renderPerformanceCoach(){
  const attempts=saved.attempts||{},history=saved.mockHistory||[];
  const subjectStats=subjects.map(sub=>{
@@ -811,7 +811,7 @@ body{background:#111113;color:#f6f5f8}
     ".bai-typing{align-self:flex-start;color:#c5bdce;font-size:12px;padding:8px 12px}",
     ".bai-quick{display:flex;gap:7px;overflow:auto;padding:0 13px 11px;scrollbar-width:none}.bai-quick button{white-space:nowrap;border:1px solid #ffffff1d;background:#ffffff09;color:#e9dce8;border-radius:999px;padding:8px 10px;font-size:11px;cursor:pointer}",
     ".bai-compose{padding:11px 12px calc(12px + env(safe-area-inset-bottom));border-top:1px solid #ffffff17;background:#1b1a20}",
-    ".bai-inputrow{display:flex;align-items:flex-end;gap:8px}.bai-input{flex:1;min-width:0;max-height:110px;resize:none;border:1px solid #ffffff20!important;border-radius:16px!important;background:#292830!important;color:#fff!important;padding:12px!important;font:13px/1.4 system-ui!important;outline:none}.bai-send{height:43px;min-width:46px;border:0;border-radius:14px;background:linear-gradient(100deg,#ffb25b,#ff6f9a 60%,#b46bff);color:#241421;font-size:18px;font-weight:800;cursor:pointer}.bai-send:disabled{opacity:.45;cursor:wait}",
+    ".bai-inputrow{display:flex;align-items:flex-end;gap:8px}.bai-input{flex:1;min-width:0;max-height:110px;resize:none;border:1px solid #ffffff20!important;border-radius:16px!important;background:#292830!important;color:#fff!important;padding:12px!important;font:16px/1.45 system-ui!important;outline:none}.bai-send{height:43px;min-width:46px;border:0;border-radius:14px;background:linear-gradient(100deg,#ffb25b,#ff6f9a 60%,#b46bff);color:#241421;font-size:18px;font-weight:800;cursor:pointer}.bai-send:disabled{opacity:.45;cursor:wait}",
     ".bai-footnote{text-align:center;color:#8e8996;font-size:10px;margin-top:7px}",
     "@media(max-width:600px){#blissAiLauncher{right:13px;bottom:91px;padding:11px 14px}#blissAiPanel{right:8px;bottom:145px;width:calc(100vw - 16px);height:min(70dvh,620px);min-height:340px;border-radius:23px}.bai-head{padding:13px 13px 10px}.bai-messages{padding:12px 10px}.bai-compose{padding:9px 10px calc(10px + env(safe-area-inset-bottom))}}"
   ].join(" ");
@@ -854,4 +854,169 @@ body{background:#111113;color:#f6f5f8}
   welcome();setMode("ask");
 })();
 </script>
+
+<style id="bliss-dashboard-v2-styles">
+#blissDashboard{margin:18px 0 24px;color:var(--text)}
+.bd-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin:0 2px 16px}
+.bd-kicker{font-size:10px;letter-spacing:2px;font-weight:850;color:#d8a4c9}
+.bd-head h2{font-size:clamp(25px,4vw,34px);line-height:1.1;letter-spacing:-.8px;margin:6px 0}
+.bd-head p{font-size:12px;color:var(--muted);margin:0}
+.bd-date{flex:none;padding:9px 12px;border:1px solid #ffffff19;border-radius:14px;background:#ffffff08;color:#c9c4d1;font-size:11px}
+#bdMoodSlot{margin:0 0 13px}
+#bdStatsSlot .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 14px}
+#bdStatsSlot .stat{min-width:0;padding:14px 15px;border-radius:18px;background:linear-gradient(145deg,#1c1b22,#141419);border:1px solid #ffffff12}
+#bdStatsSlot .stat strong{font-size:25px}
+#bdStatsSlot .stat span{font-size:9px;letter-spacing:.8px}
+.bd-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:12px}
+.bd-card{min-width:0;padding:17px;border:1px solid #ffffff13;border-radius:21px;background:linear-gradient(145deg,#19191f,#121318);box-shadow:0 12px 32px #0002}
+.bd-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:11px}
+.bd-card-title{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:800}
+.bd-card-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:12px;background:#ffffff0d;font-size:17px}
+.bd-card-sub{font-size:11px;color:var(--muted);line-height:1.55;margin:0}
+.bd-plan-progress{height:7px;background:#ffffff13;border-radius:20px;overflow:hidden;margin:13px 0 8px}
+.bd-plan-progress i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#ffb25b,#ff6f9a 58%,#b46bff)}
+.bd-plan-meta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:10px}
+.bd-task-list{display:grid;gap:7px;margin-top:12px}
+.bd-task{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:11px;background:#ffffff08;font-size:11px;color:#e8e3eb}
+.bd-task i{width:17px;height:17px;flex:none;border:1px solid #ffffff35;border-radius:6px;display:grid;place-items:center;font-style:normal;font-size:10px;color:#c6f39b}
+.bd-task.done{color:#96919d;text-decoration:line-through}
+.bd-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:9px 13px;border:1px solid #ffffff1b;border-radius:999px;background:#ffffff0c;color:#f6f2f8;font:700 11px system-ui;cursor:pointer;transition:transform .18s,border-color .18s,background .18s}
+.bd-btn:hover{transform:translateY(-1px);border-color:#ffffff42;background:#ffffff14}
+.bd-btn.primary{border:0;background:linear-gradient(105deg,#ffb25b,#ff6f9a 62%,#b46bff);color:#21141e}
+.bd-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+.bd-mini-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.bd-mini{padding:11px;border-radius:13px;background:#ffffff08;border:1px solid #ffffff0d}
+.bd-mini strong{display:block;font-size:22px;letter-spacing:-.5px}
+.bd-mini span{font-size:9px;letter-spacing:.7px;color:var(--muted)}
+.bd-focus-list{display:grid;gap:8px;margin-top:11px}
+.bd-focus-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;align-items:center}
+.bd-focus-row b{font-size:11px}
+.bd-focus-row small{font-size:10px;color:var(--muted)}
+.bd-focus-meter{grid-column:1/-1;height:5px;border-radius:20px;background:#ffffff12;overflow:hidden}
+.bd-focus-meter i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#ffb25b,#ff6f9a)}
+.bd-empty{padding:12px;border:1px dashed #ffffff24;border-radius:13px;color:var(--muted);font-size:11px;line-height:1.55}
+.bd-case{position:relative;overflow:hidden;background:radial-gradient(90% 120% at 100% 0,#6d416c55,transparent 65%),linear-gradient(140deg,#24202d,#17171e)}
+.bd-case .bd-card-icon{background:#ffb25b22}
+.bd-case .bd-card-sub{max-width:390px}
+.bd-case-note{margin-top:10px;font-size:10px;color:#c8b8ca}
+.bd-quick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.bd-quick{display:flex;align-items:center;gap:9px;padding:10px;border:1px solid #ffffff13;border-radius:13px;background:#ffffff08;color:var(--text);text-align:left;cursor:pointer}
+.bd-quick span:first-child{font-size:17px}
+.bd-quick b{display:block;font-size:10px}
+.bd-quick small{display:block;color:var(--muted);font-size:9px;margin-top:2px}
+.bd-quick:hover{border-color:#ffffff3b;background:#ffffff11}
+.bd-wide{grid-column:1/-1}
+.bd-footnote{margin-top:12px;font-size:10px;color:var(--muted)}
+@media(max-width:760px){
+ #blissDashboard{margin-top:14px}
+ .bd-head{align-items:flex-start}
+ .bd-date{font-size:9px;padding:8px}
+ #bdStatsSlot .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #bdStatsSlot .stat{padding:12px}
+ #bdStatsSlot .stat strong{font-size:23px}
+ .bd-grid{grid-template-columns:1fr}
+ .bd-card{padding:15px;border-radius:19px}
+ .bd-wide{grid-column:auto}
+}
+@media(prefers-reduced-motion:reduce){.bd-btn,.bd-quick{transition:none}.bd-btn:hover{transform:none}}
+</style>
+<script id="bliss-dashboard-v2">
+(function(){
+  const app=document.querySelector(".app");
+  const hero=app&&app.querySelector(".hero");
+  if(!hero||document.getElementById("blissDashboard"))return;
+  const dashboard=document.createElement("section");
+  dashboard.id="blissDashboard";
+  dashboard.setAttribute("aria-label","Personal study dashboard");
+  dashboard.innerHTML=
+    '<div class="bd-head"><div><div class="bd-kicker">YOUR STUDY SPACE</div><h2 id="bdGreeting">A little progress goes a long way ✨</h2><p id="bdSubline">Your learning, priorities and next steps in one place.</p></div><div class="bd-date" id="bdDate"></div></div>'+
+    '<div id="bdMoodSlot"></div><div id="bdStatsSlot"></div>'+
+    '<div class="bd-grid">'+
+      '<section class="bd-card"><div class="bd-card-head"><div class="bd-card-title"><span class="bd-card-icon">🎯</span>Today\'s study plan</div><span id="bdPlanLabel" class="tag">READY</span></div><p class="bd-card-sub" id="bdPlanSummary">A focused plan, one step at a time.</p><div class="bd-plan-progress"><i id="bdPlanBar" style="width:0%"></i></div><div class="bd-plan-meta"><span id="bdPlanLeft">No tasks completed yet</span><span id="bdPlanPct">0%</span></div><div id="bdTaskList" class="bd-task-list"></div><div class="bd-actions"><button class="bd-btn primary" type="button" data-bd-action="planner">Open study planner ↗</button><button class="bd-btn" type="button" data-bd-action="practice">Start practising</button></div></section>'+
+      '<section class="bd-card bd-case"><div class="bd-card-head"><div class="bd-card-title"><span class="bd-card-icon">🩺</span>Clinical case of the day</div><span class="tag gold">CASE LAB</span></div><p class="bd-card-sub">Work through a patient presentation, interpret the clues and choose the next best step. Learn the reasoning behind every option.</p><div class="bd-mini-stats"><div class="bd-mini"><strong id="bdCaseDone">0</strong><span>CASES ATTEMPTED</span></div><div class="bd-mini"><strong id="bdCaseCorrect">0</strong><span>FIRST-TRY CORRECT</span></div></div><div class="bd-actions"><button class="bd-btn primary" type="button" data-bd-action="cases">Enter clinical lab ↗</button></div><div class="bd-case-note">Original educational practice cases, not official PYQs.</div></section>'+
+      '<section class="bd-card"><div class="bd-card-head"><div class="bd-card-title"><span class="bd-card-icon">🧠</span>Revision queue</div><span class="tag" id="bdReviewBadge">UP TO DATE</span></div><p class="bd-card-sub" id="bdReviewSummary">Your spaced-repetition cards will appear here when they\'re due.</p><div class="bd-mini-stats"><div class="bd-mini"><strong id="bdDueCount">0</strong><span>DUE FOR REVIEW</span></div><div class="bd-mini"><strong id="bdMistakeCount">0</strong><span>SAVED MISTAKES</span></div></div><div class="bd-actions"><button class="bd-btn primary" type="button" data-bd-action="review">Review due questions ↗</button><button class="bd-btn" type="button" data-bd-action="flashlib">Flashcards</button></div></section>'+
+      '<section class="bd-card"><div class="bd-card-head"><div class="bd-card-title"><span class="bd-card-icon">📍</span>Your focus areas</div><span class="tag">FROM YOUR RESULTS</span></div><p class="bd-card-sub">Subjects with the lowest recorded accuracy, shown only when there\'s enough practice data.</p><div id="bdFocusList" class="bd-focus-list"></div><div class="bd-actions"><button class="bd-btn" type="button" data-bd-action="coach">Open performance coach ↗</button></div></section>'+
+      '<section class="bd-card bd-wide"><div class="bd-card-head"><div class="bd-card-title"><span class="bd-card-icon">⚡</span>Quick access</div><span class="bd-card-sub">Pick up wherever you want</span></div><div class="bd-quick-grid">'+
+      '<button class="bd-quick" type="button" data-bd-action="practice"><span>📚</span><span><b>Question practice</b><small>19 subjects · MCQs</small></span></button>'+
+      '<button class="bd-quick" type="button" data-bd-action="mock"><span>📝</span><span><b>Timed mock exam</b><small>Exam-style practice</small></span></button>'+
+      '<button class="bd-quick" type="button" data-bd-action="mistakes"><span>✍️</span><span><b>Mistake notebook</b><small>Learn from wrong answers</small></span></button>'+
+      '<button class="bd-quick" type="button" data-bd-action="roadmap"><span>🧭</span><span><b>Smart roadmap</b><small>Plan the next steps</small></span></button><button class="bd-quick" type="button" data-bd-action="ai"><span>✦</span><span><b>Bliss AI</b><small>Ask, learn and practise</small></span></button>'+
+      '</div><div class="bd-footnote" id="bdHistoryNote">Your dashboard is based on the progress saved in this study profile.</div></section>'+
+    '</div>';
+  hero.insertAdjacentElement("afterend",dashboard);
+  const mood=document.getElementById("moodHomeCard");
+  const stats=document.querySelector(".stats");
+  if(mood)dashboard.querySelector("#bdMoodSlot").appendChild(mood);
+  if(stats)dashboard.querySelector("#bdStatsSlot").appendChild(stats);
+
+  const pad=n=>String(n).padStart(2,"0");
+  const dateKey=()=>{const d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());};
+  const escapeHtml=value=>String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  function openView(viewName){
+    if(typeof setView==="function")setView(viewName);
+    const panel=document.getElementById("mainPanel");
+    if(panel)panel.scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  dashboard.addEventListener("click",event=>{
+    const button=event.target.closest("[data-bd-action]");
+    if(!button)return;
+    const action=button.dataset.bdAction;
+    if(action==="ai"){document.getElementById("blissAiLauncher")?.click();return;}
+    if(["practice","mock","cases","planner","review","flashlib","mistakes","roadmap","coach"].includes(action))openView(action);
+  });
+  function render(){
+    try{
+      if(typeof saved==="undefined"||typeof bank==="undefined")return;
+      const now=new Date(),hour=now.getHours();
+      const greeting=hour<12?"Good morning, Ponnu ☀️":hour<17?"Good afternoon, Ponnu ✨":"Good evening, Ponnu 🌙";
+      const g=document.getElementById("bdGreeting"),date=document.getElementById("bdDate");
+      if(g)g.textContent=greeting;
+      if(date)date.textContent=now.toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short"});
+      const day=(saved.studyPlanner&&saved.studyPlanner.days&&saved.studyPlanner.days[dateKey()])||{tasks:[],goal:40,mcqs:0};
+      const tasks=Array.isArray(day.tasks)?day.tasks:[];
+      const done=tasks.filter(task=>task&&task.done).length;
+      const goal=Math.max(1,Number(day.goal)||40),mcqs=Math.max(0,Number(day.mcqs)||0);
+      const pct=tasks.length?Math.round(done/tasks.length*100):Math.min(100,Math.round(mcqs/goal*100));
+      const planSummary=document.getElementById("bdPlanSummary");
+      if(planSummary)planSummary.textContent=tasks.length?mcqs+" of "+goal+" MCQs logged today · "+done+" of "+tasks.length+" study tasks complete.":"Set a daily target and add a few focused tasks. Your planner will keep them together.";
+      document.getElementById("bdPlanBar").style.width=pct+"%";
+      document.getElementById("bdPlanLeft").textContent=tasks.length?done+" of "+tasks.length+" tasks complete":mcqs+" of "+goal+" MCQs logged";
+      document.getElementById("bdPlanPct").textContent=pct+"%";
+      document.getElementById("bdPlanLabel").textContent=tasks.length?(done===tasks.length?"COMPLETED":"IN PROGRESS"):"SET A GOAL";
+      document.getElementById("bdTaskList").innerHTML=tasks.length?tasks.slice(0,3).map(task=>'<div class="bd-task '+(task.done?"done":"")+'"><i>'+(task.done?"✓":"")+'</i><span>'+escapeHtml(task.text||"Study task")+'</span></div>').join(""):'<div class="bd-empty">No tasks added for today yet. Open your planner to create a realistic checklist.</div>';
+
+      const attempts=saved.attempts||{};
+      const attemptIds=Object.keys(attempts);
+      const right=Object.values(attempts).filter(Boolean).length;
+      const due=Object.values(saved.reviewCards||{}).filter(card=>card&&Number(card.due)<=Date.now()).length;
+      document.getElementById("bdDueCount").textContent=due;
+      document.getElementById("bdMistakeCount").textContent=(saved.mistakes||[]).length;
+      document.getElementById("bdReviewBadge").textContent=due?due+" DUE":"UP TO DATE";
+      document.getElementById("bdReviewSummary").textContent=due?due+" question"+(due===1?" is":"s are")+" ready for another look. Short revision now helps keep the concept familiar.":"Nothing is due right now. Keep practising and your spaced-revision queue will bring questions back at the right time.";
+
+      const caseResults=Object.values(saved.clinicalCaseResults||{});
+      document.getElementById("bdCaseDone").textContent=caseResults.length;
+      document.getElementById("bdCaseCorrect").textContent=caseResults.filter(result=>result&&result.correct).length;
+
+      const bySubject=(Array.isArray(subjects)?subjects:[]).map(subject=>{
+        const qs=bank.filter(q=>q.s===subject&&Object.prototype.hasOwnProperty.call(attempts,q.id));
+        const correct=qs.filter(q=>attempts[q.id]===true).length;
+        return {subject,total:qs.length,correct,accuracy:qs.length?Math.round(correct/qs.length*100):0};
+      }).filter(item=>item.total>=2).sort((a,b)=>a.accuracy-b.accuracy||b.total-a.total).slice(0,3);
+      const focus=document.getElementById("bdFocusList");
+      focus.innerHTML=bySubject.length?bySubject.map(item=>'<div class="bd-focus-row"><b>'+escapeHtml(item.subject)+'</b><small>'+item.accuracy+'% · '+item.correct+'/'+item.total+' correct</small><div class="bd-focus-meter"><i style="width:'+item.accuracy+'%"></i></div></div>').join(""):'<div class="bd-empty">Your focus map will appear after you answer at least two questions in a subject. No guesses, just your actual results.</div>';
+
+      const history=document.getElementById("bdHistoryNote");
+      const mocks=Array.isArray(saved.mockHistory)?saved.mockHistory.length:0;
+      if(history)history.textContent=attemptIds.length+" recorded question attempts · "+mocks+" mock exams saved · "+caseResults.length+" clinical case results.";
+    }catch(error){console.warn("Bliss dashboard refresh failed:",error);}
+  }
+  const previousUpdateStats=window.updateStats;
+  if(typeof previousUpdateStats==="function")window.updateStats=function(){previousUpdateStats.apply(this,arguments);render();};
+  render();
+  window.addEventListener("focus",render);
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden)render();});
+})();
+</script>
+
 </body></html>
