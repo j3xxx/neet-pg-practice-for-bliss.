@@ -1246,7 +1246,7 @@ body{background:#111113;color:#f6f5f8}
     const mood=currentLightMood();
     const noteCard=document.getElementById("alightJaisenNote");
     const personalNote=document.getElementById("alightPersonalNote");
-    const showJaisenNote=mood==="low";
+    const showJaisenNote=mood==="low"||mood==="stressed";
     if(noteCard)noteCard.hidden=!showJaisenNote;
     if(personalNote)personalNote.textContent=jaisenLowMoodNote;
   }
