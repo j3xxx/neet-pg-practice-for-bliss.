@@ -320,8 +320,57 @@ function stopTimer(){if(timerInt){clearInterval(timerInt);timerInt=null}if(start
 function finishSet(){stopTimer();const total=runAnswered,correct=runCorrect,accuracy=total?Math.round(correct/total*100):0;$("qMeta").innerHTML='<span class="tag">SET COMPLETE</span><span class="tag gold">'+total+' answered</span>';$("qText").innerHTML='<div class="finish-card"><h3>Set complete, Ponnu! 🎉</h3><p>You showed up and did the work. That counts. Review the misses, fix the gaps, then come back stronger.</p><div class="finish-stats"><div><strong>'+correct+'/'+total+'</strong><span>CORRECT</span></div><div><strong>'+accuracy+'%</strong><span>ACCURACY</span></div><div><strong>'+$("timer").textContent+'</strong><span>TIME TAKEN</span></div></div><div class="finish-actions"><button class="btn" id="againBtn">Another 20 questions ↻</button><button class="btn secondary" id="reviewBtn">Review mistakes</button><button class="btn secondary" id="practiceAgainBtn">Back to practice</button></div></div>';$("options").innerHTML="";$("explanation").innerHTML="";$("nextBtn").disabled=true;$("nextBtn").textContent="Set complete";$("skipBtn").disabled=true}
 function startFreshSet(mode){runAnswered=0;runCorrect=0;session=0;stopTimer();$("timer").textContent="00:00";$("skipBtn").disabled=false;if(mode==="challenge"){pool=[...bank].sort(()=>Math.random()-.5).slice(0,20);index=0;setView("challenge")}else{setView("practice")} }
 function next(){if(index<pool.length-1){index++;renderQuestion()}else{finishSet()}}
-function setView(v){view=v;document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.view===v));["practiceView","listView","progressView","coachView","casesView","plannerView","roadmapView","flashLibraryView","exploreView","mockView"].forEach(id=>$(id).classList.add("hidden"));$("subjectPicker").classList.toggle("hidden",!(v==="practice"||v==="challenge"));if(v==="practice"||v==="challenge"){$("practiceView").classList.remove("hidden");$("skipBtn").disabled=false;if(v==="challenge"){pool=[...bank].sort(()=>Math.random()-.5).slice(0,20);index=0;runAnswered=0;runCorrect=0;renderQuestion()}else filterQuestions()}else if(v==="bookmarks"||v==="mistakes"||v==="review"){ $("listView").classList.remove("hidden");renderList(v)}else if(v==="progress"){$("progressView").classList.remove("hidden");renderProgress()}else if(v==="coach"){$("coachView").classList.remove("hidden");renderPerformanceCoach()}else if(v==="cases"){$("casesView").classList.remove("hidden");renderClinicalCases()}else if(v==="planner"){$("plannerView").classList.remove("hidden");renderPlanner()}else if(v==="roadmap"){$("roadmapView").classList.remove("hidden");renderRoadmap()}else if(v==="flashlib"){$("flashLibraryView").classList.remove("hidden");renderFlashLibrary()}else if(v==="mock"){$("mockView").classList.remove("hidden");if(!mockStarted||mockSubmitted)renderMockLauncher()}else{$("exploreView").classList.remove("hidden");renderExplore()}}
-function renderList(v){let ids=v==="bookmarks"?saved.bookmarks:v==="mistakes"?saved.mistakes:Object.entries(saved.reviewCards||{}).filter(([id,r])=>r.due<=Date.now()).map(([id])=>Number(id));$("listTitle").textContent=v==="bookmarks"?"Bookmarked questions":v==="mistakes"?"Mistake notebook":"Ready for spaced revision";let items=ids.map(id=>bank.find(x=>x.id===id)).filter(Boolean);$("listContent").innerHTML=items.length?items.map(x=>{const r=saved.reviewCards[x.id];const dueLabel=v==="review"&&r?" · "+(r.intervalDays===1?"1-day interval":r.intervalDays+"-day interval"):"";return '<button class="option" style="margin:8px 0" data-id="'+x.id+'"><span class="letter">↗</span><span><b>'+esc(x.s)+' · '+esc(x.t)+'</b><br>'+esc(x.q)+'<small style="display:block;color:var(--muted);margin-top:5px">'+(v==="review"?"Due for review"+dueLabel:v==="mistakes"?"Incorrect answer":"Saved question")+"</small></span></button>" }).join(""):v==="review"?'<div class="empty">You’re all caught up! 🎉 Answer a few questions and this space will bring them back at spaced intervals. Correct answers return in 1, 3, 7, 14 and 30 days; incorrect answers return in 1 day.</div>':'<div class="empty">Nothing here yet. Bookmark questions or review your incorrect answers as you practise.</div>';$("listContent").querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>{setView("practice");pool=[bank.find(x=>x.id===Number(b.dataset.id))];index=0;renderQuestion()})}
+function setView(v){
+ view=v;
+ const home=v==="home";
+ document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.view===v));
+ const dashboard=document.getElementById("blissDashboard"),hero=document.querySelector(".hero"),welcome=document.querySelector(".welcome-strip"),tabs=document.querySelector(".tabs"),main=document.getElementById("mainPanel");
+ if(dashboard)dashboard.classList.toggle("hidden",!home);
+ if(hero)hero.classList.add("hidden");
+ if(welcome)welcome.classList.add("hidden");
+ if(tabs)tabs.classList.toggle("hidden",home);
+ if(main)main.classList.toggle("hidden",home);
+ const picker=$("subjectPicker");
+ if(picker)picker.classList.toggle("hidden",!(v==="practice"||v==="challenge"));
+ if(home){
+   if(mockTimer&&!mockSubmitted){clearInterval(mockTimer);mockTimer=null;}
+   document.querySelectorAll("[data-dock-view]").forEach(b=>b.classList.remove("active"));
+   window.scrollTo({top:0,behavior:"smooth"});
+   return;
+ }
+ if(main&&!document.getElementById("workspaceBack")){
+   const bar=document.createElement("div");
+   bar.className="workspace-pagebar";
+   bar.id="workspaceBack";
+   bar.innerHTML='<button type="button" data-workspace-home>← Home</button><span>BLISS WORKSPACE</span>';
+   main.insertBefore(bar,main.firstChild);
+   bar.querySelector("[data-workspace-home]").addEventListener("click",()=>setView("home"));
+ }
+ ["practiceView","listView","progressView","coachView","casesView","plannerView","roadmapView","flashLibraryView","exploreView","mockView"].forEach(id=>$(id).classList.add("hidden"));
+ if(v==="practice"||v==="challenge"){
+   $("practiceView").classList.remove("hidden");$("skipBtn").disabled=false;
+   if(v==="challenge"){pool=[...bank].sort(()=>Math.random()-.5).slice(0,20);index=0;runAnswered=0;runCorrect=0;renderQuestion();}
+   else filterQuestions();
+ }else if(v==="bookmarks"||v==="mistakes"||v==="review"){
+   $("listView").classList.remove("hidden");renderList(v);
+ }else if(v==="progress"){
+   $("progressView").classList.remove("hidden");renderProgress();
+ }else if(v==="coach"){
+   $("coachView").classList.remove("hidden");renderPerformanceCoach();
+ }else if(v==="cases"){
+   $("casesView").classList.remove("hidden");renderClinicalCases();
+ }else if(v==="planner"){
+   $("plannerView").classList.remove("hidden");renderPlanner();
+ }else if(v==="roadmap"){
+   $("roadmapView").classList.remove("hidden");renderRoadmap();
+ }else if(v==="flashlib"){
+   $("flashLibraryView").classList.remove("hidden");renderFlashLibrary();
+ }else if(v==="mock"){
+   $("mockView").classList.remove("hidden");if(!mockStarted||mockSubmitted)renderMockLauncher();
+ }else{
+   $("exploreView").classList.remove("hidden");renderExplore();
+ }
+}function renderList(v){let ids=v==="bookmarks"?saved.bookmarks:v==="mistakes"?saved.mistakes:Object.entries(saved.reviewCards||{}).filter(([id,r])=>r.due<=Date.now()).map(([id])=>Number(id));$("listTitle").textContent=v==="bookmarks"?"Bookmarked questions":v==="mistakes"?"Mistake notebook":"Ready for spaced revision";let items=ids.map(id=>bank.find(x=>x.id===id)).filter(Boolean);$("listContent").innerHTML=items.length?items.map(x=>{const r=saved.reviewCards[x.id];const dueLabel=v==="review"&&r?" · "+(r.intervalDays===1?"1-day interval":r.intervalDays+"-day interval"):"";return '<button class="option" style="margin:8px 0" data-id="'+x.id+'"><span class="letter">↗</span><span><b>'+esc(x.s)+' · '+esc(x.t)+'</b><br>'+esc(x.q)+'<small style="display:block;color:var(--muted);margin-top:5px">'+(v==="review"?"Due for review"+dueLabel:v==="mistakes"?"Incorrect answer":"Saved question")+"</small></span></button>" }).join(""):v==="review"?'<div class="empty">You’re all caught up! 🎉 Answer a few questions and this space will bring them back at spaced intervals. Correct answers return in 1, 3, 7, 14 and 30 days; incorrect answers return in 1 day.</div>':'<div class="empty">Nothing here yet. Bookmark questions or review your incorrect answers as you practise.</div>';$("listContent").querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>{setView("practice");pool=[bank.find(x=>x.id===Number(b.dataset.id))];index=0;renderQuestion()})}
 
 
 const clinicalCases=[
@@ -732,7 +781,7 @@ function runHomeAction(a){
 }
 document.querySelectorAll("[data-home-action]").forEach(b=>b.addEventListener("click",()=>runHomeAction(b.dataset.homeAction)));
 $("homeMockBtn").addEventListener("click",()=>{setView("mock");$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"})});
-document.querySelectorAll("[data-dock-view]").forEach(b=>b.addEventListener("click",()=>{setView(b.dataset.dockView);document.querySelectorAll("[data-dock-view]").forEach(x=>x.classList.toggle("active",x===b));$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"})}));document.querySelector("[data-dock-home]").addEventListener("click",()=>{document.querySelectorAll("[data-dock-view]").forEach(x=>x.classList.remove("active"));document.querySelector(".hero").scrollIntoView({behavior:"smooth",block:"start"})});
+document.querySelectorAll("[data-dock-view]").forEach(b=>b.addEventListener("click",()=>{setView(b.dataset.dockView);document.querySelectorAll("[data-dock-view]").forEach(x=>x.classList.toggle("active",x===b));$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"})}));document.querySelector("[data-dock-home]").addEventListener("click",()=>setView("home"));
 document.addEventListener("click",e=>{
  const module=e.target.closest("[data-module]");if(module){openRevisionModule(module.dataset.module);return}
  const topic=e.target.closest("[data-topic]");if(topic){chooseSubject(topic.dataset.topic);return}
@@ -1096,6 +1145,16 @@ body{background:#111113;color:#f6f5f8}
 @keyframes alightBreathe{0%,100%{transform:scale(.78);opacity:.78}33%{transform:scale(1.08);opacity:1}50%{transform:scale(1.08);opacity:1}83%{transform:scale(.78);opacity:.78}}
 @media(prefers-reduced-motion:reduce){.alight-orb{animation:none;transform:none}}@media(max-width:520px){.alight-top{align-items:flex-start}.alight-mood{max-width:110px;text-align:center}.alight-pause.open{align-items:flex-start;gap:12px}.alight-orb{width:52px;height:52px}}
 </style>
+<style>
+/* Dedicated workspace navigation and focused page layout */
+.bd-workspace{margin:18px 0 24px;padding:20px;border:1px solid #34313d;border-radius:23px;background:linear-gradient(145deg,#1a1a20,#17171c 70%,#20202a)}
+.bd-workspace-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.bd-workspace-head h3{margin:5px 0 3px;font-size:19px;letter-spacing:-.35px}.bd-workspace-head p{margin:0;color:var(--muted);font-size:12px}.bd-workspace-spark{font-size:29px;color:#e6a8ca}
+.bd-workspace-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.bd-module{min-width:0;min-height:112px;padding:13px;text-align:left;display:flex;flex-direction:column;align-items:flex-start;gap:5px;border:1px solid #34343e;border-radius:15px;background:#202026;color:var(--text);cursor:pointer;transition:transform .18s,border-color .18s,background .18s}
+.bd-module:hover{transform:translateY(-2px);border-color:#956b88;background:#28232d}.bd-module>span{font-size:22px;line-height:1.2}.bd-module b{font-size:12px;line-height:1.3}.bd-module small{font-size:10px;color:#aaa8b2;line-height:1.35}.bd-module-featured{border-color:#6c6b94;background:linear-gradient(145deg,#29263d,#20202b)}.bd-module-ai{border-color:#805b76;background:linear-gradient(145deg,#342431,#24212b)}
+.workspace-pagebar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 15px;padding:0 0 13px;border-bottom:1px solid var(--line)}.workspace-pagebar button{border:1px solid #49414d;background:#242129;color:#f6eaf3;border-radius:999px;padding:9px 13px;font-weight:750;font-size:12px}.workspace-pagebar span{color:#a89aaa;font-size:9px;letter-spacing:1.5px;font-weight:850}
+@media(max-width:650px){.bd-workspace{padding:15px}.bd-workspace-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.bd-module{min-height:105px;padding:11px}.bd-workspace-head h3{font-size:17px}}
+</style>
 <script id="bliss-dashboard-v2">
 (function(){
   const app=document.querySelector(".app");
@@ -1107,18 +1166,22 @@ body{background:#111113;color:#f6f5f8}
   dashboard.innerHTML=
     '<div class="bd-head"><div><div class="bd-kicker">YOUR STUDY SPACE</div><h2 id="bdGreeting">A little progress goes a long way ✨</h2><p id="bdSubline">Your learning, priorities and next steps in one place.</p></div><div class="bd-date" id="bdDate"></div></div>'+
     '<div id="bdMoodSlot"></div><section class="alight-card" id="aLittleLight" aria-label="A Little Light encouragement" aria-live="polite"><div class="alight-top"><div class="alight-brand"><div class="alight-spark" aria-hidden="true">✦</div><div><div class="alight-kicker">A LITTLE LIGHT</div><div class="alight-title">A gentle reminder for today</div></div></div><span class="alight-mood" id="alightMood">A moment for you</span></div><div class="alight-affirmation" id="alightAffirmation">You are allowed to grow at your own pace. One small step is still progress.</div><div class="alight-verse" id="alightVerse">You are not alone in what you carry.<small>MATTHEW 11:28 · A REMINDER TO REST</small></div><div class="alight-note" id="alightJaisenNote" hidden><div class="alight-note-label">A LITTLE NOTE FROM JAISEN 💌</div><p id="alightPersonalNote">Ponnu, I wish I could be there with you right now. You don’t have to pretend you’re okay. Take your time. I’m here ❤️</p></div><div class="alight-actions"><button class="alight-btn primary" type="button" data-alight-action="pause">Take a gentle pause 🌿</button></div><div class="alight-pause" id="alightPause" hidden><div class="alight-orb" aria-hidden="true"></div><div class="alight-pause-copy"><b>Let’s take one slow breath.</b><p>Breathe in as the circle grows, pause gently, then breathe out as it softens. Repeat only if it feels comfortable. You can stop whenever you like.</p><button class="alight-btn" type="button" data-alight-action="close-pause" style="margin-top:9px">Close pause</button></div></div><div class="alight-foot">A kind thought, not another task. Take what helps and leave the rest.</div></section><div id="bdStatsSlot"></div>'+
-    '<div class="bd-grid">'+
-      '<section class="bd-card"><div class="bd-card-head"><div class="bd-card-title"><span class="bd-card-icon">🎯</span>Today\'s study plan</div><span id="bdPlanLabel" class="tag">READY</span></div><p class="bd-card-sub" id="bdPlanSummary">A focused plan, one step at a time.</p><div class="bd-plan-progress"><i id="bdPlanBar" style="width:0%"></i></div><div class="bd-plan-meta"><span id="bdPlanLeft">No tasks completed yet</span><span id="bdPlanPct">0%</span></div><div id="bdTaskList" class="bd-task-list"></div><div class="bd-actions"><button class="bd-btn primary" type="button" data-bd-action="planner">Open study planner ↗</button><button class="bd-btn" type="button" data-bd-action="practice">Start practising</button></div></section>'+
-      '<section class="bd-card bd-case"><div class="bd-card-head"><div class="bd-card-title"><span class="bd-card-icon">🩺</span>Clinical case of the day</div><span class="tag gold">CASE LAB</span></div><p class="bd-card-sub">Work through a patient presentation, interpret the clues and choose the next best step. Learn the reasoning behind every option.</p><div class="bd-mini-stats"><div class="bd-mini"><strong id="bdCaseDone">0</strong><span>CASES ATTEMPTED</span></div><div class="bd-mini"><strong id="bdCaseCorrect">0</strong><span>FIRST-TRY CORRECT</span></div></div><div class="bd-actions"><button class="bd-btn primary" type="button" data-bd-action="cases">Enter clinical lab ↗</button></div><div class="bd-case-note">Original educational practice cases, not official PYQs.</div></section>'+
-      '<section class="bd-card"><div class="bd-card-head"><div class="bd-card-title"><span class="bd-card-icon">🧠</span>Revision queue</div><span class="tag" id="bdReviewBadge">UP TO DATE</span></div><p class="bd-card-sub" id="bdReviewSummary">Your spaced-repetition cards will appear here when they\'re due.</p><div class="bd-mini-stats"><div class="bd-mini"><strong id="bdDueCount">0</strong><span>DUE FOR REVIEW</span></div><div class="bd-mini"><strong id="bdMistakeCount">0</strong><span>SAVED MISTAKES</span></div></div><div class="bd-actions"><button class="bd-btn primary" type="button" data-bd-action="review">Review due questions ↗</button><button class="bd-btn" type="button" data-bd-action="flashlib">Flashcards</button></div></section>'+
-      '<section class="bd-card"><div class="bd-card-head"><div class="bd-card-title"><span class="bd-card-icon">📍</span>Your focus areas</div><span class="tag">FROM YOUR RESULTS</span></div><p class="bd-card-sub">Subjects with the lowest recorded accuracy, shown only when there\'s enough practice data.</p><div id="bdFocusList" class="bd-focus-list"></div><div class="bd-actions"><button class="bd-btn" type="button" data-bd-action="coach">Open performance coach ↗</button></div></section>'+
-      '<section class="bd-card bd-wide"><div class="bd-card-head"><div class="bd-card-title"><span class="bd-card-icon">⚡</span>Quick access</div><span class="bd-card-sub">Pick up wherever you want</span></div><div class="bd-quick-grid">'+
-      '<button class="bd-quick" type="button" data-bd-action="practice"><span>📚</span><span><b>Question practice</b><small>19 subjects · MCQs</small></span></button>'+
-      '<button class="bd-quick" type="button" data-bd-action="mock"><span>📝</span><span><b>Timed mock exam</b><small>Exam-style practice</small></span></button>'+
-      '<button class="bd-quick" type="button" data-bd-action="mistakes"><span>✍️</span><span><b>Mistake notebook</b><small>Learn from wrong answers</small></span></button>'+
-      '<button class="bd-quick" type="button" data-bd-action="roadmap"><span>🧭</span><span><b>Smart roadmap</b><small>Plan the next steps</small></span></button><button class="bd-quick" type="button" data-bd-action="ai"><span>✦</span><span><b>Bliss AI</b><small>Ask, learn and practise</small></span></button>'+
-      '</div><div class="bd-footnote" id="bdHistoryNote">Your dashboard is based on the progress saved in this study profile.</div></section>'+
-    '</div>';
+    '<section class="bd-workspace"><div class="bd-workspace-head"><div><div class="bd-kicker">YOUR WORKSPACE</div><h3>What would you like to work on?</h3><p>Each space has its own room. Pick one and settle in.</p></div><span class="bd-workspace-spark">✦</span></div><div class="bd-workspace-grid">'+
+      '<button class="bd-module bd-module-featured" type="button" data-bd-action="practice"><span>📚</span><b>Question Practice</b><small>19 subjects · MCQs</small></button>'+
+      '<button class="bd-module" type="button" data-bd-action="cases"><span>🩺</span><b>Clinical Cases</b><small>Case-based reasoning</small></button>'+
+      '<button class="bd-module" type="button" data-bd-action="mock"><span>📝</span><b>Mock Exams</b><small>Timed exam simulator</small></button>'+
+      '<button class="bd-module" type="button" data-bd-action="flashlib"><span>🧠</span><b>Flashcards</b><small>Active recall & revision</small></button>'+
+      '<button class="bd-module" type="button" data-bd-action="review"><span>🔁</span><b>Spaced Revision</b><small>Questions due for review</small></button>'+
+      '<button class="bd-module" type="button" data-bd-action="mistakes"><span>✍️</span><b>Mistake Notebook</b><small>Learn from incorrect answers</small></button>'+
+      '<button class="bd-module" type="button" data-bd-action="bookmarks"><span>🔖</span><b>Bookmarks</b><small>Your saved questions</small></button>'+
+      '<button class="bd-module" type="button" data-bd-action="progress"><span>📊</span><b>Progress</b><small>Subject-wise performance</small></button>'+
+      '<button class="bd-module" type="button" data-bd-action="coach"><span>🎯</span><b>Performance Coach</b><small>Your next best steps</small></button>'+
+      '<button class="bd-module" type="button" data-bd-action="planner"><span>📅</span><b>Study Planner</b><small>Today’s tasks & goals</small></button>'+
+      '<button class="bd-module" type="button" data-bd-action="roadmap"><span>🧭</span><b>Smart Roadmap</b><small>Your adaptive study plan</small></button>'+
+      '<button class="bd-module" type="button" data-bd-action="explore"><span>📖</span><b>Revision Library</b><small>Study tools & topic guides</small></button>'+
+      '<button class="bd-module bd-module-ai" type="button" data-bd-action="ai"><span>✦</span><b>Bliss AI</b><small>Your personal study assistant</small></button>'+
+      '<button class="bd-module" type="button" data-bd-action="challenge"><span>⚡</span><b>Daily Challenge</b><small>A quick mixed question set</small></button>'+
+    '</div><p class="bd-footnote" id="bdHistoryNote">Your study spaces use the progress saved in this profile.</p></section>';
   hero.insertAdjacentElement("afterend",dashboard);
   const mood=document.getElementById("moodHomeCard");
   const stats=document.querySelector(".stats");
@@ -1146,7 +1209,7 @@ body{background:#111113;color:#f6f5f8}
     if(!button)return;
     const action=button.dataset.bdAction;
     if(action==="ai"){document.getElementById("blissAiLauncher")?.click();return;}
-    if(["practice","mock","cases","planner","review","flashlib","mistakes","roadmap","coach"].includes(action))openView(action);
+    if(["practice","challenge","mock","cases","planner","review","flashlib","mistakes","bookmarks","progress","explore","roadmap","coach"].includes(action))openView(action);
   });
 
   const lightMessages={
@@ -1235,6 +1298,7 @@ body{background:#111113;color:#f6f5f8}
   const previousUpdateStats=window.updateStats;
   if(typeof previousUpdateStats==="function")window.updateStats=function(){previousUpdateStats.apply(this,arguments);render();};
   render();
+  if(typeof setView==="function")setView("home");
   window.addEventListener("focus",render);
   document.addEventListener("visibilitychange",()=>{if(!document.hidden)render();});
 })();
