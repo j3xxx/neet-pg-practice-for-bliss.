@@ -341,7 +341,7 @@ function setView(v){
  const dashboard=document.getElementById("blissDashboard"),hero=document.querySelector(".hero"),welcome=document.querySelector(".welcome-strip"),tabs=document.querySelector(".tabs"),main=document.getElementById("mainPanel");
  if(dashboard)dashboard.classList.toggle("hidden",!home);
  if(hero)hero.classList.add("hidden");
- if(welcome)welcome.classList.add("hidden");
+ if(welcome)welcome.classList.toggle("hidden",!home);
  if(tabs)tabs.classList.toggle("hidden",home);
  if(main)main.classList.toggle("hidden",home);
  const picker=$("subjectPicker");
