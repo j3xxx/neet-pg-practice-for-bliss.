@@ -1181,7 +1181,7 @@ body{background:#111113;color:#f6f5f8}
       '<button class="bd-module" type="button" data-bd-action="explore"><span>📖</span><b>Revision Library</b><small>Study tools & topic guides</small></button>'+
       '<button class="bd-module bd-module-ai" type="button" data-bd-action="ai"><span>✦</span><b>Bliss AI</b><small>Your personal study assistant</small></button>'+
       '<button class="bd-module" type="button" data-bd-action="challenge"><span>⚡</span><b>Daily Challenge</b><small>A quick mixed question set</small></button>'+
-    '</div><p class="bd-footnote" id="bdHistoryNote">Your study spaces use the progress saved in this profile.</p></section>';
+    '</div><div class="hidden" aria-hidden="true"><p id="bdPlanSummary"></p><i id="bdPlanBar"></i><span id="bdPlanLeft"></span><span id="bdPlanPct"></span><span id="bdPlanLabel"></span><div id="bdTaskList"></div><span id="bdDueCount"></span><span id="bdMistakeCount"></span><span id="bdReviewBadge"></span><p id="bdReviewSummary"></p><span id="bdCaseDone"></span><span id="bdCaseCorrect"></span><div id="bdFocusList"></div></div><p class="bd-footnote" id="bdHistoryNote">Your study spaces use the progress saved in this profile.</p></section>';
   hero.insertAdjacentElement("afterend",dashboard);
   const mood=document.getElementById("moodHomeCard");
   const stats=document.querySelector(".stats");
