@@ -134,7 +134,12 @@ header.top{position:relative;z-index:10030;isolation:isolate}
 <main class="app">
 <header class="top"><div class="brand"><div class="logo">✚</div><div><h1>PONNU'S NEET PG PRACTICE STUDIO</h1></div></div><div class="top-actions"><div class="pill">✦ YOUR DAILY EDGE</div><div class="profile-wrap" id="profileDetails"><button type="button" class="profile-trigger" id="profileToggle" aria-label="Open your profile" aria-controls="profileMenu" aria-expanded="false"><span class="profile-avatar" id="profileAvatar">P</span><span class="profile-trigger-label">Profile</span><span class="profile-chevron">⌄</span></button><section class="profile-menu" id="profileMenu" aria-label="Your profile and quick access"><div class="profile-menu-head"><div class="profile-avatar large" id="profileMenuAvatar">P</div><div class="profile-identity"><strong id="profileMenuName">Ponnu</strong><span id="profileMenuEmail">Your study account</span><small id="profileMenuStatus">Cloud profile</small></div></div><div class="profile-mini-stats"><div><strong id="profileQuestions">0</strong><span>Attempted</span></div><div><strong id="profileAccuracy">0%</strong><span>Accuracy</span></div><div><strong id="profileBookmarks">0</strong><span>Saved</span></div></div><div class="profile-menu-label">QUICK ACCESS</div><div class="profile-links"><button type="button" data-profile-view="progress"><span>📊</span>Study progress</button><button type="button" data-profile-view="bookmarks"><span>⭐</span>Bookmarks</button><button type="button" data-profile-view="mistakes"><span>📝</span>Mistake notebook</button><button type="button" data-profile-view="planner"><span>📅</span>Study planner</button><button type="button" data-profile-view="flashlib"><span>🗂️</span>Flashcard library</button><button type="button" data-profile-view="review"><span>🔁</span>Revision due</button><button type="button" data-profile-view="mock"><span>⏱️</span>Mock exam</button><button type="button" data-profile-view="cases"><span>🩺</span>Clinical cases</button><button type="button" data-profile-view="coach"><span>🧠</span>Performance coach</button><button type="button" data-profile-view="challenge"><span>⚡</span>Daily 20</button></div><div class="profile-menu-footer"><span>☁️ Progress syncs to this account</span><button type="button" id="profileSignOut">Sign out</button></div></section></div></div></div></header>
 
-<section class="welcome-strip"><h2>Good evening, Ponnu 🌙</h2><p>Your learning, priorities and next steps in one place.</p></section>
+<section class="welcome-strip"><h2 id="welcomeGreeting">Good morning, Ponnu ☀️</h2><p>Your learning, priorities and next steps in one place.</p></section>
+ <section class="home-reminders" aria-label="Daily encouragement and study reminders">
+  <article class="home-reminder"><div class="hr-label">💛 A GENTLE REMINDER FOR TODAY</div><h3 id="gentleReminderTitle">One step at a time.</h3><p id="gentleReminderText">You do not have to do everything today. A little progress is still progress.</p></article>
+  <article class="home-reminder study"><div class="hr-label">📚 TODAY'S STUDY REMINDER</div><h3 id="studyReminderTitle">A small session counts.</h3><p id="studyReminderText">Try 20 MCQs, review a few mistakes, and take a proper break.</p><button id="studyReminderBtn" type="button">Open study planner ↗</button></article>
+  <article class="home-reminder jaisen" id="jaisenNote" hidden><div class="hr-label">A LITTLE NOTE FROM JAISEN 💌</div><h3>Hey Ponnu, take it gently today.</h3><p>You don't have to prove anything on a hard day. Take a breath, do one small thing if you can, and remember I'm always cheering for you. 💛</p></article>
+ </section>
 <section class="hero"><div class="eyebrow">A little space to learn, grow & glow</div><h2>Welcome to your<br>study corner. ☁️</h2><p>Take a breath. Pick a topic, test what you know, collect little wins and make the tough concepts feel familiar.</p><div class="hero-actions"><button class="btn mock-home-cta" id="homeMockBtn">📝 Start a timed mock exam</button><button class="btn secondary" data-home-action="cases">🩺 Clinical Case Challenge</button><span id="bankCountLabel">Loading question bank count…</span><span>50-question exam · timer · negative marking</span></div></section>
 <section class="mood-home" id="moodHomeCard"><div><div class="eyebrow">A MOMENT FOR YOU</div><strong id="moodHomeTitle">How are you feeling today?</strong><p id="moodHomeText">Your study plan can wait a moment. Check in with yourself first.</p></div><button class="btn secondary" id="moodOpen" type="button">Daily check-in 💛</button></section>
 <section class="stats"><div class="stat"><strong id="attempted">0</strong><span>QUESTIONS ATTEMPTED</span></div><div class="stat"><strong id="accuracy">0%</strong><span>OVERALL ACCURACY</span></div><div class="stat"><strong id="bookmarks">0</strong><span>BOOKMARKED</span></div><div class="stat"><strong id="mistakes">0</strong><span>MISTAKE NOTEBOOK</span></div></section>
@@ -1147,6 +1152,21 @@ body{background:#111113;color:#f6f5f8}
 
 </style>
 <style>
+/* Daily greeting, gentle reminder and study nudge */
+.home-reminders{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}
+.home-reminder{padding:14px 16px;border:1px solid #34343e;border-radius:17px;background:linear-gradient(145deg,#1c2029,#171920);min-width:0}
+.home-reminder .hr-label{font-size:9px;letter-spacing:1.35px;font-weight:850;color:#c6a5bc}
+.home-reminder h3{font-size:14px;margin:5px 0 4px;color:#f5edf3}
+.home-reminder p{font-size:11px;line-height:1.55;color:#b9b4bf;margin:0}
+.home-reminder.study{background:linear-gradient(145deg,#20202b,#191a22);border-color:#494052}
+.home-reminder.study .hr-label{color:#e8b77e}
+.home-reminder button{margin-top:10px;border:1px solid #655064;border-radius:999px;background:#302635;color:#f5dceb;padding:7px 11px;font-size:10px;font-weight:800}
+.home-reminder.jaisen{grid-column:1/-1;border-color:#76516b;background:linear-gradient(120deg,#30212e,#211e2b)}
+.home-reminder.jaisen .hr-label{color:#f2a8cb}
+.home-reminder[hidden]{display:none!important}
+@media(max-width:560px){.home-reminders{grid-template-columns:1fr;gap:8px}.home-reminder.jaisen{grid-column:auto}}
+</style>
+<style>
 /* Dedicated workspace navigation and focused page layout */
 .bd-workspace{margin:18px 0 24px;padding:20px;border:1px solid #34313d;border-radius:23px;background:linear-gradient(145deg,#1a1a20,#17171c 70%,#20202a)}
 .bd-workspace-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.bd-workspace-head h3{margin:5px 0 3px;font-size:19px;letter-spacing:-.35px}.bd-workspace-head p{margin:0;color:var(--muted);font-size:12px}.bd-workspace-spark{font-size:29px;color:#e6a8ca}
@@ -1197,6 +1217,11 @@ body{background:#111113;color:#f6f5f8}
     const panel=document.getElementById("mainPanel");
     if(panel)panel.scrollIntoView({behavior:"smooth",block:"start"});
   }
+  document.getElementById("studyReminderBtn")?.addEventListener("click",()=>{
+    if(typeof setView==="function")setView("planner");
+    const panel=document.getElementById("mainPanel");
+    if(panel)panel.scrollIntoView({behavior:"smooth",block:"start"});
+  });
   dashboard.addEventListener("click",event=>{
     const button=event.target.closest("[data-bd-action]");
     if(!button)return;
@@ -1207,12 +1232,34 @@ body{background:#111113;color:#f6f5f8}
 
   function render(){
     try{
-      if(typeof saved==="undefined"||typeof bank==="undefined")return;
       const now=new Date(),hour=now.getHours();
       const greeting=hour<12?"Good morning, Ponnu ☀️":hour<17?"Good afternoon, Ponnu ✨":"Good evening, Ponnu 🌙";
-      const g=document.getElementById("bdGreeting"),date=document.getElementById("bdDate");
+      const welcome=document.getElementById("welcomeGreeting"),g=document.getElementById("bdGreeting"),date=document.getElementById("bdDate");
+      if(welcome)welcome.textContent=greeting;
       if(g)g.textContent=greeting;
       if(date)date.textContent=now.toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short"});
+      if(typeof saved==="undefined"||typeof bank==="undefined")return;
+      const gentleReminders=[
+        ["You are allowed to take this one step at a time.","You do not have to finish everything today. Just begin with what feels manageable."],
+        ["Progress does not need to be loud.","Even 20 focused minutes count. Give yourself credit for showing up."],
+        ["A break is part of the plan.","Drink some water, stretch, and come back when your mind feels ready."],
+        ["Consistency beats a perfect day.","A small honest study session is better than waiting for the perfect mood."],
+        ["Be patient with your pace.","Your preparation is a journey. You only need to take the next step today."],
+        ["You have made it through hard topics before.","Take this one calmly. Read, understand, and move forward."],
+        ["Rest your mind without guilt.","You are a person first and a student second. Both deserve care."]
+      ];
+      const gentle=gentleReminders[Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate()).getTime()/86400000)%gentleReminders.length)];
+      const gentleTitle=document.getElementById("gentleReminderTitle"),gentleText=document.getElementById("gentleReminderText");
+      if(gentleTitle)gentleTitle.textContent=gentle[0];
+      if(gentleText)gentleText.textContent=gentle[1];
+      const todayMood=(saved.moodLog||{})[dateKey()];
+      const jaisenNote=document.getElementById("jaisenNote");
+      if(jaisenNote)jaisenNote.hidden=!(todayMood&&["low","stressed"].includes(todayMood.mood));
+      const todayPlan=(saved.studyPlanner&&saved.studyPlanner.days&&saved.studyPlanner.days[dateKey()])||{tasks:[],goal:40,mcqs:0};
+      const pendingTasks=(Array.isArray(todayPlan.tasks)?todayPlan.tasks:[]).filter(task=>task&&!task.done);
+      const studyTitle=document.getElementById("studyReminderTitle"),studyText=document.getElementById("studyReminderText");
+      if(studyTitle)studyTitle.textContent=pendingTasks.length?"Keep today's plan within reach.":"A little practice goes a long way.";
+      if(studyText)studyText.textContent=pendingTasks.length?"You have "+pendingTasks.length+" planned task"+(pendingTasks.length===1?"":"s")+" left. Pick one and work through it at your own pace.":"Try 20 MCQs, review a few mistakes, and take a proper break. You can add or adjust tasks in your planner.";
       const day=(saved.studyPlanner&&saved.studyPlanner.days&&saved.studyPlanner.days[dateKey()])||{tasks:[],goal:40,mcqs:0};
       const tasks=Array.isArray(day.tasks)?day.tasks:[];
       const done=tasks.filter(task=>task&&task.done).length;
