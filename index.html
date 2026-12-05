@@ -86,6 +86,19 @@ select,.search{background:#171920;border:1px solid #30323c;border-radius:13px;co
 @media(max-width:760px){.app{padding:13px 13px 112px}.top{align-items:center;margin-bottom:14px}.brand h1{font-size:11px;letter-spacing:.75px}.pill{font-size:9px;padding:7px 9px}.hero{min-height:unset;padding:24px 20px;border-radius:25px}.hero h2{font-size:31px;letter-spacing:-.8px}.hero p{font-size:13px}.hero-actions{gap:8px}.hero-actions .btn{font-size:12px;padding:11px 14px}.hero-actions span{font-size:10px}.stats{gap:8px;margin:11px 0 18px}.stat{padding:12px;border-radius:16px}.stat strong{font-size:23px}.stat span{font-size:8px;letter-spacing:.7px}.tabs{margin:0 -13px;padding:5px 13px 13px;overflow-x:auto;scroll-snap-type:x proximity}.tab{scroll-snap-align:start;padding:9px 13px}.layout{grid-template-columns:1fr}.side{display:none}.panel{padding:15px;border-radius:21px}.home-hub{padding:17px;border-radius:22px}.hub-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.hub-card{min-height:150px!important;padding:13px!important}.hub-title{font-size:13px!important}.hub-desc{font-size:10px!important}.mobile-dock{display:flex;position:fixed;z-index:50;bottom:max(10px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:calc(100% - 28px);max-width:480px;justify-content:space-around;gap:4px;padding:9px 8px calc(9px + env(safe-area-inset-bottom));border:1px solid #ffffff2b;border-radius:22px;background:#25262ddf;backdrop-filter:blur(24px);box-shadow:0 10px 38px #000b}.mobile-dock button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;background:transparent;border:0;color:#b9b8c1;font-size:9px;font-weight:700;padding:3px 2px}.mobile-dock button .dock-icon{font-size:18px;line-height:1.1}.mobile-dock button.active{color:#c7f58a}.toast{bottom:100px}}
 @media(max-width:390px){.hub-grid{grid-template-columns:1fr}.hub-card{min-height:unset!important}.hero h2{font-size:28px}}
 
+/* Keep the mood summary quiet and at the end of the study page. */
+.mood-summary-bottom{display:block!important;margin:34px 0 18px!important;padding:16px 18px!important;max-width:760px;border-color:#2c4144!important;background:linear-gradient(120deg,#121e24,#151b29)!important}
+.mood-summary-bottom .mh-when{font-size:10px;color:var(--muted);margin-bottom:7px}
+.mood-summary-bottom .mh-q{font-size:15px;margin:0 0 12px}
+.mood-summary-bottom .mh-entry{padding:12px;border:1px solid #ffffff16;border-radius:12px;background:#0d1720}
+.mood-summary-bottom .mh-pill{font-size:12px;font-weight:700;color:var(--mint)}
+.mood-summary-bottom .mh-entry p{font-size:12px;color:#c4d1d9;margin:7px 0}
+.mood-summary-bottom .mh-entry small,.mood-summary-bottom .mh-streak small{font-size:10px;color:var(--muted)}
+.mood-summary-bottom .mh-streak{margin-top:13px}
+.mood-summary-bottom .mh-streak-head{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:11px}
+.mood-summary-bottom .mh-days{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+.mood-summary-bottom .mh-day{min-width:39px;padding:7px 5px;border:1px solid #ffffff16;border-radius:9px;text-align:center;font-size:10px;color:var(--muted)}
+.mood-summary-bottom .mh-day i{display:block;font-style:normal;color:var(--mint);font-size:12px}
 /* Keep the mood check-in out of the dashboard; use the daily popup only. */
 #moodHomeCard{display:none!important}
 /* Gentle daily mood check-in */
@@ -1052,7 +1065,7 @@ body{background:#111113;color:#f6f5f8}
   hero.insertAdjacentElement("afterend",dashboard);
   const mood=document.getElementById("moodHomeCard");
   const stats=document.querySelector(".stats");
-  if(mood)dashboard.querySelector("#bdMoodSlot").appendChild(mood);
+  if(mood){mood.className="mood-home mood-summary-bottom";const appRoot=document.querySelector(".app");if(appRoot)appRoot.appendChild(mood);}
   if(stats)dashboard.querySelector("#bdStatsSlot").appendChild(stats);
 
   const pad=n=>String(n).padStart(2,"0");
