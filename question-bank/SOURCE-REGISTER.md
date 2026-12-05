@@ -1,0 +1,30 @@
+# Source and permissions register
+
+Research date: 6 December 2026. Statuses below are conservative publication decisions, not legal opinions.
+
+| Source | What is publicly visible | Rights / policy finding | Decision |
+|---|---|---|---|
+| NBEMS NEET-PG information bulletin | The NEET-PG 2022 bulletin, clause 9.7, says exam contents are confidential, proprietary and owned by NBEMS, and prohibits candidates from reproducing, transmitting or publishing any part of the exam. | Official exam-content restriction. The exact current-year bulletin and applicable terms must be checked for each exam cycle. | **Do not ingest recalled exam questions.** Use official content only if NBEMS expressly releases it with reuse permission or grants a written licence. |
+| NBEMS NEET-PG 2026 recall warning (reported 2026) | NBEMS warned candidates/faculty/coaching stakeholders against discussing, soliciting, compiling, reproducing or circulating recall/memory-based questions. | Reinforces that recall-based collections are not a safe content source. | **Excluded.** No memory-based NEET-PG question archive in this project. |
+| MedMCQA (original project/GitHub) | Research dataset described as 194k+ medical entrance MCQs; includes NEET-PG/AIIMS-PG-related content. GitHub repository contains an MIT licence file. | The MIT file is not enough to prove that underlying exam question text is licensed. Hugging Face mirrors have inconsistent licence metadata (including CC BY-SA 4.0 on one mirror and MIT labels on a repackaged benchmark). Dataset provenance and underlying exam terms remain unresolved. | **HOLD / quarantine.** Do not publish or bulk-import until original authors/rightsholders confirm in writing that the exact question text, options and explanations can be redistributed in this app. |
+| Marrow | Commercial QBank advertised publicly. | Proprietary product content; no reuse permission found. | **Excluded unless licensed in writing.** |
+| PrepLadder | Commercial QBank advertised publicly. | Proprietary product content; no reuse permission found. | **Excluded unless licensed in writing.** |
+| Cerebellum | Commercial faculty-curated QBank advertised publicly. | Proprietary product content; no reuse permission found. | **Excluded unless licensed in writing.** |
+| DocTutorials | Commercial QBank advertised publicly. | Proprietary product content; no reuse permission found. | **Excluded unless licensed in writing.** |
+| DAMS / DBMCI | Commercial coaching question-bank products. | No public redistribution licence found. | **Excluded unless licensed in writing.** |
+| Public GitHub / Telegram / recall PYQ archives | Third-party collections may be searchable/downloadable. | Public availability does not establish copyright permission; recall content may also conflict with NBEMS confidentiality terms. | **Do not ingest by default.** |
+| Careers360 and other education portals | Public articles, paper summaries and answer resources. | Website content and question text are not automatically reusable. | Use for research/reference only; obtain permission for republication. |
+| Dr Divilabs physician-authored NEET-PG bank | Public page advertises a licensable bank and mentions legal sign-off still in progress / rolling availability. | Potential licensing lead only; live availability, count, chain of title, licence scope and final legal clearance need direct verification. | **Contact / due diligence pending.** No content imported. |
+| Project-original questions | Independently authored for Ponnu's project. | Project can control publication rights subject to originality and review. | Eligible after medical review and internal approval. |
+
+## Evidence links
+- NBEMS NEET-PG 2022 Information Bulletin (clause 9.7): https://nbe.edu.in/IB/Information%20Bulletin%20NEET-PG%202022%20-%20Final%20Version%20for%20NBEMS%20Website.pdf
+- NBEMS notice on false claims of access to NEET-PG 2024 questions: https://natboard.edu.in/viewNotice.php?NBE=Vmc4RW02ZUlBa1hKQXR2aXZlc29MUT09
+- MedMCQA project repository: https://github.com/medmcqa/medmcqa
+- MedMCQA dataset mirror / card (CC BY-SA 4.0 label): https://huggingface.co/datasets/araag2/MedMCQA
+- MedMCQA repackaged benchmark (MIT label): https://huggingface.co/datasets/Layered-Labs/benchbase-medmcqa
+- Physician-authored licensing lead: https://drdivilabs.com/medical-education/
+- Careers360 PYQ information page: https://medicine.careers360.com/articles/neet-pg-question-paper
+
+## Required permission evidence fields
+For each third-party licence, record licensor legal name, proof of ownership/authority, exact asset scope, redistribution/public-display rights, commercial-use rights, derivative/editing rights, attribution, territory, term, termination, warranties, indemnity, image rights and signed contract location. Do not mark `permission_verified=true` until reviewed and approved.
