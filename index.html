@@ -94,6 +94,7 @@ body.auth-ready #cloudAccount{display:none!important}
 .welcome-strip{margin:12px 0 18px;padding:8px 2px}
 .welcome-strip h2{font-size:clamp(23px,4vw,30px);font-weight:850;letter-spacing:-.6px;margin:0 0 5px;color:var(--text)}
 .welcome-strip p{font-size:13px;color:var(--muted);margin:0}
+.bd-head{display:none!important}
 #moodHomeCard.mood-summary-bottom{display:block!important}
 /* Keep the mood summary quiet and at the end of the study page. */
 .mood-summary-bottom{display:block!important;margin:34px 0 18px!important;padding:16px 18px!important;max-width:760px;border-color:#2c4144!important;background:linear-gradient(120deg,#121e24,#151b29)!important}
@@ -121,6 +122,7 @@ body.auth-ready #cloudAccount{display:none!important}
 <main class="app">
 <header class="top"><div class="brand"><div class="logo">✚</div><div><h1>PONNU'S NEET PG PRACTICE STUDIO</h1></div></div><div class="pill">✦ YOUR DAILY EDGE</div></header>
 
+<section class="welcome-strip"><h2>Good evening, Ponnu 🌙</h2><p>Your learning, priorities and next steps in one place.</p></section>
 <section class="hero"><div class="eyebrow">A little space to learn, grow & glow</div><h2>Welcome to your<br>study corner. ☁️</h2><p>Take a breath. Pick a topic, test what you know, collect little wins and make the tough concepts feel familiar.</p><div class="hero-actions"><button class="btn mock-home-cta" id="homeMockBtn">📝 Start a timed mock exam</button><button class="btn secondary" data-home-action="cases">🩺 Clinical Case Challenge</button><span>50-question exam · timer · negative marking</span></div></section>
 <section class="mood-home" id="moodHomeCard"><div><div class="eyebrow">A MOMENT FOR YOU</div><strong id="moodHomeTitle">How are you feeling today?</strong><p id="moodHomeText">Your study plan can wait a moment. Check in with yourself first.</p></div><button class="btn secondary" id="moodOpen" type="button">Daily check-in 💛</button></section>
 <section class="stats"><div class="stat"><strong id="attempted">0</strong><span>QUESTIONS ATTEMPTED</span></div><div class="stat"><strong id="accuracy">0%</strong><span>OVERALL ACCURACY</span></div><div class="stat"><strong id="bookmarks">0</strong><span>BOOKMARKED</span></div><div class="stat"><strong id="mistakes">0</strong><span>MISTAKE NOTEBOOK</span></div></section>
