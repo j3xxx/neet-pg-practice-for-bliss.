@@ -808,6 +808,17 @@ body{background:#111113;color:#f6f5f8}
     ".bai-msg.assistant{align-self:flex-start;background:#2a2931;border:1px solid #ffffff0d;border-bottom-left-radius:5px;color:#f1eef4}",
     ".bai-msg.user{align-self:flex-end;background:linear-gradient(120deg,#f4a66d,#ed83a8);color:#241520;border-bottom-right-radius:5px;font-weight:550}",
     ".bai-msg.error{border-color:#a94d5b;color:#ffd9df}",
+    ".bai-msg.assistant h1,.bai-msg.assistant h2,.bai-msg.assistant h3,.bai-msg.assistant h4{margin:13px 0 6px;line-height:1.3;color:#fff;font-weight:800}",
+    ".bai-msg.assistant h1{font-size:17px}.bai-msg.assistant h2{font-size:15px}.bai-msg.assistant h3,.bai-msg.assistant h4{font-size:14px}",
+    ".bai-msg.assistant p{margin:0 0 9px}.bai-msg.assistant p:last-child{margin-bottom:0}",
+    ".bai-msg.assistant ul,.bai-msg.assistant ol{margin:5px 0 10px;padding-left:22px}.bai-msg.assistant li{margin:4px 0;padding-left:2px}",
+    ".bai-msg.assistant strong{font-weight:800;color:#fff}.bai-msg.assistant em{font-style:italic}",
+    ".bai-msg.assistant code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;background:#ffffff12;padding:2px 5px;border-radius:5px}",
+    ".bai-msg.assistant pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#17161c;border:1px solid #ffffff14;padding:10px;border-radius:10px;margin:8px 0}",
+    ".bai-msg.assistant pre code{background:none;padding:0;border-radius:0}",
+    ".bai-msg.assistant blockquote{margin:8px 0;padding:7px 10px;border-left:3px solid #c28be8;background:#ffffff08;color:#d9d2df;border-radius:0 7px 7px 0}",
+    ".bai-msg.assistant a{color:#ffc18b;text-decoration:underline;text-underline-offset:2px}",
+    ".bai-msg.assistant hr{border:0;border-top:1px solid #ffffff20;margin:10px 0}",
     ".bai-typing{align-self:flex-start;color:#c5bdce;font-size:12px;padding:8px 12px}",
     ".bai-quick{display:flex;gap:7px;overflow:auto;padding:0 13px 11px;scrollbar-width:none}.bai-quick button{white-space:nowrap;border:1px solid #ffffff1d;background:#ffffff09;color:#e9dce8;border-radius:999px;padding:8px 10px;font-size:11px;cursor:pointer}",
     ".bai-compose{padding:11px 12px calc(12px + env(safe-area-inset-bottom));border-top:1px solid #ffffff17;background:#1b1a20}",
@@ -824,7 +835,39 @@ body{background:#111113;color:#f6f5f8}
   document.body.append(launcher,panel);
   let mode="ask",history=[],busy=false;
   const messages=panel.querySelector("#baiMessages"),input=panel.querySelector("#baiInput"),send=panel.querySelector("#baiSend"),status=panel.querySelector("#baiStatus"),quick=panel.querySelector("#baiQuick");
-  function addMessage(role,text,isError){const node=document.createElement("div");node.className="bai-msg "+role+(isError?" error":"");node.textContent=text;messages.appendChild(node);messages.scrollTop=messages.scrollHeight;return node;}
+  function renderBlissMarkdown(markdown){
+    const escape = value => String(value).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+    function inline(source){
+      let value=escape(source), code=[];
+      value=value.replace(/`([^`]+)`/g,(_,part)=>{const token="\u0000CODE"+code.length+"\u0000";code.push("<code>"+part+"</code>");return token;});
+      value=value.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,(_,label,url)=>'<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+"</a>");
+      value=value.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/__(.+?)__/g,"<strong>$1</strong>");
+      value=value.replace(/\*([^*\n]+)\*/g,"<em>$1</em>").replace(/_([^_\n]+)_/g,"<em>$1</em>");
+      code.forEach((html,index)=>{value=value.replace("\u0000CODE"+index+"\u0000",html);});
+      return value;
+    }
+    const lines=String(markdown??"").replace(/\r\n?/g,"\n").split("\n");
+    const out=[];let paragraph=[],listType="",listItems=[],quote=[],codeLines=[],inCode=false;
+    const flushParagraph=()=>{if(paragraph.length){out.push("<p>"+paragraph.map(inline).join("<br>")+"</p>");paragraph=[];}};
+    const flushList=()=>{if(listItems.length){out.push("<"+listType+">"+listItems.map(item=>"<li>"+inline(item)+"</li>").join("")+"</"+listType+">");listItems=[];listType="";}};
+    const flushQuote=()=>{if(quote.length){out.push("<blockquote>"+quote.map(inline).join("<br>")+"</blockquote>");quote=[];}};
+    for(const line of lines){
+      if(inCode){if(/^\s*```/.test(line)){out.push("<pre><code>"+escape(codeLines.join("\n"))+"</code></pre>");codeLines=[];inCode=false;}else codeLines.push(line);continue;}
+      if(/^\s*```/.test(line)){flushParagraph();flushList();flushQuote();inCode=true;continue;}
+      const heading=line.match(/^\s{0,3}(#{1,6})\s+(.+)$/);
+      if(heading){flushParagraph();flushList();flushQuote();const level=heading[1].length;out.push("<h"+level+">"+inline(heading[2])+"</h"+level+">");continue;}
+      if(/^\s*(\*\s*\*\s*\*|-{3,}|_{3,})\s*$/.test(line)){flushParagraph();flushList();flushQuote();out.push("<hr>");continue;}
+      const bullet=line.match(/^\s*[-*+]\s+(.+)$/),ordered=line.match(/^\s*\d+[.)]\s+(.+)$/);
+      if(bullet||ordered){flushParagraph();flushQuote();const type=bullet?"ul":"ol";if(listType&&listType!==type)flushList();listType=type;listItems.push((bullet||ordered)[1]);continue;}
+      if(/^\s*>/.test(line)){flushParagraph();flushList();quote.push(line.replace(/^\s*>\s?/,""));continue;}
+      if(!line.trim()){flushParagraph();flushList();flushQuote();continue;}
+      flushList();flushQuote();paragraph.push(line);
+    }
+    if(inCode)out.push("<pre><code>"+escape(codeLines.join("\n"))+"</code></pre>");
+    flushParagraph();flushList();flushQuote();
+    return out.join("")||escape(markdown);
+  }
+  function addMessage(role,text,isError){const node=document.createElement("div");node.className="bai-msg "+role+(isError?" error":"");if(role==="assistant"&&!isError)node.innerHTML=renderBlissMarkdown(text);else node.textContent=text;messages.appendChild(node);messages.scrollTop=messages.scrollHeight;return node;}
   function welcome(){messages.innerHTML="";addMessage("assistant","Hey Ponnu! 💜 I’m Bliss AI. Ask me a medical doubt, ask me to teach a topic, practise a question, or let me help plan your next study session. What are we tackling today?");}
   function setMode(next){mode=next;panel.querySelectorAll(".bai-mode").forEach(b=>b.classList.toggle("active",b.dataset.mode===mode));const hints={ask:"Ask me any medical or exam-related doubt",teach:"I’ll break the topic down step by step",quiz:"I’ll ask one question at a time and wait for your answer",coach:"I’ll use your saved study stats to guide your next steps"};status.textContent=hints[mode];input.placeholder=mode==="quiz"?"Say ‘start’ to begin your quiz…":mode==="coach"?"Ask what to focus on next…":"Ask a medical doubt…";}
   function studySummary(){try{if(typeof saved==="undefined")return "";const attempts=saved.attempts||{},ids=Object.keys(attempts),total=ids.length,correct=Object.values(attempts).filter(Boolean).length;const stats=(typeof subjects!=="undefined"?subjects:[]).map(s=>{const qs=(typeof bank!=="undefined"?bank:[]).filter(q=>q.s===s&&Object.prototype.hasOwnProperty.call(attempts,q.id));if(!qs.length)return null;const ok=qs.filter(q=>attempts[q.id]===true).length;return s+": "+ok+"/"+qs.length+" correct ("+Math.round(ok/qs.length*100)+"%)";}).filter(Boolean);const due=Object.values(saved.reviewCards||{}).filter(x=>x&&x.due<=Date.now()).length;const cases=Object.values(saved.clinicalCaseResults||{});const caseCount=cases.length;const mock=saved.mockHistory||[];return "Practice attempts recorded: "+total+". Overall accuracy: "+(total?Math.round(correct/total*100):0)+"%.\nSubject performance: "+(stats.join("; ")||"No subject-level attempts yet.")+"\\nDue flashcards: "+due+".\\nClinical cases attempted: "+caseCount+".\\nRecorded mock exams: "+mock.length+".";}catch(_){return "";}}
