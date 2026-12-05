@@ -1134,7 +1134,7 @@ body{background:#111113;color:#f6f5f8}
     const ref=document.createElement("small");ref.textContent=verses[offset%verses.length][1];verse.appendChild(ref);
     const labels={great:"Feeling bright",good:"Doing okay",okay:"Taking it gently",low:"A softer day",stressed:"Let’s slow down",tired:"Rest is welcome",default:"Here for you"};
     badge.textContent=labels[mood]||"Here for you";
-    const noteCard=document.getElementById("alightJaisenNote"),personalNote=document.getElementById("alightPersonalNote"),showJaisenNote=mood==="low";if(noteCard){noteCard.hidden=!showJaisenNote;noteCard.style.display=showJaisenNote?"block":"none";}if(personalNote)personalNote.textContent=jaisenLowMoodNote;
+    const noteCard=document.getElementById("alightJaisenNote"),personalNote=document.getElementById("alightPersonalNote"),showJaisenNote=mood==="low"||mood==="stressed";if(noteCard){noteCard.hidden=!showJaisenNote;noteCard.style.display=showJaisenNote?"block":"none";}if(personalNote)personalNote.textContent=jaisenLowMoodNote;
     const pause=document.getElementById("alightPause");if(pause){pause.classList.remove("open");pause.hidden=true;}
   }
   window.renderALittleLight=renderLight;
