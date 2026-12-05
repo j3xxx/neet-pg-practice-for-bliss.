@@ -1174,7 +1174,7 @@ body{background:#111113;color:#f6f5f8}
   dashboard.setAttribute("aria-label","Personal study dashboard");
   dashboard.innerHTML=
     '<div class="bd-head"><div><div class="bd-kicker">YOUR STUDY SPACE</div><h2 id="bdGreeting">A little progress goes a long way ✨</h2><p id="bdSubline">Your learning, priorities and next steps in one place.</p></div><div class="bd-date" id="bdDate"></div></div>'+
-    '<div id="bdMoodSlot"></div><section class="alight-card" id="aLittleLight" aria-label="A Little Light encouragement" aria-live="polite"><div class="alight-top"><div class="alight-brand"><div class="alight-spark" aria-hidden="true">✦</div><div><div class="alight-kicker">A LITTLE LIGHT</div><div class="alight-title">A gentle reminder for today</div></div></div><span class="alight-mood" id="alightMood">A moment for you</span></div><div class="alight-affirmation" id="alightAffirmation">You are allowed to grow at your own pace. One small step is still progress.</div><div class="alight-verse" id="alightVerse">You are not alone in what you carry.<small>MATTHEW 11:28 · A REMINDER TO REST</small></div><div class="alight-note" id="alightJaisenNote" hidden><div class="alight-note-label">A LITTLE NOTE FROM JAISEN 💌</div><p id="alightPersonalNote">Ponnu, I wish I could be there with you right now. You don’t have to pretend you’re okay. Take your time. I’m here ❤️</p></div><div class="alight-actions"><button class="alight-btn primary" type="button" data-alight-action="pause">Take a gentle pause 🌿</button></div><div class="alight-pause" id="alightPause" hidden><div class="alight-orb" aria-hidden="true"></div><div class="alight-pause-copy"><b>Let’s take one slow breath.</b><p>Breathe in as the circle grows, pause gently, then breathe out as it softens. Repeat only if it feels comfortable. You can stop whenever you like.</p><button class="alight-btn" type="button" data-alight-action="close-pause" style="margin-top:9px">Close pause</button></div></div><div class="alight-foot">A kind thought, not another task. Take what helps and leave the rest.</div></section><div id="bdStatsSlot"></div>'+
+    '<div id="bdMoodSlot"></div><section class="alight-note" id="alightJaisenNote" aria-label="A little note from Jaisen" hidden><div class="alight-note-label">A LITTLE NOTE FROM JAISEN 💌</div><p id="alightPersonalNote">Ponnu, I wish I could be there with you right now. You don’t have to pretend you’re okay. Take your time. I’m here ❤️</p></section><div id="bdStatsSlot"></div>'+
     '<section class="bd-workspace"><div class="bd-workspace-head"><div><div class="bd-kicker">YOUR WORKSPACE</div><h3>What would you like to work on?</h3><p>Each space has its own room. Pick one and settle in.</p></div><span class="bd-workspace-spark">✦</span></div><div class="bd-workspace-grid">'+
       '<button class="bd-module bd-module-featured" type="button" data-bd-action="practice"><span>📚</span><b>Question Practice</b><small>19 subjects · MCQs</small></button>'+
       '<button class="bd-module" type="button" data-bd-action="cases"><span>🩺</span><b>Clinical Cases</b><small>Case-based reasoning</small></button>'+
@@ -1243,16 +1243,12 @@ body{background:#111113;color:#f6f5f8}
   let lightIndex=0,lastLightMood="";
   function currentLightMood(){const entry=(saved.moodLog||{})[dateKey()];return entry&&lightMessages[entry.mood]?entry.mood:"default";}
   function renderLight(){
-    const mood=currentLightMood(),messages=lightMessages[mood]||lightMessages.default,verses=lightVerses[mood]||lightVerses.default;
-    if(mood!==lastLightMood){lightIndex=0;lastLightMood=mood;}
-    const offset=lightIndex%messages.length,affirmation=document.getElementById("alightAffirmation"),verse=document.getElementById("alightVerse"),badge=document.getElementById("alightMood");
-    if(!affirmation||!verse||!badge)return;
-    affirmation.textContent=messages[offset][0];verse.textContent=verses[offset%verses.length][0];
-    const ref=document.createElement("small");ref.textContent=verses[offset%verses.length][1];verse.appendChild(ref);
-    const labels={great:"Feeling bright",good:"Doing okay",okay:"Taking it gently",low:"A softer day",stressed:"Let’s slow down",tired:"Rest is welcome",default:"Here for you"};
-    badge.textContent=labels[mood]||"Here for you";
-    const noteCard=document.getElementById("alightJaisenNote"),personalNote=document.getElementById("alightPersonalNote"),showJaisenNote=mood==="low"||mood==="stressed";if(noteCard){noteCard.hidden=!showJaisenNote;noteCard.style.display=showJaisenNote?"block":"none";}if(personalNote)personalNote.textContent=jaisenLowMoodNote;
-    const pause=document.getElementById("alightPause");if(pause){pause.classList.remove("open");pause.hidden=true;}
+    const mood=currentLightMood();
+    const noteCard=document.getElementById("alightJaisenNote");
+    const personalNote=document.getElementById("alightPersonalNote");
+    const showJaisenNote=mood==="low";
+    if(noteCard)noteCard.hidden=!showJaisenNote;
+    if(personalNote)personalNote.textContent=jaisenLowMoodNote;
   }
   window.renderALittleLight=renderLight;
   
