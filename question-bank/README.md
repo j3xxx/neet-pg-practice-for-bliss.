@@ -1,0 +1,52 @@
+# 100,000-question bank: import and publishing rules
+
+## Target and current state
+- Target: **100,000 questions** across the existing 19 subjects.
+- Existing embedded bank: 57 questions in the inspected `main` branch.
+- First draft batch: 19 original question candidates, all marked `draft` and `medical_review_status: pending`.
+- Approved remote questions currently published: 0.
+- Draft questions are intentionally not loaded into the live practice UI.
+
+## Format
+The live UI uses the compact fields `id, s, t, d, e, q, o, a, x, w`. Every imported record must also include provenance, rights and review metadata. See `question.schema.json` and `batches/seed-draft-001.json`.
+
+## Batch layout
+Use subject-specific shards, normally 250–500 questions each:
+`question-bank/batches/<subject>-part-001.json`.
+Each file is a JSON object with:
+- `batch_id`
+- `subject`
+- `status` (`draft` or `published`)
+- `rights_status` (`pending` or `approved`)
+- `permission_verified` (boolean)
+- `source_register_id`
+- `questions` (array)
+
+Only add a shard to `manifest.json` after validation and approval. The browser loader only fetches manifest batches marked published, rights-approved and permission-verified. Each question must also be published and rights-cleared.
+
+## Non-negotiable source policy
+1. Never scrape, copy or paraphrase proprietary Marrow, PrepLadder, Cerebellum, DocTutorials, DAMS or DBMCI QBank items without a written licence that expressly permits public display and redistribution.
+2. Do not compile or circulate memory-based recall questions from NEET-PG examinations. NBEMS information bulletins treat examination contents as confidential/proprietary and prohibit reproduction/publication; current NBEMS messaging has reiterated restrictions on recall-based question circulation.
+3. MedMCQA is a research dataset lead, **not approved for public import**. Repository code licences and dataset-card labels differ across mirrors; none alone proves rights to underlying exam questions. Keep it quarantined until original rights holders confirm permission in writing.
+4. A third-party item is importable only with an executed licence/permission that covers the exact content, commercial/public display (if applicable), edits, hosting, attribution, territory and term.
+5. Original questions must be independently authored, not derived from recalled exam questions or coaching-bank wording. Every item needs a qualified medical reviewer before publication.
+6. Images require separate documented rights and, where relevant, consent/de-identification.
+
+## Validator
+Run:
+```bash
+node scripts/validate-question-bank.mjs question-bank/batches/seed-draft-001.json
+```
+The validator checks structure, unique IDs, answer indices, explanation/distractor coverage, subject names and publication/rights gates. A draft batch is valid to stage but cannot be published.
+
+## Import process
+1. Create a new batch file using the schema.
+2. Add a source-register entry and evidence of rights.
+3. Run the validator.
+4. Complete medical review and resolve every flagged answer/ambiguity.
+5. Set the question and batch publication states to published only after rights and medical checks pass.
+6. Add the approved batch path and metadata to `manifest.json`.
+7. Review the deployed app and test practice, mock exams, bookmarks and review cards.
+
+## Scale guidance
+At 100,000 questions, keep files sharded and avoid a single monolithic JSON file. Aim for approximately balanced coverage across 19 subjects, then tune by exam relevance and verified demand. Never use raw count as a substitute for quality.
