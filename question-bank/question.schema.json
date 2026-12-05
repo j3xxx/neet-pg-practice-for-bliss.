@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ponnu-neetpg.example/question-bank/question.schema.json",
+  "title": "Ponnu NEET PG Practice Studio question",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "s",
+    "t",
+    "d",
+    "e",
+    "q",
+    "o",
+    "a",
+    "x",
+    "w",
+    "question_type",
+    "source_type",
+    "source_reference",
+    "rights_status",
+    "permission_verified",
+    "author",
+    "medical_review_status",
+    "publication_status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 4
+    },
+    "s": {
+      "type": "string",
+      "enum": [
+        "Anatomy",
+        "Physiology",
+        "Biochemistry",
+        "Pathology",
+        "Pharmacology",
+        "Microbiology",
+        "Forensic Medicine",
+        "Community Medicine",
+        "ENT",
+        "Ophthalmology",
+        "Medicine",
+        "Surgery",
+        "Obstetrics & Gynaecology",
+        "Paediatrics",
+        "Orthopaedics",
+        "Dermatology",
+        "Psychiatry",
+        "Anaesthesia",
+        "Radiology"
+      ]
+    },
+    "t": {
+      "type": "string",
+      "minLength": 2
+    },
+    "d": {
+      "type": "string",
+      "enum": [
+        "Easy",
+        "Moderate",
+        "Hard"
+      ]
+    },
+    "e": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      ]
+    },
+    "q": {
+      "type": "string",
+      "minLength": 20
+    },
+    "o": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "a": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "x": {
+      "type": "string",
+      "minLength": 30
+    },
+    "w": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "string",
+        "minLength": 10
+      }
+    },
+    "question_type": {
+      "enum": [
+        "clinical_vignette",
+        "conceptual",
+        "image_based",
+        "one_liner",
+        "integrated",
+        "calculation"
+      ]
+    },
+    "source_type": {
+      "enum": [
+        "original",
+        "licensed",
+        "open_license",
+        "official_released",
+        "public_domain"
+      ]
+    },
+    "source_reference": {
+      "type": "string",
+      "minLength": 8
+    },
+    "rights_status": {
+      "enum": [
+        "original",
+        "licensed",
+        "open_license_verified",
+        "public_domain_verified",
+        "permission_pending",
+        "restricted"
+      ]
+    },
+    "permission_verified": {
+      "type": "boolean"
+    },
+    "license_reference": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "author": {
+      "type": "string",
+      "minLength": 2
+    },
+    "medical_reviewer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "medical_review_status": {
+      "enum": [
+        "pending",
+        "approved",
+        "rejected",
+        "needs_revision"
+      ]
+    },
+    "publication_status": {
+      "enum": [
+        "draft",
+        "published",
+        "retired"
+      ]
+    },
+    "image_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "image_rights_reference": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": "string"
+    }
+  }
+}
