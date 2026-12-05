@@ -1,0 +1,657 @@
+{
+  "batch_id": "draft-batch-001",
+  "subject": "Multi-subject",
+  "status": "draft",
+  "rights_status": "approved",
+  "permission_verified": true,
+  "source_register_id": "PROJECT-ORIGINAL-001",
+  "description": "19 original draft MCQs spanning all 19 NEET PG subjects. All items remain unpublished pending qualified subject-expert review, answer/distractor verification and duplicate checks.",
+  "questions": [
+    {
+      "id": "b001-001",
+      "s": "Anatomy",
+      "t": "Brachial plexus",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient cannot initiate shoulder abduction after trauma. Which muscle is most likely weak?",
+      "o": [
+        "Deltoid",
+        "Supraspinatus",
+        "Infraspinatus",
+        "Teres major"
+      ],
+      "a": 1,
+      "x": "Supraspinatus initiates the first 15 degrees of abduction and is supplied by the suprascapular nerve.",
+      "w": [
+        "Deltoid is the main abductor after the initial 15 degrees.",
+        "Infraspinatus laterally rotates the arm.",
+        "Teres major adducts and medially rotates the arm."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-002",
+      "s": "Physiology",
+      "t": "Renal physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A substance is freely filtered and neither reabsorbed nor secreted. Its clearance equals which measure?",
+      "o": [
+        "Renal plasma flow",
+        "GFR",
+        "Filtration fraction",
+        "Renal blood flow"
+      ],
+      "a": 1,
+      "x": "With no tubular handling, excretion equals filtered load; clearance therefore equals GFR.",
+      "w": [
+        "PAH clearance estimates renal plasma flow.",
+        "Filtration fraction is GFR divided by renal plasma flow.",
+        "Renal blood flow includes plasma and cells."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-003",
+      "s": "Biochemistry",
+      "t": "Enzyme kinetics",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "What is the effect of a competitive enzyme inhibitor on apparent Km and Vmax?",
+      "o": [
+        "Km increases; Vmax unchanged",
+        "Km decreases; Vmax unchanged",
+        "Km unchanged; Vmax decreases",
+        "Both decrease"
+      ],
+      "a": 0,
+      "x": "Competitive inhibition raises apparent Km because more substrate is needed to reach half-maximal velocity; Vmax can still be reached at high substrate concentration.",
+      "w": [
+        "Apparent Km does not decrease.",
+        "Pure noncompetitive inhibition lowers Vmax.",
+        "Both decreasing is not the competitive pattern."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-004",
+      "s": "Pathology",
+      "t": "Cell injury",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which finding is characteristic of reversible cell injury?",
+      "o": [
+        "Karyolysis",
+        "Cellular swelling",
+        "Nuclear fragmentation",
+        "Membrane rupture"
+      ],
+      "a": 1,
+      "x": "Failure of energy-dependent ion pumps causes intracellular sodium and water accumulation, producing cellular swelling.",
+      "w": [
+        "Karyolysis is a feature of irreversible injury.",
+        "Nuclear fragmentation indicates cell death.",
+        "Membrane rupture indicates irreversible damage."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-005",
+      "s": "Pharmacology",
+      "t": "Antimicrobials",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which antimicrobial class inhibits bacterial DNA gyrase and topoisomerase IV?",
+      "o": [
+        "Macrolides",
+        "Fluoroquinolones",
+        "Glycopeptides",
+        "Tetracyclines"
+      ],
+      "a": 1,
+      "x": "Fluoroquinolones inhibit DNA gyrase and topoisomerase IV, disrupting bacterial DNA replication.",
+      "w": [
+        "Macrolides inhibit the 50S ribosomal subunit.",
+        "Glycopeptides inhibit cell-wall synthesis.",
+        "Tetracyclines bind the 30S ribosomal subunit."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-006",
+      "s": "Microbiology",
+      "t": "Bacteriology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A gram-positive coccus in clusters is catalase-positive and coagulase-positive. Which organism is most likely?",
+      "o": [
+        "Staphylococcus epidermidis",
+        "Staphylococcus aureus",
+        "Streptococcus pyogenes",
+        "Enterococcus faecalis"
+      ],
+      "a": 1,
+      "x": "Staphylococcus aureus is a cluster-forming gram-positive coccus that is catalase- and coagulase-positive.",
+      "w": [
+        "S. epidermidis is coagulase-negative.",
+        "Streptococci are catalase-negative.",
+        "Enterococci are catalase-negative."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-007",
+      "s": "Forensic Medicine",
+      "t": "Toxicology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Methanol poisoning causes optic toxicity primarily through accumulation of which metabolite?",
+      "o": [
+        "Acetaldehyde",
+        "Formic acid",
+        "Oxalic acid",
+        "Lactic acid"
+      ],
+      "a": 1,
+      "x": "Methanol is metabolized to formaldehyde and then formic acid; formate contributes to acidosis and optic nerve injury.",
+      "w": [
+        "Acetaldehyde is an ethanol metabolite.",
+        "Oxalic acid is associated with ethylene glycol toxicity.",
+        "Lactate is not the characteristic methanol optic toxin."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-008",
+      "s": "Community Medicine",
+      "t": "Screening",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "If a screening-test cutoff is lowered, what usually happens?",
+      "o": [
+        "Sensitivity falls; specificity rises",
+        "Sensitivity rises; specificity falls",
+        "Both rise",
+        "Both fall"
+      ],
+      "a": 1,
+      "x": "A lower positive threshold identifies more people as positive, generally increasing sensitivity while reducing specificity.",
+      "w": [
+        "This is the usual effect of raising the cutoff, not lowering it.",
+        "A simple threshold shift does not usually raise both.",
+        "A simple threshold shift does not usually lower both."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-009",
+      "s": "ENT",
+      "t": "Otology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A young adult has conductive hearing loss, a normal tympanic membrane and a negative Rinne test. Which diagnosis is likely?",
+      "o": [
+        "Otosclerosis",
+        "Presbycusis",
+        "Vestibular schwannoma",
+        "Noise-induced hearing loss"
+      ],
+      "a": 0,
+      "x": "Otosclerosis causes stapes fixation and conductive hearing loss; the tympanic membrane may appear normal.",
+      "w": [
+        "Presbycusis causes sensorineural loss.",
+        "Vestibular schwannoma typically causes sensorineural loss.",
+        "Noise-induced loss is sensorineural."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-010",
+      "s": "Ophthalmology",
+      "t": "Glaucoma",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Severe ocular pain, halos, a mid-dilated fixed pupil and markedly raised intraocular pressure suggest which diagnosis?",
+      "o": [
+        "Chronic open-angle glaucoma",
+        "Acute angle-closure glaucoma",
+        "Optic neuritis",
+        "Retinal detachment"
+      ],
+      "a": 1,
+      "x": "The painful eye, halos, mid-dilated poorly reactive pupil and raised pressure are classic for acute angle closure, an emergency.",
+      "w": [
+        "Chronic open-angle glaucoma is usually painless and gradual.",
+        "Optic neuritis often causes pain on eye movement and visual loss.",
+        "Retinal detachment commonly causes flashes, floaters and a curtain-like field defect."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-011",
+      "s": "Medicine",
+      "t": "Cardiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with atrial fibrillation is hypotensive and confused. What is the immediate rhythm treatment?",
+      "o": [
+        "Oral beta-blocker",
+        "Synchronized electrical cardioversion",
+        "Observation",
+        "Adenosine"
+      ],
+      "a": 1,
+      "x": "Haemodynamically unstable atrial fibrillation requires urgent synchronized cardioversion alongside resuscitative support.",
+      "w": [
+        "Oral rate control is too slow for instability.",
+        "Observation is unsafe in an unstable patient.",
+        "Adenosine does not terminate atrial fibrillation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-012",
+      "s": "Surgery",
+      "t": "Trauma",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After penetrating chest trauma, a patient has hypotension, raised JVP and muffled heart sounds. What is the likely diagnosis?",
+      "o": [
+        "Tension pneumothorax",
+        "Cardiac tamponade",
+        "Flail chest",
+        "Pulmonary contusion"
+      ],
+      "a": 1,
+      "x": "Hypotension, raised venous pressure and muffled heart sounds form Beck triad and suggest cardiac tamponade.",
+      "w": [
+        "Tension pneumothorax typically has unilateral absent breath sounds and hyperresonance.",
+        "Flail chest causes paradoxical chest-wall movement.",
+        "Pulmonary contusion causes respiratory compromise but not Beck triad."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-013",
+      "s": "Obstetrics & Gynaecology",
+      "t": "Obstetrics",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At 32 weeks, a pregnant woman has painless bright-red vaginal bleeding and a soft, non-tender uterus. What is most likely?",
+      "o": [
+        "Placental abruption",
+        "Placenta praevia",
+        "Uterine rupture",
+        "Chorioamnionitis"
+      ],
+      "a": 1,
+      "x": "Placenta praevia classically causes painless third-trimester bleeding with a soft uterus; ultrasound localizes the placenta and digital examination is avoided until praevia is excluded.",
+      "w": [
+        "Abruption is more often painful with uterine tenderness.",
+        "Uterine rupture causes acute maternal-fetal compromise, often during labour.",
+        "Chorioamnionitis is associated with fever and uterine tenderness."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-014",
+      "s": "Paediatrics",
+      "t": "Neonatology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A preterm neonate develops respiratory distress; radiograph shows low lung volumes and diffuse reticulogranular opacities. What is deficient?",
+      "o": [
+        "Surfactant",
+        "Alpha-1 antitrypsin",
+        "Immunoglobulin A",
+        "Vitamin K"
+      ],
+      "a": 0,
+      "x": "Neonatal respiratory distress syndrome results from surfactant deficiency due to immature type II pneumocytes, causing alveolar collapse.",
+      "w": [
+        "Alpha-1 antitrypsin deficiency is not the cause of this neonatal pattern.",
+        "IgA deficiency does not cause neonatal hyaline membrane disease.",
+        "Vitamin K deficiency causes bleeding."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-015",
+      "s": "Orthopaedics",
+      "t": "Fractures",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A fracture of the surgical neck of the humerus places which nerve at greatest risk?",
+      "o": [
+        "Radial",
+        "Axillary",
+        "Ulnar",
+        "Median"
+      ],
+      "a": 1,
+      "x": "The axillary nerve winds around the surgical neck with the posterior circumflex humeral vessels.",
+      "w": [
+        "Radial nerve is classically at risk in midshaft fractures.",
+        "Ulnar nerve is vulnerable near the medial epicondyle.",
+        "Median nerve is not the classic nerve injured here."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-016",
+      "s": "Dermatology",
+      "t": "Bullous disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Flaccid blisters, oral erosions and suprabasal acantholysis indicate which disorder?",
+      "o": [
+        "Bullous pemphigoid",
+        "Pemphigus vulgaris",
+        "Dermatitis herpetiformis",
+        "Epidermolysis bullosa acquisita"
+      ],
+      "a": 1,
+      "x": "Pemphigus vulgaris causes intraepidermal suprabasal acantholysis and flaccid blisters, often involving oral mucosa.",
+      "w": [
+        "Bullous pemphigoid causes tense subepidermal blisters.",
+        "Dermatitis herpetiformis is associated with granular IgA deposition.",
+        "Epidermolysis bullosa acquisita is a subepidermal blistering disorder."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-017",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has elevated mood, decreased need for sleep and pressured speech for 8 days, with marked impairment and hospitalization. What is the diagnosis?",
+      "o": [
+        "Hypomanic episode",
+        "Manic episode",
+        "Cyclothymic disorder",
+        "Persistent depressive disorder"
+      ],
+      "a": 1,
+      "x": "A manic episode lasts at least one week, or any duration if hospitalization is required, and causes marked impairment or psychosis.",
+      "w": [
+        "Hypomania does not cause marked impairment or require hospitalization.",
+        "Cyclothymia is a chronic fluctuating subthreshold mood pattern.",
+        "Persistent depressive disorder is a chronic depressive condition."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-018",
+      "s": "Anaesthesia",
+      "t": "Neuromuscular blockers",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which is a depolarizing neuromuscular blocker?",
+      "o": [
+        "Rocuronium",
+        "Vecuronium",
+        "Succinylcholine",
+        "Atracurium"
+      ],
+      "a": 2,
+      "x": "Succinylcholine activates nicotinic receptors and produces persistent depolarization followed by paralysis.",
+      "w": [
+        "Rocuronium is non-depolarizing.",
+        "Vecuronium is non-depolarizing.",
+        "Atracurium is non-depolarizing."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b001-019",
+      "s": "Radiology",
+      "t": "Neuroimaging",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A biconvex (lentiform) extra-axial collection on non-contrast CT most strongly suggests which haemorrhage?",
+      "o": [
+        "Subdural",
+        "Epidural",
+        "Subarachnoid",
+        "Intraparenchymal"
+      ],
+      "a": 1,
+      "x": "Epidural haemorrhage classically forms a biconvex or lentiform collection, often limited by cranial sutures.",
+      "w": [
+        "Subdural haemorrhage is typically crescent-shaped.",
+        "Subarachnoid blood follows sulci and basal cisterns.",
+        "Intraparenchymal haemorrhage is within brain tissue."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    }
+  ]
+}
