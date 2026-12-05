@@ -1092,7 +1092,7 @@ body{background:#111113;color:#f6f5f8}
     const lightButton=event.target.closest("[data-alight-action]");
     if(lightButton){
       const action=lightButton.dataset.alightAction;
-      if(action==="another")nextLight();
+      
       if(action==="pause"){const pause=document.getElementById("alightPause");if(pause){pause.hidden=false;pause.classList.add("open");}}
       if(action==="close-pause"){const pause=document.getElementById("alightPause");if(pause){pause.classList.remove("open");pause.hidden=true;}}
       return;
@@ -1138,7 +1138,7 @@ body{background:#111113;color:#f6f5f8}
     const pause=document.getElementById("alightPause");if(pause){pause.classList.remove("open");pause.hidden=true;}
   }
   window.renderALittleLight=renderLight;
-  function nextLight(){lightIndex++;renderLight();}
+  
   function render(){
     try{
       if(typeof saved==="undefined"||typeof bank==="undefined")return;
