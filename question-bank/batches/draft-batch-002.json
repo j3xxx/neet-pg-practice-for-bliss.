@@ -1,0 +1,657 @@
+{
+  "batch_id": "draft-batch-002",
+  "subject": "Multi-subject",
+  "status": "draft",
+  "rights_status": "approved",
+  "permission_verified": true,
+  "source_register_id": "PROJECT-ORIGINAL-001",
+  "description": "Second set of 19 original draft MCQs spanning all 19 NEET PG subjects. Not for publication until qualified medical review and validation.",
+  "questions": [
+    {
+      "id": "b002-001",
+      "s": "Anatomy",
+      "t": "Cranial nerves",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A lesion at the jugular foramen may affect which group of cranial nerves?",
+      "o": [
+        "V, VI and VII",
+        "IX, X and XI",
+        "VII, VIII and IX",
+        "X, XI and XII"
+      ],
+      "a": 1,
+      "x": "The jugular foramen transmits cranial nerves IX, X and XI, along with major venous structures.",
+      "w": [
+        "V and VI pass through different skull-base foramina.",
+        "VII and VIII traverse the internal acoustic meatus; IX is not part of that pair.",
+        "XII exits through the hypoglossal canal."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-002",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A rise in plasma osmolality in a healthy person most directly stimulates release of which hormone?",
+      "o": [
+        "Aldosterone",
+        "ADH",
+        "Insulin",
+        "Calcitonin"
+      ],
+      "a": 1,
+      "x": "Hypothalamic osmoreceptors stimulate ADH release from the posterior pituitary, increasing collecting-duct water reabsorption.",
+      "w": [
+        "Aldosterone is primarily regulated by the renin-angiotensin system and potassium.",
+        "Insulin responds mainly to nutrient and glucose signals.",
+        "Calcitonin is released by thyroid C cells in response to calcium."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-003",
+      "s": "Biochemistry",
+      "t": "Molecular biology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which enzyme synthesizes the RNA primer required to initiate DNA replication?",
+      "o": [
+        "DNA ligase",
+        "Primase",
+        "Topoisomerase",
+        "DNA polymerase I"
+      ],
+      "a": 1,
+      "x": "Primase synthesizes short RNA primers that provide a free 3'-OH group for DNA polymerase extension.",
+      "w": [
+        "DNA ligase seals nicks between DNA fragments.",
+        "Topoisomerase relieves DNA supercoiling.",
+        "DNA polymerase I removes RNA primers and fills gaps in prokaryotes."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-004",
+      "s": "Pathology",
+      "t": "Haematology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A blood film shows microcytic hypochromic anaemia with pencil cells and low ferritin. What is the most likely diagnosis?",
+      "o": [
+        "Thalassaemia trait",
+        "Iron deficiency anaemia",
+        "Sideroblastic anaemia",
+        "Anaemia of chronic inflammation"
+      ],
+      "a": 1,
+      "x": "Low ferritin with microcytosis and hypochromia strongly supports iron deficiency; pencil cells may be seen on the smear.",
+      "w": [
+        "Thalassaemia trait often has a relatively high RBC count and normal iron stores.",
+        "Sideroblastic anaemia is associated with ring sideroblasts and often increased iron stores.",
+        "Anaemia of chronic inflammation commonly has normal or increased ferritin."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-005",
+      "s": "Pharmacology",
+      "t": "Adverse drug reactions",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient taking an ACE inhibitor develops persistent dry cough. Increased levels of which mediator are implicated?",
+      "o": [
+        "Histamine",
+        "Bradykinin",
+        "Leukotriene B4",
+        "Acetylcholine"
+      ],
+      "a": 1,
+      "x": "ACE also degrades bradykinin. ACE inhibition increases bradykinin, contributing to cough and, rarely, angioedema.",
+      "w": [
+        "Histamine is not the main mediator of ACE-inhibitor cough.",
+        "Leukotriene B4 is not the classic mediator.",
+        "Acetylcholine does not explain this adverse effect."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-006",
+      "s": "Microbiology",
+      "t": "Immunology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which immunoglobulin is the first to rise in a primary immune response?",
+      "o": [
+        "IgA",
+        "IgG",
+        "IgM",
+        "IgE"
+      ],
+      "a": 2,
+      "x": "IgM is generally the first antibody produced in a primary immune response, before class switching produces other isotypes.",
+      "w": [
+        "IgA is important at mucosal surfaces.",
+        "IgG predominates in many secondary responses.",
+        "IgE is involved in immediate hypersensitivity and parasite defence."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-007",
+      "s": "Forensic Medicine",
+      "t": "Injuries",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patterned bruise reproduces the shape of the object that caused it. What is this known as?",
+      "o": [
+        "Hesitation mark",
+        "Patterned abrasion or contusion",
+        "Defence wound",
+        "Fabricated injury"
+      ],
+      "a": 1,
+      "x": "A patterned injury reflects the surface configuration of the impacting object and may help correlate an injury with a suspected implement.",
+      "w": [
+        "Hesitation marks are typically associated with tentative self-inflicted cuts.",
+        "Defence wounds occur while attempting to ward off an assault.",
+        "A fabricated injury is intentionally self-produced or misrepresented."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-008",
+      "s": "Community Medicine",
+      "t": "Vaccinology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which vaccine is a live attenuated vaccine?",
+      "o": [
+        "Inactivated polio vaccine",
+        "Hepatitis B vaccine",
+        "Measles-containing vaccine",
+        "Tetanus toxoid"
+      ],
+      "a": 2,
+      "x": "Measles-containing vaccine uses live attenuated virus and is generally contraindicated in severe immunosuppression and pregnancy.",
+      "w": [
+        "IPV contains inactivated virus.",
+        "Hepatitis B vaccine is recombinant subunit vaccine.",
+        "Tetanus vaccine is a toxoid."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-009",
+      "s": "ENT",
+      "t": "Rhinology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has unilateral foul-smelling nasal discharge. In a child, which diagnosis should be considered first?",
+      "o": [
+        "Allergic rhinitis",
+        "Nasal foreign body",
+        "Vasomotor rhinitis",
+        "Deviated nasal septum"
+      ],
+      "a": 1,
+      "x": "A nasal foreign body commonly causes unilateral, foul-smelling discharge in a child.",
+      "w": [
+        "Allergic rhinitis is usually bilateral with sneezing and itching.",
+        "Vasomotor rhinitis is generally bilateral and non-infective.",
+        "A deviated septum does not typically cause foul unilateral discharge."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-010",
+      "s": "Ophthalmology",
+      "t": "Optic nerve",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A relative afferent pupillary defect is most consistent with dysfunction of which pathway?",
+      "o": [
+        "Efferent parasympathetic pathway",
+        "Afferent optic pathway",
+        "Facial nerve pathway",
+        "Sympathetic pathway only"
+      ],
+      "a": 1,
+      "x": "A relative afferent pupillary defect indicates asymmetric afferent input, usually from optic nerve or severe retinal disease.",
+      "w": [
+        "Efferent dysfunction causes impaired constriction in the affected eye rather than a classic RAPD.",
+        "The facial nerve controls eyelid closure, not the afferent pupillary limb.",
+        "Sympathetic dysfunction affects dilation and does not cause a RAPD."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-011",
+      "s": "Medicine",
+      "t": "Nephrology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with nephrotic syndrome develops renal vein thrombosis. Urinary loss of which anticoagulant contributes to this risk?",
+      "o": [
+        "Antithrombin III",
+        "Factor VIII",
+        "Fibrinogen",
+        " von Willebrand factor"
+      ],
+      "a": 0,
+      "x": "Nephrotic syndrome causes urinary loss of antithrombin III and other anticoagulant proteins, contributing to hypercoagulability.",
+      "w": [
+        "Factor VIII and fibrinogen may be increased rather than lost.",
+        "Fibrinogen is often increased as part of the hepatic response.",
+        "von Willebrand factor is not the key urinary anticoagulant loss."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-012",
+      "s": "Surgery",
+      "t": "Acute abdomen",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has sudden severe abdominal pain, pain out of proportion to examination and atrial fibrillation. What diagnosis is most concerning?",
+      "o": [
+        "Acute appendicitis",
+        "Acute mesenteric ischaemia",
+        "Acute cholecystitis",
+        "Pancreatitis"
+      ],
+      "a": 1,
+      "x": "Acute mesenteric ischaemia can present with severe pain out of proportion to early abdominal findings; atrial fibrillation raises concern for an embolic cause.",
+      "w": [
+        "Appendicitis typically localizes to the right lower quadrant over time.",
+        "Cholecystitis usually causes right upper quadrant pain and tenderness.",
+        "Pancreatitis commonly causes epigastric pain radiating to the back."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-013",
+      "s": "Obstetrics & Gynaecology",
+      "t": "Labour",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman in active labour has a fetal heart-rate tracing with recurrent late decelerations. What do these most strongly suggest?",
+      "o": [
+        "Fetal head compression",
+        "Uteroplacental insufficiency",
+        "Umbilical cord compression",
+        "Normal fetal sleep cycle"
+      ],
+      "a": 1,
+      "x": "Late decelerations begin after the contraction peak and suggest impaired uteroplacental oxygen transfer; assess the whole clinical picture and initiate appropriate intrauterine resuscitation.",
+      "w": [
+        "Early decelerations are classically associated with fetal head compression.",
+        "Variable decelerations are commonly associated with cord compression.",
+        "A sleep cycle does not explain recurrent late decelerations."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-014",
+      "s": "Paediatrics",
+      "t": "Infectious disease",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child has fever, cough, coryza, conjunctivitis and Koplik spots. Which infection is most likely?",
+      "o": [
+        "Rubella",
+        "Measles",
+        "Roseola",
+        "Varicella"
+      ],
+      "a": 1,
+      "x": "The combination of the three Cs and Koplik spots is characteristic of measles.",
+      "w": [
+        "Rubella typically causes postauricular lymphadenopathy and a milder rash.",
+        "Roseola classically causes high fever followed by rash as fever resolves.",
+        "Varicella causes vesicular lesions in different stages."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-015",
+      "s": "Orthopaedics",
+      "t": "Peripheral nerve injury",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After a fibular neck fracture, a patient develops foot drop and sensory loss over the dorsum of the foot. Which nerve is injured?",
+      "o": [
+        "Tibial nerve",
+        "Common peroneal nerve",
+        "Sural nerve",
+        "Femoral nerve"
+      ],
+      "a": 1,
+      "x": "The common peroneal nerve winds around the fibular neck and is vulnerable to injury, causing dorsiflexion weakness and sensory changes over the dorsum of the foot.",
+      "w": [
+        "Tibial nerve injury affects plantarflexion and plantar sensation.",
+        "Sural nerve is sensory and does not cause foot drop.",
+        "Femoral nerve injury affects hip flexion and knee extension."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-016",
+      "s": "Dermatology",
+      "t": "Leprosy",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A hypopigmented skin patch has definite sensory loss and thickening of a peripheral nerve. Which diagnosis is most likely?",
+      "o": [
+        "Vitiligo",
+        "Leprosy",
+        "Pityriasis alba",
+        "Tinea versicolor"
+      ],
+      "a": 1,
+      "x": "A hypopigmented or erythematous patch with sensory loss and peripheral nerve involvement is strongly suggestive of leprosy.",
+      "w": [
+        "Vitiligo causes depigmentation without sensory loss.",
+        "Pityriasis alba does not cause peripheral nerve thickening.",
+        "Tinea versicolor causes fine scaling and altered pigmentation, not sensory loss."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-017",
+      "s": "Psychiatry",
+      "t": "Anxiety disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has recurrent unexpected panic attacks followed by at least a month of persistent worry about further attacks and maladaptive behavioural change. What is the diagnosis?",
+      "o": [
+        "Generalized anxiety disorder",
+        "Panic disorder",
+        "Specific phobia",
+        "Acute stress disorder"
+      ],
+      "a": 1,
+      "x": "Panic disorder involves recurrent unexpected panic attacks followed by persistent concern or maladaptive behavioural change for at least one month.",
+      "w": [
+        "Generalized anxiety disorder involves excessive worry across domains, not necessarily discrete unexpected panic attacks.",
+        "Specific phobia is tied to a particular object or situation.",
+        "Acute stress disorder follows trauma and has a different symptom framework and duration."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-018",
+      "s": "Anaesthesia",
+      "t": "Monitoring",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which monitor provides continuous non-invasive estimation of arterial oxygen saturation?",
+      "o": [
+        "Capnography",
+        "Pulse oximetry",
+        "Electrocardiography",
+        "Non-invasive blood pressure"
+      ],
+      "a": 1,
+      "x": "Pulse oximetry estimates peripheral arterial oxygen saturation using differential absorption of red and infrared light.",
+      "w": [
+        "Capnography measures exhaled carbon dioxide.",
+        "ECG monitors electrical cardiac activity.",
+        "Non-invasive blood pressure measures blood pressure intermittently."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    },
+    {
+      "id": "b002-019",
+      "s": "Radiology",
+      "t": "Abdominal imaging",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Ultrasound shows gallstones with posterior acoustic shadowing. What physical phenomenon produces the shadow?",
+      "o": [
+        "Increased transmission through the stone",
+        "Marked attenuation of the ultrasound beam",
+        "Doppler aliasing",
+        "Reverberation behind fluid"
+      ],
+      "a": 1,
+      "x": "Gallstones strongly attenuate and reflect ultrasound, producing a posterior acoustic shadow.",
+      "w": [
+        "Increased transmission produces posterior acoustic enhancement, not shadowing.",
+        "Doppler aliasing is a velocity-sampling artefact.",
+        "Reverberation produces repeated echoes rather than a clean shadow."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    }
+  ]
+}
