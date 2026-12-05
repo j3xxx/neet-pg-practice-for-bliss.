@@ -1045,7 +1045,7 @@ body{background:#111113;color:#f6f5f8}
 .alight-card{position:relative;overflow:hidden;margin:0 0 14px;padding:clamp(17px,2.5vw,23px);border:1px solid #8c739b55;border-radius:22px;background:radial-gradient(75% 130% at 100% 0,#9c6aa633,transparent 68%),linear-gradient(125deg,#24202e,#1b2029 65%,#202a2b);box-shadow:0 12px 34px #0002}
 .alight-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px}.alight-brand{display:flex;align-items:center;gap:10px}.alight-spark{width:38px;height:38px;display:grid;place-items:center;border-radius:13px;background:#d7b6ed1c;font-size:20px}.alight-kicker{font-size:9px;letter-spacing:1.8px;font-weight:850;color:#d9b7ee}.alight-title{font-size:16px;font-weight:850;margin-top:3px;color:#fff}.alight-mood{font-size:10px;color:#d9d0df;padding:6px 9px;border:1px solid #ffffff20;border-radius:999px;background:#ffffff08}
 .alight-affirmation{font-size:clamp(16px,2.4vw,20px);font-weight:750;line-height:1.45;letter-spacing:-.25px;color:#fff;margin:5px 0 11px;max-width:760px}.alight-verse{padding:11px 13px;border-left:2px solid #c99be5;background:#ffffff08;border-radius:0 12px 12px 0;color:#e7ddeb;font-size:12px;line-height:1.6}.alight-verse small{display:block;margin-top:5px;color:#c6a8d7;font-size:10px;font-weight:750;letter-spacing:.4px}
-.alight-note{margin-top:12px;padding:13px 14px;border:1px solid #e8c3dc38;border-radius:15px;background:linear-gradient(120deg,#e8bfdc12,#ffffff08)}.alight-note-label{font-size:9px;font-weight:850;letter-spacing:1.25px;color:#f0bfdc}.alight-note p{margin:7px 0 9px;color:#fff0f7;font-size:13px;line-height:1.65;font-weight:550}.alight-note .alight-btn{min-height:34px;padding:7px 11px;font-size:10px}
+.alight-note[hidden]{display:none!important}.alight-note{display:block;margin-top:12px;padding:13px 14px;border:1px solid #e8c3dc38;border-radius:15px;background:linear-gradient(120deg,#e8bfdc12,#ffffff08)}.alight-note-label{font-size:9px;font-weight:850;letter-spacing:1.25px;color:#f0bfdc}.alight-note p{margin:7px 0 9px;color:#fff0f7;font-size:13px;line-height:1.65;font-weight:550}.alight-note .alight-btn{min-height:34px;padding:7px 11px;font-size:10px}
 .alight-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.alight-btn{min-height:38px;padding:9px 13px;border:1px solid #ffffff25;border-radius:999px;background:#ffffff0d;color:#f5edf8;font:700 11px system-ui;cursor:pointer}.alight-btn.primary{border:0;background:linear-gradient(105deg,#d8b4ef,#f0c6d7);color:#2a1c30}
 .alight-pause{display:none;margin-top:14px;padding:15px;border:1px solid #b28bc955;border-radius:15px;background:#151923aa}.alight-pause.open{display:flex;align-items:center;gap:16px}.alight-orb{width:66px;height:66px;flex:none;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f5e6ff,#b78bda 65%,#775a9b);box-shadow:0 0 30px #bd91db55;animation:alightBreathe 12s ease-in-out infinite}.alight-pause-copy b{display:block;font-size:12px;color:#fff;margin-bottom:4px}.alight-pause-copy p{margin:0;color:#c9c0d1;font-size:11px;line-height:1.55}.alight-foot{margin-top:10px;color:#aaa1b2;font-size:9px;line-height:1.5}
 @keyframes alightBreathe{0%,100%{transform:scale(.78);opacity:.78}33%{transform:scale(1.08);opacity:1}50%{transform:scale(1.08);opacity:1}83%{transform:scale(.78);opacity:.78}}
@@ -1122,32 +1122,23 @@ body{background:#111113;color:#f6f5f8}
     tired:[["Those who hope in the Lord will renew their strength.","ISAIAH 40:31"],["Come to me when you are weary, and I will give you rest.","MATTHEW 11:28"]],
     default:[["Be strong and courageous; God is with you wherever you go.","JOSHUA 1:9"],["Do not worry about tomorrow; today has enough for today.","MATTHEW 6:34"]]
   };
-  const personalNotes={
-    great:["Look at you, ponnu. Keep that energy, but remember to enjoy your day too. Proud of you ❤️","You're doing good. Keep going at your pace, and don't forget to take a little break."],
-    good:["Just checking in to say I'm proud of you. One thing at a time, okay? ❤️","Do what you can today. You don't have to get everything done in one go."],
-    okay:["It's okay if today is just an ordinary day. Take it easy and do what you can. I'm here ❤️","Don't overthink the whole day. Just focus on the next small thing, ponnu."],
-    low:["Ponnu, I wish I could be there with you right now. You don't have to pretend you're okay. Take your time. I'm here ❤️","If today feels heavy, take a break. We can figure out the rest later. You matter more than the study plan."],
-    stressed:["One thing at a time, ponnu. You don't need to carry everything at once. I'm with you ❤️","You don't have to figure everything out right now. Take a breath, slow down a little. I'm here."],
-    tired:["Don't push yourself when you're exhausted, ponnu. Get some proper rest. The books can wait ❤️","You've done enough for now. Get some rest and we'll deal with tomorrow when it comes."],
-    default:["Just wanted to remind you that I'm proud of you, ponnu. Take it one step at a time ❤️","Whatever kind of day it is, you don't have to handle everything perfectly. I'm here."]
-  };
-  let lightIndex=0,noteIndex=0,lastLightMood="";
+  const jaisenLowMoodNote="Ponnu, I wish I could be there with you right now. You don’t have to pretend you’re okay. Take your time. I’m here ❤️";
+  let lightIndex=0,lastLightMood="";
   function currentLightMood(){const entry=(saved.moodLog||{})[dateKey()];return entry&&lightMessages[entry.mood]?entry.mood:"default";}
   function renderLight(){
     const mood=currentLightMood(),messages=lightMessages[mood]||lightMessages.default,verses=lightVerses[mood]||lightVerses.default;
-    if(mood!==lastLightMood){lightIndex=0;noteIndex=0;lastLightMood=mood;}
+    if(mood!==lastLightMood){lightIndex=0;lastLightMood=mood;}
     const offset=lightIndex%messages.length,affirmation=document.getElementById("alightAffirmation"),verse=document.getElementById("alightVerse"),badge=document.getElementById("alightMood");
     if(!affirmation||!verse||!badge)return;
     affirmation.textContent=messages[offset][0];verse.textContent=verses[offset%verses.length][0];
     const ref=document.createElement("small");ref.textContent=verses[offset%verses.length][1];verse.appendChild(ref);
     const labels={great:"Feeling bright",good:"Doing okay",okay:"Taking it gently",low:"A softer day",stressed:"Let’s slow down",tired:"Rest is welcome",default:"Here for you"};
     badge.textContent=labels[mood]||"Here for you";
-    const noteCard=document.getElementById("alightJaisenNote"),personalNote=document.getElementById("alightPersonalNote"),notes=personalNotes.low;if(noteCard)noteCard.hidden=mood!=="low";if(personalNote&&mood==="low")personalNote.textContent=notes[0];
+    const noteCard=document.getElementById("alightJaisenNote"),personalNote=document.getElementById("alightPersonalNote"),showJaisenNote=mood==="low";if(noteCard){noteCard.hidden=!showJaisenNote;noteCard.style.display=showJaisenNote?"block":"none";}if(personalNote)personalNote.textContent=jaisenLowMoodNote;
     const pause=document.getElementById("alightPause");if(pause){pause.classList.remove("open");pause.hidden=true;}
   }
   window.renderALittleLight=renderLight;
   function nextLight(){lightIndex++;renderLight();}
-  function nextPersonalNote(){noteIndex++;renderLight();}
   function render(){
     try{
       if(typeof saved==="undefined"||typeof bank==="undefined")return;
