@@ -120,6 +120,15 @@ body.auth-ready #cloudAccount{display:none!important}
 .top-actions{display:flex;align-items:center;gap:10px}.profile-wrap{position:relative;z-index:60}.profile-trigger{display:flex;align-items:center;gap:8px;padding:6px 10px 6px 7px;border:1px solid #3a4a56;border-radius:999px;background:#171e27;color:var(--text);font-size:12px;font-weight:750;cursor:pointer;list-style:none}.profile-trigger::-webkit-details-marker{display:none}.profile-menu{display:none}.profile-wrap[open]>.profile-menu{display:block}.profile-avatar{width:29px;height:29px;display:grid;place-items:center;flex:none;border-radius:50%;background:linear-gradient(135deg,#bdf47c,#82d9d5);color:#14221d;font-size:12px;font-weight:900}.profile-avatar.large{width:43px;height:43px;font-size:16px}.profile-chevron{color:var(--muted);font-size:15px}.profile-menu{position:absolute;right:0;top:calc(100% + 12px);width:min(360px,calc(100vw - 28px));max-height:min(78vh,680px);overflow:auto;padding:15px;border:1px solid #394955;border-radius:20px;background:linear-gradient(155deg,#20252d,#121820 75%);box-shadow:0 22px 65px #000b;z-index:80}.profile-menu-head{display:flex;align-items:center;gap:11px;padding:3px 2px 13px}.profile-identity{min-width:0;display:grid;gap:2px}.profile-identity strong{font-size:15px}.profile-identity span{font-size:11px;color:#c4d0dc;overflow-wrap:anywhere}.profile-identity small{font-size:10px;color:var(--mint)}.profile-mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:10px 0 14px;border-top:1px solid #ffffff14;border-bottom:1px solid #ffffff14}.profile-mini-stats div{padding:9px 5px;border-radius:11px;background:#ffffff08;text-align:center}.profile-mini-stats strong{display:block;font-size:18px}.profile-mini-stats span{font-size:9px;color:var(--muted)}.profile-menu-label{margin:14px 2px 8px;color:var(--mint);font-size:9px;font-weight:850;letter-spacing:1.6px}.profile-links{display:grid;grid-template-columns:1fr 1fr;gap:6px}.profile-links button{display:flex;align-items:center;gap:8px;min-width:0;padding:10px 9px;border:1px solid #ffffff12;border-radius:11px;background:#ffffff08;color:var(--text);text-align:left;font-size:11px}.profile-links button span{font-size:15px}.profile-links button:active{background:#203a38;border-color:#4b8b7a}.profile-menu-footer{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:13px;padding-top:12px;border-top:1px solid #ffffff14}.profile-menu-footer span{font-size:9px;color:var(--muted)}.profile-menu-footer button{border:1px solid #70404a;border-radius:9px;padding:7px 9px;background:#321e27;color:#ffb0ba;font-size:10px;font-weight:750}@media(max-width:760px){.top-actions{gap:6px}.profile-trigger{padding:5px 7px}.profile-trigger-label{display:none}.profile-menu{position:fixed;top:70px;right:13px;max-height:calc(100dvh - 92px)}.pill{font-size:8px;padding:6px 8px}}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style id="profile-menu-mobile-fix">
+header.top{position:relative;z-index:10030;isolation:isolate}
+.profile-wrap{position:relative;z-index:10040}
+.profile-menu{pointer-events:auto;overscroll-behavior:contain}
+.profile-wrap[open]>.profile-menu{display:block!important}
+@media(max-width:760px){
+  .profile-menu{position:fixed;top:calc(70px + env(safe-area-inset-top));right:13px;left:auto;width:min(360px,calc(100vw - 26px));max-height:calc(100dvh - 92px - env(safe-area-inset-top));z-index:10050}
+}
+</style>
 </head>
 <body><div class="mood-overlay" id="moodOverlay" role="dialog" aria-modal="true" aria-labelledby="moodTitle"><section class="mood-dialog"><div class="eyebrow">A LITTLE CHECK-IN · JUST FOR YOU</div><h2 id="moodTitle">Hey Ponnu, how are you feeling today? 💛</h2><p>No pressure to be productive every day. Pick whatever feels closest. This is just a gentle check-in, not a test.</p><div class="mood-options" id="moodOptions"><button class="mood-choice" data-mood="great"><span>😄</span><span><b>Happy & energetic</b><small>Ready to take on the day</small></span></button><button class="mood-choice" data-mood="good"><span>🙂</span><span><b>Pretty good</b><small>Doing alright</small></span></button><button class="mood-choice" data-mood="okay"><span>😐</span><span><b>Just okay</b><small>Taking it as it comes</small></span></button><button class="mood-choice" data-mood="low"><span>😔</span><span><b>A little low</b><small>Could use a softer day</small></span></button><button class="mood-choice" data-mood="stressed"><span>😣</span><span><b>Stressed / overwhelmed</b><small>Too much on my mind</small></span></button><button class="mood-choice" data-mood="tired"><span>😴</span><span><b>Tired</b><small>Need to take it slow</small></span></button></div><div id="moodResponse" class="mood-response hidden" aria-live="polite"></div><div><b style="font-size:12px">Your recent check-ins</b><div class="mood-history" id="moodHistory"></div></div><div class="study-actions"><button class="btn secondary" id="moodClose" type="button">Done for now</button><button class="mood-later" id="moodLater" type="button">Maybe later</button></div><p style="font-size:10px;color:var(--muted);margin-bottom:0">Your check-ins stay in this private study profile and sync with its cloud backup when connected. Mood is personal; it is never used to grade performance.</p></section></div><div class="mood-result-overlay" id="moodResultOverlay" role="dialog" aria-modal="true" aria-labelledby="moodResultTitle"><section class="mood-result-card"><div class="mood-result-emoji" id="moodResultEmoji">💛</div><div class="eyebrow">A LITTLE NOTE FOR YOU</div><h3 id="moodResultTitle">It's okay to take it one step at a time.</h3><p id="moodResultMessage"></p><div class="mood-result-tip" id="moodResultTip"></div><button class="btn" id="moodApplyBtn" type="button">Done, let’s do this →</button><button class="mood-later" id="moodResultClose" type="button">Just continue</button></section></div><section class="panel" id="cloudAccount" style="margin:14px 0 18px"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><div><div class="eyebrow">YOUR PERSONAL STUDY PROFILE</div><h3 style="margin:5px 0">Save your progress across devices ☁️</h3><p id="cloudStatus" style="margin:0;color:var(--muted);font-size:12px">Create your own account to back up your study progress securely.</p></div><span class="tag" id="cloudBadge">CLOUD NOT CONNECTED</span></div><div id="cloudWelcome" class="hidden" style="margin-top:14px;padding:14px 16px;border:1px solid #397a67;border-radius:13px;background:linear-gradient(110deg,#15372f,#17283a)"><div class="eyebrow">PERSONAL STUDY PROFILE</div><div style="font-size:19px;font-weight:850;margin:4px 0;color:var(--mint)">Welcome back, Jaisen! 👋</div><p style="margin:0;color:#c5d9d4;font-size:12px">Good to have you back. Your study space is connected and ready.</p></div><div id="cloudAuthForm" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:14px"><input id="cloudName" autocomplete="name" placeholder="Your name (for a new profile)" style="background:#0d1520;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px;min-width:0"><input id="cloudEmail" type="email" autocomplete="email" placeholder="Email address" style="background:#0d1520;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px;min-width:0"><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Password (at least 6 characters)" style="grid-column:1/-1;background:#0d1520;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px;min-width:0"><div style="grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="cloudSignup" type="button">Create profile</button><button class="btn secondary hidden" id="cloudLogin" type="button">Log in</button><button class="btn secondary" id="cloudModeToggle" type="button">I already have an account · Log in</button><button class="btn secondary hidden" id="cloudLogout" type="button">Log out</button></div></div></section>
 <main class="app">
@@ -1311,48 +1320,70 @@ body{background:#111113;color:#f6f5f8}
   const menu=document.getElementById("profileMenu");
   const toggle=document.getElementById("profileToggle");
   if(!details||!menu||!toggle)return;
+
+  const $profile=id=>document.getElementById(id);
   function refreshProfile(){
     const user=typeof cloudUser!=="undefined"?cloudUser:null;
-    const profileName=user?.user_metadata?.full_name||"Ponnu";
+    const profileName=user?.user_metadata?.full_name||user?.user_metadata?.name||"Ponnu";
     const email=user?.email||"Study account";
     const initials=String(profileName).trim().split(/\s+/).map(part=>part[0]).slice(0,2).join("").toUpperCase()||"P";
     const attempts=typeof saved!=="undefined"?(saved.attempts||{}):{};
-    const total=Object.keys(attempts).length,correct=Object.values(attempts).filter(Boolean).length;
-    document.getElementById("profileMenuName").textContent=profileName;
-    document.getElementById("profileMenuEmail").textContent=email;
-    document.getElementById("profileMenuStatus").textContent=user?"☁️ Account connected":"Local study profile";
-    document.getElementById("profileAvatar").textContent=initials;
-    document.getElementById("profileMenuAvatar").textContent=initials;
-    document.getElementById("profileQuestions").textContent=total;
-    document.getElementById("profileAccuracy").textContent=(total?Math.round(correct/total*100):0)+"%";
-    document.getElementById("profileBookmarks").textContent=typeof saved!=="undefined"?(saved.bookmarks||[]).length:0;
+    const total=Object.keys(attempts).length;
+    const correct=Object.values(attempts).filter(Boolean).length;
+    const values={
+      profileMenuName:profileName,
+      profileMenuEmail:email,
+      profileMenuStatus:user?"☁️ Account connected":"Local study profile",
+      profileAvatar:initials,
+      profileMenuAvatar:initials,
+      profileQuestions:total,
+      profileAccuracy:(total?Math.round(correct/total*100):0)+"%",
+      profileBookmarks:typeof saved!=="undefined"?(saved.bookmarks||[]).length:0
+    };
+    Object.entries(values).forEach(([id,value])=>{const node=$profile(id);if(node)node.textContent=value;});
   }
-  details.addEventListener("toggle",()=>{
-    toggle.setAttribute("aria-expanded",String(details.open));
-    if(details.open)refreshProfile();
+  function setOpen(open){
+    details.open=!!open;
+    toggle.setAttribute("aria-expanded",String(!!open));
+    if(open)refreshProfile();
+  }
+
+  /* Handle the summary explicitly so taps behave consistently on iOS Safari. */
+  toggle.addEventListener("click",event=>{
+    event.preventDefault();
+    event.stopPropagation();
+    setOpen(!details.open);
   });
+  details.addEventListener("toggle",()=>toggle.setAttribute("aria-expanded",String(details.open)));
+
   menu.addEventListener("click",event=>{
-    const button=event.target.closest("[data-profile-view]");
-    if(button){
+    const button=event.target.closest("button");
+    if(!button||!menu.contains(button))return;
+    if(button.matches("[data-profile-view]")){
       const destination=button.dataset.profileView;
-      details.open=false;
+      const supported=["practice","challenge","bookmarks","mistakes","review","progress","coach","cases","planner","roadmap","flashlib","mock"];
+      if(!supported.includes(destination))return;
+      setOpen(false);
       if(typeof setView==="function"){
         setView(destination);
-        document.getElementById("mainPanel")?.scrollIntoView({behavior:"smooth",block:"start"});
+        const main=$profile("mainPanel");
+        if(main)main.scrollIntoView({behavior:"smooth",block:"start"});
       }
       return;
     }
-    if(event.target.closest("#profileSignOut")){
-      details.open=false;
+    if(button.id==="profileSignOut"){
+      setOpen(false);
       if(typeof cloudLogOut==="function")cloudLogOut();
     }
   });
+
   document.addEventListener("click",event=>{
-    if(!details.contains(event.target))details.open=false;
+    if(!details.contains(event.target))setOpen(false);
   });
   document.addEventListener("keydown",event=>{
-    if(event.key==="Escape")details.open=false;
+    if(event.key==="Escape")setOpen(false);
   });
+  refreshProfile();
 })();
 </script>
 </body></html>
