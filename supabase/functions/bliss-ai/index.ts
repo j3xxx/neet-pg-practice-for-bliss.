@@ -2,7 +2,7 @@
 // Deploy with: supabase functions deploy bliss-ai --project-ref smnikuwcjoemszchzdhn
 function isAllowedOrigin(origin: string): boolean {
   return origin === "https://j3xxx.github.io" ||
-    /^https:\/\/neet-pg-practice-for-bliss-[a-z0-9-]+-keeprollin\.vercel\.app$/i.test(origin);
+    /^https:\/\/neet-pg-practice-for-bliss(?:-[a-z0-9-]+)?(?:-ponnusexam)?\.vercel\.app$/i.test(origin);
 }
 function corsHeadersFor(origin: string) {
   return {
