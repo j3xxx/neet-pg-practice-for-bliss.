@@ -1396,6 +1396,24 @@ body[data-mood-theme] .panel,body[data-mood-theme] .stat,body[data-mood-theme] .
 body[data-mood-theme] .progress i{background:var(--mood-accent)!important}
 body[data-mood-theme] .profile-avatar{background:linear-gradient(135deg,var(--mood-accent),var(--mood-glow))!important}
 body[data-mood-theme] .mood-home,body[data-mood-theme] .finish-card{background:linear-gradient(130deg,var(--mood-accent-soft),var(--mood-surface))!important}
+
+/* Let the mood palette ease across the interface instead of snapping. */
+@property --mint{syntax:"<color>";inherits:true;initial-value:#79e0c0}
+@property --blue{syntax:"<color>";inherits:true;initial-value:#86b9ff}
+@property --pink{syntax:"<color>";inherits:true;initial-value:#ff9db5}
+@property --bg{syntax:"<color>";inherits:true;initial-value:#0b1018}
+@property --panel{syntax:"<color>";inherits:true;initial-value:#121a26}
+@property --panel2{syntax:"<color>";inherits:true;initial-value:#182333}
+@property --line{syntax:"<color>";inherits:true;initial-value:#263448}
+@property --mood-accent{syntax:"<color>";inherits:true;initial-value:#79e0c0}
+@property --mood-accent-soft{syntax:"<color>";inherits:true;initial-value:#173b36}
+@property --mood-glow{syntax:"<color>";inherits:true;initial-value:#173b36}
+@property --mood-surface{syntax:"<color>";inherits:true;initial-value:#121a26}
+@property --mood-line{syntax:"<color>";inherits:true;initial-value:#263448}
+@property --mood-hero-a{syntax:"<color>";inherits:true;initial-value:#172839}
+@property --mood-hero-b{syntax:"<color>";inherits:true;initial-value:#15202d}
+body,.hero,.panel,.stat,.bd-module,.sidebox,.option,.subject,.tab,.btn,.profile-menu,.mood-home,.finish-card,.home-hub,.visual-quiz-card,.planner-hero,.coach-hero,.case-hero,.progress i,.eyebrow,.tag,.pill,.profile-avatar{transition:background-color .55s ease,border-color .55s ease,color .55s ease,box-shadow .55s ease,background-image .7s ease}
+@media(prefers-reduced-motion:reduce){body,.hero,.panel,.stat,.bd-module,.sidebox,.option,.subject,.tab,.btn,.profile-menu,.mood-home,.finish-card,.home-hub,.visual-quiz-card,.planner-hero,.coach-hero,.case-hero,.progress i,.eyebrow,.tag,.pill,.profile-avatar{transition:none!important}}
 </style>
 <script id="ponnuMoodThemeController">
 (function(){
