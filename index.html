@@ -1382,4 +1382,48 @@ body{background:#111113;color:#f6f5f8}
   refreshProfile();
 })();
 </script>
+
+<style id="ponnuMoodThemeStyles">
+:root{--mood-accent:#79e0c0;--mood-accent-soft:#173b36;--mood-glow:#173b36}
+body{transition:background-color .35s ease,color .35s ease}
+body[data-mood-theme] .hero{background:linear-gradient(145deg,var(--mood-hero-a),var(--mood-hero-b) 72%)!important}
+body[data-mood-theme] .hero:before{background:radial-gradient(40% 50% at 20% 25%,var(--mood-glow),transparent 70%),radial-gradient(45% 55% at 85% 20%,var(--mood-accent-soft),transparent 70%),radial-gradient(50% 60% at 60% 95%,var(--mood-hero-b),transparent 70%)!important}
+body[data-mood-theme] .eyebrow,body[data-mood-theme] .tab.active,body[data-mood-theme] .subject.active,body[data-mood-theme] .finish-card h3{color:var(--mood-accent)!important}
+body[data-mood-theme] .btn:not(.secondary){background:var(--mood-accent)!important;color:#171820!important}
+body[data-mood-theme] .tab.active,body[data-mood-theme] .subject.active,body[data-mood-theme] .option.selected{background:var(--mood-accent-soft)!important;border-color:var(--mood-accent)!important}
+body[data-mood-theme] .panel,body[data-mood-theme] .stat,body[data-mood-theme] .bd-module,body[data-mood-theme] .sidebox,body[data-mood-theme] .option,body[data-mood-theme] .subject,body[data-mood-theme] .profile-menu,body[data-mood-theme] .home-hub,body[data-mood-theme] .visual-quiz-card,body[data-mood-theme] .planner-hero,body[data-mood-theme] .coach-hero,body[data-mood-theme] .case-hero,body[data-mood-theme] .mood-home{border-color:var(--mood-line)!important}
+body[data-mood-theme] .panel,body[data-mood-theme] .stat,body[data-mood-theme] .bd-module,body[data-mood-theme] .sidebox,body[data-mood-theme] .option,body[data-mood-theme] .subject{background-color:var(--mood-surface)!important}
+body[data-mood-theme] .progress i{background:var(--mood-accent)!important}
+body[data-mood-theme] .profile-avatar{background:linear-gradient(135deg,var(--mood-accent),var(--mood-glow))!important}
+body[data-mood-theme] .mood-home,body[data-mood-theme] .finish-card{background:linear-gradient(130deg,var(--mood-accent-soft),var(--mood-surface))!important}
+</style>
+<script id="ponnuMoodThemeController">
+(function(){
+  const themes={
+    great:{accent:"#ffc16b",soft:"#49301f",glow:"#b66b3d",bg:"#17120f",surface:"#211a17",line:"#60442f",heroA:"#39251e",heroB:"#211a25"},
+    good:{accent:"#79dfc0",soft:"#173b36",glow:"#347d70",bg:"#101a19",surface:"#172421",line:"#31574d",heroA:"#183b34",heroB:"#1b2936"},
+    okay:{accent:"#91c5ff",soft:"#1d3552",glow:"#477bb0",bg:"#101722",surface:"#192536",line:"#344d69",heroA:"#1d3550",heroB:"#20283b"},
+    low:{accent:"#c2a8f4",soft:"#342747",glow:"#8265a8",bg:"#171321",surface:"#211b2b",line:"#514064",heroA:"#382a48",heroB:"#241f36"},
+    stressed:{accent:"#a8d6b5",soft:"#203b31",glow:"#527d62",bg:"#111914",surface:"#1b261f",line:"#3c5945",heroA:"#203d32",heroB:"#202e32"},
+    tired:{accent:"#e4b58c",soft:"#403027",glow:"#986d53",bg:"#191512",surface:"#25201c",line:"#584638",heroA:"#3b2a24",heroB:"#28232c"}
+  };
+  function applyMoodTheme(mood){
+    const t=themes[mood];
+    const root=document.documentElement;
+    if(!t){root.removeAttribute("data-mood-theme");document.body.removeAttribute("data-mood-theme");return;}
+    root.dataset.moodTheme=mood;
+    document.body.dataset.moodTheme=mood;
+    Object.entries({"--mint":t.accent,"--blue":t.accent,"--pink":t.accent,"--bg":t.bg,"--panel":t.surface,"--panel2":t.surface,"--line":t.line,"--mood-accent":t.accent,"--mood-accent-soft":t.soft,"--mood-glow":t.glow,"--mood-surface":t.surface,"--mood-line":t.line,"--mood-hero-a":t.heroA,"--mood-hero-b":t.heroB}).forEach(([k,v])=>root.style.setProperty(k,v));
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content",t.bg);
+    document.body.style.background="radial-gradient(ellipse at 15% -10%,"+t.glow+"55,transparent 43%),var(--bg)";
+  }
+  const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+  const mood=saved?.moodLog?.[today()]?.mood;
+  applyMoodTheme(mood||"");
+  document.getElementById("moodOptions")?.addEventListener("click",event=>{
+    const choice=event.target.closest("[data-mood]");
+    if(choice)applyMoodTheme(choice.dataset.mood);
+  });
+})();
+</script>
 </body></html>
