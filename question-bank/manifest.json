@@ -4,7 +4,7 @@
   "target_questions": 100000,
   "currently_embedded_legacy_questions": 57,
   "approved_remote_questions": 0,
-  "draft_candidates": 117,
+  "draft_candidates": 127,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -47,6 +47,18 @@
       "path": "question-bank/batches/draft-community-screening-007.json",
       "subject": "Community Medicine",
       "topic": "Biostatistics and screening",
+      "reference_alignment": "Park's Textbook of Preventive and Social Medicine by K. Park",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "question_count": 10,
+      "medical_review_status": "pending"
+    },
+    {
+      "batch_id": "draft-community-communicable-008",
+      "path": "question-bank/batches/draft-community-communicable-008.json",
+      "subject": "Community Medicine",
+      "topic": "Communicable diseases",
       "reference_alignment": "Park's Textbook of Preventive and Social Medicine by K. Park",
       "status": "draft",
       "rights_status": "pending",
