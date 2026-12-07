@@ -226,7 +226,7 @@
       "a": 1,
       "x": "The standard error of the mean is SD divided by the square root of the sample size: 12 divided by √36, or 12/6 = 2 units.",
       "w": [
-        "0.33 results from reversing the ratio and is not the standard error.",
+        "0.33 results from dividing 12 by the sample size (36). The denominator should be the square root of 36.",
         "6 is the square root of the sample size, not the standard error; the SD must be divided by it.",
         "12 is the standard deviation itself, not the standard error of the mean."
       ],
