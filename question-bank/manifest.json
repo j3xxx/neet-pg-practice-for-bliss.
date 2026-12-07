@@ -4,7 +4,7 @@
   "target_questions": 100000,
   "currently_embedded_legacy_questions": 57,
   "approved_remote_questions": 0,
-  "draft_candidates": 77,
+  "draft_candidates": 97,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -12,6 +12,18 @@
       "batch_id": "draft-abdominal-anatomy-004",
       "path": "question-bank/batches/draft-abdominal-anatomy-004.json",
       "subject": "Anatomy",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "question_count": 20,
+      "medical_review_status": "pending"
+    },
+    {
+      "batch_id": "draft-community-epidemiology-005",
+      "path": "question-bank/batches/draft-community-epidemiology-005.json",
+      "subject": "Community Medicine",
+      "topic": "Epidemiology and study designs",
+      "reference_alignment": "Park's Textbook of Preventive and Social Medicine by K. Park",
       "status": "draft",
       "rights_status": "pending",
       "permission_verified": false,
