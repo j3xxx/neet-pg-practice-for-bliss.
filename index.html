@@ -652,7 +652,7 @@ body[data-mood-theme] .hero,body[data-mood-theme] .today-focus,body[data-mood-th
   <p class="topic-browser-hint">Topics with questions are ready to practise. Topics marked “Planned” are mapped but still need questions.</p>
   <div id="topicBrowserContent" class="topic-browser-content"></div>
  </div>
-</details><div class="meta" id="qMeta"></div><div class="question" id="qText" tabindex="-1">Loading your questions…</div><div class="options" id="options"></div><div id="explanation"></div><div class="actions"><button class="btn secondary" id="bookmarkBtn">☆ Bookmark</button><button class="btn secondary" id="skipBtn">Skip</button><button class="btn" id="nextBtn" disabled>Next question →</button></div></div>
+</details><div class="meta" id="qMeta"></div><div class="question" id="qText" tabindex="-1">Loading your questions…</div><div class="options" id="options"></div><p id="practiceAnswerStatus" role="status" aria-live="polite" aria-atomic="true"></p><div id="explanation"></div><div class="actions"><button class="btn secondary" id="bookmarkBtn">☆ Bookmark</button><button class="btn secondary" id="skipBtn">Skip</button><button class="btn" id="nextBtn" disabled>Next question →</button></div></div>
 <div id="listView" class="hidden"><h3 id="listTitle">Your collection</h3><div id="listContent"></div></div>
 <div id="progressView" class="hidden"><h3>Your progress</h3><div id="progressContent"></div></div><div id="coachView" class="hidden"><div id="coachContent"></div></div><div id="casesView" class="hidden"><div id="casesContent"></div></div><div id="plannerView" class="hidden"><div id="plannerContent"></div></div><div id="roadmapView" class="hidden"><div id="roadmapContent"></div></div><div id="flashLibraryView" class="hidden"><div id="flashLibraryContent"></div></div><div id="mockView" class="hidden"><div id="mockContent"></div></div>
 <div id="exploreView" class="hidden"><h3>Your little study corner ✨</h3><p class="explore-intro">A few ways to learn beyond answering MCQs. Pick a corner and explore at your own pace.</p><div id="exploreContent"></div></div>
@@ -930,10 +930,37 @@ function matchingPracticeQuestions(){
   });
 }
 function current(){return pool[index]}
-function renderQuestion(){let x=current();chosen=null;answered=false;$("bookmarkBtn").disabled=!x;$("explanation").innerHTML="";$("nextBtn").disabled=true;$("skipBtn").disabled=false;if(!x){$("skipBtn").disabled=true;$("qMeta").innerHTML="";$("qText").textContent="No questions match those filters. Try another subject or search."; $("options").innerHTML="";return}
+function renderQuestion(){let x=current();chosen=null;answered=false;$("bookmarkBtn").disabled=!x;$("explanation").innerHTML="";$("practiceAnswerStatus").textContent="";$("nextBtn").disabled=true;$("skipBtn").disabled=false;if(!x){$("skipBtn").disabled=true;$("qMeta").innerHTML="";$("qText").textContent="No questions match those filters. Try another subject or search."; $("options").innerHTML="";return}
 $("qMeta").innerHTML='<span class="tag">'+esc(x.s)+'</span><span class="tag">'+esc(x.t)+'</span><span class="tag">'+esc(Array.isArray(x.e)?x.e.join(' + '):x.e)+'</span><span class="tag gold">'+esc(x.d)+'</span>'+(x.reviewStatus==="ai_draft"?'<span class="tag" style="border-color:#d99b55;color:#f3c78e">SUPPLEMENTARY AI DRAFT · NOT CLINICIAN-REVIEWED</span>':'<span class="tag">Existing practice question</span>');
 $("qText").textContent=x.q;$("options").innerHTML="";x.o.forEach((o,i)=>{let b=document.createElement("button");b.type="button";b.className="option";b.dataset.answerIndex=String(i);b.setAttribute("aria-label","Option "+String.fromCharCode(65+i)+": "+o);b.innerHTML='<span class="letter">'+String.fromCharCode(65+i)+'</span><span>'+esc(o)+'</span>';b.onclick=()=>answer(i);$("options").append(b)});
 $("bookmarkBtn").textContent=saved.bookmarks.includes(x.id)?"★ Bookmarked":"☆ Bookmark";syncSubjectPicker()}
+function practiceOptionLabel(question, index){
+ return String.fromCharCode(65+index)+". "+question.o[index];
+}
+function renderPracticeFeedback(question, picked, reaction){
+ const correct=picked===question.a;
+ const result=correct?"Correct":"Incorrect";
+ const rightAnswer=practiceOptionLabel(question,question.a);
+ const chosenAnswer=practiceOptionLabel(question,picked);
+ const notes=Array.isArray(question.w)?question.w:[];
+ const others=question.o.map((_,index)=>index).filter(index=>index!==question.a);
+ // These legacy notes include a rationale for every option, including the answer.
+ const optionNotes=question.id===48&&notes.length===question.o.length
+  ?others.map(index=>notes[index])
+  :notes;
+ const mapped=optionNotes.length===others.length&&optionNotes.every(note=>typeof note==="string"&&note.trim());
+ const items=mapped
+  ?optionNotes.map((note,index)=>'<li><b class="practice-option-label">'+esc(practiceOptionLabel(question,others[index]))+'</b><p>'+esc(note)+'</p></li>')
+  :notes.filter(note=>typeof note==="string"&&note.trim()).map(note=>'<li><p>'+esc(note)+'</p></li>');
+ $("explanation").innerHTML='<section class="practice-feedback" aria-labelledby="practiceFeedbackTitle">'+
+  '<h4 id="practiceFeedbackTitle" class="practice-answer-result '+(correct?'is-correct':'is-incorrect')+'">'+result+'</h4>'+
+  '<p class="practice-correct-option"><strong>Correct answer</strong> '+esc(rightAnswer)+'</p>'+
+  (correct?'':'<p class="practice-chosen-option"><strong>Your choice</strong> '+esc(chosenAnswer)+'</p>')+
+  '<p class="practice-answer-reason">'+esc(question.x)+'</p>'+
+  (items.length?'<h5>'+(mapped?'Why the other options are incorrect':'Notes on the other options')+'</h5><ul class="practice-distractors">'+items.join("")+'</ul>':'')+
+  '<p class="practice-reaction">'+esc(reaction)+'</p></section>';
+ $("practiceAnswerStatus").textContent=result+". Correct answer "+rightAnswer+"."+(correct?"":" Your choice "+chosenAnswer+".");
+}
 let lastReaction="",roastDeck=[];
 function answer(i){if(answered||!current())return;let x=current();answered=true;chosen=i;if(!startedAt){startedAt=Date.now();timerInt=setInterval(()=>{let s=Math.floor((Date.now()-startedAt)/1000);$("timer").textContent=fmtTime(s)},250)}
 let ok=i===x.a;const planDay=plannerDay();planDay.mcqs=(planDay.mcqs||0)+1;runAnswered++;if(ok)runCorrect++;saved.attempts[x.id]=ok;const prior=saved.reviewCards[x.id]||{streak:0};const streak=ok?(prior.streak||0)+1:0;const intervals=[1,3,7,14,30];const intervalDays=ok?intervals[Math.min(streak-1,intervals.length-1)]:1;saved.reviewCards[x.id]={streak,intervalDays,due:Date.now()+intervalDays*86400000,lastResult:ok};if(!ok&&!saved.mistakes.includes(x.id))saved.mistakes.push(x.id);if(ok)saved.mistakes=saved.mistakes.filter(id=>id!==x.id);persist();session++;[...$("options").children].forEach((b,j)=>{b.disabled=true;if(j===x.a)b.classList.add("correct");else if(j===i)b.classList.add("wrong")});
@@ -950,7 +977,7 @@ const poolOfReactions=ok=>ok?cheers:roasts;
 if(!ok&&!roastDeck.length)roastDeck=[...roasts].sort(()=>Math.random()-.5);
 const availableReactions=ok?poolOfReactions(ok).filter(line=>line!==lastReaction):roastDeck;
 const reaction=availableReactions[Math.floor(Math.random()*availableReactions.length)]||poolOfReactions(ok)[0];
-lastReaction=reaction;if(!ok)roastDeck=roastDeck.filter(line=>line!==reaction);$("explanation").innerHTML='<div class="reaction-banner '+(ok?'good':'')+'">'+reaction+'</div><div class="explain"><h4>'+(ok?"Correct answer 🎉":"Let’s learn from this one")+'</h4><p>'+esc(x.x)+'</p><p><b>Why the other options are incorrect:</b></p>'+x.w.map(w=>'<p>• '+esc(w)+'</p>').join("")+'</div>';$("nextBtn").disabled=false;$("nextBtn").textContent=index===pool.length-1?"Finish set ✓":"Next question →"}
+lastReaction=reaction;if(!ok)roastDeck=roastDeck.filter(line=>line!==reaction);renderPracticeFeedback(x,i,reaction);$("nextBtn").disabled=false;$("nextBtn").textContent=index===pool.length-1?"Finish set ✓":"Next question →"}
 function fmtTime(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
 function stopTimer(){if(timerInt){clearInterval(timerInt);timerInt=null}if(startedAt){let elapsed=Math.floor((Date.now()-startedAt)/1000);$("timer").textContent=fmtTime(elapsed)}startedAt=null}
 function finishSet(){
@@ -968,7 +995,7 @@ function finishSet(){
  const heading=misses===0?tier.title:tier.title;
  $("qMeta").innerHTML='<span class="tag">SET COMPLETE</span><span class="tag gold">'+total+' answered</span><span class="tag">'+misses+' mistakes</span>';
  $("qText").innerHTML='<div class="finish-card"><h3>'+heading+'</h3><p>'+message+'</p><div class="finish-stats"><div><strong>'+correct+'/'+total+'</strong><span>CORRECT</span></div><div><strong>'+accuracy+'%</strong><span>ACCURACY</span></div><div><strong>'+misses+'</strong><span>MISTAKES</span></div></div><p class="finish-coach-line">'+(misses?"Roast aside, review those mistakes before starting the next set.":"Perfect set. Try another one while that brain is warmed up.")+'</p><div class="finish-actions"><button class="btn" id="againBtn">Another set ↻</button><button class="btn secondary" id="reviewBtn">Review mistakes</button><button class="btn secondary" id="practiceAgainBtn">Back to practice</button></div></div>';
- $("options").innerHTML="";$("explanation").innerHTML="";$("nextBtn").disabled=true;$("nextBtn").textContent="Set complete";$("skipBtn").disabled=true
+ $("options").innerHTML="";$("explanation").innerHTML="";$("practiceAnswerStatus").textContent="";$("nextBtn").disabled=true;$("nextBtn").textContent="Set complete";$("skipBtn").disabled=true
 }
 function startFreshSet(mode){setView(mode==="challenge"?"challenge":"practice");}
 function practiceRotationKey(){
@@ -2903,6 +2930,45 @@ body:has(#blissDashboard:not(.hidden)) #blissAiLauncher {visibility:hidden}
 @media(prefers-reduced-motion:reduce){
  #blissDashboard :is(.study-feature-link,.study-practice):active {transform:none}
 }
+</style>
+
+<style id="practice-answer-feedback">
+#practiceView #practiceAnswerStatus{
+ position:absolute;
+ width:1px;
+ height:1px;
+ padding:0;
+ margin:-1px;
+ overflow:hidden;
+ clip-path:inset(50%);
+ white-space:nowrap;
+}
+#practiceView .practice-feedback{
+ margin-top:14px;
+ padding:16px;
+ border:1px solid var(--mood-line,var(--line));
+ border-radius:16px;
+ background:var(--mood-surface,var(--panel));
+ color:var(--text);
+ overflow-wrap:anywhere;
+}
+#practiceView .practice-feedback h4,
+#practiceView .practice-feedback h5,
+#practiceView .practice-feedback p{margin:0}
+#practiceView .practice-answer-result{font-size:18px;line-height:1.4;margin-bottom:8px!important}
+#practiceView .practice-answer-result.is-correct{color:#8ee7bb}
+#practiceView .practice-answer-result.is-incorrect{color:#ff9dab}
+#practiceView .practice-correct-option,
+#practiceView .practice-chosen-option{font-size:15px;line-height:1.6}
+#practiceView .practice-correct-option strong,
+#practiceView .practice-chosen-option strong{display:block;font-size:13px;color:var(--muted)}
+#practiceView .practice-feedback .practice-chosen-option{margin-top:8px}
+#practiceView .practice-feedback .practice-answer-reason{margin-top:12px;font-size:16px;line-height:1.5}
+#practiceView .practice-feedback h5{margin-top:16px;font-size:14px}
+#practiceView .practice-distractors{display:grid;gap:9px;margin:8px 0 0;padding-inline-start:20px}
+#practiceView .practice-distractors li{padding-inline-start:2px;font-size:14px;line-height:1.5}
+#practiceView .practice-option-label{display:block}
+#practiceView .practice-feedback .practice-reaction{margin-top:14px;color:var(--muted);font-size:14px}
 </style>
 </body>
 </html>
