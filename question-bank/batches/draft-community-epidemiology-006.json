@@ -1,0 +1,343 @@
+{
+  "batch_id": "draft-community-epidemiology-006",
+  "subject": "Community Medicine",
+  "topic": "Epidemiology and study designs",
+  "reference_alignment": "Park's Textbook of Preventive and Social Medicine by K. Park",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "source_register_id": "PROJECT-ORIGINAL-006",
+  "description": "10 original NEET PG and INI-CET Epidemiology and Study Designs questions aligned to Park's concepts. AI-authored drafts pending qualified medical review; excluded from timed mock exams.",
+  "questions": [
+    {
+      "id": "draft-0098",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which measure is calculated using all existing cases in a population at a specified point in time?",
+      "o": [
+        "Incidence proportion",
+        "Point prevalence",
+        "Incidence density",
+        "Case fatality proportion"
+      ],
+      "a": 1,
+      "x": "Point prevalence is the proportion of a population with the disease at a particular point in time.",
+      "w": [
+        "Incidence proportion counts new cases over a defined period.",
+        "Incidence density uses person-time at risk.",
+        "Case fatality proportion uses diagnosed cases as the denominator."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to concepts in Park's Textbook of Preventive and Social Medicine. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0099",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cohort of 1,000 disease-free people is followed for two years; 80 develop the disease. What is the two-year cumulative incidence?",
+      "o": [
+        "0.8%",
+        "4%",
+        "8%",
+        "80%"
+      ],
+      "a": 2,
+      "x": "Cumulative incidence is 80 divided by 1,000, or 8% over the two-year follow-up.",
+      "w": [
+        "0.8% is ten times lower than the calculated risk.",
+        "4% is half the calculated risk.",
+        "80% is ten times higher than the calculated risk."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to concepts in Park's Textbook of Preventive and Social Medicine. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0100",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A defined group of workers is followed from exposure status to the development of occupational asthma. Which design is being used?",
+      "o": [
+        "Case-control",
+        "Cohort",
+        "Case series",
+        "Ecological"
+      ],
+      "a": 1,
+      "x": "A cohort design classifies participants by exposure and follows them to compare outcome occurrence.",
+      "w": [
+        "A case-control study selects participants by outcome status.",
+        "A case series has no unexposed comparison group.",
+        "An ecological study uses group-level rather than individual-level data."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to concepts in Park's Textbook of Preventive and Social Medicine. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0101",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A study selects people with cervical cancer and controls without it, then compares their previous HPV exposure. Which design is this?",
+      "o": [
+        "Prospective cohort",
+        "Case-control",
+        "Cross-sectional",
+        "Community trial"
+      ],
+      "a": 1,
+      "x": "Case-control studies select participants based on outcome status and assess previous exposures.",
+      "w": [
+        "A prospective cohort starts with exposure classification and follows outcomes.",
+        "A cross-sectional study assesses exposure and outcome at roughly the same time.",
+        "A community trial assigns an intervention to groups."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to concepts in Park's Textbook of Preventive and Social Medicine. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0102",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A case-control study reports an odds ratio of 3.0 for an exposure and a rare disease. Which interpretation is most appropriate?",
+      "o": [
+        "The odds of exposure among cases are three times those among controls",
+        "The incidence is exactly three times higher in exposed people",
+        "Three percent of exposed people develop disease",
+        "The exposure is proven to cause disease"
+      ],
+      "a": 0,
+      "x": "The odds ratio compares the odds of exposure among cases with the odds among controls. For a rare disease it may approximate a risk ratio under appropriate assumptions.",
+      "w": [
+        "A case-control design does not directly estimate incidence in exposed individuals.",
+        "An odds ratio is not an absolute percentage risk.",
+        "An association alone does not prove causation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to concepts in Park's Textbook of Preventive and Social Medicine. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0103",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A screening programme detects cancer earlier but does not change the date of death. Survival measured from diagnosis appears longer. What is this called?",
+      "o": [
+        "Length-time bias",
+        "Lead-time bias",
+        "Recall bias",
+        "Confounding"
+      ],
+      "a": 1,
+      "x": "Lead-time bias creates an apparent increase in survival from diagnosis because diagnosis occurs earlier, even though death is not delayed.",
+      "w": [
+        "Length-time bias favours detection of slowly progressing disease.",
+        "Recall bias concerns inaccurate recollection of past exposures.",
+        "Confounding is distortion by a third variable associated with exposure and outcome."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to concepts in Park's Textbook of Preventive and Social Medicine. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0104",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A screening test preferentially detects slowly progressing disease because it remains in the detectable preclinical phase for longer. Which bias is involved?",
+      "o": [
+        "Lead-time bias",
+        "Length-time bias",
+        "Selection bias",
+        "Interviewer bias"
+      ],
+      "a": 1,
+      "x": "Length-time bias occurs because slowly progressive disease has a longer detectable preclinical phase and is more likely to be found through screening.",
+      "w": [
+        "Lead-time bias advances diagnosis without changing the time of death.",
+        "Selection bias arises from systematic differences in participant selection.",
+        "Interviewer bias occurs when interviewer behaviour affects data collection."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to concepts in Park's Textbook of Preventive and Social Medicine. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0105",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A test has 95% sensitivity. Which statement best describes this property?",
+      "o": [
+        "95% of people without disease test negative",
+        "95% of people with disease test positive",
+        "95% of positive results are true positives",
+        "The disease prevalence is 95%"
+      ],
+      "a": 1,
+      "x": "Sensitivity is the proportion of people who truly have the disease who test positive: true positives divided by all people with disease.",
+      "w": [
+        "This describes specificity, not sensitivity.",
+        "This describes positive predictive value.",
+        "Sensitivity does not determine disease prevalence."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to concepts in Park's Textbook of Preventive and Social Medicine. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0106",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A test has 98% specificity. What does this mean?",
+      "o": [
+        "98% of diseased people test positive",
+        "98% of non-diseased people test negative",
+        "98% of positive results are true positives",
+        "The false-negative rate is 2%"
+      ],
+      "a": 1,
+      "x": "Specificity is the proportion of people without disease who correctly test negative.",
+      "w": [
+        "This describes sensitivity.",
+        "This describes positive predictive value.",
+        "The false-negative rate is related to sensitivity, not specificity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to concepts in Park's Textbook of Preventive and Social Medicine. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0107",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A screening test has unchanged sensitivity and specificity but is introduced in a population where disease prevalence is much lower. Which change is most likely?",
+      "o": [
+        "Positive predictive value decreases",
+        "Sensitivity necessarily decreases",
+        "Specificity necessarily increases",
+        "Negative predictive value decreases"
+      ],
+      "a": 0,
+      "x": "When prevalence falls, false-positive results make up a larger proportion of all positive results, so positive predictive value generally decreases. Negative predictive value generally increases.",
+      "w": [
+        "Sensitivity is assumed unchanged and is not determined by prevalence.",
+        "Specificity is assumed unchanged and is not determined by prevalence.",
+        "Negative predictive value generally increases as prevalence falls."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to concepts in Park's Textbook of Preventive and Social Medicine. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    }
+  ]
+}
