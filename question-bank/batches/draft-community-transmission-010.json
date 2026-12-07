@@ -1,0 +1,277 @@
+{
+  "batch_id": "draft-community-transmission-010",
+  "subject": "Community Medicine",
+  "reference_alignment": "Park's Textbook of Preventive and Social Medicine, Chapter 3",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "source_register_id": "PROJECT-ORIGINAL-010",
+  "description": "Original NEET PG and INI-CET practice questions on transmission and common-source outbreaks. Pending qualified medical review.",
+  "questions": [
+    {
+      "id": "cm-trans-010-001",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During investigation of a dysentery cluster, houseflies carry Shigella on their legs from waste to cooked food. The organism shows no multiplication or development in the fly. How should the housefly's role be classified?",
+      "o": [
+        "Biological vector",
+        "Mechanical vector",
+        "Inanimate vehicle",
+        "Direct contact between hosts"
+      ],
+      "a": 1,
+      "x": "The fly acts as a mechanical vector. It is a living intermediary that transfers bacteria passively, with no multiplication or developmental change in the fly.",
+      "w": [
+        "A biological vector supports multiplication or development of the agent.",
+        "Inanimate vehicles include contaminated food or water. The question asks about the fly itself.",
+        "Direct contact involves transfer between hosts without the intermediary described here."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park's Textbook of Preventive and Social Medicine, ch. 3, infectious disease epidemiology and disease transmission. CDC, Principles of Epidemiology in Public Health Practice, 3rd ed., lesson 1, section 10: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "cm-trans-010-002",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Several residents with profuse watery diarrhoea have confirmed cholera. They drank from the same contaminated well and had no shared meals. Which transmission category describes the role of the well water?",
+      "o": [
+        "Airborne",
+        "Direct contact",
+        "Biological vector-borne",
+        "Vehicle-borne"
+      ],
+      "a": 3,
+      "x": "Water is an inanimate vehicle. Ingestion of water contaminated with toxigenic Vibrio cholerae transmits the bacterium by the faecal–oral route.",
+      "w": [
+        "Airborne transmission relies on infectious particles suspended in air.",
+        "Direct contact would require transfer without the intervening well water.",
+        "Biological vector-borne transmission requires a living vector in which the agent multiplies or develops."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park's Textbook of Preventive and Social Medicine, ch. 3, infectious disease epidemiology and disease transmission. CDC, Principles of Epidemiology in Public Health Practice, 3rd ed., lesson 1, section 10: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html WHO, Cholera outbreaks: https://www.who.int/news-room/questions-and-answers/item/cholera-outbreaks",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "cm-trans-010-003",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Following one hostel dinner, acute gastroenteritis onsets rise sharply, cluster within one incubation period and then taper. Investigators find no later waves. Which epidemic pattern best fits these findings?",
+      "o": [
+        "Continuous common-source",
+        "Propagated",
+        "Point-source",
+        "Intermittent common-source"
+      ],
+      "a": 2,
+      "x": "A point-source outbreak follows a brief exposure to a shared source. The single meal and compressed range of onsets distinguish this pattern from longer or repeated exposure.",
+      "w": [
+        "A continuous common source exposes people over a sustained period, generally producing a wider onset distribution.",
+        "A propagated outbreak involves transmission between persons and may show successive waves.",
+        "An intermittent common source produces exposure on separate occasions with gaps between them."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park's Textbook of Preventive and Social Medicine, ch. 3, infectious disease epidemiology and disease transmission. CDC, Principles of Epidemiology in Public Health Practice, 3rd ed., lesson 1, section 11: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section11.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "cm-trans-010-004",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "New hepatitis B infections are linked to reuse of syringes at an outpatient clinic. Which route and portal of entry best describe the patients' exposure?",
+      "o": [
+        "Food-borne spread through the gastrointestinal tract",
+        "Percutaneous blood-borne spread via injection",
+        "Vertical spread during delivery",
+        "Droplet spread through respiratory mucosa"
+      ],
+      "a": 1,
+      "x": "Reuse of blood-contaminated syringes can transfer hepatitis B virus through a puncture in the skin. This is percutaneous, blood-borne exposure.",
+      "w": [
+        "Ingested contaminated food enters the gastrointestinal tract and does not explain the injection-associated cluster.",
+        "Vertical transmission describes transmission from mother to child, including at delivery.",
+        "Respiratory droplets do not explain blood exposure through reused injection equipment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park's Textbook of Preventive and Social Medicine, ch. 3, infectious disease epidemiology and disease transmission. WHO, Hepatitis B, transmission: https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "cm-trans-010-005",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After a catered workshop, 24 of 40 attendees who ate a side dish and 6 of 60 who skipped it developed gastroenteritis. Which statement correctly reports the observed absolute difference in attack rates?",
+      "o": [
+        "There were 18 percentage points more illness among people who ate the dish",
+        "There were 6 percentage points more illness among people who ate the dish",
+        "There were 50 more cases per 100 attendees who ate the dish compared with 100 who skipped it",
+        "There were 83 more cases per 100 attendees who ate the dish compared with 100 who skipped it"
+      ],
+      "a": 2,
+      "x": "The exposed attack rate is 24/40 = 60%, and the unexposed attack rate is 6/60 = 10%. The observed difference is 50 percentage points, or 50 additional cases per 100 people on the same scale. This crude comparison does not establish that the dish caused the excess.",
+      "w": [
+        "Subtracting raw case counts gives 18 cases. The groups have different sizes, so the difference in counts is not the difference in attack rates.",
+        "Dividing the two attack rates gives a risk ratio of 6, which is a relative measure without percentage-point units.",
+        "About 83% is the fraction obtained by dividing the risk difference by the exposed attack rate. The stem asks for the absolute difference."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "K. Park, Park's Textbook of Preventive and Social Medicine, ch. 3, infectious disease epidemiology and disease transmission. CDC Field Epidemiology Manual, Analyzing and Interpreting Data: https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "cm-trans-010-006",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In one transmission chain, bacteria from an infected person's stool reach a salad by passive carriage on a fly. Several diners become ill after eating the salad. Which pair correctly identifies the contaminated salad and the portal of entry in the diners, respectively?",
+      "o": [
+        "Vehicle and gastrointestinal tract",
+        "Vector and gastrointestinal tract",
+        "Vehicle and respiratory mucosa",
+        "Reservoir and intact skin"
+      ],
+      "a": 0,
+      "x": "The salad is the inanimate medium that conveys the bacteria to the diners. After ingestion, entry is through the gastrointestinal tract. The fly is the mechanical vector that contaminated the salad.",
+      "w": [
+        "A vector is a living intermediary. The salad plays the role of a vehicle.",
+        "The salad is a vehicle, but eating it introduces the bacteria into the gastrointestinal tract.",
+        "The stem identifies the salad as the immediate vehicle. It does not identify it as the usual habitat of the organism. The diners are exposed by ingestion."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park's Textbook of Preventive and Social Medicine, ch. 3, infectious disease epidemiology and disease transmission. CDC, Principles of Epidemiology in Public Health Practice, 3rd ed., lesson 1, section 10: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "cm-trans-010-007",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a hostel cluster of shigellosis, first cases follow one shared evening meal. Several days later, cases occur among roommates who did not attend the meal and whose only identified exposure was contact with those first patients. What epidemic pattern best explains both groups?",
+      "o": [
+        "Continuous common-source exposure",
+        "Intermittent common-source exposure",
+        "Mixed outbreak with initial common-source exposure and secondary person-to-person spread",
+        "Single point-source exposure accounting for all cases"
+      ],
+      "a": 2,
+      "x": "A mixed outbreak combines an initial common-source cluster with subsequent spread between people. The exposure histories support a second transmission mechanism among the roommates.",
+      "w": [
+        "A continuous source would expose people repeatedly or over an extended period. The later cases are linked to contact with earlier patients.",
+        "An intermittent source produces episodes of exposure to the same source. These roommates report a different type of exposure.",
+        "A point-source exposure accounts for the first cluster. The roommate cases are better explained by a second transmission mechanism."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park's Textbook of Preventive and Social Medicine, ch. 3, infectious disease epidemiology and disease transmission. CDC, Principles of Epidemiology in Public Health Practice, 3rd ed., lesson 1, section 11: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section11.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "cm-trans-010-008",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During a foodborne outbreak investigation, every attendee can be classified by food exposures and subsequent illness. A dessert and a garnish were usually eaten together. Among attendees who skipped the garnish, illness risk is similar in dessert eaters and non-eaters. What is the most useful next comparison for evaluating the dessert's independent association?",
+      "o": [
+        "Compare the total number ill among dessert eaters with the total number ill among non-eaters",
+        "Compare dessert-specific attack rates within each garnish-exposure stratum",
+        "Compare onset times only among attendees who ate both items",
+        "Calculate the case-fatality proportion among dessert eaters"
+      ],
+      "a": 1,
+      "x": "Stratifying by garnish exposure allows comparison of dessert eaters and non-eaters at the same level of garnish exposure. Co-consumption can confound the crude dessert association. Each stratum needs enough people with and without dessert exposure to support an interpretable comparison.",
+      "w": [
+        "Raw counts omit the numbers exposed and unexposed and can mislead when the groups differ in size.",
+        "Restricting to people who ate both items removes the comparison groups needed to distinguish the foods.",
+        "Case fatality measures severity among cases and does not compare illness risk by food exposure."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park's Textbook of Preventive and Social Medicine, ch. 3, infectious disease epidemiology and disease transmission. CDC Field Epidemiology Manual, Analyzing and Interpreting Data: https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    }
+  ]
+}

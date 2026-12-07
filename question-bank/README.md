@@ -2,10 +2,10 @@
 
 ## Target and current state
 - Target: **17,700 questions**: 100 questions for each of the 177 planned topic headings across 19 NEET PG subjects.
-- Existing embedded bank: 57 questions in the inspected `main` branch.
-- Draft question candidates: **166** original questions staged across the topic map; all are marked `draft` and `medical_review_status: pending`.
+- Existing embedded bank: 87 questions.
+- Draft question candidates: **134** distinct supplementary questions in practice; all are marked `draft` and `medical_review_status: pending`.
 - Approved remote questions currently published: 0.
-- The 166 candidates are intended for the regular practice pool as clearly labelled supplementary AI drafts, subject to the app's draft loader. They are excluded from timed mock scoring and must not be treated as clinician-verified material.
+- The 134 supplementary questions are intended for the regular practice pool as clearly labelled supplementary AI drafts, subject to the app's draft loader. They are excluded from timed mock scoring and must not be treated as clinician-verified material.
 - The topic coverage blueprint is `question-bank/topic-map.json` and lists 177 topic headings across all 19 subjects. It is a planning map, not an official exam weighting or a claim that every subtopic already has questions.
 
 ## Format
@@ -36,7 +36,7 @@ Only add a shard to `manifest.json` after validation and approval. The browser l
 ## Validator
 Run:
 ```bash
-node scripts/validate-question-bank.mjs question-bank/batches/seed-draft-001.json
+node scripts/validate-question-bank.mjs
 ```
 The validator checks structure, unique IDs, answer indices, explanation/distractor coverage, subject names and publication/rights gates. A draft batch is valid to stage but cannot be published.
 
@@ -52,7 +52,7 @@ The validator checks structure, unique IDs, answer indices, explanation/distract
 ## Supplementary AI-draft practice
 The current app separates general practice material from verified mock-eligible questions:
 - Existing practice questions are part of the ordinary practice bank.
-- The 166 original draft candidates carry a visible `SUPPLEMENTARY AI DRAFT · NOT CLINICIAN-REVIEWED` label. They can be used for additional concept practice, but their answer keys and explanations still require qualified review.
+- The 134 original supplementary drafts carry a visible `SUPPLEMENTARY AI DRAFT · NOT CLINICIAN-REVIEWED` label. They can be used for additional concept practice, but their answer keys and explanations still require qualified review.
 
 The timed mock engine now requires explicit `medical_review_status=approved`, `publication_status=published`, verified usage rights and permission evidence. This excludes AI drafts and older embedded questions that lack review records. A third-party coaching question can enter a timed mock only when the licence covers the intended hosting/display and the item has passed medical review. Never mark a question approved without a qualified clinician checking the stem, keyed answer, distractors and explanation.
 
@@ -71,7 +71,8 @@ At 17,700 questions, keep files sharded and avoid a single monolithic JSON file.
 The NEET PG Analyzer reference demonstrates useful topic-level study intelligence: recurrence, year-wise trends, due-for-return signals, high-yield concepts and links from topic insights into question practice. Treat any third-party memory-based recall statistics as uncertain and non-official. This app should build its own transparent analytics from properly sourced, rights-cleared and reviewed data; do not copy recall question text or present forecasts as guarantees.
 
 
-## Latest expansion
-- `draft-multisubject-expansion-009.json` adds 39 original draft questions across 13 topic areas in 10 subjects (IDs `draft-0128`–`draft-0166`).
-- These questions are pending qualified medical review and are excluded from timed mock exams.
-- Current inventory: 166 draft candidates, 57 embedded legacy questions, 0 approved remote questions. The 177-topic target remains 100 per topic; actual per-topic coverage should be measured from the batches rather than inferred from the total count.
+## Community Medicine expansion
+
+Batch 010 adds eight original questions on routes of transmission and outbreak investigation. The bank contains 221 distinct practice stems and zero approved timed-mock questions. The 39 records in batch 009 are quarantined because their incorrect-option explanations and question types fail validation.
+
+Run `node scripts/validate-question-bank.mjs --all-files` to inspect quarantined files as well as active batches.

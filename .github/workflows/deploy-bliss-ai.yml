@@ -3,6 +3,7 @@ name: Deploy Bliss AI Edge Function
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - "supabase/functions/bliss-ai/**"
       - "supabase/config.toml"
