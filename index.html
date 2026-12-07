@@ -550,7 +550,7 @@ body[data-mood-theme] .hero,body[data-mood-theme] .today-focus,body[data-mood-th
 <main class="app">
 <header class="top"><div class="brand"><div class="logo">✚</div><div><h1>PONNU'S NEET PG PRACTICE STUDIO</h1></div></div><div class="top-actions"><div class="pill">✦ YOUR DAILY EDGE</div><div class="profile-wrap" id="profileDetails"><button type="button" class="profile-trigger" id="profileToggle" aria-label="Open your profile" aria-controls="profileMenu" aria-expanded="false"><span class="profile-avatar" id="profileAvatar">👤</span><span class="profile-trigger-label">Profile</span><span class="profile-chevron">⌄</span></button><section class="profile-menu" id="profileMenu" aria-label="Your profile and quick access"><div class="profile-menu-head"><div class="profile-avatar large" id="profileMenuAvatar">P</div><div class="profile-identity"><strong id="profileMenuName">Ponnu</strong><span id="profileMenuEmail">Your study account</span><small id="profileMenuStatus">Cloud profile</small></div></div><div class="profile-mini-stats"><div><strong id="profileQuestions">0</strong><span>Attempted</span></div><div><strong id="profileAccuracy">0%</strong><span>Accuracy</span></div><div><strong id="profileBookmarks">0</strong><span>Saved</span></div></div><div class="profile-menu-label">QUICK ACCESS</div><div class="profile-links"><button type="button" data-profile-view="progress"><span>📊</span>Study progress</button><button type="button" data-profile-view="bookmarks"><span>⭐</span>Bookmarks</button><button type="button" data-profile-view="mistakes"><span>📝</span>Mistake notebook</button><button type="button" data-profile-view="planner"><span>📅</span>Study planner</button><button type="button" data-profile-view="flashlib"><span>🗂️</span>Flashcard library</button><button type="button" data-profile-view="review"><span>🔁</span>Revision due</button><button type="button" data-profile-view="mock"><span>⏱️</span>Mock exam</button><button type="button" data-profile-view="cases"><span>🩺</span>Clinical cases</button><button type="button" data-profile-view="coach"><span>🧠</span>Performance coach</button><button type="button" data-profile-view="challenge"><span>⚡</span>Daily 20</button></div><div class="profile-menu-footer"><span>☁️ Progress syncs to this account</span><button type="button" id="profileSignOut">Sign out</button></div></section></div></div></div></header>
 
-<section class="welcome-strip"><h2 id="welcomeGreeting">Good morning, Ponnu ☀️</h2><p>Your learning, priorities and next steps in one place.</p></section>
+<section class="welcome-strip"><h2 id="welcomeGreeting">Good morning, Ponnu ☀️</h2></section>
  <section class="home-reminders" aria-label="Daily encouragement and study reminders">
   <article class="home-reminder"><div class="hr-label">💛 A GENTLE REMINDER FOR TODAY</div><h3 id="gentleReminderTitle">One step at a time.</h3><p id="gentleReminderText">You do not have to do everything today. A little progress is still progress.</p></article>
   <article class="home-reminder study"><div class="hr-label">📚 TODAY'S STUDY REMINDER</div><h3 id="studyReminderTitle">A small session counts.</h3><p id="studyReminderText">Try 20 MCQs, review a few mistakes, and take a proper break.</p><button id="studyReminderBtn" type="button">Open study planner ↗</button></article>
@@ -1964,12 +1964,21 @@ body{background:#111113;color:#f6f5f8}
   dashboard.setAttribute("aria-label","Personal study dashboard");
   dashboard.innerHTML=
     '<div class="bd-head"><div><div class="bd-kicker">YOUR STUDY SPACE</div><h2 id="bdGreeting">A little progress goes a long way ✨</h2><p id="bdSubline">Your learning, priorities and next steps in one place.</p></div><div class="bd-date" id="bdDate"></div></div>'+
-    '<div id="bdMoodSlot"></div><div id="bdStatsSlot"></div>'+
-    '<section class="bd-workspace"><div class="bd-workspace-head"><h3>Study today</h3></div><div class="bd-workspace-grid">'+
-      '<button class="bd-module bd-module-featured" type="button" data-bd-action="practice"><span>📚</span><b>Start practising</b><small>Choose a subject and chapter</small></button>'+
-      '<button class="bd-module bd-module-cases" type="button" data-bd-action="cases"><span>🩺</span><b>Clinical Cases</b><small>Case-based reasoning</small></button>'+
-      '<button class="bd-module bd-module-mock" type="button" data-bd-action="mock"><span>📝</span><b>Mock Exams</b><small>Timed exam simulator</small></button>'+
-      '</div><h4 class="bd-tools-title">Study tools</h4><div class="bd-workspace-grid bd-tools-grid"><button class="bd-module" type="button" data-bd-action="flashlib"><span>🧠</span><b>Flashcards</b><small>Active recall & revision</small></button>'+
+    '<div id="bdMoodSlot"></div>'+
+    '<section class="bd-workspace" aria-labelledby="studyTodayTitle">'+
+      '<div class="bd-workspace-head"><h3 id="studyTodayTitle">Study today</h3></div>'+
+      '<div class="study-feature">'+
+        '<button class="study-practice" type="button" data-bd-action="practice">'+
+          '<span class="study-practice-title">Practice<br>by chapter</span>'+
+          '<span class="study-deck" aria-hidden="true"><i></i><i></i><i></i></span>'+
+          '<span class="study-practice-ticket"><span>Start practising</span><span aria-hidden="true">↗</span></span>'+
+        '</button>'+
+        '<div class="study-feature-links">'+
+          '<button class="study-feature-link study-feature-cases" type="button" data-bd-action="cases"><span><b>Clinical cases</b><small>Work through a case</small></span><span aria-hidden="true">↗</span></button>'+
+          '<button class="study-feature-link study-feature-mock" type="button" data-bd-action="mock"><span><b>Timed mocks</b><small>Practise at exam pace</small></span><span aria-hidden="true">↗</span></button>'+
+        '</div>'+
+      '</div><div id="bdStatsSlot"></div>'+
+      '<h4 class="bd-tools-title">Study tools</h4><div class="bd-workspace-grid bd-tools-grid"><button class="bd-module" type="button" data-bd-action="flashlib"><span aria-hidden="true">🧠</span><b>Flashcards</b><small>Active recall & revision</small></button>'+
       '<button class="bd-module" type="button" data-bd-action="review"><span>🔁</span><b>Spaced Revision</b><small>Questions due for review</small></button>'+
       '<button class="bd-module" type="button" data-bd-action="mistakes"><span>✍️</span><b>Mistake Notebook</b><small>Learn from incorrect answers</small></button>'+
       '<button class="bd-module" type="button" data-bd-action="bookmarks"><span>🔖</span><b>Bookmarks</b><small>Your saved questions</small></button>'+
@@ -1984,8 +1993,9 @@ body{background:#111113;color:#f6f5f8}
   hero.insertAdjacentElement("afterend",dashboard);
   const mood=document.getElementById("moodHomeCard");
   const stats=document.querySelector(".stats");
-  /* Mood summary is already placed at the end of the page. */
-  if(stats)dashboard.querySelector("#bdStatsSlot").appendChild(stats);
+  const statsSlot=dashboard.querySelector("#bdStatsSlot");
+  if(stats)statsSlot.appendChild(stats);
+  if(mood)statsSlot.after(mood);
 
   const pad=n=>String(n).padStart(2,"0");
   const dateKey=()=>{const d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());};
@@ -2712,25 +2722,109 @@ dialog.mood-overlay,dialog.mood-result-overlay,dialog.practice-start-overlay {
 dialog:is(.mood-overlay,.mood-result-overlay,.practice-start-overlay)::backdrop {background:transparent}
 :is(#moodOverlay,#moodResultOverlay,#practiceStartOverlay) :is(button,select):focus-visible,
 #blissDashboard .bd-module:focus-visible {outline:2px solid var(--mood-accent,#9ee3d1);outline-offset:3px}
-#blissDashboard .bd-workspace {background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
-#blissDashboard .bd-workspace-head {margin:0 0 16px}
-#blissDashboard .bd-workspace-head h3 {font-size:36px!important;line-height:40px;font-weight:600;letter-spacing:-.035em;margin:0}
-#blissDashboard .bd-workspace-grid {grid-template-columns:2fr 1fr 1fr!important;gap:12px!important}
-#blissDashboard .bd-module {background:#181818!important;border:1px solid #ffffff25!important;border-radius:16px!important;
- box-shadow:none!important;min-height:88px!important;padding:16px!important;transform:none!important;}
-#blissDashboard .bd-workspace-grid:not(.bd-tools-grid) .bd-module {
- min-height:144px!important;justify-content:flex-end;color:#17151b!important;
+body:has(#blissDashboard:not(.hidden)) #blissAiLauncher {visibility:hidden}
+#blissDashboard .bd-workspace {
+ background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;
 }
-#blissDashboard .bd-module-featured {background:var(--mood-accent,#a4e6d4)!important}
-#blissDashboard .bd-module-cases {background:#ffac95!important}
-#blissDashboard .bd-module-mock {background:#f3cf7c!important}
-#blissDashboard .bd-workspace-grid:not(.bd-tools-grid) .bd-module b {font-size:20px!important;line-height:28px}
-#blissDashboard .bd-workspace-grid:not(.bd-tools-grid) .bd-module small {color:#27232b!important;font-size:12px!important}
-#blissDashboard .bd-tools-title {margin:24px 0 12px;font-size:20px;line-height:28px;font-weight:600}
-#blissDashboard .bd-tools-grid {grid-template-columns:repeat(3,minmax(0,1fr))!important}
+#blissDashboard .bd-workspace-head {margin:0 0 16px}
+#blissDashboard .bd-workspace-head h3 {
+ font-size:48px!important;line-height:1;font-weight:600;letter-spacing:-.055em;margin:0;
+}
+#blissDashboard .study-feature {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px}
+#blissDashboard .study-practice {
+ --practice-palette:var(--mood-accent,#a4e6d4);
+ position:relative;isolation:isolate;overflow:hidden;
+ display:grid;align-content:space-between;gap:48px;
+ min-height:248px;min-width:0;width:100%;padding:24px;
+ border:0;border-radius:24px;background:var(--practice-palette);color:#15141a;
+ text-align:left;cursor:pointer;
+}
+#blissDashboard .study-practice-title {
+ position:relative;z-index:1;font-size:48px;line-height:1;font-weight:600;letter-spacing:-.055em;
+}
+#blissDashboard .study-practice-ticket {
+ display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1;
+ min-height:48px;padding:8px 12px 8px 16px;border-radius:12px;background:#faf7ed;color:#16151a;
+ font-size:16px;line-height:24px;font-weight:700;
+}
+.study-practice-ticket > span:last-child,.study-feature-link > span:last-child {
+ display:grid;place-items:center;border-radius:50%;width:32px;height:32px;flex:none;
+ background:#17161b;color:#fff;font-size:18px;line-height:1;
+}
+.study-deck {
+ position:absolute;right:clamp(32px,12%,80px);top:24px;width:76px;height:100px;
+ pointer-events:none;
+}
+.study-deck i {
+ position:absolute;inset:0;border-radius:12px;border:2px solid #1b1920;
+ transform-origin:center 85%;
+}
+.study-deck i:nth-child(1){background:#ff9d86;transform:translate(-10px,12px) rotate(-26deg)}
+.study-deck i:nth-child(2){background:#f5d16e;transform:translate(10px,10px) rotate(22deg)}
+.study-deck i:nth-child(3){background:#faf7ed;transform:rotate(5deg);box-shadow:0 4px 0 #1b1920}
+.study-deck i:last-child::before {
+ content:"";position:absolute;top:16px;left:12px;width:20px;height:2px;
+ background:#1b1920;box-shadow:0 8px #1b1920;
+}
+.study-deck i:last-child::after {
+ content:"?";position:absolute;right:8px;bottom:8px;
+ color:#1b1920;font:600 36px/1 system-ui,sans-serif;
+}
+#blissDashboard .study-feature-links {display:grid;grid-template-rows:1fr 1fr;gap:12px;min-width:0}
+#blissDashboard .study-feature-link {
+ display:flex;align-items:flex-end;justify-content:space-between;gap:8px;min-width:0;min-height:88px;
+ padding:16px;border:0;border-radius:16px;color:#17151b;text-align:left;cursor:pointer;
+}
+#blissDashboard .study-feature-cases {background:#ff9d86}
+#blissDashboard .study-feature-mock {background:#f5d16e}
+#blissDashboard .study-feature-link b {display:block;font-size:20px;line-height:24px;letter-spacing:-.02em}
+#blissDashboard .study-feature-link small {display:block;font-size:12px;line-height:16px;margin-top:4px}
+#blissDashboard :is(.study-feature-link,.study-practice):focus-visible {
+ outline:2px solid #fff;outline-offset:3px;
+}
+#blissDashboard :is(.study-feature-link,.study-practice):active {transform:translateY(1px)}
+#blissDashboard #bdStatsSlot .stats {gap:0;margin:24px 0;border-block:1px solid #ffffff26}
+#blissDashboard #bdStatsSlot .stat {
+ border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;
+ padding:12px 8px!important;
+}
+#blissDashboard #bdStatsSlot .stat + .stat {border-inline-start:1px solid #ffffff26!important}
+#blissDashboard .bd-tools-title {margin:24px 0 8px;font-size:24px;line-height:32px;font-weight:600}
+#blissDashboard .bd-tools-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0 24px!important}
+#blissDashboard .bd-tools-grid .bd-module {
+ position:relative;display:grid!important;grid-template-columns:24px minmax(0,1fr);
+ align-content:center;column-gap:12px!important;row-gap:2px!important;
+ border:0!important;border-bottom:1px solid #ffffff26!important;border-radius:0!important;
+ background:transparent!important;box-shadow:none!important;min-height:64px!important;
+ padding:8px 32px 8px 0!important;transform:none!important;
+}
+#blissDashboard .bd-tools-grid .bd-module > span {grid-row:span 2;align-self:center;background:none!important}
+#blissDashboard .bd-tools-grid .bd-module b {font-size:16px!important;line-height:24px}
+#blissDashboard .bd-tools-grid .bd-module small {font-size:12px!important;line-height:16px}
+#blissDashboard .bd-tools-grid .bd-module::after {
+ content:"";width:8px;height:8px;position:absolute;right:8px;top:calc(50% - 4px);
+ border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg);
+}
 @media(max-width:760px){
- #blissDashboard .bd-workspace-grid,#blissDashboard .bd-tools-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important}
- #blissDashboard .bd-module-featured {grid-column:1/-1}
+ #blissDashboard .bd-workspace-head h3 {font-size:36px!important;line-height:40px}
+ #blissDashboard .study-feature {grid-template-columns:minmax(0,1fr)}
+ #blissDashboard .study-practice {min-height:208px;padding:16px;gap:24px}
+ #blissDashboard .study-practice-title {font-size:36px;line-height:40px}
+ #blissDashboard .study-feature-links {grid-template:1fr / repeat(2,minmax(0,1fr))}
+ #blissDashboard .study-feature-link {padding:12px}
+ #blissDashboard .study-feature-link b {font-size:16px;line-height:20px}
+ #blissDashboard .study-feature-link > span:last-child {width:24px;height:24px;font-size:14px}
+ #blissDashboard #bdStatsSlot .stats {grid-template-columns:repeat(4,minmax(0,1fr))}
+ #blissDashboard #bdStatsSlot .stat strong {font-size:20px}
+ #blissDashboard #bdStatsSlot .stat span {letter-spacing:0;overflow-wrap:anywhere}
+ #blissDashboard .bd-tools-grid {grid-template-columns:minmax(0,1fr)!important}
+}
+@media(max-width:350px){
+ #blissDashboard .study-deck {right:16px;transform:scale(.8);transform-origin:top right}
+ #blissDashboard .study-feature-link {display:grid}
+}
+@media(prefers-reduced-motion:reduce){
+ #blissDashboard :is(.study-feature-link,.study-practice):active {transform:none}
 }
 </style>
 </body>
