@@ -28,3 +28,8 @@ Research date: 6 December 2026. Statuses below are conservative publication deci
 
 ## Required permission evidence fields
 For each third-party licence, record licensor legal name, proof of ownership/authority, exact asset scope, redistribution/public-display rights, commercial-use rights, derivative/editing rights, attribution, territory, term, termination, warranties, indemnity, image rights and signed contract location. Do not mark `permission_verified=true` until reviewed and approved.
+
+## Original practice batches
+
+- `PROJECT-ORIGINAL-011` — 8 independently authored draft questions in `draft-community-nutrition-011`. Individual items document references used for fact checking. Original item text is eligible for labelled practice pending qualified medical review.
+- `PROJECT-ORIGINAL-012` — 8 independently authored draft questions in `draft-anatomy-gi-embryology-012`. Individual items document references used for fact checking. Original item text is eligible for labelled practice pending qualified medical review.

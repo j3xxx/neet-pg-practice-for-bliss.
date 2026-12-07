@@ -1,0 +1,278 @@
+{
+  "batch_id": "draft-anatomy-gi-embryology-012",
+  "subject": "Anatomy",
+  "topic": "General anatomy and embryology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-012",
+  "reference_alignment": "NCBI Bookshelf gastrointestinal embryology, peer-reviewed PubMed and PMC literature, and Merck Manual Professional Edition",
+  "description": "Original AI-authored NEET PG gastrointestinal embryology practice. Reference links support the teaching points. Qualified medical review is pending and these items are excluded from timed mocks.",
+  "questions": [
+    {
+      "id": "an-gi-012-001",
+      "s": "Anatomy",
+      "t": "General anatomy and embryology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "MR cholangiopancreatography shows the pancreatic duct from the body and tail crossing anterior to the common bile duct and opening at the minor papilla. A short duct draining the uncinate process opens separately at the major papilla, with no visible communication between the ducts. Which developmental event failed?",
+      "o": [
+        "Posterior migration of the ventral pancreatic bud",
+        "Fusion of the dorsal and ventral pancreatic duct systems",
+        "Recanalization of the second part of the duodenum",
+        "Development of the cystic portion of the hepatic diverticulum"
+      ],
+      "a": 1,
+      "x": "This is complete pancreas divisum. The duct systems remain separate despite union of the glandular tissue. Most of the pancreas retains dorsal drainage through the minor papilla, while the ventral territory drains through the separate duct at the major papilla.",
+      "w": [
+        "Abnormal ventral bud migration is implicated in annular pancreas, which is defined by pancreatic tissue wrapping around the duodenum.",
+        "Failed duodenal recanalization affects the bowel lumen and can cause an intrinsic web or atresia. It does not account for two separate pancreatic outflow pathways.",
+        "The cystic part of the hepatic diverticulum forms the gallbladder and cystic duct. Its failure would affect these structures rather than pancreatic duct fusion."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice question. Concept references: Development and Congenital Anomalies of the Pancreas, Anatomy Research International, sections 2 and 6 (https://pmc.ncbi.nlm.nih.gov/articles/PMC3335650/).",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "an-gi-012-002",
+      "s": "Anatomy",
+      "t": "General anatomy and embryology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After the umbilical stump separates, a newborn passes a small amount of meconium through an opening at the umbilicus. Contrast introduced into the opening enters the distal ileum. Which embryonic remnant explains this?",
+      "o": [
+        "Patent urachus",
+        "Isolated omphalomesenteric cyst",
+        "Meckel diverticulum with no umbilical connection",
+        "Patent omphalomesenteric duct"
+      ],
+      "a": 3,
+      "x": "The omphalomesenteric, or vitelline, duct temporarily connects midgut and yolk sac. Persistence of its entire lumen leaves an ileoumbilical fistula, explaining both the meconium and direct opacification of the ileum.",
+      "w": [
+        "A patent urachus links the bladder apex to the umbilicus. It can leak urine and would opacify the bladder.",
+        "An isolated cyst results when a central duct segment persists but the connecting ends close. It cannot provide a continuous ileum-to-skin lumen.",
+        "A Meckel diverticulum forms when the ileal end persists. Without an umbilical connection it cannot drain meconium externally."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice question. Concept references: Embryology, Yolk Sac, NCBI Bookshelf (https://www.ncbi.nlm.nih.gov/books/NBK555965/). Surgical treatment of patent omphalomesenteric duct presenting as faecal umbilical discharge, PubMed (https://pubmed.ncbi.nlm.nih.gov/15154582/).",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "an-gi-012-003",
+      "s": "Anatomy",
+      "t": "General anatomy and embryology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A newborn girl has no separate anal opening. Endoscopy demonstrates that urethra, vagina and rectum all join one channel before reaching the perineum. Which process was disrupted?",
+      "o": [
+        "Subdivision of the embryonic cloaca into dorsal anorectal and ventral urogenital compartments",
+        "Obliteration of the vitelline duct between ileum and yolk sac",
+        "Rotation of the midgut loop around the superior mesenteric artery",
+        "Obliteration of the allantoic remnant between bladder apex and umbilicus"
+      ],
+      "a": 0,
+      "x": "The shared channel is a persistent cloaca. The primitive cloaca normally undergoes compartmentalization, with the anorectal pathway developing dorsally and the urogenital sinus ventrally. In this case the three internal structures still communicate before the perineal outlet.",
+      "w": [
+        "Vitelline duct persistence can create an ileoumbilical fistula. It does not connect pelvic urinary, genital and rectal outlets.",
+        "Malrotation changes bowel and mesenteric position. It does not alter compartmentalization at the caudal end of the embryo.",
+        "The allantoic remnant forms the urachus. An open urachus produces an umbilical urinary communication, rather than a common perineal channel."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice question. Concept references: The embryology of persistent cloaca and urogenital sinus malformations, PMC (https://pmc.ncbi.nlm.nih.gov/articles/PMC7155797/).",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "an-gi-012-004",
+      "s": "Anatomy",
+      "t": "General anatomy and embryology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A neonate has bilious vomiting. At laparotomy the proximal jejunum ends blindly, a broad region of small-bowel mesentery is missing, and the shortened distal bowel spirals around its remaining vascular pedicle. Which prenatal event best explains this anatomy?",
+      "o": [
+        "Failure of the embryonic duodenum to recanalize",
+        "Persistence of the ileal end of the vitelline duct",
+        "Disruption of fetal superior mesenteric arterial supply",
+        "Failure of enteric neural crest-derived cells to reach the distal colon"
+      ],
+      "a": 2,
+      "x": "The spiral of distal bowel around a single remaining vascular pedicle is the apple-peel pattern of type IIIb jejunal atresia. A prenatal interruption of mesenteric blood supply can account for the loss of bowel and mesentery as well as the proximal blind end.",
+      "w": [
+        "A recanalization defect classically causes intrinsic duodenal obstruction. It does not explain a broad gap in the mesentery or the distal vascular spiral.",
+        "Persistence of the intestinal end of the vitelline duct produces Meckel diverticulum. The finding would be a blind outpouching connected to ileum rather than a jejunal discontinuity with mesenteric loss.",
+        "Defective enteric neural crest colonization causes distal aganglionosis and functional obstruction. It does not cause loss of the jejunal lumen or its mesentery."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice question. Concept references: Duodenojejunal atresia with apple-peel small bowel, PubMed (https://pubmed.ncbi.nlm.nih.gov/1251017/). Duodenal Atresia and Stenosis, NCBI Bookshelf (https://www.ncbi.nlm.nih.gov/books/NBK470548/).",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "an-gi-012-005",
+      "s": "Anatomy",
+      "t": "General anatomy and embryology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Years after splenectomy for hereditary spherocytosis, nuclear imaging identifies functioning splenic tissue at the pancreatic tail. A preoperative scan shows the same well-circumscribed nodule. Which origin best explains the tissue?",
+      "o": [
+        "Endoderm of the dorsal pancreatic bud",
+        "Mesenchymal primordia within the dorsal mesogastrium",
+        "Endoderm of the hepatic diverticulum",
+        "Mesenchyme within the ventral mesogastrium"
+      ],
+      "a": 1,
+      "x": "A nodule present before splenectomy suggests an accessory spleen rather than postsurgical splenosis. The spleen develops from mesenchyme within the dorsal mesogastrium. An accessory spleen is a congenital focus of splenic tissue that may be found near the splenic hilum or pancreatic tail.",
+      "w": [
+        "The dorsal pancreatic bud forms pancreatic tissue including the body and tail. Its proximity to the nodule does not make it the source of splenic parenchyma.",
+        "The hepatic diverticulum produces hepatobiliary epithelial derivatives. The spleen develops separately from mesenchyme.",
+        "The ventral mesogastrium is related to the developing liver and contributes to the lesser omentum and falciform ligament. Splenic mesenchyme is located dorsally."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice question. Concept references: Anatomy, Abdomen and Pelvis: Accessory Spleen, NCBI Bookshelf (https://www.ncbi.nlm.nih.gov/books/NBK519040/). Morphogenesis of the spleen during the human embryonic period, PubMed (https://pubmed.ncbi.nlm.nih.gov/25403423/).",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "an-gi-012-006",
+      "s": "Anatomy",
+      "t": "General anatomy and embryology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A term newborn has abdominal distension and delayed passage of meconium. A rectal suction biopsy taken above the physiological hypoganglionic zone shows no submucosal ganglion cells. Which developmental defect best explains the distal obstruction?",
+      "o": [
+        "Impaired craniocaudal colonization of the gut by neural crest-derived enteric precursors",
+        "Failed differentiation of hindgut endoderm into colonic mucosa",
+        "Failed migration of splanchnic mesoderm into the gut muscle coat",
+        "Intrauterine disruption of a mesenteric artery causing structural bowel atresia"
+      ],
+      "a": 0,
+      "x": "Rectal aganglionosis indicates Hirschsprung disease. Neural crest-derived precursors normally populate the gut and form enteric ganglia. Failure of distal colonization leaves a poorly relaxing distal segment, so bowel proximal to it dilates despite luminal continuity.",
+      "w": [
+        "Hindgut endoderm forms the mucosal epithelium. A problem with this layer would not directly eliminate neural crest-derived ganglion cells.",
+        "Splanchnic mesoderm contributes smooth muscle and connective tissue. Enteric ganglion cells are derived from migrating neural crest precursors.",
+        "A prenatal arterial insult can produce a physical discontinuity or narrowing. It does not explain selective distal absence of submucosal ganglion cells."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice question. Concept references: Hirschsprung Disease, NCBI Bookshelf (https://www.ncbi.nlm.nih.gov/books/NBK562142/). Causes and consequences: development and pathophysiology of Hirschsprung disease, PMC (https://pmc.ncbi.nlm.nih.gov/articles/PMC11590806/).",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "an-gi-012-007",
+      "s": "Anatomy",
+      "t": "General anatomy and embryology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An incidental congenital anomaly consists of complete absence of the gallbladder and cystic duct, with normal hepatic ducts and a patent common bile duct. Which embryonic subdivision would most directly account for the missing structures if it failed to form?",
+      "o": [
+        "Pars hepatica of the hepatic diverticulum",
+        "Dorsal pancreatic bud",
+        "Ventral pancreatic bud",
+        "Pars cystica of the hepatic diverticulum"
+      ],
+      "a": 3,
+      "x": "The pars cystica is the gallbladder primordium, and its stalk contributes the cystic duct. A selective failure of this subdivision accounts for loss of both structures with preservation of the liver and the remaining biliary drainage.",
+      "w": [
+        "The pars hepatica supplies the liver primordium. Its failure is incompatible with an isolated absence of gallbladder and cystic duct.",
+        "The dorsal pancreatic bud forms most of the pancreas and contributes to its duct system. It does not form the gallbladder or cystic duct.",
+        "The ventral pancreatic bud forms the uncinate process and part of the pancreatic head. Although it develops near the biliary primordium, it does not generate the cystic structures."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original practice question. Concept references: Development and Congenital Anomalies of the Pancreas, Anatomy Research International, sections 2 and 6 (https://pmc.ncbi.nlm.nih.gov/articles/PMC3335650/).",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "an-gi-012-008",
+      "s": "Anatomy",
+      "t": "General anatomy and embryology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A newborn coughs on the first feed. The orogastric tube coils in an upper esophageal pouch on radiograph, and gas is visible in the stomach and bowel. Which foregut configuration best accounts for these findings?",
+      "o": [
+        "Esophageal atresia without a tracheoesophageal fistula",
+        "An isolated H-type tracheoesophageal fistula with a continuous esophagus",
+        "Esophageal atresia with a fistula from the trachea to the distal esophagus",
+        "Esophageal atresia with only a fistula from the trachea to the proximal pouch"
+      ],
+      "a": 2,
+      "x": "The coiled tube marks a blind proximal esophageal pouch. An abnormal connection from the airway to the patent distal esophagus transmits air to the stomach despite interruption of the esophageal lumen. This variant reflects abnormal development and separation of the respiratory and esophageal components of the foregut.",
+      "w": [
+        "Without an airway connection to the distal esophagus, the blind proximal pouch blocks passage of swallowed air to the stomach.",
+        "An isolated H-type fistula allows aspiration but leaves the esophagus in continuity. It does not create the upper blind pouch shown by the coiled tube.",
+        "A fistula opening only into the proximal blind pouch may cause aspiration but does not transmit air past the atresia into the stomach."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice question. Concept references: Embryology, Esophagus, NCBI Bookshelf (https://www.ncbi.nlm.nih.gov/books/NBK542304/). Esophageal Atresia, Merck Manual Professional Edition (https://www.merckmanuals.com/en-ca/professional/pediatrics/congenital-gastrointestinal-anomalies/esophageal-atresia).",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    }
+  ]
+}
