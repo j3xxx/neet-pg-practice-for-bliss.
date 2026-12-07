@@ -3,7 +3,7 @@
 ## Target and current state
 - Target: **100,000 questions** across the existing 19 subjects.
 - Existing embedded bank: 57 questions in the inspected `main` branch.
-- First draft batch: 19 original question candidates, all marked `draft` and `medical_review_status: pending`.
+- Draft question candidates: 38 original questions across 19 subjects in two batches; all marked `draft` and `medical_review_status: pending`.
 - Approved remote questions currently published: 0.
 - Draft questions are intentionally not loaded into the live practice UI.
 
