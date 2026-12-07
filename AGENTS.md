@@ -13,6 +13,7 @@ Build useful NEET PG-only practice across 19 subjects and 177 topic-map headings
 - Study UX designer: design the shortest clear paths from login through mood, chapter selection, answering and reviewing mistakes. Cover empty, loading and error states.
 - Mobile accessibility reviewer: independently check iPhone and iPad layouts, contrast, focus, tap targets and reduced motion. Report device and test limitations.
 ## Workflow
+Use the [Studio agent toolbox](docs/agent-toolbox/README.md) for each round’s handoff and proof checks.
 1. Read current manifest, schema, topic map and existing batches before assigning work.
 2. Authors work on separate batch files with unique IDs. Do not concurrently edit shared files.
 3. Independent audit and duplicate checks precede integration. Run scripts/validate-question-bank.mjs and inspect actual results.
