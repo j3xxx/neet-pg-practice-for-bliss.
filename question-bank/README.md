@@ -5,7 +5,8 @@
 - Existing embedded bank: 57 questions in the inspected `main` branch.
 - Draft question candidates: 38 original questions across 19 subjects in two batches; all marked `draft` and `medical_review_status: pending`.
 - Approved remote questions currently published: 0.
-- Draft questions are intentionally not loaded into the live practice UI.
+- The 38 candidates are available in the regular practice pool as clearly labelled supplementary AI drafts. They are excluded from timed mock scoring and must not be treated as clinician-verified material.
+- The topic coverage blueprint is `question-bank/topic-map.json` and lists 177 topic headings across all 19 subjects. It is a planning map, not an official exam weighting or a claim that every subtopic already has questions.
 
 ## Format
 The live UI uses the compact fields `id, s, t, d, e, q, o, a, x, w`. Every imported record must also include provenance, rights and review metadata. See `question.schema.json` and `batches/seed-draft-001.json`.
@@ -47,6 +48,13 @@ The validator checks structure, unique IDs, answer indices, explanation/distract
 5. Set the question and batch publication states to published only after rights and medical checks pass.
 6. Add the approved batch path and metadata to `manifest.json`.
 7. Review the deployed app and test practice, mock exams, bookmarks and review cards.
+
+## Supplementary AI-draft practice
+The current app includes two clearly separated content-quality states at question level:
+- Existing practice questions are part of the ordinary practice bank.
+- The 38 original draft candidates carry a visible `SUPPLEMENTARY AI DRAFT · NOT CLINICIAN-REVIEWED` label. They can be used for additional concept practice, but their answer keys and explanations still require qualified review.
+
+The timed mock engine explicitly excludes these draft candidates. Do not remove this exclusion or change their review state to approved without a qualified clinician checking the stem, keyed answer, distractors and explanation.
 
 ## Scale guidance
 At 100,000 questions, keep files sharded and avoid a single monolithic JSON file. Aim for approximately balanced coverage across 19 subjects, then tune by exam relevance and verified demand. Never use raw count as a substitute for quality.
