@@ -465,7 +465,7 @@ body[data-mood-theme] .hero,body[data-mood-theme] .today-focus,body[data-mood-th
 <nav class="tabs"><button class="tab active" data-view="practice">Practice</button><button class="tab" data-view="challenge">Daily 20</button><button class="tab" data-view="planner">Study planner 📅</button><button class="tab" data-view="roadmap">Smart roadmap 🧭</button><button class="tab" data-view="flashlib">Flashcard library 🃏 <span id="flashDueCount"></span></button><button class="tab" data-view="bookmarks">Bookmarks</button><button class="tab" data-view="mistakes">Mistake notebook</button><button class="tab" data-view="review">Review due <span id="reviewDueCount"></span></button><button class="tab" data-view="mock">Mock exam 📝</button><button class="tab" data-view="progress">Progress</button><button class="tab" data-view="coach">Performance coach 🧠</button><button class="tab" data-view="cases">Clinical cases 🩺</button><button class="tab" data-view="explore">Study tools ✨</button></nav>
 <div class="layout"><section class="panel" id="mainPanel">
 <section class="subject-picker panel" id="subjectPicker"><div class="subject-picker-head"><div><h3>Pick a subject</h3><p>Choose what you want to practise first.</p></div><span>📚</span></div><div class="subject-list" id="subjectList"></div></section>
-<div id="practiceView"><div class="filters"><select id="exam"><option value="all">All exams</option><option>NEET PG</option><option>INI-CET</option></select><select id="subjectFilter"><option value="all">All subjects</option></select><select id="difficulty"><option value="all">All levels</option><option>Easy</option><option>Moderate</option><option>Hard</option></select><input class="search" id="search" placeholder="Search topic or keyword"></div><div class="meta" id="qMeta"></div><div class="question" id="qText">Loading your questions…</div><div class="options" id="options"></div><div id="explanation"></div><div class="actions"><button class="btn secondary" id="bookmarkBtn">☆ Bookmark</button><button class="btn secondary" id="skipBtn">Skip</button><button class="btn" id="nextBtn" disabled>Next question →</button></div></div>
+<div id="practiceView"><div class="filters"><select id="exam"><option value="all">All exams</option><option>NEET PG</option><option>INI-CET</option></select><select id="subjectFilter"><option value="all">All subjects</option></select><select id="topicFilter"><option value="all">All topics</option></select><select id="difficulty"><option value="all">All levels</option><option>Easy</option><option>Moderate</option><option>Hard</option></select><input class="search" id="search" placeholder="Search topic or keyword"></div><div id="topicOverview" class="study-note" aria-live="polite"></div><div class="meta" id="qMeta"></div><div class="question" id="qText">Loading your questions…</div><div class="options" id="options"></div><div id="explanation"></div><div class="actions"><button class="btn secondary" id="bookmarkBtn">☆ Bookmark</button><button class="btn secondary" id="skipBtn">Skip</button><button class="btn" id="nextBtn" disabled>Next question →</button></div></div>
 <div id="listView" class="hidden"><h3 id="listTitle">Your collection</h3><div id="listContent"></div></div>
 <div id="progressView" class="hidden"><h3>Your progress</h3><div id="progressContent"></div></div><div id="coachView" class="hidden"><div id="coachContent"></div></div><div id="casesView" class="hidden"><div id="casesContent"></div></div><div id="plannerView" class="hidden"><div id="plannerContent"></div></div><div id="roadmapView" class="hidden"><div id="roadmapContent"></div></div><div id="flashLibraryView" class="hidden"><div id="flashLibraryContent"></div></div><div id="mockView" class="hidden"><div id="mockContent"></div></div>
 <div id="exploreView" class="hidden"><h3>Your little study corner ✨</h3><p class="explore-intro">A few ways to learn beyond answering MCQs. Pick a corner and explore at your own pace.</p><div id="exploreContent"></div></div>
@@ -610,20 +610,41 @@ function persist(){try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(st
 function updateStats(){let vals=Object.values(saved.attempts),right=vals.filter(x=>x).length,due=Object.values(saved.reviewCards||{}).filter(x=>x.due<=Date.now()).length;$("attempted").textContent=vals.length;$("accuracy").textContent=(vals.length?Math.round(right/vals.length):0)+"%";$("bookmarks").textContent=saved.bookmarks.length;$("mistakes").textContent=saved.mistakes.length;$("sessionCount").textContent=session+" / 20";$("sessionBar").style.width=Math.min(100,session/20*100)+"%";const reviewTab=$("reviewDueCount");if(reviewTab)reviewTab.textContent=due?"("+due+")":""}
 function fillSubjects(){let all=document.createElement("button");all.className="subject active";all.textContent="All subjects";all.dataset.subject="all";all.onclick=()=>chooseSubject("all");$("subjectList").append(all);subjects.forEach(s=>{let o=document.createElement("option");o.textContent=s;$("subjectFilter").append(o);let b=document.createElement("button");b.className="subject";b.textContent=s;b.dataset.subject=s;b.onclick=()=>chooseSubject(s);$("subjectList").append(b)})}
 function chooseSubject(s){$("subjectFilter").value=s;$("exam").value="all";$("difficulty").value="all";$("search").value="";setView("practice");filterQuestions();$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"})}
+function updateTopicOptions(){
+ const subject=String($("subjectFilter").value||"all").trim().toLowerCase();
+ const selected=$("topicFilter").value||"all";
+ const topics=[...new Set(bank.filter(q=>subject==="all"||String(q.s||"").trim().toLowerCase()===subject).map(q=>String(q.t||"").trim()).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
+ $("topicFilter").innerHTML='<option value="all">All topics ('+topics.length+')</option>'+topics.map(t=>'<option value="'+esc(t)+'">'+esc(t)+'</option>').join("");
+ $("topicFilter").value=topics.includes(selected)?selected:"all";
+}
+function renderTopicOverview(){
+ const subject=String($("subjectFilter").value||"all").trim().toLowerCase();
+ const topic=String($("topicFilter").value||"all");
+ const subset=bank.filter(q=>(subject==="all"||String(q.s||"").trim().toLowerCase()===subject)&&(topic==="all"||String(q.t||"").trim()===topic));
+ const topics=[...new Set(subset.map(q=>String(q.t||"").trim()).filter(Boolean))];
+ const attempted=subset.filter(q=>saved.attempts[q.id]!==undefined).length;
+ const correct=subset.filter(q=>saved.attempts[q.id]===true).length;
+ const label=subject==="all"?"all subjects":esc(subjects.find(x=>x.toLowerCase()===subject)||subject);
+ $("topicOverview").innerHTML='<b>Topic revision · '+label+'</b><br>'+topics.length+' topic(s) with questions · '+subset.length+' question(s) available · '+attempted+' attempted · '+correct+' correct. Choose a topic to focus your practice.';
+}
 function filterQuestions(){
+  updateTopicOptions();
   const s=String($("subjectFilter").value||"all").trim().toLowerCase();
   const e=String($("exam").value||"all").trim().toLowerCase();
   const d=String($("difficulty").value||"all").trim().toLowerCase();
+  const t=String($("topicFilter").value||"all").trim().toLowerCase();
   const q=String($("search").value||"").trim().toLowerCase();
   pool=bank.filter(x=>{
     const subjectMatch=s==="all"||String(x.s||"").trim().toLowerCase()===s;
     const exams=(Array.isArray(x.e)?x.e:[x.e]).map(v=>String(v||"").trim().toLowerCase());
     const examMatch=e==="all"||exams.includes(e);
     const difficultyMatch=d==="all"||String(x.d||"").trim().toLowerCase()===d;
+    const topicMatch=t==="all"||String(x.t||"").trim().toLowerCase()===t;
     const searchMatch=!q||(String(x.q||"")+" "+String(x.t||"")+" "+String(x.s||"")).toLowerCase().includes(q);
-    return subjectMatch&&examMatch&&difficultyMatch&&searchMatch;
+    return subjectMatch&&examMatch&&difficultyMatch&&topicMatch&&searchMatch;
   });
   index=0;
+  renderTopicOverview();
   renderQuestion();
 }
 function current(){return pool[index]}
@@ -1030,7 +1051,7 @@ function renderPerformanceCoach(){
 }
 function renderProgress(){let vals=Object.values(saved.attempts),right=vals.filter(Boolean).length;let by=subjects.map(s=>{let qs=bank.filter(x=>x.s===s&&saved.attempts[x.id]!==undefined);return {s,n:qs.length,r:qs.filter(x=>saved.attempts[x.id]).length}}).filter(x=>x.n);$("progressContent").innerHTML='<div class="sidebox"><strong>'+right+' / '+vals.length+'</strong><span>Correct answers out of attempted questions</span></div>'+by.map(x=>'<div style="margin:13px 0"><div style="display:flex;justify-content:space-between;font-size:12px"><b>'+esc(x.s)+'</b><span style="color:var(--muted)">'+x.r+'/'+x.n+' correct</span></div><div class="progress"><i style="width:'+(x.r/x.n*100)+'%"></i></div></div>').join("")+(by.length?"":'<div class="empty">Your subject-wise progress will appear here as you answer questions.</div>')}
 $("nextBtn").onclick=next;$("skipBtn").onclick=next;$("bookmarkBtn").onclick=()=>{let id=current()?.id;if(!id)return;if(saved.bookmarks.includes(id))saved.bookmarks=saved.bookmarks.filter(x=>x!==id);else saved.bookmarks.push(id);persist();$("bookmarkBtn").textContent=saved.bookmarks.includes(id)?"★ Bookmarked":"☆ Bookmark"};
-["exam","subjectFilter","difficulty","search"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",filterQuestions));
+["exam","subjectFilter","topicFilter","difficulty","search"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",filterQuestions));
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";if(b.dataset.view!=="mock"&&mockTimer){clearInterval(mockTimer);mockTimer=null;mockSubmitted=true}setView(b.dataset.view)});
 $("resetBtn").onclick=()=>{session=0;runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";updateStats();if(view==="challenge")startFreshSet("challenge");else{index=0;renderQuestion()}};
 async function loadRemoteQuestionBank(){
