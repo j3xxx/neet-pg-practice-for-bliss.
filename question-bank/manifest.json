@@ -4,10 +4,21 @@
   "target_questions": 100000,
   "currently_embedded_legacy_questions": 57,
   "approved_remote_questions": 0,
-  "draft_candidates": 57,
+  "draft_candidates": 77,
   "subject_count": 19,
   "subject_shards": true,
-  "batches": [],
+  "batches": [
+    {
+      "batch_id": "draft-abdominal-anatomy-004",
+      "path": "question-bank/batches/draft-abdominal-anatomy-004.json",
+      "subject": "Anatomy",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "question_count": 20,
+      "medical_review_status": "pending"
+    }
+  ],
   "policy": {
     "public_load_requires": "batch.status=published, rights_status=approved, permission_verified=true and each question publication_status=published",
     "prohibited_sources": [
