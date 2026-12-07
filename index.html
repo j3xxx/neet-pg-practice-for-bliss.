@@ -1228,9 +1228,9 @@ $("moodOptions").querySelectorAll("[data-mood]").forEach(b=>b.addEventListener("
 $("moodOpen").addEventListener("click",openMoodCheckin);
 $("moodClose").addEventListener("click",closeMoodCheckin);
 $("moodApplyBtn").addEventListener("click",applyMoodPlan);
-$("moodResultClose").addEventListener("click",()=>{$("moodResultOverlay").classList.remove("open")});
+$("moodResultClose").addEventListener("click",()=>{$("moodResultOverlay").classList.remove("open");openPracticeSetup()});
 $("moodResultOverlay").addEventListener("click",e=>{if(e.target.id==="moodResultOverlay")e.currentTarget.classList.remove("open")});
-$("moodLater").addEventListener("click",()=>{saved.moodPromptDismissed=moodDateKey();persist();closeMoodCheckin()});
+$("moodLater").addEventListener("click",()=>{saved.moodPromptDismissed=moodDateKey();persist();closeMoodCheckin();openPracticeSetup()});
 $("moodOverlay").addEventListener("click",e=>{if(e.target.id==="moodOverlay")closeMoodCheckin()});
 
 function openWeakSpotReport(){
