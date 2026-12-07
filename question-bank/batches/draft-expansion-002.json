@@ -1,0 +1,638 @@
+{
+  "batch_id": "draft-expansion-002",
+  "subject": "Multi-subject",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "source_register_id": "PROJECT-ORIGINAL-002",
+  "description": "19 independently authored original question candidates, one per NEET PG subject. All remain draft pending qualified medical review; not loaded into live practice.",
+  "questions": [
+    {
+      "id": "draft-0020",
+      "s": "Anatomy",
+      "t": "Brachial plexus",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient sustains an injury to the surgical neck of the humerus and develops weakness of shoulder abduction from 15° to 90°. Which nerve is most likely injured?",
+      "o": [
+        "Axillary nerve",
+        "Radial nerve",
+        "Musculocutaneous nerve",
+        "Suprascapular nerve"
+      ],
+      "a": 0,
+      "x": "The axillary nerve winds around the surgical neck of the humerus with the posterior circumflex humeral vessels. It supplies the deltoid, which is the main abductor of the arm from approximately 15° to 90°, and the teres minor.",
+      "w": [
+        "The radial nerve is vulnerable in midshaft humeral fractures and affects wrist and finger extension.",
+        "The musculocutaneous nerve supplies the anterior arm muscles and sensation over the lateral forearm.",
+        "The suprascapular nerve initiates abduction through supraspinatus for roughly the first 15° and supplies infraspinatus."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0021",
+      "s": "Physiology",
+      "t": "Renal physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A healthy person suddenly drinks a large volume of water. Which change is expected in the next few hours?",
+      "o": [
+        "Increased plasma osmolality",
+        "Increased ADH secretion",
+        "Reduced collecting-duct water permeability",
+        "Increased urine concentration"
+      ],
+      "a": 2,
+      "x": "A water load lowers plasma osmolality and suppresses ADH release. With less ADH, aquaporin-2 insertion in collecting-duct principal cells falls, reducing water reabsorption and producing dilute urine.",
+      "w": [
+        "Plasma osmolality falls after a water load, rather than rises.",
+        "ADH secretion is suppressed by reduced plasma osmolality.",
+        "Urine becomes more dilute, not more concentrated."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0022",
+      "s": "Biochemistry",
+      "t": "Vitamins",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with a restrictive diet develops bleeding gums, perifollicular haemorrhages and poor wound healing. Deficiency of which vitamin best explains these findings?",
+      "o": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "a": 1,
+      "x": "Vitamin C is required for hydroxylation of proline and lysine during collagen synthesis. Deficiency causes impaired connective-tissue integrity, gingival bleeding, perifollicular haemorrhage and poor wound healing (scurvy).",
+      "w": [
+        "Vitamin A deficiency is associated with night blindness and epithelial changes.",
+        "Vitamin D deficiency causes defective bone mineralisation, such as rickets or osteomalacia.",
+        "Vitamin K deficiency impairs gamma-carboxylation of clotting factors and causes coagulopathy, not the characteristic scurvy skin findings."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0023",
+      "s": "Pathology",
+      "t": "Amyloidosis",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A renal biopsy shows extracellular amorphous eosinophilic material. The deposits are Congo-red positive and show apple-green birefringence under polarised light. What is the material?",
+      "o": [
+        "Fibrin",
+        "Amyloid",
+        "Collagen",
+        "Hyaline"
+      ],
+      "a": 1,
+      "x": "Amyloid is an extracellular deposit of misfolded protein with a beta-pleated sheet structure. Congo-red staining with apple-green birefringence under polarised light is the classic histochemical finding.",
+      "w": [
+        "Fibrin is associated with thrombi and fibrinoid change, not the characteristic Congo-red birefringence.",
+        "Collagen is a normal extracellular matrix protein and does not show the classic amyloid staining pattern.",
+        "Hyaline describes a glassy histological appearance and is not synonymous with amyloid."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0024",
+      "s": "Pharmacology",
+      "t": "Autonomic pharmacology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with symptomatic bradycardia receives a drug that competitively blocks muscarinic receptors. Which drug is being used?",
+      "o": [
+        "Neostigmine",
+        "Atropine",
+        "Propranolol",
+        "Pilocarpine"
+      ],
+      "a": 1,
+      "x": "Atropine is a competitive antagonist at muscarinic acetylcholine receptors. By reducing vagal effects on the sinoatrial and atrioventricular nodes, it can increase heart rate in appropriate cases of symptomatic bradycardia.",
+      "w": [
+        "Neostigmine inhibits acetylcholinesterase and increases acetylcholine at cholinergic synapses.",
+        "Propranolol is a beta-adrenergic antagonist and can lower heart rate.",
+        "Pilocarpine is a muscarinic agonist and may cause bradycardia."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0025",
+      "s": "Microbiology",
+      "t": "Virology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child develops a vesicular rash in successive crops, with lesions at different stages of development on the same day. Which virus is the most likely cause?",
+      "o": [
+        "Measles virus",
+        "Varicella-zoster virus",
+        "Parvovirus B19",
+        "Rubella virus"
+      ],
+      "a": 1,
+      "x": "Varicella (chickenpox) classically causes pruritic vesicles appearing in crops, so macules, papules, vesicles and crusts may coexist. The causative agent is varicella-zoster virus.",
+      "w": [
+        "Measles causes a morbilliform maculopapular rash, not crops of vesicles.",
+        "Parvovirus B19 commonly causes erythema infectiosum with a slapped-cheek appearance.",
+        "Rubella typically causes a fine maculopapular rash and lymphadenopathy."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0026",
+      "s": "Forensic Medicine",
+      "t": "Postmortem changes",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which postmortem change is characterised by stiffening of muscles due to depletion of ATP and persistent actin-myosin cross-bridges?",
+      "o": [
+        "Algor mortis",
+        "Rigor mortis",
+        "Livor mortis",
+        "Putrefaction"
+      ],
+      "a": 1,
+      "x": "Rigor mortis results when ATP depletion prevents separation of actin and myosin filaments, producing postmortem muscle stiffening. Its onset and resolution vary with temperature and other conditions.",
+      "w": [
+        "Algor mortis refers to cooling of the body after death.",
+        "Livor mortis is dependent settling of blood in vessels, producing postmortem hypostasis.",
+        "Putrefaction is decomposition driven by microbial activity and tissue breakdown."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0027",
+      "s": "Community Medicine",
+      "t": "Epidemiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a cohort study, 40 of 200 exposed participants develop a disease, compared with 10 of 200 unexposed participants. What is the risk ratio?",
+      "o": [
+        "0.2",
+        "2",
+        "4",
+        "8"
+      ],
+      "a": 2,
+      "x": "Risk among exposed = 40/200 = 0.20. Risk among unexposed = 10/200 = 0.05. Risk ratio = 0.20/0.05 = 4. The exposed group has four times the observed risk over the study period.",
+      "w": [
+        "0.2 is the risk among exposed, not the ratio of the two risks.",
+        "2 is not obtained from the two group risks.",
+        "8 is not the ratio; divide 0.20 by 0.05 to obtain 4."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0028",
+      "s": "ENT",
+      "t": "Laryngology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient develops hoarseness after thyroid surgery. Laryngoscopy shows one vocal fold immobile in a paramedian position. Injury to which nerve is the most likely cause?",
+      "o": [
+        "External branch of superior laryngeal nerve",
+        "Recurrent laryngeal nerve",
+        "Glossopharyngeal nerve",
+        "Hypoglossal nerve"
+      ],
+      "a": 1,
+      "x": "The recurrent laryngeal nerve supplies all intrinsic muscles of the larynx except cricothyroid. Unilateral injury commonly causes vocal-fold paralysis and hoarseness; the fold often rests near the paramedian position.",
+      "w": [
+        "The external branch of the superior laryngeal nerve supplies cricothyroid; injury mainly affects pitch and vocal projection.",
+        "The glossopharyngeal nerve supplies the oropharynx and stylopharyngeus, not the intrinsic laryngeal muscles.",
+        "The hypoglossal nerve supplies tongue muscles."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0029",
+      "s": "Ophthalmology",
+      "t": "Glaucoma",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has a painful red eye, blurred vision, halos around lights, a mid-dilated poorly reactive pupil and a markedly raised intraocular pressure. What is the most likely diagnosis?",
+      "o": [
+        "Chronic open-angle glaucoma",
+        "Acute angle-closure glaucoma",
+        "Anterior uveitis",
+        "Conjunctivitis"
+      ],
+      "a": 1,
+      "x": "Acute angle-closure glaucoma causes sudden obstruction of aqueous outflow with a rapid rise in intraocular pressure. Severe ocular pain, blurred vision, halos, corneal haze and a mid-dilated poorly reactive pupil are characteristic; it is an ophthalmic emergency.",
+      "w": [
+        "Chronic open-angle glaucoma is usually painless and progresses gradually.",
+        "Anterior uveitis commonly causes photophobia, ciliary flush and a small or irregular pupil.",
+        "Conjunctivitis causes surface irritation and discharge but does not typically cause markedly raised intraocular pressure or a fixed mid-dilated pupil."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0030",
+      "s": "Medicine",
+      "t": "Endocrinology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with primary adrenal insufficiency has fatigue, weight loss, postural hypotension, hyponatraemia and hyperkalaemia. Which hormonal pattern is expected?",
+      "o": [
+        "Low cortisol, high ACTH, low aldosterone",
+        "Low cortisol, low ACTH, high aldosterone",
+        "High cortisol, low ACTH, low aldosterone",
+        "High cortisol, high ACTH, high aldosterone"
+      ],
+      "a": 0,
+      "x": "Primary adrenal failure reduces cortisol and aldosterone production. Loss of cortisol feedback raises ACTH, while mineralocorticoid deficiency contributes to sodium loss, hypotension and hyperkalaemia.",
+      "w": [
+        "ACTH rises, rather than falls, because cortisol negative feedback is reduced; aldosterone is low.",
+        "Cortisol is low in primary adrenal insufficiency, not high.",
+        "Both cortisol and aldosterone are deficient, so this pattern is incorrect."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0031",
+      "s": "Surgery",
+      "t": "Acute abdomen",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with acute abdominal pain has involuntary guarding, rigidity and rebound tenderness. These findings most strongly indicate which process?",
+      "o": [
+        "Uncomplicated biliary colic",
+        "Peritoneal irritation",
+        "Functional constipation",
+        "Gastro-oesophageal reflux"
+      ],
+      "a": 1,
+      "x": "Involuntary guarding, rigidity and rebound tenderness are signs of peritoneal irritation. In an acute abdomen, they warrant urgent assessment for causes such as perforation, inflammation or ischaemia.",
+      "w": [
+        "Uncomplicated biliary colic typically causes episodic right upper quadrant pain without peritoneal signs.",
+        "Functional constipation does not explain involuntary guarding and rebound tenderness.",
+        "Reflux causes upper gastrointestinal symptoms, not peritoneal signs."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0032",
+      "s": "Obstetrics & Gynaecology",
+      "t": "Early pregnancy",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A haemodynamically stable patient has a positive pregnancy test, unilateral pelvic pain and an ultrasound showing an adnexal gestational sac with a yolk sac separate from the ovary. What is the most likely diagnosis?",
+      "o": [
+        "Threatened miscarriage",
+        "Ectopic pregnancy",
+        "Molar pregnancy",
+        "Ovarian torsion"
+      ],
+      "a": 1,
+      "x": "A gestational sac with a yolk sac located in the adnexa and separate from the ovary is a definitive ultrasound finding of ectopic pregnancy. Management depends on haemodynamic status, clinical findings, pregnancy characteristics and local protocols.",
+      "w": [
+        "Threatened miscarriage is associated with vaginal bleeding and a closed cervix with an intrauterine pregnancy.",
+        "A molar pregnancy is an abnormal intrauterine trophoblastic proliferation, not an extrauterine gestational sac.",
+        "Ovarian torsion may cause unilateral pain but does not produce an extrauterine gestational sac with a yolk sac."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0033",
+      "s": "Paediatrics",
+      "t": "Neonatology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A preterm neonate develops respiratory distress shortly after birth. Chest radiography shows low lung volumes and diffuse reticulogranular opacity with air bronchograms. Deficiency of which substance is most directly responsible?",
+      "o": [
+        "Pulmonary surfactant",
+        "Alpha-1 antitrypsin",
+        "Immunoglobulin A",
+        "Erythropoietin"
+      ],
+      "a": 0,
+      "x": "Neonatal respiratory distress syndrome is primarily due to surfactant deficiency in immature lungs. Increased alveolar surface tension promotes atelectasis, causing low lung volumes and a diffuse reticulogranular radiographic pattern with air bronchograms.",
+      "w": [
+        "Alpha-1 antitrypsin deficiency is associated with emphysema and liver disease, not classic neonatal RDS.",
+        "IgA deficiency does not cause the characteristic surfactant-deficiency lung mechanics.",
+        "Erythropoietin regulates erythropoiesis and is not responsible for alveolar stability."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0034",
+      "s": "Orthopaedics",
+      "t": "Bone tumours",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A teenager has progressive pain around the knee. Radiography shows an aggressive metaphyseal lesion of the distal femur with a sunburst periosteal reaction and Codman triangle. What is the most likely diagnosis?",
+      "o": [
+        "Ewing sarcoma",
+        "Osteosarcoma",
+        "Osteochondroma",
+        "Chondroblastoma"
+      ],
+      "a": 1,
+      "x": "Osteosarcoma commonly arises in the metaphysis around the knee in adolescents. Aggressive periosteal reactions such as sunburst spiculation and Codman triangle may be seen, although imaging alone does not establish the diagnosis.",
+      "w": [
+        "Ewing sarcoma more often arises in the diaphysis and may show an onion-skin periosteal reaction.",
+        "Osteochondroma is a benign exostosis with continuity of cortex and medulla.",
+        "Chondroblastoma typically arises in the epiphysis of skeletally immature patients."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0035",
+      "s": "Dermatology",
+      "t": "Fungal infections",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has an annular, itchy plaque with a raised scaly advancing edge and central clearing on the trunk. What is the most likely diagnosis?",
+      "o": [
+        "Psoriasis",
+        "Tinea corporis",
+        "Vitiligo",
+        "Pityriasis rosea"
+      ],
+      "a": 1,
+      "x": "Tinea corporis is a superficial dermatophyte infection that often produces an annular plaque with an active scaly edge and central clearing. Potassium hydroxide microscopy may show branching septate hyphae.",
+      "w": [
+        "Psoriasis typically produces well-demarcated erythematous plaques with silvery scale and is not classically annular with central clearing.",
+        "Vitiligo causes depigmented macules or patches without scale.",
+        "Pityriasis rosea often begins with a herald patch followed by multiple oval lesions along cleavage lines."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0036",
+      "s": "Psychiatry",
+      "t": "Anxiety disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient experiences recurrent unexpected episodes of intense fear with palpitations, sweating, trembling and fear of dying. Persistent worry about another episode has led to avoidance behaviour. Which diagnosis is most likely?",
+      "o": [
+        "Generalised anxiety disorder",
+        "Panic disorder",
+        "Specific phobia",
+        "Obsessive-compulsive disorder"
+      ],
+      "a": 1,
+      "x": "Panic disorder involves recurrent unexpected panic attacks followed by at least a month of persistent concern about further attacks or maladaptive behavioural change. The symptoms described are characteristic of a panic attack.",
+      "w": [
+        "Generalised anxiety disorder is characterised by excessive, difficult-to-control worry across multiple domains, rather than recurrent unexpected panic attacks as the defining feature.",
+        "Specific phobia involves fear triggered by a particular object or situation.",
+        "Obsessive-compulsive disorder involves obsessions, compulsions or both; panic attacks are not its defining feature."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0037",
+      "s": "Anaesthesia",
+      "t": "Airway management",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During preoxygenation before induction of general anaesthesia, the main purpose of administering 100% oxygen is to do what?",
+      "o": [
+        "Increase functional residual capacity",
+        "Replace nitrogen in the lungs and increase the oxygen reservoir",
+        "Prevent aspiration",
+        "Suppress airway reflexes"
+      ],
+      "a": 1,
+      "x": "Preoxygenation denitrogenates the functional residual capacity, replacing much of the alveolar nitrogen with oxygen. This increases the oxygen store and prolongs the time before desaturation during apnoea.",
+      "w": [
+        "Preoxygenation does not meaningfully increase anatomical or functional lung capacity; it changes the gas composition within the lungs.",
+        "Preoxygenation does not prevent regurgitation or aspiration.",
+        "It does not suppress airway reflexes; that requires anaesthetic drugs or other interventions."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0038",
+      "s": "Radiology",
+      "t": "CT imaging",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A non-contrast CT scan of the head is obtained for suspected acute intracranial haemorrhage. Which type of acute haemorrhage is classically described as a biconvex (lentiform) extra-axial hyperdensity?",
+      "o": [
+        "Subdural haematoma",
+        "Epidural haematoma",
+        "Subarachnoid haemorrhage",
+        "Intraparenchymal haemorrhage"
+      ],
+      "a": 1,
+      "x": "An acute epidural haematoma classically appears as a biconvex or lentiform extra-axial hyperdensity, limited by cranial sutures. Clinical correlation and urgent specialist assessment are essential.",
+      "w": [
+        "A subdural haematoma is typically crescent-shaped and can cross sutures but is limited by dural reflections.",
+        "Subarachnoid haemorrhage produces hyperdensity within the sulci and basal cisterns.",
+        "Intraparenchymal haemorrhage is located within the brain parenchyma rather than the extra-axial space."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Independently authored educational draft. Core fact cross-check target: standard undergraduate medical texts and current specialty guidance; not copied from an examination or coaching bank.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    }
+  ]
+}
