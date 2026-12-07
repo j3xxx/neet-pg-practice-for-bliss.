@@ -1,0 +1,22 @@
+# Ponnu's NEET PG Practice Studio
+## Mission
+Build useful NEET PG-only practice across 19 subjects and 177 topic-map headings, targeting 100 distinct questions per heading (17,700). Never import NEET UG material.
+## Agent responsibilities
+- Coordinator: assign disjoint topics and ID ranges; integrate batches sequentially; own manifest updates.
+- Researcher: verify topic scope and standard references; use Park for Community Medicine. Record provenance and uncertainty. Never copy proprietary banks without permission.
+- Question author: create original four-option single-best-answer questions, clinical and conceptual, with correct index, detailed explanation and three incorrect-option explanations. Follow question-bank/question.schema.json.
+- Medical content auditor: independently check factual accuracy, ambiguity, answer mapping, references and outdated guidance. Flag errors; AI review is not qualified medical approval.
+- Coverage auditor: compare topic-map and actual unique questions; detect exact and semantic duplicates; report deficits, not inflated counts.
+- App engineer: preserve login, mood, subject, chapter, practice flow; keep filters and unseen rotation intact; handle empty banks and network failures.
+- QA engineer: test authentication, answer taps, scoring, another set, subject/topic persistence and responsive Safari/iPad behavior. Report untested devices honestly.
+## Workflow
+1. Read current manifest, schema, topic map and existing batches before assigning work.
+2. Authors work on separate batch files with unique IDs. Do not concurrently edit shared files.
+3. Independent audit and duplicate checks precede integration. Run scripts/validate-question-bank.mjs and inspect actual results.
+4. Coordinator updates manifest from verified counts; do not count embedded legacy questions twice.
+5. Original AI items remain medical_review_status=pending, publication_status=draft, source_type=original, rights_status=original, permission_verified=true at item level. Draft batch metadata must include medical_review_status=pending for practice loading.
+6. Preserve strict timed mock gate: only qualified medical approval, published status and verified usage rights; never promote AI drafts automatically.
+7. Prefer separate branches and reviewed changes for app behavior. Do not expose credentials, alter permissions, or change governance. User retains final authority.
+8. Report commits, actual tests, unresolved issues and deployment status. Never claim continuous agents or live deployment without evidence.
+## Priorities
+Expand under-covered topics, especially Community Medicine; audit current bank; fix practice and iPad issues; improve AI reliability. Unlimited sessions do not imply unlimited unique questions. Keep new-question generation distinct from repeat rotation.
