@@ -1,0 +1,270 @@
+{
+  "batch_id": "draft-community-nutrition-011",
+  "subject": "Community Medicine",
+  "topic": "Nutrition and environmental health",
+  "reference_alignment": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 10, Nutrition and health",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "source_register_id": "PROJECT-ORIGINAL-011",
+  "description": "Original NEET PG and INI-CET practice questions on nutritional assessment, micronutrient deficiencies and Indian food fortification standards. Pending qualified medical review.",
+  "questions": [
+    {
+      "id": "cm-nut-011-001",
+      "s": "Community Medicine",
+      "t": "Nutrition and environmental health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At community screening, a 22-month-old has a mid-upper arm circumference of 124 mm and a weight-for-height z-score of −1.9. Both feet show pitting oedema. What is the most appropriate nutrition screening action?",
+      "o": [
+        "Refer for full assessment for severe acute malnutrition",
+        "Classify the child as moderately wasted based on arm circumference alone",
+        "Use the weight-for-height result to rule out severe acute malnutrition",
+        "Wait until a height-for-age z-score confirms chronic undernutrition"
+      ],
+      "a": 0,
+      "x": "Bilateral pitting oedema independently triggers referral for assessment of severe acute malnutrition in children aged 6–59 months. Oedema can increase measured weight, and a mid-upper arm circumference above 115 mm does not negate the oedema criterion. Full assessment also evaluates other causes of oedema.",
+      "w": [
+        "A circumference of 124 mm is in the range used to identify moderate wasting in a child without nutritional oedema. Bilateral pitting oedema takes priority for referral.",
+        "Weight-for-height can be misleading when fluid retention raises body weight, and the oedema referral criterion stands independently.",
+        "Height-for-age assesses linear growth. Delaying assessment for that result would miss the child's current referral indication."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 10, Nutrition and health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO, Identification of severe acute malnutrition in children 6–59 months, WHO Recommendations: https://www.who.int/tools/elena/interventions/sam-identification",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "cm-nut-011-002",
+      "s": "Community Medicine",
+      "t": "Nutrition and environmental health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A preschool nutrition survey reports height-for-age of −2.7, weight-for-height of −0.8 and weight-for-age of −1.8 z-scores for a 44-month-old. Which growth classification follows from these measurements?",
+      "o": [
+        "Underweight only",
+        "Wasting only",
+        "Both wasting and stunting",
+        "Stunting only"
+      ],
+      "a": 3,
+      "x": "The height-for-age z-score is below −2, meeting the WHO criterion for stunting. Weight-for-height and weight-for-age are both above −2, so the reported measurements do not meet the criteria for wasting or underweight.",
+      "w": [
+        "Underweight is defined by weight-for-age below −2. This child's weight-for-age is −1.8.",
+        "Wasting is defined by weight-for-height below −2. This child's weight-for-height is −0.8.",
+        "The height finding identifies stunting, but the weight-for-height result is above the wasting cutoff."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 10, Nutrition and health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO Nutrition Landscape Information System, Malnutrition in children, How is it defined?: https://www.who.int/data/nutrition/nlis/info/malnutrition-in-children",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "cm-nut-011-003",
+      "s": "Community Medicine",
+      "t": "Nutrition and environmental health",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A district plans to estimate depleted iron stores in preschool children using serum ferritin. Recent infections are common. What additional laboratory measurements best support interpretation of ferritin in this survey?",
+      "o": [
+        "Haemoglobin and mean corpuscular volume",
+        "C-reactive protein and alpha-1-acid glycoprotein",
+        "Serum retinol and 25-hydroxyvitamin D",
+        "Serum albumin and thyroid-stimulating hormone"
+      ],
+      "a": 1,
+      "x": "Ferritin can rise during infection or inflammation, masking depleted stores. In settings with widespread inflammation, WHO recommends measuring C-reactive protein and alpha-1-acid glycoprotein concurrently with ferritin. The two proteins capture different phases of the acute-phase response.",
+      "w": [
+        "Haemoglobin and mean corpuscular volume describe anaemia and red cell size. They do not account for the inflammation-related rise in ferritin.",
+        "Retinol and 25-hydroxyvitamin D are used to assess vitamin A and vitamin D status. They are not the recommended inflammation indicators for ferritin.",
+        "Albumin and thyroid-stimulating hormone are not the WHO-recommended pair to support adjustment of ferritin for inflammation."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 10, Nutrition and health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO guideline on use of ferritin concentrations to assess iron status (2020), Recommendation 4.1: https://iris.who.int/bitstream/handle/10665/331505/9789240000124-eng.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "cm-nut-011-004",
+      "s": "Community Medicine",
+      "t": "Nutrition and environmental health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A representative sample of children aged 6–12 years has a median urinary iodine concentration of 68 µg/L. Which interpretation is appropriate for reporting the community survey?",
+      "o": [
+        "Adequate population iodine intake",
+        "Moderate population iodine deficiency",
+        "Mild population iodine deficiency",
+        "Severe population iodine deficiency"
+      ],
+      "a": 2,
+      "x": "For school-age children, a median urinary iodine concentration of 50–99 µg/L is compatible with mild iodine deficiency at population level. A survey median classifies the group and does not diagnose iodine deficiency in any individual child.",
+      "w": [
+        "Adequate population iodine intake in school-age children corresponds to a median of 100–199 µg/L.",
+        "Moderate deficiency corresponds to a population median of 20–49 µg/L.",
+        "Severe deficiency corresponds to a population median below 20 µg/L."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 10, Nutrition and health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO and UNICEF, Micronutrient survey manual, Table 3.6, PDF p. 58: https://iris.who.int/bitstream/handle/10665/336010/9789240012691-eng.pdf#page=58",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "cm-nut-011-005",
+      "s": "Community Medicine",
+      "t": "Nutrition and environmental health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child with a restricted diet struggles to see in dim light. Examination shows foamy whitish patches on the bulbar conjunctiva, without corneal dryness or ulceration. Which ocular finding should be recorded?",
+      "o": [
+        "Corneal xerosis",
+        "Bitot spots",
+        "Keratomalacia",
+        "Healed corneal scars"
+      ],
+      "a": 1,
+      "x": "Foamy white plaques on the bulbar conjunctiva are Bitot spots. In a child with night blindness they are consistent with the ocular spectrum of vitamin A deficiency. The location and appearance distinguish these plaques from corneal findings.",
+      "w": [
+        "Corneal xerosis means dryness of the cornea. The stem specifically places the plaques on the conjunctiva and states that the cornea is not dry.",
+        "Keratomalacia involves softening or necrosis of the cornea in severe xerophthalmia. The stem does not describe corneal involvement.",
+        "Healed corneal scars are corneal sequelae of prior damage. They do not look like superficial foamy plaques on the conjunctiva."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 10, Nutrition and health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO, Xerophthalmia and night blindness for the assessment of clinical vitamin A deficiency, Background, p. 1: https://iris.who.int/bitstream/handle/10665/133705/WHO_NMH_NHD_EPG_14.4_eng.pdf#page=1",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "cm-nut-011-006",
+      "s": "Community Medicine",
+      "t": "Nutrition and environmental health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A procurement officer checks finished fortified rice against Schedule I of the Indian food fortification regulations. Which set contains all three micronutrients specified for addition to fortified rice?",
+      "o": [
+        "Iodine, iron and vitamin D",
+        "Iron, folic acid and vitamin B12",
+        "Zinc, thiamine and vitamin C",
+        "Vitamin A, vitamin D and calcium"
+      ],
+      "a": 1,
+      "x": "Schedule I specifies added iron, folic acid and vitamin B12 for fortified rice. The rule concerns the required nutrients in finished fortified rice. The standards for other food vehicles are different.",
+      "w": [
+        "Iodine is specified for iodised salt. Iodine and vitamin D are not part of the required fortified-rice trio.",
+        "The listed nutrients do not include any of the three specified additions for fortified rice.",
+        "Vitamin A and D are used for fortified milk and edible oil under separate standards. This set omits all three additions specified for fortified rice."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 10, Nutrition and health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: FSSAI, Food Safety and Standards (Fortification of Foods) Regulations, 2018, Schedule I, clause 6, PDF p. 8: https://mail.fssai.gov.in/upload/uploadfiles/files/Compendium_Food_Fortification_Regulations_05_06_2022.pdf#page=8",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "cm-nut-011-007",
+      "s": "Community Medicine",
+      "t": "Nutrition and environmental health",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A community kitchen already uses iodised salt. Its new specification calls for double-fortified salt under Indian food standards. Which nutrient should the product contain in addition to iodine?",
+      "o": [
+        "Zinc",
+        "Folic acid",
+        "Vitamin A",
+        "Iron"
+      ],
+      "a": 3,
+      "x": "The double-fortified salt standard specifies both iodine and iron. The product retains the iodine in iodised salt and adds iron to the same food vehicle.",
+      "w": [
+        "Zinc is not the second nutrient specified for double-fortified salt.",
+        "Folic acid is used in some fortified cereal staples such as rice but is not the added nutrient that defines double-fortified salt.",
+        "Vitamin A is specified for certain other foods when fortified. It is not the added nutrient that defines double-fortified salt."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 10, Nutrition and health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: FSSAI, Food Safety and Standards (Fortification of Foods) Regulations, 2018, Schedule I, clauses 1(1)–1(2), PDF p. 5: https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Food_Fortification_Regulations_03_03_2022.pdf#page=5",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "cm-nut-011-008",
+      "s": "Community Medicine",
+      "t": "Nutrition and environmental health",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A district diet survey collects one 24-hour recall per randomly sampled adult. Interviews are spread across the days of the week. Investigators now want to estimate the distribution of usual iron intake. Which adjustment to data collection best addresses within-person day-to-day variation?",
+      "o": [
+        "Collect repeat recalls on nonconsecutive days in a representative subsample",
+        "Increase the sample size while still obtaining one recall per person",
+        "Restrict all recalls to a single weekday",
+        "Replace the iron intake data with each participant’s body mass index"
+      ],
+      "a": 0,
+      "x": "Repeat recalls on nonconsecutive days in a representative subsample allow investigators to estimate within-person variation and use a usual-intake model to remove its contribution to the observed distribution. A single administration can estimate a group mean under suitable sampling, but the unadjusted distribution includes day-to-day variation.",
+      "w": [
+        "A larger sample improves precision for features such as the mean but still does not supply direct repeat measurements to estimate within-person variation.",
+        "A single weekday can miss systematic intake differences across weekdays and weekends. It also provides no repeat measurements.",
+        "Body mass index measures body size relative to height and cannot substitute for dietary iron intake data."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 10, Nutrition and health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: NIH National Cancer Institute, Dietary Assessment Primer, Describing Dietary Intake, Data Analysis Recommendations: https://epi.grants.cancer.gov/dietary-assessment-primer/approach/intake.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}

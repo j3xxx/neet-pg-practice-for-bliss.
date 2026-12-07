@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 134,
+  "draft_candidates": 150,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -76,6 +76,30 @@
       "path": "question-bank/batches/draft-community-transmission-010.json",
       "reference_alignment": "Park's Textbook of Preventive and Social Medicine by K. Park",
       "question_count": 8
+    },
+    {
+      "batch_id": "draft-community-nutrition-011",
+      "subject": "Community Medicine",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "reference_alignment": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 10, Nutrition and health",
+      "topic": "Nutrition and environmental health",
+      "path": "question-bank/batches/draft-community-nutrition-011.json",
+      "question_count": 8
+    },
+    {
+      "batch_id": "draft-anatomy-gi-embryology-012",
+      "subject": "Anatomy",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "reference_alignment": "NCBI Bookshelf gastrointestinal embryology, peer-reviewed PubMed and PMC literature, and Merck Manual Professional Edition",
+      "topic": "General anatomy and embryology",
+      "path": "question-bank/batches/draft-anatomy-gi-embryology-012.json",
+      "question_count": 8
     }
   ],
   "policy": {
@@ -94,7 +118,7 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 221,
+  "unique_practice_questions": 237,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
