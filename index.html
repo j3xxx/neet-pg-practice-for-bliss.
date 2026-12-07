@@ -1128,6 +1128,16 @@ if(!card||!app)return;
 card.className="mood-home mood-summary-bottom";
 card.innerHTML='<div class="mh-when" id="mhWhen"></div><h3 class="mh-q">A moment for you</h3><div class="mh-entry"><span class="mh-pill" id="mhPill"></span><p id="mhText"></p><small id="mhDate"></small></div><div class="mh-streak"><div class="mh-streak-head"><b>Your check-in streak</b><small id="mhStreakNote"></small></div><div class="mh-days" id="mhDays"></div></div><div class="mh-scripture"><span>✦ A LITTLE STRENGTH FOR TODAY</span><p>“So do not fear, for I am with you; do not be dismayed, for I am your God. I will strengthen you and help you; I will uphold you with my righteous right hand.”</p><b>Isaiah 41:10 · NIV</b></div>';
 app.appendChild(card);
+/* Group the welcome copy and daily mood reflection into one continuous glass panel. */
+const welcome=document.querySelector(".welcome-strip");
+if(welcome){
+ const glass=document.createElement("section");
+ glass.className="ponnu-welcome-glass";
+ glass.setAttribute("aria-label","Welcome and daily reflection");
+ welcome.parentNode.insertBefore(glass,welcome);
+ glass.appendChild(welcome);
+ glass.appendChild(card);
+}
 const dk=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 renderMoodHome=function(){
  if(!card.isConnected)return;
@@ -2116,4 +2126,28 @@ body[data-mood-theme] .home-reminder.jaisen {
 .mood-summary-bottom .mh-entry{background:color-mix(in srgb,var(--mood-surface,#171923) 80%,#08090d)!important;border-color:var(--mood-line,rgba(255,255,255,.12))!important;border-radius:14px!important}
 .mood-summary-bottom .mh-scripture{display:block!important;margin-top:16px!important;padding:17px!important;border:1px solid var(--mood-line,rgba(255,255,255,.12))!important;border-radius:17px!important;background:linear-gradient(125deg,var(--mood-wash,rgba(255,255,255,.06)),rgba(255,255,255,.025))!important}
 @media(max-width:760px){.welcome-strip{padding:14px 3px 10px!important;margin:8px 0 5px!important}.welcome-strip h2{font-size:28px!important}}
-</style></body></html>
+</style>
+<style id="ponnu-welcome-glass-panel-v3">
+/* One continuous glass surface from the welcome line through the scripture. */
+.ponnu-welcome-glass{
+ position:relative;isolation:isolate;overflow:hidden;
+ margin:12px 0 24px;padding:clamp(18px,3vw,28px);
+ border:1px solid color-mix(in srgb,var(--mood-accent,var(--mint)) 24%,rgba(255,255,255,.18));
+ border-radius:26px;
+ background:linear-gradient(135deg,
+ color-mix(in srgb,var(--mood-surface,#17212b) 70%,rgba(255,255,255,.12)),
+ rgba(255,255,255,.045) 55%,
+ color-mix(in srgb,var(--mood-wash,rgba(255,255,255,.06)) 65%,transparent));
+ -webkit-backdrop-filter:blur(22px) saturate(135%);backdrop-filter:blur(22px) saturate(135%);
+ box-shadow:0 16px 44px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.12);
+}
+.ponnu-welcome-glass:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 8% 0%,color-mix(in srgb,var(--mood-accent,var(--mint)) 12%,transparent),transparent 55%)}
+.ponnu-welcome-glass>.welcome-strip{margin:0!important;padding:0 2px 18px!important;background:transparent!important;border:0!important;box-shadow:none!important}
+.ponnu-welcome-glass>.welcome-strip h2{margin:0 0 5px!important;font-size:clamp(25px,4vw,32px)!important}
+.ponnu-welcome-glass>.welcome-strip p{margin:0!important}
+.ponnu-welcome-glass>#moodHomeCard.mood-summary-bottom{display:block!important;max-width:none!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+.ponnu-welcome-glass .mood-summary-bottom .mh-entry{background:rgba(255,255,255,.045)!important;border-color:var(--mood-line,rgba(255,255,255,.14))!important;backdrop-filter:blur(10px)}
+.ponnu-welcome-glass .mood-summary-bottom .mh-scripture{background:rgba(255,255,255,.045)!important;border-color:var(--mood-line,rgba(255,255,255,.14))!important}
+@media(max-width:600px){.ponnu-welcome-glass{margin:8px 0 20px;padding:18px 16px;border-radius:22px}.ponnu-welcome-glass>.welcome-strip{padding-bottom:15px!important}}
+</style>
+</body></html>
