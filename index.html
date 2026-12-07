@@ -2150,4 +2150,41 @@ body[data-mood-theme] .home-reminder.jaisen {
 .ponnu-welcome-glass .mood-summary-bottom .mh-scripture{background:rgba(255,255,255,.045)!important;border-color:var(--mood-line,rgba(255,255,255,.14))!important}
 @media(max-width:600px){.ponnu-welcome-glass{margin:8px 0 20px;padding:18px 16px;border-radius:22px}.ponnu-welcome-glass>.welcome-strip{padding-bottom:15px!important}}
 </style>
+
+<style id="ponnu-glass-refinement-v4">
+/* True frosted-glass treatment: one softly rounded surface, not a solid rectangular card. */
+.ponnu-welcome-glass{
+ position:relative!important;isolation:isolate!important;overflow:hidden!important;
+ border:1px solid rgba(255,255,255,.22)!important;
+ border-radius:32px!important;
+ background:
+  radial-gradient(120% 90% at 0% 0%,color-mix(in srgb,var(--mood-accent,var(--mint)) 17%,transparent),transparent 58%),
+  linear-gradient(135deg,rgba(255,255,255,.105),rgba(255,255,255,.025) 48%,rgba(255,255,255,.065))!important;
+ -webkit-backdrop-filter:blur(30px) saturate(165%)!important;
+ backdrop-filter:blur(30px) saturate(165%)!important;
+ box-shadow:0 18px 55px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.22),inset 0 -1px 0 rgba(255,255,255,.06)!important;
+}
+.ponnu-welcome-glass:before{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit;
+ background:linear-gradient(115deg,rgba(255,255,255,.10),transparent 34%,transparent 72%,rgba(255,255,255,.035));
+}
+.ponnu-welcome-glass:after{
+ content:"";position:absolute;left:9%;right:9%;top:0;height:1px;pointer-events:none;
+ background:linear-gradient(90deg,transparent,rgba(255,255,255,.42),transparent);
+}
+.ponnu-welcome-glass .mh-entry,
+.ponnu-welcome-glass .mh-scripture{
+ background:transparent!important;border:0!important;border-radius:0!important;
+ box-shadow:none!important;backdrop-filter:none!important;padding-left:2px!important;padding-right:2px!important;
+}
+.ponnu-welcome-glass .mh-entry{padding-top:4px!important;padding-bottom:12px!important}
+.ponnu-welcome-glass .mh-scripture{
+ margin-top:14px!important;padding-top:16px!important;
+ border-top:1px solid rgba(255,255,255,.13)!important;
+}
+.ponnu-welcome-glass .mh-streak{padding:12px 2px 0!important;border-top:1px solid rgba(255,255,255,.10)!important}
+@media(max-width:600px){
+ .ponnu-welcome-glass{border-radius:28px!important;margin:9px 0 22px!important;padding:20px 17px!important}
+}
+</style>
 </body></html>
