@@ -1149,7 +1149,7 @@ document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{runAnswered=0;runCor
 $("resetBtn").onclick=()=>{session=0;runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";updateStats();if(view==="challenge")startFreshSet("challenge");else{index=0;renderQuestion()}};
 async function loadRemoteQuestionBank(){
   const countLabel=$("bankCountLabel");
-  const updateCount=()=>{if(countLabel)countLabel.textContent=bank.length+" questions in the practice bank · growing toward 100,000";};
+  const updateCount=()=>{if(countLabel)countLabel.textContent=bank.length+" questions in the practice bank · growing toward 100,000";if(typeof renderTopicBrowser==="function")renderTopicBrowser($("topicBrowseSearch")?.value||"");};
   try{
     const response=await fetch("./question-bank/manifest.json",{cache:"no-store"});
     if(!response.ok)throw new Error("Question-bank manifest unavailable");
