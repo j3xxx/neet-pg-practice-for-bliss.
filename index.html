@@ -2141,4 +2141,44 @@ body[data-mood-theme] .home-reminder.jaisen {
  box-shadow:none!important;overflow:visible!important;padding:0!important;
 }
 </style>
-</body></html>
+
+<style id="ponnu-welcome-plain-final">
+/* Welcome heading is plain page text: never render it as a card or glass panel. */
+.ponnu-welcome-glass,
+.welcome-strip,
+body[data-mood-theme] .welcome-strip,
+.welcome-strip::before,
+.welcome-strip::after,
+.welcome-strip h2,
+.welcome-strip p {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+.ponnu-welcome-glass {
+  display: contents !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.welcome-strip {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  padding: 14px 3px 10px !important;
+  margin: 8px 0 5px !important;
+  border-radius: 0 !important;
+}
+.welcome-strip h2,
+.welcome-strip p {
+  border-radius: 0 !important;
+  padding: 0 !important;
+}
+</style>
+
+</body>
+</html>
