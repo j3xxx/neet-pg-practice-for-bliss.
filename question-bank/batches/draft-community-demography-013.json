@@ -1,0 +1,206 @@
+{
+  "batch_id": "draft-community-demography-013",
+  "subject": "Community Medicine",
+  "topic": "Health systems and demography",
+  "reference_alignment": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., chs. 8 and 21",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "source_register_id": "PROJECT-ORIGINAL-013",
+  "description": "Original NEET PG and INI-CET practice questions on fertility, population structure, vital statistics and functional referral pathways. Pending qualified medical review.",
+  "questions": [
+    {
+      "id": "cm-demo-013-001",
+      "s": "Community Medicine",
+      "t": "Health systems and demography",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A district reports age-specific fertility rates for seven five-year age groups spanning ages 15–49. The sum of the seven rates is 420 live births per 1,000 women. What is the estimated total fertility rate for the period?",
+      "o": [
+        "0.42 births per woman",
+        "2.10 births per woman",
+        "2.94 births per woman",
+        "4.20 births per woman"
+      ],
+      "a": 1,
+      "x": "Multiply the sum by the five-year width of each age band and divide by 1,000 to express births per woman: 420 × 5 ÷ 1,000 = 2.10. This is a synthetic period estimate based on the current set of age-specific rates.",
+      "w": [
+        "0.42 converts the summed rates to a per-woman scale but omits the five-year exposure represented by each age group.",
+        "2.94 comes from multiplying by seven, the number of age groups. The sum already includes all seven groups and needs multiplication by the width of each group.",
+        "4.20 doubles the correct result and would require using a ten-year width for each group."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 8, Demography and family planning (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: World Bank, World Development Indicators, Total fertility rate, Statistical concept and methodology: https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.DYN.TFRT.IN",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "cm-demo-013-002",
+      "s": "Community Medicine",
+      "t": "Health systems and demography",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A demographer wants to compare whether generations of women replace themselves in two populations with different female mortality schedules. Which fertility measure incorporates female mortality as well as age-specific fertility and considers daughters?",
+      "o": [
+        "Crude birth rate",
+        "Total fertility rate",
+        "Gross reproduction rate",
+        "Net reproduction rate"
+      ],
+      "a": 3,
+      "x": "The net reproduction rate combines female fertility and mortality rates to estimate daughters per woman in a hypothetical cohort subject to those rates. A value of one is the generational replacement benchmark under the schedules used.",
+      "w": [
+        "Crude birth rate relates all live births to the total population. Its denominator includes people outside reproductive ages, and it does not adjust a hypothetical female cohort for survival.",
+        "Total fertility rate describes births of both sexes per woman under period-specific fertility rates and assumes exposure throughout childbearing ages.",
+        "Gross reproduction rate counts daughters per woman using prevailing fertility rates but does not incorporate female mortality."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 8, Demography and family planning (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: United Nations DESA Population Division, World Fertility Patterns 2015, Net reproduction rate, PDF p. 10: https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/files/documents/2020/Feb/un_2015_worldfertilitypatterns_databooklet.pdf#page=10",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "cm-demo-013-003",
+      "s": "Community Medicine",
+      "t": "Health systems and demography",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A block has 18,000 residents aged 0–14 years, 54,000 aged 15–64 and 9,000 aged 65 or older. Using the World Bank age bands, what is the total age dependency ratio?",
+      "o": [
+        "33.3 per 100 working-age residents",
+        "50.0 per 100 working-age residents",
+        "16.7 per 100 working-age residents",
+        "33.3 per 100 residents of all ages"
+      ],
+      "a": 1,
+      "x": "Add residents aged 0–14 and 65 or older, divide by the population aged 15–64, and multiply by 100. Here, (18,000 + 9,000) ÷ 54,000 × 100 = 50. The measure uses age bands, regardless of actual employment or financial dependence.",
+      "w": [
+        "18,000 ÷ 54,000 measures the child component alone, excluding older dependents.",
+        "9,000 ÷ 54,000 measures the older-age component alone, excluding children.",
+        "27,000 ÷ 81,000 gives the share of all residents in the two dependent age bands. The denominator for the dependency ratio is the working-age population."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 8, Demography and family planning (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: World Bank, World Development Indicators, Age dependency ratio, Statistical concept and methodology: https://databank.worldbank.org/metadataglossary/gender-statistics/series/SP.POP.DPND",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "cm-demo-013-004",
+      "s": "Community Medicine",
+      "t": "Health systems and demography",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In selected Indian sample areas, a local enumerator records births and deaths continuously. An independent supervisor retrospectively records the same events twice a year, after which discrepancies are checked. Which demographic data system is described?",
+      "o": [
+        "Civil Registration System",
+        "Decennial Population Census",
+        "Sample Registration System",
+        "National Family Health Survey"
+      ],
+      "a": 2,
+      "x": "India’s Sample Registration System uses continuous recording and an independent half-yearly retrospective survey in sample areas. Records are matched, and unmatched or partly matched events are verified, supporting estimates of vital rates.",
+      "w": [
+        "The Civil Registration System records vital events continuously through statutory registration. The independent matching of two records in sample areas describes the sample system.",
+        "A decennial census enumerates the population at a reference time. It does not use this continuous dual-record design for births and deaths.",
+        "The National Family Health Survey is a periodic household sample survey. It does not use the described continuous recording and half-yearly matching."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 8, Demography and family planning (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: Office of the Registrar General & Census Commissioner, India, Vital Statistics Division, Structure of the Sample Registration System: https://www.censusindia.gov.in/census.website/en/node/180",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "cm-demo-013-005",
+      "s": "Community Medicine",
+      "t": "Health systems and demography",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A rural Community Health Centre currently offers routine deliveries and stabilisation before transfer. A district team plans to upgrade it as a functional First Referral Unit. Which addition most directly supports that designation?",
+      "o": [
+        "Emergency caesarean capability with functional blood storage support",
+        "Routine immunisation sessions and cold-chain recordkeeping",
+        "Weekly screening camps for uncomplicated hypertension",
+        "A larger waiting room and more registration counters"
+      ],
+      "a": 0,
+      "x": "First Referral Units provide secondary referral services. Emergency operative obstetric care and functional blood support are central capabilities for comprehensive emergency obstetric care. The unit must also meet the other service and support requirements for FRU functionality.",
+      "w": [
+        "Immunisation and cold-chain management support preventive services but do not add emergency operative or blood support capacity.",
+        "Hypertension screening expands primary care access but does not supply emergency secondary referral capability.",
+        "Administrative improvements can aid patient flow but do not supply a functional emergency service."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 21, Health care of the community (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: MoHFW National Health Mission, Infrastructure, First Referral Units: https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/index1.php?lang=1&level=2&lid=190&sublinkid=1220. IPHS 2022 Sub District and District Hospital guide, General Principles, PDF p. 39: https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/01-SDH_DH_IPHS_Guidelines-2022.pdf#page=39",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "cm-demo-013-006",
+      "s": "Community Medicine",
+      "t": "Health systems and demography",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A primary health centre refers a patient with persistent uncontrolled diabetes for specialist assessment at a higher facility. The patient is clinically stable after specialist review and needs local monitoring. Which arrangement best demonstrates two-way referral?",
+      "o": [
+        "The primary centre closes the case once the patient reaches the specialist",
+        "The patient continues all routine visits at the higher facility without feedback to the primary centre",
+        "The primary centre repeats the initial referral at each local visit",
+        "The higher facility sends a treatment and monitoring plan back to the primary centre, which resumes follow-up"
+      ],
+      "a": 3,
+      "x": "Two-way referral links escalation to a higher facility with feedback and continued care closer to home. The primary team can use the specialist plan to monitor treatment, support adherence and re-refer if needed.",
+      "w": [
+        "Closing the primary centre record loses responsibility for local follow-up once the specialist review is complete.",
+        "Follow-up only at the higher facility without feedback preserves neither the return link nor the opportunity for local care.",
+        "Repeating the referral sends information upward again but does not return the specialist assessment or monitoring plan to the primary team."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 21, Health care of the community (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: MoHFW National Health Mission, IPHS 2022 Health and Wellness Centre – Primary Health Centre, referral and follow-up, PDF p. 38: https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/03_PHC_IPHS_Guidelines-2022.pdf#page=38",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}

@@ -33,3 +33,4 @@ For each third-party licence, record licensor legal name, proof of ownership/aut
 
 - `PROJECT-ORIGINAL-011` — 8 independently authored draft questions in `draft-community-nutrition-011`. Individual items document references used for fact checking. Original item text is eligible for labelled practice pending qualified medical review.
 - `PROJECT-ORIGINAL-012` — 8 independently authored draft questions in `draft-anatomy-gi-embryology-012`. Individual items document references used for fact checking. Original item text is eligible for labelled practice pending qualified medical review.
+- `PROJECT-ORIGINAL-013` — 6 independently authored draft questions in `draft-community-demography-013`. Individual items document references used for fact checking. Original item text is eligible for labelled practice pending qualified medical review.

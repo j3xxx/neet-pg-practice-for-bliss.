@@ -103,6 +103,7 @@
     },
     "w": {
       "type": "array",
+      "description": "One explanation for each incorrect option in o, in display order, skipping the option at index a.",
       "minItems": 3,
       "maxItems": 3,
       "items": {
