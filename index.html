@@ -2105,4 +2105,15 @@ body[data-mood-theme] .home-reminder.jaisen {
 </style>
 <script id="ponnu-scripture-and-case-routing-v1">
 (()=>{const card=document.getElementById('moodHomeCard');if(card)card.setAttribute('aria-label','Daily mood summary, check-in streak and Bible verse');})();
-</script></body></html>
+</script>
+<style id="ponnu-visible-scripture-plain-greeting-v2">
+/* Restore the plain welcome line and reveal the existing mood summary + scripture. */
+.welcome-strip{display:block!important;visibility:visible!important;opacity:1!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:17px 4px 12px!important;margin:10px 0 8px!important}
+.welcome-strip h2,.welcome-strip p{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+.home-reminders{display:none!important}
+#moodHomeCard.mood-summary-bottom{display:block!important;visibility:visible!important;opacity:1!important}
+.mood-summary-bottom{display:block!important;max-width:100%!important;margin:28px 0 18px!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.mood-summary-bottom .mh-entry{background:color-mix(in srgb,var(--mood-surface,#171923) 80%,#08090d)!important;border-color:var(--mood-line,rgba(255,255,255,.12))!important;border-radius:14px!important}
+.mood-summary-bottom .mh-scripture{display:block!important;margin-top:16px!important;padding:17px!important;border:1px solid var(--mood-line,rgba(255,255,255,.12))!important;border-radius:17px!important;background:linear-gradient(125deg,var(--mood-wash,rgba(255,255,255,.06)),rgba(255,255,255,.025))!important}
+@media(max-width:760px){.welcome-strip{padding:14px 3px 10px!important;margin:8px 0 5px!important}.welcome-strip h2{font-size:28px!important}}
+</style></body></html>
