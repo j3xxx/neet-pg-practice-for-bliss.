@@ -1178,9 +1178,15 @@ async function loadRemoteQuestionBank(){
     const response=await fetch("./question-bank/manifest.json",{cache:"no-store"});
     if(!response.ok)throw new Error("Question-bank manifest unavailable");
     const manifest=await response.json();
+    // Load both approved published questions and original AI draft questions into practice.
+    // Drafts are explicitly tagged and remain ineligible for timed mocks via isVerifiedMockQuestion().
     const batches=(Array.isArray(manifest.batches)?manifest.batches:[]).filter(b=>
-      b&&b.status==="published"&&b.rights_status==="approved"&&b.permission_verified===true&&
-      typeof b.path==="string"&&b.path.startsWith("question-bank/batches/")&&!b.path.includes("..")
+      b&&
+      typeof b.path==="string"&&b.path.startsWith("question-bank/batches/")&&!b.path.includes("..")&&
+      (
+        (b.status==="published"&&b.rights_status==="approved"&&b.permission_verified===true) ||
+        (b.status==="draft"&&b.medical_review_status==="pending")
+      )
     );
     const knownIds=new Set(bank.map(x=>String(x.id)));
     const knownStems=new Set(bank.map(x=>String(x.q||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()));
@@ -1198,10 +1204,12 @@ async function loadRemoteQuestionBank(){
         const stem=String(q.q||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
         const original=q.rights_status==="original"&&q.source_type==="original";
         const permissioned=["licensed","open_license_verified","public_domain_verified"].includes(q.rights_status)&&q.permission_verified===true&&!!q.license_reference;
+        const approvedPublished=q.publication_status==="published"&&q.medical_review_status==="approved"&&(original||permissioned);
+        const originalDraft=q.publication_status==="draft"&&q.medical_review_status==="pending"&&original&&q.permission_verified===true;
         if(!id||knownIds.has(id)||!stem||knownStems.has(stem))return;
-        if(q.publication_status!=="published"||q.medical_review_status!=="approved"||(!original&&!permissioned))return;
+        if(!approvedPublished&&!originalDraft)return;
         if(!Array.isArray(q.o)||q.o.length!==4||!Number.isInteger(q.a)||q.a<0||q.a>3||!Array.isArray(q.w)||q.w.length!==3)return;
-        bank.push({...q,id,s:String(q.s||""),t:String(q.t||""),d:String(q.d||"Moderate"),e:Array.isArray(q.e)?q.e:[q.e||"NEET PG"]});
+        bank.push({...q,id,s:String(q.s||""),t:String(q.t||""),d:String(q.d||"Moderate"),e:Array.isArray(q.e)?q.e:[q.e||"NEET PG"],...(originalDraft?{reviewStatus:"ai_draft"}:{})});
         knownIds.add(id);knownStems.add(stem);added++;
       });
     }
