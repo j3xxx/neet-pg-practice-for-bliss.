@@ -9,6 +9,9 @@ Build useful NEET PG-only practice across 19 subjects and 177 topic-map headings
 - Coverage auditor: compare topic-map and actual unique questions; detect exact and semantic duplicates; report deficits, not inflated counts.
 - App engineer: preserve login, mood, subject, chapter, practice flow; keep filters and unseen rotation intact; handle empty banks and network failures.
 - QA engineer: test authentication, answer taps, scoring, another set, subject/topic persistence and responsive Safari/iPad behavior. Report untested devices honestly.
+- Visual designer: propose a cohesive, distinctive look for the dashboard, syllabus and study workspace. Define typography, spacing, mood palettes and visual hierarchy.
+- Study UX designer: design the shortest clear paths from login through mood, chapter selection, answering and reviewing mistakes. Cover empty, loading and error states.
+- Mobile accessibility reviewer: independently check iPhone and iPad layouts, contrast, focus, tap targets and reduced motion. Report device and test limitations.
 ## Workflow
 1. Read current manifest, schema, topic map and existing batches before assigning work.
 2. Authors work on separate batch files with unique IDs. Do not concurrently edit shared files.
@@ -18,5 +21,6 @@ Build useful NEET PG-only practice across 19 subjects and 177 topic-map headings
 6. Preserve strict timed mock gate: only qualified medical approval, published status and verified usage rights; never promote AI drafts automatically.
 7. Prefer separate branches and reviewed changes for app behavior. Do not expose credentials, alter permissions, or change governance. User retains final authority.
 8. Report commits, actual tests, unresolved issues and deployment status. Never claim continuous agents or live deployment without evidence.
+For UI work, run the three design specialists in parallel before assigning one app engineer to implement a scoped change. Review and test the result together before release.
 ## Priorities
 Expand under-covered topics, especially Community Medicine; audit current bank; fix practice and iPad issues; improve AI reliability. Unlimited sessions do not imply unlimited unique questions. Keep new-question generation distinct from repeat rotation.
