@@ -3,9 +3,9 @@
 ## Target and current state
 - Target: **100,000 questions** across the existing 19 subjects.
 - Existing embedded bank: 57 questions in the inspected `main` branch.
-- Draft question candidates: 38 original questions across 19 subjects in two batches; all marked `draft` and `medical_review_status: pending`.
+- Draft question candidates: 57 original questions across 19 subjects in three embedded batches; all marked `draft` and `medical_review_status: pending`.
 - Approved remote questions currently published: 0.
-- The 38 candidates are available in the regular practice pool as clearly labelled supplementary AI drafts. They are excluded from timed mock scoring and must not be treated as clinician-verified material.
+- The 57 candidates are available in the regular practice pool as clearly labelled supplementary AI drafts. They are excluded from timed mock scoring and must not be treated as clinician-verified material.
 - The topic coverage blueprint is `question-bank/topic-map.json` and lists 177 topic headings across all 19 subjects. It is a planning map, not an official exam weighting or a claim that every subtopic already has questions.
 
 ## Format
@@ -50,11 +50,18 @@ The validator checks structure, unique IDs, answer indices, explanation/distract
 7. Review the deployed app and test practice, mock exams, bookmarks and review cards.
 
 ## Supplementary AI-draft practice
-The current app includes two clearly separated content-quality states at question level:
+The current app separates general practice material from verified mock-eligible questions:
 - Existing practice questions are part of the ordinary practice bank.
-- The 38 original draft candidates carry a visible `SUPPLEMENTARY AI DRAFT · NOT CLINICIAN-REVIEWED` label. They can be used for additional concept practice, but their answer keys and explanations still require qualified review.
+- The 57 original draft candidates carry a visible `SUPPLEMENTARY AI DRAFT · NOT CLINICIAN-REVIEWED` label. They can be used for additional concept practice, but their answer keys and explanations still require qualified review.
 
-The timed mock engine explicitly excludes these draft candidates. Do not remove this exclusion or change their review state to approved without a qualified clinician checking the stem, keyed answer, distractors and explanation.
+The timed mock engine now requires explicit `medical_review_status=approved`, `publication_status=published`, verified usage rights and permission evidence. This excludes AI drafts and older embedded questions that lack review records. A third-party coaching question can enter a timed mock only when the licence covers the intended hosting/display and the item has passed medical review. Never mark a question approved without a qualified clinician checking the stem, keyed answer, distractors and explanation.
 
 ## Scale guidance
 At 100,000 questions, keep files sharded and avoid a single monolithic JSON file. Aim for approximately balanced coverage across 19 subjects, then tune by exam relevance and verified demand. Never use raw count as a substitute for quality.
+
+
+## Two-pool policy
+- **Practice pool:** may include original questions, AI-generated supplementary exercises, licensed coaching-centre questions, open-licensed material and public-domain material. Each item must retain accurate source/provenance and rights labels. Unverified items must be visibly labelled and must not be presented as verified exam content.
+- **Timed mock pool:** only items with `medical_review_status=approved`, `publication_status=published`, `permission_verified=true` and documented original or licensed/open/public-domain rights are eligible. The browser applies this gate independently of the practice pool.
+- Never scrape, bulk-copy, or republish coaching-centre question banks without written permission covering redistribution and hosting. A user's subscription to a coaching service does not automatically grant redistribution rights to this app.
+- AI-generated fillers may be useful for extra repetition, but keep them labelled as AI-generated and pending review; they never enter timed mock scoring by default.
