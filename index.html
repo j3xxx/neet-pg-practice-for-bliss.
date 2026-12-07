@@ -690,7 +690,7 @@ function setView(v){
  const picker=$("subjectPicker");
  if(picker)picker.classList.toggle("hidden",!(v==="practice"||v==="challenge"));
  if(home){
-   if(mockTimer&&!mockSubmitted){clearInterval(mockTimer);mockTimer=null;}
+   /* A timed mock keeps running if the learner briefly returns home. */
    document.querySelectorAll("[data-dock-view]").forEach(b=>b.classList.remove("active"));
    window.scrollTo({top:0,behavior:"smooth"});
    return;
