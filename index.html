@@ -656,10 +656,11 @@ function setView(v){
  view=v;
  const home=v==="home";
  document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.view===v));
- const dashboard=document.getElementById("blissDashboard"),hero=document.querySelector(".hero"),welcome=document.querySelector(".welcome-strip"),tabs=document.querySelector(".tabs"),main=document.getElementById("mainPanel");
+ const dashboard=document.getElementById("blissDashboard"),hero=document.querySelector(".hero"),welcome=document.querySelector(".welcome-strip"),welcomeShell=document.querySelector(".ponnu-welcome-glass"),tabs=document.querySelector(".tabs"),main=document.getElementById("mainPanel");
  if(dashboard)dashboard.classList.toggle("hidden",!home);
  if(hero)hero.classList.add("hidden");
- if(welcome)welcome.classList.toggle("hidden",!home);
+ if(welcome)welcome.classList.remove("hidden");
+ if(welcomeShell)welcomeShell.classList.toggle("hidden",!home);
  if(tabs)tabs.classList.toggle("hidden",home);
  if(main)main.classList.toggle("hidden",home);
  const picker=$("subjectPicker");
@@ -1097,6 +1098,7 @@ function openWeakSpotReport(){
  box.querySelectorAll("[data-weak-subject]").forEach(b=>b.onclick=()=>{box.classList.add("hidden");chooseSubject(b.dataset.weakSubject)});
 }
 function runHomeAction(a){
+ if(a==="caseStart"){setView("cases");$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"});document.getElementById("caseStart")?.click();return}
  if(a==="cases"){setView("cases");$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"});return}
  if(a==="roadmap"){setView("roadmap");$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"});return}
  if(a==="flashlib"){setView("flashlib");$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"});return}
@@ -2004,9 +2006,7 @@ body[data-mood-theme] .home-reminder.jaisen {
  const dashboard=document.getElementById("blissDashboard");
  if(!dashboard||dashboard.dataset.rebuilt)return;
  dashboard.dataset.rebuilt="1";
- const mood=document.getElementById("moodHomeCard");
- const moodSlot=document.getElementById("bdMoodSlot");
- if(mood&&moodSlot)moodSlot.appendChild(mood);
+ /* Keep the daily reflection inside its welcome glass surface. */
  const note=document.getElementById("jaisenNote");
  if(note&&moodSlot)moodSlot.appendChild(note);
  const stage=document.createElement("section");
@@ -2098,9 +2098,9 @@ body[data-mood-theme] .home-reminder.jaisen {
   caseCard.setAttribute('role','button');
   caseCard.setAttribute('tabindex','0');
   caseCard.setAttribute('aria-label','Open Clinical Case Challenge: Reasoning, Diagnosis and Management');
-  caseCard.addEventListener('click',()=>{runHomeAction('cases');document.getElementById('caseStart')?.click();});
+  caseCard.addEventListener('click',()=>runHomeAction('caseStart'));
   caseCard.addEventListener('keydown',e=>{
-   if(e.key==='Enter'||e.key===' '){e.preventDefault();runHomeAction('cases');document.getElementById('caseStart')?.click();}
+   if(e.key==='Enter'||e.key===' '){e.preventDefault();runHomeAction('caseStart');}
   });
  }
 })();
