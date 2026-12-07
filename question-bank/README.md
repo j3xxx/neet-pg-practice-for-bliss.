@@ -1,11 +1,11 @@
-# 100,000-question bank: import and publishing rules
+# 17,700-question bank: import and publishing rules
 
 ## Target and current state
-- Target: **100,000 questions** across the existing 19 subjects.
+- Target: **17,700 questions**: 100 questions for each of the 177 planned topic headings across 19 NEET PG subjects.
 - Existing embedded bank: 57 questions in the inspected `main` branch.
-- Draft question candidates: 77 original questions across 19 subjects, including 20 Abdominal Anatomy questions in `draft-abdominal-anatomy-004`; all marked `draft` and `medical_review_status: pending`.
+- Draft question candidates: **166** original questions staged across the topic map; all are marked `draft` and `medical_review_status: pending`.
 - Approved remote questions currently published: 0.
-- The 77 candidates are available in the regular practice pool as clearly labelled supplementary AI drafts. They are excluded from timed mock scoring and must not be treated as clinician-verified material.
+- The 166 candidates are intended for the regular practice pool as clearly labelled supplementary AI drafts, subject to the app's draft loader. They are excluded from timed mock scoring and must not be treated as clinician-verified material.
 - The topic coverage blueprint is `question-bank/topic-map.json` and lists 177 topic headings across all 19 subjects. It is a planning map, not an official exam weighting or a claim that every subtopic already has questions.
 
 ## Format
@@ -23,7 +23,7 @@ Each file is a JSON object with:
 - `source_register_id`
 - `questions` (array)
 
-Only add a shard to `manifest.json` after validation and approval. The browser loader only fetches manifest batches marked published, rights-approved and permission-verified. Each question must also be published and rights-cleared.
+Only add a shard to `manifest.json` after validation and approval. The browser loader fetches eligible published batches and eligible original draft batches separately. Draft batches must be marked `status: draft` and `medical_review_status: pending`; their questions are labelled as AI drafts in practice. Only approved, published, rights-cleared questions can enter timed mocks.
 
 ## Non-negotiable source policy
 1. Never scrape, copy or paraphrase proprietary Marrow, PrepLadder, Cerebellum, DocTutorials, DAMS or DBMCI QBank items without a written licence that expressly permits public display and redistribution.
@@ -52,12 +52,12 @@ The validator checks structure, unique IDs, answer indices, explanation/distract
 ## Supplementary AI-draft practice
 The current app separates general practice material from verified mock-eligible questions:
 - Existing practice questions are part of the ordinary practice bank.
-- The 77 original draft candidates carry a visible `SUPPLEMENTARY AI DRAFT · NOT CLINICIAN-REVIEWED` label. They can be used for additional concept practice, but their answer keys and explanations still require qualified review.
+- The 166 original draft candidates carry a visible `SUPPLEMENTARY AI DRAFT · NOT CLINICIAN-REVIEWED` label. They can be used for additional concept practice, but their answer keys and explanations still require qualified review.
 
 The timed mock engine now requires explicit `medical_review_status=approved`, `publication_status=published`, verified usage rights and permission evidence. This excludes AI drafts and older embedded questions that lack review records. A third-party coaching question can enter a timed mock only when the licence covers the intended hosting/display and the item has passed medical review. Never mark a question approved without a qualified clinician checking the stem, keyed answer, distractors and explanation.
 
 ## Scale guidance
-At 100,000 questions, keep files sharded and avoid a single monolithic JSON file. Aim for approximately balanced coverage across 19 subjects, then tune by exam relevance and verified demand. Never use raw count as a substitute for quality.
+At 17,700 questions, keep files sharded and avoid a single monolithic JSON file. Aim for approximately balanced coverage across 19 subjects, then tune by exam relevance and verified demand. Never use raw count as a substitute for quality.
 
 
 ## Two-pool policy
@@ -69,3 +69,9 @@ At 100,000 questions, keep files sharded and avoid a single monolithic JSON file
 
 ## Topic-analysis inspiration
 The NEET PG Analyzer reference demonstrates useful topic-level study intelligence: recurrence, year-wise trends, due-for-return signals, high-yield concepts and links from topic insights into question practice. Treat any third-party memory-based recall statistics as uncertain and non-official. This app should build its own transparent analytics from properly sourced, rights-cleared and reviewed data; do not copy recall question text or present forecasts as guarantees.
+
+
+## Latest expansion
+- `draft-multisubject-expansion-009.json` adds 39 original draft questions across 13 topic areas in 10 subjects (IDs `draft-0128`–`draft-0166`).
+- These questions are pending qualified medical review and are excluded from timed mock exams.
+- Current inventory: 166 draft candidates, 57 embedded legacy questions, 0 approved remote questions. The 177-topic target remains 100 per topic; actual per-topic coverage should be measured from the batches rather than inferred from the total count.
