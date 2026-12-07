@@ -20,3 +20,13 @@ Adapted for the Studio from [Unnati Tripathi’s AI Delegation Loop](https://unn
 | [Question bank validator](../../scripts/validate-question-bank.mjs) | Before integrating batches and computing inventory | 2026-12-07 |
 | [Source register](../../question-bank/SOURCE-REGISTER.md) | When choosing references or reviewing rights | 2026-12-07 |
 | [AI deployment workflow](../../.github/workflows/deploy-bliss-ai.yml) | For Edge Function releases and run verification | 2026-12-07 |
+
+## Agency Agents references
+
+Use these references with the Studio’s existing roles and release checks.
+
+| Reference | Studio owner | Apply when |
+| --- | --- | --- |
+| [Accessibility Auditor](https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-accessibility-auditor.md) | Mobile accessibility reviewer | Check initial focus, Tab and Escape behavior, and focus return for mood and study dialogs. Record VoiceOver coverage separately from WebKit and automated scans. |
+| [Evidence Collector](https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-evidence-collector.md) | QA engineer | Use phone and tablet screenshots to verify appearance and interaction tests to verify sign-in, practice, and scoring behavior. Record what was actually tested. |
+| [UI Finish-Gate Reviewer](https://github.com/msitarzewski/agency-agents/blob/main/design/design-ui-finish-gate-reviewer.md) | Visual designer and study UX designer | Review a rendered change against Ponnu’s real study task, primary action, mood palette, and mobile layout. Tie each finding to an observable fix. |
