@@ -130,6 +130,57 @@ header.top{position:relative;z-index:10030;isolation:isolate}
   .profile-menu{position:fixed;top:calc(70px + env(safe-area-inset-top));right:13px;left:auto;width:min(360px,calc(100vw - 26px));max-height:calc(100dvh - 92px - env(safe-area-inset-top));z-index:10050}
 }
 </style>
+
+<style id="immersive-3d-theme">
+:root{--violet:#6d35ff;--violet2:#9b7aff;--glass:rgba(19,17,31,.76);--glass-line:rgba(190,164,255,.17)}
+body{background:radial-gradient(ellipse at 78% 4%,rgba(100,49,255,.18),transparent 34%),radial-gradient(ellipse at 5% 35%,rgba(61,29,124,.15),transparent 35%),#07070b;color:#f7f4ff}
+.app{max-width:1320px;padding-top:24px}
+.brand .logo{background:linear-gradient(145deg,#a78bfa,#5426dc);color:white;box-shadow:0 0 28px #6d35ff55}
+.brand h1{letter-spacing:1.4px;font-size:13px}
+.pill{border-color:#7047d7;background:#1c1234;color:#c7b4ff}
+.hero{isolation:isolate;min-height:310px;padding:clamp(26px,5vw,58px);border:1px solid var(--glass-line);border-radius:30px;background:linear-gradient(115deg,rgba(20,15,34,.96),rgba(13,12,23,.88) 58%,rgba(45,23,89,.82));box-shadow:0 24px 70px #0008,inset 0 1px #ffffff12;transform-style:preserve-3d;perspective:1100px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-35%;z-index:-1;background:radial-gradient(circle at 78% 48%,#7542ff44,transparent 24%),radial-gradient(circle at 68% 50%,#a98aff20,transparent 38%);filter:blur(12px);pointer-events:none}
+.hero:after{content:"✦";right:7%;top:7%;font-size:clamp(90px,16vw,190px);color:#bda8ff12;text-shadow:0 0 50px #8a5aff33;transform:translateZ(50px);pointer-events:none}
+.hero .eyebrow{color:#b8a2ff;letter-spacing:2.8px}
+.hero h2{font-size:clamp(36px,6vw,66px);letter-spacing:-2.4px;line-height:1.02;max-width:720px;text-wrap:balance;position:relative;z-index:2;text-shadow:0 5px 32px #0009}
+.hero p{color:#c4bdd5;max-width:560px;position:relative;z-index:2}
+.hero-actions{position:relative;z-index:3}
+.btn,.tab,.subject,.profile-trigger{transition:transform .25s ease,border-color .25s ease,background .25s ease,box-shadow .25s ease}
+.btn:not(:disabled):hover,.tab:hover,.subject:hover{transform:translateY(-2px)}
+.btn{border-radius:14px}
+.btn:not(.secondary),.mock-home-cta{background:linear-gradient(135deg,#8b5cff,#5724e8);border-color:#9b7aff;color:#fff;box-shadow:0 9px 28px #6b39ff38}
+.btn.secondary{background:rgba(255,255,255,.045);border-color:#ffffff20;color:#eee8ff;backdrop-filter:blur(16px)}
+.stat,.panel,.mood-home,.profile-menu,.mood-dialog,.mood-result-card{background:linear-gradient(145deg,rgba(26,22,39,.88),rgba(13,13,22,.94));border-color:var(--glass-line);box-shadow:0 14px 38px #0003,inset 0 1px #ffffff0a;backdrop-filter:blur(18px)}
+.stat{border-radius:20px;padding:18px}
+.stat strong{color:#c5b0ff}
+.tabs{gap:9px}
+.tab{border:1px solid #ffffff16;background:#15121f;color:#bdb4ce;border-radius:999px;padding:10px 15px}
+.tab.active{background:linear-gradient(120deg,#6e39e9,#4420a7);border-color:#a58aff;color:white;box-shadow:0 6px 22px #6b39ff35}
+.subject,.profile-trigger{border-radius:14px}
+.subject.active{border-color:#9773ff;background:#251744;color:#d9cbff}
+input,select,textarea{border-radius:12px}
+.profile-menu{border-radius:22px}
+.mood-home{border-radius:22px}
+@media(max-width:760px){
+ .app{padding:12px 12px 40px}
+ .hero{min-height:300px;padding:27px 22px;border-radius:24px}
+ .hero h2{font-size:clamp(36px,10vw,52px);letter-spacing:-1.8px}
+ .stats{gap:9px}
+ .stat{border-radius:16px}
+}
+@media(prefers-reduced-motion:reduce){.hero,.hero *,.btn,.tab,.subject{transition:none!important;animation:none!important}}
+/* Lightweight 3D scene: CSS depth, no heavy WebGL dependency. */
+.hero-3d-scene{position:absolute;inset:0;z-index:1;pointer-events:none;transform-style:preserve-3d;transition:transform .16s ease-out}
+.hero-orb{position:absolute;width:clamp(125px,21vw,240px);aspect-ratio:1;right:9%;top:13%;border-radius:50%;background:radial-gradient(circle at 34% 28%,#e4d8ff 0,#a78bfa 9%,#6938d9 32%,#241044 67%,#090710 78%);box-shadow:inset -22px -25px 42px #05030c, inset 12px 10px 24px #ffffff55,0 0 65px #743bff55;transform:translateZ(75px);animation:orb-float 7s ease-in-out infinite}
+.hero-orbit{position:absolute;width:clamp(190px,31vw,350px);height:clamp(70px,11vw,120px);right:4%;top:31%;border:1px solid #bca5ff55;border-radius:50%;transform:rotate(-24deg) translateZ(95px);box-shadow:0 0 20px #7c50ff22}
+.hero-glass-card{position:absolute;right:7%;bottom:12%;width:clamp(125px,19vw,205px);padding:13px 15px;border:1px solid #ffffff32;border-radius:17px;background:linear-gradient(145deg,#ffffff20,#ffffff08);backdrop-filter:blur(18px);box-shadow:0 15px 40px #0007;transform:translateZ(125px) rotateY(-12deg) rotateX(8deg);color:#eee8ff;font-size:11px;animation:card-float 6s ease-in-out infinite}
+.hero-glass-card strong{display:block;font-size:19px;color:#fff;margin-top:3px}
+.hero-glass-card span{color:#c6b6f5}
+@keyframes orb-float{0%,100%{translate:0 0}50%{translate:0 -13px}}
+@keyframes card-float{0%,100%{translate:0 0}50%{translate:0 -8px}}
+@media(max-width:650px){.hero-orb{right:-3%;top:13%;opacity:.72}.hero-orbit{right:-13%;top:32%;opacity:.7}.hero-glass-card{right:5%;bottom:8%;opacity:.9}.hero p{max-width:75%}.hero h2{max-width:75%}}
+@media(max-width:420px){.hero-orb{width:118px;right:-8%;top:18%}.hero-glass-card{width:122px;padding:10px;right:4%;bottom:7%;font-size:9px}.hero-glass-card strong{font-size:16px}.hero p{max-width:100%;padding-right:20px}}
+</style>
 </head>
 <body><div class="mood-overlay" id="moodOverlay" role="dialog" aria-modal="true" aria-labelledby="moodTitle"><section class="mood-dialog"><div class="eyebrow">A LITTLE CHECK-IN · JUST FOR YOU</div><h2 id="moodTitle">Hey Ponnu, how are you feeling today? 💛</h2><p>No pressure to be productive every day. Pick whatever feels closest. This is just a gentle check-in, not a test.</p><div class="mood-options" id="moodOptions"><button class="mood-choice" data-mood="great"><span>😄</span><span><b>Happy & energetic</b><small>Ready to take on the day</small></span></button><button class="mood-choice" data-mood="good"><span>🙂</span><span><b>Pretty good</b><small>Doing alright</small></span></button><button class="mood-choice" data-mood="okay"><span>😐</span><span><b>Just okay</b><small>Taking it as it comes</small></span></button><button class="mood-choice" data-mood="low"><span>😔</span><span><b>A little low</b><small>Could use a softer day</small></span></button><button class="mood-choice" data-mood="stressed"><span>😣</span><span><b>Stressed / overwhelmed</b><small>Too much on my mind</small></span></button><button class="mood-choice" data-mood="tired"><span>😴</span><span><b>Tired</b><small>Need to take it slow</small></span></button></div><div id="moodResponse" class="mood-response hidden" aria-live="polite"></div><div><b style="font-size:12px">Your recent check-ins</b><div class="mood-history" id="moodHistory"></div></div><div class="study-actions"><button class="btn secondary" id="moodClose" type="button">Done for now</button><button class="mood-later" id="moodLater" type="button">Maybe later</button></div><p style="font-size:10px;color:var(--muted);margin-bottom:0">Your check-ins stay in this private study profile and sync with its cloud backup when connected. Mood is personal; it is never used to grade performance.</p></section></div><div class="mood-result-overlay" id="moodResultOverlay" role="dialog" aria-modal="true" aria-labelledby="moodResultTitle"><section class="mood-result-card"><div class="mood-result-emoji" id="moodResultEmoji">💛</div><div class="eyebrow">A LITTLE NOTE FOR YOU</div><h3 id="moodResultTitle">It's okay to take it one step at a time.</h3><p id="moodResultMessage"></p><div class="mood-result-tip" id="moodResultTip"></div><button class="btn" id="moodApplyBtn" type="button">Done, let’s do this →</button><button class="mood-later" id="moodResultClose" type="button">Just continue</button></section></div><section class="panel" id="cloudAccount" style="margin:14px 0 18px"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><div><div class="eyebrow">YOUR PERSONAL STUDY PROFILE</div><h3 style="margin:5px 0">Save your progress across devices ☁️</h3><p id="cloudStatus" style="margin:0;color:var(--muted);font-size:12px">Create your own account to back up your study progress securely.</p></div><span class="tag" id="cloudBadge">CLOUD NOT CONNECTED</span></div><div id="cloudWelcome" class="hidden" style="margin-top:14px;padding:14px 16px;border:1px solid #397a67;border-radius:13px;background:linear-gradient(110deg,#15372f,#17283a)"><div class="eyebrow">PERSONAL STUDY PROFILE</div><div style="font-size:19px;font-weight:850;margin:4px 0;color:var(--mint)">Welcome back, Jaisen! 👋</div><p style="margin:0;color:#c5d9d4;font-size:12px">Good to have you back. Your study space is connected and ready.</p></div><div id="cloudAuthForm" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:14px"><input id="cloudName" autocomplete="name" placeholder="Your name (for a new profile)" style="background:#0d1520;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px;min-width:0"><input id="cloudEmail" type="email" autocomplete="email" placeholder="Email address" style="background:#0d1520;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px;min-width:0"><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Password (at least 6 characters)" style="grid-column:1/-1;background:#0d1520;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px;min-width:0"><div style="grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="cloudSignup" type="button">Create profile</button><button class="btn secondary hidden" id="cloudLogin" type="button">Log in</button><button class="btn secondary" id="cloudModeToggle" type="button">I already have an account · Log in</button><button class="btn secondary hidden" id="cloudLogout" type="button">Log out</button></div></div></section>
 <main class="app">
@@ -1442,6 +1493,30 @@ body,.hero,.panel,.stat,.bd-module,.sidebox,.option,.subject,.tab,.btn,.profile-
     const choice=event.target.closest("[data-mood]");
     if(choice)applyMoodTheme(choice.dataset.mood);
   });
+})();
+</script>
+
+<script id="immersive-3d-interactions">
+(()=>{
+ const hero=document.querySelector('.hero');
+ if(!hero||hero.dataset.sceneReady)return;
+ hero.dataset.sceneReady='1';
+ const scene=document.createElement('div');
+ scene.className='hero-3d-scene';
+ scene.setAttribute('aria-hidden','true');
+ scene.innerHTML='<div class="hero-orb"></div><div class="hero-orbit"></div><div class="hero-glass-card"><span>YOUR NEXT LEVEL</span><strong>One question at a time.</strong><span>NEET PG · INI-CET</span></div>';
+ hero.prepend(scene);
+ const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(reduce)return;
+ const move=(x,y)=>{
+   const r=hero.getBoundingClientRect();
+   const px=(x-r.left)/r.width-.5, py=(y-r.top)/r.height-.5;
+   scene.style.transform='rotateY('+(px*7)+'deg) rotateX('+(-py*6)+'deg)';
+ };
+ hero.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')move(e.clientX,e.clientY);},{passive:true});
+ hero.addEventListener('pointerleave',()=>{scene.style.transform='rotateY(0deg) rotateX(0deg)';},{passive:true});
+ hero.addEventListener('touchmove',e=>{if(e.touches&&e.touches[0])move(e.touches[0].clientX,e.touches[0].clientY);},{passive:true});
+ hero.addEventListener('touchend',()=>{scene.style.transform='rotateY(0deg) rotateX(0deg)';},{passive:true});
 })();
 </script>
 </body></html>
