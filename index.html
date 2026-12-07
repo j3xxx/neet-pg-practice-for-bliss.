@@ -88,42 +88,114 @@ select,.search{background:#171920;border:1px solid #30323c;border-radius:13px;co
 /* Account gate: show sign-in first, then reveal the study app after authentication. */
 .app{display:none}
 body.auth-ready .app{display:block}
-body:not(.auth-ready){color-scheme:dark;min-height:100vh;background:radial-gradient(ellipse at 22% 8%,#211837,transparent 54%),#0b0a10!important}
-#cloudAccount{--auth-ink:#f4effa;--auth-muted:#bcb2ca;--auth-line:#655972;--auth-accent:#c7a8fa;
- display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);width:min(880px,calc(100% - 48px));
- margin:clamp(24px,12vh,96px) auto 24px;color:var(--auth-ink);background:#18141f;
- border:1px solid #453b50;border-radius:20px;overflow:hidden;box-shadow:0 18px 60px #0005;
- font:400 16px/24px Geist,system-ui,sans-serif}
-#cloudAccount .auth-intro{display:flex;flex-direction:column;justify-content:space-between;gap:48px;
- background:linear-gradient(145deg,#302244,#21182e);color:var(--auth-ink);padding:40px}
-#cloudAccount .auth-brand{font-size:14px;line-height:20px;font-weight:600;color:var(--auth-accent)}
-#cloudAccount .auth-intro h1{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-.03em;margin:0 0 12px;text-wrap:balance}
-#cloudAccount .auth-intro p{margin:0;color:#d7cbe4;max-width:28ch}
-#cloudAccount .auth-main{padding:40px;min-width:0}
-#cloudAccount h2{font-size:24px;line-height:32px;font-weight:600;margin:0 0 16px;color:var(--auth-ink)}
-#cloudAccount form,#cloudAccount .auth-field{display:grid;gap:16px}
+body:not(.auth-ready){color-scheme:dark;min-height:100vh;background:#111116!important}
+#cloudAccount{
+ --auth-ink:#fbf8f4;--auth-muted:#c9c7d1;--auth-line:#777483;--auth-accent:#d9f87d;
+ display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px;
+ width:min(928px,calc(100% - 48px));margin:clamp(24px,10vh,80px) auto 24px;
+ font:400 16px/24px Geist,system-ui,sans-serif;color:var(--auth-ink);
+}
+#cloudAccount .auth-intro{
+ display:grid;align-content:start;justify-items:start;gap:24px;padding:32px;
+ border-radius:24px;background:#b9afff;color:#181524;overflow:hidden;
+}
+#cloudAccount .auth-brand{
+ display:inline-flex;align-items:center;gap:8px;font-size:14px;line-height:20px;font-weight:700;
+}
+#cloudAccount .auth-brand-mark{
+ display:grid;place-items:center;width:28px;height:28px;border-radius:8px;
+ color:#fefcf2;background:#201b31;font-size:18px;
+}
+#cloudAccount .auth-intro h1{
+ max-width:12ch;font-size:48px;line-height:1;letter-spacing:-.055em;font-weight:650;
+ margin:0 0 8px;text-wrap:balance;
+}
+#cloudAccount .auth-intro p{font-size:16px;line-height:24px;margin:0;max-width:26ch}
+#cloudAccount .auth-art{
+ position:relative;width:188px;height:152px;justify-self:center;margin:4px 0 0;
+}
+.auth-art::before,.auth-art::after{
+ content:"";position:absolute;background:#f9f3e2;transform:rotate(12deg);border:2px solid #201b31;
+}
+.auth-art::before{width:24px;height:24px;border-radius:6px;top:18px;left:2px}
+.auth-art::after{width:16px;height:16px;border-radius:50%;bottom:20px;right:3px;background:#ffae98}
+.auth-art-book{
+ position:absolute;width:116px;height:132px;left:36px;top:4px;transform:rotate(-10deg);
+ border:3px solid #201b31;border-radius:12px 20px 20px 12px;background:#d9f87d;
+ box-shadow:5px 6px 0 #201b31;overflow:hidden;
+}
+.auth-art-book::before{
+ content:"";position:absolute;inset:0 auto 0 8px;width:2px;background:#201b31;
+}
+.auth-art-book::after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:13px;
+ background:#fcf6e6;border-top:2px solid #201b31;
+}
+.auth-art-tab{
+ position:absolute;right:13px;top:-2px;width:18px;height:24px;background:#ffae98;
+ border:2px solid #201b31;border-radius:0 0 6px 6px;
+}
+.auth-art-eye{
+ position:absolute;top:43px;left:23px;width:28px;height:34px;border-radius:50%;
+ background:#fffdf3;border:2px solid #201b31;
+}
+.auth-art-eye + .auth-art-eye{left:62px}
+.auth-art-eye::after{
+ content:"";position:absolute;width:13px;height:16px;left:8px;top:8px;
+ border-radius:50%;background:#201b31;box-shadow:-2px -2px 0 #fffdf3 inset;
+}
+.auth-art-smile{
+ position:absolute;width:24px;height:12px;top:82px;left:44px;
+ border:2px solid #201b31;border-width:0 2px 2px;border-radius:0 0 24px 24px;
+}
+#cloudAccount .auth-main{
+ align-self:stretch;display:flex;flex-direction:column;justify-content:center;min-width:0;
+ padding:32px;border:1px solid #393746;border-radius:24px;background:#1b1a24;
+}
+#cloudAccount h2{font-size:30px;line-height:36px;font-weight:600;margin:0 0 16px;color:var(--auth-ink)}
+#cloudAccount form,#cloudAccount .auth-field{display:grid;gap:12px}
 #cloudAccount .auth-field{gap:4px}
 #cloudAccount label,#cloudAccount .auth-link,#cloudStatus{font-size:14px;line-height:20px}
 #cloudAccount label{font-weight:600}
-#cloudAccount input{width:100%;min-width:0;min-height:48px;padding:8px 12px;border:1px solid var(--auth-line);
- background:#100e17;color:var(--auth-ink);border-radius:8px;font:inherit}
+#cloudAccount input{
+ width:100%;min-width:0;min-height:48px;padding:8px 12px;border:1px solid var(--auth-line);
+ background:#111116;color:var(--auth-ink);border-radius:12px;font:inherit;
+}
 #cloudAccount button{font:600 16px/24px Geist,system-ui,sans-serif;min-height:44px;cursor:pointer}
-#cloudAccount .auth-primary{width:100%;min-height:48px;border:1px solid var(--auth-accent);
- background:var(--auth-accent);color:#22172f;border-radius:8px;padding:8px 12px}
-#cloudAccount .auth-primary:hover{background:#d6bfff}
+#cloudAccount .auth-primary{
+ width:100%;min-height:48px;border:0;background:var(--auth-accent);color:#171522;
+ border-radius:12px;padding:8px 12px;margin-top:4px;
+}
+#cloudAccount .auth-primary:hover{background:#e7ffa5}
 #cloudAccount button:active:not(:disabled){transform:translateY(1px)}
 #cloudAccount button:disabled{opacity:.65;cursor:wait}
-#cloudAccount .auth-link{justify-self:start;background:transparent;color:var(--auth-accent);padding:0;
- border:0;text-decoration:underline;text-underline-offset:4px}
+#cloudAccount .auth-link{
+ justify-self:start;background:transparent;color:#d4caff;padding:0;border:0;
+ text-decoration:underline;text-underline-offset:4px;
+}
 #cloudAccount :is(button,input):focus-visible{outline:2px solid var(--auth-accent);outline-offset:3px}
-#cloudAccount .auth-utilities{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+#cloudAccount .auth-utilities{display:flex;flex-wrap:wrap;gap:0 16px;align-items:center;margin-top:4px}
 #cloudStatus{color:var(--auth-muted);margin:8px 0 0;overflow-wrap:anywhere}
 #cloudStatus:empty{display:none}
 @media(max-width:700px){
- #cloudAccount{grid-template-columns:minmax(0,1fr);width:min(480px,calc(100% - 32px));margin:24px auto}
- #cloudAccount .auth-intro{padding:24px;gap:16px}
- #cloudAccount .auth-intro h1{font-size:24px;line-height:32px;margin:0 0 4px}
- #cloudAccount .auth-main{padding:24px}
+ #cloudAccount{
+  grid-template-columns:minmax(0,1fr);width:min(480px,calc(100% - 24px));
+  margin:max(12px,env(safe-area-inset-top)) auto 16px;
+ }
+ #cloudAccount .auth-intro{position:relative;padding:16px;gap:12px}
+ #cloudAccount .auth-intro h1{font-size:30px;line-height:36px;margin-bottom:4px;padding-right:0}
+ #cloudAccount .auth-intro p{font-size:14px;line-height:20px;max-width:17ch}
+ #cloudAccount .auth-intro .auth-intro-copy{max-width:64%}
+ #cloudAccount .auth-art{
+  position:absolute;right:0;bottom:0;transform:scale(.65);transform-origin:bottom right;margin:0;
+ }
+ #cloudAccount .auth-main{padding:20px}
+ #cloudAccount h2{font-size:24px;line-height:32px;margin-bottom:12px}
+}
+@media(max-width:350px){
+ #cloudAccount .auth-art{transform:scale(.52)}
+ #cloudAccount .auth-intro h1{font-size:24px;line-height:32px}
+ #cloudAccount .auth-main{padding:16px}
 }
 @media(prefers-reduced-motion:reduce){#cloudAccount button:active:not(:disabled){transform:none}}
 body.auth-ready #cloudAccount{display:none!important}
@@ -164,7 +236,7 @@ header.top{position:sticky;top:max(8px,env(safe-area-inset-top));z-index:var(--l
 #profileToggle,.practice-start-close{min-width:44px;min-height:44px}
 .profile-menu{position:absolute;top:calc(100% + 8px);right:0;left:auto;width:min(360px,calc(100vw - 52px));max-height:calc(100vh - 96px);max-height:calc(100dvh - 96px - env(safe-area-inset-bottom));overflow:auto;overscroll-behavior:contain}
 #mainPanel{scroll-margin-top:calc(76px + env(safe-area-inset-top))}
-body:not(.auth-ready) :is(#blissAiLauncher,#blissAiPanel){display:none}
+body:not(.auth-ready) :is(.mobile-dock,#blissAiLauncher,#blissAiPanel){display:none}
 body:has(:is(.mood-overlay,.mood-result-overlay,.practice-start-overlay).open) :is(header.top,#blissAiLauncher,#blissAiPanel){visibility:hidden}
 </style>
 
@@ -508,10 +580,15 @@ body[data-mood-theme] .hero,body[data-mood-theme] .today-focus,body[data-mood-th
 </style><style id="practice-start-flow-styles">.practice-start-overlay{position:fixed;inset:0;z-index:calc(var(--layer-study-dialog) + 2);display:none;align-items:center;justify-content:center;padding:18px;background:rgba(5,9,15,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.practice-start-overlay.open{display:flex}.practice-start-card{width:min(100%,520px);max-height:min(90dvh,760px);overflow:auto;padding:24px;border:1px solid var(--line);border-radius:24px;background:var(--panel);box-shadow:0 24px 80px #0008}.practice-start-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:20px}.practice-start-top h2{font-size:clamp(24px,6vw,32px);line-height:1.15;margin:7px 0}.practice-start-top p,.practice-start-note{color:var(--muted);font-size:13px;line-height:1.55;margin:7px 0 0}.practice-start-close{flex:none;width:40px;height:40px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);color:var(--text);font-size:18px}.practice-start-card label{display:block;margin:15px 0 7px;font-size:12px;font-weight:800;color:var(--muted)}.practice-start-select{width:100%;min-height:50px;padding:12px 14px;border:1px solid var(--line);border-radius:13px;background:var(--panel2);color:var(--text);font:inherit;font-size:15px}.practice-start-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.practice-start-submit{width:100%;min-height:54px;margin-top:19px;font-weight:850}.practice-start-note{padding:12px 13px;border:1px solid var(--line);border-radius:12px;background:var(--panel2)}@media(max-width:520px){.practice-start-card{padding:19px;border-radius:20px}.practice-start-select{font-size:14px}}</style></head>
 <body><dialog class="mood-overlay" id="moodOverlay" aria-labelledby="moodTitle"><section class="mood-dialog"><div class="eyebrow">A LITTLE CHECK-IN · JUST FOR YOU</div><h2 id="moodTitle" tabindex="-1" autofocus>Hey Ponnu, how are you feeling today? 💛</h2><p>No pressure to be productive every day. Pick whatever feels closest. This is just a gentle check-in, not a test.</p><div class="mood-options" id="moodOptions"><button class="mood-choice" data-mood="great"><span><span class="mood-orb mood-orb-great" role="img" aria-label="joy emotion"><svg viewBox="0 0 80 80" aria-hidden="true"><defs><radialGradient id="orb-great" cx="30%" cy="22%" r="78%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".2" stop-color="#F4CA64"/><stop offset="1" stop-color="#F4CA64" stop-opacity=".72"/></radialGradient><filter id="soft-great" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="5"/></filter></defs><circle cx="40" cy="40" r="37" fill="#F4CA64" opacity=".25" filter="url(#soft-great)"/><circle cx="40" cy="40" r="34" fill="url(#orb-great)"/><ellipse cx="29" cy="17" rx="13" ry="6" fill="#fff" opacity=".24" transform="rotate(-25 29 17)"/><path d='M19 29 Q27 17 35 29 M45 29 Q53 17 61 29' fill='none' stroke='#211b20' stroke-width='3.5' stroke-linecap='round'/><path d='M23 43 Q40 64 57 43 Q40 52 23 43' fill='#211b20'/></svg></span></span><span><b>Happy & energetic</b><small>Ready to take on the day</small></span></button><button class="mood-choice" data-mood="good"><span><span class="mood-orb mood-orb-good" role="img" aria-label="disgust emotion"><svg viewBox="0 0 80 80" aria-hidden="true"><defs><radialGradient id="orb-good" cx="30%" cy="22%" r="78%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".2" stop-color="#68C98E"/><stop offset="1" stop-color="#68C98E" stop-opacity=".72"/></radialGradient><filter id="soft-good" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="5"/></filter></defs><circle cx="40" cy="40" r="37" fill="#68C98E" opacity=".25" filter="url(#soft-good)"/><circle cx="40" cy="40" r="34" fill="url(#orb-good)"/><ellipse cx="29" cy="17" rx="13" ry="6" fill="#fff" opacity=".24" transform="rotate(-25 29 17)"/><path d='M18 29 Q25 22 33 29 M47 29 Q55 22 63 29' fill='none' stroke='#17251d' stroke-width='3.5' stroke-linecap='round'/><path d='M23 45 Q40 53 57 43' fill='none' stroke='#17251d' stroke-width='3.5' stroke-linecap='round'/></svg></span></span><span><b>Pretty good</b><small>Doing alright</small></span></button><button class="mood-choice" data-mood="okay"><span><span class="mood-orb mood-orb-okay" role="img" aria-label="ennui emotion"><svg viewBox="0 0 80 80" aria-hidden="true"><defs><radialGradient id="orb-okay" cx="30%" cy="22%" r="78%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".2" stop-color="#8189D6"/><stop offset="1" stop-color="#8189D6" stop-opacity=".72"/></radialGradient><filter id="soft-okay" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="5"/></filter></defs><circle cx="40" cy="40" r="37" fill="#8189D6" opacity=".25" filter="url(#soft-okay)"/><circle cx="40" cy="40" r="34" fill="url(#orb-okay)"/><ellipse cx="29" cy="17" rx="13" ry="6" fill="#fff" opacity=".24" transform="rotate(-25 29 17)"/><path d='M18 30 Q26 28 34 30 M46 30 Q54 28 62 30' fill='none' stroke='#202033' stroke-width='3.5' stroke-linecap='round'/><path d='M29 48 L51 48' stroke='#202033' stroke-width='3.5' stroke-linecap='round'/></svg></span></span><span><b>Just okay</b><small>Taking it as it comes</small></span></button><button class="mood-choice" data-mood="low"><span><span class="mood-orb mood-orb-low" role="img" aria-label="sadness emotion"><svg viewBox="0 0 80 80" aria-hidden="true"><defs><radialGradient id="orb-low" cx="30%" cy="22%" r="78%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".2" stop-color="#6EB8F5"/><stop offset="1" stop-color="#6EB8F5" stop-opacity=".72"/></radialGradient><filter id="soft-low" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="5"/></filter></defs><circle cx="40" cy="40" r="37" fill="#6EB8F5" opacity=".25" filter="url(#soft-low)"/><circle cx="40" cy="40" r="34" fill="url(#orb-low)"/><ellipse cx="29" cy="17" rx="13" ry="6" fill="#fff" opacity=".24" transform="rotate(-25 29 17)"/><path d='M18 29 Q26 35 34 30 M46 30 Q54 35 62 29' fill='none' stroke='#172638' stroke-width='3.5' stroke-linecap='round'/><path d='M29 49 Q40 40 51 49' fill='none' stroke='#172638' stroke-width='3.5' stroke-linecap='round'/></svg></span></span><span><b>A little low</b><small>Could use a softer day</small></span></button><button class="mood-choice" data-mood="stressed"><span><span class="mood-orb mood-orb-stressed" role="img" aria-label="anxiety emotion"><svg viewBox="0 0 80 80" aria-hidden="true"><defs><radialGradient id="orb-stressed" cx="30%" cy="22%" r="78%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".2" stop-color="#E8985E"/><stop offset="1" stop-color="#E8985E" stop-opacity=".72"/></radialGradient><filter id="soft-stressed" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="5"/></filter></defs><circle cx="40" cy="40" r="37" fill="#E8985E" opacity=".25" filter="url(#soft-stressed)"/><circle cx="40" cy="40" r="34" fill="url(#orb-stressed)"/><ellipse cx="29" cy="17" rx="13" ry="6" fill="#fff" opacity=".24" transform="rotate(-25 29 17)"/><ellipse cx='26' cy='31' rx='6' ry='9' fill='#211b20'/><ellipse cx='54' cy='31' rx='6' ry='9' fill='#211b20'/><path d='M19 20 Q26 15 33 20 M47 20 Q54 15 61 20 M26 49 Q40 43 54 49' fill='none' stroke='#211b20' stroke-width='3.5' stroke-linecap='round'/></svg></span></span><span><b>Stressed / overwhelmed</b><small>Too much on my mind</small></span></button><button class="mood-choice" data-mood="tired"><span><span class="mood-orb mood-orb-tired" role="img" aria-label="fear emotion"><svg viewBox="0 0 80 80" aria-hidden="true"><defs><radialGradient id="orb-tired" cx="30%" cy="22%" r="78%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".2" stop-color="#C9B6E4"/><stop offset="1" stop-color="#C9B6E4" stop-opacity=".72"/></radialGradient><filter id="soft-tired" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="5"/></filter></defs><circle cx="40" cy="40" r="37" fill="#C9B6E4" opacity=".25" filter="url(#soft-tired)"/><circle cx="40" cy="40" r="34" fill="url(#orb-tired)"/><ellipse cx="29" cy="17" rx="13" ry="6" fill="#fff" opacity=".24" transform="rotate(-25 29 17)"/><circle cx='27' cy='29' r='3.5' fill='#24202b'/><circle cx='53' cy='29' r='3.5' fill='#24202b'/><path d='M20 20 Q27 13 34 20 M46 20 Q53 13 60 20 M32 47 Q40 42 48 47' fill='none' stroke='#24202b' stroke-width='3' stroke-linecap='round'/></svg></span></span><span><b>Tired</b><small>Need to take it slow</small></span></button></div><div id="moodResponse" class="mood-response hidden" aria-live="polite"></div><div><b style="font-size:12px">Your recent check-ins</b><div class="mood-history" id="moodHistory"></div></div><div class="study-actions"><button class="btn secondary" id="moodClose" type="button">Done for now</button><button class="mood-later" id="moodLater" type="button">Maybe later</button></div><p style="font-size:10px;color:var(--muted);margin-bottom:0">Your check-ins stay in this private study profile and sync with its cloud backup when connected. Mood is personal; it is never used to grade performance.</p></section></dialog><dialog class="mood-result-overlay" id="moodResultOverlay" aria-labelledby="moodResultTitle"><section class="mood-result-card"><div class="mood-result-emoji" id="moodResultEmoji">💛</div><div class="eyebrow">A LITTLE NOTE FOR YOU</div><h3 id="moodResultTitle" tabindex="-1" autofocus>It's okay to take it one step at a time.</h3><p id="moodResultMessage"></p><div class="mood-result-tip" id="moodResultTip"></div><div class="mood-scripture" role="note"><span> A LITTLE STRENGTH FOR TODAY </span><p>“So do not fear, for I am with you; do not be dismayed, for I am your God. I will strengthen you and help you; I will uphold you with my righteous right hand.”</p><b>Isaiah 41:10 · NIV</b></div><button class="btn" id="moodApplyBtn" type="button">Done, let’s do this →</button><button class="mood-later" id="moodResultClose" type="button">Just continue</button></section></dialog><dialog class="practice-start-overlay" id="practiceStartOverlay" aria-labelledby="practiceStartTitle"><section class="practice-start-card"><div class="practice-start-top"><div><div class="eyebrow">YOUR NEET PG PRACTICE</div><h2 id="practiceStartTitle" tabindex="-1" autofocus>What shall we study today?</h2><p>Choose a subject and chapter. You can keep practising for as long as you like.</p></div><button type="button" class="practice-start-close" id="practiceStartClose" aria-label="Close">✕</button></div><label for="startSubject">Subject</label><select id="startSubject" class="practice-start-select"></select><label for="startTopic">Chapter / topic</label><select id="startTopic" class="practice-start-select"></select><div class="practice-start-grid"><div><label for="startDifficulty">Difficulty</label><select id="startDifficulty" class="practice-start-select"><option value="all">Mixed difficulty</option><option value="Easy">Easy</option><option value="Moderate">Moderate</option><option value="Hard">Hard</option></select></div><div><label for="startCount">Questions per set</label><select id="startCount" class="practice-start-select"><option value="10">10</option><option value="20" selected>20</option><option value="30">30</option><option value="50">50</option><option value="100">100</option><option value="all">All available</option></select></div></div><p class="practice-start-note">Unlimited practice sessions. New sets prioritise questions she hasn't attempted yet; after the available pool is exhausted, a fresh cycle begins.</p><button type="button" class="btn practice-start-submit" id="startPracticeNow">Start practising →</button></section></dialog><section id="cloudAccount" aria-labelledby="cloudTitle">
   <header class="auth-intro">
-    <span class="auth-brand">Ponnu’s Practice Studio</span>
-    <div>
-      <h1>Pick up where you left off</h1>
-      <p>NEET PG and INI-CET practice, with progress saved across devices.</p>
+    <span class="auth-brand"><span class="auth-brand-mark" aria-hidden="true">+</span>Ponnu’s Practice Studio</span>
+    <div class="auth-intro-copy">
+      <h1>One chapter at a time</h1>
+      <p>NEET PG and INI-CET practice</p>
+    </div>
+    <div class="auth-art" aria-hidden="true">
+      <div class="auth-art-book">
+        <i class="auth-art-tab"></i><i class="auth-art-eye"></i><i class="auth-art-eye"></i><i class="auth-art-smile"></i>
+      </div>
     </div>
   </header>
   <div class="auth-main">
