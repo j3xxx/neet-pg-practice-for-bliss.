@@ -1126,7 +1126,7 @@ $("qText").addEventListener("click",e=>{if(e.target.id==="againBtn"){if(pool.len
 const card=document.getElementById("moodHomeCard"),app=document.querySelector(".app");
 if(!card||!app)return;
 card.className="mood-home mood-summary-bottom";
-card.innerHTML='<div class="mh-when" id="mhWhen"></div><h3 class="mh-q">A moment for you</h3><div class="mh-entry"><span class="mh-pill" id="mhPill"></span><p id="mhText"></p><small id="mhDate"></small></div><div class="mh-streak"><div class="mh-streak-head"><b>Your check-in streak</b><small id="mhStreakNote"></small></div><div class="mh-days" id="mhDays"></div></div>';
+card.innerHTML='<div class="mh-when" id="mhWhen"></div><h3 class="mh-q">A moment for you</h3><div class="mh-entry"><span class="mh-pill" id="mhPill"></span><p id="mhText"></p><small id="mhDate"></small></div><div class="mh-streak"><div class="mh-streak-head"><b>Your check-in streak</b><small id="mhStreakNote"></small></div><div class="mh-days" id="mhDays"></div></div><div class="mh-scripture"><span>✦ A LITTLE STRENGTH FOR TODAY</span><p>“So do not fear, for I am with you; do not be dismayed, for I am your God. I will strengthen you and help you; I will uphold you with my righteous right hand.”</p><b>Isaiah 41:10 · NIV</b></div>';
 app.appendChild(card);
 const dk=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 renderMoodHome=function(){
@@ -2088,11 +2088,21 @@ body[data-mood-theme] .home-reminder.jaisen {
   caseCard.setAttribute('role','button');
   caseCard.setAttribute('tabindex','0');
   caseCard.setAttribute('aria-label','Open Clinical Case Challenge: Reasoning, Diagnosis and Management');
-  caseCard.addEventListener('click',()=>runHomeAction('cases'));
+  caseCard.addEventListener('click',()=>{runHomeAction('cases');document.getElementById('caseStart')?.click();});
   caseCard.addEventListener('keydown',e=>{
-   if(e.key==='Enter'||e.key===' '){e.preventDefault();runHomeAction('cases');}
+   if(e.key==='Enter'||e.key===' '){e.preventDefault();runHomeAction('cases');document.getElementById('caseStart')?.click();}
   });
  }
 })();
 </script>
-</body></html>
+
+<style id="ponnu-scripture-and-case-routing-v1">
+.mh-scripture{margin-top:15px;padding:15px 16px;border:1px solid var(--mood-line,var(--line));border-radius:16px;background:linear-gradient(125deg,var(--mood-wash,rgba(255,255,255,.06)),rgba(255,255,255,.025));box-shadow:inset 0 1px #ffffff0c}
+.mh-scripture>span{display:block;margin-bottom:9px;color:var(--mood-accent,var(--mint));font-size:9px;font-weight:800;letter-spacing:.16em}
+.mh-scripture p{margin:0 0 9px;color:var(--text);font-family:Georgia,serif;font-size:14px;line-height:1.7}
+.mh-scripture b{color:var(--mood-accent,var(--mint));font-size:10px;letter-spacing:.04em}
+.today-focus .focus-side{cursor:pointer}
+</style>
+<script id="ponnu-scripture-and-case-routing-v1">
+(()=>{const card=document.getElementById('moodHomeCard');if(card)card.setAttribute('aria-label','Daily mood summary, check-in streak and Bible verse');})();
+</script></body></html>
