@@ -1362,7 +1362,7 @@ function startMockExam(){
  mockQuestions=[...source].sort(()=>Math.random()-.5).slice(0,count);
  if(order==="subject")mockQuestions.sort((a,b)=>String(a.t).localeCompare(String(b.t)));
  mockAnswers={};mockFlags={};mockIndex=0;mockNegative=$("mockMarking").value==="negative";
- mockDurationSeconds=count*Number($("mockPace").value);mockSeconds=mockDurationSeconds;mockStarted=true;mockSubmitted=false;
+ mockDurationSeconds=count*Number($("mockPace").value);mockSeconds=mockDurationSeconds;mockStarted=true;mockSubmitted=false;document.dispatchEvent(new Event("bliss-companion-exam"));
  if(mockTimer)clearInterval(mockTimer);
  renderMockQuestion();
  mockTimer=setInterval(()=>{if(mockSubmitted)return;mockSeconds--;const clock=$("mockClock");if(clock)clock.textContent=mockFormatTime(mockSeconds);if(mockSeconds<=0)submitMockExam(true)},1000);
@@ -1371,7 +1371,7 @@ function submitMockExam(expired){
  if(mockSubmitted)return;
  const unanswered=mockQuestions.length-Object.keys(mockAnswers).length;
  if(!expired&&!confirm("Submit this mock exam now? "+unanswered+" question(s) are unanswered."))return;
- mockSubmitted=true;if(mockTimer){clearInterval(mockTimer);mockTimer=null}
+ mockSubmitted=true;document.dispatchEvent(new Event("bliss-companion-exam"));if(mockTimer){clearInterval(mockTimer);mockTimer=null}
  const total=mockQuestions.length,correct=mockQuestions.filter((q,i)=>mockAnswers[i]===q.a).length,wrong=mockQuestions.filter((q,i)=>mockAnswers[i]!==undefined&&mockAnswers[i]!==q.a).length,blank=total-correct-wrong,score=correct*4-(mockNegative?wrong:0),max=total*4,accuracy=Math.round(correct/total*100),timeUsed=mockDurationSeconds-mockSeconds;
  const bySubject=subjects.map(sub=>{const qs=mockQuestions.map((q,i)=>({q,i})).filter(x=>x.q.s===sub);if(!qs.length)return null;const c=qs.filter(x=>mockAnswers[x.i]===x.q.a).length,w=qs.filter(x=>mockAnswers[x.i]!==undefined&&mockAnswers[x.i]!==x.q.a).length;return {sub,n:qs.length,c,w,blank:qs.length-c-w}}).filter(Boolean);
  const wrongItems=mockQuestions.map((q,i)=>({q,i})).filter(x=>mockAnswers[x.i]!==undefined&&mockAnswers[x.i]!==x.q.a);
@@ -1504,7 +1504,7 @@ $("search").addEventListener("input",()=>{
   if(view==="practice"||view==="challenge")applyPracticeFilterChange();
  },250);
 });
-document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";if(b.dataset.view!=="mock"&&mockTimer){clearInterval(mockTimer);mockTimer=null;mockSubmitted=true}setView(b.dataset.view)});
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";if(b.dataset.view!=="mock"&&mockTimer){clearInterval(mockTimer);mockTimer=null;mockSubmitted=true;document.dispatchEvent(new Event("bliss-companion-exam"));}setView(b.dataset.view)});
 $("resetBtn").onclick=()=>{session=0;runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";updateStats();if(view==="challenge")startFreshSet("challenge");else{index=0;renderQuestion()}};
 let practiceBankLoadState="loading";
 async function loadRemoteQuestionBank(){
@@ -2013,9 +2013,13 @@ body{background:#111113;color:#f6f5f8}
   function welcome(){messages.innerHTML="";addMessage("assistant","Hey Ponnu! 💜 Ask me a medical doubt, ask me to teach a topic, practise a question, or let me help plan your next study session. What are we tackling today?");}
   function setMode(next){mode=next;panel.querySelectorAll(".bai-mode").forEach(b=>b.classList.toggle("active",b.dataset.mode===mode));const hints={ask:"Ask me any medical or exam-related doubt",teach:"I’ll break the topic down step by step",quiz:"I’ll ask one question at a time and wait for your answer",coach:"I’ll use your saved study stats to guide your next steps"};status.textContent=hints[mode];input.placeholder=mode==="quiz"?"Say ‘start’ to begin your quiz…":mode==="coach"?"Ask what to focus on next…":"Ask a medical doubt…";}
   function studySummary(){try{if(typeof saved==="undefined")return "";const attempts=saved.attempts||{},ids=Object.keys(attempts),total=ids.length,correct=Object.values(attempts).filter(Boolean).length;const stats=(typeof subjects!=="undefined"?subjects:[]).map(s=>{const qs=(typeof bank!=="undefined"?bank:[]).filter(q=>q.s===s&&Object.prototype.hasOwnProperty.call(attempts,q.id));if(!qs.length)return null;const ok=qs.filter(q=>attempts[q.id]===true).length;return s+": "+ok+"/"+qs.length+" correct ("+Math.round(ok/qs.length*100)+"%)";}).filter(Boolean);const due=Object.values(saved.reviewCards||{}).filter(x=>x&&x.due<=Date.now()).length;const cases=Object.values(saved.clinicalCaseResults||{});const caseCount=cases.length;const mock=saved.mockHistory||[];return "Practice attempts recorded: "+total+". Overall accuracy: "+(total?Math.round(correct/total*100):0)+"%.\nSubject performance: "+(stats.join("; ")||"No subject-level attempts yet.")+"\\nDue flashcards: "+due+".\\nClinical cases attempted: "+caseCount+".\\nRecorded mock exams: "+mock.length+".";}catch(_){return "";}}
-  function open(){panel.classList.add("open");launcher.setAttribute("aria-expanded","true");setTimeout(()=>input.focus(),80);}
+  function open(){if(companionExamActive())return;panel.classList.add("open");launcher.setAttribute("aria-expanded","true");setTimeout(()=>input.focus(),80);}
   function close(){panel.classList.remove("open");launcher.setAttribute("aria-expanded","false");}
+  function companionExamActive(){try{return mockStarted&&!mockSubmitted}catch{return false}}
+  function syncCompanionExam(){const locked=companionExamActive();launcher.hidden=locked;launcher.disabled=locked;if(locked&&panel.classList.contains("open"))close();}
   launcher.addEventListener("click",()=>panel.classList.contains("open")?close():open());
+  document.addEventListener("bliss-companion-exam",syncCompanionExam);
+  syncCompanionExam();
   panel.querySelector("#baiClose").addEventListener("click",close);
   panel.querySelector("#baiClear").addEventListener("click",()=>{history=[];welcome();});
   panel.querySelectorAll(".bai-mode").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.mode)));
@@ -3128,5 +3132,6 @@ body:has(#blissDashboard:not(.hidden)) #blissAiLauncher {visibility:hidden}
 .practice-position-rail::-moz-progress-bar{background:currentColor}
 </style>
 <style>#blissAiLauncher .pussy-eyes{transform-box:fill-box;transform-origin:center;animation:pussyBlink 6s infinite}@keyframes pussyBlink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.1)}}@media(prefers-reduced-motion:reduce){#blissAiLauncher .pussy-eyes{animation:none}}</style>
+<style>#blissAiLauncher[hidden]{display:none!important}</style>
 </body>
 </html>
