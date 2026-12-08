@@ -1,0 +1,1561 @@
+{
+  "batch_id": "draft-community-infectious-epi-pdf-023",
+  "subject": "Community Medicine",
+  "topic": "Communicable diseases",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "questions": [
+    {
+      "id": "psm-health-infect-pdf-51",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A novel respiratory virus has a basic reproduction number ($R_0$) of 4.0 in a completely susceptible population. Assuming a vaccine provides 100% sterilizing immunity, what is the minimum proportion of the population that must be immunized to achieve herd immunity and interrupt sustained transmission?",
+      "o": [
+        "25%",
+        "50%",
+        "75%",
+        "95%"
+      ],
+      "a": 2,
+      "x": "Herd immunity threshold pc = 1 − (1 / R0) = 1 − (1 / 4) = 0.75 = 75%.",
+      "w": [
+        "25% (1 / R0) is the maximum fraction of the population that can remain susceptible at the herd immunity threshold.",
+        "50% corresponds to an R0 of 2.0 (1 − 1/2 = 0.50).",
+        "95% corresponds to an R0 of 20 (typical of measles)."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q51",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-52",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "For which infectious disease does **herd immunity provide ZERO indirect protection** to unvaccinated individuals, making individual immunization mandatory regardless of community coverage?",
+      "o": [
+        "Measles",
+        "Tetanus",
+        "Poliomyelitis",
+        "Rubella"
+      ],
+      "a": 1,
+      "x": "*Clostridium tetani* spores reside in soil/environment and enter wounds directly without human-to-human transmission; high population vaccination does not reduce environmental spore exposure.",
+      "w": [
+        "Measles spreads person-to-person via respiratory aerosols and relies heavily on ~95% herd immunity.",
+        "Poliovirus transmits person-to-person via fecal-oral/oral-oral routes and exhibits strong herd immunity.",
+        "Rubella spreads via respiratory droplets between humans and benefits from herd immunity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q52",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-53",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "During an epidemic, public health interventions reduce the effective reproduction number ($R_t$) from 2.8 down to 0.75. What does $R_t < 1.0$ signify for the epidemic trajectory?",
+      "o": [
+        "Exponential growth of daily new cases",
+        "Each infected individual generates fewer than one secondary case on average, causing the epidemic to decline",
+        "Complete eradication of the pathogen has already occurred",
+        "The incubation period has shortened by 75%"
+      ],
+      "a": 1,
+      "x": "When Rt falls below 1.0, transmission chains fail to replace themselves and incidence progressively declines toward zero.",
+      "w": [
+        "Exponential growth occurs when Rt > 1.0.",
+        "Rt < 1.0 indicates contracting transmission, not yet global eradication.",
+        "Rt measures secondary case generation, not incubation duration."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q53",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-54",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which epidemiological interval is defined as the time elapsed between **infection of a primary case** and **infection of a secondary case** infected by that primary case?",
+      "o": [
+        "Incubation period",
+        "Serial interval",
+        "Generation time",
+        "Extrinsic incubation period"
+      ],
+      "a": 2,
+      "x": "Generation time measures the infection-to-infection transmission interval across two successive cases (valid even when cases are asymptomatic).",
+      "w": [
+        "Incubation period is the time from infection to clinical symptom onset in the same individual.",
+        "Serial interval is the time between clinical symptom onset in a primary case and symptom onset in a secondary case.",
+        "Extrinsic incubation period is the time required for a pathogen to develop/multiply inside an arthropod vector before becoming transmissible."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q54",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-55",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In a respiratory virus outbreak, epidemiologists observe that the **serial interval is shorter than the incubation period** in several transmission pairs. What does this observation prove about transmission dynamics?",
+      "o": [
+        "Transmission occurs exclusively after clinical recovery",
+        "Pre-symptomatic transmission occurs (the primary case transmits infection before developing symptoms)",
+        "The pathogen requires a biological mosquito vector",
+        "Secondary attack rate is zero"
+      ],
+      "a": 1,
+      "x": "If the secondary case develops symptoms before (or very shortly after) the primary case develops symptoms, the primary case must have transmitted the pathogen during its latent/pre- symptomatic phase.",
+      "w": [
+        "Post-recovery transmission would make the serial interval substantially longer than the incubation period.",
+        "Vector-borne extrinsic incubation lengthens the serial interval beyond the human incubation period.",
+        "Short serial intervals indicate rapid secondary transmission, not zero SAR."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q55",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-56",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A family of 7 lives in a single household. A 6-year-old child develops measles rash (primary case). Of the remaining 6 household members, 2 parents had documented childhood measles immunity, and 4 siblings are susceptible. Within 14 days, 3 of the 4 susceptible siblings develop measles. What is the Secondary Attack Rate (SAR)?",
+      "o": [
+        "42.9%",
+        "50.0%",
+        "57.1%",
+        "75.0%"
+      ],
+      "a": 3,
+      "x": "SAR = (Secondary cases among susceptible contacts / Total susceptible contacts) × 100 = (3 / 4) × 100 = 75.0%.",
+      "w": [
+        "42.9% (3 / 7) fails to exclude the primary case and the 2 immune parents from the denominator.",
+        "50.0% (3 / 6) excludes only the primary case while failing to exclude the 2 immune parents.",
+        "57.1% (4 / 7) includes the primary case in both numerator and denominator."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q56",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-57",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "During a hostel hepatitis A outbreak, 2 roommates eat contaminated street food together on Sunday and both develop jaundice 28 days later (co-primary cases). Over the next month, 3 of the remaining 10 susceptible hostel residents develop hepatitis A. How are the 2 co-primary cases handled when calculating the Secondary Attack Rate?",
+      "o": [
+        "Included in both numerator and denominator",
+        "Excluded from both numerator and denominator",
+        "Excluded from the numerator but retained in the denominator",
+        "Counted as convalescent carriers"
+      ],
+      "a": 1,
+      "x": "Both primary and co-primary cases are removed from numerator and denominator, yielding SAR = 3 / 10 = 30%.",
+      "w": [
+        "Including co-primary cases inflates SAR with common-source infections rather than person-to-person secondary spread.",
+        "Keeping primary cases in the denominator artificially dilutes SAR.",
+        "Co-primary cases are acute clinical cases exposed to the initial source, not convalescent carriers."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q57",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-58",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A 24-year-old medical intern develops fever and maculopapular rash and is the first patient reported to the district surveillance unit, triggering an outbreak investigation. Subsequent contact tracing reveals that a 9-year-old boy in the same apartment building had identical symptoms 12 days earlier and infected the intern. In epidemiological terminology, the intern and the 9-year-old boy are respectively:",
+      "o": [
+        "Primary case and index case",
+        "Index case and primary case",
+        "Healthy carrier and convalescent carrier",
+        "Secondary case and tertiary case"
+      ],
+      "a": 1,
+      "x": "The **index case** is the first case brought to the attention of health authorities; the **primary case** is the actual first case that introduced the disease into the group.",
+      "w": [
+        "The roles are reversed; the intern alerted the system first, while the boy introduced the infection first.",
+        "Both individuals had overt clinical illness, not asymptomatic carriage.",
+        "The boy is the primary case and the intern is a secondary case."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q58",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-59",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Following an international flight exposure to a confirmed pneumonic plague patient, 18 asymptomatic passengers seated in adjacent rows are placed in home restriction with daily symptom monitoring for 7 days. Which public health control measure is being applied, and what determines its 7-day duration?",
+      "o": [
+        "Isolation; determined by the duration of antibiotic therapy",
+        "Quarantine; determined by the maximum incubation period of the disease",
+        "Reverse isolation; determined by neutrophil recovery",
+        "Sentinel surveillance; determined by seasonal vector density"
+      ],
+      "a": 1,
+      "x": "Quarantine restricts the movement of apparently healthy exposed contacts for the longest usual incubation period (up to 6–7 days for plague) to ensure they do not transmit infection if illness develops.",
+      "w": [
+        "Isolation separates known sick/infectious patients during their period of communicability, not healthy exposed contacts.",
+        "Reverse (protective) isolation shields immunocompromised patients from environmental pathogens.",
+        "Sentinel surveillance monitors trends at designated reporting sites rather than restricting exposed travelers."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q59",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-60",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which operational distinction separates **disease elimination** from **disease eradication**?",
+      "o": [
+        "Elimination is global and permanent, whereas eradication is temporary and restricted to one district",
+        "Elimination reduces transmission/incidence to zero in a defined geographic area while requiring ongoing control measures, whereas eradication permanently reduces worldwide incidence to zero so interventions are no longer needed",
+        "Elimination applies only to zoonoses, whereas eradication applies only to non-communicable diseases",
+        "Both elimination and eradication allow immediate discontinuation of all vaccination and surveillance worldwide"
+      ],
+      "a": 1,
+      "x": "Elimination interrupts local transmission within a region/country (e.g., maternal/neonatal tetanus or measles elimination in a region) requiring sustained vaccination/surveillance, whereas eradication (e.g., smallpox) removes the agent globally.",
+      "w": [
+        "The definitions are inverted; eradication is global and permanent.",
+        "Zoonotic animal reservoirs actually make global eradication nearly impossible.",
+        "Stopping interventions after regional elimination rapidly triggers re-establishment from imported cases."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q60",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-61",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which biological feature of smallpox made its global eradication achievable, whereas rabies remains non-eradicable?",
+      "o": [
+        "Smallpox had a widespread wildlife reservoir and prolonged asymptomatic carrier state",
+        "Smallpox had no non-human animal reservoir, no chronic/subclinical carrier state, easily recognizable clinical rash, and a heat-stable effective vaccine",
+        "Smallpox required lifelong daily antiviral prophylaxis",
+        "Smallpox had 15 distinct antigenic serotypes requiring separate vaccines"
+      ],
+      "a": 1,
+      "x": "Smallpox infected only humans, caused overt characteristic lesions without silent carriers, and was prevented by a single potent heat-stable vaccine.",
+      "w": [
+        "Wildlife reservoirs and asymptomatic carriers prevent eradication (as seen in rabies and influenza).",
+        "No antiviral prophylaxis was required for eradication.",
+        "Variola virus was antigenically uniform across the globe."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q61",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-62",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In an endemic malaria region, spleen rates among children aged 2–9 years consistently exceed 75%, whereas adults show low spleen rates and mild or asymptomatic parasitemia due to intense early-life exposure and acquired premunition. How is this endemicity level classified?",
+      "o": [
+        "Hypoendemic",
+        "Mesoendemic",
+        "Hyperendemic",
+        "Holoendemic"
+      ],
+      "a": 3,
+      "x": "Holoendemic transmission features perennial intense infection (>75% in children 2–9 years) with low adult spleen rates because adults acquire strong clinical immunity.",
+      "w": [
+        "Hypoendemic areas have spleen/parasite rates ≤10% in children aged 2–9 years.",
+        "Mesoendemic areas have spleen/parasite rates of 11–50% in children aged 2–9 years.",
+        "Hyperendemic areas have intense seasonal transmission (>50% in children) where adults also retain relatively high spleen rates (>25%) due to incomplete immunity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q62",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-63",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Following a wedding reception attended by 320 guests, 94 guests develop acute nausea, profuse vomiting, and abdominal cramps between 2 and 5 hours after eating cream pastries, with complete recovery within 24 hours and no secondary cases among household contacts. What does the epidemic curve look like, and what is the most likely mechanism?",
+      "o": [
+        "Propagated multi-wave curve due to person-to-person norovirus spread",
+        "Point-source unimodal curve with steep rise and rapid fall due to pre-formed enterotoxin (e.g., Staphylococcus aureus)",
+        "Continuous common-source plateau curve due to contaminated municipal water",
+        "Seasonal endemic oscillation"
+      ],
+      "a": 1,
+      "x": "A single brief exposure produces a sharp unimodal peak; the 2–5 hour incubation and self-limited vomiting point classically to pre-formed staphylococcal enterotoxin.",
+      "w": [
+        "Propagated curves show successive waves separated by one incubation period and secondary household spread.",
+        "Continuous common-source outbreaks produce a prolonged plateau across multiple incubation periods.",
+        "Seasonal oscillations span months/years rather than hours after a single meal."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q63",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-64",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "An epidemic curve of measles in an under-vaccinated boarding school shows an initial small cluster of 3 cases, followed 12 days later by 14 cases, and 12 days after that by 48 cases. Which epidemic pattern is demonstrated?",
+      "o": [
+        "Point-source epidemic",
+        "Propagated (person-to-person) epidemic",
+        "Sporadic occurrence",
+        "Secular trend"
+      ],
+      "a": 1,
+      "x": "Successive progressively larger peaks spaced roughly one serial/incubation interval (~10–14 days for measles) apart are pathognomonic of propagated transmission.",
+      "w": [
+        "Point-source outbreaks cluster within a single incubation period without escalating multi-generation waves.",
+        "Sporadic cases occur irregularly without clear epidemiologic linkage or exponential waves.",
+        "Secular trends reflect gradual multi-year or multi-decade shifts."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q64",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-65",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In a point-source outbreak where the exact time of exposure is known (e.g., a single contaminated banquet), how can epidemiologists estimate the **median incubation period** directly from the epidemic curve?",
+      "o": [
+        "Time from the first case to the last case",
+        "Time from the point of exposure to the peak (or median case) of the epidemic curve",
+        "Total duration of the outbreak divided by the attack rate",
+        "Time from the peak of the curve to complete resolution"
+      ],
+      "a": 1,
+      "x": "Because all cases were infected simultaneously at the point exposure, the interval from exposure to the 50th percentile case (peak) equals the median incubation period.",
+      "w": [
+        "First-to-last case interval reflects the range (maximum minus minimum incubation period), not the median.",
+        "Dividing duration by attack rate yields no valid biological time interval.",
+        "Peak-to-resolution measures only the right tail of slower-incubating cases."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q65",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-66",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "During an acute gastroenteritis outbreak following a community feast where 150 people ate and 45 fell ill, investigators construct food-specific attack rate tables. Potato salad was eaten by 100 people (40 ill) and not eaten by 50 people (5 ill). Chicken curry was eaten by 120 people (36 ill) and not eaten by 30 people (9 ill). Which food item is the most likely vehicle of infection?",
+      "o": [
+        "Potato salad (AR exposed 40%, AR unexposed 10%, RR = 4.0)",
+        "Chicken curry (AR exposed 30%, AR unexposed 30%, RR = 1.0)",
+        "Both items equally because both caused >35 cases",
+        "Neither item because attack rate did not reach 100%"
+      ],
+      "a": 0,
+      "x": "Potato salad shows a high attack rate among consumers (40/100 = 40%), a low attack rate among non-consumers (5/50 = 10%), and a Relative Risk of 4.0 (risk difference +30%).",
+      "w": [
+        "Chicken curry shows identical 30% attack rates in consumers (36/120) and non- consumers (9/30), yielding RR = 1.0 (no association).",
+        "Raw case counts without comparing unexposed attack rates are misleading when a food is eaten by almost everyone.",
+        "Outbreak attack rates rarely reach 100% due to dose variation and host susceptibility."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q66",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-67",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "During Acute Flaccid Paralysis (AFP) surveillance for polio eradication, public health officers visit pediatric wards and neurology clinics every week to actively review admission registers and examine children under 15 years of age, even when zero cases are reported. Which surveillance type is this?",
+      "o": [
+        "Passive surveillance",
+        "Active surveillance",
+        "Syndromic self-reporting",
+        "Cross-sectional serosurvey"
+      ],
+      "a": 1,
+      "x": "Active surveillance involves scheduled, proactive visits/contacts by public health personnel to search for cases and verify zero reporting, minimizing under-reporting in eradication programs.",
+      "w": [
+        "Passive surveillance relies on health facilities initiating routine reports without proactive outreach by surveillance staff.",
+        "Syndromic self-reporting depends on patients reporting symptoms themselves.",
+        "Serosurveys measure antibody prevalence rather than continuous clinical case detection."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q67",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-68",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Under India’s Integrated Disease Surveillance Programme (IDSP), peripheral health workers (MPWs/ASHAs) submit **S-forms**, medical officers submit **P-forms**, and laboratories submit **L-forms**. What do S, P, and L represent respectively?",
+      "o": [
+        "Suspected (syndromic), Presumptive (clinical), and Laboratory-confirmed cases",
+        "Severe, Pediatric, and Lethal cases",
+        "Seasonal, Pandemic, and Localized outbreaks",
+        "Screening, Preventive, and Longitudinal cohorts"
+      ],
+      "a": 0,
+      "x": "IDSP triangulates weekly reporting across three tiers: Form S (syndromic/suspected by health workers), Form P (presumptive diagnosis by physicians), and Form L (laboratory-confirmed cases).",
+      "w": [
+        "S, P, and L denote diagnostic certainty tiers, not severity or age categories.",
+        "These terms do not describe outbreak geographic/temporal scales.",
+        "These terms do not represent study designs."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q68",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-69",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A food handler recovers completely from acute typhoid fever 6 weeks ago, feels entirely well, and returns to work, yet routine stool cultures still isolate Salmonella enterica serovar Typhi. How is this individual classified?",
+      "o": [
+        "Incubatory carrier",
+        "Convalescent carrier",
+        "Healthy (asymptomatic) carrier",
+        "Mechanical vector"
+      ],
+      "a": 1,
+      "x": "Convalescent carriers continue to shed pathogens during recovery after clinical symptoms have resolved (if shedding persists >1 year in typhoid, they become chronic carriers).",
+      "w": [
+        "Incubatory carriers shed organisms during the incubation period prior to clinical onset.",
+        "Healthy carriers harbor and shed pathogens without ever having experienced clinically apparent disease.",
+        "A mechanical vector is an arthropod (such as a housefly) that passively transfers pathogens on its body parts."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q69",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-70",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which carrier state is epidemiologically most dangerous for community spread of **poliomyelitis** and **meningococcal meningitis** because the individuals never develop recognizable symptoms and remain fully mobile in society?",
+      "o": [
+        "Healthy (subclinical) carriers",
+        "Convalescent carriers",
+        "Terminal-stage clinical cases",
+        "Quarantined contacts"
+      ],
+      "a": 0,
+      "x": "In poliovirus (>90% subclinical) and *Neisseria meningitidis* (nasopharyngeal carriage), healthy carriers vastly outnumber clinical cases and transmit infection undetected.",
+      "w": [
+        "Convalescent carriers had prior recognized clinical illness.",
+        "Severely ill hospitalized patients are bedbound and isolated, limiting community mobility.",
+        "Quarantined contacts are restricted from community mixing."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q70",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-71",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A 34-year-old healthcare worker enters the room of a patient with active cavitary pulmonary tuberculosis without an N95 respirator. Which physical characteristic distinguishes **airborne (droplet nuclei)** transmission of Mycobacterium tuberculosis from **large droplet** transmission of Neisseria meningitidis?",
+      "o": [
+        "Droplet nuclei are <5 μm in diameter, remain suspended in air currents for prolonged periods, and travel >2 meters",
+        "Droplet nuclei are >100 μm and fall to the floor within 1 meter",
+        "Large respiratory droplets require negative-pressure airborne isolation rooms",
+        "Airborne transmission occurs solely through direct skin contact"
+      ],
+      "a": 0,
+      "x": "Evaporated droplet nuclei (<5 μm) remain aerosolized over time and distance, requiring N95 respirators and negative-pressure airborne infection isolation rooms (AIIR).",
+      "w": [
+        "Particles >5–10 μm behave as large droplets that settle rapidly within ~1–2 meters.",
+        "Large droplet infections (meningococcus, pertussis, influenza) require surgical masks and droplet precautions rather than negative-pressure rooms.",
+        "Direct skin contact defines contact transmission, not airborne spread."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q71",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-72",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Inside a female Anopheles mosquito, Plasmodium falciparum undergoes both sexual reproduction (gametogony/sporogony) and multiplication before sporozoites reach the salivary glands. Which specific mode of biological vector transmission does this represent?",
+      "o": [
+        "Propagative transmission",
+        "Cyclopropagative transmission",
+        "Cyclodevelopmental transmission",
+        "Mechanical transmission"
+      ],
+      "a": 1,
+      "x": "Cyclopropagative transmission involves both developmental cycle progression and multiplication inside the vector (classic example: malaria parasites in *Anopheles*).",
+      "w": [
+        "Propagative transmission involves multiplication only without developmental stage changes (e.g., plague bacilli in fleas, arboviruses in *Aedes*).",
+        "Cyclodevelopmental transmission involves developmental maturation without multiplication in number (e.g., microfilariae developing into L3 larvae in *Culex*).",
+        "Mechanical transmission involves passive transport without biological development or multiplication."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q72",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-73",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In lymphatic filariasis caused by Wuchereria bancrofti, ingested microfilariae molt into infective third-stage (L3) larvae inside the Culex quinquefasciatus mosquito without increasing in number. This vector-pathogen relationship is classified as:",
+      "o": [
+        "Propagative",
+        "Cyclopropagative",
+        "Cyclodevelopmental",
+        "Transovarial"
+      ],
+      "a": 2,
+      "x": "Cyclodevelopmental agents undergo essential developmental maturation inside the vector without multiplying in number (1 microfilaria yields at most 1 L3 larva).",
+      "w": [
+        "Propagative agents multiply in number without changing life-cycle stages.",
+        "Cyclopropagative agents both change stages and multiply in number.",
+        "Transovarial transmission passes pathogens vertically from adult female arthropod to her eggs/offspring (e.g., *Rickettsia* in ticks, dengue in *Aedes*)."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q73",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-74",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A 28-year-old veterinarian presents with undulant fever, drenching night sweats, hepatosplenomegaly, and sacroiliitis after assisting with cattle deliveries without gloves. Which zoonotic transmission classification best describes human brucellosis?",
+      "o": [
+        "Direct zoonosis (orthozoonosis)",
+        "Cyclozoonosis",
+        "Metazoonosis",
+        "Saprozoonosis"
+      ],
+      "a": 0,
+      "x": "Direct zoonoses are transmitted from an infected vertebrate host to a susceptible vertebrate host by direct contact, contact with a fomite, or a mechanical vector without requiring an invertebrate developmental host (e.g., brucellosis, rabies, anthrax).",
+      "w": [
+        "Cyclozoonoses require more than one vertebrate host species (and no invertebrate) to complete the cycle (e.g., *Taenia solium*, echinococcosis).",
+        "Metazoonoses are transmitted biologically by invertebrate vectors (e.g., arboviruses, plague, leishmaniasis).",
+        "Saprozoonoses require both a vertebrate host and a non-animal developmental site such as soil or decaying organic matter (e.g., histoplasmosis, larva migrans)."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q74",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-75",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which human parasitic infection requires **two different vertebrate hosts** (humans and cattle/pigs) and **no invertebrate vector** to complete its life cycle, classifying it as a **cyclozoonosis**?",
+      "o": [
+        "Taenia solium / Taenia saginata taeniasis",
+        "Japanese encephalitis",
+        "Rabies",
+        "Cutaneous larva migrans"
+      ],
+      "a": 0,
+      "x": "Tapeworms (*Taenia* spp., *Echinococcus granulosus*) require two vertebrate hosts (definitive and intermediate) with no invertebrate host, defining cyclozoonosis.",
+      "w": [
+        "Japanese encephalitis involves mosquitoes (*Culex*) + pigs/birds, making it a metazoonosis.",
+        "Rabies passes directly between mammals, making it a direct zoonosis.",
+        "Hookworm larvae develop in soil before penetrating human skin, making it a saprozoonosis."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q75",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-76",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A 14-year-old boy is bitten on the calf by a stray dog, resulting in two deep puncture wounds with active bleeding. According to WHO and NCDC rabies post-exposure prophylaxis (PEP) guidelines, what is the complete management?",
+      "o": [
+        "Category II exposure: wound washing and intradermal rabies vaccine only",
+        "Category III exposure: immediate 15-minute soap-and-water wound washing, rabies vaccine series, AND infiltration of Rabies Immunoglobulin (RIG) into and around all wounds",
+        "Category III exposure: immediate primary wound suturing followed by RIG injected exclusively into the gluteal muscle",
+        "Observe the dog for 10 days before starting either vaccine or RIG"
+      ],
+      "a": 1,
+      "x": "Category III exposures require thorough 15-minute washing with soap and running water, full rabies vaccination, and infiltration of as much RIG as anatomically feasible directly into and around the wounds.",
+      "w": [
+        "Transdermal bites breaking the skin constitute Category III (not Category II), requiring passive RIG in addition to active vaccination.",
+        "Immediate tight suturing without prior RIG infiltration drives virus deeper into nerve endings, and gluteal RIG injection has poor absorption.",
+        "PEP must begin immediately without waiting for the 10-day animal observation window."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q76",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-77",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A previously unvaccinated patient with a Category III dog bite received the first dose of rabies vaccine 9 days ago, but Rabies Immunoglobulin (RIG) was unavailable at that rural clinic. He now presents to a tertiary center on Day 9. Should RIG be administered today?",
+      "o": [
+        "Yes, give double-dose RIG immediately",
+        "No, RIG is contraindicated beyond Day 7 after the first vaccine dose because endogenous vaccine- induced neutralizing antibodies have already begun developing",
+        "Yes, inject RIG intravenously",
+        "Restart the vaccine schedule from Day 0 and give RIG on Day 14"
+      ],
+      "a": 1,
+      "x": "RIG provides immediate passive bridging immunity during the first week before active vaccine-induced antibodies appear; beyond Day 7 post-first vaccine dose, RIG is no longer indicated.",
+      "w": [
+        "Administering RIG after Day 7 is ineffective and may interfere with active antibody response.",
+        "RIG is never given intravenously due to anaphylaxis risk.",
+        "The ongoing vaccine series is continued without restarting or giving late RIG."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q77",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-78",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A surgical resident sustains a deep hollow-bore needlestick injury from a patient with known untreated HIV infection. Within what optimal window should 3-drug HIV Post-Exposure Prophylaxis (PEP) be initiated, and for what duration?",
+      "o": [
+        "Within 2 hours (and no later than 72 hours) for 28 days",
+        "Within 7 days for 14 days",
+        "Only after waiting 4 weeks for a repeat ELISA",
+        "Single-dose stat regimen repeated at Day 14"
+      ],
+      "a": 0,
+      "x": "HIV PEP (e.g., Tenofovir + Lamivudine + Dolutegravir under NACO guidelines) should begin as soon as possible—ideally within 2 hours and strictly within 72 hours of exposure—and continue for 28 days.",
+      "w": [
+        "Starting beyond 72 hours is ineffective because viral integration has already occurred, and 14 days is inadequate.",
+        "Waiting 4 weeks forfeits the window to abort systemic HIV infection.",
+        "Continuous daily antiretroviral suppression for 28 days is required."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q78",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-79",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "An unvaccinated intern (anti-HBs <10 mIU/mL) sustains a percutaneous needlestick from an HBsAg-positive patient. What is the recommended post-exposure prophylaxis?",
+      "o": [
+        "Hepatitis B vaccine series alone starting next month",
+        "Hepatitis B Immunoglobulin (HBIG) immediately AND simultaneous initiation of the Hepatitis B vaccine series at a separate anatomical site",
+        "HBIG alone with no active vaccine",
+        "Oral entecavir for 28 days"
+      ],
+      "a": 1,
+      "x": "Combined passive-active prophylaxis (HBIG + first dose of Hep B vaccine at different injection sites as soon as possible, ideally within 24 hours) provides immediate and long-term protection.",
+      "w": [
+        "Unvaccinated individuals exposed to an HBsAg-positive source require immediate passive HBIG alongside active immunization.",
+        "HBIG alone leaves the intern vulnerable once passive antibodies wane.",
+        "Antiviral nucleoside analogs are not standard PEP for acute needlestick HBV exposure."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q79",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-80",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In measles epidemiology, why is a measles-containing vaccine administered at **9 months** of age in endemic countries like India rather than at birth or at 15 months?",
+      "o": [
+        "Infants under 9 months lack B-lymphocytes",
+        "Before 9 months, transplacental maternal IgG antibodies neutralize the live attenuated vaccine virus, whereas waiting until 15 months leaves infants vulnerable during the high-risk 9–15 month window",
+        "Measles virus only infects children older than 9 months",
+        "Maternal antibodies persist at protective levels until 5 years of age"
+      ],
+      "a": 1,
+      "x": "Nine months balances waning maternal transplacental IgG (~85% seroconversion at 9 months) against early wild-virus exposure risk in endemic settings, followed by a second dose at 16–24 months to achieve ~99% immunity.",
+      "w": [
+        "Infants possess functional B-lymphocytes at birth.",
+        "Infants under 9 months can contract severe measles once maternal antibodies wane.",
+        "Maternal passive IgG typically wanes between 6 and 9 months of age."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q80",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-81",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In poliomyelitis epidemiology, what is the approximate ratio of **subclinical (inapparent) infections** to **paralytic poliomyelitis cases** for wild poliovirus infection?",
+      "o": [
+        "1:1",
+        "10:1",
+        "100:1 to 1,000:1 (roughly <1% develop paralysis)",
+        "50% paralytic and 50% subclinical"
+      ],
+      "a": 2,
+      "x": "Over 90–95% of poliovirus infections are asymptomatic or mild febrile illnesses, with paralytic disease occurring in roughly 1 in 200 to 1 in 1,000 infections—explaining why a single AFP case signals wide silent community circulation.",
+      "w": [
+        "Only a tiny fraction of poliovirus infections invade the anterior horn cells to cause paralysis.",
+        "10:1 grossly overestimates paralytic incidence.",
+        "Paralytic polio never occurs in 50% of infections."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q81",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-82",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Why does **Oral Polio Vaccine (OPV)** induce superior **intestinal mucosal immunity** compared with **Inactivated Polio Vaccine (IPV)**?",
+      "o": [
+        "OPV contains aluminum adjuvant that targets Peyer’s patches",
+        "OPV replicates in the gut mucosa, stimulating local secretory IgA that blocks fecal-oral shedding and interrupts community transmission",
+        "IPV stimulates only IgE without producing serum IgG",
+        "OPV contains killed viral capsid proteins absorbed in the stomach"
+      ],
+      "a": 1,
+      "x": "Live attenuated OPV mimics natural infection in intestinal epithelial cells and Peyer’s patches, generating strong mucosal secretory IgA alongside systemic IgG.",
+      "w": [
+        "Live attenuated OPV does not contain aluminum adjuvants.",
+        "IPV induces strong humoral serum IgG (preventing viremia and paralysis) but minimal gut secretory IgA.",
+        "OPV is a live attenuated virus vaccine, whereas IPV is the inactivated (killed) vaccine."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q82",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-83",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Under the End TB Strategy and India’s National Tuberculosis Elimination Programme (NTEP), what is the **Annual Risk of Tuberculosis Infection (ARTI)** used to measure?",
+      "o": [
+        "Proportion of multidrug-resistant TB patients cured after 24 months",
+        "Probability that a susceptible individual will acquire new *Mycobacterium tuberculosis* infection over a 1-year period (reflecting ongoing community transmission intensity)",
+        "Case fatality rate of untreated smear-positive pulmonary TB",
+        "Percentage of BCG-vaccinated infants developing keloid scars"
+      ],
+      "a": 1,
+      "x": "ARTI (historically estimated from tuberculin surveys in young unvaccinated children) is the single best epidemiological indicator of active TB transmission dynamics in a community.",
+      "w": [
+        "Treatment success rate measures programmatic cure, not community transmission risk.",
+        "Untreated smear-positive TB has a ~50% 5-year mortality, unrelated to ARTI.",
+        "BCG scar rate measures immunization coverage, not ARTI."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q83",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-84",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which index is the most sensitive entomological indicator for monitoring **dengue** transmission risk and breeding of Aedes aegypti larvae in urban households?",
+      "o": [
+        "Breteau Index (number of positive containers per 100 houses inspected)",
+        "Spleen rate in children aged 2–9 years",
+        "Microfilaria rate in night blood smears",
+        "Annual Blood Examination Rate (ABER)"
+      ],
+      "a": 0,
+      "x": "Breteau Index combines container and house data (positive containers per 100 houses inspected), making it the most informative *Aedes* larval index (values >50 indicate high epidemic risk).",
+      "w": [
+        "Spleen rate measures malaria endemicity.",
+        "Microfilaria rate measures lymphatic filariasis burden.",
+        "ABER measures operational efficiency of malaria blood smear surveillance (target ≥10% per year)."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q84",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-85",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In malaria surveillance under India’s National Center for Vector Borne Diseases Control (NCVBDC), why must **Annual Blood Examination Rate (ABER)** remain ≥10% of the population per year for **Annual Parasite Incidence (API)** to be considered reliable?",
+      "o": [
+        "API depends directly on how many fever cases are screened; low slide collection artificially depresses API and masks ongoing transmission",
+        "ABER measures mosquito sporozoite rates directly",
+        "API includes only *Plasmodium vivax* relapses",
+        "ABER equals the case fatality rate of cerebral malaria"
+      ],
+      "a": 0,
+      "x": "API = (Confirmed malaria cases in a year / Population under surveillance) × 1,000; if screening efficiency (ABER = Slides examined / Population × 100) falls below 10%, reported API underestimates true malaria burden.",
+      "w": [
+        "Sporozoite rate is an entomological dissection/ELISA metric in mosquitoes.",
+        "API includes all confirmed malaria parasite species (*P. falciparum*, *P. vivax*, etc.).",
+        "ABER is a screening volume percentage, not a mortality metric."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q85",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-86",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In a tertiary hospital ICU, a mechanically ventilated patient develops fever, purulent endotracheal secretions, leukocytosis, and a new persistent pulmonary infiltrate 72 hours after endotracheal intubation. Which criterion defines this event as a **nosocomial (healthcare-associated) infection**?",
+      "o": [
+        "The infection was neither present nor incubating at the time of hospital admission and manifested ≥48 hours after admission/intubation",
+        "The causative organism is always methicillin-sensitive *Staphylococcus aureus*",
+        "Symptoms began within 6 hours of emergency department arrival",
+        "The patient had positive blood cultures prior to hospital arrival"
+      ],
+      "a": 0,
+      "x": "Healthcare-associated infections (HAIs) are acquired during healthcare delivery, absent/non-incubating on admission, and conventionally manifest ≥48 hours after admission (or within defined post-surgical/device windows).",
+      "w": [
+        "HAIs are frequently caused by multidrug-resistant Gram-negative bacilli (*Acinetobacter*, *Pseudomonas*, *Klebsiella*) or MRSA.",
+        "Onset within 6 hours indicates a community-acquired infection incubating prior to admission.",
+        "Positive cultures at admission confirm pre-existing community-onset infection."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q86",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-87",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which **level of prevention** is exemplified by administering oral cotrimoxazole prophylaxis to an HIV-infected patient with a CD4 count of 140 cells/μL to prevent *Pneumocystis jirovecii* pneumonia?",
+      "o": [
+        "Primordial prevention",
+        "Primary prevention (specific protection)",
+        "Secondary prevention",
+        "Tertiary prevention"
+      ],
+      "a": 1,
+      "x": "Chemoprophylaxis against *Pneumocystis jirovecii* prevents the onset of a new opportunistic disease in an at-risk host, constituting primary prevention (specific protection).",
+      "w": [
+        "Primordial prevention prevents the emergence of underlying socioeconomic/behavioral risk factors in healthy populations.",
+        "Secondary prevention involves early diagnosis and prompt treatment of an already established subclinical or early clinical disease.",
+        "Tertiary prevention limits disability and provides rehabilitation after established organ damage."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q87",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-88",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Providing protective microcellular rubber (MCR) footwear and reconstructive tendon-transfer surgery for a leprosy patient with claw hand and anesthetic feet represents which level of prevention?",
+      "o": [
+        "Primordial prevention",
+        "Primary prevention",
+        "Secondary prevention",
+        "Tertiary prevention (disability limitation and rehabilitation)"
+      ],
+      "a": 3,
+      "x": "Preventing plantar ulcers with MCR footwear (disability limitation) and restoring hand function via tendon transfer (rehabilitation) are classic tertiary prevention measures.",
+      "w": [
+        "Primordial prevention precedes risk factor emergence.",
+        "Primary prevention prevents initial *Mycobacterium leprae* infection.",
+        "Early detection and multidrug therapy (MDT) of active leprosy represent secondary prevention."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q88",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-89",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "During an acute outbreak of a novel, severe hemorrhagic illness in a rural district, epidemiologists initially define a “suspected case” broadly as anyone in the district with fever ≥38°C for ≥24 hours, before later restricting analytical studies to RT-PCR-confirmed cases. Why is a **broad (high-sensitivity) case definition** used initially?",
+      "o": [
+        "To artificially inflate outbreak funding",
+        "To maximize sensitivity during active case-finding so mild, early, or atypical cases are not missed while defining the full scope of the outbreak",
+        "Because laboratory testing is never needed in outbreak investigations",
+        "To maximize specificity at the expense of missing 50% of cases"
+      ],
+      "a": 1,
+      "x": "Early outbreak control prioritizes sensitivity (capturing all potential transmitters and contacts) before narrowing to high-specificity confirmed cases for analytical risk-factor testing.",
+      "w": [
+        "Broad initial definitions serve epidemiological containment, not financial inflation.",
+        "Laboratory confirmation is essential to verify etiology and define confirmed cases.",
+        "High specificity is prioritized later in analytical case-control studies, not in initial field screening."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q89",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-90",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In 1854, John Snow plotted cholera deaths by household address on a street map of Soho, London, revealing dense clustering around the Broad Street water pump. Which descriptive epidemiological parameter did Snow’s spot map primarily evaluate?",
+      "o": [
+        "Time distribution",
+        "Place (spatial/geographic) distribution",
+        "Age-specific genetic susceptibility",
+        "Herd immunity threshold"
+      ],
+      "a": 1,
+      "x": "Spot maps visualize geographic clustering (“place”) to pinpoint localized environmental exposures such as contaminated water sources.",
+      "w": [
+        "Time distribution is evaluated using an epidemic curve (histogram of cases by date/hour of onset).",
+        "Host age and genetics belong to “person” characteristics.",
+        "Herd immunity is a population transmission threshold, not a spatial map variable."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q90",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-91",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is the primary limitation of using a raw **spot map** (plotting one dot per case) without adjusting for underlying population density?",
+      "o": [
+        "Spot maps cannot display street boundaries",
+        "Dense clusters of dots may simply reflect densely populated neighborhoods rather than a higher per-capita disease attack rate",
+        "Spot maps work only for non-infectious diseases",
+        "Spot maps require longitudinal cohort follow-up"
+      ],
+      "a": 1,
+      "x": "Because raw spot maps show numerators without population denominators, area- specific attack rates (choropleth maps) are needed to confirm true excess risk.",
+      "w": [
+        "Spot maps routinely overlay geographic and municipal boundaries.",
+        "Spot maps are classic tools in infectious outbreak investigations.",
+        "Spot maps are constructed from cross-sectional or surveillance case lists."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q91",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-92",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A hospital infection-control team investigates a sudden cluster of Burkholderia cepacia bloodstream infections in 11 patients across three separate wards over 4 days. All 11 patients had received intravenous flush solutions from the same unopened manufacturer batch of normal saline. Which mode of transmission is illustrated?",
+      "o": [
+        "Common-vehicle transmission",
+        "Biological vector-borne transmission",
+        "Vertical transplacental transmission",
+        "Airborne droplet nuclei transmission"
+      ],
+      "a": 0,
+      "x": "Common-vehicle transmission occurs when an inanimate vehicle (contaminated IV fluid, food, water, blood product, or medication) transmits an infectious agent to multiple hosts.",
+      "w": [
+        "No arthropod vector was involved.",
+        "Vertical transmission occurs from mother to offspring.",
+        "Transmission occurred via intravenous infusion, not inhalation of aerosols."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q92",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-93",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which analytical study design is the **gold-standard choice** for rapidly identifying the implicated food or exposure during an acute community outbreak when the total exposed population is undefined?",
+      "o": [
+        "Case-control study comparing ill cases with well community controls",
+        "10-year prospective cohort study",
+        "Ecological correlation using national census data",
+        "Double-blind randomized controlled trial"
+      ],
+      "a": 0,
+      "x": "When an outbreak occurs in an open community where a complete roster of exposed persons is unavailable, a case-control study rapidly compares exposure odds between cases and matched healthy controls.",
+      "w": [
+        "Prospective cohorts are slow and impractical for urgent acute outbreak response.",
+        "Ecological studies lack individual-level exposure linkage.",
+        "Intentionally exposing subjects to suspected pathogens in an RCT is unethical."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q93",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-94",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In a case-control investigation of a salmonellosis outbreak, 45 of 50 cases ate raw-egg mayonnaise, compared with 15 of 50 healthy controls. What is the **Odds Ratio (OR)** associating raw-egg mayonnaise with illness?",
+      "o": [
+        "3.0",
+        "9.0",
+        "21.0",
+        "45.0"
+      ],
+      "a": 2,
+      "x": "OR = (a × d) / (b × c) = (45 × 35) / (15 × 5) = 1,575 / 75 = 21.0.",
+      "w": [
+        "3.0 is simply the raw ratio of exposed cases to exposed controls (45 / 15).",
+        "9.0 is the exposure odds among cases alone (45 / 5).",
+        "45.0 is simply the count of exposed cases."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q94",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-95",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Under the **International Health Regulations (IHR 2005)**, which four events/diseases must ALWAYS be notified to WHO immediately upon detection regardless of circumstances (single-case notification)?",
+      "o": [
+        "Smallpox, poliomyelitis due to wild-type poliovirus, human influenza caused by a new subtype, and Severe Acute Respiratory Syndrome (SARS)",
+        "Malaria, dengue, typhoid, and hepatitis A",
+        "Chickenpox, mumps, rubella, and scarlet fever",
+        "Hookworm, ascariasis, giardiasis, and amebiasis"
+      ],
+      "a": 0,
+      "x": "Annex 2 of IHR (2005) mandates immediate notification to WHO of any case of smallpox, wild-type poliomyelitis, human influenza caused by a new subtype, or SARS, alongside any potential Public Health Emergency of International Concern (PHEIC).",
+      "w": [
+        "Endemic vector-borne and enteric infections are assessed using the IHR decision instrument rather than automatic single-case global notification.",
+        "Common childhood exanthems are not automatic single-case IHR Annex 2 triggers.",
+        "Soil-transmitted helminths and intestinal protozoa are not IHR Annex 2 notifiable emergencies."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q95",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-96",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A traveler arriving from a yellow fever-endemic country lacks a valid International Certificate of Vaccination against Yellow Fever. Under IHR (2005), for how many days may the traveler be placed in quarantine, and after how many days does a newly administered yellow fever vaccine become internationally valid?",
+      "o": [
+        "Quarantine up to 6 days; vaccine valid 10 days after administration (lifelong validity)",
+        "Quarantine up to 21 days; vaccine valid immediately upon injection",
+        "Quarantine up to 40 days; vaccine valid for 1 year only",
+        "Quarantine up to 14 days; vaccine valid after 30 days"
+      ],
+      "a": 0,
+      "x": "Yellow fever has an incubation period of 3–6 days (setting the 6-day quarantine maximum), and the live 17D vaccine confers protective immunity starting 10 days post-vaccination with lifelong certificate validity under WHO IHR.",
+      "w": [
+        "21 days exceeds yellow fever’s 6-day incubation period, and immunity requires 10 days to develop.",
+        "WHO amended IHR in 2016 so yellow fever certificates remain valid for life rather than requiring 10-year boosters.",
+        "Both the 14-day quarantine and 30-day validity figures are inaccurate."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q96",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-97",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which **epidemiological triad** modification is used when modeling **vector-borne diseases** such as dengue or malaria, where temporal dynamics of transmission depend critically on seasonal rainfall and temperature?",
+      "o": [
+        "Agent, Host, Environment, plus Vector (and Time)",
+        "Sensitivity, Specificity, Predictive Value",
+        "Incidence, Prevalence, Mortality",
+        "Primordial, Primary, Secondary"
+      ],
+      "a": 0,
+      "x": "Vector-borne transmission models expand the classic Agent–Host–Environment triad to incorporate the **Vector** (and **Time** for extrinsic incubation and seasonal breeding).",
+      "w": [
+        "These are diagnostic test accuracy parameters.",
+        "These are disease frequency measures.",
+        "These are levels of prevention."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q97",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-98",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In **HIV mother-to-child (vertical) transmission** without any antiretroviral intervention, during which stage does the **highest proportion** of transmission occur?",
+      "o": [
+        "First trimester of pregnancy",
+        "Peripartum period (late pregnancy, labor, and delivery)",
+        "Exclusive formula feeding",
+        "Casual household contact after birth"
+      ],
+      "a": 1,
+      "x": "Roughly 60–75% of vertical HIV transmission occurs around labor and delivery via maternal-fetal microtransfusions and mucocutaneous exposure to cervicovaginal secretions/blood.",
+      "w": [
+        "Early in-utero transplacental transmission accounts for only ~5–10% of vertical transmission.",
+        "Breastfeeding accounts for ~15–20% of transmission; formula feeding carries zero HIV transmission risk.",
+        "HIV is not transmitted through casual household contact."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q98",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-99",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which phenomenon explains why **antigenic shift** in Influenza A virus triggers global pandemics, whereas **antigenic drift** causes annual seasonal epidemics?",
+      "o": [
+        "Antigenic shift is an abrupt major reassortment of segmented RNA genomes (often involving animal reservoirs) creating a novel HA/NA subtype to which the human population lacks immunity, whereas drift is gradual point mutation",
+        "Antigenic shift occurs only in Influenza C virus",
+        "Antigenic drift occurs only in DNA viruses",
+        "Antigenic shift requires vector transmission by *Culex* mosquitoes"
+      ],
+      "a": 0,
+      "x": "Reassortment of Influenza A’s 8 segmented RNA strands across avian/swine/human hosts generates novel hemagglutinin (HA) or neuraminidase (NA) subtypes with near-zero population herd immunity, fueling pandemics.",
+      "w": [
+        "Antigenic shift occurs exclusively in Influenza A (which has animal reservoirs), not Influenza B or C.",
+        "Influenza viruses are segmented negative-sense single-stranded RNA viruses.",
+        "Influenza spreads via respiratory droplets/aerosols, not mosquito vectors."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q99",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-100",
+      "s": "Community Medicine",
+      "t": "Communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "During the **iceberg phenomenon of disease**, which segment of the iceberg corresponds to **undiagnosed, subclinical, pre-symptomatic, and healthy carrier infections** in the community?",
+      "o": [
+        "The visible tip above the waterline",
+        "The vast submerged mass below the waterline",
+        "The waterline demarcation itself",
+        "Hospital ICU mortality records only"
+      ],
+      "a": 1,
+      "x": "The submerged portion represents hidden community morbidity—asymptomatic carriers, subclinical infections, and undiagnosed chronic cases—which sustain transmission and require active screening/surveillance to uncover (notably absent in diseases like rabies and tetanus where nearly 100% of clinical cases surface).",
+      "w": [
+        "The visible tip above the waterline represents clinically apparent, diagnosed cases seen by physicians.",
+        "The waterline separates symptomatic diagnosed cases from unapparent/undiagnosed cases.",
+        "ICU deaths sit at the very apex of the visible tip."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q100",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
