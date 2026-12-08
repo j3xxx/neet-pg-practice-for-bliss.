@@ -652,7 +652,15 @@ body[data-mood-theme] .hero,body[data-mood-theme] .today-focus,body[data-mood-th
   <p class="topic-browser-hint">Topics with questions are ready to practise. Topics marked “Planned” are mapped but still need questions.</p>
   <div id="topicBrowserContent" class="topic-browser-content"></div>
  </div>
-</details><div class="meta" id="qMeta"></div><div class="question" id="qText" tabindex="-1">Loading your questions…</div><div class="options" id="options"></div><p id="practiceAnswerStatus" role="status" aria-live="polite" aria-atomic="true"></p><div id="explanation"></div><div class="actions"><button class="btn secondary" id="bookmarkBtn">☆ Bookmark</button><button class="btn secondary" id="skipBtn">Skip</button><button class="btn" id="nextBtn" disabled>Next question →</button></div></div>
+</details>
+<div id="practiceMasthead" class="practice-masthead" hidden>
+ <div class="practice-masthead-line">
+  <div class="practice-chapter"><p id="practiceChapterSubject"></p><p id="practiceChapterTitle"></p></div>
+  <p id="practicePosition" class="practice-position"></p>
+ </div>
+ <progress id="practicePositionRail" class="practice-position-rail" value="0" max="1" aria-hidden="true"></progress>
+</div>
+<div class="meta" id="qMeta"></div><div class="question" id="qText" tabindex="-1">Loading your questions…</div><div class="options" id="options"></div><p id="practiceAnswerStatus" role="status" aria-live="polite" aria-atomic="true"></p><div id="explanation"></div><div class="actions"><button class="btn secondary" id="bookmarkBtn">☆ Bookmark</button><button class="btn secondary" id="skipBtn">Skip</button><button class="btn" id="nextBtn" disabled>Next question →</button></div></div>
 <div id="listView" class="hidden"><h3 id="listTitle">Your collection</h3><div id="listContent"></div></div>
 <div id="progressView" class="hidden"><h3>Your progress</h3><div id="progressContent"></div></div><div id="coachView" class="hidden"><div id="coachContent"></div></div><div id="casesView" class="hidden"><div id="casesContent"></div></div><div id="plannerView" class="hidden"><div id="plannerContent"></div></div><div id="roadmapView" class="hidden"><div id="roadmapContent"></div></div><div id="flashLibraryView" class="hidden"><div id="flashLibraryContent"></div></div><div id="mockView" class="hidden"><div id="mockContent"></div></div>
 <div id="exploreView" class="hidden"><h3>Your little study corner ✨</h3><p class="explore-intro">A few ways to learn beyond answering MCQs. Pick a corner and explore at your own pace.</p><div id="exploreContent"></div></div>
@@ -936,8 +944,29 @@ function matchingPracticeQuestions(){
  return filterPracticeQuestions(readPracticeFilters());
 }
 function current(){return pool[index]}
-function renderQuestion(){let x=current();chosen=null;answered=false;$("bookmarkBtn").disabled=!x;$("explanation").innerHTML="";$("practiceAnswerStatus").textContent="";$("nextBtn").disabled=true;$("skipBtn").disabled=false;if(!x){$("skipBtn").disabled=true;$("qMeta").innerHTML="";$("qText").textContent="No questions match those filters. Try another subject or search."; $("options").innerHTML="";return}
-$("qMeta").innerHTML='<span class="tag">'+esc(x.s)+'</span><span class="tag">'+esc(x.t)+'</span><span class="tag">'+esc(Array.isArray(x.e)?x.e.join(' + '):x.e)+'</span><span class="tag gold">'+esc(x.d)+'</span>'+(x.reviewStatus==="ai_draft"?'<span class="tag" style="border-color:#d99b55;color:#f3c78e">SUPPLEMENTARY AI DRAFT · NOT CLINICIAN-REVIEWED</span>':'<span class="tag">Existing practice question</span>');
+function renderQuestion(){
+ const x=current();
+ chosen=null;
+ answered=false;
+ $("bookmarkBtn").disabled=!x;
+ $("explanation").innerHTML="";
+ $("practiceAnswerStatus").textContent="";
+ $("nextBtn").disabled=true;
+ $("skipBtn").disabled=!x;
+ $("practiceMasthead").hidden=!x;
+ if(!x){
+  $("qMeta").innerHTML="";
+  $("qText").textContent="No questions match those filters. Try another subject or search.";
+  $("options").innerHTML="";
+  return;
+ }
+ $("practiceChapterSubject").textContent=x.s;
+ $("practiceChapterTitle").textContent=x.t;
+ $("practicePosition").textContent=`Question ${index+1} of ${pool.length}`;
+ const positionRail=$("practicePositionRail");
+ positionRail.max=pool.length;
+ positionRail.value=index+1;
+ $("qMeta").innerHTML='<span class="tag">'+esc(Array.isArray(x.e)?x.e.join(' + '):x.e)+'</span><span class="tag gold">'+esc(x.d)+'</span>'+(x.reviewStatus==="ai_draft"?'<span class="tag" style="border-color:#d99b55;color:#f3c78e">SUPPLEMENTARY AI DRAFT · NOT CLINICIAN-REVIEWED</span>':'<span class="tag">Existing practice question</span>');
 $("qText").textContent=x.q;$("options").innerHTML="";x.o.forEach((o,i)=>{let b=document.createElement("button");b.type="button";b.className="option";b.dataset.answerIndex=String(i);b.setAttribute("aria-label","Option "+String.fromCharCode(65+i)+": "+o);b.innerHTML='<span class="letter">'+String.fromCharCode(65+i)+'</span><span>'+esc(o)+'</span>';b.onclick=()=>answer(i);$("options").append(b)});
 $("bookmarkBtn").textContent=saved.bookmarks.includes(x.id)?"★ Bookmarked":"☆ Bookmark";syncSubjectPicker()}
 function practiceOptionLabel(question, index){
@@ -988,7 +1017,9 @@ function fmtTime(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s
 function stopTimer(){if(timerInt){clearInterval(timerInt);timerInt=null}if(startedAt){let elapsed=Math.floor((Date.now()-startedAt)/1000);$("timer").textContent=fmtTime(elapsed)}startedAt=null}
 function finishSet(){
  stopTimer();
- const total=runAnswered,correct=runCorrect,misses=Math.max(0,total-correct),accuracy=total?Math.round(correct/total*100):0;
+ $("practiceMasthead").hidden=true;
+ const total=runAnswered,correct=runCorrect,misses=Math.max(0,total-correct);
+ const accuracy=total?Math.round(correct/total*100)+"%":"—";
  const completionRoasts=[
   {min:0,max:0,title:"Clean sweep. Who gave you permission? 👑",line:"Not a single mistake. Enjoy this moment, doctor. The question bank is already plotting its revenge."},
   {min:1,max:2,title:"A couple of silly slips. 😏",line:"You knew most of that. Those two questions just managed to sneak past your brain's security team."},
@@ -997,10 +1028,24 @@ function finishSet(){
   {min:10,max:Infinity,title:"Girl… did you and the syllabus have a fight? 😭",line:"The wrong answers had a full attendance today. No panic, though. Open the mistake review and make sure they don't catch you twice."}
  ];
  const tier=completionRoasts.find(t=>misses>=t.min&&misses<=t.max)||completionRoasts[completionRoasts.length-1];
- const message=misses===0?"You got every question right. That's the standard. Now keep it there. 🔥":tier.line;
- const heading=misses===0?tier.title:tier.title;
+ const cleanSweep=misses===0&&total===pool.length;
+ let heading=tier.title;
+ let message=tier.line;
+ let coachLine="Roast aside, review those mistakes before starting the next set.";
+ if(!total){
+  heading="Set finished without answers";
+  message="You skipped this set. Start another set when you’re ready.";
+  coachLine="";
+ }else if(cleanSweep){
+  message="You got every question right. That's the standard. Now keep it there. 🔥";
+  coachLine="Perfect set. Try another one while that brain is warmed up.";
+ }else if(!misses){
+  heading="Every submitted answer was correct";
+  message=`You answered ${total} of ${pool.length} questions.`;
+  coachLine="";
+ }
  $("qMeta").innerHTML='<span class="tag">SET COMPLETE</span><span class="tag gold">'+total+' answered</span><span class="tag">'+misses+' mistakes</span>';
- $("qText").innerHTML='<div class="finish-card"><h3>'+heading+'</h3><p>'+message+'</p><div class="finish-stats"><div><strong>'+correct+'/'+total+'</strong><span>CORRECT</span></div><div><strong>'+accuracy+'%</strong><span>ACCURACY</span></div><div><strong>'+misses+'</strong><span>MISTAKES</span></div></div><p class="finish-coach-line">'+(misses?"Roast aside, review those mistakes before starting the next set.":"Perfect set. Try another one while that brain is warmed up.")+'</p><div class="finish-actions"><button class="btn" id="againBtn">Another set ↻</button><button class="btn secondary" id="reviewBtn">Review mistakes</button><button class="btn secondary" id="practiceAgainBtn">Back to practice</button></div></div>';
+ $("qText").innerHTML='<div class="finish-card"><h3>'+heading+'</h3><p>'+message+'</p><div class="finish-stats"><div><strong>'+correct+'/'+total+'</strong><span>CORRECT</span></div><div><strong>'+accuracy+'</strong><span>ACCURACY</span></div><div><strong>'+misses+'</strong><span>MISTAKES</span></div></div>'+(coachLine?'<p class="finish-coach-line">'+coachLine+'</p>':"")+'<div class="finish-actions"><button class="btn" id="againBtn">Another set ↻</button><button class="btn secondary" id="reviewBtn">Review mistakes</button><button class="btn secondary" id="practiceAgainBtn">Back to practice</button></div></div>';
  $("options").innerHTML="";$("explanation").innerHTML="";$("practiceAnswerStatus").textContent="";$("nextBtn").disabled=true;$("nextBtn").textContent="Set complete";$("skipBtn").disabled=true
 }
 function startFreshSet(mode){setView(mode==="challenge"?"challenge":"practice");}
@@ -3043,6 +3088,44 @@ body:has(#blissDashboard:not(.hidden)) #blissAiLauncher {visibility:hidden}
 #practiceView .practice-distractors li{padding-inline-start:2px;font-size:14px;line-height:1.5}
 #practiceView .practice-option-label{display:block}
 #practiceView .practice-feedback .practice-reaction{margin-top:14px;color:var(--muted);font-size:14px}
+</style>
+<style id="practice-chapter-masthead">
+.practice-masthead{
+ margin:16px 0 12px;
+ padding:12px 16px;
+ border:1px solid var(--mood-line,var(--line));
+ border-radius:12px;
+ background:var(--mood-surface,var(--panel));
+}
+.practice-masthead-line{
+ display:flex;
+ flex-wrap:wrap;
+ align-items:baseline;
+ justify-content:space-between;
+ gap:8px 16px;
+}
+.practice-chapter{min-width:0;overflow-wrap:anywhere}
+.practice-masthead p{margin:0}
+#practiceChapterSubject,.practice-position{font-size:14px;line-height:20px;font-weight:500}
+#practiceChapterSubject{color:var(--muted)}
+#practiceChapterTitle{font-size:20px;line-height:28px;font-weight:600;text-wrap:balance}
+.practice-position{color:var(--mood-accent,var(--mint));font-variant-numeric:tabular-nums}
+.practice-position-rail{
+ display:block;
+ appearance:none;
+ -webkit-appearance:none;
+ width:100%;
+ height:4px;
+ margin-top:12px;
+ overflow:hidden;
+ border:0;
+ border-radius:4px;
+ background:var(--mood-line,var(--line));
+ color:var(--mood-accent,var(--mint));
+}
+.practice-position-rail::-webkit-progress-bar{background:var(--mood-line,var(--line))}
+.practice-position-rail::-webkit-progress-value{background:currentColor}
+.practice-position-rail::-moz-progress-bar{background:currentColor}
 </style>
 </body>
 </html>

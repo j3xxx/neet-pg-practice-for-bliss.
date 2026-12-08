@@ -1,0 +1,212 @@
+{
+  "batch_id": "draft-community-ncd-019",
+  "subject": "Community Medicine",
+  "topic": "Non-communicable diseases",
+  "reference_alignment": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 6, Epidemiology of chronic non-communicable diseases and conditions. Current criteria and prevention guidance cross-checked with WHO, IARC and Indian Ministry of Health and Family Welfare sources.",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "source_register_id": "PROJECT-ORIGINAL-019",
+  "description": "Original NEET PG and INI-CET practice questions on NCD prevention, surveillance and screening referral. Pending qualified medical review.",
+  "questions": [
+    {
+      "id": "cm-ncd-019-001",
+      "s": "Community Medicine",
+      "t": "Non-communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A district is using the WHO STEPwise approach to repeat its NCD risk-factor survey. Last year it interviewed adults and measured their blood pressure, height and weight. This year it adds fasting glucose and blood lipids. Where do the new measurements belong?",
+      "o": [
+        "Step 1, questionnaire-based assessment",
+        "Step 2, physical measurements",
+        "Step 3, biochemical measurements",
+        "A stage outside the STEPS framework"
+      ],
+      "a": 2,
+      "x": "Fasting blood glucose and blood lipids assess biochemical risk factors and belong in Step 3. The interviews already cover Step 1, and the blood pressure and anthropometry already cover Step 2.",
+      "w": [
+        "Step 1 collects information by interview, such as diet, tobacco use and physical activity. It does not involve blood analysis.",
+        "Step 2 includes directly measured physical variables such as blood pressure, weight and height. Drawing blood for laboratory measurements belongs to Step 3.",
+        "The STEPS instrument includes biochemical measurements, so glucose and lipids are within its standard framework."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 6, Epidemiology of chronic non-communicable diseases and conditions (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO STEPS risk-factor surveillance, definition of Steps 1 to 3: https://extranet.who.int/ncdsmicrodata/index.php/collections/STEPS",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-ncd-019-002",
+      "s": "Community Medicine",
+      "t": "Non-communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A city wants to reduce cardiovascular risk by lowering sodium exposure among residents who rarely visit clinics. Which proposal directly changes the food supply and can reach people without requiring a diagnosis or a clinic visit?",
+      "o": [
+        "Set sodium limits for commonly purchased packaged foods",
+        "Send reminders to residents with hypertension to attend medication reviews",
+        "Offer individual dietary advice during cardiology appointments",
+        "Increase the number of cardiac rehabilitation slots after myocardial infarction"
+      ],
+      "a": 0,
+      "x": "Lower sodium limits for widely purchased foods make routine purchases a route to lower exposure. Reformulation can shift sodium intake across the population, including residents with no known cardiovascular disease and those who do not attend clinics.",
+      "w": [
+        "Follow-up reminders support treatment for people with diagnosed hypertension. They do not change the sodium content of foods bought by other residents.",
+        "Individual advice can help patients who attend, but it depends on contact with the clinic and does not change the food supply itself.",
+        "Rehabilitation helps people after a cardiac event. It does not reduce sodium content in products consumed across the city."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 6, Epidemiology of chronic non-communicable diseases and conditions (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO, SHAKE the salt habit, 2nd ed., population approaches and food reformulation: https://www.who.int/publications/i/item/9789240120341",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-ncd-019-003",
+      "s": "Community Medicine",
+      "t": "Non-communicable diseases",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A team is preparing a dashboard for SDG indicator 3.4.1. Which statistic captures the premature mortality risk that the indicator is intended to report?",
+      "o": [
+        "Share of all deaths in a calendar year attributed to any non-communicable disease",
+        "Percentage of survivors aged 30 to 69 living with one of four major non-communicable diseases",
+        "Risk of death within 30 days after hospital admission for a cardiovascular event",
+        "Probability of dying before age 70 from cardiovascular disease, cancer, diabetes or chronic respiratory disease, starting at exact age 30"
+      ],
+      "a": 3,
+      "x": "SDG 3.4.1 uses the current age-specific death rates for the four specified causes to estimate the probability of death between exact ages 30 and 70. The calculation assumes people experience those rates and are not lost to other causes of death.",
+      "w": [
+        "A share of all annual deaths is proportional mortality. It lacks the age interval, specified cause group and probability interpretation of the indicator.",
+        "Counting people living with a condition measures prevalence. The indicator uses deaths from specified causes, not the number living with those diseases.",
+        "Short-term death after an admission is a hospital outcome. It omits deaths outside hospital and covers neither the required age span nor the full cause group."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 6, Epidemiology of chronic non-communicable diseases and conditions (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO Global Health Observatory, SDG 3.4.1 definition and method: https://www.who.int/data/gho/indicator-metadata-registry/imr-details/3354",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-ncd-019-004",
+      "s": "Community Medicine",
+      "t": "Non-communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A district’s referral hospital reports an increase in colorectal cancer diagnoses after opening a new endoscopy unit. The district wants to estimate annual colorectal cancer incidence among its residents, including those treated elsewhere. Which data source is most suitable?",
+      "o": [
+        "Admissions register of the referral hospital, divided by the district population",
+        "Population-based cancer registry for the district with case ascertainment from multiple sources",
+        "Pathology register from the hospital that performs the most biopsies",
+        "One-time household survey counting residents who report ever having colorectal cancer"
+      ],
+      "a": 1,
+      "x": "A population-based cancer registry seeks all new cases among residents of a defined area and combines records from multiple sources. It supplies the case numerator, which is paired with the district population denominator to estimate incidence. This reduces distortion from changes in one hospital’s referral catchment.",
+      "w": [
+        "A single hospital’s admissions reflect its catchment and referral patterns. Dividing by the district population does not repair the mismatch between the hospital numerator and the resident denominator.",
+        "One pathology register misses cases diagnosed through other laboratories and may miss cases without tissue confirmation. It cannot capture all new cases in the defined population.",
+        "A survey of people who have ever had the disease counts past diagnoses among respondents and is affected by survival and recall. It does not identify all new resident cases in a specified year."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 6, Epidemiology of chronic non-communicable diseases and conditions (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: IARC, Cancer registries, an essential tool for research and public health, population-based and hospital-based registry distinctions: https://www.iarc.who.int/wp-content/uploads/2018/07/IARC_Ch4.1.3_web.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-ncd-019-005",
+      "s": "Community Medicine",
+      "t": "Non-communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 58-year-old man had a confirmed myocardial infarction two years ago. He now feels well. A colleague suggests using a chart designed to predict a first cardiovascular event to decide whether he needs prevention after the infarction. Which response best addresses that suggestion?",
+      "o": [
+        "Estimate his risk of a first event from the chart before deciding whether to follow a primary prevention plan",
+        "Use the chart only if a repeat stress test detects new ischaemia",
+        "Use a recurrence prevention pathway because the prior infarction establishes cardiovascular disease",
+        "Classify the infarction as a risk factor equivalent to smoking and continue with the first-event chart"
+      ],
+      "a": 2,
+      "x": "A prior myocardial infarction establishes cardiovascular disease even when the patient has no current symptoms. The relevant goal is to prevent another event. A chart designed for first events cannot determine whether this patient needs secondary cardiovascular prevention.",
+      "w": [
+        "The infarction has already occurred. A first-event risk threshold is not the entry criterion for recurrence prevention.",
+        "A repeat stress test is not needed to establish the history of a confirmed infarction. The history already places the patient in the group needing prevention after established disease.",
+        "Smoking is a risk factor that can be present in someone without cardiovascular disease. The prior infarction demonstrates that disease is already established."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 6, Epidemiology of chronic non-communicable diseases and conditions (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO, Implementation tools for noncommunicable diseases, management of established cardiovascular disease: https://iris.who.int/bitstream/handle/10665/133525/9789241506557_eng.pdf?sequence=1#page=127; MoHFW cardiovascular disease guidance, risk prediction chart scope: https://www.clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/58.pdf#page=9",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-ncd-019-006",
+      "s": "Community Medicine",
+      "t": "Non-communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 47-year-old man who chews tobacco has a persistent indurated oral ulcer detected by visual examination during an NCD screening visit. The PHC Medical Officer agrees the lesion is suspicious. What is the next service step in the screening pathway?",
+      "o": [
+        "Refer for diagnostic assessment and biopsy where indicated",
+        "Enter him as a confirmed oral cancer case based on screening alone",
+        "Repeat routine population screening at the usual interval before making a referral",
+        "Provide tobacco cessation support and close the screening referral if he agrees to quit"
+      ],
+      "a": 0,
+      "x": "A suspicious finding on oral visual examination is a positive screen that needs diagnostic evaluation. The PHC should arrange referral to the appropriate facility for assessment and biopsy where indicated. Cessation support is useful alongside referral.",
+      "w": [
+        "Visual examination identifies a lesion requiring investigation. It cannot establish a confirmed malignancy by itself.",
+        "Routine recall applies to people without a finding that requires diagnostic follow-up. Delaying referral for this persistent suspicious lesion can delay confirmation and care.",
+        "Stopping tobacco reduces future exposure. It does not establish the cause of a current suspicious ulcer or remove the need for a diagnostic referral."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 6, Epidemiology of chronic non-communicable diseases and conditions (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: MoHFW/NHM, Training Module for Medical Officers on NCDs, section 5.3.1 Management of Oral Cancer: https://nhm.gov.in/New-Update-2025-26/Whats-new/NCD-Medical-Officers.pdf#page=82",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    }
+  ]
+}
