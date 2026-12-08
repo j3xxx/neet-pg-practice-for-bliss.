@@ -1,0 +1,652 @@
+{
+  "batch_id": "draft-anatomy-upper-limb-owner-001",
+  "subject": "Anatomy",
+  "topic": "Upper limb",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "description": "Original practice-only candidate questions; source and cross-bank audit pending.",
+  "questions": [
+    {
+      "id": "an-ul-owner-001-001",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which rotator cuff tendon inserts on the superior facet of the greater tubercle?",
+      "o": [
+        "Supraspinatus",
+        "Infraspinatus",
+        "Teres minor",
+        "Subscapularis"
+      ],
+      "a": 0,
+      "x": "Supraspinatus occupies the superior facet and assists initiation of abduction.",
+      "w": [
+        "Infraspinatus occupies the middle facet.",
+        "Teres minor occupies the inferior facet.",
+        "Subscapularis inserts on the lesser tubercle."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-002",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which rotator cuff muscle inserts on the lesser tubercle of the humerus?",
+      "o": [
+        "Supraspinatus",
+        "Subscapularis",
+        "Infraspinatus",
+        "Teres minor"
+      ],
+      "a": 1,
+      "x": "Subscapularis passes anterior to the joint and medially rotates the humerus.",
+      "w": [
+        "Supraspinatus inserts on the superior greater tubercle facet.",
+        "Infraspinatus inserts on the middle greater tubercle facet.",
+        "Teres minor inserts on the inferior greater tubercle facet."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-003",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A lesion at the spinoglenoid notch most directly denervates which muscle?",
+      "o": [
+        "Deltoid",
+        "Supraspinatus",
+        "Infraspinatus",
+        "Subscapularis"
+      ],
+      "a": 2,
+      "x": "The suprascapular nerve supplies supraspinatus before traversing the spinoglenoid notch to reach infraspinatus.",
+      "w": [
+        "Deltoid is supplied by the axillary nerve.",
+        "Supraspinatus receives its branch proximal to this notch.",
+        "Subscapularis receives subscapular nerves."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-004",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which muscle is excluded from the rotator cuff despite originating on the scapula?",
+      "o": [
+        "Subscapularis",
+        "Teres minor",
+        "Infraspinatus",
+        "Teres major"
+      ],
+      "a": 3,
+      "x": "Teres major inserts on the medial lip of the intertubercular sulcus and does not form the cuff.",
+      "w": [
+        "Subscapularis contributes to the anterior cuff.",
+        "Teres minor contributes to the posterior cuff.",
+        "Infraspinatus contributes to the posterior cuff."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-005",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which muscle forms the inferior boundary of the quadrangular space?",
+      "o": [
+        "Teres major",
+        "Teres minor",
+        "Long head of triceps",
+        "Surgical neck of humerus"
+      ],
+      "a": 0,
+      "x": "Teres major forms the inferior boundary of the quadrangular space.",
+      "w": [
+        "Teres minor forms its superior boundary.",
+        "Long head of triceps forms its medial boundary.",
+        "The surgical neck forms its lateral boundary."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-006",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which artery accompanies the axillary nerve through the quadrangular space?",
+      "o": [
+        "Circumflex scapular",
+        "Posterior circumflex humeral",
+        "Profunda brachii",
+        "Suprascapular"
+      ],
+      "a": 1,
+      "x": "The posterior circumflex humeral artery accompanies the axillary nerve around the surgical neck.",
+      "w": [
+        "Circumflex scapular passes through the triangular space.",
+        "Profunda brachii accompanies the radial nerve.",
+        "Suprascapular artery approaches the suprascapular notch."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-007",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A patient has medial scapular winging on pushing against a wall. Which muscle is weak?",
+      "o": [
+        "Trapezius",
+        "Rhomboid major",
+        "Serratus anterior",
+        "Levator scapulae"
+      ],
+      "a": 2,
+      "x": "Serratus anterior holds the medial scapular border against the thorax and is supplied by the long thoracic nerve.",
+      "w": [
+        "Trapezius dysfunction produces a different pattern of winging and shoulder droop.",
+        "Rhomboid major primarily retracts the scapula.",
+        "Levator scapulae primarily elevates the scapula."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-008",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which nerve is particularly vulnerable during surgery along the lateral thoracic wall?",
+      "o": [
+        "Upper subscapular nerve",
+        "Dorsal scapular nerve",
+        "Suprascapular nerve",
+        "Long thoracic nerve"
+      ],
+      "a": 3,
+      "x": "The long thoracic nerve descends on the superficial surface of serratus anterior.",
+      "w": [
+        "Upper subscapular nerve supplies subscapularis.",
+        "Dorsal scapular nerve runs deep to levator scapulae and rhomboids.",
+        "Suprascapular nerve traverses the posterior scapular region."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-009",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which structure separates the three parts of the axillary artery?",
+      "o": [
+        "Pectoralis minor",
+        "Pectoralis major",
+        "Subclavius",
+        "Coracobrachialis"
+      ],
+      "a": 0,
+      "x": "The axillary artery is divided into three parts relative to pectoralis minor.",
+      "w": [
+        "Pectoralis major lies more superficially.",
+        "Subclavius is related to the clavicle.",
+        "Coracobrachialis does not define the three parts."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-010",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which terminal nerve pierces coracobrachialis in the usual anatomical arrangement?",
+      "o": [
+        "Median nerve",
+        "Musculocutaneous nerve",
+        "Ulnar nerve",
+        "Radial nerve"
+      ],
+      "a": 1,
+      "x": "Musculocutaneous nerve pierces coracobrachialis and supplies the anterior arm compartment.",
+      "w": [
+        "Median nerve descends with the brachial artery.",
+        "Ulnar nerve passes toward the medial epicondyle.",
+        "Radial nerve passes into the posterior arm."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-011",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which nerve supplies the lateral cutaneous sensation of the forearm after emerging near the biceps tendon?",
+      "o": [
+        "Ulnar nerve",
+        "Axillary nerve",
+        "Musculocutaneous nerve",
+        "Median nerve"
+      ],
+      "a": 2,
+      "x": "The musculocutaneous nerve continues as the lateral cutaneous nerve of the forearm.",
+      "w": [
+        "Ulnar nerve supplies the medial hand.",
+        "Axillary nerve supplies skin over the lateral shoulder.",
+        "Median nerve supplies much of the lateral palmar hand."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-012",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A patient cannot make a normal tip-to-tip OK sign but has no cutaneous sensory loss. Which nerve is implicated?",
+      "o": [
+        "Palmar cutaneous median nerve",
+        "Superficial radial nerve",
+        "Deep branch of ulnar nerve",
+        "Anterior interosseous nerve"
+      ],
+      "a": 3,
+      "x": "Anterior interosseous dysfunction weakens flexor pollicis longus and the index portion of flexor digitorum profundus.",
+      "w": [
+        "Palmar cutaneous median nerve is sensory.",
+        "Superficial radial nerve is predominantly cutaneous.",
+        "Deep ulnar branch supplies intrinsic hand muscles."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-013",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which intrinsic hand muscle is tested by asking the patient to abduct the index finger against resistance?",
+      "o": [
+        "First dorsal interosseous",
+        "First palmar interosseous",
+        "First lumbrical",
+        "Adductor pollicis"
+      ],
+      "a": 0,
+      "x": "First dorsal interosseous abducts the index finger away from the middle finger.",
+      "w": [
+        "Palmar interossei adduct digits toward the middle finger.",
+        "Lumbricals flex MCP and extend IP joints.",
+        "Adductor pollicis adducts the thumb."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-014",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which tendon lies outside the carpal tunnel in its own compartment within the flexor retinaculum?",
+      "o": [
+        "Flexor pollicis longus",
+        "Flexor carpi radialis",
+        "Flexor digitorum superficialis",
+        "Flexor digitorum profundus"
+      ],
+      "a": 1,
+      "x": "Flexor carpi radialis traverses a separate fibro-osseous compartment rather than the carpal tunnel proper.",
+      "w": [
+        "Flexor pollicis longus traverses the carpal tunnel.",
+        "Four superficialis tendons traverse the tunnel.",
+        "Four profundus tendons traverse the tunnel."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-015",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which bone forms the floor of the anatomical snuffbox along with the trapezium?",
+      "o": [
+        "Pisiform",
+        "Lunate",
+        "Scaphoid",
+        "Capitate"
+      ],
+      "a": 2,
+      "x": "The scaphoid and trapezium form the bony floor of the anatomical snuffbox.",
+      "w": [
+        "Pisiform lies on the palmar ulnar side.",
+        "Lunate is centrally located in the proximal carpal row.",
+        "Capitate lies centrally in the distal row."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-016",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which artery traverses the anatomical snuffbox?",
+      "o": [
+        "Posterior interosseous artery",
+        "Ulnar artery",
+        "Anterior interosseous artery",
+        "Radial artery"
+      ],
+      "a": 3,
+      "x": "The radial artery crosses the snuffbox before entering the palm dorsally.",
+      "w": [
+        "Posterior interosseous artery supplies the posterior forearm.",
+        "Ulnar artery enters the palm on the ulnar side.",
+        "Anterior interosseous artery runs along the anterior interosseous membrane."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-017",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which muscle is the principal supinator when the elbow is flexed against resistance?",
+      "o": [
+        "Biceps brachii",
+        "Brachialis",
+        "Pronator teres",
+        "Triceps brachii"
+      ],
+      "a": 0,
+      "x": "Biceps brachii is a powerful supinator particularly with the elbow flexed.",
+      "w": [
+        "Brachialis primarily flexes the elbow.",
+        "Pronator teres pronates the forearm.",
+        "Triceps extends the elbow."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-018",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which nerve supplies the interossei responsible for finger abduction and adduction?",
+      "o": [
+        "Recurrent branch of median nerve",
+        "Deep branch of ulnar nerve",
+        "Superficial radial nerve",
+        "Anterior interosseous nerve"
+      ],
+      "a": 1,
+      "x": "The deep ulnar branch supplies dorsal and palmar interossei.",
+      "w": [
+        "Recurrent median branch supplies most thenar muscles.",
+        "Superficial radial nerve supplies cutaneous sensation.",
+        "Anterior interosseous nerve supplies deep forearm flexors."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-019",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which ligament primarily prevents inferior displacement of the clavicle relative to the coracoid?",
+      "o": [
+        "Transverse humeral ligament",
+        "Coracoacromial ligament",
+        "Coracoclavicular ligament",
+        "Inferior glenohumeral ligament"
+      ],
+      "a": 2,
+      "x": "The conoid and trapezoid components of the coracoclavicular ligament stabilize the clavicle relative to the scapula.",
+      "w": [
+        "Transverse humeral ligament bridges the intertubercular groove.",
+        "Coracoacromial ligament forms the coracoacromial arch.",
+        "Inferior glenohumeral ligament stabilizes the glenohumeral joint."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-020",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which nerve supplies the deltoid and teres minor?",
+      "o": [
+        "Lower subscapular nerve",
+        "Suprascapular nerve",
+        "Thoracodorsal nerve",
+        "Axillary nerve"
+      ],
+      "a": 3,
+      "x": "The axillary nerve supplies both deltoid and teres minor.",
+      "w": [
+        "Lower subscapular nerve supplies teres major and part of subscapularis.",
+        "Suprascapular nerve supplies supraspinatus and infraspinatus.",
+        "Thoracodorsal nerve supplies latissimus dorsi."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    }
+  ]
+}
