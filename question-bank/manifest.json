@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 400,
+  "draft_candidates": 500,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -206,6 +206,28 @@
       "permission_verified": false,
       "medical_review_status": "pending",
       "question_count": 100
+    },
+    {
+      "batch_id": "draft-community-health-indicators-pdf-022",
+      "path": "question-bank/batches/draft-community-health-indicators-pdf-022.json",
+      "subject": "Community Medicine",
+      "topic": "Health indicators",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 50
+    },
+    {
+      "batch_id": "draft-community-infectious-epi-pdf-023",
+      "path": "question-bank/batches/draft-community-infectious-epi-pdf-023.json",
+      "subject": "Community Medicine",
+      "topic": "Communicable diseases",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 50
     }
   ],
   "policy": {
@@ -224,7 +246,7 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 487,
+  "unique_practice_questions": 587,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
