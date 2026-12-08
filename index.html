@@ -1046,7 +1046,7 @@ function finishSet(){
  }
  $("qMeta").innerHTML='<span class="tag">SET COMPLETE</span><span class="tag gold">'+total+' answered</span><span class="tag">'+misses+' mistakes</span>';
  $("qText").innerHTML='<div class="finish-card"><h3>'+heading+'</h3><p>'+message+'</p><div class="finish-stats"><div><strong>'+correct+'/'+total+'</strong><span>CORRECT</span></div><div><strong>'+accuracy+'</strong><span>ACCURACY</span></div><div><strong>'+misses+'</strong><span>MISTAKES</span></div></div>'+(coachLine?'<p class="finish-coach-line">'+coachLine+'</p>':"")+'<div class="finish-actions"><button class="btn" id="againBtn">Another set ↻</button><button class="btn secondary" id="reviewBtn">Review mistakes</button><button class="btn secondary" id="practiceAgainBtn">Back to practice</button></div></div>';
- $("options").innerHTML="";$("explanation").innerHTML="";$("practiceAnswerStatus").textContent="";$("nextBtn").disabled=true;$("nextBtn").textContent="Set complete";$("skipBtn").disabled=true
+ $("options").innerHTML="";$("explanation").innerHTML="";$("practiceAnswerStatus").textContent="";$("nextBtn").disabled=true;$("nextBtn").textContent="Set complete";$("skipBtn").disabled=true;$("bookmarkBtn").disabled=true
 }
 function startFreshSet(mode){setView(mode==="challenge"?"challenge":"practice");}
 function practiceRotationKey({subject,exam,difficulty,topic,search}=readPracticeFilters()){
@@ -1070,10 +1070,7 @@ function startAnotherPracticeSet(size=practiceSetSize){
  const key=practiceRotationKey();
  let fresh=unseenPracticeQuestions(matching,key);
  const restarted=matching.length>0&&fresh.length===0;
- if(restarted){
-  saved.practiceSeen[key]=[];
-  fresh=matching;
- }
+ // Exhausted selections stay exhausted until the learner deliberately requests review.
  const requested=size??saved.practicePrefs?.batchSize??20;
  const limit=requested==="all"?fresh.length:Number(requested)||20;
  // Shuffle the unseen slice before creating the next set.
@@ -1089,7 +1086,8 @@ function startAnotherPracticeSet(size=practiceSetSize){
  showPracticeQuestion();
  updateStats();
  if(restarted){
-  $("qMeta").insertAdjacentHTML("beforeend",'<span class="tag gold">New cycle · all matching questions seen</span>');
+  $("qText").textContent="You have seen all "+matching.length+" questions in this selection. Choose another chapter or adjust the filters for more practice.";
+  $("qMeta").innerHTML='<span class="tag gold">All matching questions seen</span>';
  }
 }
 function showPracticeQuestion(){
@@ -1702,7 +1700,7 @@ function updatePracticeSetupAvailability(){
  let status;
  if(total){
   status=total+' '+(total===1?'question':'questions')+' available · '+unseen+' unseen in this selection.';
-  if(!unseen)status+=' Starting begins a new cycle.';
+  if(!unseen)status+=' All matching questions seen. Choose another chapter or filter.';
   if(practiceBankLoadState==="loading")status+=' More questions are loading.';
  }else if(practiceBankLoadState==="loading"){
   status="Still loading questions for this selection.";
@@ -1711,8 +1709,8 @@ function updatePracticeSetupAvailability(){
  }
  if(practiceBankLoadState==="partial")status+=" Some question batches could not load.";
  $("practiceSetupStatus").textContent=status;
- $("startPracticeNow").disabled=!total;
- return total;
+ $("startPracticeNow").disabled=!unseen;
+ return unseen;
 }
 function openPracticeSetup(){
  const overlay=$("practiceStartOverlay"),subject=$("startSubject");
