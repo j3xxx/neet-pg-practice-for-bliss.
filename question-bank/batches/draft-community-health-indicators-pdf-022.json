@@ -1,0 +1,1561 @@
+{
+  "batch_id": "draft-community-health-indicators-pdf-022",
+  "subject": "Community Medicine",
+  "topic": "Health indicators",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "questions": [
+    {
+      "id": "psm-health-infect-pdf-1",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A public health researcher evaluates socioeconomic well-being across developing districts using a composite non-income index scored from 0 to 100 that weights infant mortality, life expectancy at age 1, and basic literacy equally. Which index is being applied?",
+      "o": [
+        "Human Development Index (HDI)",
+        "Physical Quality of Life Index (PQLI)",
+        "Multidimensional Poverty Index (MPI)",
+        "Human Poverty Index (HPI-1)"
+      ],
+      "a": 1,
+      "x": "PQLI combines infant mortality rate, life expectancy at age 1, and adult literacy on a 0–100 scale while intentionally excluding per capita income.",
+      "w": [
+        "HDI uses life expectancy at birth (not age 1), mean/expected years of schooling, and GNI per capita (PPP), and is scaled from 0 to 1.",
+        "MPI measures acute overlapping deprivations across health (nutrition, child mortality), education, and living standards (cooking fuel, sanitation, water, electricity, floor, assets).",
+        "HPI-1 measures deprivation in longevity, knowledge, and a decent standard of living (safe water and underweight children), rather than a 0–100 PQLI score."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q1",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-2",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In comparing national development reports, a country improves its Gross National Income (GNI) per capita and mean years of schooling while its infant mortality rate remains unchanged. Why does its Human Development Index (HDI) still rise?",
+      "o": [
+        "HDI uses life expectancy at birth rather than infant mortality rate as its health dimension indicator",
+        "HDI assigns 80% of its total weight to GNI per capita",
+        "Infant mortality rate is subtracted from the education index in HDI",
+        "HDI excludes all demographic and health indicators"
+      ],
+      "a": 0,
+      "x": "HDI is the geometric mean of normalized indices for three dimensions: health (life expectancy at birth), education (mean and expected years of schooling), and standard of living (GNI per capita PPP).",
+      "w": [
+        "All three dimensions in HDI carry equal weight (one-third each via geometric mean).",
+        "Infant mortality rate is not part of the HDI formula at all.",
+        "Health (longevity measured by life expectancy at birth) is one of the three core dimensions of HDI."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q2",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-3",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A health economist evaluates a novel biologics therapy that extends survival by 4 years in patients living with a chronic condition valued at a health-state utility weight of 0.70. How many Quality- Adjusted Life Years (QALYs) are gained per treated patient compared with immediate death?",
+      "o": [
+        "1.20 QALYs",
+        "2.80 QALYs",
+        "3.30 QALYs",
+        "4.70 QALYs"
+      ],
+      "a": 1,
+      "x": "QALYs gained = Duration in years × Utility weight = 4 × 0.70 = 2.80 QALYs.",
+      "w": [
+        "1.20 represents the quality-adjusted loss from full health (4 × [1.0 − 0.70]), not the QALYs gained.",
+        "Subtracting 0.70 from 4.0 (4.0 − 0.70 = 3.30) misapplies additive rather than multiplicative weighting.",
+        "Adding duration and utility (4.0 + 0.70 = 4.70) violates QALY scaling, where 4 years cannot exceed 4.0 QALYs."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q3",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-4",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which statement accurately distinguishes Disability-Adjusted Life Years (DALYs) from Quality- Adjusted Life Years (QALYs) in health policy decision-making?",
+      "o": [
+        "DALYs measure healthy years gained (higher is better), whereas QALYs measure healthy years lost (lower is better)",
+        "One DALY equals one lost year of healthy life (YLL + YLD; lower is better), whereas one QALY equals one year lived in full health (higher is better)",
+        "DALYs exclude premature mortality, whereas QALYs include only mortality",
+        "Both DALYs and QALYs assign a weight of 1.0 to death and 0.0 to perfect health"
+      ],
+      "a": 1,
+      "x": "DALY = YLL (Years of Life Lost) + YLD (Years Lived with Disability), where 0 disability weight = full health and 1 = death. QALY assigns utility 1 = full health and 0 = death.",
+      "w": [
+        "The direction is reversed; DALY quantifies disease burden (loss), while QALY quantifies health attainment (gain).",
+        "DALYs explicitly incorporate premature mortality via YLL alongside non-fatal morbidity via YLD.",
+        "Only DALY disability weights set 0 = full health and 1 = death; QALY utility weights use the inverse scale (1 = full health, 0 = death)."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q4",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-5",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A national demographic survey reports total life expectancy at birth as 72 years and estimates an average of 8 years of bed-disability and inability to perform major activities per person over the lifespan. Which indicator directly equals 64 years?",
+      "o": [
+        "Sullivan’s Index",
+        "Net Reproduction Rate (NRR)",
+        "Case Fatality Rate (CFR)",
+        "Proportional Mortality Ratio"
+      ],
+      "a": 0,
+      "x": "Sullivan’s index calculates disability-free life expectancy by subtracting the probable duration of bed-disability and inability to perform major activities from total life expectancy (72 − 8 = 64 years).",
+      "w": [
+        "NRR measures the average number of daughters born to a cohort of women who survive to reproductive age.",
+        "CFR measures the proportion of diagnosed cases of a specific disease that die from that disease.",
+        "Proportional mortality ratio is the percentage of total deaths attributable to a specific cause."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q5",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-6",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "How does WHO’s Health-Adjusted Life Expectancy (HALE) improve upon Sullivan’s index when measuring population health?",
+      "o": [
+        "HALE ignores all non-fatal chronic conditions",
+        "HALE weights years lived across graded severity levels of all health states rather than relying on a simple binary disability cutoff",
+        "HALE uses per capita GDP as its primary multiplier",
+        "HALE is restricted solely to infants under 1 year of age"
+      ],
+      "a": 1,
+      "x": "Unlike Sullivan’s index, which dichotomizes life into disability-free versus disabled states, HALE (formerly DALE) applies multi-level severity weights across all disease/injury states to estimate equivalent years of full health.",
+      "w": [
+        "HALE explicitly incorporates non-fatal morbidity and injury burden across all ages.",
+        "HALE is a purely epidemiological/demographic health expectancy indicator without economic GDP weighting.",
+        "HALE is computed across the entire lifespan (commonly reported at birth and at age 60)."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q6",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-7",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A district records 10,000 live births, 300 stillbirths, 180 deaths under 7 days, 240 deaths under 28 days, and 350 deaths under 1 year in a calendar year. What is the Post-Neonatal Mortality Rate (PNMR) per 1,000 live births?",
+      "o": [
+        "11.0",
+        "17.0",
+        "24.0",
+        "35.0"
+      ],
+      "a": 0,
+      "x": "Post-neonatal deaths occur from 28 completed days to <1 year = Infant deaths (350) − Neonatal deaths (240) = 110. PNMR = (110 / 10,000) × 1,000 = 11.0 per 1,000 live births.",
+      "w": [
+        "17.0 subtracts early neonatal deaths (180) instead of total neonatal deaths (240) from infant deaths.",
+        "24.0 is the Neonatal Mortality Rate (240 / 10,000 × 1,000).",
+        "35.0 is the total Infant Mortality Rate (350 / 10,000 × 1,000)."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q7",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-8",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Using the vital statistics from Q7 (10,000 live births, 300 stillbirths, 180 early neonatal deaths <7 days), what is the Perinatal Mortality Rate (PMR) per 1,000 total births (live births + stillbirths)?",
+      "o": [
+        "18.0",
+        "46.6",
+        "48.0",
+        "52.4"
+      ],
+      "a": 1,
+      "x": "PMR = [(Stillbirths + Early neonatal deaths <7 days) / (Live births + Stillbirths)] × 1,000 = [(300 + 180) / 10,300] × 1,000 = 480 / 10.3 = 46.6 per 1,000 total births.",
+      "w": [
+        "18.0 reflects only early neonatal mortality (180 / 10,000 × 1,000), omitting late fetal deaths (stillbirths).",
+        "48.0 uses only live births (10,000) in the denominator rather than total births (10,300).",
+        "52.4 erroneously adds total neonatal deaths (240) instead of early neonatal deaths (<7 days = 180) to stillbirths."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q8",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-9",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A 29-year-old woman dies of severe postpartum cardiomyopathy 65 days after an uncomplicated vaginal delivery. How should this death be classified under WHO ICD maternal mortality definitions?",
+      "o": [
+        "Direct maternal death",
+        "Indirect maternal death",
+        "Late maternal death",
+        "Incidental (non-maternal) death"
+      ],
+      "a": 2,
+      "x": "Late maternal death is defined as death of a woman from direct or indirect obstetric causes more than 42 days but less than 1 year after termination of pregnancy.",
+      "w": [
+        "Direct maternal deaths result from obstetric complications within 42 days of pregnancy termination.",
+        "Indirect maternal deaths result from pre-existing or pregnancy-aggravated disease within the 42-day window.",
+        "Incidental deaths are due to unrelated external events (e.g., road traffic accidents) and are excluded from maternal mortality metrics."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q9",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-10",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is the essential distinction between Maternal Mortality Ratio (MMR) and Maternal Mortality Rate (MMRate)?",
+      "o": [
+        "MMR uses live births in the denominator (measuring obstetric risk per pregnancy/birth), whereas MMRate uses women of reproductive age (15–49 years) in the denominator",
+        "MMR includes accidental deaths during pregnancy, whereas MMRate excludes them",
+        "MMR is expressed per 1,000 mid-year population, whereas MMRate is expressed per 100,000 live births",
+        "MMR measures deaths up to 1 year postpartum, whereas MMRate stops at 7 days"
+      ],
+      "a": 0,
+      "x": "MMR = (Maternal deaths / Live births) × 100,000 (risk per birth), whereas MMRate = (Maternal deaths / Women aged 15–49 years) × 100,000 (reflecting both obstetric risk and fertility frequency).",
+      "w": [
+        "Both MMR and MMRate exclude accidental and incidental deaths.",
+        "Neither metric uses total mid-year population; MMR is per 100,000 live births.",
+        "Both standard maternal mortality indicators use the 42-day postpartum cutoff."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q10",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-11",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In a stable population, a chronic non-communicable condition has an annual incidence of 4 per 1,000 person-years. After introduction of an effective disease-modifying drug that doubles average survival duration from 5 years to 10 years without curing the disease, what happens to point prevalence?",
+      "o": [
+        "Decreases from 20 to 10 per 1,000",
+        "Increases from 20 to 40 per 1,000",
+        "Remains unchanged at 20 per 1,000",
+        "Drops to zero because mortality is delayed"
+      ],
+      "a": 1,
+      "x": "Under steady-state conditions (P ≈ I × D), baseline prevalence = 4 × 5 = 20 per 1,000; doubling duration to 10 years raises prevalence to 4 × 10 = 40 per 1,000.",
+      "w": [
+        "Prevalence only decreases if duration shortens (rapid cure or rapid death) or incidence falls.",
+        "Prevalence is directly proportional to average disease duration when incidence is constant.",
+        "Delaying mortality without achieving cure keeps affected individuals in the prevalent pool longer."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q11",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-12",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "During an acute viral hemorrhagic fever outbreak, 80 confirmed cases are diagnosed, and 60 of those patients die within 10 days of symptom onset. Which epidemiological metric equals 75%?",
+      "o": [
+        "Cause-Specific Mortality Rate",
+        "Case Fatality Rate (CFR)",
+        "Proportional Mortality Rate",
+        "Standardized Mortality Ratio (SMR)"
+      ],
+      "a": 1,
+      "x": "CFR = (Deaths from a specified disease / Total diagnosed cases of that disease) × 100 = (60 / 80) × 100 = 75%, measuring killing power/virulence.",
+      "w": [
+        "Cause-specific mortality rate divides disease deaths by the total mid-year population at risk, not diagnosed cases.",
+        "Proportional mortality divides disease deaths by total deaths from all causes.",
+        "SMR compares observed deaths in a cohort to expected deaths calculated from standard age-specific rates."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q12",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-13",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "An occupational epidemiologist investigates cancer mortality in a small cohort of 450 underground miners where age-specific death counts in individual 5-year age brackets are zero or too small to yield reliable rates. Which standardization method should be chosen?",
+      "o": [
+        "Direct standardization using world standard weights",
+        "Indirect standardization yielding a Standardized Mortality Ratio (SMR)",
+        "Crude mortality comparison without age adjustment",
+        "Proportional mortality without population denominators"
+      ],
+      "a": 1,
+      "x": "Indirect standardization applies reliable standard population age-specific rates to the study cohort’s age distribution to compute Expected Deaths (E), then divides Observed Deaths (O) by E to yield SMR.",
+      "w": [
+        "Direct standardization requires stable, known age-specific death rates in the study population, which are unreliable in small cohorts.",
+        "Crude death rates remain confounded by age structure differences.",
+        "Proportional mortality does not estimate risk relative to person-time or expected cohort mortality."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q13",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-14",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A longitudinal study of active airline pilots reports an all-cause Standardized Mortality Ratio (SMR) of 72 (95% CI: 64–81) compared with the general national population. What is the primary epidemiological explanation for this finding?",
+      "o": [
+        "Lead-time bias from annual ECG screening",
+        "Healthy worker effect (selection bias at hiring and continued fitness certification)",
+        "Berkson’s admission rate bias",
+        "Ecological fallacy"
+      ],
+      "a": 1,
+      "x": "Employed populations—especially pilots undergoing strict medical certification— exclude severely ill or disabled persons, producing an all-cause SMR < 100 compared with the general population.",
+      "w": [
+        "Lead-time bias inflates survival time after screening diagnosis rather than lowering total cohort mortality below national norms.",
+        "Berkson’s bias arises from differential hospital admission rates in hospital-based case-control studies.",
+        "Ecological fallacy occurs when group-level correlations are erroneously inferred to apply to individuals."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q14",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-15",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which limitation must be respected when interpreting Standardized Mortality Ratios (SMRs) across three separate factory cohorts benchmarked against national rates?",
+      "o": [
+        "SMRs cannot be computed if observed deaths exceed expected deaths",
+        "Two SMRs cannot be validly compared directly with each other unless the cohorts share identical age distributions, because each SMR is weighted by its own cohort’s age structure",
+        "SMRs fail to adjust for age differences between each cohort and the national standard",
+        "An SMR of 100 means zero deaths occurred in the cohort"
+      ],
+      "a": 1,
+      "x": "Indirect standardization uses internal cohort weights, so each SMR validly compares only that specific cohort to the standard population—not Cohort A directly to Cohort B.",
+      "w": [
+        "When observed deaths exceed expected deaths, SMR simply exceeds 100.",
+        "SMR specifically removes age confounding between the study cohort and the standard population.",
+        "SMR = 100 means observed deaths equal expected deaths (O = E)."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q15",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-16",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In a $2\\times 2$ validation study of a rapid antigen test against RT-PCR (gold standard) among 1,000 symptomatic patients, 180 are true positives, 20 are false negatives, 80 are false positives, and 720 are true negatives. What is the Positive Predictive Value (PPV)?",
+      "o": [
+        "69.2%",
+        "90.0%",
+        "97.3%",
+        "20.0%"
+      ],
+      "a": 0,
+      "x": "PPV = TP / (TP + FP) = 180 / (180 + 80) = 180 / 260 = 69.2%.",
+      "w": [
+        "90.0% is the sensitivity [180 / (180 + 20)] and also the specificity [720 / (720 + 80)].",
+        "97.3% is the Negative Predictive Value [720 / (720 + 20) = 720 / 740].",
+        "20.0% is the true disease prevalence in the tested sample [(180 + 20) / 1,000]."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q16",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-17",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "When the exact same rapid diagnostic kit from Q16 (sensitivity 90%, specificity 90%) is deployed for mass community screening where true disease prevalence is only 2% instead of 20%, what happens to its predictive values?",
+      "o": [
+        "PPV drops sharply while NPV increases",
+        "PPV increases sharply while NPV drops",
+        "Both PPV and NPV remain fixed at 69.2% and 97.3%",
+        "Sensitivity drops to 2% while specificity remains 90%"
+      ],
+      "a": 0,
+      "x": "Predictive values depend heavily on disease prevalence; lowering prevalence from 20% to 2% floods positive results with false positives (PPV falls to ~15.5%) while pushing NPV closer to 99.8%.",
+      "w": [
+        "PPV rises only when prevalence increases, not when it decreases.",
+        "Sensitivity and specificity are intrinsic test properties independent of prevalence, whereas PPV and NPV vary with prevalence.",
+        "Sensitivity is unaffected by changes in population disease prevalence."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q17",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-18",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A blood bank screens donated units using ELISA Test 1 (sensitivity 98%, specificity 95%) followed by confirmatory Western Blot Test 2 (sensitivity 95%, specificity 99.5%) performed ONLY on ELISA-positive samples. Compared with Test 1 alone, this serial testing strategy achieves:",
+      "o": [
+        "Higher net sensitivity and lower net specificity",
+        "Higher net specificity and PPV, with slightly lower net sensitivity",
+        "Lower net specificity and lower PPV",
+        "Identical sensitivity and specificity to parallel testing"
+      ],
+      "a": 1,
+      "x": "Serial testing requires both tests to be positive, eliminating false positives (net specificity = 1 − [0.05 × 0.005] = 99.975%, boosting PPV) while slightly reducing net sensitivity (0.98 × 0.95 = 93.1%).",
+      "w": [
+        "Higher net sensitivity with lower net specificity is the hallmark of parallel testing, not serial testing.",
+        "Serial testing increases—never decreases—net specificity and PPV.",
+        "Parallel testing treats “either positive” as positive, whereas serial testing requires “both positive.”"
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q18",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-19",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In an emergency trauma bay, two diagnostic tests are ordered simultaneously, and a patient is treated for pulmonary embolism if EITHER test is positive. This parallel testing approach primarily maximizes:",
+      "o": [
+        "Net specificity",
+        "Positive Predictive Value (PPV)",
+        "Net sensitivity and Negative Predictive Value (ruling out life-threatening disease)",
+        "False-negative rate"
+      ],
+      "a": 2,
+      "x": "Calling positive if either test is positive minimizes false negatives, maximizing net sensitivity and NPV when missing a diagnosis is catastrophic.",
+      "w": [
+        "Parallel testing lowers net specificity because false positives from either test accumulate.",
+        "Higher false positives in parallel testing reduce PPV.",
+        "False-negative rate (1 − sensitivity) is minimized, not maximized."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q19",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-20",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A clinical trial of a new serum tumor marker shows that patients detected via annual screening live an average of 7.5 years after diagnosis, compared with 4.5 years for unscreened patients diagnosed after symptom onset. However, age-specific mortality rates from the cancer remain identical between screened and unscreened groups. Which bias best explains the apparent 3-year survival advantage?",
+      "o": [
+        "Lead-time bias",
+        "Neyman prevalence-incidence bias",
+        "Hawthorne effect",
+        "Recall bias"
+      ],
+      "a": 0,
+      "x": "Lead-time bias occurs when screening advances the time of diagnosis by 3 years without delaying the actual time of death, artificially inflating post-diagnosis survival duration while leaving population mortality unchanged.",
+      "w": [
+        "Neyman bias occurs in cross-sectional/case-control studies when rapidly fatal cases are missed before enrollment.",
+        "Hawthorne effect is behavioral modification by subjects aware they are being observed.",
+        "Recall bias is differential remembering of past exposures between cases and controls."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q20",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-21",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Periodic screening programs tend to detect a disproportionately high fraction of indolent, slow- growing tumors with prolonged preclinical detectable phases, while fast-growing aggressive tumors present clinically between scheduled screens. This phenomenon is termed:",
+      "o": [
+        "Length-time bias",
+        "Lead-time bias",
+        "Volunteer selection bias",
+        "Misclassification bias"
+      ],
+      "a": 0,
+      "x": "Length-time bias arises because tumors with longer preclinical sojourn times have a much higher probability of being intercepted during periodic screening, skewing screen-detected cases toward favorable prognosis.",
+      "w": [
+        "Lead-time bias reflects earlier clock-start of diagnosis for the same disease trajectory rather than tumor heterogeneity in sojourn time.",
+        "Volunteer bias reflects healthier baseline lifestyles among people who choose to attend screening.",
+        "Misclassification bias involves measurement error in exposure or outcome categorization."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q21",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-22",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "High-resolution thyroid ultrasound screening in asymptomatic adults identifies small papillary microcarcinomas that would never have progressed to cause symptoms or death during the individuals’ natural lifetimes. This outcome is specifically defined as:",
+      "o": [
+        "False-positive screening result",
+        "Overdiagnosis",
+        "Reverse causality",
+        "Confounding by indication"
+      ],
+      "a": 1,
+      "x": "Overdiagnosis is the detection of true, histologically confirmed pathology that is non- progressive or so indolent it would never have caused morbidity or mortality.",
+      "w": [
+        "A false positive means disease is absent on gold-standard pathology, whereas overdiagnosed lesions are histologically confirmed true abnormalities.",
+        "Reverse causality occurs when the outcome precedes and causes the apparent exposure.",
+        "Confounding by indication occurs when clinical severity dictates treatment selection."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q22",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-23",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which fertility indicator is defined as the average number of daughters that would be born to a hypothetical cohort of women if they experienced current age-specific fertility AND current age- specific mortality rates from birth through the end of their reproductive lives?",
+      "o": [
+        "Total Fertility Rate (TFR)",
+        "Gross Reproduction Rate (GRR)",
+        "Net Reproduction Rate (NRR)",
+        "General Fertility Rate (GFR)"
+      ],
+      "a": 2,
+      "x": "NRR accounts for both age-specific fertility and age-specific female mortality; NRR = 1.0 signifies exact generational replacement.",
+      "w": [
+        "TFR counts all children (sons and daughters) and assumes zero female mortality through reproductive ages.",
+        "GRR counts daughters only but assumes all women survive through age 49 (ignoring mortality).",
+        "GFR is simply live births per 1,000 women aged 15–49 in a single year."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q23",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-24",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A country achieves a Net Reproduction Rate (NRR) of 1.0. Approximately what Total Fertility Rate (TFR) corresponds to this replacement level under low-mortality conditions?",
+      "o": [
+        "1.0",
+        "1.5",
+        "2.1",
+        "3.5"
+      ],
+      "a": 2,
+      "x": "Because slightly more boys than girls are born (~105:100) and some females die before completing childbearing, a TFR of ~2.1 is required for NRR = 1.0.",
+      "w": [
+        "A TFR of 1.0 yields only ~0.48 daughters per woman, far below replacement.",
+        "A TFR of 1.5 still yields fewer than 1 surviving daughter per woman.",
+        "A TFR of 3.5 reflects rapid population expansion (NRR > 1.6)."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q24",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-25",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In demographic analysis, a population has 30% of individuals aged <15 years, 60% aged 15–64 years, and 10% aged ≥65 years. What is the Total Age Dependency Ratio?",
+      "o": [
+        "40.0%",
+        "50.0%",
+        "66.7%",
+        "150.0%"
+      ],
+      "a": 2,
+      "x": "Total dependency ratio = [(% <15 + % ≥65) / % 15–64] × 100 = [(30 + 10) / 60] × 100 = 40 / 60 = 66.7%.",
+      "w": [
+        "40.0% divides dependents by the total population (40 / 100) rather than the working-age population.",
+        "50.0% is the young-age dependency ratio alone (30 / 60 × 100).",
+        "150.0% inverts the ratio (60 / 40 × 100)."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q25",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-26",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which indicator is classified as a healthcare delivery / resource indicator rather than a mortality or morbidity status indicator?",
+      "o": [
+        "Doctor-to-population ratio and hospital bed-to-population ratio",
+        "Under-five mortality rate",
+        "Point prevalence of tuberculosis",
+        "Life expectancy at age 60"
+      ],
+      "a": 0,
+      "x": "Health workforce and facility ratios measure health system infrastructure/delivery capacity.",
+      "w": [
+        "Under-five mortality rate is a mortality indicator.",
+        "Tuberculosis prevalence is a morbidity indicator.",
+        "Life expectancy is a positive mortality/longevity indicator."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q26",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-27",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which statement best explains why Proportional Mortality Rate cannot be used to compare the true risk of dying from ischemic heart disease between Country X and Country Y?",
+      "o": [
+        "It ignores deaths occurring in hospitals",
+        "A high proportional mortality may reflect low mortality from competing causes (such as infections) rather than a higher absolute incidence or death rate from heart disease",
+        "It uses live births in the denominator",
+        "It can only be calculated during epidemics"
+      ],
+      "a": 1,
+      "x": "Because all cause-specific proportions must sum to 100%, reducing infectious deaths automatically raises the proportional share of non-communicable deaths even if cause-specific mortality rates remain constant.",
+      "w": [
+        "Vital registration includes both hospital and community deaths.",
+        "Its denominator is total deaths from all causes, not live births.",
+        "Proportional mortality is routinely calculated from annual vital statistics."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q27",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-28",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A cohort study follows 2,000 disease-free adults for 5 years. During follow-up, 1,000 participants complete all 5 years disease-free, 800 complete 3 years before migrating away disease- free, and 200 develop hypertension at exactly 2.5 years. What is the Incidence Rate (incidence density) of hypertension per 1,000 person-years?",
+      "o": [
+        "20.0 per 1,000 person-years",
+        "25.3 per 1,000 person-years",
+        "40.0 per 1,000 person-years",
+        "100.0 per 1,000 person-years"
+      ],
+      "a": 1,
+      "x": "Total person-years at risk = (1,000 × 5) + (800 × 3) + (200 × 2.5) = 5,000 + 2,400 + 500 = 7,900 person-years. Incidence density = (200 / 7,900) × 1,000 = 25.3 per 1,000 person-years.",
+      "w": [
+        "20.0 assumes all 2,000 subjects contributed a full 5 years (10,000 person-years), ignoring censoring and disease onset.",
+        "40.0 divides 200 cases by 5,000 person-years only.",
+        "100.0 per 1,000 (10%) is the 5-year cumulative incidence (200 / 2,000), ignoring person-time."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q28",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-29",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which phenomenon describes a secular trend in health indicators where total life expectancy increases over two decades, yet Health-Adjusted Life Expectancy (HALE) rises at a slower pace, widening the gap between total lifespan and healthy lifespan?",
+      "o": [
+        "Compression of morbidity",
+        "Expansion of morbidity",
+        "Epidemiologic transition reversal",
+        "Demographic dividend"
+      ],
+      "a": 1,
+      "x": "Expansion of morbidity occurs when medical interventions keep chronically ill patients alive longer without preventing or curing disability, widening (Life Expectancy − HALE).",
+      "w": [
+        "Compression of morbidity occurs when disability onset is postponed faster than lifespan rises, narrowing the gap (Life Expectancy − HALE).",
+        "Epidemiologic transition reversal refers to resurgence of infectious mortality.",
+        "Demographic dividend refers to economic growth potential when the working-age population share rises."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q29",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-30",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In ROC (Receiver Operating Characteristic) curve analysis of a quantitative biomarker, plotting Sensitivity (y-axis) against $1 - \\text{Specificity}$ (x-axis) helps identify the optimal diagnostic cutoff. What does an Area Under the Curve (AUC) of $0.50$ signify?",
+      "o": [
+        "Perfect discrimination between diseased and non-diseased subjects",
+        "Zero discriminatory ability (no better than random chance / diagonal line)",
+        "100% sensitivity with 50% specificity at all cutoffs",
+        "Positive predictive value of 50% regardless of prevalence"
+      ],
+      "a": 1,
+      "x": "An AUC of 0.50 lies along the 45-degree diagonal line where true-positive rate equals false-positive rate at every threshold.",
+      "w": [
+        "Perfect discrimination corresponds to an AUC of 1.0 (upper-left corner).",
+        "Sensitivity and specificity vary inversely along the curve rather than staying fixed at 100% and 50%.",
+        "ROC curves plot sensitivity and specificity, both of which are independent of disease prevalence."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q30",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-31",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A diagnostic assay has a sensitivity of 85% and a specificity of 95%. What is the Likelihood Ratio for a Positive test ($\\text{LR}^+$)?",
+      "o": [
+        "0.16",
+        "4.25",
+        "17.0",
+        "85.0"
+      ],
+      "a": 2,
+      "x": "LR+ = Sensitivity / (1 − Specificity) = 0.85 / (1 − 0.95) = 0.85 / 0.05 = 17.0 (values >10 strongly rule in disease).",
+      "w": [
+        "0.16 is the Likelihood Ratio for a Negative test: LR− = (1 − Sensitivity) / Specificity = 0.15 / 0.95 = 0.158.",
+        "4.25 erroneously divides sensitivity (0.85) by 0.20 instead of (1 − specificity = 0.05).",
+        "85.0 is simply the sensitivity percentage."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q31",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-32",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which statement accurately characterizes Likelihood Ratios ($\\text{LR}^+$ and $\\text{LR}^-$) compared with Predictive Values (PPV and NPV)?",
+      "o": [
+        "Likelihood ratios depend directly on population disease prevalence",
+        "Likelihood ratios are derived solely from sensitivity and specificity, making them independent of pre-test prevalence",
+        "A lower LR− indicates a worse test for ruling out disease",
+        "LR+ equal to 1.0 confirms the diagnosis with certainty"
+      ],
+      "a": 1,
+      "x": "Because LR+ = Sens/(1 − Spec) and LR− = (1 − Sens)/Spec, likelihood ratios are prevalence-independent and multiply pre-test odds to yield post-test odds.",
+      "w": [
+        "PPV and NPV depend on prevalence, whereas LR+ and LR− do not.",
+        "A lower LR− (closer to 0, e.g., <0.1) indicates a stronger test for ruling out disease.",
+        "LR+ = 1.0 means post-test odds equal pre-test odds (the test provides zero diagnostic information)."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q32",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-33",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Under India’s Sample Registration System (SRS), how are vital events (births and deaths) captured to avoid under-registration?",
+      "o": [
+        "Decennial national population census every 10 years only",
+        "Dual-record system combining continuous enumeration by a resident part-time enumerator with an independent retrospective half-yearly survey by a supervisor",
+        "Hospital inpatient discharge summaries from tertiary medical colleges only",
+        "Voluntary online citizen self-reporting"
+      ],
+      "a": 1,
+      "x": "SRS uses a dual-record methodology (continuous enumeration + independent 6- monthly survey followed by matching and field verification) to produce reliable annual vital rates.",
+      "w": [
+        "The decennial census occurs once every 10 years and cannot provide annual IMR, MMR, or birth/death rates.",
+        "Hospital-only data miss home births and community deaths.",
+        "Civil Registration System (CRS) handles statutory registration, whereas SRS is an active dual-record demographic survey."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q33",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-34",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Under the Registration of Births and Deaths (RBD) Act in India, within how many days must a birth or death be reported to the local registrar for routine registration without late fees?",
+      "o": [
+        "7 days",
+        "14 days",
+        "21 days",
+        "30 days"
+      ],
+      "a": 2,
+      "x": "Both births and deaths must be registered within 21 days of occurrence under the Registration of Births and Deaths Act, 1969.",
+      "w": [
+        "7 days was the historical limit prior to standardization under the RBD Act.",
+        "14 days was the historical death reporting period before unification to 21 days.",
+        "Reporting between 21 and 30 days requires a prescribed late fee."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-35",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which global health goal under Sustainable Development Goal (SDG) 3 specifically targets Maternal Mortality Ratio (MMR) by 2030?",
+      "o": [
+        "Reduce global MMR to less than 70 per 100,000 live births",
+        "Reduce global MMR to less than 140 per 100,000 live births",
+        "Reduce global MMR to less than 25 per 1,000 live births",
+        "Reduce global MMR by 25% from 1990 levels"
+      ],
+      "a": 0,
+      "x": "SDG Target 3.1 aims to reduce the global MMR to <70 per 100,000 live births by 2030 (with no individual country exceeding 140).",
+      "w": [
+        "140 per 100,000 live births is the supplementary national ceiling, not the global average target.",
+        "25 per 1,000 live births is the SDG 3.2 target for Under-5 Mortality Rate (and ≤12 per 1,000 for Neonatal Mortality Rate).",
+        "Reducing MMR by three-quarters (75%) from 1990 levels was Millennium Development Goal (MDG) 5, not SDG 3.1."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q35",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-36",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What are the SDG 3.2 global targets for Neonatal Mortality Rate (NMR) and Under-Five Mortality Rate (U5MR) by 2030?",
+      "o": [
+        "NMR ≤12 per 1,000 live births and U5MR ≤25 per 1,000 live births",
+        "NMR ≤25 per 1,000 live births and U5MR ≤70 per 1,000 live births",
+        "NMR ≤5 per 1,000 live births and U5MR ≤10 per 1,000 live births",
+        "NMR ≤20 per 1,000 live births and U5MR ≤50 per 1,000 live births"
+      ],
+      "a": 0,
+      "x": "SDG Target 3.2 aims to end preventable deaths of newborns and children under 5, reducing NMR to at least as low as 12 per 1,000 live births and U5MR to at least as low as 25 per 1,000 live births.",
+      "w": [
+        "70 per 100,000 is the MMR target, not U5MR.",
+        "5 and 10 per 1,000 are stricter than the official UN SDG 3.2 thresholds.",
+        "20 and 50 per 1,000 exceed the 2030 SDG benchmarks."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q36",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-37",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In a diagnostic test evaluation, lowering the numerical cutoff threshold (e.g., lowering fasting plasma glucose diagnostic threshold from 126 mg/dL to 110 mg/dL) produces which predictable shift?",
+      "o": [
+        "Increases sensitivity and decreases specificity",
+        "Decreases sensitivity and increases specificity",
+        "Increases both sensitivity and specificity simultaneously",
+        "Decreases both sensitivity and specificity simultaneously"
+      ],
+      "a": 0,
+      "x": "Lowering the cutoff labels more individuals as test-positive, catching more true cases (higher sensitivity) at the expense of misclassifying more healthy people as positive (lower specificity).",
+      "w": [
+        "Raising the cutoff threshold decreases sensitivity and increases specificity.",
+        "Moving a single cutoff along overlapping distributions cannot raise both sensitivity and specificity simultaneously; only a superior test assay improves both.",
+        "Sensitivity and specificity move in opposite directions when shifting a cutoff threshold."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q37",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-38",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which metric summarizes the single optimal cutoff point on an ROC curve that maximizes the vertical distance above the chance diagonal ($\\text{Sensitivity} + \\text{Specificity} - 1$)?",
+      "o": [
+        "Youden’s J statistic (Youden’s index)",
+        "Kaplan-Meier hazard ratio",
+        "Sullivan’s disability weight",
+        "Pearl index"
+      ],
+      "a": 0,
+      "x": "Youden’s index (J = Sensitivity + Specificity − 1, ranging from 0 to 1) identifies the cutoff maximizing combined sensitivity and specificity when both carry equal weight.",
+      "w": [
+        "Kaplan-Meier analysis estimates time-to-event survival probabilities.",
+        "Sullivan’s index calculates disability-free life expectancy.",
+        "Pearl index measures contraceptive failure rate per 100 woman-years of exposure."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q38",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-39",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In India’s demographic transition cycle, which stage is characterized by a rapidly declining death rate while the birth rate remains high, resulting in rapid population expansion?",
+      "o": [
+        "Stage 1 (High stationary)",
+        "Stage 2 (Early expanding)",
+        "Stage 3 (Late expanding)",
+        "Stage 4 (Low stationary)"
+      ],
+      "a": 1,
+      "x": "Stage 2 (Early expanding) occurs when improved sanitation, nutrition, and infection control sharply lower death rates while birth rates stay elevated.",
+      "w": [
+        "Stage 1 features both high birth rates and high death rates, yielding near-zero net growth.",
+        "Stage 3 (Late expanding—where India currently sits overall) features a falling birth rate alongside an already low death rate, slowing growth.",
+        "Stage 4 features both low birth rates and low death rates, stabilizing population size."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q39",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-40",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which vital rate uses mid-year total population in the denominator rather than women of reproductive age or live births?",
+      "o": [
+        "General Fertility Rate (GFR)",
+        "Crude Birth Rate (CBR) and Crude Death Rate (CDR)",
+        "Maternal Mortality Ratio (MMR)",
+        "Neonatal Mortality Rate (NMR)"
+      ],
+      "a": 1,
+      "x": "Both CBR and CDR divide annual events by the estimated mid-year (July 1) total population per 1,000.",
+      "w": [
+        "GFR uses mid-year female population aged 15–44 (or 15–49) years.",
+        "MMR uses live births per 100,000.",
+        "NMR uses live births per 1,000."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q40",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-41",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A community survey measures the proportion of adults with untreated hypertension at a single point in time (July 1). Why is the resulting cross-sectional Odds Ratio (Prevalence Odds Ratio) potentially biased as an estimate of causal disease risk?",
+      "o": [
+        "Prevalence reflects both disease incidence and survival duration, so exposures that prolong survival appear artificially associated with disease (Neyman bias)",
+        "Cross-sectional surveys cannot measure exposure variables",
+        "Prevalence cannot be expressed as a proportion",
+        "Incidence is always larger than prevalence in chronic diseases"
+      ],
+      "a": 0,
+      "x": "Because P ≈ I × D, prevalent cases over-represent long-duration survivors and miss rapidly fatal cases (Neyman prevalence-incidence bias), obscuring temporal sequence and causal risk.",
+      "w": [
+        "Cross-sectional studies measure exposure and disease status simultaneously, though temporality cannot be established.",
+        "Point prevalence is a dimensionless proportion ranging from 0 to 1 (or 0% to 100%).",
+        "In chronic diseases lasting >1 year, prevalence is typically much larger than annual incidence."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q41",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-42",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which indicator is specifically designed to measure the excess mortality burden during an extreme heatwave or pandemic by comparing all-cause deaths observed during the crisis with baseline expected deaths from prior years?",
+      "o": [
+        "Excess mortality (P-score / excess death count)",
+        "Gross Reproduction Rate",
+        "Secondary Attack Rate",
+        "General Marital Fertility Rate"
+      ],
+      "a": 0,
+      "x": "Excess mortality captures both direct confirmed deaths and indirect/undiagnosed deaths by subtracting historical baseline expected deaths from total observed all-cause deaths.",
+      "w": [
+        "Gross Reproduction Rate is a fertility indicator.",
+        "Secondary Attack Rate measures household/contact transmission of infectious disease.",
+        "General Marital Fertility Rate measures live births per 1,000 married women of reproductive age."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q42",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-43",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In the Global Hunger Index (GHI), which four component indicators are combined to score undernutrition at the national level?",
+      "o": [
+        "Undernourishment, child stunting, child wasting, and child mortality (under-five)",
+        "Adult obesity, maternal anemia, low birth weight, and per capita calorie intake",
+        "Infant mortality, literacy rate, life expectancy at age 1, and GNI per capita",
+        "Vitamin A deficiency, iodine deficiency, iron deficiency, and zinc deficiency"
+      ],
+      "a": 0,
+      "x": "GHI combines four indicators across three dimensions: inadequate food supply (undernourishment), child undernutrition (stunting and wasting in children <5 years), and child mortality (U5MR).",
+      "w": [
+        "Adult obesity and maternal anemia are not components of GHI.",
+        "These belong to PQLI and HDI, not GHI.",
+        "Micronutrient deficiencies are tracked separately as hidden hunger rather than GHI’s four core metrics."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q43",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-44",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which anthropometric indicator in children under 5 years reflects **acute** undernutrition (recent severe weight loss or failure to gain weight)?",
+      "o": [
+        "Low height-for-age (<−2 SD)",
+        "Low weight-for-height (<−2 SD)",
+        "Low weight-for-age (<−2 SD)",
+        "High head circumference-for-age"
+      ],
+      "a": 1,
+      "x": "Low weight-for-height defines **wasting**, reflecting acute recent starvation or severe acute illness.",
+      "w": [
+        "Low height-for-age defines **stunting**, reflecting chronic long-term nutritional deprivation.",
+        "Low weight-for-age defines **underweight**, a composite indicator reflecting either acute wasting, chronic stunting, or both.",
+        "Head circumference-for-age tracks neurodevelopmental/cranial growth rather than acute wasting."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q44",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-45",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In direct standardization of mortality rates between an urban district and a rural district, what is held constant across both districts?",
+      "o": [
+        "The age-specific death rates",
+        "The standard population age distribution (weights)",
+        "The observed total number of deaths",
+        "The crude birth rate"
+      ],
+      "a": 1,
+      "x": "Direct standardization applies each district’s observed age-specific death rates to the exact same standard population age structure.",
+      "w": [
+        "Age-specific death rates are the study variables being compared between the two districts.",
+        "Expected deaths are calculated anew for each district rather than held fixed.",
+        "Crude birth rate is unrelated to age-standardized mortality."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q45",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-46",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A screening program evaluates 10,000 asymptomatic adults for colorectal cancer using fecal immunochemical testing (FIT). Compared with evaluating diagnostic accuracy in a gastroenterology referral clinic, why is Positive Predictive Value (PPV) substantially lower in the community screening setting?",
+      "o": [
+        "Test sensitivity drops in asymptomatic individuals",
+        "Pre-test disease prevalence is much lower in the general community than in a symptomatic referral clinic",
+        "Specificity is always lower in community laboratories",
+        "Referral clinics exclude true positive cases"
+      ],
+      "a": 1,
+      "x": "By Bayes’ theorem, lower pre-test probability (prevalence) in screening populations results in a lower ratio of true positives to total positives (PPV).",
+      "w": [
+        "Even with identical sensitivity and specificity, PPV falls dramatically when prevalence is low.",
+        "Laboratory assay specificity is not inherently lower in community screening.",
+        "Referral clinics are enriched for true positives, raising their PPV."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q46",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-47",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which Wilson and Jungner criterion is essential before launching a population-wide disease screening program?",
+      "o": [
+        "The condition should lack any recognizable latent or early symptomatic stage",
+        "There should be an accepted, effective treatment for patients with recognized early disease that improves outcomes compared with late treatment",
+        "The screening test must be invasive and expensive to maximize compliance",
+        "Case-finding should be a one-time event rather than a continuous process"
+      ],
+      "a": 1,
+      "x": "Wilson and Jungner require an important health problem, a recognizable latent stage, a suitable acceptable test, and an effective treatment where early intervention improves prognosis.",
+      "w": [
+        "A recognizable latent or early asymptomatic phase is mandatory for screening to detect disease before clinical presentation.",
+        "The screening test must be safe, simple, rapid, inexpensive, and acceptable to the population.",
+        "Case-finding must be a continuing process, not a “once and for all” project."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q47",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-48",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In epidemiological surveillance of chronic diseases, which measure best quantifies the **burden on healthcare facilities** (hospital beds, medications, outpatient visits) at a given moment?",
+      "o": [
+        "Point prevalence",
+        "Cumulative incidence",
+        "Secondary attack rate",
+        "Maternal mortality ratio"
+      ],
+      "a": 0,
+      "x": "Point prevalence captures all existing cases (both newly diagnosed and long-standing) at a specific point in time, directly guiding health service planning and resource allocation.",
+      "w": [
+        "Incidence measures new case generation (useful for etiology and prevention evaluation) rather than total existing caseload.",
+        "Secondary attack rate measures acute contagious transmission among contacts.",
+        "MMR measures obstetric mortality per 100,000 live births."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q48",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-49",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A cohort study compares lung cancer mortality among asbestos-exposed workers (80 per 100,000 person-years) and unexposed workers (10 per 100,000 person-years). If total population lung cancer mortality is 24 per 100,000 person-years, what is the Population Attributable Risk Percent (PAR%)?",
+      "o": [
+        "58.3%",
+        "87.5%",
+        "70.0%",
+        "14.0%"
+      ],
+      "a": 0,
+      "x": "PAR% = [(Incidence_total − Incidence_unexposed) / Incidence_total] × 100 = [(24 − 10) / 24] × 100 = (14 / 24) × 100 = 58.3%.",
+      "w": [
+        "87.5% is the Attributable Risk Percent (AR%) among the exposed: [(80 − 10) / 80] × 100.",
+        "70.0 per 100,000 person-years is the Attributable Risk (risk difference: 80 − 10).",
+        "14.0 per 100,000 person-years is the absolute Population Attributable Risk (24 − 10), not PAR%."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q49",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psm-health-infect-pdf-50",
+      "s": "Community Medicine",
+      "t": "Health indicators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In a randomized vaccine trial, the attack rate of influenza is 12% in the placebo group and 3% in the vaccinated group. What is the Vaccine Efficacy (VE)?",
+      "o": [
+        "9%",
+        "25%",
+        "75%",
+        "97%"
+      ],
+      "a": 2,
+      "x": "VE = [(ARU − ARV) / ARU] × 100 = [(12 − 3) / 12] × 100 = (9 / 12) × 100 = 75%.",
+      "w": [
+        "9% is the absolute risk reduction (12% − 3%), not relative vaccine efficacy.",
+        "25% is the Relative Risk (3% / 12% = 0.25) of disease among vaccinated vs. unvaccinated.",
+        "97% is simply 100% minus the vaccinated attack rate."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q50",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied practice bank",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
