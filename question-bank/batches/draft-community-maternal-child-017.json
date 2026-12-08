@@ -1,0 +1,278 @@
+{
+  "batch_id": "draft-community-maternal-child-017",
+  "subject": "Community Medicine",
+  "topic": "Maternal and child health",
+  "reference_alignment": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 7, Health programmes in India and ch. 9, Preventive medicine in obstetrics, paediatrics and geriatrics. Current definitions and programme details are cross-checked against WHO, UNICEF and Indian Ministry of Health and Family Welfare sources.",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "source_register_id": "PROJECT-ORIGINAL-017",
+  "description": "Eight original NEET PG and INI-CET practice questions on maternal health services, postnatal care, perinatal and maternal mortality, infant feeding, and child health screening. Pending qualified medical review.",
+  "questions": [
+    {
+      "id": "cm-mch-017-001",
+      "s": "Community Medicine",
+      "t": "Maternal and child health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At 24 weeks, a woman receiving routine antenatal care is referred for an additional assessment at a designated public facility. The district offers a free fixed-day clinic on the ninth of each month to identify high-risk pregnancies in the second and third trimesters. Which initiative is this?",
+      "o": [
+        "Janani Suraksha Yojana (JSY)",
+        "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)",
+        "Janani Shishu Suraksha Karyakram (JSSK)",
+        "LaQshya"
+      ],
+      "a": 1,
+      "x": "PMSMA provides a defined package of antenatal services at designated public facilities on the ninth of each month for women in their second or third trimester. The clinic supplements routine antenatal care and helps identify pregnancies that need closer follow-up.",
+      "w": [
+        "JSY uses conditional cash incentives to encourage institutional delivery. It does not operate the monthly antenatal clinic.",
+        "JSSK removes specified service charges, including for delivery and pregnancy complications in public facilities. It does not designate the ninth as an antenatal clinic day.",
+        "LaQshya focuses on improving care around childbirth, especially in labour rooms and maternity operating theatres."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 7, Health programmes in India (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: MoHFW, About PMSMA: https://pmsma.mohfw.gov.in/about-scheme/ and NHM, Maternal Health: https://www.nhm.gov.in/index1.php?lang=1&level=2&lid=218&sublinkid=822",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-mch-017-002",
+      "s": "Community Medicine",
+      "t": "Maternal and child health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At a public hospital, a family is asked to pay separately for medicines, investigations and blood required during a caesarean delivery. A district audit asks which scheme specifically entitles all women delivering at public health facilities to these services without charge. Which scheme should the auditor cite?",
+      "o": [
+        "Janani Suraksha Yojana (JSY)",
+        "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)",
+        "Rashtriya Bal Swasthya Karyakram (RBSK)",
+        "Janani Shishu Suraksha Karyakram (JSSK)"
+      ],
+      "a": 3,
+      "x": "JSSK provides free delivery in public health facilities, including caesarean delivery. Its entitlements include medicines and consumables, diagnostics and blood when required. The entitlement is directly relevant to all three charges listed.",
+      "w": [
+        "JSY promotes institutional delivery with cash incentives. It is a different mechanism from waiving the charges for these services.",
+        "PMSMA offers assured antenatal assessment at designated centres. Its fixed-day clinic is a different entitlement from no-expense delivery.",
+        "RBSK focuses on screening and early intervention for children. It is unrelated to payment for maternal delivery care."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 7, Health programmes in India (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: NHM, Janani Shishu Suraksha Karyakram, entitlements: https://www.nhm.gov.in/index1.php?lang=1&level=3&lid=308&sublinkid=842 and NHM, Maternal Health: https://www.nhm.gov.in/index1.php?lang=1&level=2&lid=218&sublinkid=822",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-mch-017-003",
+      "s": "Community Medicine",
+      "t": "Maternal and child health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After a home delivery, a family recognises heavy bleeding immediately and requests transfer. They wait 80 minutes for transport because the only road is blocked. The receiving hospital starts treatment on arrival. Which delay should be recorded for the 80-minute interval in a maternal death surveillance review?",
+      "o": [
+        "Second delay: reaching an appropriate facility",
+        "First delay: deciding to seek care",
+        "Third delay: receiving adequate care after arrival",
+        "All three delays together"
+      ],
+      "a": 0,
+      "x": "The second delay covers barriers between the decision to seek care and arrival at a facility, including transport and difficult terrain. The measured interval began after the family had already requested care and ended before hospital treatment.",
+      "w": [
+        "The family acted as soon as it recognised the danger sign, so the described wait did not arise from a delayed decision.",
+        "A third delay would concern care after arrival. Treatment began on arrival in this case.",
+        "The immediate transfer request and treatment on arrival identify a single delay in the transport phase."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 7, Health programmes in India (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: NHM, Guidelines for Maternal Death Surveillance and Response, three delays framework, printed p. 90: https://www.nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Guideline_for_MDSR.pdf#page=108",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-mch-017-004",
+      "s": "Community Medicine",
+      "t": "Maternal and child health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A healthy mother and newborn are ready for discharge 26 hours after an uncomplicated facility birth and have received care during the first 24 hours. Under WHO’s 2022 routine postnatal recommendations, when should the first additional contact be scheduled, measured from birth?",
+      "o": [
+        "Within 6 to 12 hours",
+        "Between days 7 and 14",
+        "Between 48 and 72 hours",
+        "During the sixth week"
+      ],
+      "a": 2,
+      "x": "WHO recommends care in the facility for at least 24 hours following a facility birth. For healthy dyads, the first additional contact takes place 48 to 72 hours after birth. Further routine contacts are due between days 7 and 14 and during week six.",
+      "w": [
+        "The first 24 hours are covered by the initial facility contact. A 6- to 12-hour visit would fall before the stated discharge.",
+        "Days 7 to 14 are the window for the second additional contact, after the 48- to 72-hour check.",
+        "Week six is the window for the third additional contact. Waiting until then would omit the earlier checks."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 9, Preventive medicine in obstetrics, paediatrics and geriatrics (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO, Maternal and newborn care for a positive postnatal experience, 2022: https://www.who.int/publications/i/item/9789240045989 and WHO implementation summary: https://www.who.int/news/item/30-03-2022-who-urges-quality-care-for-women-and-newborns-in-critical-first-weeks-after-childbirth",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-mch-017-005",
+      "s": "Community Medicine",
+      "t": "Maternal and child health",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A district registry records 2,970 live births and 30 stillbirths. All births occurred at 28 completed weeks of gestation or later. Among the liveborn infants, 15 died on days 0 to 6 and six on days 7 to 27. Using the WHO indicator, what is the perinatal mortality rate per 1,000 births?",
+      "o": [
+        "10.0",
+        "15.0",
+        "17.0",
+        "15.2"
+      ],
+      "a": 1,
+      "x": "The numerator is the 30 eligible stillbirths plus 15 early neonatal deaths. The denominator is 3,000 total births, including stillbirths. Dividing 45 by 3,000 and multiplying by 1,000 gives 15.0. Deaths on days 7 to 27 occur after the indicator’s early neonatal window.",
+      "w": [
+        "This is the stillbirth count divided by total births, omitting the early neonatal deaths.",
+        "This includes six additional deaths on days 7 to 27, which are outside the perinatal mortality numerator.",
+        "This results from dividing by 2,970 live births only. The denominator must also include the 30 eligible stillbirths."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 9, Preventive medicine in obstetrics, paediatrics and geriatrics (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO Global Health Observatory, Perinatal mortality rate indicator metadata: https://www.who.int/data/gho/indicator-metadata-registry/imr-details/perinatal-mortality-rate",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-mch-017-006",
+      "s": "Community Medicine",
+      "t": "Maternal and child health",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman dies five months after delivery. A mortality review identifies the cause as heart failure due to pre-existing cardiomyopathy that was aggravated by pregnancy. The panel finds no accidental cause. Which WHO category best captures both timing and causation?",
+      "o": [
+        "Indirect maternal death within the standard 42-day window",
+        "Direct obstetric death within the standard 42-day window",
+        "Incidental death following pregnancy",
+        "Late maternal death from an indirect obstetric cause"
+      ],
+      "a": 3,
+      "x": "The death occurred more than 42 days but less than one year after the pregnancy ended. The pre-existing cardiac disease was aggravated by pregnancy, making the cause indirect. These two findings together support classification as a late maternal death from an indirect obstetric cause.",
+      "w": [
+        "The cause is indirect, but five months is beyond the standard 42-day reporting window.",
+        "The pre-existing disease makes this an indirect rather than a direct obstetric cause. The timing is also beyond 42 days.",
+        "An incidental death would lack a causal connection with pregnancy or its management. The review established that pregnancy aggravated the underlying disease."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 9, Preventive medicine in obstetrics, paediatrics and geriatrics (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO Global Health Observatory, Maternal deaths indicator and definition of late maternal death: https://www.who.int/data/gho/data/indicators/indicator-details/gho/number-of-maternal-deaths and WHO Mortality Database, Maternal conditions: https://platform.who.int/mortality/themes/theme-details/topics/topic-details/MDB/maternal-conditions",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-mch-017-007",
+      "s": "Community Medicine",
+      "t": "Maternal and child health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a household survey on infant feeding, each caregiver describes what their four-month-old consumed during the previous day. Which account qualifies for the numerator of the WHO and UNICEF exclusive breastfeeding indicator?",
+      "o": [
+        "Direct breastfeeding, expressed breast milk and prescribed vitamin drops",
+        "Breast milk and a small amount of plain water",
+        "Breast milk and one bottle of infant formula",
+        "Breast milk and one spoonful of mashed banana"
+      ],
+      "a": 0,
+      "x": "Both direct and expressed breast milk count as breast milk. The indicator allows prescribed vitamin or mineral supplements, medicines and oral rehydration solution. Plain water, formula and complementary foods consumed during the reference day preclude classification as exclusively breastfed.",
+      "w": [
+        "Plain water counts as an additional liquid, regardless of the amount.",
+        "A single feed of infant formula during the reference day is sufficient to exclude the infant from the numerator.",
+        "Mashed banana is a complementary food. A small quantity still counts as a non-breast-milk food."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 9, Preventive medicine in obstetrics, paediatrics and geriatrics (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO and UNICEF, Indicators for assessing infant and young child feeding practices, 2021: https://www.who.int/publications/i/item/9789240018389 and WHO Nutrition Landscape Information System, Infant and young child feeding: https://www.who.int/data/nutrition/nlis/info/infant-and-young-child-feeding",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-mch-017-008",
+      "s": "Community Medicine",
+      "t": "Maternal and child health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A mobile health team screens children at an Anganwadi Centre for selected birth defects, nutritional deficiencies, childhood diseases and developmental delays. A child with a suspected developmental disorder is referred for early intervention. Which national programme provides this screening and referral framework?",
+      "o": [
+        "Home Based Newborn Care (HBNC)",
+        "Integrated Management of Neonatal and Childhood Illness (IMNCI)",
+        "Rashtriya Bal Swasthya Karyakram (RBSK)",
+        "Universal Immunisation Programme (UIP)"
+      ],
+      "a": 2,
+      "x": "RBSK is the child health screening and early intervention programme built around the four Ds: defects at birth, deficiencies, diseases and developmental delays. Mobile teams extend screening to settings that include Anganwadi Centres and schools. Children with identified concerns are referred for further evaluation and intervention.",
+      "w": [
+        "HBNC centres on scheduled visits to newborns at home. The four-domain screening programme at Anganwadi Centres is RBSK.",
+        "IMNCI provides a structured approach to assessing and managing illness in young children. The stem describes organised screening across four domains.",
+        "UIP delivers routine vaccination and related services. Its remit differs from the broad screening and developmental referral described."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 7, Health programmes in India (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: NHM, RBSK 2.0 Operational Guidelines, Background and Health Conditions: https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf#page=20",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    }
+  ]
+}
