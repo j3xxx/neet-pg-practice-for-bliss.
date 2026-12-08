@@ -1080,11 +1080,7 @@ function startAnotherPracticeSet(size=practiceSetSize){
  const matching=matchingPracticeQuestions();
  const key=practiceRotationKey();
  let fresh=unseenPracticeQuestions(matching,key);
- const restarted=matching.length>0&&fresh.length===0;
- if(restarted){
-  saved.practiceSeen[key]=[];
-  fresh=matching;
- }
+ const exhausted=matching.length>0&&fresh.length===0;
  const requested=size??saved.practicePrefs?.batchSize??20;
  const limit=requested==="all"?fresh.length:Number(requested)||20;
  // Shuffle the unseen slice before creating the next set.
@@ -1099,9 +1095,7 @@ function startAnotherPracticeSet(size=practiceSetSize){
  renderTopicOverview();
  showPracticeQuestion();
  updateStats();
- if(restarted){
-  $("qMeta").insertAdjacentHTML("beforeend",'<span class="tag gold">New cycle · all matching questions seen</span>');
- }
+ if(exhausted){ $("qText").textContent="You have seen every question in this selection. Choose another chapter for fresh questions."; }
 }
 function showPracticeQuestion(){
  renderQuestion();
@@ -1713,7 +1707,7 @@ function updatePracticeSetupAvailability(){
  let status;
  if(total){
   status=total+' '+(total===1?'question':'questions')+' available · '+unseen+' unseen in this selection.';
-  if(!unseen)status+=' Starting begins a new cycle.';
+  if(!unseen)status+=' All questions seen. Choose another chapter for fresh practice.';
   if(practiceBankLoadState==="loading")status+=' More questions are loading.';
  }else if(practiceBankLoadState==="loading"){
   status="Still loading questions for this selection.";
@@ -1722,8 +1716,8 @@ function updatePracticeSetupAvailability(){
  }
  if(practiceBankLoadState==="partial")status+=" Some question batches could not load.";
  $("practiceSetupStatus").textContent=status;
- $("startPracticeNow").disabled=!total;
- return total;
+ $("startPracticeNow").disabled=!unseen||practiceBankLoadState==="loading";
+ return practiceBankLoadState==="loading"?0:unseen;
 }
 function openPracticeSetup(){
  const overlay=$("practiceStartOverlay"),subject=$("startSubject");
