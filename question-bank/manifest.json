@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 156,
+  "draft_candidates": 172,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -112,6 +112,30 @@
       "topic": "Health systems and demography",
       "path": "question-bank/batches/draft-community-demography-013.json",
       "question_count": 6
+    },
+    {
+      "batch_id": "draft-community-occupation-014",
+      "subject": "Community Medicine",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "reference_alignment": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 15, Occupational health",
+      "topic": "Occupational health",
+      "path": "question-bank/batches/draft-community-occupation-014.json",
+      "question_count": 8
+    },
+    {
+      "batch_id": "draft-anatomy-cardiovascular-embryology-015",
+      "subject": "Anatomy",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "reference_alignment": "NCBI Bookshelf cardiovascular embryology, peer-reviewed cardiovascular and radiologic literature, and CDC birth defects surveillance",
+      "topic": "General anatomy and embryology",
+      "path": "question-bank/batches/draft-anatomy-cardiovascular-embryology-015.json",
+      "question_count": 8
     }
   ],
   "policy": {
@@ -130,7 +154,7 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 243,
+  "unique_practice_questions": 259,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",

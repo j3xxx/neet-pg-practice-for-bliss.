@@ -1,0 +1,278 @@
+{
+  "batch_id": "draft-community-occupation-014",
+  "subject": "Community Medicine",
+  "topic": "Occupational health",
+  "reference_alignment": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 15, Occupational health",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "source_register_id": "PROJECT-ORIGINAL-014",
+  "description": "Original NEET PG and INI-CET practice questions on occupational disease recognition, surveillance, exposure control and occupational epidemiology. Pending qualified medical review.",
+  "questions": [
+    {
+      "id": "cm-occ-014-001",
+      "s": "Community Medicine",
+      "t": "Occupational health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cotton-spinning worker reports chest tightness and breathlessness a few hours into the first shift after each weekend. Early in the illness, symptoms are less noticeable during subsequent shifts that week. Which diagnosis best fits this pattern?",
+      "o": [
+        "Silicosis",
+        "Byssinosis",
+        "Asbestosis",
+        "Coal workers’ pneumoconiosis"
+      ],
+      "a": 1,
+      "x": "Byssinosis is associated with exposure to cotton and certain other vegetable textile dusts. The early pattern of chest tightness during the first shift back after a break, with attenuation on later shifts, is a useful clue.",
+      "w": [
+        "Silicosis follows respirable crystalline silica exposure, such as in stone work. The cotton exposure and early first-shift pattern favour byssinosis.",
+        "Asbestosis is a fibrotic lung disease related to asbestos. This recurrent symptom pattern in cotton processing is characteristic of byssinosis.",
+        "Coal workers’ pneumoconiosis follows coal mine dust exposure and does not explain the characteristic cotton mill pattern."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 15, Occupational health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: Merck Manual Professional Edition, Byssinosis, Symptoms and Signs: https://www.merckmanuals.com/professional/pulmonary-disorders/environmental-and-occupational-pulmonary-diseases/byssinosis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-occ-014-002",
+      "s": "Community Medicine",
+      "t": "Occupational health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A metalworker using powered grinders daily reports recurrent whitening of the fingertips in cold weather, followed by painful redness on rewarming. Tingling persists between episodes. Which occupational condition best links the digital vascular and sensory symptoms?",
+      "o": [
+        "Carpal tunnel syndrome",
+        "Primary Raynaud phenomenon",
+        "Noise-induced hearing loss",
+        "Hand–arm vibration syndrome"
+      ],
+      "a": 3,
+      "x": "Repeated exposure to hand-transmitted vibration can cause digital vasospasm and sensory disturbance. Blanching triggered by cold with painful reperfusion and persistent tingling fits combined vascular and neurological features of hand–arm vibration syndrome in this worker.",
+      "w": [
+        "Carpal tunnel syndrome can cause median-distribution paraesthesia, but it does not explain the typical recurrent cold-induced digital blanching and painful reperfusion.",
+        "Primary Raynaud phenomenon can account for the colour change. The substantial hand-transmitted vibration exposure and persistent sensory symptoms make an occupational vibration syndrome more likely.",
+        "Noise-induced hearing loss affects auditory function and does not account for finger blanching or paraesthesia."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 15, Occupational health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: UK Health and Safety Executive, Hand-arm vibration, Symptoms and effects of hand-arm vibration: https://www.hse.gov.uk/mvr/topics/vibration.htm",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-occ-014-003",
+      "s": "Community Medicine",
+      "t": "Occupational health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A workshop cannot remove a dust-generating process or replace the material. It installs a fixed extraction hood that captures airborne dust close to the point of release. Which level of the hierarchy of controls does this measure represent?",
+      "o": [
+        "Engineering control",
+        "Substitution",
+        "Administrative control",
+        "Personal protective equipment"
+      ],
+      "a": 0,
+      "x": "The hood modifies the work environment to capture dust before it reaches the worker’s breathing zone. Local exhaust ventilation is an engineering control because it reduces exposure through a physical change rather than relying on worker behaviour.",
+      "w": [
+        "Substitution replaces the material or process with a safer one. Neither was replaced in this workshop.",
+        "An administrative control changes work practices or schedules, such as limiting time spent at a task. A fixed extraction hood changes the environment.",
+        "Personal protective equipment is worn by the individual worker. The hood captures airborne dust at its source."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 15, Occupational health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: CDC/NIOSH, Hierarchy of Controls, Engineering controls: https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-occ-014-004",
+      "s": "Community Medicine",
+      "t": "Occupational health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A hospital kitchen worker repeatedly washes utensils by hand. Over several weeks, burning, dryness and fissuring develop on the exposed fingers, worsening after shifts spent using dilute detergent. There are no brief episodes of wheals. Which mechanism best explains the most likely occupational skin disorder?",
+      "o": [
+        "Immediate IgE-mediated mast cell activation",
+        "Delayed T-cell response to a specific work allergen",
+        "Cumulative damage to the skin barrier from repeated irritant contact",
+        "Dermatophyte invasion of the stratum corneum"
+      ],
+      "a": 2,
+      "x": "Repeated wet work and detergent exposure can cumulatively impair the epidermal barrier and produce irritant contact dermatitis without prior sensitisation. Burning and fissures over repeatedly exposed areas support that mechanism.",
+      "w": [
+        "An immediate IgE-mediated response can cause rapid contact urticaria. The worker has persistent fissuring and no transient wheals.",
+        "A delayed T-cell response underlies allergic contact dermatitis after sensitisation. Repeated exposure to water and dilute detergent with this course more strongly supports cumulative irritant damage.",
+        "Dermatophyte invasion causes tinea. The work-linked accumulation of burning and fissuring is more consistent with irritant dermatitis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 15, Occupational health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: UK Health and Safety Executive, What are work-related skin diseases?, Dermatitis and Urticaria: https://www.hse.gov.uk/skin/employ/whatare.htm",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-occ-014-005",
+      "s": "Community Medicine",
+      "t": "Occupational health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A printing press operator has slowly progressive difficulty hearing in noisy rooms after years of exposure to loud machinery. Otoscopy is normal. Pure-tone audiometry shows similar air and bone conduction thresholds with a bilateral dip at 4 kHz and partial recovery at 8 kHz. Which interpretation best fits?",
+      "o": [
+        "Conductive loss due to otosclerosis",
+        "Age-related hearing loss with a steadily sloping high-frequency audiogram",
+        "Fluctuating low-frequency loss associated with Ménière disease",
+        "Occupational noise-induced sensorineural hearing loss"
+      ],
+      "a": 3,
+      "x": "The absence of a significant air–bone gap supports sensorineural loss. A bilateral 4 kHz notch with recovery at 8 kHz and a substantial occupational noise history supports noise-induced hearing loss. The notch is interpreted in conjunction with the exposure history.",
+      "w": [
+        "Otosclerosis commonly produces a conductive component with an air–bone gap. The matched thresholds and high-frequency notch in this worker favour a sensorineural process.",
+        "Age-related hearing loss can coexist with occupational hearing loss. The focal 4 kHz dip with partial recovery and prolonged noise exposure is a stronger fit for noise injury than a steady slope.",
+        "Ménière disease classically features episodic vertigo and fluctuating hearing changes, often affecting lower frequencies early. It does not best explain this stable bilateral notch pattern."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 15, Occupational health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: Moore et al., Guidelines for Diagnosing and Quantifying Noise-Induced Hearing Loss, Summary of Recommendations and Audiometric notch: https://pmc.ncbi.nlm.nih.gov/articles/PMC9052822/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-occ-014-006",
+      "s": "Community Medicine",
+      "t": "Occupational health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A worker has spent 18 years cutting engineered stone and develops exertional breathlessness. Chest imaging shows numerous small rounded nodules predominantly in the upper lung zones. Which diagnosis best fits the exposure and imaging pattern?",
+      "o": [
+        "Chronic silicosis",
+        "Asbestosis",
+        "Byssinosis",
+        "Occupational asthma"
+      ],
+      "a": 0,
+      "x": "Engineered-stone work can expose workers to respirable crystalline silica. Long-term exposure with small rounded upper-zone nodules is consistent with chronic silicosis.",
+      "w": [
+        "Asbestosis follows asbestos exposure and typically produces a lower-zone, subpleural fibrotic pattern. The stone-cutting exposure and upper-zone nodules favour silicosis.",
+        "Byssinosis is linked to vegetable textile dust and is characterised early by shift-related chest tightness, rather than an upper-zone pneumoconiotic nodular pattern.",
+        "Occupational asthma is characterised by variable airflow obstruction associated with work. It does not account for this pattern of rounded nodules."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 15, Occupational health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: OSHA/NIOSH Hazard Alert, Worker Exposure to Silica during Countertop Manufacturing, Finishing, and Installation: https://www.cdc.gov/niosh/publications/numbered/2026-101.html. AWMF S2k guideline, Diagnosis and Assessment of Lung Disease Caused by Occupational Silica Dust Exposure, CT findings: https://pmc.ncbi.nlm.nih.gov/articles/PMC13577655/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-occ-014-007",
+      "s": "Community Medicine",
+      "t": "Occupational health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At a battery recycling facility, area samples show variable lead levels. The occupational health team needs a worker-level measure of internal lead exposure for surveillance. Which measurement directly addresses that question?",
+      "o": [
+        "Lead concentration on a workbench wipe sample",
+        "Blood lead concentration",
+        "Personal breathing-zone lead concentration",
+        "Lead concentration in the finished product"
+      ],
+      "a": 1,
+      "x": "Blood lead concentration measures lead in the worker and is used for biological monitoring. Air and surface measurements characterise external exposure and complement rather than replace worker-level blood testing.",
+      "w": [
+        "A workbench wipe measures surface contamination. It cannot quantify lead present in the worker.",
+        "Personal breathing-zone monitoring characterises airborne exposure near the worker. It does not measure lead absorbed by the worker, including through other routes.",
+        "Measuring the product describes its composition rather than the worker’s absorbed exposure."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 15, Occupational health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: CDC/NIOSH, Information for Workers, Lead, Blood lead testing: https://www.cdc.gov/niosh/lead/prevention/information-for-workers.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-occ-014-008",
+      "s": "Community Medicine",
+      "t": "Occupational health",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An age-standardised mortality comparison shows that newly hired industrial workers have lower early mortality than the general population. The difference is already evident before appreciable job exposure and is explained by healthier applicants being more likely to obtain employment. Which bias is illustrated?",
+      "o": [
+        "Recall bias",
+        "Healthy worker survivor effect",
+        "Healthy worker hire effect",
+        "Lead-time bias"
+      ],
+      "a": 2,
+      "x": "Selection of healthier individuals into employment can make a newly hired workforce appear healthier than the general population independently of job exposure. This is the hire component of the healthy worker effect.",
+      "w": [
+        "Recall bias concerns systematic differences in how previous exposures or events are remembered. The scenario describes selection into employment.",
+        "The survivor effect arises when health influences who stays in or leaves employment. The contrast here is already present at hire.",
+        "Lead-time bias increases apparent survival through earlier detection without necessarily changing the time of death. There is no screening or diagnostic timing difference in the stem."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 15, Occupational health (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: Pearce et al., Bias in occupational epidemiology studies, Healthy worker effect: https://pmc.ncbi.nlm.nih.gov/articles/PMC2078501/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    }
+  ]
+}
