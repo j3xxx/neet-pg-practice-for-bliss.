@@ -39,3 +39,4 @@ For each third-party licence, record licensor legal name, proof of ownership/aut
 - `PROJECT-ORIGINAL-016` — 6 original practice drafts on immunisation. Item references document the sources used for fact checking. Qualified medical review is pending.
 - `PROJECT-ORIGINAL-017` — 8 original practice drafts on maternal and child health. Item references document the sources used for fact checking. Qualified medical review is pending.
 - `PROJECT-ORIGINAL-018` — 8 original practice drafts on anxiety, OCD and trauma-related disorders. Item references document the sources used for fact checking. Qualified medical review is pending.
+- `PROJECT-ORIGINAL-019` — 6 original practice drafts on non-communicable diseases. Item references document the sources used for fact checking. Qualified medical review is pending.
