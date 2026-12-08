@@ -1,0 +1,278 @@
+{
+  "batch_id": "draft-psychiatry-anxiety-018",
+  "subject": "Psychiatry",
+  "topic": "Anxiety, OCD and trauma-related disorders",
+  "reference_alignment": "DSM-5-TR diagnostic criteria cross-checked against the Merck Manual Professional Edition and the VA National Center for PTSD, with NICE guidance for exposure and response prevention.",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "source_register_id": "PROJECT-ORIGINAL-018",
+  "description": "Original NEET PG and INI-CET practice questions on anxiety disorders, obsessive-compulsive disorder and trauma-related disorders. Pending qualified medical review.",
+  "questions": [
+    {
+      "id": "psy-anx-018-001",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "For nine months, a 34-year-old teacher has worried most days about school deadlines, family finances and the health of otherwise well relatives. She cannot set the worries aside and now has muscle tension, irritability and difficulty sleeping that interfere with work. There is no single precipitating event, substance exposure or medical explanation. What is the most likely diagnosis?",
+      "o": [
+        "Adjustment disorder with anxiety",
+        "Generalised anxiety disorder",
+        "Social anxiety disorder",
+        "Panic disorder"
+      ],
+      "a": 1,
+      "x": "Generalised anxiety disorder involves excessive worry about several areas of life on most days for at least six months. The worry is difficult to control, impairs her work and is accompanied by three qualifying symptoms in this adult: muscle tension, irritability and disturbed sleep.",
+      "w": [
+        "Adjustment disorder requires an identifiable stressor and is used when the symptoms are not better explained by another disorder. Here the pattern meets generalised anxiety disorder criteria.",
+        "Social anxiety centres on being judged or embarrassed in social situations. This patient worries about several domains even outside social situations.",
+        "Panic disorder requires recurrent unexpected panic attacks. The problem here is persistent worry across several domains, with no abrupt attacks described."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Generalized Anxiety Disorder, DSM-5-TR diagnostic criteria: https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/generalized-anxiety-disorder",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "psy-anx-018-002",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "For 10 months, a 42-year-old avoids travelling by metro and standing in supermarket queues unless accompanied. He fears he might become dizzy and be unable to leave quickly or get help. He is unconcerned about being judged and reports no unexpected panic attacks. His work commute and shopping are affected. Which diagnosis best explains the avoidance?",
+      "o": [
+        "Specific phobia, situational type",
+        "Panic disorder",
+        "Social anxiety disorder",
+        "Agoraphobia"
+      ],
+      "a": 3,
+      "x": "Agoraphobia involves persistent fear in at least two types of situations because escape or help may be difficult if incapacitating symptoms develop. Public transport and standing in a queue are two distinct categories. Requiring accompaniment is typical, and a history of panic disorder is not required.",
+      "w": [
+        "Situational specific phobia is focused on a particular situation or object. Both public transport and queues are feared here because of a shared concern about escape or help.",
+        "Panic disorder requires recurrent unexpected panic attacks. Agoraphobic avoidance can occur without those attacks.",
+        "In social anxiety disorder the central fear is negative evaluation by other people. Here the patient fears becoming incapacitated and unable to leave or get help."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Agoraphobia, DSM-5-TR diagnostic criteria: https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/agoraphobia",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "psy-anx-018-003",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A resident speaks comfortably with colleagues and patients but has refused to present at grand rounds for the past 11 months. She fears that the audience will notice her hands shaking and think she is incompetent. She can observe grand rounds without distress and does not fear being unable to leave. Which diagnosis and DSM-5-TR presentation best fit?",
+      "o": [
+        "Social anxiety disorder, performance only",
+        "Specific phobia, situational type",
+        "Agoraphobia",
+        "Panic disorder"
+      ],
+      "a": 0,
+      "x": "The feared outcome is negative evaluation by an audience, and the persistent fear is confined to public speaking. That pattern supports social anxiety disorder with the performance-only specifier. The ability to converse comfortably outside performances helps define the scope of the fear.",
+      "w": [
+        "A situational specific phobia concerns the feared situation itself, such as flying, rather than scrutiny by an audience.",
+        "Agoraphobia involves fear that escape or help might be unavailable. This resident can stay in the room comfortably when she is an observer.",
+        "Panic disorder requires recurrent unexpected attacks. Any anxiety here is predictably tied to public speaking and anticipated negative evaluation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Social Anxiety Disorder, including fear limited to performance: https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/social-anxiety-disorder. SAMHSA, DSM-5 Changes, p. 49, performance-only specifier: https://www.samhsa.gov/data/sites/default/files/reports/rpt22624/NSDUH-DSM5ImpactChildSED-2016.pdf#page=49",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "psy-anx-018-004",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with obsessive-compulsive disorder repeatedly imagines that a relative has been harmed. She silently says a phrase in sets of four until the image feels neutralised. She has no visible rituals. Which exercise best targets this pattern using exposure and response prevention?",
+      "o": [
+        "Practise replacing the upsetting image with a reassuring one after every intrusion",
+        "Use a distraction task to interrupt every upsetting image",
+        "Bring up the image in a planned exercise and refrain from repeating the phrase",
+        "Bring up the image in a planned exercise and repeat the phrase until distress falls"
+      ],
+      "a": 2,
+      "x": "In exposure and response prevention, the person encounters an obsessional trigger and practises leaving the usual ritual undone. Here the distressing image is the trigger and repeating the phrase is a mental compulsion. Preventing the response targets the ritual even though nobody can see it.",
+      "w": [
+        "Reassuring imagery after every intrusion can serve the same neutralising function as the phrase. It does not practise tolerating the image without a ritual.",
+        "Interrupting the image with distraction avoids contact with the trigger. Exposure asks the patient to remain in contact with it during the agreed exercise.",
+        "Bringing up the image provides exposure, but repeating the phrase preserves the mental ritual. Response prevention requires leaving the ritual undone."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31, Obsessive-compulsive disorder and body dysmorphic disorder, recommendation 1.5.2.2: https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "psy-anx-018-005",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A medical student with longstanding blood-injection-injury phobia becomes pale and clammy and briefly faints after seeing a venepuncture. She has been assessed and the episode is attributed to a vasovagal reflex. Which cardiovascular findings describe the classic mixed vasovagal pattern during this type of faint?",
+      "o": [
+        "Tachycardia with a rise in arterial pressure",
+        "Bradycardia with a fall in arterial pressure",
+        "Bradycardia with a rise in arterial pressure",
+        "Tachycardia with unchanged arterial pressure"
+      ],
+      "a": 1,
+      "x": "Blood-injection-injury phobia can trigger vasovagal syncope. A rise in sympathetic activity may precede the faint. In the mixed vasovagal pattern, arterial pressure and heart rate both fall. The fall in cerebral perfusion explains the brief loss of consciousness.",
+      "w": [
+        "A rise in heart rate and arterial pressure can occur during the initial fear response. It does not describe the later vasovagal phase associated with pallor and fainting.",
+        "Heart rate can slow in the vasovagal phase, but arterial pressure typically falls during the fainting episode. A pressure rise does not explain the loss of cerebral perfusion.",
+        "Tachycardia with maintained arterial pressure does not capture the hypotensive phase that causes vasovagal loss of consciousness."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Specific Phobias, vasovagal reflex with needle fear: https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/specific-phobias. Ayala ES et al., J Psychiatr Res, blood-injury-injection phobia treatment and physiology: https://pubmed.ncbi.nlm.nih.gov/19464700/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "psy-anx-018-006",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Twelve days after surviving a building collapse in which her life was threatened, a cashier reports ten days of intrusive memories, trauma-related nightmares, distress at reminders, a sense that her surroundings are unreal, avoidance of thoughts of the collapse, avoidance of the site, insomnia, hypervigilance and exaggerated startle. She has stopped working. Head injury, substances and other medical causes have been excluded. Which diagnosis best fits now?",
+      "o": [
+        "Post-traumatic stress disorder",
+        "Adjustment disorder with anxiety",
+        "Depersonalisation/derealisation disorder",
+        "Acute stress disorder"
+      ],
+      "a": 3,
+      "x": "The vignette supplies nine qualifying symptoms across intrusion, dissociation, avoidance and arousal after direct exposure to threatened death. They cause functional impairment and have lasted ten days, within the DSM-5-TR acute stress disorder window of three days to one month. The nine symptoms can come from any of the five symptom categories.",
+      "w": [
+        "Post-traumatic stress disorder requires the relevant symptom pattern to persist for more than one month. Only ten days of symptoms have elapsed.",
+        "Adjustment disorder is considered when symptoms in response to a stressor are not better explained by another disorder. This symptom count, trauma and time course meet acute stress disorder criteria.",
+        "Feeling that the surroundings are unreal is derealisation. Here it is one symptom in a broader acute post-trauma syndrome that includes intrusion, avoidance and arousal."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Acute Stress Disorder, DSM-5-TR diagnostic criteria: https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/acute-stress-disorder. VA National Center for PTSD, Acute Stress Disorder: https://www.ptsd.va.gov/professional/treat/essentials/acute_stress_disorder.asp",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "psy-anx-018-007",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Eight months after surviving a ferry accident in which his life was threatened, a man meets full DSM-5-TR criteria for post-traumatic stress disorder. Intrusive memories began in the first week, but the full diagnostic criteria were first met in month seven after avoidance and changes in mood and arousal developed. He reports no depersonalisation or derealisation. Which specifier applies?",
+      "o": [
+        "With delayed expression",
+        "With dissociative symptoms",
+        "With both delayed expression and dissociative symptoms",
+        "Neither delayed expression nor dissociative symptoms"
+      ],
+      "a": 0,
+      "x": "The delayed expression specifier applies when full post-traumatic stress disorder criteria are first met at least six months after the trauma. Individual symptoms may begin earlier. In this case full criteria were first met in month seven, and neither of the specified dissociative symptoms is present.",
+      "w": [
+        "The dissociative specifier requires depersonalisation or derealisation. Intrusive recollections alone do not establish it.",
+        "The chronology supports delayed expression, but the absence of depersonalisation and derealisation rules out the dissociative specifier in this vignette.",
+        "Early intrusive memories do not rule out delayed expression. The relevant date is when the full criteria were first met."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "VA National Center for PTSD, PTSD and DSM-5, dissociative and delayed specifications and unchanged diagnostic criteria in DSM-5-TR: https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "psy-anx-018-008",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 29-year-old presents seven weeks after an involuntary job transfer. Two weeks after the transfer, she began to worry persistently about coping in the new office and developed tension and intermittent insomnia. The symptoms have caused repeated absences. There is no traumatic exposure, no fear of being scrutinised and no broad or longstanding pattern of worry. She has no depressed mood or loss of interest. Which diagnosis is most likely?",
+      "o": [
+        "Generalised anxiety disorder",
+        "Social anxiety disorder",
+        "Adjustment disorder with anxiety",
+        "Acute stress disorder"
+      ],
+      "a": 2,
+      "x": "Clinically impairing anxiety began within three months of an identifiable psychosocial stressor. The symptoms remain focused on that change and do not meet criteria for another disorder. Predominantly anxious symptoms support the with-anxiety presentation of adjustment disorder.",
+      "w": [
+        "Generalised anxiety disorder requires difficult-to-control worry about multiple activities or events on most days for at least six months. This anxiety is recent and tied to one stressor.",
+        "Social anxiety disorder centres on anticipated negative evaluation. Her worry is about coping after a job change, with no fear of scrutiny.",
+        "Acute stress disorder requires exposure to a qualifying traumatic event and a required number of trauma-related symptoms. An involuntary job transfer alone does not meet the trauma criterion."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Adjustment Disorders, DSM-5-TR diagnostic criteria: https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/adjustment-disorders",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    }
+  ]
+}
