@@ -1,0 +1,3111 @@
+{
+  "batch_id": "draft-physiology-cardiovascular-pdf-020",
+  "subject": "Physiology",
+  "topic": "Cardiovascular physiology",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "questions": [
+    {
+      "id": "phys-cv-pdf-001",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which cardiac cell structure electrically couples adjacent myocytes?",
+      "o": [
+        "Tight junction",
+        "Desmosome",
+        "Hemidesmosome",
+        "Gap junction"
+      ],
+      "a": 3,
+      "x": "Connexins in gap junctions allow ionic current to spread between cells.",
+      "w": [
+        "Tight junctions restrict paracellular passage rather than forming low-resistance channels between cells.",
+        "Desmosomes anchor intermediate filaments and resist mechanical separation; they do not conduct ions.",
+        "Hemidesmosomes attach epithelial cells to basal lamina, not cardiac cells electrically."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 001",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-002",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which ion carries most of the rapid phase 0 inward current in ventricular myocytes?",
+      "o": [
+        "Calcium",
+        "Chloride",
+        "Potassium",
+        "Sodium"
+      ],
+      "a": 3,
+      "x": "Fast voltage-gated sodium channels mediate ventricular depolarization.",
+      "w": [
+        "Calcium sustains the plateau and triggers contraction; it is not the main rapid phase 0 current in ventricular cells.",
+        "Chloride currents can modulate membrane potential but do not generate the fast ventricular upstroke.",
+        "Potassium currents predominantly support repolarization and resting potential."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 002",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-003",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What produces phase 0 depolarization in the SA node?",
+      "o": [
+        "Chloride influx",
+        "L-type calcium influx",
+        "Potassium efflux",
+        "Fast sodium influx"
+      ],
+      "a": 1,
+      "x": "Nodal upstrokes depend mainly on calcium channels.",
+      "w": [
+        "Chloride influx is not the principal depolarizing current of the SA node.",
+        "Potassium efflux makes the membrane more negative and contributes to repolarization.",
+        "Fast sodium current drives phase 0 in working ventricular cells, unlike typical central SA nodal cells."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 003",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-004",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "The plateau of a ventricular action potential depends predominantly on which inward current?",
+      "o": [
+        "Fast sodium",
+        "L-type calcium",
+        "Chloride",
+        "Funny sodium"
+      ],
+      "a": 1,
+      "x": "Calcium entry balances outward potassium currents during phase 2.",
+      "w": [
+        "Fast sodium channels inactivate soon after phase 0, before the sustained plateau.",
+        "Chloride is not the major inward current maintaining phase 2.",
+        "The funny current contributes to phase 4 automaticity, particularly in pacemaker cells."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 004",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-005",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which current is particularly associated with spontaneous phase 4 depolarization of pacemaker cells?",
+      "o": [
+        "Transient outward current (Ito)",
+        "Funny current (If)",
+        "Inward rectifier potassium current (IK1)",
+        "Fast sodium current (INa)"
+      ],
+      "a": 1,
+      "x": "HCN channels generate a mixed inward pacemaker current.",
+      "w": [
+        "Ito is an outward potassium current that contributes to early repolarization in working myocytes.",
+        "IK1 stabilizes the negative resting potential of ventricular cells and is relatively weak in central pacemaker cells.",
+        "INa drives the rapid upstroke of fast-response cells rather than nodal phase 4."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 005",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-006",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which structure normally initiates the heartbeat?",
+      "o": [
+        "Bundle of His",
+        "Purkinje fibers",
+        "AV node",
+        "SA node"
+      ],
+      "a": 3,
+      "x": "The SA node has the fastest intrinsic automaticity.",
+      "w": [
+        "The His bundle conducts impulses from AV node to ventricles and has slower escape automaticity.",
+        "Purkinje fibers rapidly activate ventricular myocardium but ordinarily have the slowest escape rates.",
+        "The AV node is a subsidiary pacemaker with a slower intrinsic rate and normally follows atrial activation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 006",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-007",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Where is conduction velocity normally slowest?",
+      "o": [
+        "AV node",
+        "Atrial myocardium",
+        "Bundle branches",
+        "Purkinje fibers"
+      ],
+      "a": 0,
+      "x": "Slow AV nodal conduction permits ventricular filling.",
+      "w": [
+        "Atrial muscle conducts more rapidly than the AV node, which creates the normal AV delay.",
+        "Bundle branches transmit impulses rapidly down the interventricular septum.",
+        "Purkinje fibers conduct especially rapidly because of their large diameter and electrical coupling."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 007",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-008",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which structure has the fastest conduction velocity in the normal heart?",
+      "o": [
+        "AV node",
+        "SA node",
+        "Atrial myocardium",
+        "Purkinje fibers"
+      ],
+      "a": 3,
+      "x": "Rapid conduction coordinates ventricular contraction.",
+      "w": [
+        "The AV node has slow conduction to allow time for ventricular filling.",
+        "SA nodal tissue conducts relatively slowly and specializes in initiating impulses.",
+        "Atrial muscle conducts impulses between myocytes, but more slowly than specialized Purkinje tissue."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 008",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-009",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is the approximate intrinsic rate of an isolated normal SA node without autonomic influence?",
+      "o": [
+        "25 beats/min",
+        "100 beats/min",
+        "180 beats/min",
+        "40 beats/min"
+      ],
+      "a": 1,
+      "x": "Vagal tone usually reduces the resting rate below intrinsic automaticity.",
+      "w": [
+        "25/min is closer to a distal ventricular escape rate than a normal intrinsic SA nodal rate.",
+        "180/min requires marked acceleration and is not the usual unstimulated intrinsic rate.",
+        "40/min is compatible with a slow junctional or ventricular escape rhythm rather than isolated SA automaticity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 009",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-010",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A patient receives atropine. Which direct autonomic action explains the rise in heart rate?",
+      "o": [
+        "Nicotinic ganglion blockade",
+        "Muscarinic M2 receptor blockade",
+        "Alpha-1 receptor activation",
+        "Beta-1 receptor blockade"
+      ],
+      "a": 1,
+      "x": "Blocking cardiac vagal signaling increases nodal firing.",
+      "w": [
+        "Atropine blocks muscarinic receptors, not the nicotinic receptors at autonomic ganglia.",
+        "Alpha-1 activation primarily constricts vessels; it can produce reflex slowing rather than direct atropine-like tachycardia.",
+        "Beta-1 blockade reduces sympathetic chronotropic drive and would tend to slow the heart."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 010",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-011",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which receptor mediates most sympathetic positive chronotropic effects on the heart?",
+      "o": [
+        "M2",
+        "D2",
+        "Alpha-1",
+        "Beta-1"
+      ],
+      "a": 3,
+      "x": "Beta-1 signaling increases cAMP and pacemaker activity.",
+      "w": [
+        "M2 receptors mediate vagal slowing of the SA node.",
+        "D2 receptors are dopamine receptors, not the main sympathetic cardiac chronotropic pathway.",
+        "Alpha-1 receptors mediate mainly vascular smooth-muscle contraction."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 011",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-012",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Vagal stimulation slows AV conduction chiefly by which mechanism?",
+      "o": [
+        "Increasing sodium channel activation",
+        "Blocking potassium efflux",
+        "Increasing potassium conductance and reducing cAMP",
+        "Increasing ventricular contractility"
+      ],
+      "a": 2,
+      "x": "M2 signaling hyperpolarizes nodal cells and decreases calcium current.",
+      "w": [
+        "Fast sodium channel activation is not the dominant vagal mechanism in AV nodal tissue.",
+        "Blocking potassium efflux would oppose vagal hyperpolarization rather than explain it.",
+        "Vagal input has relatively little direct positive effect on ventricular contractility; its major cardiac effects are nodal slowing."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 012",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-013",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which ECG component represents atrial depolarization?",
+      "o": [
+        "QRS complex",
+        "T wave",
+        "ST segment",
+        "P wave"
+      ],
+      "a": 3,
+      "x": "The P wave reflects atrial activation.",
+      "w": [
+        "The QRS represents ventricular depolarization; the atria are activated earlier.",
+        "The T wave represents ventricular repolarization.",
+        "The ST segment corresponds broadly to the interval when ventricles are depolarized, not atrial activation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 013",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-014",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which ECG interval includes atrial depolarization and AV conduction?",
+      "o": [
+        "PR interval",
+        "ST segment",
+        "QT interval",
+        "RR interval"
+      ],
+      "a": 0,
+      "x": "The PR interval runs from P onset to QRS onset.",
+      "w": [
+        "ST runs from the end of QRS toward the T wave and does not include the P wave or AV conduction.",
+        "QT measures ventricular depolarization and repolarization, starting at QRS onset.",
+        "RR is the interval between successive ventricular complexes and is used to calculate heart rate."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 014",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-015",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which electrical event is represented by the QRS complex?",
+      "o": [
+        "Atrial depolarization",
+        "Ventricular repolarization",
+        "AV nodal recovery alone",
+        "Ventricular depolarization"
+      ],
+      "a": 3,
+      "x": "Rapid ventricular activation generates the QRS.",
+      "w": [
+        "Atrial depolarization generates the P wave.",
+        "Ventricular repolarization produces the T wave.",
+        "The AV node generates too little surface signal to account for the QRS, which reflects ventricular muscle activation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 015",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-016",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "The T wave primarily reflects which event?",
+      "o": [
+        "SA nodal depolarization",
+        "Atrial contraction",
+        "Ventricular depolarization",
+        "Ventricular repolarization"
+      ],
+      "a": 3,
+      "x": "Spatial differences in ventricular repolarization generate the T wave.",
+      "w": [
+        "SA nodal depolarization has no distinct large deflection on routine surface ECG.",
+        "Atrial contraction is a mechanical event following atrial depolarization, not the T wave.",
+        "Ventricular depolarization generates QRS, preceding the T wave."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 016",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-017",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Why is atrial repolarization usually not visible on a normal ECG?",
+      "o": [
+        "It is electrically silent",
+        "It is obscured by the QRS complex",
+        "It occurs before the P wave",
+        "It coincides only with the T wave"
+      ],
+      "a": 1,
+      "x": "Atrial repolarization overlaps the larger ventricular signal.",
+      "w": [
+        "Atrial repolarization does generate electrical activity, but its surface signal is small.",
+        "Atrial repolarization follows atrial depolarization, rather than preceding P.",
+        "It generally overlaps ventricular depolarization, not exclusively the T wave."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 017",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-018",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which interval reflects the duration of ventricular electrical systole?",
+      "o": [
+        "TP segment",
+        "QT interval",
+        "PP interval",
+        "PR interval"
+      ],
+      "a": 1,
+      "x": "QT spans ventricular depolarization through repolarization.",
+      "w": [
+        "TP is the baseline interval between ventricular repolarization and the next atrial depolarization.",
+        "PP measures the atrial cycle length, not ventricular electrical systole.",
+        "PR reflects atrial depolarization plus conduction to the ventricles."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 018",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-019",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "An ECG recorded at 25 mm/s has four large squares between R waves. What is the rate?",
+      "o": [
+        "150 beats/min",
+        "100 beats/min",
+        "75 beats/min",
+        "60 beats/min"
+      ],
+      "a": 2,
+      "x": "Heart rate equals 300 divided by large squares for a regular rhythm.",
+      "w": [
+        "150/min corresponds to two large squares; the actual four-square RR interval is 0.8 s.",
+        "100/min corresponds to three large squares.",
+        "60/min corresponds to five large squares at this paper speed."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 019",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-020",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Lead II records voltage between which electrodes?",
+      "o": [
+        "Right arm negative and left arm positive",
+        "Left arm negative and right arm positive",
+        "Left leg negative and left arm positive",
+        "Right arm negative and left leg positive"
+      ],
+      "a": 3,
+      "x": "Lead II approximates the normal mean cardiac electrical vector.",
+      "w": [
+        "Right arm negative and left arm positive is lead I.",
+        "Left arm negative and right arm positive reverses lead I polarity.",
+        "Left leg negative and left arm positive reverses lead III polarity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 020",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-021",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What produces the first heart sound?",
+      "o": [
+        "Rapid ventricular filling",
+        "Closure of mitral and tricuspid valves",
+        "Closure of aortic and pulmonary valves",
+        "Opening of aortic and pulmonary valves"
+      ],
+      "a": 1,
+      "x": "S1 occurs near the onset of ventricular systole.",
+      "w": [
+        "Rapid ventricular filling may generate S3 in early diastole.",
+        "Semilunar closure generates S2 at the end of ejection.",
+        "Semilunar valve opening normally does not generate S1; it follows isovolumetric contraction."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 021",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-022",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What produces the second heart sound?",
+      "o": [
+        "Closure of atrioventricular valves",
+        "Opening of the mitral valve",
+        "Closure of aortic and pulmonary valves",
+        "Atrial systole"
+      ],
+      "a": 2,
+      "x": "S2 marks the end of ventricular ejection.",
+      "w": [
+        "AV valve closure generates S1 near the start of ventricular systole.",
+        "Mitral opening begins passive filling; a pathological opening snap may occur with mitral stenosis.",
+        "Atrial systole precedes ventricular systole and may generate S4 in a stiff ventricle."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 022",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-023",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Physiological splitting of S2 widens during which phase of respiration?",
+      "o": [
+        "Both equally",
+        "Expiration",
+        "Inspiration",
+        "Breath holding after full expiration only"
+      ],
+      "a": 2,
+      "x": "Inspiration increases right-sided filling and delays pulmonary valve closure.",
+      "w": [
+        "Right-sided filling changes with respiration, so splitting is not normally identical throughout breathing.",
+        "Expiration generally narrows physiological splitting by reducing the inspiratory delay of P2.",
+        "Holding expiration does not reproduce the increased right ventricular filling of inspiration."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 023",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-024",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "An S3 sound is associated with which phase?",
+      "o": [
+        "Isovolumetric contraction",
+        "Late atrial contraction",
+        "Early rapid ventricular filling",
+        "Isovolumetric relaxation"
+      ],
+      "a": 2,
+      "x": "Rapid filling can produce a low-frequency S3 sound.",
+      "w": [
+        "Isovolumetric contraction occurs near S1 before ventricular ejection.",
+        "Late atrial contraction may cause S4, especially with reduced ventricular compliance.",
+        "Isovolumetric relaxation follows S2 before the AV valves open; rapid filling has not started yet."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 024",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-025",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "An S4 sound is associated with which event?",
+      "o": [
+        "Passive early ventricular filling",
+        "Atrial contraction into a stiff ventricle",
+        "Aortic valve opening",
+        "Pulmonary valve closure"
+      ],
+      "a": 1,
+      "x": "S4 depends on atrial contraction and reduced ventricular compliance.",
+      "w": [
+        "Passive early filling is associated with S3, not S4.",
+        "Aortic opening begins ejection and may cause a pathological ejection click.",
+        "Pulmonary closure contributes to S2 at end systole."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 025",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-026",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "During isovolumetric ventricular contraction, which valves are open?",
+      "o": [
+        "Aortic and pulmonary only",
+        "Mitral and tricuspid only",
+        "All four",
+        "None"
+      ],
+      "a": 3,
+      "x": "Both inflow and outflow valves are closed while pressure rises.",
+      "w": [
+        "Semilunar valves open only when ventricular pressure exceeds arterial pressure.",
+        "AV valves close at the start of contraction as ventricular pressure exceeds atrial pressure.",
+        "If inflow or outflow valves were open, ventricular volume could change, contradicting the isovolumetric phase."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 026",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-027",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which event ends isovolumetric relaxation of the left ventricle?",
+      "o": [
+        "Aortic valve opening",
+        "Mitral valve closure",
+        "Aortic valve closure",
+        "Mitral valve opening"
+      ],
+      "a": 3,
+      "x": "The mitral valve opens when ventricular pressure falls below atrial pressure.",
+      "w": [
+        "Aortic opening ends isovolumetric contraction, not relaxation.",
+        "Mitral closure begins isovolumetric contraction.",
+        "Aortic closure begins isovolumetric relaxation; ventricular pressure must then fall further before mitral opening."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 027",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-028",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which event initiates left ventricular ejection?",
+      "o": [
+        "LA pressure exceeds LV pressure",
+        "LV pressure falls below LA pressure",
+        "LV pressure exceeds aortic pressure",
+        "Aortic pressure exceeds LV pressure"
+      ],
+      "a": 2,
+      "x": "The aortic valve opens when the ventricular pressure exceeds aortic pressure.",
+      "w": [
+        "LA pressure exceeding LV pressure opens the mitral valve during filling.",
+        "LV pressure below LA pressure favors ventricular filling, not ejection into the aorta.",
+        "Aortic pressure exceeding LV pressure favors aortic valve closure."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 028",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-029",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is end-diastolic volume minus end-systolic volume?",
+      "o": [
+        "Stroke volume",
+        "Pulse pressure",
+        "Cardiac output",
+        "Ejection fraction"
+      ],
+      "a": 0,
+      "x": "Stroke volume is the volume expelled per beat.",
+      "w": [
+        "Pulse pressure is systolic minus diastolic arterial pressure, measured in mmHg.",
+        "Cardiac output equals stroke volume multiplied by heart rate and has units of volume per time.",
+        "Ejection fraction is stroke volume divided by EDV, expressed as a fraction or percent."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 029",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-030",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A ventricle has EDV 120 mL and ESV 50 mL. What is its stroke volume?",
+      "o": [
+        "120 mL",
+        "170 mL",
+        "50 mL",
+        "70 mL"
+      ],
+      "a": 3,
+      "x": "Correct answer: 70 mL. SV = EDV minus ESV = 70 mL.",
+      "w": [
+        "120 mL is the EDV, the amount before ejection.",
+        "170 mL adds EDV and ESV; the ejected volume is the difference.",
+        "50 mL is the ESV, the amount remaining after ejection."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 030",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-031",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "With EDV 140 mL and SV 84 mL, what is the ejection fraction?",
+      "o": [
+        "60%",
+        "40%",
+        "84%",
+        "70%"
+      ],
+      "a": 0,
+      "x": "EF = SV divided by EDV, multiplied by 100.",
+      "w": [
+        "40% is the fraction remaining at end systole (56/140), not ejected.",
+        "84% incorrectly treats the stroke volume in mL as a percentage.",
+        "70% would require a stroke volume of 98 mL with this EDV."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 031",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-032",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A heart rate of 80/min and stroke volume of 75 mL produce what cardiac output?",
+      "o": [
+        "0.6 L/min",
+        "4 L/min",
+        "6 L/min",
+        "8 L/min"
+      ],
+      "a": 2,
+      "x": "CO = HR times SV = 6000 mL/min.",
+      "w": [
+        "0.6 L/min is a tenfold unit-conversion error: 6000 mL is 6 L.",
+        "4 L/min would require a stroke volume of 50 mL at 80/min.",
+        "8 L/min would require 100 mL per beat at this rate."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 032",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-033",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is the definition of cardiac index?",
+      "o": [
+        "Cardiac output divided by body weight",
+        "Stroke volume divided by heart rate",
+        "Cardiac output divided by body surface area",
+        "Mean pressure divided by resistance"
+      ],
+      "a": 2,
+      "x": "Cardiac index adjusts flow for body size.",
+      "w": [
+        "Indexing CO by weight is sometimes used in specific contexts but cardiac index conventionally uses body surface area.",
+        "SV divided by heart rate is not a standard indexed flow measurement.",
+        "Pressure divided by resistance estimates flow across a vascular bed, not BSA-normalized output."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 033",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-034",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which factor best represents ventricular preload in a pressure-volume loop?",
+      "o": [
+        "End-diastolic volume",
+        "Heart rate",
+        "End-systolic volume alone",
+        "Aortic diastolic pressure"
+      ],
+      "a": 0,
+      "x": "EDV is a useful surrogate for initial myocardial fiber stretch.",
+      "w": [
+        "Heart rate affects filling time but is not a direct measure of initial fiber stretch.",
+        "ESV is residual volume after ejection and primarily reflects ejection conditions.",
+        "Aortic diastolic pressure contributes to the load against which the LV ejects."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 034",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-035",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which change primarily increases left ventricular afterload?",
+      "o": [
+        "Increased ventricular compliance",
+        "Decreased systemic resistance",
+        "Decreased venous return",
+        "Increased aortic pressure"
+      ],
+      "a": 3,
+      "x": "The ventricle must generate higher pressure to eject against higher arterial pressure.",
+      "w": [
+        "Greater ventricular compliance changes the filling pressure-volume relation rather than raising arterial afterload directly.",
+        "Reduced systemic resistance generally lowers arterial load rather than raising it.",
+        "Reduced venous return reduces preload rather than directly increasing arterial load."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 035",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-036",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What happens immediately to end-systolic volume when afterload rises at fixed contractility and preload?",
+      "o": [
+        "Remains unchanged in every case",
+        "Becomes zero",
+        "Decreases",
+        "Increases"
+      ],
+      "a": 3,
+      "x": "Increased load reduces ejection in that beat.",
+      "w": [
+        "ESV depends on afterload and contractility, so it cannot be assumed invariant.",
+        "A zero ESV is not physiologic; even normal ventricles retain blood after ejection.",
+        "A smaller ESV is typical with stronger contractility or a reduced afterload, not increased load in this setting."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 036",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-037",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Positive inotropy shifts the end-systolic pressure-volume relationship in which direction?",
+      "o": [
+        "Downward and leftward",
+        "Upward and leftward",
+        "No change",
+        "Downward and rightward"
+      ],
+      "a": 1,
+      "x": "Greater contractility increases pressure at a given volume.",
+      "w": [
+        "Moving downward suggests lower pressure generation, inconsistent with positive inotropy.",
+        "The end-systolic relationship changes with contractile state; it is not fixed under altered inotropy.",
+        "A downward-rightward shift indicates reduced contractility, leaving more residual volume at a given pressure."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 037",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-038",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What explains increased stroke volume with increased filling within the physiological range?",
+      "o": [
+        "Frank-Starling mechanism",
+        "Bowditch staircase alone",
+        "Bezold-Jarisch reflex",
+        "Baroreceptor resetting"
+      ],
+      "a": 0,
+      "x": "Greater end-diastolic stretch increases force of contraction.",
+      "w": [
+        "The Bowditch effect describes force changes with stimulation frequency, not stretch from filling alone.",
+        "The Bezold-Jarisch reflex involves cardiac sensory receptors and can cause bradycardia and hypotension.",
+        "Baroreceptor resetting alters reflex sensitivity around an operating pressure, not intrinsic length-dependent contraction."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 038",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-039",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What does the area inside a ventricular pressure-volume loop represent?",
+      "o": [
+        "Ejection fraction",
+        "Cardiac output",
+        "Coronary resistance",
+        "External stroke work"
+      ],
+      "a": 3,
+      "x": "Pressure integrated over volume represents mechanical work per beat.",
+      "w": [
+        "Ejection fraction is a volume ratio; the loop area incorporates both pressure and volume.",
+        "Cardiac output measures volume per minute, not pressure-volume work.",
+        "Coronary resistance is pressure gradient divided by coronary flow."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 039",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-040",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A pure increase in myocardial contractility at constant preload and afterload generally causes which change?",
+      "o": [
+        "Lower end-systolic volume",
+        "Lower ejection fraction",
+        "Reduced stroke volume",
+        "Higher end-systolic volume"
+      ],
+      "a": 0,
+      "x": "Stronger ejection leaves less residual volume.",
+      "w": [
+        "At fixed EDV, a reduction in ESV raises EF rather than lowering it.",
+        "With unchanged EDV and lower ESV, stroke volume rises because SV = EDV - ESV.",
+        "Higher ESV would indicate less complete ejection, the opposite expected with positive inotropy."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 040",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-041",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which autonomic change normally occurs during dynamic exercise?",
+      "o": [
+        "Increased parasympathetic and reduced sympathetic activity",
+        "Increased sympathetic and reduced parasympathetic activity",
+        "Complete suppression of both systems",
+        "Selective loss of sympathetic vascular tone everywhere"
+      ],
+      "a": 1,
+      "x": "Autonomic adjustment increases cardiac output during exercise.",
+      "w": [
+        "Increased vagal tone with reduced sympathetic tone would generally slow heart rate and limit cardiac output.",
+        "Autonomic activity is adjusted, not completely switched off.",
+        "Local vasodilation overrides constriction in active muscle, but sympathetic tone remains important in other vascular beds."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 041",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-042",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is the Fick principle formula for cardiac output?",
+      "o": [
+        "Oxygen consumption divided by arterial-venous oxygen content difference",
+        "Arterial pressure divided by heart rate",
+        "Venous oxygen content divided by arterial pressure",
+        "Oxygen consumption times arterial oxygen content"
+      ],
+      "a": 0,
+      "x": "Whole-body oxygen uptake equals blood flow times oxygen extraction.",
+      "w": [
+        "Arterial pressure divided by heart rate has no relationship to Fick oxygen mass balance.",
+        "Venous oxygen content alone does not quantify the arterial-to-venous oxygen difference.",
+        "Multiplying oxygen consumption by arterial content gives incorrect units and ignores oxygen extraction."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 042",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-043",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Oxygen consumption is 250 mL/min and arterial-venous oxygen content difference is 50 mL/L. What is cardiac output?",
+      "o": [
+        "50 L/min",
+        "0.2 L/min",
+        "12.5 L/min",
+        "5 L/min"
+      ],
+      "a": 3,
+      "x": "Divide 250 by 50 to obtain 5 L/min.",
+      "w": [
+        "50 mL/L is the extraction difference, not cardiac output.",
+        "0.2 is the reciprocal of the required flow in this calculation.",
+        "12.5 L/min would require an extraction difference of 20 mL/L at this oxygen consumption."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 043",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-044",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is pulse pressure for an arterial pressure of 130/80 mmHg?",
+      "o": [
+        "105 mmHg",
+        "210 mmHg",
+        "50 mmHg",
+        "80 mmHg"
+      ],
+      "a": 2,
+      "x": "Pulse pressure is systolic minus diastolic pressure.",
+      "w": [
+        "105 mmHg is the arithmetic midpoint, not pulse pressure.",
+        "210 mmHg adds systolic and diastolic pressures instead of subtracting.",
+        "80 mmHg is diastolic pressure, not the systolic-diastolic difference."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 044",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-045",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "At a normal resting rate, estimate MAP for BP 120/75 mmHg.",
+      "o": [
+        "120 mmHg",
+        "75 mmHg",
+        "90 mmHg",
+        "105 mmHg"
+      ],
+      "a": 2,
+      "x": "MAP approximately equals diastolic pressure plus one-third pulse pressure.",
+      "w": [
+        "120 mmHg is peak systolic pressure, not time-averaged arterial pressure.",
+        "75 mmHg is diastolic pressure, below the average pressure during a normal cardiac cycle.",
+        "105 mmHg overweights systole; resting diastole occupies more time than systole."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 045",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-046",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "The major resistance vessels of the systemic circulation are which structures?",
+      "o": [
+        "Large veins",
+        "Capillaries",
+        "Arterioles",
+        "Large elastic arteries"
+      ],
+      "a": 2,
+      "x": "Small arteries and arterioles regulate regional flow and resistance.",
+      "w": [
+        "Large veins are low-pressure capacitance vessels, not the major adjustable resistance vessels.",
+        "Capillaries have narrow individual lumina but numerous parallel pathways; arterioles chiefly regulate resistance.",
+        "Elastic arteries buffer pulsatile flow and normally offer relatively low resistance."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 046",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-047",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Most blood volume at rest is located in which vascular compartment?",
+      "o": [
+        "Pulmonary arteries",
+        "Systemic arteries",
+        "Cardiac chambers",
+        "Systemic veins and venules"
+      ],
+      "a": 3,
+      "x": "Veins have high capacitance and serve as a blood reservoir.",
+      "w": [
+        "The pulmonary arterial compartment holds much less than systemic veins and venules.",
+        "Systemic arteries contain a smaller fraction of blood and operate at higher pressure.",
+        "Cardiac chambers contain only a minority of resting total blood volume."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 047",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-048",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which vessels have the greatest total cross-sectional area?",
+      "o": [
+        "Venae cavae",
+        "Aorta",
+        "Capillaries",
+        "Large muscular arteries"
+      ],
+      "a": 2,
+      "x": "Many capillaries in parallel create a large aggregate area.",
+      "w": [
+        "The two venae cavae together have less total area than all systemic capillaries.",
+        "The single aorta has a much smaller aggregate area than the systemic capillary network.",
+        "Large muscular arteries collectively have less area than the dense downstream capillary network."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 048",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-049",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Where is average linear blood velocity lowest?",
+      "o": [
+        "Pulmonary trunk",
+        "Ascending aorta",
+        "Capillaries",
+        "Carotid arteries"
+      ],
+      "a": 2,
+      "x": "Velocity is inversely related to total cross-sectional area for a given flow.",
+      "w": [
+        "The pulmonary trunk carries right ventricular output at substantially higher velocity than a capillary network.",
+        "The aorta carries high flow through a relatively small area, so velocity is much greater.",
+        "Carotid arteries have higher linear blood velocity than capillaries because their total cross-sectional area is smaller."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 049",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-050",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "By Poiseuille's relationship, halving radius at unchanged pressure gradient changes flow by what factor?",
+      "o": [
+        "1/2",
+        "1/4",
+        "1/16",
+        "1/8"
+      ],
+      "a": 2,
+      "x": "Flow is proportional to the fourth power of radius.",
+      "w": [
+        "One-half would imply a linear radius-flow relation, not the fourth-power dependence.",
+        "One-quarter corresponds to the change in area, not Poiseuille flow.",
+        "One-eighth represents a cubic relation; the actual factor is (1/2)^4."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 050",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-051",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "If viscosity doubles with radius and pressure gradient fixed, what happens to laminar flow?",
+      "o": [
+        "It is unchanged",
+        "It halves",
+        "It doubles",
+        "It quadruples"
+      ],
+      "a": 1,
+      "x": "Poiseuille flow is inversely proportional to viscosity.",
+      "w": [
+        "Flow remains unchanged only if another parameter compensates for the viscosity increase.",
+        "Doubling viscosity raises resistance and cannot double flow at the same driving pressure.",
+        "Quadrupling is inconsistent with the inverse linear viscosity dependence."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 051",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-052",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Two identical vascular resistances are arranged in parallel. How does total resistance compare with one vessel?",
+      "o": [
+        "Equal",
+        "Four times",
+        "Half",
+        "Double"
+      ],
+      "a": 2,
+      "x": "Reciprocal resistances add in parallel.",
+      "w": [
+        "A second parallel pathway increases total conductance, so equivalent resistance falls.",
+        "Four times would indicate a major resistance increase rather than additional parallel conductance.",
+        "Double is the result of two identical resistances in series, not parallel."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 052",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-053",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What does vascular compliance equal?",
+      "o": [
+        "Flow divided by cross-sectional area",
+        "Change in volume divided by change in pressure",
+        "Pressure divided by flow",
+        "Pressure times volume"
+      ],
+      "a": 1,
+      "x": "Compliance quantifies volume accommodation for a pressure change.",
+      "w": [
+        "Flow divided by area gives mean linear velocity.",
+        "Pressure gradient divided by flow defines hydraulic resistance.",
+        "Pressure times volume has units of energy or work, not compliance."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 053",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-054",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is the Windkessel function of elastic arteries?",
+      "o": [
+        "Preventing venous return",
+        "Generating all peripheral resistance",
+        "Actively pumping blood like ventricles",
+        "Storing systolic energy and maintaining diastolic flow"
+      ],
+      "a": 3,
+      "x": "Elastic recoil smooths pulsatile ventricular output.",
+      "w": [
+        "Arterial recoil supports forward perfusion and does not prevent venous return.",
+        "Most adjustable resistance resides in arterioles, not elastic conducting arteries.",
+        "Elastic arteries release stored energy passively rather than contracting rhythmically like the heart."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 054",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-055",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Reduced aortic compliance with aging tends to cause which change?",
+      "o": [
+        "Increased pulse pressure",
+        "Loss of systolic pressure",
+        "Decreased pulse pressure in all cases",
+        "Increased venous capacitance directly"
+      ],
+      "a": 0,
+      "x": "A given stroke volume generates a larger pressure rise in a stiff artery.",
+      "w": [
+        "Stiff arteries often increase systolic pressure for a given stroke volume rather than abolishing it.",
+        "Lower arterial compliance tends to widen, not obligatorily narrow, pulse pressure.",
+        "Aortic stiffness does not directly imply increased capacitance in the distinct venous compartment."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 055",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-056",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which nerve carries carotid sinus baroreceptor afferents?",
+      "o": [
+        "Facial nerve",
+        "Glossopharyngeal nerve",
+        "Accessory nerve",
+        "Hypoglossal nerve"
+      ],
+      "a": 1,
+      "x": "The carotid sinus nerve is a branch of CN IX.",
+      "w": [
+        "CN VII supplies facial motor and other functions but does not carry the carotid sinus reflex afferents.",
+        "CN XI supplies sternocleidomastoid and trapezius, not carotid sinus sensation.",
+        "CN XII is mainly motor to tongue muscles, not the carotid sinus afferent pathway."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 056",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-057",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which nerve carries aortic arch baroreceptor afferents?",
+      "o": [
+        "Hypoglossal nerve",
+        "Vagus nerve",
+        "Phrenic nerve",
+        "Trigeminal nerve"
+      ],
+      "a": 1,
+      "x": "Aortic baroreceptor afferents travel via CN X.",
+      "w": [
+        "CN XII controls tongue musculature rather than arterial baroreceptor afferents.",
+        "The phrenic nerve supplies the diaphragm, not the aortic baroreceptor reflex.",
+        "CN V carries facial sensation and motor supply to muscles of mastication, not aortic baroreceptor input."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 057",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-058",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "After a sudden rise in arterial pressure, which reflex response is expected?",
+      "o": [
+        "Increased sympathetic outflow",
+        "Reduced vagal outflow",
+        "Reduced sympathetic outflow",
+        "Increased renin release directly"
+      ],
+      "a": 2,
+      "x": "Increased baroreceptor firing inhibits sympathetic vasomotor activity.",
+      "w": [
+        "Increased sympathetic drive would tend to raise pressure further and oppose negative feedback.",
+        "Vagal outflow generally increases rather than decreases, slowing the heart.",
+        "Renal sympathetic drive is suppressed by the reflex; renin release is not directly increased by high pressure."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 058",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-059",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "On standing abruptly, what initially decreases due to gravitational pooling?",
+      "o": [
+        "Systemic vascular resistance by reflex",
+        "Peripheral venous pressure in the legs",
+        "Central venous return",
+        "Heart rate by direct reflex"
+      ],
+      "a": 2,
+      "x": "Pooling reduces central filling and transiently lowers stroke volume.",
+      "w": [
+        "The reflex increases systemic resistance to support blood pressure, rather than decreasing it.",
+        "Gravity increases dependent leg venous pressure, promoting pooling.",
+        "A fall in central filling generally elicits reflex tachycardia rather than direct bradycardia."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 059",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-060",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is the immediate compensatory response to standing with intact baroreflexes?",
+      "o": [
+        "Bradycardia and vasodilation",
+        "Increased heart rate and vasoconstriction",
+        "Suppressed sympathetic outflow",
+        "Decreased contractility and venodilation"
+      ],
+      "a": 1,
+      "x": "Baroreceptor unloading increases sympathetic activity.",
+      "w": [
+        "Bradycardia and vasodilation would exacerbate the fall in arterial pressure.",
+        "Sympathetic outflow rises when baroreceptor firing falls after standing.",
+        "Venodilation increases pooling and reduced contractility lowers output, contrary to compensation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 060",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-061",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which brainstem region receives major baroreceptor afferent input?",
+      "o": [
+        "Substantia nigra",
+        "Nucleus tractus solitarius",
+        "Inferior olivary nucleus",
+        "Red nucleus"
+      ],
+      "a": 1,
+      "x": "The NTS integrates cardiovascular sensory input.",
+      "w": [
+        "The substantia nigra is involved mainly in basal ganglia motor control.",
+        "The inferior olive is involved in cerebellar motor learning, not the principal baroreceptor relay.",
+        "The red nucleus participates in motor pathways, not primary arterial baroreceptor integration."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 061",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-062",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "In acute blood loss, what happens to sympathetic venous tone?",
+      "o": [
+        "Remains zero",
+        "Changes only after several weeks",
+        "Increases",
+        "Decreases"
+      ],
+      "a": 2,
+      "x": "Venoconstriction mobilizes venous blood toward the heart.",
+      "w": [
+        "Basal and reflex sympathetic venous tone are physiologically important and do not remain zero.",
+        "Neural venoconstriction occurs rapidly, not solely after long-term adaptation.",
+        "Decreased venous tone increases capacitance and worsens low central filling."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 062",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-063",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which local metabolite is a potent coronary vasodilator?",
+      "o": [
+        "Adenosine",
+        "Endothelin-1",
+        "Angiotensin II",
+        "Thromboxane A2"
+      ],
+      "a": 0,
+      "x": "Adenosine increases during metabolic demand and promotes vasodilation.",
+      "w": [
+        "Endothelin-1 is usually a potent vasoconstrictor rather than a metabolic dilator.",
+        "Angiotensin II predominantly increases vascular smooth-muscle tone via AT1 receptors.",
+        "Thromboxane A2 promotes platelet aggregation and vasoconstriction, not coronary metabolic dilation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 063",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-064",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "During which phase is left ventricular coronary perfusion greatest?",
+      "o": [
+        "Peak systole",
+        "Diastole",
+        "Isovolumetric contraction",
+        "Atrial depolarization only"
+      ],
+      "a": 1,
+      "x": "Systolic compression restricts intramyocardial flow, especially on the left.",
+      "w": [
+        "Peak LV systole produces substantial vascular compression and limits left coronary flow.",
+        "Isovolumetric contraction raises LV pressure and compresses intramyocardial vessels.",
+        "Atrial depolarization is a brief electrical event and does not define the main coronary perfusion interval."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 064",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-065",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which myocardial layer is especially vulnerable to ischemia from reduced perfusion pressure?",
+      "o": [
+        "Subendocardium",
+        "Pericardium",
+        "Epicardium only",
+        "Endothelium of the aorta"
+      ],
+      "a": 0,
+      "x": "High wall stress and systolic compression disadvantage subendocardial perfusion.",
+      "w": [
+        "The pericardium is the surrounding sac, not a myocardial layer exposed to the same wall stress.",
+        "The epicardium is generally less exposed to systolic intramural compression than the subendocardium.",
+        "Aortic endothelium is not a layer of ventricular myocardium."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 065",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-066",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which second messenger mediates nitric oxide-induced vascular smooth muscle relaxation?",
+      "o": [
+        "DAG",
+        "cAMP only",
+        "cGMP",
+        "IP3"
+      ],
+      "a": 2,
+      "x": "NO activates soluble guanylyl cyclase to raise cGMP.",
+      "w": [
+        "DAG activates protein kinase C; it is not the principal mediator of NO-induced relaxation.",
+        "cAMP mediates relaxation for certain other vasodilators, but NO primarily activates soluble guanylyl cyclase.",
+        "IP3 promotes intracellular calcium release, often contributing to smooth-muscle contraction."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 066",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-067",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Endothelin-1 usually causes which vascular effect?",
+      "o": [
+        "Vasoconstriction",
+        "Obligate vasodilation",
+        "Loss of smooth muscle tone",
+        "Inhibition of all platelet activity"
+      ],
+      "a": 0,
+      "x": "Endothelin is a potent endothelium-derived constrictor.",
+      "w": [
+        "Endothelin can have receptor-dependent effects, but its predominant direct action on vascular smooth muscle is constriction.",
+        "Its usual net vascular smooth-muscle effect is increased rather than lost tone.",
+        "Endothelin is not a universal inhibitor of platelet activity; this is not its defining vascular effect."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 067",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-068",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which mechanism explains increased local blood flow after brief arterial occlusion is released?",
+      "o": [
+        "Cushing reflex",
+        "Atrial natriuretic reflex",
+        "Orthostatic reflex",
+        "Reactive hyperemia"
+      ],
+      "a": 3,
+      "x": "Accumulated metabolites and myogenic responses temporarily dilate vessels.",
+      "w": [
+        "The Cushing reflex is a response to raised intracranial pressure, not local reactive flow.",
+        "Atrial stretch reflexes respond to filling; they do not explain local metabolites accumulating during occlusion.",
+        "Orthostatic reflexes compensate for gravitational pooling and are not local post-occlusion dilation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 068",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-069",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is increased tissue blood flow during enhanced metabolic activity called?",
+      "o": [
+        "Active hyperemia",
+        "Venous congestion",
+        "Autonomic denervation",
+        "Reactive hyperemia"
+      ],
+      "a": 0,
+      "x": "Local metabolic factors match perfusion to activity.",
+      "w": [
+        "Venous congestion involves impaired drainage and elevated venous pressure, not demand-matched arterial flow.",
+        "Loss of autonomic innervation is not required for local metabolic dilation.",
+        "Reactive hyperemia occurs after release of temporary reduced perfusion, rather than during ongoing metabolic activity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 069",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-070",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "A rise in transmural pressure stretches an arteriole. What is the typical myogenic response?",
+      "o": [
+        "Complete cessation of flow",
+        "Relaxation in every vascular bed",
+        "Contraction",
+        "Opening of venous valves"
+      ],
+      "a": 2,
+      "x": "Smooth muscle contracts in response to stretch, helping autoregulation.",
+      "w": [
+        "Autoregulation moderates flow changes; it does not normally stop all flow.",
+        "Stretch generally triggers myogenic contraction in autoregulating arterioles, not universal relaxation.",
+        "Venous valves are distinct structures and are not the direct effector of arteriolar myogenic tone."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 070",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-071",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which plasma protein contributes most to normal plasma oncotic pressure?",
+      "o": [
+        "Albumin",
+        "Fibrinogen",
+        "Hemoglobin",
+        "IgM"
+      ],
+      "a": 0,
+      "x": "Albumin abundance and molecular properties make it the principal contributor.",
+      "w": [
+        "Fibrinogen contributes to plasma protein content but is less abundant and has lower osmotic contribution than albumin.",
+        "Hemoglobin is normally intracellular in red cells, not the dominant circulating plasma protein.",
+        "IgM is a large immunoglobulin present at substantially lower molar concentration."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 071",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-072",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which isolated change favors movement of fluid from capillaries into the interstitium?",
+      "o": [
+        "Increased capillary hydrostatic pressure",
+        "Decreased capillary permeability",
+        "Increased plasma oncotic pressure",
+        "Decreased capillary hydrostatic pressure"
+      ],
+      "a": 0,
+      "x": "Higher capillary pressure promotes filtration.",
+      "w": [
+        "Lower capillary permeability reduces filtration under otherwise fixed conditions.",
+        "Increased plasma oncotic pressure opposes filtration by retaining water in the vascular compartment.",
+        "Lower capillary hydrostatic pressure reduces the outward driving force."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 072",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-073",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is the primary route for return of filtered interstitial protein to the circulation?",
+      "o": [
+        "Renal tubules",
+        "Lymphatics",
+        "Arterial end of capillaries only",
+        "Sweat glands"
+      ],
+      "a": 1,
+      "x": "Lymphatic vessels recover interstitial proteins and fluid.",
+      "w": [
+        "Renal tubules modify filtrate and do not drain interstitial protein back to the circulation.",
+        "Sustained return of leaked protein depends chiefly on lymphatic drainage, not direct absorption at arterial capillary ends.",
+        "Sweat glands secrete fluid externally, not into the vascular system."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 073",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-074",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is the principal mechanism of edema in severe hypoalbuminemia?",
+      "o": [
+        "Increased plasma oncotic pressure",
+        "Decreased interstitial pressure alone",
+        "Increased arterial oxygen content",
+        "Reduced plasma oncotic pressure"
+      ],
+      "a": 3,
+      "x": "Loss of albumin reduces opposition to capillary filtration.",
+      "w": [
+        "Increased oncotic pressure would tend to retain water intravascularly, not explain hypoalbuminemic edema.",
+        "Reduced interstitial pressure can affect filtration but is not the primary abnormality in hypoalbuminemia.",
+        "Arterial oxygen content does not determine the colloid osmotic force lost when albumin falls."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 074",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-075",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which cardiovascular hormone is released with atrial stretch?",
+      "o": [
+        "Renin",
+        "Aldosterone",
+        "Atrial natriuretic peptide",
+        "Erythropoietin"
+      ],
+      "a": 2,
+      "x": "ANP promotes natriuresis and opposes volume expansion.",
+      "w": [
+        "Renin release responds chiefly to renal perfusion, sympathetic drive and macula densa signaling.",
+        "Aldosterone is released by the adrenal cortex, mainly in response to angiotensin II or potassium.",
+        "Erythropoietin is predominantly a renal hormone responding to hypoxic signaling."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 075",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-076",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Reduced renal perfusion stimulates release of which enzyme?",
+      "o": [
+        "Plasmin",
+        "Aldosterone synthase into plasma",
+        "ACE",
+        "Renin"
+      ],
+      "a": 3,
+      "x": "Juxtaglomerular cells release renin, activating the RAAS cascade.",
+      "w": [
+        "Plasmin degrades fibrin in fibrinolysis, not angiotensinogen.",
+        "Aldosterone synthase is an intracellular adrenal steroidogenic enzyme, not the circulating initiating enzyme of RAAS.",
+        "ACE converts angiotensin I to angiotensin II and is not the enzyme secreted by juxtaglomerular cells in response to low perfusion."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 076",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-077",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which hormone promotes renal sodium retention and is stimulated by angiotensin II?",
+      "o": [
+        "Calcitonin",
+        "Aldosterone",
+        "ANP",
+        "Glucagon"
+      ],
+      "a": 1,
+      "x": "Aldosterone increases sodium reabsorption in the distal nephron.",
+      "w": [
+        "Calcitonin regulates calcium metabolism, not angiotensin-driven sodium retention.",
+        "ANP promotes sodium excretion and inhibits RAAS rather than promoting sodium retention.",
+        "Glucagon raises blood glucose and is not the adrenal mineralocorticoid effector of RAAS."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 077",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-078",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is the primary systemic arteriolar action of angiotensin II via AT1 receptors?",
+      "o": [
+        "Vasoconstriction",
+        "No change in tone",
+        "Inhibition of calcium entry in all smooth muscle",
+        "Vasodilation"
+      ],
+      "a": 0,
+      "x": "AT1 signaling raises vascular smooth muscle tone.",
+      "w": [
+        "Angiotensin II strongly influences vascular tone; no change is not the expected response.",
+        "AT1 signaling commonly increases intracellular calcium and contractile tone, rather than universally inhibiting calcium entry.",
+        "AT1 receptor activation generally constricts systemic arterioles, rather than dilating them."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 078",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-079",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which hormone promotes water retention through collecting duct V2 receptors?",
+      "o": [
+        "Cortisol",
+        "Thyroxine",
+        "ANP",
+        "Vasopressin"
+      ],
+      "a": 3,
+      "x": "V2 activation increases aquaporin-2 insertion.",
+      "w": [
+        "Cortisol is a glucocorticoid, not the ligand responsible for V2-dependent aquaporin insertion.",
+        "Thyroxine regulates metabolic activity and is not the collecting duct V2 receptor hormone.",
+        "ANP promotes natriuresis and opposes volume expansion rather than acting through V2 receptors."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 079",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-080",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which circulation constricts in response to local alveolar hypoxia?",
+      "o": [
+        "Cerebral",
+        "Coronary",
+        "Pulmonary",
+        "Skeletal muscle"
+      ],
+      "a": 2,
+      "x": "Hypoxic pulmonary vasoconstriction diverts flow toward better ventilated alveoli.",
+      "w": [
+        "Cerebral tissue hypoxia generally promotes vasodilation, unlike the local pulmonary response to low alveolar oxygen.",
+        "Coronary hypoxia generally increases local metabolic vasodilation to improve oxygen delivery.",
+        "Active skeletal muscle responds to local metabolic demand and hypoxia with increased perfusion."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 080",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-081",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What is the usual effect of a local increase in arterial CO2 on cerebral vessels?",
+      "o": [
+        "Permanent vessel closure",
+        "Vasoconstriction",
+        "Vasodilation",
+        "No effect at all"
+      ],
+      "a": 2,
+      "x": "CO2-related pH changes strongly regulate cerebral blood flow.",
+      "w": [
+        "The response is dynamic and reversible within physiological limits, not permanent vascular closure.",
+        "Hypercapnia ordinarily dilates cerebral arterioles; hypocapnia tends to constrict them.",
+        "CO2 and pH are potent regulators of cerebral blood flow, so an increase is not inert."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 081",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-082",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which pressure gradient approximates cerebral perfusion pressure when ICP exceeds central venous pressure?",
+      "o": [
+        "ICP minus MAP",
+        "Systolic pressure plus ICP",
+        "MAP minus ICP",
+        "Diastolic pressure minus pulse pressure"
+      ],
+      "a": 2,
+      "x": "Cerebral driving pressure is commonly estimated as MAP minus ICP.",
+      "w": [
+        "ICP minus MAP reverses the pressure gradient; perfusion depends on arterial pressure exceeding downstream pressure.",
+        "Systolic pressure plus ICP adds a downstream pressure that actually opposes perfusion.",
+        "Diastolic pressure minus pulse pressure is not a measure of cerebral driving pressure."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 082",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-083",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which mechanism helps venous return during rhythmic walking?",
+      "o": [
+        "Arteriolar collapse",
+        "Skeletal muscle pump",
+        "Inhibition of venous valves",
+        "Reduction of intrathoracic pressure throughout expiration only"
+      ],
+      "a": 1,
+      "x": "Muscle contraction compresses veins; valves favor forward flow.",
+      "w": [
+        "Arteriolar collapse would impair tissue inflow rather than assist venous return.",
+        "Venous valves prevent backward flow and assist the muscle pump rather than needing inhibition.",
+        "Spontaneous inspiration typically reduces intrathoracic pressure; expiration alone does not explain the walking-related pump."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 083",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-084",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What happens to systemic venous return during spontaneous inspiration, generally?",
+      "o": [
+        "Reverses in all veins",
+        "Is permanently unchanged",
+        "Falls to zero",
+        "Increases"
+      ],
+      "a": 3,
+      "x": "Lower intrathoracic pressure and abdominal pressure changes favor right-sided filling.",
+      "w": [
+        "Some regional flow patterns vary, but wholesale reversal is not a normal effect of inspiration.",
+        "Respiratory pressure changes alter venous return over the breathing cycle, so it is not fixed.",
+        "Normal inspiration does not generally stop systemic venous flow to the heart."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 084",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-085",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which change in systemic circulation directly tends to lower mean systemic filling pressure?",
+      "o": [
+        "Loss of circulating blood volume",
+        "Transfusion",
+        "Venoconstriction",
+        "Reduced venous capacitance"
+      ],
+      "a": 0,
+      "x": "Less stressed blood volume lowers filling pressure.",
+      "w": [
+        "Transfusion increases circulating volume and generally raises filling pressure.",
+        "Venoconstriction reduces unstressed venous volume and tends to raise systemic filling pressure.",
+        "Reduced venous capacitance tends to shift blood into stressed volume, increasing filling pressure."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 085",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-086",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "At steady state, venous return equals which variable?",
+      "o": [
+        "Cardiac output",
+        "Coronary flow only",
+        "Pulse pressure",
+        "Total peripheral resistance"
+      ],
+      "a": 0,
+      "x": "The closed circulation requires equal average inflow and outflow.",
+      "w": [
+        "Coronary flow is only one part of total systemic flow; total venous return matches total output.",
+        "Pulse pressure is a pressure difference, not a volume flow.",
+        "Total peripheral resistance determines pressure-flow relationships but does not have the same units as venous return."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 086",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-087",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Why is the cardiac muscle refractory period long?",
+      "o": [
+        "Inability to repolarize",
+        "Prolonged action potential plateau",
+        "Very brief sodium current alone",
+        "Absence of calcium channels"
+      ],
+      "a": 1,
+      "x": "The plateau extends refractoriness and prevents tetanic contraction.",
+      "w": [
+        "Cardiac myocytes do repolarize; their prolonged refractory period is not due to inability to recover.",
+        "The fast sodium current is brief; sustained refractoriness is explained by the long action potential and channel inactivation.",
+        "Cardiac myocytes contain important voltage-gated calcium channels that sustain the plateau."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 087",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-088",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which intracellular structure releases calcium in cardiac excitation-contraction coupling?",
+      "o": [
+        "Sarcoplasmic reticulum",
+        "Lysosome",
+        "Golgi apparatus",
+        "Nucleus"
+      ],
+      "a": 0,
+      "x": "Ryanodine receptors release stored calcium after trigger calcium entry.",
+      "w": [
+        "Lysosomes mediate intracellular degradation, not the usual excitation-contraction calcium release.",
+        "The Golgi modifies and sorts proteins, not the principal contraction-triggering calcium reservoir.",
+        "The nucleus stores genetic information and is not the major releasable calcium store for contraction."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 088",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-089",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What initiates calcium-induced calcium release in ventricular myocytes?",
+      "o": [
+        "Calcium entry through L-type channels",
+        "Chloride entry through GABA channels",
+        "Potassium entry through KATP channels",
+        "Sodium exit via fast sodium channels"
+      ],
+      "a": 0,
+      "x": "Incoming calcium activates ryanodine receptor-mediated SR release.",
+      "w": [
+        "GABA-related chloride conductance is not the physiological trigger for ventricular calcium release.",
+        "KATP channels normally conduct potassium outward when activated and do not initiate SR calcium release.",
+        "Fast sodium channels carry inward sodium during the upstroke; they do not release SR calcium by sodium exit."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 089",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-090",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which protein binds calcium to initiate myocardial contraction?",
+      "o": [
+        "Troponin I",
+        "Tropomyosin",
+        "Myosin light-chain kinase",
+        "Troponin C"
+      ],
+      "a": 3,
+      "x": "Calcium binding to troponin C permits actin-myosin interaction.",
+      "w": [
+        "Troponin I is inhibitory; calcium binding to troponin C relieves that inhibition.",
+        "Tropomyosin covers actin binding sites at rest and moves after the troponin complex changes conformation.",
+        "Myosin light-chain kinase is central to smooth-muscle activation rather than the primary cardiac striated-muscle calcium switch."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 090",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-091",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which transporter returns calcium to the cardiac sarcoplasmic reticulum during relaxation?",
+      "o": [
+        "Na/K ATPase",
+        "GLUT4",
+        "NCX only",
+        "SERCA"
+      ],
+      "a": 3,
+      "x": "SERCA pumps calcium into the SR using ATP.",
+      "w": [
+        "Na/K ATPase maintains sodium and potassium gradients across the sarcolemma, not SR calcium uptake.",
+        "GLUT4 transports glucose, not calcium.",
+        "NCX primarily extrudes calcium across the sarcolemma; it does not pump calcium into the SR."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 091",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-092",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Phosphorylation of phospholamban has what effect on cardiac relaxation?",
+      "o": [
+        "Enhances SERCA activity",
+        "Prevents all calcium efflux",
+        "Blocks troponin C permanently",
+        "Inhibits SERCA further"
+      ],
+      "a": 0,
+      "x": "Relief of SERCA inhibition accelerates calcium reuptake.",
+      "w": [
+        "Calcium extrusion through sarcolemmal transporters continues alongside enhanced SR uptake.",
+        "Troponin C releases calcium reversibly during relaxation; phospholamban phosphorylation does not permanently block it.",
+        "Phosphorylation relieves phospholamban-mediated inhibition, rather than intensifying it."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 092",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-093",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which equation describes oxygen delivery to tissues?",
+      "o": [
+        "Heart rate times venous oxygen content alone",
+        "Cardiac output times arterial oxygen content",
+        "Stroke volume divided by hemoglobin",
+        "MAP divided by oxygen saturation"
+      ],
+      "a": 1,
+      "x": "Oxygen delivery depends on blood flow and arterial oxygen content.",
+      "w": [
+        "Heart rate multiplied by venous oxygen content omits stroke volume and uses the wrong oxygen compartment.",
+        "Stroke volume divided by hemoglobin is neither total flow nor arterial oxygen content.",
+        "MAP divided by saturation is not a flow-times-content calculation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 093",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-094",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What accounts for most arterial oxygen content in a healthy adult?",
+      "o": [
+        "Albumin-bound oxygen",
+        "Hemoglobin-bound oxygen",
+        "Dissolved oxygen",
+        "Bicarbonate-bound oxygen"
+      ],
+      "a": 1,
+      "x": "Only a small fraction of oxygen is physically dissolved.",
+      "w": [
+        "Albumin does not carry the major arterial oxygen load; hemoglobin in erythrocytes does.",
+        "Dissolved oxygen constitutes only a small fraction of total arterial oxygen content at normal oxygen tension.",
+        "Bicarbonate is primarily a transport form of carbon dioxide, not oxygen."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 094",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-095",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "During moderate dynamic exercise, systemic vascular resistance usually does what?",
+      "o": [
+        "Becomes zero",
+        "Stays exactly constant",
+        "Decreases",
+        "Increases sharply in every case"
+      ],
+      "a": 2,
+      "x": "Metabolic vasodilation in active muscle reduces total resistance.",
+      "w": [
+        "Even vigorous exercise does not abolish all vascular resistance.",
+        "Systemic vascular resistance changes as metabolic demand and sympathetic tone change.",
+        "Total resistance generally falls due to active-muscle dilation, although some inactive beds constrict."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 095",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-096",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What happens to the arterial-venous oxygen content difference during dynamic exercise?",
+      "o": [
+        "Remains fixed",
+        "Increases",
+        "Becomes negative",
+        "Decreases to zero"
+      ],
+      "a": 1,
+      "x": "Exercising tissues extract more oxygen from blood.",
+      "w": [
+        "The extraction difference changes with metabolic demand rather than staying constant.",
+        "A negative difference would imply venous blood has more oxygen than arterial blood overall, contrary to net tissue consumption.",
+        "Active tissues extract more oxygen, so the content difference does not approach zero."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 096",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-097",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Why can severe tachycardia impair ventricular filling?",
+      "o": [
+        "Diastolic duration shortens disproportionately",
+        "Systolic duration becomes zero",
+        "Venous blood volume disappears",
+        "Atrioventricular valves never open normally"
+      ],
+      "a": 0,
+      "x": "Faster rates reduce diastolic filling time more than systolic time.",
+      "w": [
+        "Systole persists at high heart rates, although its duration can decrease.",
+        "Venous blood volume does not vanish; the key problem is reduced time for filling.",
+        "AV valves still open when ventricular pressure falls sufficiently below atrial pressure."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 097",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-098",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "What happens to the cardiovascular response when a Valsalva strain is sustained after the initial transient pressure rise?",
+      "o": [
+        "Reduced venous return and reflex tachycardia",
+        "Persistent reflex bradycardia in all healthy people",
+        "Immediate permanent hypertension",
+        "Increased venous return throughout strain"
+      ],
+      "a": 0,
+      "x": "Raised intrathoracic pressure reduces filling, activating compensatory reflexes.",
+      "w": [
+        "The initial pressure rise may cause bradycardia, but later reduced filling elicits compensatory tachycardia.",
+        "Valsalva causes transient phase-dependent hemodynamic changes, not immediate permanent hypertension.",
+        "Sustained raised intrathoracic pressure impedes systemic venous return rather than increasing it throughout the strain."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 098",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-099",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which phase of the Valsalva maneuver features a transient arterial pressure overshoot after release?",
+      "o": [
+        "Phase IV",
+        "Phase I",
+        "Early phase II only",
+        "Phase III"
+      ],
+      "a": 0,
+      "x": "Restored venous return into a constricted arterial system can raise pressure.",
+      "w": [
+        "Phase I is the initial mechanical arterial pressure rise at the onset of straining.",
+        "Early phase II features reduced venous return and falling pressure, before reflex recovery.",
+        "Phase III is the transient pressure decrease just after releasing the strain, preceding the phase IV overshoot."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 099",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "phys-cv-pdf-100",
+      "s": "Physiology",
+      "t": "Cardiovascular physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which physiological parameter is directly measured by thermodilution using a pulmonary artery catheter?",
+      "o": [
+        "Cardiac output",
+        "Intracranial pressure",
+        "Left ventricular ejection fraction",
+        "Systemic arterial oxygen saturation"
+      ],
+      "a": 0,
+      "x": "Indicator dilution estimates the flow of blood past the thermistor.",
+      "w": [
+        "Intracranial pressure requires appropriate intracranial monitoring, unrelated to pulmonary artery temperature dilution.",
+        "Ejection fraction requires a measure of ejected and end-diastolic ventricular volume; ordinary thermodilution estimates flow.",
+        "Systemic arterial oxygen saturation is measured by oximetry or blood gas analysis, not the thermodilution curve."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "User-provided Ponnu’s Practice Studio Cardiovascular Physiology original MCQ PDF, item 100",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
