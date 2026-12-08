@@ -25,3 +25,6 @@ Use the [Studio agent toolbox](docs/agent-toolbox/README.md) for each round’s 
 For UI work, run the three design specialists in parallel before assigning one app engineer to implement a scoped change. Review and test the result together before release.
 ## Priorities
 Expand under-covered topics, especially Community Medicine; audit current bank; fix practice and iPad issues; improve AI reliability. Unlimited sessions do not imply unlimited unique questions. Keep new-question generation distinct from repeat rotation.
+
+## Practice reaction and roast quality
+The Study UX designer owns ongoing expansion of answer reactions and set-completion roasts. Maintain distinct original lines by correct/incorrect result, accuracy, mistakes and skipped answers; scale the library as question coverage grows. Use persistent per-category seen history across sessions, select unseen lines first, and use neutral feedback when exhausted rather than silently recycling. Keep humor affectionate and about the question or study performance, never personal worth, appearance, intelligence or mental health. Avoid harsh humor on low scores; always show accurate answer feedback and actionable revision guidance. QA must test non-repetition, reload persistence, category boundaries and exhaustion. Report actual unique line counts and tests. Preserve existing progress and mock rules.
