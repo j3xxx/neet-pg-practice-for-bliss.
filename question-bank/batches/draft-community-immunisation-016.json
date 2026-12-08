@@ -1,0 +1,212 @@
+{
+  "batch_id": "draft-community-immunisation-016",
+  "subject": "Community Medicine",
+  "topic": "Immunisation and cold chain",
+  "reference_alignment": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 7, Health programmes in India; WHO and MoHFW references check current programme concepts.",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "source_register_id": "PROJECT-ORIGINAL-016",
+  "description": "Original NEET PG and INI-CET practice questions on immunisation programme indicators, opportunities, surveillance and routine follow-up. Pending qualified medical review.",
+  "questions": [
+    {
+      "id": "cm-imm-016-001",
+      "s": "Community Medicine",
+      "t": "Immunisation and cold chain",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A district’s complete linked birth-cohort register shows 720 children received a first DTP-containing dose. Of these, 612 received the third dose by the end of follow-up. The eligible cohort comprised 900 children. What was the first-to-third-dose dropout percentage?",
+      "o": [
+        "12%",
+        "15%",
+        "17.6%",
+        "32%"
+      ],
+      "a": 1,
+      "x": "Dropout uses the children who started the series as its denominator. Of 720 first-dose recipients, 108 did not receive the third dose by follow-up. The dropout percentage is 108 divided by 720, multiplied by 100, or 15%.",
+      "w": [
+        "Dividing 108 by all 900 eligible children gives 12%. The dropout denominator is the first-dose group.",
+        "Dividing 108 by the 612 third-dose recipients gives about 17.6%. The third-dose group is not the denominator.",
+        "Subtracting third-dose coverage from 100% gives 32%. That calculation includes children who never started the series."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 7, Health programmes in India (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO, Analysis and use of health facility data, immunization dropout rate, PDF p. 80: https://www.who.int/docs/default-source/documents/ddi/facilityanalysisguidance-integratedhealthsservices.pdf#page=80",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-imm-016-002",
+      "s": "Community Medicine",
+      "t": "Immunisation and cold chain",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An outreach team uses the WHO/UNICEF operational definition of zero-dose status for its immunisation dashboard. Which record meets that indicator’s definition?",
+      "o": [
+        "Documented first DTP-containing dose but no third DTP-containing dose",
+        "Documented three DTP-containing doses but no measles-containing dose",
+        "Documented first and second DTP-containing doses but no booster",
+        "Documented BCG dose but no DTP-containing dose"
+      ],
+      "a": 3,
+      "x": "For this operational indicator, zero-dose means zero doses of DTP-containing vaccine. A child can meet this indicator even if there is a documented dose of a different vaccine, such as BCG.",
+      "w": [
+        "A documented first DTP-containing dose rules out zero-dose status under this indicator, even if the primary series is incomplete.",
+        "Missing a measles-containing dose identifies a different coverage gap. Documented DTP doses rule out the DTP-based indicator.",
+        "The earlier DTP-containing doses mean the child has received the antigen combination. Booster status does not define this indicator."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 7, Health programmes in India (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO/UNICEF, WUENIC notes, Zero-dose children, PDF p. 4: https://www.who.int/docs/default-source/immunization/immunization-coverage/wuenic_notes.pdf#page=4",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-imm-016-003",
+      "s": "Community Medicine",
+      "t": "Immunisation and cold chain",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A well child attends a primary health centre for a scheduled growth assessment. The vaccination record confirms that a routine dose is due. The service is available and there are no contraindications, but the team does not check the record or offer the vaccine. How should a service audit classify this encounter?",
+      "o": [
+        "Missed opportunity for vaccination",
+        "Vaccine failure despite successful immunisation",
+        "Appropriate deferral because of a clinical precaution",
+        "A child unreached by health services"
+      ],
+      "a": 0,
+      "x": "This is a missed opportunity for vaccination. An eligible child already had contact with a health service but left without a due dose that could have been offered.",
+      "w": [
+        "Vaccine failure refers to inadequate protection after vaccination, not to a due dose that was never administered.",
+        "The child was well and had no contraindication or precaution described. The omission was not a justified deferral.",
+        "The child already attended a health service. This case concerns how that contact was used."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 7, Health programmes in India (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO Essential Programme on Immunization, Reducing missed opportunities for vaccination, definition: https://www.who.int/teams/immunization-vaccines-and-biologicals/essential-programme-on-immunization/implementation/reducing-missed-opportunities-for-vaccination",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-imm-016-004",
+      "s": "Community Medicine",
+      "t": "Immunisation and cold chain",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A district surveillance officer learns that a child was hospitalised for a new medical event two days after routine immunisation. The information available is insufficient to identify the cause. Which initial interpretation best follows national AEFI surveillance principles?",
+      "o": [
+        "Timing alone confirms a vaccine product-related reaction",
+        "An event cannot be recorded until a vaccine-related cause is established",
+        "Record the event as an AEFI for investigation, with causality undetermined",
+        "Absence of a known similar reaction establishes that the event was coincidental"
+      ],
+      "a": 2,
+      "x": "A serious medical event that occurs after immunisation can be reported as an adverse event following immunisation, or AEFI, without assuming causation. Case investigation and causality assessment are separate steps.",
+      "w": [
+        "Sequence in time is necessary for a causal link but does not establish a product-related reaction.",
+        "Surveillance can record a serious event before its cause is known. Requiring a proven cause first would miss potential signals.",
+        "Lack of an established association does not prove coincidence in an individual case. Evidence about other causes still needs review."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 7, Health programmes in India (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: Indian Ministry of Health and Family Welfare, National AEFI Surveillance and Response Operational Guidelines 2024, chap. 3, PDF p. 38: https://mohfw.gov.in/sites/default/files/National%20AEFI%20Surveillance%20and%20Response%20Operational%20Guidelines%202024_0.pdf#page=38",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-imm-016-005",
+      "s": "Community Medicine",
+      "t": "Immunisation and cold chain",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A district reports 1,125 first-dose vaccinations against a target of 1,000 resident infants. A nearby clinic closed earlier that year and redirected families to the district. What is the best next step before interpreting the reported 112.5% administrative coverage?",
+      "o": [
+        "Cap the result at 100% and infer that every resident infant was reached",
+        "Reconcile residence, dose records and the target-population estimate",
+        "Classify the additional 125 doses as second doses",
+        "Use the doses administered as the denominator and certify complete coverage"
+      ],
+      "a": 1,
+      "x": "Administrative coverage compares doses recorded for the target group with the estimated size of that group. A numerator including nonresident children, duplicate or misclassified entries, or an underestimated denominator can inflate the ratio. Reconcile these inputs before drawing a conclusion about coverage among residents.",
+      "w": [
+        "Capping discards a useful data-quality signal and does not show which individual residents received a dose.",
+        "The excess is a difference between a reported count and an estimated population. It provides no evidence about dose number.",
+        "Substituting the numerator for the denominator forces a result of 100% without assessing the resident target group."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 7, Health programmes in India (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: WHO Immunization Data and Decision Making, immunization coverage administrative method, numerator and denominator bias: https://www.who.int/teams/immunization-vaccines-and-biologicals/Immunization-data-and-decision-making/global-monitoring/immunization-coverage/administrative-method",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "cm-imm-016-006",
+      "s": "Community Medicine",
+      "t": "Immunisation and cold chain",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During an Indian routine immunisation session, a child returns well after the scheduled date for the next dose in a primary series of a DTP-containing vaccine. Earlier valid doses are documented. The child remains age-eligible, has no contraindication, and meets the minimum interval since the previous dose. How should the series be handled?",
+      "o": [
+        "Repeat the first dose, since the recommended interval was missed",
+        "Repeat every prior dose before giving the next scheduled dose",
+        "Withhold the next dose until vaccine-specific antibody titres are available",
+        "Give the next required dose and count the earlier valid doses"
+      ],
+      "a": 3,
+      "x": "The Indian routine immunisation manual advises continuing a delayed series with the next required dose. Earlier valid doses are retained. Future visits can be planned using the applicable schedule and dose intervals.",
+      "w": [
+        "A delay beyond the recommended interval does not invalidate an earlier valid first dose.",
+        "Documented valid doses already count towards the series. Repeating them is not required solely because of the delay.",
+        "Routine antibody testing is not required solely because a documented, otherwise eligible child returned late."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "K. Park, Park’s Textbook of Preventive and Social Medicine, 25th ed., ch. 7, Health programmes in India (chapter alignment): https://libopac.nimhans.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=129839. Fact check: Indian Ministry of Health and Family Welfare, Routine Immunization Manual for Health Workers, Conducting the routine immunization session, PDF p. 143: https://www.mohfw.gov.in/sites/default/files/Routine%20Immunization%20Manual%20For%20Health%20Workers.pdf#page=143",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    }
+  ]
+}
