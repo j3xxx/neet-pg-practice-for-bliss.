@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import fs from "node:fs";
+import { SimilarQuestionIndex } from "./lib/similar-question-index.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -15,24 +16,15 @@ const errors = [];
 const warnings = [];
 const ids = new Map();
 const stems = new Map();
-const similarQuestions = new Map();
+const similarQuestions = new SimilarQuestionIndex();
 const parsedBatches = [];
 const readJson = file => JSON.parse(fs.readFileSync(file, "utf8"));
 const normalize = value => String(value ?? "").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 
 function checkSimilarQuestion(q, at, stem, answer) {
-  const terms = new Set(stem.split(" ").filter(term => term.length > 2));
-  if (terms.size < 6 || !answer) return;
-  const groupKey = JSON.stringify([q.s, answer]);
-  const group = similarQuestions.get(groupKey) ?? [];
-  for (const previous of group) {
-    if (stem === previous.stem) continue;
-    const overlap = [...terms].filter(term => previous.terms.has(term)).length;
-    const similarity = overlap / (previous.terms.size + terms.size - overlap);
-    if (similarity >= 0.7) warnings.push(at + " possible paraphrase of " + previous.at);
+  for (const previous of similarQuestions.add(q.s, answer, stem, at)) {
+    warnings.push(at + " possible paraphrase of " + previous);
   }
-  group.push({ at, stem, terms });
-  similarQuestions.set(groupKey, group);
 }
 
 function validateBatch(file, manifestEntry) {
