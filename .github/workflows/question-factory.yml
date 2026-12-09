@@ -1,0 +1,43 @@
+name: BLISS Question Factory
+on:
+  pull_request:
+    paths:
+      - 'scripts/export-question-pdfs.py'
+      - 'scripts/question-factory-requirements.txt'
+      - '.github/workflows/question-factory.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'question-bank/manifest.json'
+      - 'question-bank/batches/**'
+      - 'scripts/export-question-pdfs.py'
+      - '.github/workflows/question-factory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: question-factory-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate registered question bank
+        run: node scripts/validate-question-bank.mjs
+      - name: Install PDF dependencies
+        run: python -m pip install -r scripts/question-factory-requirements.txt
+      - name: Build and verify PDFs
+        run: python scripts/export-question-pdfs.py --out factory-output --all-ready
+      - name: Save downloadable PDFs and coverage queue
+        uses: actions/upload-artifact@v4
+        with:
+          name: bliss-question-pdfs
+          path: factory-output/
+          retention-days: 7
