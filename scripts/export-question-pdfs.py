@@ -110,7 +110,7 @@ def write_pdf(questions, subject, topic, output):
         letters="ABCD"
         block=[p(f"Q{i:03d}. {q['q']}", "question")]
         block.extend(p(f"{letters[j]}. {o}", "option") for j,o in enumerate(opts))
-        block.append(p(f"Correct answer: {letters[ans]}. {opts[ans]}", "answer"))
+        block.append(p(f"Answer Q{i:03d}: {letters[ans]}. {opts[ans]}", "answer"))
         for j in range(4):
             explanation=q["x"] if j==ans else next(wrong)
             block.append(p(f"{letters[j]} {'(correct)' if j==ans else '(incorrect)'}: {explanation}", "reason"))
@@ -124,8 +124,10 @@ def write_pdf(questions, subject, topic, output):
     for i,q in enumerate(questions,1):
         if f"Q{i:03d}." not in alltext or q["id"] not in alltext:
             raise ValueError("PDF verification missing question: "+q["id"])
-    if alltext.count("Correct answer:") != len(questions):
-        raise ValueError("PDF answer count mismatch")
+    for i,q in enumerate(questions,1):
+        marker=f"Answer Q{i:03d}: {'ABCD'[q['a']]}. "
+        if alltext.count(marker)!=1:
+            raise ValueError("PDF answer marker mismatch: "+q["id"])
     return {"pages":len(reader.pages),"questions":len(questions),"sha256":hashlib.sha256(output.read_bytes()).hexdigest()}
 
 def main():
