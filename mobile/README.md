@@ -19,3 +19,6 @@ References: https://capacitorjs.com/docs/getting-started ; https://developer.app
 
 ## Interactive practice milestone
 Three explicitly non-medical fixtures demonstrate practice, wrong-answer feedback, skipping, scoring and local-only progress. The public medical catalog remains disabled. A separate selection engine rejects unreviewed, unlicensed and duplicate questions; these client checks are defense in depth, not a substitute for server-authorised publication. No payments or account services are integrated. Demo content must be removed from the release build. Tests cover core logic; device and signed builds remain pending.
+
+## Visual system milestone
+Four hash-routed screens (Today, Subjects, Practice, Progress), a responsive bottom navigation, accessible focus indicators, reduced-motion handling and local demo statistics. Working visual identity only; trademark not checked. Practice remains non-medical; no new data collection, paid features or live-site changes. Route and DOM-contract tests are included; browser/device visual verification remains pending.
