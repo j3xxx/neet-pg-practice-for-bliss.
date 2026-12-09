@@ -1,0 +1,401 @@
+{
+  "batch_id": "draft-bacteriology-20261209-a",
+  "subject": "Microbiology",
+  "topic": "Bacteriology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "draft-bacteriology-20261209-a-catalase",
+      "s": "Microbiology",
+      "t": "Bacteriology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A blood culture yields gram-positive cocci. A colony taken from a suitable non-blood medium produces immediate bubbles on exposure to hydrogen peroxide. Which enzyme explains this finding?",
+      "o": [
+        "Catalase",
+        "Coagulase",
+        "Urease",
+        "Cytochrome oxidase"
+      ],
+      "a": 0,
+      "x": "Catalase decomposes hydrogen peroxide into water and oxygen; released oxygen produces the visible bubbles.",
+      "w": [
+        "Coagulase is associated with plasma clotting and does not explain peroxide decomposition.",
+        "Urease hydrolyses urea and increases pH through ammonia production.",
+        "Oxidase detects a respiratory electron transport enzyme rather than this peroxide reaction."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK470553/ | independently authored educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-bacteriology-20261209-a-novobiocin",
+      "s": "Microbiology",
+      "t": "Bacteriology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A young adult with cystitis has a urinary isolate of gram-positive cocci that is catalase positive, coagulase negative and resistant to novobiocin. Which species is classically suggested?",
+      "o": [
+        "Staphylococcus epidermidis",
+        "Staphylococcus saprophyticus",
+        "Staphylococcus aureus",
+        "Streptococcus agalactiae"
+      ],
+      "a": 1,
+      "x": "S. saprophyticus is a coagulase-negative staphylococcus associated with cystitis and classically shows novobiocin resistance.",
+      "w": [
+        "S. epidermidis is usually novobiocin susceptible and is a less characteristic cause of uncomplicated cystitis.",
+        "S. aureus is generally coagulase positive, contrary to the given profile.",
+        "Group B streptococci are catalase negative, unlike the isolate described."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7602787/ | independently authored educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-bacteriology-20261209-a-optochin",
+      "s": "Microbiology",
+      "t": "Bacteriology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An alpha-haemolytic, catalase-negative isolate from sputum is susceptible to optochin and dissolves in bile. Which organism is most consistent with these findings?",
+      "o": [
+        "Enterococcus faecalis",
+        "Streptococcus mitis",
+        "Streptococcus pneumoniae",
+        "Staphylococcus epidermidis"
+      ],
+      "a": 2,
+      "x": "Pneumococci classically demonstrate alpha haemolysis, optochin susceptibility and bile solubility; the two tests together support identification.",
+      "w": [
+        "Enterococci are not classically identified by the combination of optochin sensitivity and bile solubility.",
+        "S. mitis belongs to the viridans group, which is usually optochin resistant and bile insoluble.",
+        "S. epidermidis is catalase positive and lacks the described pneumococcal phenotype."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7151863/ | independently authored educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-bacteriology-20261209-a-enterococcus",
+      "s": "Microbiology",
+      "t": "Bacteriology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A catalase-negative gram-positive coccus hydrolyses esculin in the presence of bile, is PYR positive and grows in 6.5% sodium chloride. Which organism best fits this laboratory profile?",
+      "o": [
+        "Streptococcus pneumoniae",
+        "Streptococcus gallolyticus",
+        "Streptococcus pyogenes",
+        "Enterococcus faecalis"
+      ],
+      "a": 3,
+      "x": "E. faecalis typically combines bile-esculin positivity, PYR activity and growth in 6.5% sodium chloride.",
+      "w": [
+        "Pneumococci are generally bile soluble, which is different from a positive bile-esculin hydrolysis reaction.",
+        "S. gallolyticus can hydrolyse esculin in bile but typically lacks the salt tolerance and PYR positivity of enterococci.",
+        "S. pyogenes is PYR positive but does not fit the combined bile-esculin and high-salt growth pattern."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7151863/ | independently authored educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-bacteriology-20261209-a-coagulase",
+      "s": "Microbiology",
+      "t": "Bacteriology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A tube coagulase test is performed on a catalase-positive gram-positive coccus. What endpoint indicates a positive tube test?",
+      "o": [
+        "Formation of a plasma clot",
+        "Production of indole from tryptophan",
+        "Acidification of urea-containing medium",
+        "Reduction of nitrate to nitrite"
+      ],
+      "a": 0,
+      "x": "Free coagulase activates prothrombin to form a complex that converts fibrinogen into fibrin, resulting in plasma clotting.",
+      "w": [
+        "Indole production is assessed in a separate biochemical test and is unrelated to coagulation.",
+        "Urease produces ammonia and alkalinisation, rather than the plasma clot used in a coagulase test.",
+        "Nitrate reduction measures a different metabolic pathway and is not a coagulase endpoint."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK8448/ | independently authored educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-bacteriology-20261209-a-lactose",
+      "s": "Microbiology",
+      "t": "Bacteriology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A urine culture on MacConkey agar yields distinctly pink colonies of gram-negative rods. Which metabolic property most directly accounts for the colour?",
+      "o": [
+        "Hydrogen sulfide production",
+        "Acid production from lactose fermentation",
+        "Hydrolysis of esculin",
+        "Urea hydrolysis"
+      ],
+      "a": 1,
+      "x": "Lactose fermentation produces acid, changing the neutral red indicator and causing pink colonies on MacConkey agar.",
+      "w": [
+        "Hydrogen sulfide is detected by dark precipitate formation in suitable iron-containing media.",
+        "Esculin hydrolysis is detected by darkening in suitable ferric-ion-containing media.",
+        "Urea hydrolysis generates ammonia and alkalinisation, not the acid-dependent pink reaction in this medium."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7602787/ | independently authored educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-bacteriology-20261209-a-oxidase",
+      "s": "Microbiology",
+      "t": "Bacteriology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A non-lactose-fermenting gram-negative rod is oxidase positive. Which of the following common bacterial species is most compatible with this combination?",
+      "o": [
+        "Escherichia coli",
+        "Klebsiella pneumoniae",
+        "Pseudomonas aeruginosa",
+        "Proteus mirabilis"
+      ],
+      "a": 2,
+      "x": "P. aeruginosa is a non-fermenting gram-negative rod that is generally oxidase positive.",
+      "w": [
+        "E. coli is typically oxidase negative and ferments lactose.",
+        "K. pneumoniae is typically oxidase negative and lactose fermenting.",
+        "P. mirabilis is a non-lactose fermenter but is ordinarily oxidase negative."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7602787/ | independently authored educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-bacteriology-20261209-a-indole",
+      "s": "Microbiology",
+      "t": "Bacteriology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two oxidase-negative, lactose-fermenting urinary isolates are being differentiated. One is indole positive and motile; the other is nonmotile and indole negative. Which species best fits the first isolate?",
+      "o": [
+        "Klebsiella pneumoniae",
+        "Klebsiella oxytoca",
+        "Shigella sonnei",
+        "Escherichia coli"
+      ],
+      "a": 3,
+      "x": "E. coli commonly exhibits motility, indole production and lactose fermentation, matching the combined profile.",
+      "w": [
+        "K. pneumoniae is generally nonmotile and indole negative.",
+        "K. oxytoca is usually indole positive but nonmotile, so it does not fit both findings.",
+        "S. sonnei is nonmotile and not a typical rapid lactose fermenter."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7602787/ | independently authored educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-bacteriology-20261209-a-urease",
+      "s": "Microbiology",
+      "t": "Bacteriology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with recurrent urinary infection develops a struvite calculus. Which bacterial metabolic activity most directly contributes to the alkaline urine that promotes this type of stone?",
+      "o": [
+        "Urea hydrolysis with ammonia production",
+        "Lactose fermentation with acid production",
+        "Catalase-mediated peroxide decomposition",
+        "Coagulase-mediated fibrin formation"
+      ],
+      "a": 0,
+      "x": "Urease generates ammonia from urea, increasing urinary pH and favouring precipitation of magnesium ammonium phosphate.",
+      "w": [
+        "Lactose fermentation produces acidic products, which do not account for this alkalinisation.",
+        "Catalase breaks down peroxide and does not generate the ammonia responsible for this mechanism.",
+        "Coagulase promotes clot formation and is not a urinary pH mechanism."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7602787/ | independently authored educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-bacteriology-20261209-a-bile-esculin",
+      "s": "Microbiology",
+      "t": "Bacteriology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A bile-esculin agar plate inoculated with an isolate turns dark around the colonies. Which event explains the diagnostic colour change?",
+      "o": [
+        "Oxidation of tetramethyl-p-phenylenediamine",
+        "Reaction of hydrolysed esculin products with ferric ions",
+        "Precipitation of fibrinogen",
+        "Fermentation of mannitol with acid release"
+      ],
+      "a": 1,
+      "x": "Hydrolysis produces esculetin, which complexes with ferric ions to form the dark reaction product.",
+      "w": [
+        "Oxidase reagents can turn purple but are not the indicator system in bile-esculin agar.",
+        "Fibrinogen conversion is relevant to coagulase testing rather than esculin hydrolysis.",
+        "Mannitol fermentation can change a pH indicator but is not responsible for the characteristic blackening."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7173597/ | independently authored educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-bacteriology-20261209-a-capsule",
+      "s": "Microbiology",
+      "t": "Bacteriology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A pneumococcal isolate loses its surface polysaccharide capsule while other major characteristics remain unchanged. Which virulence-related function is most directly diminished?",
+      "o": [
+        "Catalase-mediated peroxide detoxification",
+        "Coagulase-mediated plasma clotting",
+        "Resistance to opsonisation and phagocytosis",
+        "Synthesis of mycolic acids"
+      ],
+      "a": 2,
+      "x": "The polysaccharide capsule helps pneumococci evade efficient opsonophagocytic clearance; loss of the capsule increases susceptibility to this defence.",
+      "w": [
+        "Pneumococci are catalase negative and their capsule is not a catalase enzyme.",
+        "Coagulase is associated with certain staphylococci rather than the pneumococcal capsule.",
+        "Mycolic acids are associated with the cell envelope of organisms such as mycobacteria, not the pneumococcal capsule."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK470553/ | independently authored educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-bacteriology-20261209-a-biofilm",
+      "s": "Microbiology",
+      "t": "Bacteriology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with a prosthetic device develops recurrent infection with coagulase-negative staphylococci. Which bacterial property best explains persistence on the implanted material despite intermittent antibiotic exposure?",
+      "o": [
+        "Obligate intracellular replication",
+        "Formation of acid-fast cell walls",
+        "Conversion into endospores",
+        "Adhesion and biofilm formation"
+      ],
+      "a": 3,
+      "x": "Adherence and formation of a protective extracellular biofilm on foreign material promote persistence and reduced susceptibility to clearance.",
+      "w": [
+        "Coagulase-negative staphylococci can grow extracellularly and do not require intracellular replication.",
+        "Staphylococci lack the mycolic-acid-rich envelope characteristic of acid-fast bacteria.",
+        "Staphylococci are not endospore-forming bacteria."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK8448/ | independently authored educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ],
+  "audit": {
+    "stage": "author screening complete; independent review pending",
+    "source": "New questions authored from standard clinical microbiology references; no MedMCQA question text used",
+    "priority": "MedMCQA aggregate scan and registered coverage gap (Bacteriology had zero exact-topic records)",
+    "duplicate_scope": "Compared concepts with seven registered Microbiology records; full registered/embedded/staging checks outstanding."
+  }
+}
