@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 1887,
+  "draft_candidates": 1982,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -573,6 +573,16 @@
       "permission_verified": false,
       "medical_review_status": "pending",
       "question_count": 297
+    },
+    {
+      "batch_id": "draft-physiology-owner100-20261209",
+      "path": "question-bank/batches/draft-physiology-owner100-20261209.json",
+      "subject": "Physiology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 95
     }
   ],
   "policy": {
