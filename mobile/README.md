@@ -25,3 +25,6 @@ Four hash-routed screens (Today, Subjects, Practice, Progress), a responsive bot
 
 ## Reference-led design revision
 Dark default with an optional persistent light theme; high-contrast lemon, cyan, mint and lilac cards; editorial headings, circular arrows, compact floating navigation, and actual local demo coverage (no fabricated chart or cohort data). Subject selection still awaits public content clearance. This revision changes the public mobile preview only; native and browser visual testing are still pending.
+
+## Public catalog and account preparation
+Added a fail-closed release packet validator, synthetic tests, and an unapplied SQL migration for isolated student progress. No medical items were approved, copied, or released; no account service is connected. All review and rights record IDs require independent verification. The preview still uses only its non-medical demo and keeps purchases disabled.
