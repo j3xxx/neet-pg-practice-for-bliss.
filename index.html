@@ -851,6 +851,7 @@ try{
 }
 const PRACTICE_SET_SIZE=20;
 let practiceSetKey=null,practiceSetSize=null;
+let catReactionState={correct:0,wrong:0,best:0};
 let view="practice",pool=bank.slice(0,PRACTICE_SET_SIZE),index=0,chosen=null,answered=false,session=0,startedAt=null,timerInt=null,runAnswered=0,runCorrect=0;
 const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const PONNU_SUPABASE_CONFIG={url:"https://smnikuwcjoemszchzdhn.supabase.co",key:"sb_publishable_T85pCwu08EAp5GC6pa7XaA__bhYLRnk"};
@@ -995,6 +996,28 @@ $("bookmarkBtn").textContent=saved.bookmarks.includes(x.id)?"★ Bookmarked":"�
 function practiceOptionLabel(question, index){
  return String.fromCharCode(65+index)+". "+question.o[index];
 }
+const STUDY_CAT_DECKS={"pleased":["Purr. That answer was clean.","One mark for you, one imaginary treat for me.","That neuron deserves a tiny paw shake.","Good choice. I hereby approve this human.","See? The distractors aren't that charming.","I didn't even have to raise an eyebrow.","Nicely done, future doctor. Back to hunting marks.","Consider that a certified cat-approved answer.","You read the stem properly. Miracles do happen.","The syllabus just lost a small argument.","My tail approves of this decision.","That answer gets a little happy paw tap."],"streak":["Wait, are we actually cooking now?","I'm beginning to suspect you read the textbook.","Three brain cells? No, a whole committee.","The correct answers are lining up to meet you.","Keep going. I'm getting emotionally invested.","Even my whiskers are impressed.","The distractors are developing trust issues.","That was too smooth. Who trained you?","The answer key is reconsidering its career.","You and the syllabus are finally on speaking terms.","Don't let this streak get distracted by a shiny option.","My tiny paws are doing a victory dance."],"fire":["Okay, doctor. Save some marks for the rest of the planet.","I'm witnessing academic witchcraft from my little cat bed.","The examiner has left the group chat.","The syllabus is filing for emotional damages.","I was prepared to roast you. How inconvenient.","My tail is officially a celebration flag.","The distractors are requesting a transfer.","Someone bring this human a tiny crown.","This is the part where the question bank starts sweating.","Excuse me, are you secretly the answer key?","Your neurons are doing overtime without a salary.","At this point I'm just here for moral support and snacks."],"tease":["Ponnu, that option had no business being that convincing.","My paw was hovering over the right answer. Yours took a detour.","That distractor gave you a fake location pin.","You picked a red flag with impressive confidence.","I blinked once and you adopted the wrong option.","The textbook called. It would like its concept back.","That answer has been sent to the tiny cat court.","The distractor's acting career is going beautifully.","You gave the examiner a plot twist instead of an answer.","That option belongs in the litter tray, not the answer key.","I love you, human, but that option was doing too much.","The right answer was literally sitting there purring."],"sideeye":["Two wrong turns? This is a quiz, not a road trip.","I'm giving those distractors the longest side-eye.","The wrong options have formed a little fan club.","Let's evict that misconception from your brain.","My whiskers sensed the trap. Yours were on holiday.","The answer key and I need a private discussion.","The textbook is open. The distractions can wait.","That guess needs a fact-check and a cup of tea.","Your revision notes are calling. Pick up.","The distractor is getting far too comfortable.","Okay, we are officially investigating this concept.","Even my imaginary kittens would like a rematch."],"rescue":["Enough drama. One concept at a time, human.","Come here. Read the explanation with me before the next question.","I'm putting the roasting paws away for a minute.","This is practice, not judgment day. Let's fix the confusing bit.","Three misses means we've found something worth revising.","No rushing. Find the clue you missed and try again.","The question bank won a round. It hasn't won the exam.","A tiny study break is permitted by cat law.","I'm still on your team. Read the rationale slowly.","Let's turn this mistake streak into a comeback story.","One clear concept is worth more than five rushed guesses.","I'm sitting right here while you work it out."],"comeback":["THERE she is. The comeback cat approves.","The distractors thought they had you. Plot twist!","A correct answer after a miss? That's the spirit.","Look at you taking the mark back.","My little paws are applauding that recovery.","The wrong-answer era has been cancelled.","The concept finally clicked. Keep that feeling.","See? One question at a time works.","That was a proper comeback, doctor.","The textbook and I are pleased with this development.","The next mark is waiting. Go get it.","Back on track. I'm keeping the treats warm."]};
+function studyCatStep(state,ok){
+ const priorWrong=state.wrong;
+ if(ok){state.correct++;state.wrong=0;state.best=Math.max(state.best,state.correct);}
+ else{state.correct=0;state.wrong++;}
+ const mood=ok?(state.correct>=5?"fire":state.correct>=3?"streak":priorWrong>0?"comeback":"pleased"):(state.wrong>=3?"rescue":state.wrong===2?"sideeye":"tease");
+ return {mood,streak:state.correct,misses:state.wrong};
+}
+function studyCatAvatar(mood){
+ const happy=["pleased","streak","fire","comeback"].includes(mood);
+ const side=mood==="sideeye"||mood==="tease", rescue=mood==="rescue";
+ const eyes=happy?'<path d="M19 29q4-6 8 0m10 0q4-6 8 0" fill="none" stroke="#e9d98a" stroke-width="2.8" stroke-linecap="round"/>':side?'<path d="M18 26l10 3m8 0l10-3" stroke="#e9d98a" stroke-width="2.8" stroke-linecap="round"/><circle cx="24" cy="31" r="2" fill="#e9d98a"/><circle cx="40" cy="31" r="2" fill="#e9d98a"/>':'<ellipse cx="24" cy="29" rx="3" ry="4" fill="#e9d98a"/><ellipse cx="40" cy="29" rx="3" ry="4" fill="#e9d98a"/>';
+ const mouth=happy?'<path d="M27 36q5 7 10 0" fill="none" stroke="#f1a9b9" stroke-width="2" stroke-linecap="round"/>':'<path d="M27 38q5-2 10 0" fill="none" stroke="#f1a9b9" stroke-width="2" stroke-linecap="round"/>';
+ const flair=mood==="fire"||mood==="streak"?'<path d="M32 4l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#f5c56b"/>':rescue?'<path d="M49 11c-5-5-11 2 0 10 11-8 5-15 0-10z" fill="#f2a8bb"/>':'';
+ return '<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="30" fill="#253238"/><path d="M13 25L12 9l17 12M51 25l1-16-17 12" fill="#34383f" stroke="#454a50" stroke-width="1.5" stroke-linejoin="round"/><path d="M17 16l1 9 7-4m22-5-1 9-7-4" fill="#ad7588"/><ellipse cx="32" cy="34" rx="23" ry="20" fill="#34383f"/><path d="M14 40l-7-2m7 6l-7 1m43-5l7-2m-7 6l7 1" stroke="#92969b" stroke-width="1.4" stroke-linecap="round"/>'+eyes+'<path d="M29 33h6l-3 3z" fill="#f1a9b9"/>'+mouth+'<path d="M21 49q11-6 22 0" stroke="#b4c8bb" stroke-width="3" stroke-linecap="round"/>'+flair+'</svg>';
+}
+function renderStudyCat(reaction,correct){
+ const r=typeof reaction==="object"&&reaction?reaction:{mood:correct?"pleased":"tease",message:reaction};
+ const mood=Object.hasOwn(STUDY_CAT_DECKS,r.mood)?r.mood:(correct?"pleased":"tease");
+ const status=r.streak>=2?r.streak+" correct in a row":r.misses>=2?r.misses+" missed in a row":r.mood==="comeback"?"Comeback mode":r.label||"";
+ return '<div class="study-cat-reaction cat-'+mood+'"><span class="study-cat-avatar">'+studyCatAvatar(mood)+'</span><div class="study-cat-copy"><div class="study-cat-name">Pussy <span>· Study cat</span></div>'+(status?'<span class="study-cat-streak">'+esc(status)+'</span>':'')+'<p class="study-cat-message">'+esc(r.message||(correct?"Nicely done, Ponnu!":"The distractor got you this time."))+'</p></div></div>';
+}
 function renderPracticeFeedback(question, picked, reaction){
  const correct=picked===question.a;
  const result=correct?"Correct":"Incorrect";
@@ -1012,7 +1035,7 @@ function renderPracticeFeedback(question, picked, reaction){
   :notes.filter(note=>typeof note==="string"&&note.trim()).map(note=>'<li><p>'+esc(note)+'</p></li>');
  $("explanation").innerHTML='<section class="practice-feedback" aria-labelledby="practiceFeedbackTitle">'+
   '<h4 id="practiceFeedbackTitle" class="practice-answer-result '+(correct?'is-correct':'is-incorrect')+'">'+result+'</h4>'+
-  '<p class="practice-reaction '+(correct?'reaction-correct':'reaction-incorrect')+'">'+esc(reaction||(correct?"Nicely done, Ponnu!":"The distractor got you this time. 😭"))+'</p>'+
+  renderStudyCat(reaction,correct)+
   '<p class="practice-correct-option"><strong>Correct answer</strong> '+esc(rightAnswer)+'</p>'+
   (correct?'':'<p class="practice-chosen-option"><strong>Your choice</strong> '+esc(chosenAnswer)+'</p>')+
   '<p class="practice-answer-reason">'+esc(question.x)+'</p>'+
@@ -1052,7 +1075,9 @@ const cheers=[
 const roasts=["Ponnu… that answer needs a little parental guidance. 😭","The distractor distracted you. It literally did its job. 💀","That option was confidently incorrect. A little too relatable. 😂","The correct answer was practically sending you a location pin. 📍","Your brain opened 17 tabs and chose the wrong one. 🧠","That answer has been referred to the revision department. 📝","The examiner just whispered, ‘Are you sure?’ 😭","Not a disaster. Just a tiny plot twist in your academic arc. 🎬","That option needs to sit in the corner and think about what it did. 😂","Ponnu, the question was testing knowledge, not creativity. 🎨","A bold choice. The textbook would like a word. 📚","That answer took a wrong turn at the medulla. 🧭","Your neurons went on an unscheduled coffee break. ☕","The correct option was right there doing jazz hands. 🙌","Let's not let that distractor gaslight us. 😭","A small wobble. We bounce back like a reflex arc. ⚡","That answer needs a second opinion. Preferably from the notes. 🩺","You just gave the examiner a new story to tell. 😂","The concept slipped out for snacks. Let's bring it back. 🍪","That option is now on the watchlist. 👀","The brain said ‘trust me’ and then did this. 💀","This is why we revise, not why we panic. Deep breath. 🌿","Your answer has entered its villain era. Let's redeem it. 😭","The distractor deserves an award for misleading you. 🏆","A little academic turbulence. Fasten your seatbelt. ✈️","That choice was as useful as a stethoscope on a potato. 🥔","The correct answer is filing a missing-person report. 😂","We don't need drama, Ponnu. We need the concept. 😌","That option was a red flag and you still swiped right. 🚩","The question set a trap. You brought a picnic. 😭","That answer needs a patch update. Version 2.0 incoming. 💻","A wrong turn, not a wrong destination. Keep learning. 🧭","The textbook just closed itself for a moment. 📕","You and that option need some distance. Immediately. 😂","The concept is not difficult, it's just playing hard to get. 🙃","That answer belongs in the museum of almost. 🏛️","The examiner's eyebrow just went up. Both of them. 😭","No shame. But let's never introduce that answer again. 🤝","Your logic took a scenic route through another subject. 🚌","That option was giving confidence without qualifications. 💅","A tiny miss. A massive comeback loading… ⏳","The correct answer was waving like it was at an airport. 👋","That was not the vibe, but the explanation will be. 😌","The distractor got a free ride. Don't let it happen twice. 🚕","Your memory briefly went into airplane mode. 📵","Even the mnemonic is asking what happened. 😭","That option has been escorted out of the exam hall. 🚪","Ponnu, we can fix this. Unlike that option's reputation. 😂","The concept called. It wants five minutes of your attention. 📞","That was a plot twist written by the wrong department. 🎭","The answer key needs a moment after seeing that. 💀","You picked the decoy. Happens to the best of us. 🪤","That choice was allergic to the correct explanation. 🤧","Your brain deserves a reboot and a snack. 🔄","The wrong answer has left the chat. We move. 🚶‍♀️","That option was not even in the same chapter emotionally. 😭","A little miss today saves a big mistake in the exam. ❤️","The concept is waving from the revision list. Go say hi. 👋","That answer was sponsored by overthinking. 😂","Not quite, future doc. Let's make this one stick. 🩹","The distractor won a round, not the whole match. 🥊","A wrong click, not a wrong career. Keep going. ❤️","That option is doing too much. Let's choose facts. 🧾","Your brain briefly chose chaos. Very human. 😭","The question asked medicine; your answer gave fan fiction. 📖","A gentle roast, followed by a very useful explanation. 😌","That was a guess with main-character confidence. 🎬","The concept has requested a rematch tomorrow. 📅","We found a weak spot. That's actually useful data. 🎯","That option needs to be unfollowed. Immediately. 😂","The answer was not medically indicated. 🚑","A little detour before the correct diagnosis. 🩺","The distractor got you this time. It won't get you twice. 👀","That answer has been sent for peer review. 🧐","Your brain said ‘close enough’. The exam says ‘nope’. 😭","No spiralling. Read the explanation and steal the mark next time. 💪","The question won this round. You're still in the game. 🏁","That option was a jump scare. Let's recover. 😭","Even your future self is asking you to revise this. 😂","The wrong option has been politely asked to leave. 🚪","One miss closer to knowing it properly. That's the deal. ❤️"];
 const positive=reactionVariants(["Clean answer, doctor.","The answer key approves.","That concept is behaving.","Another mark secured.","Nicely reasoned.","The distractors have been dismissed.","A tidy little win.","That was a solid call.","The textbook agrees.","One more concept conquered."],["Next challenge?","Keep the momentum.","On to the next one.","That deserves a tiny victory dance.","Bank that confidence.","No unnecessary drama.","The revision is paying off.","A good reason to smile.","Keep building on it.","The syllabus can wait its turn.","Nice work, Ponnu.","One step at a time.","Let that one stick.","Take the win.","More of that, please.","A little progress adds up.","The next mark awaits.","That's the spirit.","Carry that focus forward.","Well played."]);
 const gentle=reactionVariants(["That distractor deserves an acting award.","The answer key has a different plot.","A sneaky option won this round.","The question pulled a little prank.","That choice has been sent back to the notes.","The distractor's campaign ends here.","A small detour in the syllabus.","The correct option gets the final word.","That option is off the guest list.","A plot twist, not a catastrophe."],["Read the rationale and move on.","Save the distinction for revision.","The explanation is the comeback.","Spot the clue next time.","One useful lesson earned.","Give the concept another look.","No need to rush the next one.","Compare the two closest options.","Make a mental note of the trap.","Next question, fresh start.","A rematch belongs in revision.","The mark can be won next time.","Focus on the key distinction.","Check what the stem actually asks.","Keep the takeaway, ditch the distractor.","A good moment to revisit the basics.","Let the explanation settle.","Keep going at your pace.","The lesson matters more than the miss.","Now we know what to review."]);
-const reaction=takeUnseenReaction(ok?"correct":"incorrect",ok?[...cheers,...positive]:roasts);
+const cat=studyCatStep(catReactionState,ok);
+const lines=cat.mood==="pleased"?[...STUDY_CAT_DECKS.pleased,...cheers,...positive]:cat.mood==="tease"?[...STUDY_CAT_DECKS.tease,...roasts]:STUDY_CAT_DECKS[cat.mood];
+const reaction={...cat,message:takeUnseenReaction("study-cat-"+cat.mood,lines)};
 renderPracticeFeedback(x,i,reaction);$("nextBtn").disabled=false;$("nextBtn").textContent=index===pool.length-1?"Finish set ✓":"Next question →"}
 function fmtTime(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
 function stopTimer(){if(timerInt){clearInterval(timerInt);timerInt=null}if(startedAt){let elapsed=Math.floor((Date.now()-startedAt)/1000);$("timer").textContent=fmtTime(elapsed)}startedAt=null}
@@ -1080,9 +1105,11 @@ function finishSet(){
  }
  const remaining=view==="practice"&&practiceSetKey!==null?unseenPracticeQuestions(filterPracticeQuestions(readPracticeFilters()),practiceSetKey).length:null;
  const nextSetLabel=remaining===null?"Another set ↻":remaining>0?"Next set · "+Math.min(PRACTICE_SET_SIZE,remaining)+" questions →":"All questions seen ✓";
+ const finishMood=!total?"rescue":misses===0?"fire":misses<=2?"pleased":misses<=5?"tease":misses<=9?"sideeye":"rescue";
+ const catSummary=renderStudyCat({mood:finishMood,label:"Best streak: "+catReactionState.best,message},misses===0&&total>0);
  const remainingNote=remaining===null?"":'<p class="finish-coach-line">'+remaining+' unseen questions remaining in this selection.</p>';
  $("qMeta").innerHTML='<span class="tag">SET COMPLETE</span><span class="tag gold">'+total+' answered</span><span class="tag">'+misses+' mistakes</span>';
- $("qText").innerHTML='<div class="finish-card"><h3>'+heading+'</h3><p>'+message+'</p><div class="finish-stats"><div><strong>'+correct+'/'+total+'</strong><span>CORRECT</span></div><div><strong>'+accuracy+'</strong><span>ACCURACY</span></div><div><strong>'+misses+'</strong><span>MISTAKES</span></div></div>'+(coachLine?'<p class="finish-coach-line">'+coachLine+'</p>':"")+remainingNote+'<div class="finish-actions"><button class="btn" id="againBtn" '+(remaining===0?'disabled':'')+'>'+esc(nextSetLabel)+'</button><button class="btn secondary" id="reviewBtn">Review mistakes</button><button class="btn secondary" id="practiceAgainBtn">Back to practice</button></div></div>';
+ $("qText").innerHTML='<div class="finish-card"><h3>'+esc(heading)+'</h3>'+catSummary+'<div class="finish-stats"><div><strong>'+correct+'/'+total+'</strong><span>CORRECT</span></div><div><strong>'+accuracy+'</strong><span>ACCURACY</span></div><div><strong>'+misses+'</strong><span>MISTAKES</span></div></div>'+(coachLine?'<p class="finish-coach-line">'+coachLine+'</p>':"")+remainingNote+'<div class="finish-actions"><button class="btn" id="againBtn" '+(remaining===0?'disabled':'')+'>'+esc(nextSetLabel)+'</button><button class="btn secondary" id="reviewBtn">Review mistakes</button><button class="btn secondary" id="practiceAgainBtn">Back to practice</button></div></div>';
  $("options").innerHTML="";$("explanation").innerHTML="";$("practiceAnswerStatus").textContent="";$("nextBtn").disabled=true;$("nextBtn").textContent="Set complete";$("skipBtn").disabled=true
 }
 function startFreshSet(mode){setView(mode==="challenge"?"challenge":"practice");}
@@ -1095,6 +1122,7 @@ function unseenPracticeQuestions(matching,key){
  return matching.filter(question=>!seen.has(String(question.id)));
 }
 function resetPracticeRun(){
+ catReactionState={correct:0,wrong:0,best:0};
  index=0;
  runAnswered=0;
  runCorrect=0;
@@ -1136,6 +1164,7 @@ function showPracticeQuestion(){
 }
 function next(){
  if(!current())return;
+ if(!answered){catReactionState.correct=0;catReactionState.wrong=0;}
  if(index<pool.length-1){
   index++;
   showPracticeQuestion();
@@ -1536,7 +1565,7 @@ $("search").addEventListener("input",()=>{
  },250);
 });
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";if(b.dataset.view!=="mock"&&mockTimer){clearInterval(mockTimer);mockTimer=null;mockSubmitted=true}setView(b.dataset.view)});
-$("resetBtn").onclick=()=>{session=0;runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";updateStats();if(view==="challenge")startFreshSet("challenge");else{index=0;renderQuestion()}};
+$("resetBtn").onclick=()=>{catReactionState={correct:0,wrong:0,best:0};session=0;runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";updateStats();if(view==="challenge")startFreshSet("challenge");else{index=0;renderQuestion()}};
 let practiceBankLoadState="loading";
 async function fetchPracticeJSON(path){
  let lastError;
@@ -3168,6 +3197,22 @@ body:has(#blissDashboard:not(.hidden)) #blissAiLauncher {visibility:hidden}
 .practice-position-rail::-webkit-progress-bar{background:var(--mood-line,var(--line))}
 .practice-position-rail::-webkit-progress-value{background:currentColor}
 .practice-position-rail::-moz-progress-bar{background:currentColor}
+
+#practiceView .study-cat-reaction{display:flex;align-items:flex-start;gap:12px;text-align:left;margin:10px 0 16px;padding:12px;border-radius:16px;border:1px solid rgba(180,200,187,.25);background:rgba(180,200,187,.07);color:inherit;min-width:0}
+#practiceView .study-cat-avatar{width:54px;height:54px;flex:0 0 54px;display:block;pointer-events:none;animation:study-cat-pop .25s ease-out}
+#practiceView .study-cat-avatar svg{display:block;width:100%;height:100%}
+#practiceView .study-cat-copy{flex:1;min-width:0}
+#practiceView .study-cat-name{font-size:13px;font-weight:750;color:var(--text,#e7ece9);margin-bottom:4px}
+#practiceView .study-cat-name span{font-weight:500;color:var(--muted,#9ba7a4)}
+#practiceView .study-cat-streak{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.02em;color:inherit;opacity:.85;margin-bottom:5px}
+#practiceView .study-cat-reaction .study-cat-message{margin:0;color:inherit;font-size:15px;font-weight:650;line-height:1.45;overflow-wrap:anywhere}
+#practiceView .study-cat-reaction.cat-pleased,#practiceView .study-cat-reaction.cat-streak,#practiceView .study-cat-reaction.cat-comeback{border-color:rgba(52,211,153,.35);background:rgba(52,211,153,.08);color:#69d8ae}
+#practiceView .study-cat-reaction.cat-fire{border-color:rgba(245,197,107,.4);background:rgba(245,197,107,.09);color:#f5c56b}
+#practiceView .study-cat-reaction.cat-tease,#practiceView .study-cat-reaction.cat-sideeye{border-color:rgba(251,113,133,.3);background:rgba(251,113,133,.07);color:#fda4af}
+#practiceView .study-cat-reaction.cat-rescue{border-color:rgba(164,176,230,.35);background:rgba(164,176,230,.08);color:#c6ccf7}
+@keyframes study-cat-pop{from{transform:scale(.85);opacity:.65}to{transform:scale(1);opacity:1}}
+@media(prefers-reduced-motion:reduce){#practiceView .study-cat-avatar{animation:none}}
+@media(max-width:390px){#practiceView .study-cat-avatar{width:46px;height:46px;flex-basis:46px}#practiceView .study-cat-reaction{gap:9px;padding:10px}}
 </style>
 </body>
 </html>
