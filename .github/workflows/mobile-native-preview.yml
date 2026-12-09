@@ -38,7 +38,27 @@ jobs:
       - name: Generate Android wrapper and compile debug APK
         run: |
           npx --no-install cap add android
-          sdkmanager "platforms;android-36" "build-tools;36.0.0"
+          export ANDROID_HOME="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          export ANDROID_SDK_ROOT="$ANDROID_HOME"
+          echo "ANDROID_HOME=$ANDROID_HOME" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$ANDROID_HOME" >> "$GITHUB_ENV"
+          # Hosted runners already include many SDK components. Only install missing ones.
+          if [[ ! -f "$ANDROID_HOME/platforms/android-36/android.jar" || ! -x "$ANDROID_HOME/build-tools/36.0.0/apksigner" ]]; then
+            manager="$(command -v sdkmanager || true)"
+            if [[ -z "$manager" ]]; then
+              manager="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+            fi
+            if [[ ! -x "$manager" ]]; then
+              manager="$(find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager -print -quit 2>/dev/null || true)"
+            fi
+            if [[ ! -x "$manager" ]]; then
+              echo "::error::Android SDK command-line tools are missing under $ANDROID_HOME"
+              exit 1
+            fi
+            "$manager" --sdk_root="$ANDROID_HOME" "platforms;android-36" "build-tools;36.0.0"
+          fi
+          test -f "$ANDROID_HOME/platforms/android-36/android.jar"
+          test -x "$ANDROID_HOME/build-tools/36.0.0/apksigner"
           cd android
           bash gradlew --no-daemon assembleDebug
       - name: Verify and stage debug-only APK
