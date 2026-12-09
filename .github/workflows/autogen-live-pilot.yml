@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   pilot:
-    if: github.event.before == 'bfe3a1713619470d5992feff7380938233ac98ad' && github.run_attempt == 1
+    if: github.event.before == 'a178390acb336640da63f378163623a6fab25d1d' && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
@@ -47,6 +47,10 @@ jobs:
           const safe={newDrafts:r.newDrafts,requestsUsed:r.requestsUsed,stopped:r.stopped,elapsedSeconds:(Date.now()-start)/1000,results:r.results.map(x=>({job:x.job,accepted:x.accepted,rejected:x.rejected,error:x.error?(/^(Gemini HTTP \d+|Finish reason: [A-Z_]{1,40}|No response parts|Invalid response JSON|Expected exactly one question per assigned concept)$/.test(x.error)?x.error:'Provider response failed validation'):undefined}))};
           fs.writeFileSync('pilot-output/pilot-result.json',JSON.stringify(safe,null,2));
           console.log(JSON.stringify(safe));
+          for(const file of fs.readdirSync('pilot-output').filter(f=>/^autogen-.*\.json$/.test(f))){
+            const a=read('pilot-output/'+file);
+            console.log(JSON.stringify({batch:a.batch_id,rejectionReasons:a.audit.rejected.map(r=>r.reason),usage:a.audit.usage}));
+          }
           if(!r.newDrafts)process.exitCode=1;
           NODE
       - name: Save pilot output for independent review
