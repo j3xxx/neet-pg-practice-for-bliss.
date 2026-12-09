@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   pilot:
-    if: github.event.before == '19b0b2999fccf319d3fddb6186d1d032559d25d3' && github.run_attempt == 1
+    if: github.event.before == 'b4d52437e75b1faae6b8e1534a52f6a073557c19' && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
@@ -23,7 +23,7 @@ jobs:
       - name: Generate one batch using free-project key
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.5-flash-lite
+          GEMINI_MODEL: gemini-3.5-flash
           BLISS_FREE_TIER_CONFIRMED: 'yes'
         run: |
           mkdir -p pilot-output
