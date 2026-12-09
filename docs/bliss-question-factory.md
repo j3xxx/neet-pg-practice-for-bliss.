@@ -1,0 +1,8 @@
+# BLISS Question Factory
+One source of truth: registered JSON. Do not generate PDF prose separately or copy external framework code.
+- `python -m pip install -r scripts/question-factory-requirements.txt`
+- `node scripts/validate-question-bank.mjs`
+- `python scripts/export-question-pdfs.py --out factory-output --subject Anatomy --topic "Head and neck"` generates a 100-question practice PDF, with all option rationales and sources.
+- `python scripts/export-question-pdfs.py --out factory-output --all-ready` builds a 100-question PDF for each sufficiently covered blueprint chapter. Each PDF is re-opened and checked for question IDs and answer count. Artifacts are available in the Question Factory GitHub Actions run for 7 days. The same registered JSON continues to serve the site; no separate upload or duplicate question generation is needed.
+- `python scripts/export-question-pdfs.py --out factory-output` generates the chapter coverage queue without PDFs. Authors should pick the highest-priority genuine gaps within their assigned subjects, inspect unmapped topics and staging before authoring, and save new original 20–25-question JSON checkpoints. Counts exclude unknown-provenance, non-permission-verified, image-based, and rejected/retired records. Unmapped entries are not silently assigned to a chapter. This queue is not the live app inventory or medical certification.
+- The workflow generates exports on main bank changes, PRs touching the exporter, or manual dispatch, using existing GitHub Actions quota. No external AI API calls, new service, or automatic licence/medical approval. Existing author agents still produce new JSON; this exporter does not generate new medical questions.
