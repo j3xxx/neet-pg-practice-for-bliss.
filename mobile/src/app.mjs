@@ -6,13 +6,19 @@ const $=id=>document.getElementById(id);
 const search=$("search"), grid=$("subjects"), count=$("count"), selection=$("selection"), view=$("practice-view");
 let selected="", session=null, progress=readProgress({getItem:k=>window.localStorage.getItem(k)});
 const storage={setItem:(k,v)=>window.localStorage.setItem(k,v)};
+const themeKey="bliss-medical.theme.v1";
+let theme="dark";
+try{if(window.localStorage.getItem(themeKey)==="light")theme="light";}catch{}
+function applyTheme(){document.documentElement.dataset.theme=theme;const b=$("theme-toggle");b.textContent=theme==="dark"?"☼":"☾";b.setAttribute("aria-pressed",String(theme==="light"));b.setAttribute("aria-label",theme==="dark"?"Switch to light theme":"Switch to dark theme");document.querySelector('meta[name="theme-color"]').setAttribute("content",theme==="dark"?"#111112":"#f4f3f0");}
+$("theme-toggle").addEventListener("click",()=>{theme=theme==="dark"?"light":"dark";applyTheme();try{window.localStorage.setItem(themeKey,theme);}catch{}});
+applyTheme();
 function element(tag,text,cls){const el=document.createElement(tag);el.textContent=text;if(cls)el.className=cls;return el;}
 function button(text,fn,cls="secondary"){const b=element("button",text,cls);b.type="button";b.addEventListener("click",fn);return b;}
 function renderSubjects(){
  const results=filterSubjects(search.value); count.textContent=results.length+" subjects";
- grid.replaceChildren(...results.map(subject=>{const b=button(subject,()=>{selected=subject;selection.textContent=subject+" selected. Medical practice awaits content clearance.";for(const child of grid.children)child.setAttribute("aria-pressed",String(child.textContent===selected));},"");b.setAttribute("aria-pressed",String(subject===selected));return b;}));
+ grid.replaceChildren(...results.map(subject=>{const b=button("",()=>{selected=subject;selection.textContent=subject+" selected. Medical practice awaits content clearance.";for(const child of grid.children)child.setAttribute("aria-pressed",String(child.dataset.subject===selected));},"subject-card");b.dataset.subject=subject;const sig=element("span",subject.split(" ").map(word=>word[0]).join("").slice(0,3),"subject-sig");sig.setAttribute("aria-hidden","true");const arrow=element("span","↗","tile-arrow");arrow.setAttribute("aria-hidden","true");b.append(sig,element("strong",subject),element("span","Browse subject","subject-caption"),arrow);b.setAttribute("aria-pressed",String(subject===selected));return b;}));
 }
-function progressLabel(){const d=dashboardStats(progress);$("practice-progress").textContent=d.sessions+" demo sets completed on this device";$("home-sessions").textContent=d.sessions+(d.sessions===1?" set":" sets");$("stat-sessions").textContent=d.sessions;$("stat-seen").textContent=d.uniqueAnswered;$("progress-status").textContent="Saved on this device only.";}
+function progressLabel(){const d=dashboardStats(progress);$("practice-progress").textContent=d.sessions+" demo sets completed on this device";$("home-sessions").textContent=d.sessions+(d.sessions===1?" set":" sets");$("stat-sessions").textContent=d.sessions;$("stat-seen").textContent=d.uniqueAnswered;const pct=Math.min(100,Math.round(d.uniqueAnswered/demoQuestions.length*100));$("coverage-value").textContent=pct+"%";$("coverage-fill").style.width=pct+"%";$("coverage-track").setAttribute("aria-valuenow",String(pct));$("progress-status").textContent="Saved on this device only.";}
 function renderPractice(){
  view.replaceChildren(); if(!session)return;
  if(session.finished){const a=summary(session);view.append(element("h3","Set complete"),element("p",a.correct+" correct · "+a.wrong+" incorrect · "+a.skipped+" skipped"),element("p",a.correct+" / "+a.total+" correct"));$("start-demo").disabled=false;return;}

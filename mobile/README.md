@@ -22,3 +22,6 @@ Three explicitly non-medical fixtures demonstrate practice, wrong-answer feedbac
 
 ## Visual system milestone
 Four hash-routed screens (Today, Subjects, Practice, Progress), a responsive bottom navigation, accessible focus indicators, reduced-motion handling and local demo statistics. Working visual identity only; trademark not checked. Practice remains non-medical; no new data collection, paid features or live-site changes. Route and DOM-contract tests are included; browser/device visual verification remains pending.
+
+## Reference-led design revision
+Dark default with an optional persistent light theme; high-contrast lemon, cyan, mint and lilac cards; editorial headings, circular arrows, compact floating navigation, and actual local demo coverage (no fabricated chart or cohort data). Subject selection still awaits public content clearance. This revision changes the public mobile preview only; native and browser visual testing are still pending.
