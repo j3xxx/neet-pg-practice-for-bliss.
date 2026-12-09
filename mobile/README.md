@@ -28,3 +28,6 @@ Dark default with an optional persistent light theme; high-contrast lemon, cyan,
 
 ## Public catalog and account preparation
 Added a fail-closed release packet validator, synthetic tests, and an unapplied SQL migration for isolated student progress. No medical items were approved, copied, or released; no account service is connected. All review and rights record IDs require independent verification. The preview still uses only its non-medical demo and keeps purchases disabled.
+
+## Adaptive revision milestone
+The non-medical demo now schedules incorrect and skipped items immediately, and correct answers at 1, 3, 7, 14 and 30 days (fixed 24-hour intervals). A local revision queue, accuracy excluding skips and due counts use real demo attempts. Review history is stored with the existing local progress record; older records remain readable. This is a simple heuristic, not a clinically validated learning algorithm. Bundled demo assets require no remote question service; installable native and offline device tests remain pending. No medical content, notifications, cloud accounts or billing are enabled.
