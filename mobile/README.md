@@ -31,3 +31,6 @@ Added a fail-closed release packet validator, synthetic tests, and an unapplied 
 
 ## Adaptive revision milestone
 The non-medical demo now schedules incorrect and skipped items immediately, and correct answers at 1, 3, 7, 14 and 30 days (fixed 24-hour intervals). A local revision queue, accuracy excluding skips and due counts use real demo attempts. Review history is stored with the existing local progress record; older records remain readable. This is a simple heuristic, not a clinically validated learning algorithm. Bundled demo assets require no remote question service; installable native and offline device tests remain pending. No medical content, notifications, cloud accounts or billing are enabled.
+
+## Installable web preview
+Added a scoped web app manifest, original SVG preview icon, and service worker that caches only explicit non-medical preview assets. The worker excludes private-site root, API and other requests. Native app assets are bundled separately. First online visit and service worker activation are required; access protection, iOS icon appearance and actual offline installation remain device/browser verification items. No production release or billing changes.

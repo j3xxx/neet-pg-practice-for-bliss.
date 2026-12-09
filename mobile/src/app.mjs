@@ -39,3 +39,6 @@ function renderRoute(){const route=getRoute(window.location.hash);for(const id o
 window.addEventListener("hashchange",()=>{renderRoute();updateRevision();});
 window.addEventListener("focus",updateRevision);
 search.addEventListener("input",renderSubjects);renderSubjects();progressLabel();renderRoute();
+
+import {prepareOffline} from "./offline.mjs";
+prepareOffline(window,message=>{$("offline-status").textContent=message;});
