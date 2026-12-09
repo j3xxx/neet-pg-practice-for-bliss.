@@ -127,7 +127,8 @@
         "licensed",
         "open_license",
         "official_released",
-        "public_domain"
+        "public_domain",
+        "adapted_from_supplied_pdf"
       ]
     },
     "source_reference": {
@@ -193,5 +194,37 @@
     "created_at": {
       "type": "string"
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "source_type": {
+            "const": "adapted_from_supplied_pdf"
+          }
+        },
+        "required": [
+          "source_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "rights_status": {
+            "const": "permission_pending"
+          },
+          "permission_verified": {
+            "const": false
+          },
+          "publication_status": {
+            "const": "draft"
+          },
+          "medical_review_status": {
+            "not": {
+              "const": "approved"
+            }
+          }
+        }
+      }
+    }
+  ]
 }

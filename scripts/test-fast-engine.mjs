@@ -32,4 +32,14 @@ function parityTest(Index,extra=[]){
   for(const q of extra)check(q.s,q.o?.[q.a],q.q);
   return {checked,matched,comparisons:index.comparisons,baselineComparisons:index.possibleComparisons};
 }
-console.log("Indexed duplicate parity:", parityTest(SimilarQuestionIndex));
+import { readFileSync } from "node:fs";
+const readJson = relative => JSON.parse(readFileSync(new URL(relative, import.meta.url),"utf8"));
+const manifest=readJson("../question-bank/manifest.json");
+const questions=manifest.batches.flatMap(entry=>{
+  if(!/^question-bank\/batches\/[a-z0-9-]+\.json$/.test(entry.path))throw Error("Invalid manifest path");
+  const batch=readJson("../"+entry.path);
+  if(batch.questions.length!==entry.question_count)throw Error("Count mismatch: "+entry.path);
+  return batch.questions;
+});
+console.log("Synthetic duplicate parity:", parityTest(SimilarQuestionIndex));
+console.log("Registered bank duplicate parity:", {questions:questions.length,...parityTest(SimilarQuestionIndex,questions)});
