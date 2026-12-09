@@ -1,0 +1,3193 @@
+{
+  "batch_id": "draft-physiology-owner100-20261209",
+  "subject": "Physiology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "source_register_id": "PDF-IMPORT-PHYSIOLOGY-001",
+  "description": "100 Physiology practice questions (parts 1-5 of 5) adapted and corrected from a supplied 100-MCQ PDF of unknown provenance. Requires qualified medical review and rights clearance; excluded from timed mock exams.",
+  "source_batches": [
+    {
+      "batch_id": "draft-physiology-005",
+      "subject": "Physiology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "source_register_id": "PDF-IMPORT-PHYSIOLOGY-001",
+      "description": "20 Physiology practice questions (part 1 of 5) adapted and corrected from a supplied 100-MCQ PDF of unknown provenance. Requires qualified medical review and rights clearance; excluded from timed mock exams."
+    },
+    {
+      "batch_id": "draft-physiology-006",
+      "subject": "Physiology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "source_register_id": "PDF-IMPORT-PHYSIOLOGY-001",
+      "description": "20 Physiology practice questions (part 2 of 5) adapted and corrected from a supplied 100-MCQ PDF of unknown provenance. Requires qualified medical review and rights clearance; excluded from timed mock exams."
+    },
+    {
+      "batch_id": "draft-physiology-007",
+      "subject": "Physiology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "source_register_id": "PDF-IMPORT-PHYSIOLOGY-001",
+      "description": "20 Physiology practice questions (part 3 of 5) adapted and corrected from a supplied 100-MCQ PDF of unknown provenance. Requires qualified medical review and rights clearance; excluded from timed mock exams."
+    },
+    {
+      "batch_id": "draft-physiology-008",
+      "subject": "Physiology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "source_register_id": "PDF-IMPORT-PHYSIOLOGY-001",
+      "description": "20 Physiology practice questions (part 4 of 5) adapted and corrected from a supplied 100-MCQ PDF of unknown provenance. Requires qualified medical review and rights clearance; excluded from timed mock exams."
+    },
+    {
+      "batch_id": "draft-physiology-009",
+      "subject": "Physiology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "source_register_id": "PDF-IMPORT-PHYSIOLOGY-001",
+      "description": "20 Physiology practice questions (part 5 of 5) adapted and corrected from a supplied 100-MCQ PDF of unknown provenance. Requires qualified medical review and rights clearance; excluded from timed mock exams."
+    }
+  ],
+  "questions": [
+    {
+      "id": "phys-owner100-20261209-0078",
+      "s": "Physiology",
+      "t": "General & Nerve-Muscle Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 24-year-old woman with acute rhabdomyolysis has serum K+ 7.2 mEq/L, peaked T waves and a widened QRS. Which change in her myocytes explains the conduction slowing?",
+      "o": [
+        "Partial depolarization of the resting potential, causing Na+ channel inactivation and a slower action potential upstroke",
+        "Hyperpolarization of the resting potential with greater Na+ channel availability",
+        "Greater outward K+ driving force with a prolonged refractory period",
+        "Selective L-type Ca2+ channel block with no change in resting potential"
+      ],
+      "a": 0,
+      "x": "Raised extracellular K+ reduces the K+ gradient, so the resting potential becomes less negative (for example from about -90 mV toward -65 mV). Many fast Na+ channels stay inactivated (h-gates closed), which slows phase 0 and conduction.",
+      "w": [
+        "This occurs in hypokalemia; high extracellular K+ makes EK less negative.",
+        "A higher extracellular K+ reduces, not increases, the outward K+ chemical driving force.",
+        "The resting potential is set mainly by K+ conductance and EK, so it changes when extracellular K+ changes."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0079",
+      "s": "Physiology",
+      "t": "General & Nerve-Muscle Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 31-year-old woman has fluctuating ptosis, diplopia and proximal fatigability that worsens by evening and improves transiently after IV edrophonium. Single-fibre EMG shows increased jitter and anti-AChR antibodies are positive. Which defect explains her weakness?",
+      "o": [
+        "Antibodies against presynaptic P/Q-type Ca2+ channels, reducing ACh quantal release",
+        "Gain-of-function RYR1 mutation causing uncontrolled Ca2+ release",
+        "Antibodies against postsynaptic nicotinic ACh receptors, so the end-plate potential falls below threshold during repetitive firing",
+        "Persistent end-plate depolarization from acetylcholinesterase blockade"
+      ],
+      "a": 2,
+      "x": "Complement-mediated loss and internalization of postsynaptic receptors lower the safety factor. The normal rundown of ACh release with repeated stimulation then drops the EPP below threshold, giving a decremental response.",
+      "w": [
+        "This is Lambert-Eaton syndrome, where strength improves with repeated contraction and EMG shows an incremental response.",
+        "This causes malignant hyperthermia after volatile anaesthetics or succinylcholine.",
+        "Excess ACh from cholinesterase inhibition causes cholinergic crisis; edrophonium, itself an inhibitor, improves myasthenia."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0080",
+      "s": "Physiology",
+      "t": "General & Nerve-Muscle Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During skeletal muscle excitation-contraction coupling, T-tubule depolarization triggers Ca2+ release from the sarcoplasmic reticulum. Which step is specific to skeletal muscle, unlike cardiac muscle?",
+      "o": [
+        "Calcium-induced calcium release dependent on extracellular Ca2+ entry",
+        "IP3-mediated opening of mitochondrial Ca2+ uniporters",
+        "Ca2+ binding directly to tropomyosin to expose actin sites",
+        "Direct physical coupling of the T-tubule voltage sensor (DHPR/Cav1.1) to the SR ryanodine receptor (RYR1)"
+      ],
+      "a": 3,
+      "x": "In the triad, the DHPR acts as a voltage sensor mechanically linked to RYR1 foot processes and opens the channel on depolarization. Skeletal muscle can contract briefly even in Ca2+-free medium.",
+      "w": [
+        "This is the cardiac mechanism, using Cav1.2 and RYR2.",
+        "IP3-linked SR release is a smooth muscle mechanism, and mitochondria are not the trigger store.",
+        "Released Ca2+ binds troponin C, which then moves the troponin-tropomyosin complex."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0081",
+      "s": "Physiology",
+      "t": "General & Nerve-Muscle Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In vascular smooth muscle, which cascade initiates cross-bridge cycling after cytosolic Ca2+ rises?",
+      "o": [
+        "Ca2+ binds troponin C and activates myosin ATPase",
+        "cAMP activates myosin light-chain phosphatase to start contraction",
+        "Na+ influx directly phosphorylates actin filaments",
+        "Ca2+-calmodulin activates myosin light-chain kinase, which phosphorylates the myosin regulatory light chain"
+      ],
+      "a": 3,
+      "x": "Smooth muscle is myosin-regulated. Dephosphorylation by myosin light-chain phosphatase ends contraction, and slow cycling at low phosphorylation gives the energy-efficient latch state.",
+      "w": [
+        "Smooth muscle has no troponin.",
+        "Phosphatase activation dephosphorylates myosin and causes relaxation, as with NO/cGMP/PKG signalling.",
+        "Actin is not phosphorylated by Na+ entry; regulation is via myosin light chain."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0082",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A solute has a reflection coefficient (sigma) of 0.8 across the capillary wall and a concentration difference of 20 mOsm/L (RT is about 19.3 mmHg per mOsm/L). How does sigma determine the effective osmotic pressure?",
+      "o": [
+        "Effective pressure = RT x deltaC / sigma",
+        "Sigma = 1 means the membrane is freely permeable to the solute",
+        "Sigma modifies hydrostatic pressure only, not oncotic pressure",
+        "Effective pressure = sigma x RT x deltaC, about 309 mmHg here; a freely permeable solute (sigma = 0) exerts none"
+      ],
+      "a": 3,
+      "x": "Staverman's coefficient runs from 0 (freely permeable) to 1 (fully reflected). Here 0.8 x 19.3 x 20 is about 309 mmHg.",
+      "w": [
+        "Dividing by sigma would give an infinite pressure for freely permeable solutes.",
+        "Sigma = 1 means complete impermeability (full reflection); sigma = 0 means free permeability.",
+        "Sigma applies to osmotic and oncotic pressure across leaky membranes."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0083",
+      "s": "Physiology",
+      "t": "General & Nerve-Muscle Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which nerve fibre type has the largest diameter, thickest myelin and fastest conduction (70-120 m/s), and is also the most susceptible to pressure?",
+      "o": [
+        "A-delta (Group III) fibres",
+        "B fibres",
+        "A-alpha (Group I) fibres",
+        "C (Group IV) fibres"
+      ],
+      "a": 2,
+      "x": "A-alpha fibres (12-20 um) carry somatic motor efferents and Ia/Ib proprioceptive afferents. In the classical table, A fibres are most sensitive to pressure, B fibres to hypoxia and C fibres to local anaesthetics.",
+      "w": [
+        "Thinly myelinated (2-5 um, 12-30 m/s); they carry fast pain and cold.",
+        "Preganglionic autonomic fibres (<3 um, 3-15 m/s); most susceptible to hypoxia.",
+        "Unmyelinated (0.4-1.2 um, 0.5-2 m/s); slow pain and postganglionic sympathetic fibres, most susceptible to local anaesthetics."
+      ],
+      "question_type": "one_liner",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0084",
+      "s": "Physiology",
+      "t": "General & Nerve-Muscle Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which receptor-effector mechanism mediates M2 muscarinic slowing of the sinoatrial node during vagal stimulation?",
+      "o": [
+        "Gs activation raising cAMP and the funny current",
+        "Gq activation with IP3/DAG and increased intracellular Ca2+",
+        "Direct opening of a ligand-gated Na+ channel",
+        "Gi-mediated fall in cAMP plus G-beta-gamma opening of IK-ACh (GIRK) channels, hyperpolarizing the node"
+      ],
+      "a": 3,
+      "x": "The alpha-i subunit lowers cAMP (reducing If and ICa-L) while the beta-gamma dimer opens K+ channels, hyperpolarizing the cell and flattening the phase 4 slope.",
+      "w": [
+        "This is beta-1 sympathetic acceleration.",
+        "Gq signalling belongs to M1, M3 and M5 receptors.",
+        "Ligand-gated cation channels are nicotinic receptors, not muscarinic GPCRs."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0088",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In the jugular venous pulse, which wave is produced by isovolumetric right ventricular contraction bulging the closed tricuspid valve into the atrium, and which wave is absent in atrial fibrillation?",
+      "o": [
+        "v wave; the y descent is absent in atrial fibrillation",
+        "c wave; the a wave is absent in atrial fibrillation",
+        "x descent; the c wave is absent in atrial fibrillation",
+        "a wave; the v wave is absent in atrial fibrillation"
+      ],
+      "a": 1,
+      "x": "The a wave reflects atrial contraction (absent in AF, giant cannon waves in complete heart block), while the c wave reflects tricuspid bulging. x descent is atrial relaxation, v wave is passive filling, and y descent is rapid filling after tricuspid opening.",
+      "w": [
+        "The v wave is passive atrial filling in late systole, and y descent is tricuspid opening.",
+        "The x descent reflects atrial relaxation, not tricuspid bulging.",
+        "This swaps the mechanisms of the a and c waves."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0089",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Why does left ventricular coronary flow occur mainly in diastole, whereas right ventricular flow occurs in both systole and diastole?",
+      "o": [
+        "The aortic valve cusps block the coronary ostia throughout systole",
+        "Left coronary smooth muscle contracts with every systole",
+        "Left ventricular venous drainage stops in diastole",
+        "High intramural pressure in the thick LV wall compresses subendocardial vessels during systole"
+      ],
+      "a": 3,
+      "x": "LV systolic pressure of about 120 mmHg throttles systolic inflow, so roughly 80% of LV perfusion occurs in diastole. The thinner right ventricle generates less compression.",
+      "w": [
+        "The cusps do not occlude the ostia during ejection.",
+        "Coronary tone is regulated metabolically (adenosine, NO, KATP channels), not phasically.",
+        "Coronary venous outflow actually peaks in systole as the myocardium squeezes vessels."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0091",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 70-year-old with severe head injury has ICP 45 mmHg, BP 210/115 mmHg, HR 44/min and irregular respirations. What causes the bradycardia of this Cushing response?",
+      "o": [
+        "Direct ischaemic paralysis of the sinoatrial node",
+        "Destruction of the hypothalamic thermoregulatory centre",
+        "Reflex vagal slowing from arterial baroreceptor stimulation by the intense sympathetic hypertension",
+        "Hypokalaemia-induced AV nodal block"
+      ],
+      "a": 2,
+      "x": "Cerebral ischaemia drives medullary sympathetic discharge to preserve cerebral perfusion pressure (MAP minus ICP). The resulting hypertension stretches the baroreceptors, causing reflex bradycardia.",
+      "w": [
+        "The SA node is not damaged by raised ICP.",
+        "Thermoregulatory failure does not produce the Cushing triad.",
+        "Electrolyte disturbance is not the mechanism."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0092",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which vascular bed shows the strongest metabolic autoregulation (adenosine, NO, K+, H+) and the highest arteriovenous O2 difference at rest (about 11-13 mL/100 mL)?",
+      "o": [
+        "Coronary circulation",
+        "Renal cortical circulation",
+        "Cutaneous circulation",
+        "Pulmonary circulation"
+      ],
+      "a": 0,
+      "x": "The resting myocardium already extracts about 70% of delivered O2, so extra demand must be met by metabolic vasodilation rather than extra extraction.",
+      "w": [
+        "The kidney receives flow far above its metabolic need, giving an A-V O2 difference of only about 1.5 mL/100 mL.",
+        "Skin flow is governed mainly by sympathetic nerves for thermoregulation.",
+        "Pulmonary vessels constrict in hypoxia (hypoxic pulmonary vasoconstriction), the opposite of systemic metabolic dilation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0093",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A neonate born at 28 weeks' gestation develops tachypnoea, retractions, grunting and diffuse ground-glass lung fields with air bronchograms. How does DPPC deficiency produce this picture?",
+      "o": [
+        "Lower surface tension, producing hypercompliant lungs with bullae",
+        "Greater airway radius through beta-2 bronchodilation",
+        "Higher alveolar surface tension, lowering compliance and favouring collapse of small alveoli (Laplace, P = 2T/r)",
+        "Impaired fetal haemoglobin synthesis in hepatocytes"
+      ],
+      "a": 2,
+      "x": "Without surfactant, small alveoli have high collapsing pressure and empty into larger ones, causing atelectasis.",
+      "w": [
+        "Surfactant deficiency raises surface tension and stiffens the lung.",
+        "Bronchodilation is unrelated to alveolar air-liquid surface tension.",
+        "Surfactant acts at the alveolar interface, not on erythropoiesis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0094",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Compared with idiopathic pulmonary fibrosis, how do lung compliance and FRC behave in severe emphysema?",
+      "o": [
+        "Emphysema: compliance and FRC increased; fibrosis: both decreased",
+        "Emphysema: both decreased; fibrosis: both increased",
+        "Both conditions increase compliance and decrease FRC",
+        "FRC depends only on diaphragm strength, not compliance"
+      ],
+      "a": 0,
+      "x": "FRC is the point where inward lung recoil balances outward chest wall recoil. Loss of recoil in emphysema shifts it outward (barrel chest); stiff fibrotic lungs pull inward.",
+      "w": [
+        "This reverses the obstructive and restrictive profiles.",
+        "Fibrosis reduces compliance.",
+        "FRC is a passive elastic balance point at the end of quiet expiration."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0096",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In an upright healthy adult at rest, how do ventilation, perfusion and the V/Q ratio compare between the apex and the base?",
+      "o": [
+        "Both rise toward the base, but perfusion rises more steeply, so V/Q is highest at the apex (about 3) and lowest at the base (about 0.6)",
+        "Ventilation and perfusion are both highest at the apex, so V/Q is 1 everywhere",
+        "Perfusion is greater at the apex because of negative intrapleural pressure",
+        "V/Q is lowest at the apex (about 0.3) and highest at the base (about 3.3)"
+      ],
+      "a": 0,
+      "x": "Because the perfusion gradient is steeper than the ventilation gradient, apical alveoli are relatively over-ventilated (high PAO2), a factor in reactivation TB.",
+      "w": [
+        "Marked regional differences exist in the upright lung.",
+        "Gravity lowers arterial pressure at the apex, so perfusion is lower there.",
+        "This reverses the real gradient."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0097",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which set of changes shifts the oxygen-haemoglobin dissociation curve to the right?",
+      "o": [
+        "Alkalosis, hypocapnia, hypothermia and low 2,3-BPG",
+        "Acidosis, hypercapnia, fever and raised 2,3-BPG",
+        "Fetal haemoglobin and carbon monoxide poisoning",
+        "Methaemoglobinaemia"
+      ],
+      "a": 1,
+      "x": "These factors stabilize the T (deoxy) state of haemoglobin, lowering O2 affinity, raising P50 and promoting tissue unloading.",
+      "w": [
+        "These shift the curve left; stored blood is also low in 2,3-BPG.",
+        "Both shift the curve left.",
+        "Ferric haem cannot bind O2 and the remaining sites shift left."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0098",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In what main form is CO2 carried in venous blood from tissues to the lungs?",
+      "o": [
+        "Bicarbonate formed in red cells by carbonic anhydrase (about 70%)",
+        "Dissolved CO2 in plasma (about 70%)",
+        "Carbaminohaemoglobin bound to haem iron (about 85%)",
+        "Carbonic acid carried free in plasma"
+      ],
+      "a": 0,
+      "x": "CO2 is hydrated in red cells to H2CO3, which dissociates to H+ and HCO3-. Deoxyhaemoglobin buffers the H+ (Haldane effect) and HCO3- leaves in exchange for Cl- (chloride shift).",
+      "w": [
+        "Dissolved CO2 accounts for only about 5-7%.",
+        "CO2 binds terminal amino groups of globin, not haem iron, and carries about 20-23%.",
+        "Hydration occurs mainly inside red cells; free H2CO3 is negligible."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0099",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A hiker rapidly ascends to 4,200 m where inspired PO2 is low. Which sensor drives his immediate hyperventilation?",
+      "o": [
+        "Central medullary chemoreceptors sensing low PaO2",
+        "Carotid and aortic body chemoreceptors responding to arterial PaO2 below about 60 mmHg",
+        "Pulmonary J receptors responding to alkalosis",
+        "Hering-Breuer inflation receptors"
+      ],
+      "a": 1,
+      "x": "Hypoxia closes O2-sensitive K+ channels in glomus type I cells, causing depolarization, Ca2+ entry and neurotransmitter release.",
+      "w": [
+        "They respond to CSF H+ and are depressed by severe hypoxia.",
+        "J receptors respond to pulmonary capillary engorgement and interstitial oedema.",
+        "These inhibit inspiration at high lung volumes."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0100",
+      "s": "Physiology",
+      "t": "Renal Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a healthy adult, inulin clearance is 120 mL/min, PAH clearance 600 mL/min and substance X clearance 35 mL/min. If X is freely filtered and not protein-bound, how is it handled?",
+      "o": [
+        "Net tubular secretion",
+        "Neither reabsorbed nor secreted",
+        "Filtration fraction of 50%",
+        "Net tubular reabsorption, since its clearance is below GFR"
+      ],
+      "a": 3,
+      "x": "Inulin clearance equals GFR (120 mL/min). A freely filtered substance with lower clearance has been reabsorbed, like glucose or urea.",
+      "w": [
+        "Secretion gives clearance above GFR, as with PAH.",
+        "That would give a clearance equal to inulin (120 mL/min).",
+        "FF = GFR/RPF = 120/600 = 20%."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0101",
+      "s": "Physiology",
+      "t": "Renal Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 67-year-old with heart failure and bilateral renal artery stenosis is started on enalapril and develops acute kidney injury. What explains the fall in GFR?",
+      "o": [
+        "Afferent arteriolar constriction caused by ACE inhibition",
+        "Crystal obstruction of Bowman's space",
+        "Efferent arteriolar dilation, lowering glomerular capillary hydrostatic pressure",
+        "Direct destruction of podocyte slit diaphragms"
+      ],
+      "a": 2,
+      "x": "With low perfusion pressure, angiotensin II constricts the efferent arteriole to maintain filtration pressure. ACE inhibition removes this and GFR collapses.",
+      "w": [
+        "ACE inhibitors do not constrict the afferent arteriole; NSAIDs impair afferent dilation.",
+        "Crystal nephropathy occurs with drugs such as acyclovir or methotrexate.",
+        "ACE inhibitors act haemodynamically and reduce proteinuria."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0102",
+      "s": "Physiology",
+      "t": "Renal Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "What fraction of filtered Na+ and water does the proximal tubule reabsorb isosmotically, and how is glucose taken up across the apical membrane?",
+      "o": [
+        "About 65-70%; glucose via SGLT2 (early) and SGLT1 (late), driven by basolateral Na+/K+-ATPase",
+        "About 5%; glucose via a primary active glucose ATPase",
+        "About 25%; glucose via apical NKCC2",
+        "About 10%; glucose via aldosterone-regulated ENaC"
+      ],
+      "a": 0,
+      "x": "The PCT reabsorbs about two-thirds of filtered Na+, Cl-, K+ and water, plus nearly all glucose and amino acids by Na+-coupled secondary active transport.",
+      "w": [
+        "Glucose uptake is secondary active, not direct ATP hydrolysis.",
+        "NKCC2 reabsorbs about 25% in the thick ascending limb.",
+        "ENaC handles only a few percent in the late DCT and collecting duct."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0103",
+      "s": "Physiology",
+      "t": "Renal Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Why is the thick ascending limb of the loop of Henle called the diluting segment?",
+      "o": [
+        "It is highly water-permeable and equilibrates with the medullary interstitium",
+        "It expresses constitutive aquaporin-2 channels",
+        "It reabsorbs NaCl through NKCC2 but is impermeable to water, leaving dilute tubular fluid",
+        "It reabsorbs urea without transporting electrolytes"
+      ],
+      "a": 2,
+      "x": "Pumping solute out without water generates the single effect of countercurrent multiplication and delivers hypotonic fluid (about 100 mOsm/L) to the early DCT.",
+      "w": [
+        "That describes the descending limb.",
+        "ADH-regulated AQP2 is in the collecting duct principal cells.",
+        "Urea recycling occurs in the inner medullary collecting duct and thin limbs."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0104",
+      "s": "Physiology",
+      "t": "Renal Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 36-year-old man has polyuria (6 L/day), serum Na+ 149 mEq/L, serum osmolality 308 and urine osmolality 110 mOsm/kg, which stays below 120 after desmopressin. What is the defect?",
+      "o": [
+        "Failure of hypothalamic ADH synthesis or release",
+        "Primary polydipsia with medullary washout",
+        "Collecting duct principal cells fail to respond to ADH",
+        "Excess ADH secretion with concentrated urine"
+      ],
+      "a": 2,
+      "x": "Nephrogenic DI (X-linked AVPR2, AQP2 mutations, lithium, hypercalcaemia) prevents ADH-driven AQP2 insertion, so desmopressin does not concentrate the urine.",
+      "w": [
+        "This is central DI, where urine osmolality rises by more than 50% after desmopressin.",
+        "Serum sodium would be low-normal and urine would concentrate after desmopressin; here Na+ is high.",
+        "ADH excess causes concentrated urine and hyponatraemia, the opposite of this picture."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0105",
+      "s": "Physiology",
+      "t": "Acid-Base Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 23-year-old woman with type 1 diabetes has Kussmaul breathing, pH 7.18, PaCO2 22 mmHg, HCO3- 8 mEq/L, Na+ 136 and Cl- 100 mEq/L. What is her anion gap and is respiratory compensation appropriate?",
+      "o": [
+        "Anion gap 12 mEq/L with superimposed respiratory acidosis",
+        "Anion gap 28 mEq/L; compensation is appropriate (expected PaCO2 20 +/- 2 mmHg)",
+        "Anion gap 28 mEq/L with superimposed metabolic alkalosis",
+        "Anion gap 44 mEq/L with uncompensated metabolic acidosis"
+      ],
+      "a": 1,
+      "x": "Anion gap = 136 - (100 + 8) = 28. Winter's formula gives (1.5 x 8) + 8 = 20 +/- 2, and the observed 22 is within range. The delta ratio (28-12)/(24-8) is about 1, indicating a pure high-gap acidosis.",
+      "w": [
+        "136 - 108 is 28, and a PaCO2 of 22 reflects compensatory hypocapnia.",
+        "A delta ratio near 1 argues against a second metabolic process.",
+        "44 results from adding HCO3- instead of subtracting it."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0106",
+      "s": "Physiology",
+      "t": "Acid-Base Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Persistent vomiting or nasogastric suction causes which acid-base disorder, and what maintains it?",
+      "o": [
+        "Normal anion-gap acidosis from bicarbonate loss",
+        "Respiratory alkalosis from hyperventilation",
+        "High anion-gap acidosis from lactate accumulation",
+        "Metabolic alkalosis maintained by volume contraction and hypokalaemia"
+      ],
+      "a": 3,
+      "x": "Loss of gastric HCl leaves excess HCO3- behind. Volume and Cl- depletion with aldosterone excess and low K+ prevent renal bicarbonate excretion (saline-responsive, urine Cl- below 20 mEq/L).",
+      "w": [
+        "This occurs with diarrhoea or renal tubular acidosis.",
+        "Vomiting causes metabolic alkalosis with compensatory hypoventilation.",
+        "Uncomplicated vomiting produces alkalaemia, not a high-gap acidosis."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0107",
+      "s": "Physiology",
+      "t": "Gastrointestinal Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which hormone, released from duodenal I-cells in response to fatty acids and amino acids, contracts the gallbladder, relaxes the sphincter of Oddi and stimulates pancreatic enzyme secretion?",
+      "o": [
+        "Secretin",
+        "Cholecystokinin",
+        "Gastric inhibitory peptide",
+        "Motilin"
+      ],
+      "a": 1,
+      "x": "CCK acts via Gq/IP3 on acinar cells and also slows gastric emptying.",
+      "w": [
+        "Secretin (S-cells, acid stimulus) drives bicarbonate-rich pancreatic and biliary secretion.",
+        "GIP (K-cells) mediates the incretin effect on insulin.",
+        "Motilin starts interdigestive migrating motor complexes about every 90 minutes."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0108",
+      "s": "Physiology",
+      "t": "Gastrointestinal Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Why does an oral glucose load produce a larger insulin response than an intravenous infusion giving the same arterial glucose?",
+      "o": [
+        "Intravenous glucose enters beta cells via insulin-dependent GLUT4, which is inefficient",
+        "Oral glucose stimulates glucagon, which augments insulin release",
+        "Oral glucose exposes beta cells to much higher portal than arterial glucose",
+        "Oral glucose releases GLP-1 and GIP from gut endocrine cells, amplifying glucose-dependent insulin secretion"
+      ],
+      "a": 3,
+      "x": "GLP-1 (L-cells) and GIP (K-cells) raise beta-cell cAMP and potentiate insulin exocytosis only when glucose is high.",
+      "w": [
+        "Beta cells take up glucose through insulin-independent GLUT2.",
+        "GLP-1 suppresses glucagon and slows gastric emptying.",
+        "Pancreatic beta cells are supplied by arterial blood, not the portal system."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0109",
+      "s": "Physiology",
+      "t": "Gastrointestinal Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which apical transporter absorbs dietary fructose by Na+-independent facilitated diffusion before it leaves the enterocyte via GLUT2?",
+      "o": [
+        "SGLT1",
+        "GLUT5",
+        "GLUT4",
+        "PepT1"
+      ],
+      "a": 1,
+      "x": "GLUT5 is a facilitative uniporter specific for fructose.",
+      "w": [
+        "SGLT1 is a Na+-coupled glucose and galactose transporter, the basis of oral rehydration solution.",
+        "GLUT4 is the insulin-regulated transporter in muscle and fat.",
+        "PepT1 absorbs di- and tripeptides with H+."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0110",
+      "s": "Physiology",
+      "t": "Gastrointestinal Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 48-year-old woman has her terminal ileum resected for Crohn disease and later develops macrocytic anaemia, steatorrhoea and cholesterol gallstones. Which two substances depend on terminal ileal absorption?",
+      "o": [
+        "Vitamin B12 with intrinsic factor, and conjugated bile salts",
+        "Iron and folate",
+        "Calcium and vitamin C",
+        "Fructose and short-chain fatty acids"
+      ],
+      "a": 0,
+      "x": "The terminal ileum absorbs the B12-intrinsic factor complex (cubilin) and about 95% of bile salts via ASBT. Loss depletes the bile acid pool, causing fat malabsorption and cholesterol gallstones.",
+      "w": [
+        "Iron is absorbed in the duodenum and folate in the jejunum.",
+        "Calcium is absorbed mainly in the duodenum and upper jejunum.",
+        "Short-chain fatty acids are absorbed mainly in the colon."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0111",
+      "s": "Physiology",
+      "t": "Endocrine Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which apical colloid-membrane enzyme, inhibited by propylthiouracil and methimazole, oxidizes iodide, iodinates thyroglobulin tyrosines and couples MIT and DIT?",
+      "o": [
+        "Thyroid peroxidase",
+        "Sodium-iodide symporter",
+        "5'-Deiodinase type 1",
+        "Pendrin"
+      ],
+      "a": 0,
+      "x": "TPO uses H2O2 to carry out oxidation, organification and coupling, forming T4 (DIT + DIT) and T3 (MIT + DIT).",
+      "w": [
+        "NIS sits on the basolateral membrane and traps iodide (blocked by perchlorate).",
+        "It converts T4 to T3 peripherally.",
+        "Pendrin moves iodide across the apical membrane; its mutation causes Pendred syndrome."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0112",
+      "s": "Physiology",
+      "t": "Endocrine Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A large dose of inorganic iodide, such as iodinated contrast, transiently suppresses thyroid hormone organification and synthesis. What is this called?",
+      "o": [
+        "Jod-Basedow phenomenon",
+        "Wolff-Chaikoff effect",
+        "Somogyi effect",
+        "Dawn phenomenon"
+      ],
+      "a": 1,
+      "x": "High intracellular iodide inhibits TPO-mediated organification, with escape after about 10 days via downregulation of NIS.",
+      "w": [
+        "This is iodine-induced hyperthyroidism in autonomous nodules or iodine-deficient goitre.",
+        "This is rebound morning hyperglycaemia after nocturnal hypoglycaemia.",
+        "This is early-morning hyperglycaemia from growth hormone and cortisol surges."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0113",
+      "s": "Physiology",
+      "t": "Endocrine Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which pathway mediates insulin's effects on GLUT4 translocation, glycogen synthase and protein synthesis?",
+      "o": [
+        "Gs-coupled adenylyl cyclase, cAMP and PKA",
+        "Intracellular nuclear receptor binding directly to DNA",
+        "JAK-STAT signalling without intrinsic receptor kinase activity",
+        "Receptor tyrosine kinase autophosphorylation, then IRS-1, PI3K/Akt and Ras/MAPK"
+      ],
+      "a": 3,
+      "x": "PI3K/Akt drives GLUT4 translocation and glycogen synthesis; Ras/MAPK mediates mitogenic effects.",
+      "w": [
+        "This mediates glucagon, beta-adrenergic, PTH, TSH, ACTH, FSH, LH and V2 actions.",
+        "This is the pathway for steroid and thyroid hormones.",
+        "This mediates growth hormone, prolactin, erythropoietin and leptin."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0114",
+      "s": "Physiology",
+      "t": "Endocrine Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After total thyroidectomy, a 39-year-old woman has tetany, QT prolongation, calcium 6.8 mg/dL, phosphate 5.6 mg/dL and low PTH. Which renal action of PTH is lost, causing her hyperphosphataemia?",
+      "o": [
+        "Stimulation of renal 24-hydroxylase activity",
+        "Inhibition of 1-alpha-hydroxylase activity",
+        "Inhibition of distal tubular calcium reabsorption",
+        "Inhibition of proximal tubular Na+-phosphate cotransporters (NaPi-IIa/IIc)"
+      ],
+      "a": 3,
+      "x": "PTH acts through cAMP/PKA to downregulate NaPi-IIa/IIc, producing phosphaturia, while also stimulating distal Ca2+ reabsorption and 1-alpha-hydroxylase.",
+      "w": [
+        "PTH inhibits 24-hydroxylase.",
+        "PTH stimulates 1-alpha-hydroxylase to raise calcitriol.",
+        "PTH increases Ca2+ reabsorption in the thick ascending limb and DCT."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0115",
+      "s": "Physiology",
+      "t": "Reproductive Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In the menstrual cycle, which event triggers the mid-cycle LH surge that leads to ovulation about 34-36 hours after surge onset?",
+      "o": [
+        "High luteal progesterone inhibiting GnRH pulses and the LH surge",
+        "An inhibin B surge suppressing LH release",
+        "Sustained high estradiol switching feedback from negative to positive",
+        "A prolactin spike stimulating FSH receptors on granulosa cells"
+      ],
+      "a": 2,
+      "x": "Late-follicular estradiol (about 200 pg/mL for roughly 2 days) sensitizes gonadotrophs to GnRH. The LH surge resumes oocyte meiosis, activates proteolytic enzymes and prostaglandins, and luteinizes granulosa cells. Ovulation follows the LH peak by about 10-12 hours.",
+      "w": [
+        "Progesterone maintains negative feedback and prevents a second surge.",
+        "Inhibin B selectively suppresses FSH.",
+        "Raised prolactin inhibits GnRH and ovulation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0116",
+      "s": "Physiology",
+      "t": "Reproductive Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "According to the two-cell, two-gonadotropin theory, which cell makes androgens under LH, and which cell uses FSH-induced aromatase to make estradiol?",
+      "o": [
+        "Theca interna cells (LH, androgens); granulosa cells (FSH, aromatase, estradiol)",
+        "Granulosa cells (LH, androgens); theca interna cells (FSH, aromatase)",
+        "Sertoli cells (LH, testosterone); Leydig cells (FSH, inhibin)",
+        "Stromal cells (FSH, androgens); theca externa cells (LH, aromatase)"
+      ],
+      "a": 0,
+      "x": "Theca interna cells lack aromatase; their androstenedione diffuses to granulosa cells, where FSH induces aromatase.",
+      "w": [
+        "This reverses the roles.",
+        "In males Leydig cells respond to LH and Sertoli cells to FSH.",
+        "These are not the steroidogenic pair in the theory."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0117",
+      "s": "Physiology",
+      "t": "Reproductive Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In the first 8-10 weeks of pregnancy, which hormone maintains the corpus luteum so it keeps secreting progesterone?",
+      "o": [
+        "Oxytocin from the maternal posterior pituitary",
+        "Human placental lactogen",
+        "hCG from the syncytiotrophoblast, acting on corpus luteum LH receptors",
+        "Inhibin A"
+      ],
+      "a": 2,
+      "x": "hCG shares an alpha subunit with LH, FSH and TSH; its unique beta subunit activates LH receptors until the placenta takes over progesterone synthesis at weeks 8-10.",
+      "w": [
+        "Oxytocin acts in parturition and milk ejection.",
+        "hPL induces maternal insulin resistance and lipolysis.",
+        "Inhibin A does not rescue the corpus luteum; in non-fertile cycles luteolysis is mediated by PGF2-alpha and falling LH."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0118",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "How does dopamine from the substantia nigra pars compacta reinforce both the direct and indirect basal ganglia pathways to promote movement?",
+      "o": [
+        "It excites D1 neurons of the direct pathway and inhibits D2 neurons of the indirect pathway",
+        "It inhibits D1 receptors and excites D2 receptors",
+        "It directly excites spinal alpha motor neurons",
+        "It suppresses GABA release from cerebellar Purkinje cells"
+      ],
+      "a": 0,
+      "x": "D1 receptors are Gs-coupled (direct pathway, which disinhibits the thalamus); D2 receptors are Gi-coupled (indirect pathway, limiting subthalamic drive to GPi/SNr).",
+      "w": [
+        "This reverses the receptor effects.",
+        "The basal ganglia act via thalamocortical loops.",
+        "Nigrostriatal dopamine projects to the striatum, not the cerebellar cortex."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0119",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 63-year-old hypertensive man suddenly develops violent flinging movements of his left arm and leg. Which structure is most likely infarcted?",
+      "o": [
+        "Left subthalamic nucleus",
+        "Left caudate nucleus",
+        "Right subthalamic nucleus",
+        "Right substantia nigra pars compacta"
+      ],
+      "a": 2,
+      "x": "Hemiballismus follows a contralateral subthalamic lesion. Loss of its excitatory drive to the GPi reduces inhibitory output to the thalamus, producing hyperkinesia.",
+      "w": [
+        "The lesion lies contralateral to the symptoms.",
+        "Caudate degeneration causes chorea in Huntington disease.",
+        "Loss here causes parkinsonism."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0120",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which cell provides the sole output from the cerebellar cortex to the deep cerebellar nuclei, and what transmitter does it use?",
+      "o": [
+        "Granule cells; glutamate",
+        "Climbing fibres; aspartate/glutamate",
+        "Basket and stellate cells; GABA",
+        "Purkinje cells; GABA"
+      ],
+      "a": 3,
+      "x": "Purkinje axons are the only efferents of the cerebellar cortex and inhibit the deep nuclei.",
+      "w": [
+        "Granule cells are interneurons whose parallel fibres stay within the cortex.",
+        "Climbing fibres are afferents from the contralateral inferior olive.",
+        "These are cortical inhibitory interneurons, not output cells."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0121",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which muscle spindle afferent detects both dynamic velocity and static length, and which motor neurons maintain spindle sensitivity during contraction (alpha-gamma coactivation)?",
+      "o": [
+        "Group Ib afferents; alpha motor neurons",
+        "Group Ia afferents; gamma motor neurons",
+        "Group II afferents alone; Renshaw cells",
+        "C fibres; preganglionic sympathetic fibres"
+      ],
+      "a": 1,
+      "x": "Ia endings wrap both nuclear bag and nuclear chain fibres; gamma neurons contract the polar ends so the spindle stays taut.",
+      "w": [
+        "Ib fibres come from Golgi tendon organs and sense tension.",
+        "Group II mainly signal static length, and Renshaw cells give recurrent inhibition.",
+        "C fibres carry slow pain and temperature."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0122",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After an intercollicular brainstem transection, a 49-year-old man shows extension of all four limbs, forearm pronation and opisthotonos. What imbalance causes this posture?",
+      "o": [
+        "Selective destruction of the lateral vestibular nucleus, removing extensor tone",
+        "Spinal shock with flaccid areflexia below the lesion",
+        "Isolated loss of the fastigial nuclei causing truncal ataxia",
+        "Unopposed extensor drive from pontine reticulospinal and lateral vestibulospinal tracts"
+      ],
+      "a": 3,
+      "x": "The lesion lies below the red nucleus, sparing the pontine reticular formation and Deiters' nucleus, which drive gamma-mediated extensor rigidity.",
+      "w": [
+        "This would abolish the extensor rigidity.",
+        "Spinal shock follows acute cord transection, not a midbrain lesion.",
+        "Fastigial loss causes truncal ataxia, not decerebrate posturing."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0123",
+      "s": "Physiology",
+      "t": "Special Senses",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "What happens in a rod when light converts 11-cis-retinal to all-trans-retinal in rhodopsin?",
+      "o": [
+        "Light opens Na+ channels, depolarizing the rod and increasing glutamate release",
+        "Light raises cGMP by activating guanylyl cyclase",
+        "Transducin activates PDE, cGMP falls, cGMP-gated channels close, and the rod hyperpolarizes, reducing glutamate release",
+        "Rods fire all-or-none Na+ action potentials"
+      ],
+      "a": 2,
+      "x": "Photoreceptors are depolarized in the dark (dark current) and hyperpolarize in light.",
+      "w": [
+        "This describes the dark state.",
+        "Light activates PDE, which hydrolyses cGMP.",
+        "Photoreceptors produce graded potentials; only ganglion cells (and some amacrine cells) fire spikes."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0124",
+      "s": "Physiology",
+      "t": "Special Senses",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "How does the organ of Corti transduce sound into a receptor potential in inner hair cells?",
+      "o": [
+        "Perilymphatic Na+ influx hyperpolarizes inner hair cells",
+        "High frequencies maximally vibrate the apex of the basilar membrane",
+        "Stereociliary deflection toward the tallest row opens MET channels, letting endolymphatic K+ enter and depolarize the cell",
+        "Outer hair cells supply about 95% of afferent fibres"
+      ],
+      "a": 2,
+      "x": "Endolymph is K+-rich and held at about +80 mV by the stria vascularis; depolarization opens voltage-gated Ca2+ channels.",
+      "w": [
+        "Stereocilia sit in K+-rich endolymph, and K+ entry depolarizes.",
+        "High frequencies peak at the stiff base; low frequencies at the apex.",
+        "Inner hair cells supply most afferents; outer hair cells amplify via prestin."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0125",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During sleep recording, a healthy adult shows rapid eye movements, muscle atonia, vivid dreaming and sawtooth waves. Which system is active to initiate REM sleep while locus coeruleus and raphe neurons fall silent?",
+      "o": [
+        "Tuberomammillary histaminergic neurons",
+        "Lateral hypothalamic orexin neurons",
+        "Locus coeruleus noradrenergic neurons",
+        "Pontine cholinergic neurons of the PPT/LDT"
+      ],
+      "a": 3,
+      "x": "REM-on cholinergic neurons drive paradoxical sleep while noradrenergic and serotonergic REM-off neurons are silent.",
+      "w": [
+        "Histamine promotes wakefulness.",
+        "Orexin stabilizes wakefulness; its loss causes narcolepsy with cataplexy.",
+        "These fire most in alert wakefulness and are nearly silent in REM."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0126",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a relaxed adult with eyes closed, the EEG shows 10 Hz activity over the occipital leads. When the eyes open it is replaced by low-voltage fast activity. What explains this change (alpha block)?",
+      "o": [
+        "Eye opening silences the occipital cortex, giving an isoelectric trace",
+        "Reticular activating input desynchronizes thalamocortical activity, replacing alpha with low-amplitude fast (beta) activity",
+        "Greater thalamic reticular GABA output produces high-voltage delta waves",
+        "Eye opening triggers sleep spindles and K-complexes"
+      ],
+      "a": 1,
+      "x": "Alpha rhythm (8-13 Hz) reflects synchronized thalamocortical oscillation in quiet wakefulness; attention and visual input desynchronize it.",
+      "w": [
+        "The cortex remains active, with faster, lower-amplitude waves.",
+        "Delta waves characterize deep slow-wave sleep.",
+        "These are features of stage N2 sleep."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0127",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Bilateral damage to which hypothalamic nucleus causes hyperphagia and obesity, whereas lateral hypothalamic damage causes aphagia and adipsia?",
+      "o": [
+        "Ventromedial nucleus",
+        "Suprachiasmatic nucleus",
+        "Preoptic/anterior hypothalamic area",
+        "Supraoptic nucleus"
+      ],
+      "a": 0,
+      "x": "The VMN is the satiety centre (leptin, alpha-MSH); the lateral area drives feeding via orexin and MCH.",
+      "w": [
+        "It is the circadian pacemaker receiving retinohypothalamic input.",
+        "It senses warmth and triggers heat loss.",
+        "It synthesizes ADH and oxytocin."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0128",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which valve positions and pressure pattern are present during isovolumetric relaxation of the left ventricle?",
+      "o": [
+        "Aortic valve open and mitral valve closed, with blood ejecting into the aorta",
+        "Both valves closed, with LV pressure falling rapidly at constant volume",
+        "Aortic valve closed and mitral valve open, with rapid ventricular filling",
+        "Both valves open together, with simultaneous filling and ejection"
+      ],
+      "a": 1,
+      "x": "The phase begins at aortic valve closure (dicrotic notch, S2) and ends when LV pressure falls below left atrial pressure and the mitral valve opens.",
+      "w": [
+        "This describes ventricular ejection.",
+        "This describes early rapid filling after mitral opening.",
+        "They are never open simultaneously in a normal heart."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0129",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "By Poiseuille's law, if arteriolar constriction halves the internal radius at constant perfusion pressure, how does blood flow change?",
+      "o": [
+        "Falls to 1/2 of baseline",
+        "Falls to 1/4 of baseline",
+        "Falls to 1/16 of baseline",
+        "Remains unchanged"
+      ],
+      "a": 2,
+      "x": "Resistance is proportional to 1/r4, and 0.5 to the fourth power is 1/16, which is why arterioles are the main site of resistance regulation.",
+      "w": [
+        "Flow varies with r4, not linearly with radius.",
+        "1/4 corresponds to r2 (cross-sectional area).",
+        "Radius is the most powerful determinant of resistance."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0130",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In Guyton's venous return analysis, what happens to mean systemic filling pressure (MSFP) and venous return after a rapid 1,500 mL crystalloid bolus, or sympathetic venoconstriction, at a given right atrial pressure?",
+      "o": [
+        "MSFP falls and venous return drops to zero",
+        "MSFP stays fixed at about 7 mmHg whatever the blood volume",
+        "Right atrial pressure exceeds MSFP, reversing flow",
+        "MSFP rises, shifting the venous return curve rightward and increasing venous return"
+      ],
+      "a": 3,
+      "x": "MSFP (about 7 mmHg at rest) rises with stressed blood volume or reduced venous compliance, widening the gradient (MSFP minus right atrial pressure) that drives venous return.",
+      "w": [
+        "Haemorrhage or venodilation lowers MSFP.",
+        "MSFP rises with volume and falls with compliance.",
+        "Venous return stops when right atrial pressure equals MSFP."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0131",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which ionic current drives phase 4 spontaneous depolarization in sinoatrial node cells?",
+      "o": [
+        "The funny current (If, HCN channels), followed by T-type and L-type Ca2+ currents",
+        "Fast voltage-gated Na+ current as in Purkinje fibres",
+        "Inward rectifier K+ current IK1",
+        "Cl- influx through CFTR channels"
+      ],
+      "a": 0,
+      "x": "Below about -50 mV, HCN channels open and conduct slow inward Na+. T-type and then L-type Ca2+ channels take over near threshold and form the slow upstroke.",
+      "w": [
+        "Fast Na+ channels are inactivated at the depolarized maximum diastolic potential of nodal cells.",
+        "IK1 stabilizes the resting potential in working myocytes and is nearly absent in nodal cells.",
+        "CFTR is an epithelial channel unrelated to pacemaking."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0132",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "The PR interval (normally 0.12-0.20 s) contains the physiological delay between atrial and ventricular activation. What is its main cellular basis?",
+      "o": [
+        "Dense fast Na+ channels producing a long refractory period",
+        "Slow conduction through the bundle of His and Purkinje fibres",
+        "A mechanical delay for atrial contraction, with instantaneous electrical conduction",
+        "AV nodal cells are small, have few gap junctions and rely on a slow Ca2+-dependent upstroke"
+      ],
+      "a": 3,
+      "x": "The delay lets atrial systole finish ventricular filling before ventricular contraction begins.",
+      "w": [
+        "Nodal cells depend mainly on Ca2+ channels for their upstroke.",
+        "These are the fastest-conducting fibres in the heart.",
+        "The delay is electrical and arises in the AV node itself."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0133",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A healthy athlete breathes with tidal volume 500 mL, anatomical dead space 150 mL and rate 12/min. He then pants with tidal volume 250 mL at 24/min, keeping minute ventilation at 6,000 mL/min. What happens to alveolar ventilation and PaCO2?",
+      "o": [
+        "Alveolar ventilation is unchanged at 4,200 mL/min because minute ventilation is unchanged",
+        "Alveolar ventilation falls from 4,200 to 2,400 mL/min, causing hypercapnia",
+        "Alveolar ventilation rises to 5,000 mL/min, causing respiratory alkalosis",
+        "Anatomical dead space falls to 50 mL"
+      ],
+      "a": 1,
+      "x": "Alveolar ventilation = (VT - VD) x RR: (500 - 150) x 12 = 4,200 versus (250 - 150) x 24 = 2,400. PaCO2 is inversely proportional to alveolar ventilation.",
+      "w": [
+        "Doubling the rate doubles dead-space ventilation, leaving less for alveoli.",
+        "Deep, slow breathing, not rapid shallow breathing, raises alveolar ventilation.",
+        "Anatomical dead space (about 150 mL) is fixed by airway volume."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0134",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient breathing room air at sea level (PIO2 150 mmHg) has opioid-induced hypoventilation with PaCO2 64 mmHg and R = 0.8. What is the alveolar PO2?",
+      "o": [
+        "70 mmHg",
+        "80 mmHg",
+        "86 mmHg",
+        "99 mmHg"
+      ],
+      "a": 0,
+      "x": "PAO2 = 150 - 64/0.8 = 70 mmHg. If PaO2 is about 62, the A-a gradient is only about 8 mmHg, which indicates pure hypoventilation.",
+      "w": [
+        "This uses the dry-air PIO2 of 160 mmHg (160 - 80) rather than the humidified 150.",
+        "This subtracts PaCO2 without dividing by R (150 - 64).",
+        "This multiplies PaCO2 by R instead of dividing (150 - 51)."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0135",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with acute asthma (PaO2 54 mmHg) corrects with 40% oxygen, but a patient with severe ARDS and a true right-to-left shunt barely improves even on 100% oxygen. Why?",
+      "o": [
+        "Shunted blood never meets ventilated alveoli, and blood leaving ventilated units is already almost fully saturated",
+        "O2 cannot cross the thickened alveolar membrane in a shunt",
+        "Shunted blood contains no haemoglobin",
+        "100% oxygen causes pulmonary vasoconstriction that enlarges the shunt"
+      ],
+      "a": 0,
+      "x": "Because the dissociation curve plateaus, raising alveolar PO2 adds only dissolved O2 (0.003 mL per mmHg per dL), which cannot offset unoxygenated shunted blood.",
+      "w": [
+        "Diffusion limitation corrects with supplemental O2; a true shunt does not.",
+        "Shunted blood has normal haemoglobin at mixed-venous saturation (about 75%).",
+        "High FiO2 relieves hypoxic vasoconstriction rather than causing it."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0136",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which factor increases the diffusing capacity of the lung for carbon monoxide (DLCO)?",
+      "o": [
+        "Emphysema, with destruction of alveolar capillary beds",
+        "Supine posture and exercise (capillary recruitment)",
+        "Interstitial pulmonary fibrosis, with a thickened membrane",
+        "Severe iron-deficiency anaemia, with low haemoglobin"
+      ],
+      "a": 1,
+      "x": "Both recruit closed apical capillaries, increasing surface area and capillary blood volume. Polycythaemia and alveolar haemorrhage also raise DLCO.",
+      "w": [
+        "Destruction of alveolar septa and capillary beds lowers DLCO.",
+        "A thickened membrane lowers DLCO (Fick's law).",
+        "Fewer haemoglobin sites lowers DLCO."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0137",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "What flow-volume loop pattern does a fixed upper airway obstruction such as tracheal stenosis produce?",
+      "o": [
+        "Flattening of the inspiratory limb only",
+        "Flattening of the expiratory limb only",
+        "Flattening (plateau) of both the inspiratory and expiratory limbs",
+        "A scooped-out expiratory limb with raised total lung capacity"
+      ],
+      "a": 2,
+      "x": "A rigid narrowing limits peak flow equally in both directions.",
+      "w": [
+        "This is the pattern of variable extrathoracic obstruction (for example vocal cord paralysis).",
+        "This is variable intrathoracic obstruction, where positive pleural pressure compresses the airway in expiration.",
+        "This is the pattern of COPD or emphysema."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0138",
+      "s": "Physiology",
+      "t": "Renal Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which mechanism underlies tubuloglomerular feedback, the rapid response that stabilizes GFR when renal arterial pressure changes?",
+      "o": [
+        "Increased NaCl delivery to the macula densa releases ATP/adenosine, which constricts the afferent arteriole",
+        "Decreased NaCl delivery to the macula densa constricts the afferent arteriole",
+        "Increased NaCl delivery stimulates renin release and efferent constriction",
+        "Stretch of afferent arteriolar smooth muscle triggers constriction"
+      ],
+      "a": 0,
+      "x": "Sensing through NKCC2 leads to adenosine acting on A1 receptors on the afferent arteriole, returning GFR toward normal.",
+      "w": [
+        "Low delivery dilates the afferent arteriole and releases renin.",
+        "High NaCl inhibits renin release.",
+        "This is the myogenic response, a separate mechanism from tubuloglomerular feedback."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0139",
+      "s": "Physiology",
+      "t": "Renal Physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Glucose first appears in urine at plasma levels of about 180-200 mg/dL, well below the transport maximum (about 375 mg/min, equivalent to about 300 mg/dL). What explains this splay?",
+      "o": [
+        "Active secretion of glucose by intercalated cells",
+        "Absence of SGLT2 in diabetic patients",
+        "Nephron heterogeneity in glomerulotubular balance, together with finite SGLT binding affinity",
+        "Glomerular filtration of glucose only above 200 mg/dL"
+      ],
+      "a": 2,
+      "x": "Some nephrons have a lower Tm relative to their filtered load and saturate early, spilling glucose before whole-kidney Tm is reached.",
+      "w": [
+        "Glucose is not secreted by the collecting duct.",
+        "SGLT2 is upregulated in chronic hyperglycaemia.",
+        "Glucose is freely filtered at all plasma concentrations."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0140",
+      "s": "Physiology",
+      "t": "Renal Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which hormone is released by peritubular interstitial cells of the renal cortex in response to hypoxia (via HIF stabilization) to stimulate CFU-E progenitors?",
+      "o": [
+        "Renin",
+        "Calcitriol",
+        "Thrombopoietin",
+        "Erythropoietin"
+      ],
+      "a": 3,
+      "x": "Hypoxia inhibits prolyl hydroxylase, so HIF is not degraded by VHL and EPO transcription rises (about 85-90% renal).",
+      "w": [
+        "Renin comes from juxtaglomerular cells of the afferent arteriole.",
+        "It is activated by 1-alpha-hydroxylase in proximal tubule cells.",
+        "It is made mainly in the liver and drives megakaryopoiesis."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0141",
+      "s": "Physiology",
+      "t": "Renal Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which neural pattern empties the bladder during micturition?",
+      "o": [
+        "Hypogastric sympathetic nerves contract the detrusor and relax the internal sphincter",
+        "Intense pudendal firing during voiding",
+        "Beta-3 stimulation contracting the detrusor",
+        "Parasympathetic S2-S4 contracts the detrusor (M3) while pudendal outflow is inhibited, relaxing the external sphincter"
+      ],
+      "a": 3,
+      "x": "Storage uses sympathetic beta-3 detrusor relaxation, alpha-1 internal sphincter contraction and pudendal external sphincter contraction. Voiding, driven by the pontine micturition centre, reverses this.",
+      "w": [
+        "Sympathetic fibres promote storage.",
+        "Pudendal inhibition is needed to open the external sphincter.",
+        "Beta-3 agonists such as mirabegron relax the detrusor."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0142",
+      "s": "Physiology",
+      "t": "Gastrointestinal Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "How do osmotic diarrhoea (lactase deficiency) and secretory diarrhoea (cholera) differ?",
+      "o": [
+        "Secretory diarrhoea stops quickly on fasting and has a high osmotic gap",
+        "Both result from hypermotility alone",
+        "Osmotic diarrhoea stops with fasting and has a high stool osmotic gap; secretory diarrhoea persists with a low gap",
+        "Cholera toxin inhibits adenylyl cyclase and lowers cAMP"
+      ],
+      "a": 2,
+      "x": "Unabsorbed solutes hold water until intake stops. Cholera toxin ADP-ribosylates Gs-alpha, raising cAMP and driving continuous CFTR-mediated Cl- and water secretion.",
+      "w": [
+        "This reverses both features.",
+        "Hypermotility is a separate, third mechanism.",
+        "Cholera toxin activates Gs and raises cAMP."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0143",
+      "s": "Physiology",
+      "t": "Endocrine Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 34-year-old woman with a prolactinoma has galactorrhoea, amenorrhoea and bitemporal hemianopia. Why does hyperprolactinaemia cause amenorrhoea?",
+      "o": [
+        "Prolactin destroys primordial follicles via complement",
+        "Prolactin triggers repeated LH surges",
+        "Prolactin suppresses kisspeptin and GnRH pulsatility, lowering LH and FSH and preventing ovulation",
+        "Prolactin increases clearance of thyroid hormone"
+      ],
+      "a": 2,
+      "x": "The resulting hypogonadotropic state mirrors physiological lactational amenorrhoea and reverses with dopamine agonists.",
+      "w": [
+        "Follicles remain intact and recover once prolactin is controlled.",
+        "Prolactin abolishes the mid-cycle LH surge.",
+        "Hypothyroidism can raise prolactin through TRH, not the reverse."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0144",
+      "s": "Physiology",
+      "t": "Endocrine Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which anterior pituitary hormone is under tonic inhibitory control by hypothalamic dopamine?",
+      "o": [
+        "ACTH",
+        "Prolactin",
+        "TSH",
+        "FSH"
+      ],
+      "a": 1,
+      "x": "Dopamine acts on lactotroph D2 receptors, so stalk transection or D2-blocking antipsychotics raise prolactin while other anterior pituitary hormones fall.",
+      "w": [
+        "ACTH is stimulated by CRH and ADH.",
+        "TSH is stimulated by TRH.",
+        "FSH and LH are driven by pulsatile GnRH."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0145",
+      "s": "Physiology",
+      "t": "Endocrine Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 27-year-old man with primary adrenal insufficiency has hyperpigmentation of skin creases and buccal mucosa. What explains it?",
+      "o": [
+        "Loss of cortisol feedback raises ACTH, and POMC cleavage also yields alpha-MSH acting on MC1R",
+        "Excess aldosterone stimulates dermal melanocytes",
+        "Secondary adrenal insufficiency produces identical pigmentation",
+        "Iron deposition from haemolysis"
+      ],
+      "a": 0,
+      "x": "Excess POMC-derived peptides stimulate melanocortin-1 receptors on melanocytes.",
+      "w": [
+        "Aldosterone is deficient in primary adrenal failure.",
+        "Secondary failure has low ACTH and no hyperpigmentation.",
+        "Iron deposition causes bronze diabetes in haemochromatosis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0146",
+      "s": "Physiology",
+      "t": "Endocrine Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which enzyme is expressed only in the adrenal zona glomerulosa, allowing aldosterone synthesis from corticosterone?",
+      "o": [
+        "17-alpha-hydroxylase (CYP17A1)",
+        "Aldosterone synthase (CYP11B2)",
+        "21-hydroxylase (CYP21A2)",
+        "Aromatase (CYP19A1)"
+      ],
+      "a": 1,
+      "x": "CYP11B2 is regulated by angiotensin II and K+, and glomerulosa cells lack 17-alpha-hydroxylase.",
+      "w": [
+        "It is present in the fasciculata and reticularis but absent in the glomerulosa.",
+        "It is present in both glomerulosa and fasciculata; its deficiency is the commonest cause of CAH.",
+        "It converts androgens to oestrogens in granulosa cells, fat and placenta."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0147",
+      "s": "Physiology",
+      "t": "Endocrine Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Cortisol has similar mineralocorticoid receptor affinity to aldosterone and about 1,000-fold higher plasma levels. Why does it not normally activate renal mineralocorticoid receptors?",
+      "o": [
+        "Cortisol cannot cross renal cell membranes",
+        "Principal cells express 11-beta-HSD2, which converts cortisol to inactive cortisone",
+        "Principal cells lack mineralocorticoid receptors",
+        "Aldosterone degrades cortisol in plasma"
+      ],
+      "a": 1,
+      "x": "Deficiency of 11-beta-HSD2 (apparent mineralocorticoid excess) or inhibition by licorice causes hypertension and hypokalaemia with low renin and aldosterone.",
+      "w": [
+        "Steroids diffuse freely across membranes.",
+        "They express abundant intracellular receptors.",
+        "Aldosterone has no such enzymatic activity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0148",
+      "s": "Physiology",
+      "t": "Endocrine Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Mature osteoclasts lack PTH receptors. How does PTH stimulate bone resorption?",
+      "o": [
+        "PTH stimulates calcitonin release from osteoblasts",
+        "PTH acts on osteoblasts to raise RANKL and lower osteoprotegerin, activating osteoclasts",
+        "PTH upregulates osteoprotegerin to block RANKL",
+        "PTH causes osteoblast apoptosis within minutes"
+      ],
+      "a": 1,
+      "x": "RANKL binds RANK on osteoclast precursors; this axis is targeted by denosumab.",
+      "w": [
+        "Calcitonin comes from thyroid C cells and inhibits osteoclasts.",
+        "OPG is a decoy receptor that PTH suppresses.",
+        "Intermittent PTH (teriparatide) is anabolic for bone."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0149",
+      "s": "Physiology",
+      "t": "Reproductive Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "What is the role of androgen-binding protein, whose synthesis FSH stimulates in Sertoli cells?",
+      "o": [
+        "It converts testosterone to DHT in the epididymis to support sperm maturation",
+        "It stimulates LH release from the anterior pituitary to raise testosterone",
+        "It disrupts the blood-testis barrier so germ cells can enter the lumen",
+        "It concentrates testosterone in the seminiferous lumen to support spermatogenesis"
+      ],
+      "a": 3,
+      "x": "Intratesticular testosterone is roughly 50-100 times serum levels. This explains why exogenous testosterone, by suppressing LH, can cause azoospermia.",
+      "w": [
+        "5-alpha-reductase makes DHT in target tissues.",
+        "Sertoli cells secrete inhibin B to suppress FSH.",
+        "Sertoli tight junctions form and maintain that barrier."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0150",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "What triggers functional closure of the foramen ovale and constriction of the ductus arteriosus after birth?",
+      "o": [
+        "Lung expansion and cord clamping reverse the atrial pressure gradient (LA above RA), while rising PaO2 and falling PGE2 constrict the ductus",
+        "Right atrial pressure rises above left atrial pressure, sealing the foramen ovale, while a PGE2 surge closes the ductus",
+        "A surge of placental PGE2 after birth constricts the ductus, while LA pressure falls below RA pressure",
+        "Severe neonatal hypoxia constricts the ductus, and RA pressure rises above LA pressure"
+      ],
+      "a": 0,
+      "x": "The higher left atrial pressure presses the septum primum against the septum secundum. Indomethacin or ibuprofen can close a patent ductus therapeutically.",
+      "w": [
+        "The gradient reverses to LA greater than RA.",
+        "Prostaglandins keep the ductus open; their fall promotes closure.",
+        "Hypoxia keeps the ductus patent."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0151",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Both common carotid arteries are clamped proximal to the carotid sinuses. What is the expected haemodynamic response?",
+      "o": [
+        "Increased sinus stretch causing bradycardia and hypotension",
+        "No change in heart rate or blood pressure",
+        "Direct vagal stimulation causing asystole",
+        "Reduced sinus pressure unloads baroreceptors, causing reflex tachycardia and hypertension"
+      ],
+      "a": 3,
+      "x": "Clamping below the bifurcation lowers distending pressure in the sinus. External sinus massage does the opposite and causes vagal bradycardia.",
+      "w": [
+        "Stretch rises with external massage or clamping distal to the sinus.",
+        "Carotid baroreceptors strongly modulate arterial pressure.",
+        "Unloading decreases vagal efferent tone."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0152",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During dynamic aerobic exercise such as running, how do systolic pressure, diastolic pressure, total peripheral resistance and pulse pressure change?",
+      "o": [
+        "Systolic pressure rises, diastolic pressure stays the same or falls slightly, TPR falls, and pulse pressure widens",
+        "Systolic and diastolic pressure both rise sharply with a threefold rise in TPR",
+        "Systolic pressure falls and pulse pressure narrows",
+        "Cardiac output stays fixed while TPR doubles"
+      ],
+      "a": 0,
+      "x": "Metabolic vasodilation in active muscle outweighs splanchnic and renal vasoconstriction, so TPR falls while stroke volume raises systolic pressure.",
+      "w": [
+        "This pattern is typical of static isometric exercise.",
+        "This suggests outflow obstruction or ischaemia.",
+        "Cardiac output rises up to 4-5 fold in maximal exercise."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0153",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which statement best describes Starling forces along a systemic capillary in the classical model?",
+      "o": [
+        "Plasma oncotic pressure falls to nearly zero along the capillary, so filtration occurs along its whole length",
+        "Hydrostatic pressure falls (about 35 to 15 mmHg) while oncotic pressure stays near 25-28 mmHg, so filtration dominates at the arteriolar end and reabsorption at the venular end",
+        "Interstitial hydrostatic pressure is normally about +40 mmHg, strongly opposing filtration at the arteriolar end",
+        "Lymphatics normally return no fluid, because the capillaries reabsorb all of their filtrate"
+      ],
+      "a": 1,
+      "x": "Excess filtrate (about 2-4 L/day) returns via lymphatics. In the revised Starling model, a glycocalyx limits net reabsorption in most beds.",
+      "w": [
+        "Plasma proteins stay in the capillary, so oncotic pressure remains roughly steady.",
+        "It is close to zero or slightly negative.",
+        "Lymphatics continuously return filtrate and escaped protein."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0154",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Why does hypocalcaemia prolong the QT interval?",
+      "o": [
+        "It shortens the plateau and narrows the QRS complex, shortening the QT interval",
+        "It produces tall peaked T waves with PR shortening on the ECG",
+        "Low extracellular Ca2+ prolongs the phase 2 plateau, lengthening the ST segment and QT interval",
+        "The QT interval measures only atrial repolarization, which is delayed"
+      ],
+      "a": 2,
+      "x": "QT runs from the start of QRS to the end of the T wave, so a longer plateau lengthens it.",
+      "w": [
+        "Shortened QT is a feature of hypercalcaemia and digoxin effect.",
+        "Tall peaked T waves are the classic sign of hyperkalaemia.",
+        "QT reflects ventricular depolarization and repolarization."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0155",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which ascending tract carries fine touch, two-point discrimination, vibration and conscious proprioception ipsilaterally to the caudal medulla before decussating as internal arcuate fibres?",
+      "o": [
+        "Dorsal column-medial lemniscus pathway",
+        "Lateral spinothalamic tract",
+        "Anterior spinothalamic tract",
+        "Dorsal spinocerebellar tract"
+      ],
+      "a": 0,
+      "x": "Gracilis carries fibres from below T6 and cuneatus from above T6. First-order fibres synapse in nuclei gracilis and cuneatus; second-order fibres cross and ascend in the medial lemniscus to VPL.",
+      "w": [
+        "It crosses within one to two segments and carries pain and temperature.",
+        "It carries crude touch and pressure.",
+        "It carries unconscious proprioception from Clarke's column to the cerebellum."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0156",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Stimulation of the periaqueductal grey activates serotonergic neurons in the nucleus raphe magnus, which project down the dorsolateral funiculus. How do they inhibit dorsal horn pain transmission?",
+      "o": [
+        "By directly exciting spinothalamic projection neurons through NMDA receptors on their dendrites",
+        "By releasing substance P onto lamina I neurons to saturate pain pathways",
+        "By inhibiting the enkephalinergic interneurons through GABA, which blocks nociceptive input",
+        "By exciting enkephalinergic interneurons that block substance P release presynaptically and hyperpolarize projection neurons postsynaptically"
+      ],
+      "a": 3,
+      "x": "Descending serotonergic and noradrenergic pathways act on interneurons in lamina II, opening K+ channels and closing Ca2+ channels.",
+      "w": [
+        "Descending analgesia suppresses, not excites, these neurons.",
+        "Substance P is a pain transmitter.",
+        "This would remove analgesia; the pathway activates them."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0157",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "According to the gate control theory, why does rubbing a bruised shin relieve pain?",
+      "o": [
+        "Rubbing destroys peripheral nociceptor endings",
+        "C-fibre activity excites the inhibitory interneuron, closing the gate",
+        "Large A-beta mechanoreceptor fibres excite inhibitory dorsal horn interneurons, closing the gate on A-delta and C input",
+        "Rubbing raises substance P release in the dorsal horn"
+      ],
+      "a": 2,
+      "x": "This is the principle behind TENS.",
+      "w": [
+        "Rubbing does not damage axons.",
+        "C fibres inhibit this interneuron, opening the gate.",
+        "Substance P is a pain transmitter."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0158",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 59-year-old man with a left MCA stroke involving the inferior frontal gyrus (areas 44 and 45) understands commands but produces effortful, telegraphic speech. Which aphasia is present?",
+      "o": [
+        "Wernicke (receptive, fluent) aphasia",
+        "Conduction aphasia",
+        "Transcortical sensory aphasia",
+        "Broca (expressive, non-fluent) aphasia"
+      ],
+      "a": 3,
+      "x": "Lesions of Broca's area impair motor speech planning, with intact comprehension and awareness of the deficit.",
+      "w": [
+        "Fluent speech with poor comprehension and no insight; lesion in the posterior superior temporal gyrus.",
+        "Fluent speech with intact comprehension but poor repetition (arcuate fasciculus).",
+        "Repetition is spared, with impaired comprehension and fluent speech."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0159",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which structure is essential for consolidating short-term declarative memories into long-term memory through NMDA-dependent LTP, while procedural memory is spared?",
+      "o": [
+        "Cerebellar cortex and basal ganglia",
+        "Amygdala",
+        "Hippocampus (CA1 pyramidal neurons)",
+        "Primary motor cortex"
+      ],
+      "a": 2,
+      "x": "Bilateral hippocampal damage causes anterograde amnesia for new facts and events, while working memory, remote memories and procedural learning remain intact.",
+      "w": [
+        "These mediate procedural motor skills and habits.",
+        "It mediates emotional memory, not declarative consolidation.",
+        "It executes movement and does not consolidate declarative memory."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0160",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which statement describes the coincidence-detector property of NMDA receptors at Schaffer collateral-CA1 synapses during LTP?",
+      "o": [
+        "They open with glutamate alone, because membrane potential does not affect the channel",
+        "They open on depolarization alone, like a voltage-gated Ca2+ channel without agonist binding",
+        "The open channel conducts mainly Na+ and Cl-, so it adds no Ca2+ entry",
+        "They open only with glutamate plus postsynaptic depolarization that expels the voltage-dependent Mg2+ block, allowing Ca2+ entry"
+      ],
+      "a": 3,
+      "x": "Ca2+ entry activates CaMKII and inserts more AMPA receptors into the postsynaptic density.",
+      "w": [
+        "At resting potential Mg2+ blocks the pore.",
+        "Agonist binding is also required.",
+        "NMDA channels are permeable to Ca2+, which triggers LTP."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0161",
+      "s": "Physiology",
+      "t": "Special Senses",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a comatose patient with an intact brainstem, cold water is irrigated into the right ear. What is the ocular response?",
+      "o": [
+        "Tonic slow deviation of both eyes toward the irrigated right ear",
+        "Tonic slow deviation of both eyes away from the irrigated ear",
+        "No eye movement because the brainstem is intact",
+        "Rapid nystagmus beating toward the irrigated ear"
+      ],
+      "a": 0,
+      "x": "Cold water mimics reduced firing of the ipsilateral horizontal canal. An awake patient would show a corrective fast phase away from the cold ear (COWS: cold opposite, warm same).",
+      "w": [
+        "This is the response to warm irrigation.",
+        "An intact brainstem produces deviation.",
+        "A fast phase needs intact cortical pathways, and it would beat away from a cold ear."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0162",
+      "s": "Physiology",
+      "t": "Special Senses",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "How does the eye accommodate when shifting from a distant object to reading at 25 cm?",
+      "o": [
+        "Sympathetic contraction of the ciliary muscle tightens the zonule and flattens the lens",
+        "Ciliary relaxation increases zonular tension and lens convexity",
+        "Corneal curvature increases through extraocular muscle contraction",
+        "Parasympathetic contraction of the ciliary muscle slackens the zonular fibres, rounding the lens, with miosis and convergence"
+      ],
+      "a": 3,
+      "x": "CN III (Edinger-Westphal nucleus, ciliary ganglion, M3 receptors) drives the near response. Age-related lens stiffening causes presbyopia.",
+      "w": [
+        "Sympathetic input does not contract the ciliary muscle and tightening flattens the lens.",
+        "Relaxation tightens the zonule and flattens the lens for distance.",
+        "The cornea has fixed power; the lens provides the variable power."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0163",
+      "s": "Physiology",
+      "t": "Special Senses",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Light shone into the left eye constricts both pupils. What explains the consensual response?",
+      "o": [
+        "Left optic tract fibres relay through the lateral geniculate body to both Edinger-Westphal nuclei",
+        "The pretectal nucleus projects only ipsilaterally, with the other pupil constricting by sympathetic withdrawal",
+        "Pretectal nucleus fibres project bilaterally (via the posterior commissure) to both Edinger-Westphal nuclei",
+        "Left optic nerve fibres pass directly to the right ciliary ganglion"
+      ],
+      "a": 2,
+      "x": "Each pretectal nucleus supplies both Edinger-Westphal nuclei, so one afferent produces equal bilateral efferent constriction.",
+      "w": [
+        "Light-reflex fibres bypass the lateral geniculate body.",
+        "Both nuclei receive input; the constriction is parasympathetic.",
+        "The reflex is a central midbrain arc."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0164",
+      "s": "Physiology",
+      "t": "Special Senses",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which taste modality is transduced directly through epithelial Na+ channels, whereas sweet, bitter and umami use GPCRs (T1R/T2R, gustducin, PLC-beta2)?",
+      "o": [
+        "Salty",
+        "Sweet",
+        "Bitter",
+        "Umami"
+      ],
+      "a": 0,
+      "x": "Salt taste is ionotropic (amiloride-sensitive ENaC entry of Na+); sour taste is also ionotropic, via H+ entry through OTOP1 channels.",
+      "w": [
+        "Sweet uses T1R2 + T1R3 GPCRs.",
+        "Bitter uses about 25 T2R GPCRs.",
+        "Umami uses T1R1 + T1R3 GPCRs."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0165",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "How is CSF normally formed and absorbed?",
+      "o": [
+        "Secreted by the choroid plexus, passing through the ventricles to the subarachnoid space, and absorbed by arachnoid granulations",
+        "Filtered from dural venous sinuses into the subarachnoid space and absorbed by the choroid plexus",
+        "Secreted by arachnoid granulations at about 500 mL/day and absorbed by the choroid plexus",
+        "Produced at about 5 L/day by the choroid plexus and absorbed only by renal lymphatics"
+      ],
+      "a": 0,
+      "x": "CSF turns over three to four times a day (total volume about 150 mL). Flow passes the foramen of Monro, third ventricle, aqueduct, fourth ventricle and the foramina of Luschka and Magendie.",
+      "w": [
+        "Flow runs from the ventricles outward to the venous sinuses.",
+        "This reverses the sites.",
+        "Daily production is about 500 mL."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0166",
+      "s": "Physiology",
+      "t": "Neurophysiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Compared with plasma, normal CSF has lower protein, glucose, K+ and Ca2+. Which is slightly higher in CSF?",
+      "o": [
+        "Albumin and immunoglobulins",
+        "Cholesterol and triglycerides",
+        "Chloride, magnesium and PCO2",
+        "Bicarbonate at twice the plasma level"
+      ],
+      "a": 2,
+      "x": "CSF has little protein anion, so Cl- is higher (about 120 versus 100 mEq/L). Higher PCO2 gives a slightly lower pH (about 7.33).",
+      "w": [
+        "CSF protein is only 15-45 mg/dL.",
+        "Lipoproteins are virtually absent from CSF.",
+        "CSF bicarbonate is similar or slightly lower."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0167",
+      "s": "Physiology",
+      "t": "Blood & Haemostasis",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which mediators released by healthy endothelium prevent spontaneous platelet aggregation?",
+      "o": [
+        "Thromboxane A2 and ADP",
+        "Prostacyclin (PGI2) and nitric oxide",
+        "von Willebrand factor and tissue factor",
+        "Factor XIIa and PAI-1"
+      ],
+      "a": 1,
+      "x": "PGI2 acts via Gs/cAMP and NO via cGMP; endothelium also expresses thrombomodulin and heparan sulfate.",
+      "w": [
+        "These come from activated platelets and promote aggregation.",
+        "These are exposed after vascular injury to start haemostasis.",
+        "PAI-1 inhibits fibrinolysis, favouring thrombosis."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0168",
+      "s": "Physiology",
+      "t": "Blood & Haemostasis",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which platelet receptors mediate adhesion to von Willebrand factor on exposed collagen, and aggregation through fibrinogen?",
+      "o": [
+        "Adhesion: GpIIb/IIIa; aggregation: GpIb",
+        "Adhesion: GpIa/IIa binding vWF; aggregation: P-selectin binding fibrinogen",
+        "Adhesion: GpIb (deficient in Bernard-Soulier); aggregation: GpIIb/IIIa (deficient in Glanzmann)",
+        "Adhesion: GpIa/IIa binding fibrinogen; aggregation: GpIb binding vWF"
+      ],
+      "a": 2,
+      "x": "Abciximab, eptifibatide and tirofiban block GpIIb/IIIa.",
+      "w": [
+        "This reverses the roles.",
+        "GpIa/IIa binds collagen, and P-selectin does not mediate fibrinogen cross-linking.",
+        "GpIa/IIa is a collagen receptor, and GpIb binds vWF for adhesion rather than aggregation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0169",
+      "s": "Physiology",
+      "t": "Blood & Haemostasis",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which hepatic peptide is the master negative regulator of iron absorption and macrophage iron recycling, acting through degradation of ferroportin?",
+      "o": [
+        "Transferrin",
+        "Hepcidin",
+        "Ferritin",
+        "Ceruloplasmin"
+      ],
+      "a": 1,
+      "x": "Hepcidin rises with iron overload and IL-6, trapping iron in cells (anaemia of chronic disease); low hepcidin causes hereditary haemochromatosis.",
+      "w": [
+        "Transferrin transports iron in plasma.",
+        "Ferritin stores iron intracellularly.",
+        "It is a copper-carrying ferroxidase."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0170",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which set of adaptations restores oxygen delivery during several weeks of acclimatization to high altitude?",
+      "o": [
+        "Hypoventilation to conserve CO2, with suppressed EPO and lower 2,3-BPG",
+        "Systemic vasodilation with reduced pulmonary artery pressure",
+        "Conversion of adult haemoglobin back to fetal haemoglobin",
+        "Sustained hyperventilation with renal bicarbonate excretion, EPO-driven polycythaemia, raised 2,3-BPG and greater capillary density"
+      ],
+      "a": 3,
+      "x": "Renal bicarbonate excretion corrects the respiratory alkalosis so that central chemoreceptors no longer restrain the hypoxic drive.",
+      "w": [
+        "Hypoventilation worsens hypoxaemia.",
+        "Hypoxic pulmonary vasoconstriction raises pulmonary pressure.",
+        "Altitude raises red cell mass through EPO, not HbF."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0171",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A diver surfaces too quickly and develops joint pain, chest pain and neurological deficits. Which gas law explains decompression sickness?",
+      "o": [
+        "Boyle's law (gas volume changes with pressure in closed cavities)",
+        "Henry's law (dissolved nitrogen forms bubbles on rapid decompression)",
+        "Dalton's law (total pressure is the sum of partial pressures)",
+        "Graham's law (diffusion rate depends on molecular weight)"
+      ],
+      "a": 1,
+      "x": "Bubbles occlude microvessels and activate complement and platelets; treatment is recompression with hyperbaric oxygen.",
+      "w": [
+        "It explains gas expansion in closed cavities (barotrauma), not bubble formation from dissolved gas.",
+        "It states that total pressure is the sum of partial pressures.",
+        "It relates diffusion rate to the inverse square root of molecular weight."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0172",
+      "s": "Physiology",
+      "t": "Body Fluids & Thermoregulation",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At a comfortable 21 degrees C, which route accounts for most heat loss in a resting nude person, and which becomes the only effective route when ambient temperature exceeds skin temperature?",
+      "o": [
+        "Convection; radiation",
+        "Evaporation; convection",
+        "Conduction; evaporation",
+        "Radiation (about 60%); evaporation of sweat"
+      ],
+      "a": 3,
+      "x": "At 21 degrees C, heat loss is about 60% radiation, 22% evaporation, 15% convection and 3% conduction. Above skin temperature, radiation, conduction and convection add heat, leaving evaporation.",
+      "w": [
+        "Radiation reverses direction when ambient temperature exceeds skin temperature.",
+        "Evaporation is only about 22% at 21 degrees C, and convection adds heat in hot air.",
+        "Conduction accounts for only about 3%."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0173",
+      "s": "Physiology",
+      "t": "Body Fluids & Thermoregulation",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "How do pyrogens (IL-1, IL-6, TNF-alpha, LPS) cause fever as distinct from heat stroke?",
+      "o": [
+        "They induce COX-2 and PGE2 in the OVLT, raising the hypothalamic set point so normal temperature feels cold and triggers shivering and vasoconstriction",
+        "They impair hypothalamic heat dissipation while the set point stays at 37 degrees C",
+        "They lower the hypothalamic set point to 34 degrees C",
+        "They directly stimulate skeletal muscle to generate heat"
+      ],
+      "a": 0,
+      "x": "In heat stroke, the set point is normal and heat-dissipation mechanisms are overwhelmed.",
+      "w": [
+        "That describes heat stroke.",
+        "Fever involves a raised set point.",
+        "Heat is produced by shivering and vasoconstriction effectors driven by the raised set point, not by pyrogens acting directly on muscle."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0174",
+      "s": "Physiology",
+      "t": "Body Fluids & Thermoregulation",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which compartment is about two-thirds of total body water (about 28 L of 42 L in a 70-kg adult), and how is extracellular fluid volume measured?",
+      "o": [
+        "Extracellular fluid; measured with Evans blue",
+        "Intracellular fluid; ECF (14 L) measured with inulin or mannitol",
+        "Plasma volume; measured with heavy water",
+        "Interstitial fluid; measured with radioiodinated albumin"
+      ],
+      "a": 1,
+      "x": "By the 60-40-20 rule, TBW is 42 L (D2O or tritiated water), ICF 28 L (calculated as TBW minus ECF) and ECF 14 L.",
+      "w": [
+        "Evans blue measures plasma volume.",
+        "D2O measures total body water.",
+        "Albumin stays intravascular, and interstitial fluid is calculated as ECF minus plasma."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0175",
+      "s": "Physiology",
+      "t": "Body Fluids & Thermoregulation",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After diarrhoea with loss of 3 L of isotonic fluid and no water intake, how do ECF volume, ICF volume and plasma osmolality change?",
+      "o": [
+        "Hyperosmotic contraction with shrinkage of both ECF and ICF",
+        "Hyposmotic contraction with ECF shrinkage and ICF swelling",
+        "Isosmotic contraction: ECF falls by 3 L while ICF and plasma osmolality are unchanged",
+        "Isosmotic expansion with swelling of ECF and ICF"
+      ],
+      "a": 2,
+      "x": "Isotonic loss creates no osmotic gradient across cell membranes, so water does not shift.",
+      "w": [
+        "This follows pure water loss.",
+        "This is seen in adrenal insufficiency with salt wasting.",
+        "This follows infusion of 0.9% saline, with ICF unchanged."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0176",
+      "s": "Physiology",
+      "t": "Gastrointestinal Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which reflex mediates receptive relaxation of the proximal stomach as food enters, letting volume rise from about 50 to over 1,000 mL with little pressure rise?",
+      "o": [
+        "Sympathetic norepinephrine contracting circular gastric muscle",
+        "A vagovagal reflex releasing VIP and nitric oxide from inhibitory neurons",
+        "A motilin surge triggering phase III migrating motor complexes",
+        "Gastrin-induced pyloric spasm"
+      ],
+      "a": 1,
+      "x": "Vagal afferents signal the dorsal vagal complex, and NANC efferents relax the fundus. This is impaired after truncal vagotomy, causing early satiety.",
+      "w": [
+        "Sympathetic tone inhibits motility generally.",
+        "Motilin acts in the fasting state.",
+        "Gastrin promotes antral motility and acid secretion."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "phys-owner100-20261209-0177",
+      "s": "Physiology",
+      "t": "Gastrointestinal Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In the intestino-intestinal inhibitory reflex, overdistension or handling of one bowel segment inhibits motility throughout the gut (paralytic ileus). Which pathway mediates this?",
+      "o": [
+        "Visceral afferents to prevertebral ganglia and spinal cord, with sympathetic efferents suppressing myenteric activity",
+        "A pelvic splanchnic parasympathetic surge acting on M3 receptors",
+        "A somatic pudendal nerve reflex",
+        "Gastrin release from G cells inhibiting small bowel motility"
+      ],
+      "a": 0,
+      "x": "Peritoneal irritation, bowel handling or distension triggers reflex sympathetic inhibition through the splanchnic nerves.",
+      "w": [
+        "Parasympathetic activation stimulates motility.",
+        "The pudendal nerve supplies perineal muscles and external sphincters.",
+        "Gastrin promotes motility and is not part of this reflex."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    }
+  ]
+}
