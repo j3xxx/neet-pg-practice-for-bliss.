@@ -1,0 +1,44 @@
+name: Fast Engine regression
+on:
+  pull_request:
+    paths:
+      - 'scripts/**'
+      - 'question-bank/**'
+      - '.github/workflows/fast-engine-check.yml'
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Run index parity tests
+        run: node scripts/test-fast-engine.mjs
+      - name: Compare original and indexed validator on the entire registered bank
+        shell: bash
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          git show "$BASE_SHA:scripts/validate-question-bank.mjs" > scripts/.baseline-validator.mjs
+          trap 'rm -f scripts/.baseline-validator.mjs' EXIT
+          set +e
+          node scripts/.baseline-validator.mjs > /tmp/old-validation.log 2>&1
+          old_status=$?
+          node scripts/validate-question-bank.mjs > /tmp/new-validation.log 2>&1
+          new_status=$?
+          set -e
+          diff -u /tmp/old-validation.log /tmp/new-validation.log
+          test "$old_status" = "$new_status"
+          cat /tmp/new-validation.log
+          echo "Full-bank validator parity passed (exit $new_status)"
+          test "$new_status" = 0
+      - name: Check inventory round trip
+        run: |
+          node scripts/bank-inventory.mjs > /tmp/bank-before.json
+          node scripts/bank-inventory.mjs /tmp/bank-before.json > /tmp/bank-after.json
+          node -e 'const s=require("/tmp/bank-after.json"); if(s.changed.length || s.removed.length || s.unchanged!==Object.keys(s.files).length) process.exit(1); console.log("Inventory round trip passed:",s.unchanged,"shards")'
