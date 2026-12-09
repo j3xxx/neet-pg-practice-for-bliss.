@@ -1,0 +1,506 @@
+{
+  "batch_id": "owner-physiology-005-dedup-20261209",
+  "subject": "Physiology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "source_register_id": "PDF-IMPORT-PHYSIOLOGY-001",
+  "description": "Owner-supplied batch, five overlapping questions excluded and IDs reassigned; content preserved.",
+  "questions": [
+    {
+      "id": "owner-phys005-20261209-78",
+      "s": "Physiology",
+      "t": "General & Nerve-Muscle Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 24-year-old woman with acute rhabdomyolysis has serum K+ 7.2 mEq/L, peaked T waves and a widened QRS. Which change in her myocytes explains the conduction slowing?",
+      "o": [
+        "Partial depolarization of the resting potential, causing Na+ channel inactivation and a slower action potential upstroke",
+        "Hyperpolarization of the resting potential with greater Na+ channel availability",
+        "Greater outward K+ driving force with a prolonged refractory period",
+        "Selective L-type Ca2+ channel block with no change in resting potential"
+      ],
+      "a": 0,
+      "x": "Raised extracellular K+ reduces the K+ gradient, so the resting potential becomes less negative (for example from about -90 mV toward -65 mV). Many fast Na+ channels stay inactivated (h-gates closed), which slows phase 0 and conduction.",
+      "w": [
+        "This occurs in hypokalemia; high extracellular K+ makes EK less negative.",
+        "A higher extracellular K+ reduces, not increases, the outward K+ chemical driving force.",
+        "The resting potential is set mainly by K+ conductance and EK, so it changes when extracellular K+ changes."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-79",
+      "s": "Physiology",
+      "t": "General & Nerve-Muscle Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 31-year-old woman has fluctuating ptosis, diplopia and proximal fatigability that worsens by evening and improves transiently after IV edrophonium. Single-fibre EMG shows increased jitter and anti-AChR antibodies are positive. Which defect explains her weakness?",
+      "o": [
+        "Antibodies against presynaptic P/Q-type Ca2+ channels, reducing ACh quantal release",
+        "Gain-of-function RYR1 mutation causing uncontrolled Ca2+ release",
+        "Antibodies against postsynaptic nicotinic ACh receptors, so the end-plate potential falls below threshold during repetitive firing",
+        "Persistent end-plate depolarization from acetylcholinesterase blockade"
+      ],
+      "a": 2,
+      "x": "Complement-mediated loss and internalization of postsynaptic receptors lower the safety factor. The normal rundown of ACh release with repeated stimulation then drops the EPP below threshold, giving a decremental response.",
+      "w": [
+        "This is Lambert-Eaton syndrome, where strength improves with repeated contraction and EMG shows an incremental response.",
+        "This causes malignant hyperthermia after volatile anaesthetics or succinylcholine.",
+        "Excess ACh from cholinesterase inhibition causes cholinergic crisis; edrophonium, itself an inhibitor, improves myasthenia."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-80",
+      "s": "Physiology",
+      "t": "General & Nerve-Muscle Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During skeletal muscle excitation-contraction coupling, T-tubule depolarization triggers Ca2+ release from the sarcoplasmic reticulum. Which step is specific to skeletal muscle, unlike cardiac muscle?",
+      "o": [
+        "Calcium-induced calcium release dependent on extracellular Ca2+ entry",
+        "IP3-mediated opening of mitochondrial Ca2+ uniporters",
+        "Ca2+ binding directly to tropomyosin to expose actin sites",
+        "Direct physical coupling of the T-tubule voltage sensor (DHPR/Cav1.1) to the SR ryanodine receptor (RYR1)"
+      ],
+      "a": 3,
+      "x": "In the triad, the DHPR acts as a voltage sensor mechanically linked to RYR1 foot processes and opens the channel on depolarization. Skeletal muscle can contract briefly even in Ca2+-free medium.",
+      "w": [
+        "This is the cardiac mechanism, using Cav1.2 and RYR2.",
+        "IP3-linked SR release is a smooth muscle mechanism, and mitochondria are not the trigger store.",
+        "Released Ca2+ binds troponin C, which then moves the troponin-tropomyosin complex."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-81",
+      "s": "Physiology",
+      "t": "General & Nerve-Muscle Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In vascular smooth muscle, which cascade initiates cross-bridge cycling after cytosolic Ca2+ rises?",
+      "o": [
+        "Ca2+ binds troponin C and activates myosin ATPase",
+        "cAMP activates myosin light-chain phosphatase to start contraction",
+        "Na+ influx directly phosphorylates actin filaments",
+        "Ca2+-calmodulin activates myosin light-chain kinase, which phosphorylates the myosin regulatory light chain"
+      ],
+      "a": 3,
+      "x": "Smooth muscle is myosin-regulated. Dephosphorylation by myosin light-chain phosphatase ends contraction, and slow cycling at low phosphorylation gives the energy-efficient latch state.",
+      "w": [
+        "Smooth muscle has no troponin.",
+        "Phosphatase activation dephosphorylates myosin and causes relaxation, as with NO/cGMP/PKG signalling.",
+        "Actin is not phosphorylated by Na+ entry; regulation is via myosin light chain."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-82",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A solute has a reflection coefficient (sigma) of 0.8 across the capillary wall and a concentration difference of 20 mOsm/L (RT is about 19.3 mmHg per mOsm/L). How does sigma determine the effective osmotic pressure?",
+      "o": [
+        "Effective pressure = RT x deltaC / sigma",
+        "Sigma = 1 means the membrane is freely permeable to the solute",
+        "Sigma modifies hydrostatic pressure only, not oncotic pressure",
+        "Effective pressure = sigma x RT x deltaC, about 309 mmHg here; a freely permeable solute (sigma = 0) exerts none"
+      ],
+      "a": 3,
+      "x": "Staverman's coefficient runs from 0 (freely permeable) to 1 (fully reflected). Here 0.8 x 19.3 x 20 is about 309 mmHg.",
+      "w": [
+        "Dividing by sigma would give an infinite pressure for freely permeable solutes.",
+        "Sigma = 1 means complete impermeability (full reflection); sigma = 0 means free permeability.",
+        "Sigma applies to osmotic and oncotic pressure across leaky membranes."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-83",
+      "s": "Physiology",
+      "t": "General & Nerve-Muscle Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which nerve fibre type has the largest diameter, thickest myelin and fastest conduction (70-120 m/s), and is also the most susceptible to pressure?",
+      "o": [
+        "A-delta (Group III) fibres",
+        "B fibres",
+        "A-alpha (Group I) fibres",
+        "C (Group IV) fibres"
+      ],
+      "a": 2,
+      "x": "A-alpha fibres (12-20 um) carry somatic motor efferents and Ia/Ib proprioceptive afferents. In the classical table, A fibres are most sensitive to pressure, B fibres to hypoxia and C fibres to local anaesthetics.",
+      "w": [
+        "Thinly myelinated (2-5 um, 12-30 m/s); they carry fast pain and cold.",
+        "Preganglionic autonomic fibres (<3 um, 3-15 m/s); most susceptible to hypoxia.",
+        "Unmyelinated (0.4-1.2 um, 0.5-2 m/s); slow pain and postganglionic sympathetic fibres, most susceptible to local anaesthetics."
+      ],
+      "question_type": "one_liner",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-84",
+      "s": "Physiology",
+      "t": "General & Nerve-Muscle Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which receptor-effector mechanism mediates M2 muscarinic slowing of the sinoatrial node during vagal stimulation?",
+      "o": [
+        "Gs activation raising cAMP and the funny current",
+        "Gq activation with IP3/DAG and increased intracellular Ca2+",
+        "Direct opening of a ligand-gated Na+ channel",
+        "Gi-mediated fall in cAMP plus G-beta-gamma opening of IK-ACh (GIRK) channels, hyperpolarizing the node"
+      ],
+      "a": 3,
+      "x": "The alpha-i subunit lowers cAMP (reducing If and ICa-L) while the beta-gamma dimer opens K+ channels, hyperpolarizing the cell and flattening the phase 4 slope.",
+      "w": [
+        "This is beta-1 sympathetic acceleration.",
+        "Gq signalling belongs to M1, M3 and M5 receptors.",
+        "Ligand-gated cation channels are nicotinic receptors, not muscarinic GPCRs."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-88",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In the jugular venous pulse, which wave is produced by isovolumetric right ventricular contraction bulging the closed tricuspid valve into the atrium, and which wave is absent in atrial fibrillation?",
+      "o": [
+        "v wave; the y descent is absent in atrial fibrillation",
+        "c wave; the a wave is absent in atrial fibrillation",
+        "x descent; the c wave is absent in atrial fibrillation",
+        "a wave; the v wave is absent in atrial fibrillation"
+      ],
+      "a": 1,
+      "x": "The a wave reflects atrial contraction (absent in AF, giant cannon waves in complete heart block), while the c wave reflects tricuspid bulging. x descent is atrial relaxation, v wave is passive filling, and y descent is rapid filling after tricuspid opening.",
+      "w": [
+        "The v wave is passive atrial filling in late systole, and y descent is tricuspid opening.",
+        "The x descent reflects atrial relaxation, not tricuspid bulging.",
+        "This swaps the mechanisms of the a and c waves."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-89",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Why does left ventricular coronary flow occur mainly in diastole, whereas right ventricular flow occurs in both systole and diastole?",
+      "o": [
+        "The aortic valve cusps block the coronary ostia throughout systole",
+        "Left coronary smooth muscle contracts with every systole",
+        "Left ventricular venous drainage stops in diastole",
+        "High intramural pressure in the thick LV wall compresses subendocardial vessels during systole"
+      ],
+      "a": 3,
+      "x": "LV systolic pressure of about 120 mmHg throttles systolic inflow, so roughly 80% of LV perfusion occurs in diastole. The thinner right ventricle generates less compression.",
+      "w": [
+        "The cusps do not occlude the ostia during ejection.",
+        "Coronary tone is regulated metabolically (adenosine, NO, KATP channels), not phasically.",
+        "Coronary venous outflow actually peaks in systole as the myocardium squeezes vessels."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-91",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 70-year-old with severe head injury has ICP 45 mmHg, BP 210/115 mmHg, HR 44/min and irregular respirations. What causes the bradycardia of this Cushing response?",
+      "o": [
+        "Direct ischaemic paralysis of the sinoatrial node",
+        "Destruction of the hypothalamic thermoregulatory centre",
+        "Reflex vagal slowing from arterial baroreceptor stimulation by the intense sympathetic hypertension",
+        "Hypokalaemia-induced AV nodal block"
+      ],
+      "a": 2,
+      "x": "Cerebral ischaemia drives medullary sympathetic discharge to preserve cerebral perfusion pressure (MAP minus ICP). The resulting hypertension stretches the baroreceptors, causing reflex bradycardia.",
+      "w": [
+        "The SA node is not damaged by raised ICP.",
+        "Thermoregulatory failure does not produce the Cushing triad.",
+        "Electrolyte disturbance is not the mechanism."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-92",
+      "s": "Physiology",
+      "t": "Cardiovascular Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which vascular bed shows the strongest metabolic autoregulation (adenosine, NO, K+, H+) and the highest arteriovenous O2 difference at rest (about 11-13 mL/100 mL)?",
+      "o": [
+        "Coronary circulation",
+        "Renal cortical circulation",
+        "Cutaneous circulation",
+        "Pulmonary circulation"
+      ],
+      "a": 0,
+      "x": "The resting myocardium already extracts about 70% of delivered O2, so extra demand must be met by metabolic vasodilation rather than extra extraction.",
+      "w": [
+        "The kidney receives flow far above its metabolic need, giving an A-V O2 difference of only about 1.5 mL/100 mL.",
+        "Skin flow is governed mainly by sympathetic nerves for thermoregulation.",
+        "Pulmonary vessels constrict in hypoxia (hypoxic pulmonary vasoconstriction), the opposite of systemic metabolic dilation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-93",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A neonate born at 28 weeks' gestation develops tachypnoea, retractions, grunting and diffuse ground-glass lung fields with air bronchograms. How does DPPC deficiency produce this picture?",
+      "o": [
+        "Lower surface tension, producing hypercompliant lungs with bullae",
+        "Greater airway radius through beta-2 bronchodilation",
+        "Higher alveolar surface tension, lowering compliance and favouring collapse of small alveoli (Laplace, P = 2T/r)",
+        "Impaired fetal haemoglobin synthesis in hepatocytes"
+      ],
+      "a": 2,
+      "x": "Without surfactant, small alveoli have high collapsing pressure and empty into larger ones, causing atelectasis.",
+      "w": [
+        "Surfactant deficiency raises surface tension and stiffens the lung.",
+        "Bronchodilation is unrelated to alveolar air-liquid surface tension.",
+        "Surfactant acts at the alveolar interface, not on erythropoiesis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-94",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Compared with idiopathic pulmonary fibrosis, how do lung compliance and FRC behave in severe emphysema?",
+      "o": [
+        "Emphysema: compliance and FRC increased; fibrosis: both decreased",
+        "Emphysema: both decreased; fibrosis: both increased",
+        "Both conditions increase compliance and decrease FRC",
+        "FRC depends only on diaphragm strength, not compliance"
+      ],
+      "a": 0,
+      "x": "FRC is the point where inward lung recoil balances outward chest wall recoil. Loss of recoil in emphysema shifts it outward (barrel chest); stiff fibrotic lungs pull inward.",
+      "w": [
+        "This reverses the obstructive and restrictive profiles.",
+        "Fibrosis reduces compliance.",
+        "FRC is a passive elastic balance point at the end of quiet expiration."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-96",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In an upright healthy adult at rest, how do ventilation, perfusion and the V/Q ratio compare between the apex and the base?",
+      "o": [
+        "Both rise toward the base, but perfusion rises more steeply, so V/Q is highest at the apex (about 3) and lowest at the base (about 0.6)",
+        "Ventilation and perfusion are both highest at the apex, so V/Q is 1 everywhere",
+        "Perfusion is greater at the apex because of negative intrapleural pressure",
+        "V/Q is lowest at the apex (about 0.3) and highest at the base (about 3.3)"
+      ],
+      "a": 0,
+      "x": "Because the perfusion gradient is steeper than the ventilation gradient, apical alveoli are relatively over-ventilated (high PAO2), a factor in reactivation TB.",
+      "w": [
+        "Marked regional differences exist in the upright lung.",
+        "Gravity lowers arterial pressure at the apex, so perfusion is lower there.",
+        "This reverses the real gradient."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    },
+    {
+      "id": "owner-phys005-20261209-97",
+      "s": "Physiology",
+      "t": "Respiratory Physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which set of changes shifts the oxygen-haemoglobin dissociation curve to the right?",
+      "o": [
+        "Alkalosis, hypocapnia, hypothermia and low 2,3-BPG",
+        "Acidosis, hypercapnia, fever and raised 2,3-BPG",
+        "Fetal haemoglobin and carbon monoxide poisoning",
+        "Methaemoglobinaemia"
+      ],
+      "a": 1,
+      "x": "These factors stabilize the T (deoxy) state of haemoglobin, lowering O2 affinity, raising P50 and promoting tissue unloading.",
+      "w": [
+        "These shift the curve left; stored blood is also low in 2,3-BPG.",
+        "Both shift the curve left.",
+        "Ferric haem cannot bind O2 and the remaining sites shift left."
+      ],
+      "question_type": "conceptual",
+      "source_type": "adapted_from_supplied_pdf",
+      "source_reference": "Adapted from the supplied 'NEET PG & INI-CET 100 MCQs - Physiology' PDF (original provenance and licence unknown). Stems, options and explanations were reworded and corrected; answer positions were rebalanced. Requires qualified medical review and rights clearance before publication.",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "author": "Adapted from supplied PDF; revised with AI assistance",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-09"
+    }
+  ]
+}
