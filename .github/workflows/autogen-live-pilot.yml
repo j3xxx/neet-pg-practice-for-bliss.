@@ -1,0 +1,57 @@
+name: BLISS one-request live pilot
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/autogen-live-pilot.yml'
+permissions:
+  contents: read
+concurrency:
+  group: bliss-one-request-live-pilot
+  cancel-in-progress: false
+jobs:
+  pilot:
+    if: github.event.before == '19b0b2999fccf319d3fddb6186d1d032559d25d3' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify offline tests
+        run: node scripts/test-autogen.mjs && node scripts/validate-question-bank.mjs
+      - name: Generate one batch using free-project key
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+          BLISS_FREE_TIER_CONFIRMED: 'yes'
+        run: |
+          mkdir -p pilot-output
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import {plan,makeIndex,run,gemini} from './scripts/autogen.mjs';
+          if(!process.env.GEMINI_API_KEY) throw Error('Repository secret missing');
+          const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+          const pack=read('question-bank/evidence/renal-live-pilot.json');
+          const manifest=read('question-bank/manifest.json');
+          const records=manifest.batches.flatMap(b=>read(b.path).questions);
+          for(const file of fs.readdirSync('question-bank/staging').filter(f=>f.endsWith('.json'))){
+            const batch=read('question-bank/staging/'+file);
+            if(Array.isArray(batch.questions))records.push(...batch.questions);
+          }
+          const jobs=plan(pack);
+          if(jobs.length!==1)throw Error('Pilot must have exactly one job');
+          const start=Date.now();
+          const r=await run({pack,jobs,out:'pilot-output',index:makeIndex(records),maxRequests:1,concurrency:1,provider:(j,p)=>gemini(j,p,{key:process.env.GEMINI_API_KEY,model:process.env.GEMINI_MODEL})});
+          const safe={newDrafts:r.newDrafts,requestsUsed:r.requestsUsed,stopped:r.stopped,elapsedSeconds:(Date.now()-start)/1000,results:r.results.map(x=>({job:x.job,accepted:x.accepted,rejected:x.rejected,error:x.error?(/^Gemini HTTP \d+$/.test(x.error)?x.error:'Provider response failed validation'):undefined}))};
+          fs.writeFileSync('pilot-output/pilot-result.json',JSON.stringify(safe,null,2));
+          console.log(JSON.stringify(safe));
+          if(!r.newDrafts)process.exitCode=1;
+          NODE
+      - name: Save pilot output for independent review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bliss-live-pilot-drafts
+          path: pilot-output/
+          retention-days: 7
