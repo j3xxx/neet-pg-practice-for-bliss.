@@ -875,19 +875,40 @@ function syncSubjectPicker(){const selected=String($("subjectFilter").value||"al
 function fillSubjects(){const filter=$("subjectFilter");filter.innerHTML='<option value="all">All subjects</option>';subjects.forEach(s=>{let o=document.createElement("option");o.value=s;o.textContent=s;filter.append(o)})}
 function chooseSubject(s){const selected=String(s||"all").trim();const filter=$("subjectFilter");filter.value=selected;if(filter.value!==selected)filter.value="all";$("topicFilter").value="all";$("exam").value="NEET PG";$("difficulty").value="all";$("search").value="";saved.practicePrefs={...(saved.practicePrefs||{}),subject:filter.value,topic:"all",difficulty:"all"};persist();setView("practice");$("topicBrowser").open=false;$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"})}
 const TOPIC_BLUEPRINT=[{"subject":"Anatomy","topics":["General anatomy and embryology","Upper limb","Lower limb","Thorax","Abdomen and pelvis","Head and neck","Neuroanatomy","Histology and genetics","Cross-sectional and applied anatomy"]},{"subject":"Physiology","topics":["General and cellular physiology","Blood and body fluids","Nerve and muscle","Cardiovascular physiology","Respiratory physiology","Renal physiology and acid-base","Gastrointestinal physiology","Endocrine physiology","Reproductive physiology","Central nervous system and special senses"]},{"subject":"Biochemistry","topics":["Biomolecules and enzymes","Carbohydrate metabolism","Lipid metabolism","Amino acids and protein metabolism","Molecular biology and genetics","Vitamins and minerals","Nutrition","Clinical biochemistry and laboratory interpretation","Heme metabolism and porphyrias"]},{"subject":"Pathology","topics":["Cell injury and adaptation","Inflammation and repair","Hemodynamic disorders","Immunopathology","Neoplasia","Hematology and transfusion medicine","Systemic pathology","Infectious pathology","Molecular pathology and laboratory methods"]},{"subject":"Pharmacology","topics":["General pharmacology and pharmacokinetics","Autonomic nervous system drugs","Cardiovascular and renal drugs","CNS and psychiatric drugs","Antimicrobials","Endocrine and reproductive drugs","Chemotherapy and immunomodulators","Autacoids and inflammation","Toxicology and adverse drug reactions"]},{"subject":"Microbiology","topics":["General microbiology and immunology","Bacteriology","Virology","Mycology","Parasitology","Clinical microbiology and specimen diagnosis","Sterilisation and infection control","Vaccines and immunoprophylaxis"]},{"subject":"Forensic Medicine","topics":["Legal procedures and medical ethics","Identification and forensic anthropology","Injuries and wound interpretation","Violence and sexual offences","Death, postmortem and time since death","Forensic toxicology","Medicolegal aspects of clinical practice"]},{"subject":"Community Medicine","topics":["Epidemiology and study designs","Biostatistics and screening","Communicable diseases","Non-communicable diseases","National health programmes","Maternal and child health","Nutrition and environmental health","Occupational health","Health systems and demography","Immunisation and cold chain"]},{"subject":"ENT","topics":["Ear anatomy and physiology","Hearing loss and audiology","Otitis and ear complications","Vestibular disorders","Nose and paranasal sinuses","Pharynx and tonsils","Larynx and voice","Head and neck disorders","ENT emergencies and instruments"]},{"subject":"Ophthalmology","topics":["Basic optics and refraction","Conjunctiva and cornea","Lens and cataract","Glaucoma","Uvea","Retina and vitreous","Neuro-ophthalmology","Ocular trauma","Paediatric ophthalmology and squint"]},{"subject":"Medicine","topics":["Cardiology","Respiratory medicine","Gastroenterology and hepatology","Nephrology and electrolyte disorders","Endocrinology and metabolism","Neurology","Infectious diseases","Rheumatology and immunology","Hematology and oncology","Emergency and critical care","Dermatologic and multisystem medicine"]},{"subject":"Surgery","topics":["General principles and perioperative care","Wound healing and surgical infections","Trauma and shock","Gastrointestinal surgery","Hepatobiliary and pancreatic surgery","Breast and endocrine surgery","Vascular surgery","Urology","Neurosurgery and thoracic surgery","Transplantation and surgical oncology"]},{"subject":"Obstetrics & Gynaecology","topics":["Maternal physiology and antenatal care","Normal labour and mechanism of delivery","Obstetric complications and emergencies","Hypertensive disorders and medical disorders in pregnancy","Postpartum care and haemorrhage","Contraception and family planning","Menstrual disorders and infertility","Benign gynaecology","Gynaecological malignancy","Reproductive endocrinology and early pregnancy"]},{"subject":"Paediatrics","topics":["Growth and development","Neonatology","Nutrition and deficiency disorders","Immunisation","Paediatric infections","Respiratory and cardiovascular disorders","Gastrointestinal and renal disorders","Neurology and developmental disorders","Haematology and oncology","Paediatric emergencies and genetics"]},{"subject":"Orthopaedics","topics":["Basic science and bone healing","Fractures and dislocations","Upper limb injuries","Lower limb injuries","Spine and spinal disorders","Bone and soft-tissue tumours","Infections and metabolic bone disease","Arthritis and joint replacement","Paediatric orthopaedics","Nerve injuries and rehabilitation"]},{"subject":"Dermatology","topics":["Basic dermatology and lesion morphology","Papulosquamous disorders","Eczema and drug eruptions","Autoimmune blistering and connective tissue disease","Bacterial, viral and fungal infections","Leprosy and tropical dermatoses","Pigmentary and hair disorders","Sexually transmitted infections","Cutaneous malignancy"]},{"subject":"Psychiatry","topics":["Foundations, assessment and classification","Schizophrenia and psychotic disorders","Mood disorders","Anxiety, OCD and trauma-related disorders","Somatic symptom and dissociative disorders","Substance use disorders","Personality and neurodevelopmental disorders","Child and geriatric psychiatry","Psychopharmacology","Psychotherapies and emergencies"]},{"subject":"Anaesthesia","topics":["Pre-anaesthetic assessment and monitoring","Airway management","General anaesthesia","Regional and local anaesthesia","Fluids, blood and transfusion","Pain medicine","Critical care and resuscitation","Anaesthesia for special populations","Complications and patient safety"]},{"subject":"Radiology","topics":["Imaging physics and radiation safety","Chest imaging","Abdominal and gastrointestinal imaging","Neuroradiology","Musculoskeletal imaging","Genitourinary and obstetric imaging","Breast and thyroid imaging","Paediatric imaging","Interventional radiology and contrast reactions"]}];
+// Practice chapter aliases are scoped to their subject; question IDs remain unchanged.
+function topicKey(value){return String(value||"").trim().toLowerCase().replace(/[-–_]/g," ").replace(/\s+/g," ");}
+const anatomyTopicGroups={
+ "Upper limb":["upper limb","brachial plexus","cubital fossa","shoulder muscles","rotator cuff","shoulder and axilla","axilla","arm muscles","forearm muscles","hand anatomy","carpal tunnel"],
+ "Abdomen and pelvis":["abdomen and pelvis","abdominal anatomy","abdomen","pelvis and perineum","pelvis","perineum"],
+ "General anatomy and embryology":["general anatomy and embryology","embryology","general embryology","cardiovascular embryology","gastrointestinal embryology"]
+};
+function matchesPracticeTopic(question,topic){
+ const target=topicKey(topic),actual=topicKey(question.t);
+ if(target==="all"||target===actual)return true;
+ if(topicKey(question.s)!=="anatomy")return false;
+ return Object.entries(anatomyTopicGroups).some(([parent,children])=>topicKey(parent)===target&&children.includes(actual));
+}
+function availablePracticeTopics(questions,subject){
+ const topics=new Map();
+ const add=t=>{const name=String(t||"").trim();if(name&&!topics.has(topicKey(name)))topics.set(topicKey(name),name)};
+ const groups=TOPIC_BLUEPRINT.filter(g=>subject==="all"||topicKey(g.subject)===topicKey(subject));
+ groups.forEach(g=>g.topics.forEach(t=>{if(questions.some(q=>topicKey(q.s)===topicKey(g.subject)&&matchesPracticeTopic(q,t)))add(t)}));
+ questions.forEach(q=>add(q.t));
+ return [...topics.values()].sort((a,b)=>a.localeCompare(b));
+}
 function renderTopicBrowser(query=""){
  const host=$("topicBrowserContent");if(!host)return;
  const term=String(query||"").trim().toLowerCase();
  const rows=TOPIC_BLUEPRINT.map(group=>{
   const items=group.topics.map(topic=>{
-   const count=bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&String(q.s||"").trim().toLowerCase()===group.subject.toLowerCase()&&String(q.t||"").trim().toLowerCase()===topic.toLowerCase()).length;
+   const count=bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&String(q.s||"").trim().toLowerCase()===group.subject.toLowerCase()&&matchesPracticeTopic(q,topic)).length;
    return {topic,count};
   }).filter(x=>!term||group.subject.toLowerCase().includes(term)||x.topic.toLowerCase().includes(term));
   return {subject:group.subject,items};
  }).filter(group=>group.items.length);
  if(!rows.length){host.innerHTML='<div class="topic-empty">No matching topics. Try a different keyword.</div>';return;}
  host.innerHTML=rows.map(group=>{
-  const available=group.items.reduce((n,x)=>n+x.count,0);
+  const available=bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&topicKey(q.s)===topicKey(group.subject)&&group.items.some(item=>matchesPracticeTopic(q,item.topic))).length;
   return '<details class="topic-subject"><summary><span>'+esc(group.subject)+'</span><small>'+available+' questions · '+group.items.length+' topics</small></summary><div class="topic-chip-grid">'+group.items.map(x=>'<button type="button" class="topic-chip '+(x.count?'ready':'planned')+'" data-topic-subject="'+esc(group.subject)+'" data-topic-name="'+esc(x.topic)+'" '+(x.count?'':'disabled')+'><span>'+esc(x.topic)+'</span><small>'+(x.count?x.count+' questions':'Planned')+'</small></button>').join('')+'</div></details>';
  }).join('');
 }
@@ -904,14 +925,15 @@ function chooseBlueprintTopic(subject,topic){
 function updateTopicOptions(){
  const subject=String($("subjectFilter").value||"all").trim().toLowerCase();
  const selected=$("topicFilter").value||"all";
- const topics=[...new Set(bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&(subject==="all"||String(q.s||"").trim().toLowerCase()===subject)).map(q=>String(q.t||"").trim()).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
+ const eligible=bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&(subject==="all"||topicKey(q.s)===subject));
+ const topics=availablePracticeTopics(eligible,subject);
  $("topicFilter").innerHTML='<option value="all">All topics ('+topics.length+')</option>'+topics.map(t=>'<option value="'+esc(t)+'">'+esc(t)+'</option>').join("");
- $("topicFilter").value=topics.includes(selected)?selected:"all";
+ $("topicFilter").value=topics.find(t=>topicKey(t)===topicKey(selected))||"all";
 }
 function renderTopicOverview(){
  const subject=String($("subjectFilter").value||"all").trim().toLowerCase();
  const topic=String($("topicFilter").value||"all");
- const subset=bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&(subject==="all"||String(q.s||"").trim().toLowerCase()===subject)&&(topic==="all"||String(q.t||"").trim()===topic));
+ const subset=bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&(subject==="all"||String(q.s||"").trim().toLowerCase()===subject)&&matchesPracticeTopic(q,topic));
  const topics=[...new Set(subset.map(q=>String(q.t||"").trim()).filter(Boolean))];
  const attempted=subset.filter(q=>saved.attempts[q.id]!==undefined).length;
  const correct=subset.filter(q=>saved.attempts[q.id]===true).length;
@@ -933,7 +955,7 @@ function filterPracticeQuestions({subject,exam,difficulty,topic,search}){
     const exams=(Array.isArray(x.e)?x.e:[x.e]).map(v=>String(v||"").trim().toLowerCase());
     const examMatch=e==="all"||exams.includes(e);
     const difficultyMatch=d==="all"||String(x.d||"").trim().toLowerCase()===d;
-    const topicMatch=t==="all"||String(x.t||"").trim().toLowerCase()===t;
+    const topicMatch=matchesPracticeTopic(x,t);
     const searchMatch=!q||(String(x.q||"")+" "+String(x.t||"")+" "+String(x.s||"")).toLowerCase().includes(q);
     return subjectMatch&&examMatch&&difficultyMatch&&topicMatch&&searchMatch;
   });
@@ -1512,14 +1534,25 @@ $("search").addEventListener("input",()=>{
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";if(b.dataset.view!=="mock"&&mockTimer){clearInterval(mockTimer);mockTimer=null;mockSubmitted=true}setView(b.dataset.view)});
 $("resetBtn").onclick=()=>{session=0;runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";updateStats();if(view==="challenge")startFreshSet("challenge");else{index=0;renderQuestion()}};
 let practiceBankLoadState="loading";
+async function fetchPracticeJSON(path){
+ let lastError;
+ for(let attempt=0;attempt<2;attempt++){
+  const controller=new AbortController();
+  const timeout=setTimeout(()=>controller.abort(),15000);
+  try{
+   const response=await fetch(path,{cache:"no-store",signal:controller.signal});
+   if(!response.ok)throw new Error("HTTP "+response.status+" for "+path);
+   return await response.json();
+  }catch(error){lastError=error;}finally{clearTimeout(timeout);}
+ }
+ throw lastError;
+}
 async function loadRemoteQuestionBank(){
   let incomplete=false;
   const countLabel=$("bankCountLabel");
   const updateCount=()=>{if(countLabel)countLabel.textContent=(bank.length-duplicatePracticeIds.size)+" questions in the practice bank · target 17,700";if(typeof renderTopicBrowser==="function")renderTopicBrowser($("topicBrowseSearch")?.value||"");};
   try{
-    const response=await fetch("./question-bank/manifest.json",{cache:"no-store"});
-    if(!response.ok)throw new Error("Question-bank manifest unavailable");
-    const manifest=await response.json();
+    const manifest=await fetchPracticeJSON("./question-bank/manifest.json");
     // Load both approved published questions and original AI draft questions into practice.
     // Drafts are explicitly tagged and remain ineligible for timed mocks via isVerifiedMockQuestion().
     const batches=(Array.isArray(manifest.batches)?manifest.batches:[]).filter(b=>
@@ -1536,9 +1569,7 @@ async function loadRemoteQuestionBank(){
     for(let offset=0;offset<batches.length;offset+=6){
       const group=batches.slice(offset,offset+6);
       const results=await Promise.allSettled(group.map(async batch=>{
-        const file=await fetch("./"+batch.path,{cache:"no-cache"});
-        if(!file.ok)throw new Error("Could not load "+batch.path);
-        const data=await file.json();
+        const data=await fetchPracticeJSON("./"+batch.path);
         const questions=Array.isArray(data)?data:(Array.isArray(data.questions)?data.questions:[]);
         return questions.map(q=>({q,status:batch.status}));
       }));
@@ -1591,7 +1622,7 @@ async function loadRemoteQuestionBank(){
     updateCount();
   }finally{
     practiceBankLoadState=incomplete?"partial":"ready";
-    if($("practiceStartOverlay").open){
+    if($("practiceStartOverlay")?.open){
       updatePracticeTopicChoices($("startTopic").value);
       updatePracticeSetupAvailability();
     }
@@ -1692,12 +1723,11 @@ function updatePracticeTopicChoices(rememberedTopic){
  const filters={...readPracticeSetupFilters(),topic:"all",difficulty:"all"};
  const select=$("startTopic");
  const previous=rememberedTopic||select.value;
- const topics=new Set(filterPracticeQuestions(filters).map(q=>String(q.t||"").trim()).filter(Boolean));
- // Keep an explicitly remembered chapter visible even if its batch is still loading.
- if(rememberedTopic&&rememberedTopic!=="all")topics.add(rememberedTopic);
- const ordered=[...topics].sort((a,b)=>a.localeCompare(b));
+ const ordered=availablePracticeTopics(filterPracticeQuestions(filters),filters.subject);
+ // Preserve only a valid remembered topic for this subject during loading.
+ if(practiceBankLoadState==="loading"&&rememberedTopic&&rememberedTopic!=="all"&&!ordered.some(t=>topicKey(t)===topicKey(rememberedTopic))&&TOPIC_BLUEPRINT.some(g=>(filters.subject==="all"||topicKey(g.subject)===topicKey(filters.subject))&&g.topics.some(t=>topicKey(t)===topicKey(rememberedTopic))))ordered.push(rememberedTopic);
  select.innerHTML='<option value="all">All chapters / topics</option>'+ordered.map(t=>'<option value="'+esc(t)+'">'+esc(t)+'</option>').join("");
- select.value=topics.has(previous)?previous:"all";
+ select.value=ordered.find(t=>topicKey(t)===topicKey(previous))||"all";
 }
 function updatePracticeSetupAvailability(){
  const filters=readPracticeSetupFilters();
