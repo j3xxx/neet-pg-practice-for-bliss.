@@ -1,0 +1,33 @@
+name: BLISS Bulk Intake checks
+on:
+  pull_request:
+    paths:
+      - 'scripts/bulk-intake.py'
+      - 'scripts/test-bulk-intake.py'
+      - '.github/workflows/bulk-intake-check.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/test-bulk-intake.py
+      - run: node scripts/validate-question-bank.mjs
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Preview first 1000 public train records (metadata only)
+        run: python3 scripts/bulk-intake.py --remote-preview 1000 --out intake-output/preview.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bliss-intake-preview
+          path: intake-output/preview.json
+          retention-days: 7
