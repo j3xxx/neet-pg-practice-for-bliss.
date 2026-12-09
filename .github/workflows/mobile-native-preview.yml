@@ -1,0 +1,82 @@
+name: BLISS Mobile Native Preview
+on:
+  push:
+    branches: [mobile/public-app-foundation]
+    paths:
+      - 'mobile/**'
+      - '.github/workflows/mobile-native-preview.yml'
+permissions:
+  contents: read
+concurrency:
+  group: bliss-mobile-native-preview-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  android:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test and build isolated web assets
+        run: |
+          npm test
+          npm run build
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Install native dependencies
+        run: npm install --no-audit --no-fund
+      - name: Generate Android wrapper and compile debug APK
+        run: |
+          npx --no-install cap add android
+          sdkmanager "platforms;android-36" "build-tools;36.0.0"
+          cd android
+          bash gradlew --no-daemon assembleDebug
+      - name: Verify and stage debug-only APK
+        run: |
+          mkdir -p preview-artifacts
+          cp android/app/build/outputs/apk/debug/app-debug.apk preview-artifacts/BLISS-Medical-preview.apk
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose preview-artifacts/BLISS-Medical-preview.apk
+          (cd preview-artifacts && sha256sum BLISS-Medical-preview.apk > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bliss-android-debug-preview
+          path: mobile/preview-artifacts/
+          if-no-files-found: error
+          retention-days: 2
+  ios:
+    if: github.event.repository.private == false
+    runs-on: macos-26
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test and build isolated web assets
+        run: |
+          npm test
+          npm run build
+      - name: Prepare native iOS wrapper
+        run: |
+          xcodebuild -version
+          npm install --no-audit --no-fund
+          npx --no-install cap add ios
+      - name: Compile simulator-only app without signing
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/bliss-ios" CODE_SIGNING_ALLOWED=NO build
+          test -d "$RUNNER_TEMP/bliss-ios/Build/Products/Debug-iphonesimulator/App.app"
