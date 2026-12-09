@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 1590,
+  "draft_candidates": 1887,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -563,6 +563,16 @@
       "medical_review_status": "pending",
       "path": "question-bank/batches/draft-owner-pdf-rotator-cuff-20261209-e.json",
       "question_count": 56
+    },
+    {
+      "batch_id": "draft-owner-anatomy-revision-20261209",
+      "path": "question-bank/batches/draft-owner-anatomy-revision-20261209.json",
+      "subject": "Anatomy",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 297
     }
   ],
   "policy": {
@@ -581,7 +591,7 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 1677,
+  "unique_practice_questions": 1974,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
