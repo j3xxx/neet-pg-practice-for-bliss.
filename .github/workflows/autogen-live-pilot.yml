@@ -1,9 +1,12 @@
 name: BLISS one-request live pilot
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/autogen-live-pilot.yml'
+  workflow_dispatch:
+    inputs:
+      confirm_free_project:
+        description: 'Confirm the configured Gemini key still belongs to the unbilled free project'
+        required: true
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -11,9 +14,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   pilot:
-    if: github.event.before == 'a178390acb336640da63f378163623a6fab25d1d' && github.run_attempt == 1
+    if: github.ref == 'refs/heads/main' && inputs.confirm_free_project == true && github.run_attempt == 1
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -44,7 +47,7 @@ jobs:
           if(jobs.length!==1)throw Error('Pilot must have exactly one job');
           const start=Date.now();
           const r=await run({pack,jobs,out:'pilot-output',index:makeIndex(records),maxRequests:1,concurrency:1,provider:(j,p)=>gemini(j,p,{key:process.env.GEMINI_API_KEY,model:process.env.GEMINI_MODEL})});
-          const safe={newDrafts:r.newDrafts,requestsUsed:r.requestsUsed,stopped:r.stopped,elapsedSeconds:(Date.now()-start)/1000,results:r.results.map(x=>({job:x.job,accepted:x.accepted,rejected:x.rejected,error:x.error?(/^(Gemini HTTP \d+|Finish reason: [A-Z_]{1,40}|No response parts|Invalid response JSON|Expected exactly one question per assigned concept)$/.test(x.error)?x.error:'Provider response failed validation'):undefined}))};
+          const safe={newDrafts:r.newDrafts,requestsUsed:r.requestsUsed,stopped:r.stopped,elapsedSeconds:(Date.now()-start)/1000,results:r.results.map(x=>({job:x.job,accepted:x.accepted,rejected:x.rejected,error:x.error?(/^(Gemini HTTP \d+|Gemini request timed out|Gemini network error|Invalid provider response JSON|Finish reason: [A-Z_]{1,40}|No response parts|Invalid response JSON|Expected exactly one question per assigned concept)$/.test(x.error)?x.error:'Provider response failed validation'):undefined}))};
           fs.writeFileSync('pilot-output/pilot-result.json',JSON.stringify(safe,null,2));
           console.log(JSON.stringify(safe));
           for(const file of fs.readdirSync('pilot-output').filter(f=>/^autogen-.*\.json$/.test(f))){
