@@ -1,0 +1,275 @@
+{
+  "batch_id": "draft-autogen-pilot-chatgpt-respiratory-20261209",
+  "subject": "Physiology",
+  "topic": "Respiratory physiology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "audit": {
+    "stage": "author reference screened; independent review pending",
+    "method": "Original authoring from reviewed OpenStax and NCBI Bookshelf sections, no Gemini call. Compared concepts with three registered Physiology shards and owner physiology staging file; embedded and cross-subject pools not fully inspected.",
+    "notes": [
+      "Exclude previously covered generic right-shift question and minute/alveolar ventilation calculation.",
+      "Require independent medical and cross-pool duplicate review before registration."
+    ]
+  },
+  "questions": [
+    {
+      "id": "draft-autogen-pilot-chatgpt-respiratory-20261209-dead-space-embolus",
+      "s": "Physiology",
+      "t": "Respiratory physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A pulmonary arterial branch becomes completely occluded while its alveoli remain ventilated. Which respiratory volume increases in the affected region?",
+      "o": [
+        "Alveolar dead space",
+        "Anatomical dead space",
+        "Inspiratory reserve volume",
+        "Residual volume"
+      ],
+      "a": 0,
+      "x": "The ventilated alveoli receive no blood flow, so their ventilation is wasted for gas exchange. This is alveolar dead space.",
+      "w": [
+        "Anatomical dead space refers to the conducting airways and is not defined by loss of alveolar perfusion.",
+        "Inspiratory reserve volume is the additional volume inhaled after a normal inspiration, not wasted alveolar ventilation.",
+        "Residual volume is the gas remaining after maximal expiration."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing | independently worded educational question",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT pilot (not Gemini AutoGen)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-autogen-pilot-chatgpt-respiratory-20261209-central-co2",
+      "s": "Physiology",
+      "t": "Respiratory physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During a controlled experiment, arterial carbon dioxide rises acutely and the participant's ventilation increases. Which event most directly stimulates central chemoreceptors?",
+      "o": [
+        "Increased arterial hemoglobin concentration",
+        "Increased hydrogen ion concentration in brain extracellular fluid",
+        "Increased oxygen binding to heme",
+        "Reduced hydrogen ion concentration in brain extracellular fluid"
+      ],
+      "a": 1,
+      "x": "Carbon dioxide crosses the blood-brain barrier and increases hydrogen ion activity in brain extracellular fluid; central chemoreceptors then stimulate ventilation.",
+      "w": [
+        "Hemoglobin concentration changes oxygen-carrying capacity but does not mediate this central carbon dioxide response.",
+        "Hemoglobin oxygen binding is not the immediate chemical signal to central chemoreceptors.",
+        "A reduction in central hydrogen ion concentration reduces rather than enhances the hypercapnic ventilatory stimulus."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing | independently worded educational question",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT pilot (not Gemini AutoGen)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-autogen-pilot-chatgpt-respiratory-20261209-diffusion-barrier",
+      "s": "Physiology",
+      "t": "Respiratory physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two experimental lung preparations have equal alveolar gas partial pressures and perfusion. In one, the gas-exchange membrane is substantially thickened without a change in surface area. What happens to diffusive oxygen transfer at the same pressure gradient?",
+      "o": [
+        "It increases because the diffusion path is longer",
+        "It remains unchanged because blood flow is identical",
+        "It decreases because diffusion distance increases",
+        "It becomes an ATP-dependent transport process"
+      ],
+      "a": 2,
+      "x": "Increasing barrier thickness decreases gas transfer at a given surface area and partial-pressure gradient because oxygen must diffuse farther.",
+      "w": [
+        "Lengthening the diffusion path reduces conductance rather than improving it.",
+        "Identical perfusion does not eliminate the independent effect of membrane thickness on diffusive conductance.",
+        "Respiratory gas movement is passive and does not require an ATP-driven pump."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange | independently worded educational question",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT pilot (not Gemini AutoGen)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-autogen-pilot-chatgpt-respiratory-20261209-co2-solubility",
+      "s": "Physiology",
+      "t": "Respiratory physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "The alveolar-to-blood oxygen pressure difference is substantially larger than the blood-to-alveolar carbon dioxide pressure difference. Which property allows carbon dioxide to exchange efficiently despite its smaller pressure gradient?",
+      "o": [
+        "Binding of carbon dioxide to the heme iron atom",
+        "ATP-dependent transport of carbon dioxide across the alveolar epithelium",
+        "Lower solubility of carbon dioxide than oxygen",
+        "Greater solubility of carbon dioxide in respiratory fluids"
+      ],
+      "a": 3,
+      "x": "Carbon dioxide's greater solubility permits effective diffusion through the respiratory membrane even with a relatively small partial-pressure difference.",
+      "w": [
+        "Carbon dioxide binds globin amino groups in carbaminohemoglobin, not the heme iron site used by oxygen.",
+        "Alveolar gas exchange proceeds by diffusion rather than active pumping.",
+        "Carbon dioxide is more soluble than oxygen; lower solubility would not explain its efficient diffusion."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange | independently worded educational question",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT pilot (not Gemini AutoGen)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-autogen-pilot-chatgpt-respiratory-20261209-anaemia-content",
+      "s": "Physiology",
+      "t": "Respiratory physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult has marked anemia but unchanged arterial oxygen partial pressure and hemoglobin oxygen saturation compared with a healthy control. Which variable is reduced?",
+      "o": [
+        "Total arterial oxygen content",
+        "Arterial oxygen partial pressure",
+        "Fraction of available hemoglobin binding sites occupied by oxygen",
+        "Alveolar oxygen partial pressure solely due to the anemia"
+      ],
+      "a": 0,
+      "x": "Most blood oxygen is bound to hemoglobin. A lower hemoglobin concentration therefore lowers the quantity of oxygen per unit blood volume even if saturation and dissolved oxygen tension are unchanged.",
+      "w": [
+        "Arterial oxygen partial pressure is explicitly unchanged; it reflects dissolved oxygen rather than total oxygen stores.",
+        "The stem specifies unchanged saturation, so this proportion is not reduced.",
+        "Anemia alone does not necessarily lower alveolar oxygen tension; it primarily affects blood oxygen capacity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases | independently worded educational question",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT pilot (not Gemini AutoGen)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-autogen-pilot-chatgpt-respiratory-20261209-haldane",
+      "s": "Physiology",
+      "t": "Respiratory physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Blood passing through pulmonary capillaries takes up oxygen. Which accompanying hemoglobin property facilitates carbon dioxide elimination from the blood?",
+      "o": [
+        "Oxygenation increases hemoglobin affinity for carbon dioxide",
+        "Oxygenation reduces hemoglobin carriage of carbon dioxide",
+        "Oxygenation changes carbon dioxide into oxygen",
+        "Oxygenation prevents carbon dioxide diffusion across the respiratory membrane"
+      ],
+      "a": 1,
+      "x": "The Haldane effect describes how oxygenation decreases hemoglobin's capacity to carry carbon dioxide, facilitating unloading in the lungs.",
+      "w": [
+        "Oxygenation decreases rather than increases the capacity of hemoglobin to carry carbon dioxide.",
+        "Oxygen and carbon dioxide remain separate chemical species during gas exchange.",
+        "Oxygenation does not block diffusion; carbon dioxide continues to move down its partial-pressure gradient."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases | independently worded educational question",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT pilot (not Gemini AutoGen)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-autogen-pilot-chatgpt-respiratory-20261209-perfusion-equilibrium",
+      "s": "Physiology",
+      "t": "Respiratory physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a normal pulmonary capillary, blood oxygen tension equilibrates with alveolar oxygen tension before the blood reaches the end of the capillary. With alveolar tension unchanged, which intervention most directly raises total oxygen uptake per minute if oxygen equilibration remains complete?",
+      "o": [
+        "Increasing membrane thickness",
+        "Reducing pulmonary blood flow",
+        "Increasing pulmonary blood flow",
+        "Reducing the number of perfused capillaries without changing total flow"
+      ],
+      "a": 2,
+      "x": "If equilibration remains complete and incoming blood oxygen content is fixed, increased flow delivers more blood for oxygenation per minute; oxygen exchange is perfusion limited in this setting.",
+      "w": [
+        "A thicker barrier impedes diffusion and does not increase the amount of blood reaching equilibrium.",
+        "Reducing blood flow delivers less unsaturated blood per minute to the alveolar interface.",
+        "Reducing capillary recruitment does not directly increase total oxygen uptake when total flow and equilibration are unchanged."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK54103/ | independently worded educational question",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT pilot (not Gemini AutoGen)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-autogen-pilot-chatgpt-respiratory-20261209-co-unloading",
+      "s": "Physiology",
+      "t": "Respiratory physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with carbon monoxide exposure has a normal arterial oxygen partial pressure but markedly impaired tissue oxygen delivery. Beyond occupying heme sites, how does carbon monoxide affect the remaining oxygen-binding sites of hemoglobin?",
+      "o": [
+        "It reduces their oxygen affinity",
+        "It makes them unable to bind any oxygen under all conditions",
+        "It converts oxygen into bicarbonate",
+        "It increases their oxygen affinity, impairing unloading"
+      ],
+      "a": 3,
+      "x": "Carbon monoxide stabilizes a high-affinity state of hemoglobin, shifts the oxygen dissociation curve leftward and impairs tissue oxygen unloading.",
+      "w": [
+        "Carbon monoxide binding increases oxygen affinity at the remaining sites; a decrease would tend to facilitate oxygen release.",
+        "Unoccupied sites can still bind oxygen, but its release is impaired by altered affinity.",
+        "Bicarbonate is principally derived from carbon dioxide metabolism, not oxygen conversion."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK54103/ | independently worded educational question",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT pilot (not Gemini AutoGen)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
