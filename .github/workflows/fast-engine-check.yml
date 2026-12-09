@@ -1,0 +1,27 @@
+name: Fast Engine regression
+on:
+  pull_request:
+    paths:
+      - 'scripts/**'
+      - 'question-bank/**'
+      - '.github/workflows/fast-engine-check.yml'
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Run index parity tests
+        run: node scripts/test-fast-engine.mjs
+      - name: Validate entire registered question bank
+        run: node scripts/validate-question-bank.mjs
+      - name: Check inventory round trip
+        run: |
+          node scripts/bank-inventory.mjs > /tmp/bank-before.json
+          node scripts/bank-inventory.mjs /tmp/bank-before.json > /tmp/bank-after.json
+          node -e 'const s=require("/tmp/bank-after.json"); if(s.changed.length || s.removed.length || s.unchanged!==Object.keys(s.files).length) process.exit(1); console.log("Inventory round trip passed:",s.unchanged,"shards")'

@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 import fs from "node:fs";
+import { SimilarQuestionIndex } from "./lib/similar-question-index.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const SUBJECTS = new Set(["Anatomy","Physiology","Biochemistry","Pathology","Pharmacology","Microbiology","Forensic Medicine","Community Medicine","ENT","Ophthalmology","Medicine","Surgery","Obstetrics & Gynaecology","Paediatrics","Orthopaedics","Dermatology","Psychiatry","Anaesthesia","Radiology"]);
 const ALLOWED_RIGHTS = new Set(["original","licensed","open_license_verified","public_domain_verified","permission_pending","restricted"]);
-const ALLOWED_SOURCE = new Set(["original","licensed","open_license","official_released","public_domain"]);
+const ALLOWED_SOURCE = new Set(["original","licensed","open_license","official_released","public_domain","adapted_from_supplied_pdf"]);
 const ALLOWED_REVIEW = new Set(["pending","approved","rejected","needs_revision"]);
 const ALLOWED_PUBLICATION = new Set(["draft","published","retired"]);
 const ALLOWED_EXAMS = new Set(["NEET PG", "INI-CET"]);
@@ -15,24 +16,15 @@ const errors = [];
 const warnings = [];
 const ids = new Map();
 const stems = new Map();
-const similarQuestions = new Map();
+const similarQuestions = new SimilarQuestionIndex();
 const parsedBatches = [];
 const readJson = file => JSON.parse(fs.readFileSync(file, "utf8"));
 const normalize = value => String(value ?? "").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 
 function checkSimilarQuestion(q, at, stem, answer) {
-  const terms = new Set(stem.split(" ").filter(term => term.length > 2));
-  if (terms.size < 6 || !answer) return;
-  const groupKey = JSON.stringify([q.s, answer]);
-  const group = similarQuestions.get(groupKey) ?? [];
-  for (const previous of group) {
-    if (stem === previous.stem) continue;
-    const overlap = [...terms].filter(term => previous.terms.has(term)).length;
-    const similarity = overlap / (previous.terms.size + terms.size - overlap);
-    if (similarity >= 0.7) warnings.push(at + " possible paraphrase of " + previous.at);
+  for (const previous of similarQuestions.add(q.s, answer, stem, at)) {
+    warnings.push(at + " possible paraphrase of " + previous);
   }
-  group.push({ at, stem, terms });
-  similarQuestions.set(groupKey, group);
 }
 
 function validateBatch(file, manifestEntry) {
@@ -108,6 +100,7 @@ function validateBatch(file, manifestEntry) {
         checkSimilarQuestion(q, at, stem, answer);
       }
     }
+    if (q.source_type === "adapted_from_supplied_pdf" && (q.rights_status !== "permission_pending" || q.permission_verified !== false || q.publication_status !== "draft" || q.medical_review_status === "approved")) errors.push(at + " unknown-provenance PDF adaptation must remain unverified, permission-pending draft.");
     if (q.source_type === "original" && q.rights_status !== "original") errors.push(at + " original source must have original rights_status.");
     if (q.source_type !== "original" && q.permission_verified === true && !q.license_reference) errors.push(at + " third-party content needs a license_reference before permission can be verified.");
     if (q.publication_status === "published" && q.medical_review_status !== "approved") errors.push(at + " cannot publish without medical_review_status=approved.");
@@ -116,7 +109,7 @@ function validateBatch(file, manifestEntry) {
     if (q.rights_status === "permission_pending" || q.rights_status === "restricted") {
       if (q.publication_status === "published") errors.push(at + " restricted/pending-rights item cannot be published.");
     }
-    if (/memory.?based|recall.?based|telegram dump|marrow|prepladder|cerebellum|doctutorials|dams qbank|dbmci/i.test([q.q,q.source_reference].join(" "))) {
+    if (/memory.?based|recall.?based|telegram dump/i.test([q.q,q.source_reference].join(" ")) || /marrow|prepladder|cerebellum|doctutorials|dams qbank|dbmci/i.test(q.source_reference ?? "")) {
       errors.push(at + " appears to reference a prohibited recall or proprietary source; manual review required.");
     }
   });
