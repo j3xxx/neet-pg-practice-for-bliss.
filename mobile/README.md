@@ -1,0 +1,18 @@
+# BLISS Medical — isolated mobile foundation
+Development preview, not a releasable medical question bank. Working name and app ID are provisional; verify trademark and bundle ID availability before registering them.
+
+## Build
+Use Node 22+ and the platform toolchains required by Capacitor 8. From this directory: `npm install`, `npm test`, `npm run build`. Then `npm run native:android` or `npm run native:ios` once on a suitable development machine; `npm run native:sync` for subsequent web asset updates. Generate and review the dependency lockfile before CI/release. Native projects are not yet generated or tested. The public shell is intentionally separate from the existing web app. No production deployment, developer registration or paid service is authorised.
+
+## Release gates
+- Build reusable study components and a server-authorised, rights-cleared public catalog. Never bundle private progress, personal names, pending-rights PDF adaptations, service keys, or unreviewed mock items.
+- Separate public and private identity, data, permissions, analytics and deployment; migrate no existing learner data without consent.
+- Implement account deletion, privacy disclosures, safe educational claims, accessibility, offline storage and real iPad/iPhone/Android testing.
+- Use StoreKit and Google Play Billing for digital subscriptions unless a specific approved regional exception applies. Verify purchase tokens and entitlements server-side, handle expiration, refunds, restore and cancellation. No client-only paywall.
+- Qualified medical review and documented redistribution rights before offering public paid educational content. Never present draft answers as verified.
+- Public release requires owner's explicit approval of fees, final branding, pricing, terms and store submissions.
+
+## Business hypothesis (not active)
+Free tier: limited practice. Proposed premium: INR 299 monthly / INR 1,999 yearly, subject to demand and cost validation. Model store fee at 15% only where eligible. Budget AI limits, medical review, support, taxes, hosting and refunds before charging. Start with a small consenting beta cohort; track retention, question accuracy reports and willingness to pay, not personal health data. No ads or purchases in this preview.
+
+References: https://capacitorjs.com/docs/getting-started ; https://developer.apple.com/app-store/review/guidelines/ ; https://developer.apple.com/app-store/small-business-program/ ; https://support.google.com/googleplay/android-developer/answer/9858738 .

@@ -1,0 +1,11 @@
+import {mkdir, rm, copyFile, readdir} from "node:fs/promises";
+import {fileURLToPath} from "node:url";
+const source = new URL("../src/", import.meta.url);
+const out = new URL("../www/", import.meta.url);
+const allowed = ["index.html","style.css","app.mjs","catalog.mjs"];
+await rm(out,{recursive:true,force:true});
+await mkdir(out,{recursive:true});
+for(const file of allowed) await copyFile(new URL(file,source),new URL(file,out));
+const built = (await readdir(out)).sort();
+if(JSON.stringify(built)!==JSON.stringify([...allowed].sort())) throw Error("Unexpected mobile assets");
+console.log("Built isolated preview:", fileURLToPath(out), built.join(", "));
