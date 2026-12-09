@@ -1,0 +1,298 @@
+{
+  "batch_id": "draft-owner177-pathology-20261209",
+  "subject": "Pathology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "owner177-029",
+      "s": "Pathology",
+      "t": "Cell injury and adaptation",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which finding most specifically indicates irreversible cell injury?",
+      "o": [
+        "Ribosomal detachment",
+        "Fatty change",
+        "Cellular swelling",
+        "Severe membrane damage with loss of integrity"
+      ],
+      "a": 3,
+      "x": "Failure of plasma and organelle membranes is a key feature of irreversible injury and necrosis.",
+      "w": [
+        "Reduced protein synthesis can occur in reversible injury before membrane failure.",
+        "Intracellular lipid accumulation can be reversible.",
+        "Swelling from ion pump failure can occur in reversible injury."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pathology item 1; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-030",
+      "s": "Pathology",
+      "t": "Inflammation and repair",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which leukocyte predominates in typical acute pyogenic inflammation during the early phase?",
+      "o": [
+        "Neutrophil",
+        "Plasma cell",
+        "Fibroblast",
+        "Eosinophil"
+      ],
+      "a": 0,
+      "x": "Neutrophils are rapidly recruited and phagocytose bacteria in acute suppurative inflammation.",
+      "w": [
+        "Plasma cells produce antibody and are more typical of chronic inflammation.",
+        "Fibroblasts deposit extracellular matrix during repair rather than acute leukocyte recruitment.",
+        "Eosinophils are especially associated with helminths and allergic responses."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pathology item 2; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-031",
+      "s": "Pathology",
+      "t": "Hemodynamic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which finding is a component of Virchow's triad?",
+      "o": [
+        "Increased lymphatic drainage",
+        "Decreased capillary permeability",
+        "Endothelial injury",
+        "Reduced plasma oncotic pressure"
+      ],
+      "a": 2,
+      "x": "Endothelial injury, abnormal blood flow and hypercoagulability promote thrombosis.",
+      "w": [
+        "This generally reduces edema and is not a recognized thrombosis triad factor.",
+        "This reduces fluid leakage rather than forming a classic thrombotic risk category.",
+        "This promotes edema and is not one of the triad's components."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pathology item 3; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-032",
+      "s": "Pathology",
+      "t": "Immunopathology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Goodpasture disease is classically associated with which hypersensitivity mechanism?",
+      "o": [
+        "Type II antibody-mediated injury",
+        "Type III immune complex disease",
+        "Type I immediate hypersensitivity",
+        "Type IV delayed hypersensitivity"
+      ],
+      "a": 0,
+      "x": "Antibodies directed against basement membrane antigens cause tissue injury via complement and inflammatory cells.",
+      "w": [
+        "This involves deposition of circulating immune complexes rather than direct targeting of basement membrane antigens.",
+        "This is IgE-mediated mast cell activation, as in anaphylaxis.",
+        "This is mediated predominantly by T cells, not the characteristic anti-GBM antibody mechanism."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pathology item 4; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-033",
+      "s": "Pathology",
+      "t": "Neoplasia",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Loss of both functional copies of RB1 most directly disrupts which regulatory process?",
+      "o": [
+        "G1-to-S cell cycle checkpoint",
+        "Telomere synthesis",
+        "Nucleotide excision repair",
+        "Mismatch repair"
+      ],
+      "a": 0,
+      "x": "RB normally restrains E2F-driven S-phase transcription; its loss permits inappropriate cell-cycle progression.",
+      "w": [
+        "Telomerase maintains chromosome ends; this is not RB's main role.",
+        "NER removes bulky DNA lesions; defects occur in xeroderma pigmentosum.",
+        "Mismatch repair genes such as MLH1 and MSH2 correct replication errors."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pathology item 5; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-034",
+      "s": "Pathology",
+      "t": "Hematology and transfusion medicine",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which peripheral smear finding strongly suggests microangiopathic hemolysis?",
+      "o": [
+        "Schistocytes",
+        "Spherocytes",
+        "Target cells",
+        "Hypersegmented neutrophils"
+      ],
+      "a": 0,
+      "x": "Fragmented red cells arise from mechanical damage in the microvasculature.",
+      "w": [
+        "These are rounded cells found in hereditary spherocytosis or immune hemolysis.",
+        "They occur in conditions such as thalassemia, liver disease and hyposplenism.",
+        "They suggest megaloblastic hematopoiesis rather than red cell fragmentation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pathology item 6; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-035",
+      "s": "Pathology",
+      "t": "Systemic pathology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which deposit is classically found along the glomerular basement membrane in membranous nephropathy?",
+      "o": [
+        "Linear anti-GBM IgG",
+        "Mesangial IgA alone",
+        "Subepithelial immune deposits",
+        "Subendothelial deposits"
+      ],
+      "a": 2,
+      "x": "Deposits between podocytes and GBM produce a thickened capillary wall and spike formation.",
+      "w": [
+        "Linear staining suggests anti-GBM disease rather than granular membranous deposits.",
+        "Dominant mesangial IgA deposition is typical of IgA nephropathy.",
+        "These are characteristic of several proliferative immune-complex glomerulonephritides."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pathology item 7; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-036",
+      "s": "Pathology",
+      "t": "Infectious pathology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which histologic feature is characteristic of tuberculosis in an immunocompetent patient?",
+      "o": [
+        "Aschoff body",
+        "Noncaseating granuloma alone",
+        "Caseating granuloma",
+        "Reed-Sternberg cell"
+      ],
+      "a": 2,
+      "x": "Activated macrophages and giant cells often surround central caseous necrosis in tuberculosis.",
+      "w": [
+        "This inflammatory lesion is associated with rheumatic carditis.",
+        "This pattern is classic in sarcoidosis but can also occur in infection; it is less characteristic of typical TB.",
+        "This is associated with classical Hodgkin lymphoma."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pathology item 8; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-037",
+      "s": "Pathology",
+      "t": "Molecular pathology and laboratory methods",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which technique detects a specific RNA sequence after conversion to complementary DNA?",
+      "o": [
+        "Reverse-transcription PCR",
+        "Western blot",
+        "Routine hematoxylin and eosin staining",
+        "Southern blot"
+      ],
+      "a": 0,
+      "x": "RNA is reverse-transcribed into cDNA, which is then amplified by PCR.",
+      "w": [
+        "This detects specific proteins using antibodies.",
+        "H&E demonstrates tissue morphology, not sequence-specific RNA amplification.",
+        "This detects specific DNA sequences following separation and hybridization."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pathology item 9; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}

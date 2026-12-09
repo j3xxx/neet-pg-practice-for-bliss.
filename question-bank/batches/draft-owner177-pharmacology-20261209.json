@@ -1,0 +1,298 @@
+{
+  "batch_id": "draft-owner177-pharmacology-20261209",
+  "subject": "Pharmacology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "owner177-038",
+      "s": "Pharmacology",
+      "t": "General pharmacology and pharmacokinetics",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "For a drug with first-order elimination, what proportion is eliminated during each half-life?",
+      "o": [
+        "All remaining drug",
+        "A constant absolute amount",
+        "A constant fraction",
+        "An increasing fraction as concentration falls"
+      ],
+      "a": 2,
+      "x": "First-order elimination removes a constant fraction per unit time; concentration declines exponentially.",
+      "w": [
+        "One half-life reduces the concentration by half, not to zero.",
+        "This describes zero-order elimination, where elimination capacity is saturated.",
+        "With constant first-order kinetics, the fraction eliminated per half-life remains fixed."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pharmacology item 1; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-039",
+      "s": "Pharmacology",
+      "t": "Autonomic nervous system drugs",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which receptor is primarily responsible for phenylephrine-induced peripheral vasoconstriction?",
+      "o": [
+        "Nicotinic Nm receptor",
+        "Alpha-1 adrenergic receptor",
+        "Muscarinic M2 receptor",
+        "Beta-2 adrenergic receptor"
+      ],
+      "a": 1,
+      "x": "Alpha-1 receptors couple to Gq and increase smooth muscle intracellular calcium, producing vasoconstriction.",
+      "w": [
+        "Nm mediates skeletal muscle neuromuscular transmission, not vascular adrenergic tone.",
+        "M2 activation slows cardiac pacemaker activity via Gi signaling.",
+        "Beta-2 activation relaxes vascular and bronchial smooth muscle through cAMP."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pharmacology item 2; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-040",
+      "s": "Pharmacology",
+      "t": "Cardiovascular and renal drugs",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which transporter is inhibited by furosemide in the thick ascending limb?",
+      "o": [
+        "Na-Cl cotransporter",
+        "Sodium-glucose cotransporter 2",
+        "Epithelial sodium channel",
+        "Na-K-2Cl cotransporter"
+      ],
+      "a": 3,
+      "x": "Loop diuretics inhibit NKCC2, reducing NaCl reabsorption and the medullary concentration gradient.",
+      "w": [
+        "Thiazides inhibit NCC in the distal convoluted tubule.",
+        "SGLT2 inhibitors reduce glucose and sodium reabsorption in the proximal tubule.",
+        "Amiloride and triamterene inhibit ENaC in the collecting system."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pharmacology item 3; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-041",
+      "s": "Pharmacology",
+      "t": "CNS and psychiatric drugs",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which mechanism explains the action of benzodiazepines at GABA-A receptors?",
+      "o": [
+        "Inhibition of dopamine synthesis",
+        "Increased duration of GABA-A channel opening as the classic effect",
+        "Direct NMDA receptor blockade",
+        "Increased frequency of GABA-dependent chloride channel opening"
+      ],
+      "a": 3,
+      "x": "Benzodiazepines positively modulate GABA-A receptors and enhance inhibitory signaling.",
+      "w": [
+        "Benzodiazepines act through GABA-A receptors rather than inhibiting dopamine synthesis.",
+        "This is the traditional distinction for barbiturates, not benzodiazepines.",
+        "Ketamine is an example of an NMDA receptor antagonist."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pharmacology item 4; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-042",
+      "s": "Pharmacology",
+      "t": "Antimicrobials",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which bacterial process is inhibited by ciprofloxacin?",
+      "o": [
+        "DNA replication through topoisomerase inhibition",
+        "Peptidoglycan cross-linking",
+        "Folate synthesis at dihydropteroate synthase",
+        "Initiation of protein synthesis at the 50S subunit"
+      ],
+      "a": 0,
+      "x": "Fluoroquinolones inhibit DNA gyrase and topoisomerase IV, disrupting bacterial DNA replication.",
+      "w": [
+        "Beta-lactams inhibit transpeptidases involved in cell wall cross-linking.",
+        "Sulfonamides inhibit this bacterial folate pathway enzyme.",
+        "Oxazolidinones such as linezolid inhibit formation of the initiation complex."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pharmacology item 5; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-043",
+      "s": "Pharmacology",
+      "t": "Endocrine and reproductive drugs",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which drug class acts by inhibiting thyroid peroxidase?",
+      "o": [
+        "Beta blockers",
+        "Radioactive iodine",
+        "Levothyroxine",
+        "Thionamides"
+      ],
+      "a": 3,
+      "x": "Methimazole and propylthiouracil inhibit thyroid hormone organification and coupling; PTU also reduces peripheral conversion.",
+      "w": [
+        "They reduce adrenergic manifestations; some agents at sufficient doses also reduce peripheral conversion, not TPO activity.",
+        "It damages thyroid follicular cells through radiation rather than selectively inhibiting TPO.",
+        "It supplies exogenous T4 to replace deficient hormone."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pharmacology item 6; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-044",
+      "s": "Pharmacology",
+      "t": "Chemotherapy and immunomodulators",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which enzyme is inhibited by methotrexate as a folate antagonist?",
+      "o": [
+        "BCR-ABL tyrosine kinase",
+        "Proteasome",
+        "DNA topoisomerase I",
+        "Dihydrofolate reductase"
+      ],
+      "a": 3,
+      "x": "DHFR inhibition reduces tetrahydrofolate availability and nucleotide synthesis; low-dose anti-inflammatory effects also involve adenosine.",
+      "w": [
+        "Imatinib is a classic targeted inhibitor of BCR-ABL.",
+        "Bortezomib inhibits proteasomal degradation rather than DHFR.",
+        "Camptothecin derivatives such as irinotecan target topoisomerase I."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pharmacology item 7; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-045",
+      "s": "Pharmacology",
+      "t": "Autacoids and inflammation",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which enzyme is directly acetylated and irreversibly inhibited by aspirin?",
+      "o": [
+        "5-lipoxygenase",
+        "Cyclooxygenase",
+        "Histidine decarboxylase",
+        "Phospholipase A2"
+      ],
+      "a": 1,
+      "x": "Aspirin acetylates COX; platelet thromboxane synthesis remains impaired for the platelet lifespan.",
+      "w": [
+        "Zileuton inhibits 5-lipoxygenase, reducing leukotriene formation.",
+        "This enzyme generates histamine and is not aspirin's principal target.",
+        "Glucocorticoids indirectly suppress phospholipase A2 pathways; aspirin acts at COX."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pharmacology item 8; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-046",
+      "s": "Pharmacology",
+      "t": "Toxicology and adverse drug reactions",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which agent replenishes glutathione precursors after acetaminophen overdose?",
+      "o": [
+        "N-acetylcysteine",
+        "Flumazenil",
+        "Atropine",
+        "Naloxone"
+      ],
+      "a": 0,
+      "x": "NAC supplies cysteine for glutathione synthesis, enhancing detoxification of the reactive metabolite NAPQI.",
+      "w": [
+        "It antagonizes the benzodiazepine binding site and does not replenish glutathione.",
+        "It blocks muscarinic receptors and treats muscarinic manifestations of cholinergic poisoning.",
+        "It antagonizes opioid receptors and reverses opioid-induced respiratory depression."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Pharmacology item 9; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}

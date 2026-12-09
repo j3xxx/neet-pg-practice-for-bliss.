@@ -1,0 +1,298 @@
+{
+  "batch_id": "draft-owner177-radiology-20261209",
+  "subject": "Radiology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "owner177-169",
+      "s": "Radiology",
+      "t": "Imaging physics and radiation safety",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which imaging modality uses strong magnetic fields and radiofrequency pulses rather than ionizing radiation?",
+      "o": [
+        "CT",
+        "Fluoroscopy",
+        "PET",
+        "MRI"
+      ],
+      "a": 3,
+      "x": "Magnetic resonance detects signals from nuclei in a magnetic field using radiofrequency excitation.",
+      "w": [
+        "Computed tomography uses ionizing X-rays to reconstruct cross-sectional images.",
+        "Uses real-time X-ray imaging and therefore ionizing radiation.",
+        "Detects photons produced following positron emission from a radioactive tracer."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Radiology item 1; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-170",
+      "s": "Radiology",
+      "t": "Chest imaging",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "On an erect chest radiograph, a visible visceral pleural line with no peripheral lung markings indicates what?",
+      "o": [
+        "Pneumothorax",
+        "Pleural effusion",
+        "Pulmonary edema",
+        "Lobar consolidation"
+      ],
+      "a": 0,
+      "x": "Air in the pleural space separates the lung from the chest wall, leaving no peripheral vascular markings beyond the pleural line.",
+      "w": [
+        "Fluid typically causes dependent opacity and costophrenic angle blunting.",
+        "Often produces interstitial or airspace opacities, not a discrete visceral pleural line.",
+        "Airspace opacity may contain air bronchograms rather than a peripheral avascular lucency."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Radiology item 2; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-171",
+      "s": "Radiology",
+      "t": "Abdominal and gastrointestinal imaging",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which plain radiograph finding suggests free intraperitoneal air in an upright patient?",
+      "o": [
+        "Air in the rectum alone",
+        "Calcification over the renal outline",
+        "Crescent of gas beneath the right hemidiaphragm",
+        "Isolated gastric bubble beneath the left diaphragm"
+      ],
+      "a": 2,
+      "x": "Free gas rises beneath the diaphragm, where it is conspicuous above the liver; clinical correlation is necessary.",
+      "w": [
+        "Rectal gas is intraluminal and does not establish perforation.",
+        "May represent a urinary calculus or other calcification, not free intraperitoneal gas.",
+        "This may be normal intraluminal gas."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Radiology item 3; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-172",
+      "s": "Radiology",
+      "t": "Neuroradiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An acute head CT shows a biconvex extra-axial hyperdense collection that is typically limited by sutures. What is the likely diagnosis?",
+      "o": [
+        "Subarachnoid hemorrhage",
+        "Epidural hematoma",
+        "Subdural hematoma",
+        "Intraparenchymal hemorrhage"
+      ],
+      "a": 1,
+      "x": "Blood between skull and dura classically forms a lentiform collection constrained by dural attachments.",
+      "w": [
+        "Blood occupies sulci and basal cisterns rather than forming a classic lentiform collection.",
+        "Typically crescentic and can cross sutures, though dural reflections limit extension.",
+        "Blood is within brain tissue rather than in the epidural space."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Radiology item 4; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-173",
+      "s": "Radiology",
+      "t": "Musculoskeletal imaging",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which modality is generally preferred for evaluating a suspected occult bone marrow fracture when initial radiographs are negative?",
+      "o": [
+        "MRI",
+        "Barium fluoroscopy",
+        "ECG",
+        "Routine chest radiography"
+      ],
+      "a": 0,
+      "x": "MRI detects marrow edema and fracture-related signal changes before some fractures become radiographically visible.",
+      "w": [
+        "Evaluates gastrointestinal structures, not marrow edema.",
+        "Records cardiac electrical activity and is not a musculoskeletal imaging modality.",
+        "It is not targeted to the suspected bone or sensitive to marrow abnormalities."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Radiology item 5; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-174",
+      "s": "Radiology",
+      "t": "Genitourinary and obstetric imaging",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which imaging technique is generally first-line for locating an early pregnancy in a stable patient with suspected ectopic pregnancy?",
+      "o": [
+        "Plain abdominal radiograph",
+        "Transvaginal ultrasound",
+        "Intravenous urography",
+        "Routine contrast CT pelvis"
+      ],
+      "a": 1,
+      "x": "It evaluates the uterine cavity and adnexa with high spatial resolution, interpreted with clinical findings and serial hCG when needed.",
+      "w": [
+        "Cannot reliably identify or localize an early gestational sac.",
+        "Evaluates the urinary tract and is not a pregnancy localization technique.",
+        "Uses ionizing radiation and is not the usual first-line pregnancy localization test."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Radiology item 6; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-175",
+      "s": "Radiology",
+      "t": "Breast and thyroid imaging",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which mammographic finding is particularly suspicious for malignancy?",
+      "o": [
+        "Coarse popcorn calcification",
+        "Classic fat-containing oil cyst",
+        "Symmetric normal fibroglandular tissue",
+        "Irregular spiculated mass"
+      ],
+      "a": 3,
+      "x": "Spiculation and irregular margins raise concern for invasive malignancy, although some benign lesions can mimic this appearance.",
+      "w": [
+        "Classically associated with an involuting fibroadenoma.",
+        "Usually reflects benign fat necrosis when characteristic imaging features are present.",
+        "A normal tissue pattern alone is not a suspicious focal lesion."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Radiology item 7; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-176",
+      "s": "Radiology",
+      "t": "Paediatric imaging",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An infant with suspected intussusception undergoes ultrasound. Which finding is characteristic?",
+      "o": [
+        "Target or doughnut sign",
+        "Snowstorm appearance in uterine cavity",
+        "Double duct sign",
+        "String sign of terminal ileum"
+      ],
+      "a": 0,
+      "x": "Concentric rings represent telescoped bowel and associated mesentery on transverse imaging.",
+      "w": [
+        "Classically associated with gestational trophoblastic disease, not intussusception.",
+        "Refers to simultaneous biliary and pancreatic duct dilation.",
+        "Can occur with luminal narrowing in Crohn disease and is not the typical ultrasound target sign."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Radiology item 8; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-177",
+      "s": "Radiology",
+      "t": "Interventional radiology and contrast reactions",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which technique allows drainage of a deep fluid collection using image-guided catheter placement?",
+      "o": [
+        "Routine spirometry",
+        "Diagnostic ECG",
+        "Percutaneous catheter drainage",
+        "Noncontrast plain radiography alone"
+      ],
+      "a": 2,
+      "x": "Ultrasound or CT can guide safe access and catheter placement when clinically appropriate.",
+      "w": [
+        "Assesses lung function and cannot access a fluid collection.",
+        "Measures electrical cardiac activity without permitting image-guided intervention.",
+        "Can depict some structures but does not by itself perform targeted catheter drainage."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Radiology item 9; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}

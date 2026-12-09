@@ -1,0 +1,298 @@
+{
+  "batch_id": "draft-owner177-anaesthesia-20261209",
+  "subject": "Anaesthesia",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "owner177-160",
+      "s": "Anaesthesia",
+      "t": "Pre-anaesthetic assessment and monitoring",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which monitor estimates arterial hemoglobin oxygen saturation noninvasively?",
+      "o": [
+        "Peripheral nerve stimulator",
+        "Capnograph",
+        "Pulse oximeter",
+        "Electrocardiograph"
+      ],
+      "a": 2,
+      "x": "Differential absorption of red and infrared light in pulsatile blood estimates oxygen saturation.",
+      "w": [
+        "Assesses neuromuscular transmission during blockade.",
+        "Measures carbon dioxide in exhaled gas, providing ventilation information.",
+        "Records cardiac electrical activity, not arterial oxygen saturation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Anaesthesia item 1; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-161",
+      "s": "Anaesthesia",
+      "t": "Airway management",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which finding is the most reliable routine confirmation of sustained tracheal tube placement in a perfused patient?",
+      "o": [
+        "Auscultation of the epigastrium alone",
+        "Chest rise alone",
+        "Condensation in the tube",
+        "Persistent waveform capnography"
+      ],
+      "a": 3,
+      "x": "Repeated exhaled carbon dioxide waveforms confirm ventilation of the lungs through the tube.",
+      "w": [
+        "Absence of gastric sounds does not reliably exclude esophageal intubation.",
+        "Esophageal insufflation may mimic chest movement, so this alone is insufficient.",
+        "Moisture can occur even with incorrect tube placement."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Anaesthesia item 2; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-162",
+      "s": "Anaesthesia",
+      "t": "General anaesthesia",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which intravenous induction drug characteristically produces dissociative anesthesia through NMDA receptor antagonism?",
+      "o": [
+        "Etomidate",
+        "Propofol",
+        "Ketamine",
+        "Thiopental"
+      ],
+      "a": 2,
+      "x": "NMDA receptor antagonism produces dissociation and analgesia; cardiovascular responses vary with clinical context.",
+      "w": [
+        "Acts mainly via GABA-A receptors and can suppress adrenal steroid synthesis.",
+        "Potentiates GABA-A signaling and provides hypnosis but little analgesia.",
+        "A barbiturate that enhances GABA-mediated inhibition, without ketamine's dissociative mechanism."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Anaesthesia item 3; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-163",
+      "s": "Anaesthesia",
+      "t": "Regional and local anaesthesia",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Local anesthetics primarily prevent action potential propagation by blocking which channel?",
+      "o": [
+        "Voltage-gated sodium channel",
+        "Ligand-gated chloride channel",
+        "Aquaporin channel",
+        "Voltage-gated calcium channel"
+      ],
+      "a": 0,
+      "x": "Binding preferentially to open or inactivated sodium channels prevents depolarization and impulse conduction.",
+      "w": [
+        "GABA-A modulation is a mechanism of several general anesthetics, not local anesthetic conduction block.",
+        "Aquaporins transport water rather than mediating neuronal action potentials.",
+        "These channels participate in neurotransmission and contraction but are not the main local anesthetic target."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Anaesthesia item 4; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-164",
+      "s": "Anaesthesia",
+      "t": "Fluids, blood and transfusion",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient receiving a transfusion develops acute fever, flank pain and hemoglobinuria. What is the classic concern?",
+      "o": [
+        "Mild allergic transfusion reaction",
+        "Acute hemolytic transfusion reaction",
+        "Delayed hemolytic reaction",
+        "Transfusion-associated circulatory overload"
+      ],
+      "a": 1,
+      "x": "Incompatible red cells may undergo intravascular hemolysis, often due to ABO incompatibility; stop the transfusion and evaluate urgently.",
+      "w": [
+        "Typically causes urticaria or itching without the characteristic intravascular hemolysis.",
+        "Usually occurs days to weeks after transfusion rather than during the acute episode.",
+        "Volume overload causes respiratory symptoms and pulmonary edema, not typically hemoglobinuria."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Anaesthesia item 5; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-165",
+      "s": "Anaesthesia",
+      "t": "Pain medicine",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which receptor primarily mediates the analgesic and respiratory depressant effects of morphine?",
+      "o": [
+        "Mu opioid receptor",
+        "Nicotinic receptor",
+        "Dopamine D2 receptor",
+        "Muscarinic M3 receptor"
+      ],
+      "a": 0,
+      "x": "Mu receptor activation reduces nociceptive signaling and depresses ventilatory responses.",
+      "w": [
+        "A ligand-gated cation channel involved in neuromuscular and autonomic transmission.",
+        "Important in dopaminergic neurotransmission and antipsychotic action, not morphine's principal analgesic mechanism.",
+        "Mediates several parasympathetic effects, including glandular secretion and smooth muscle contraction."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Anaesthesia item 6; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-166",
+      "s": "Anaesthesia",
+      "t": "Critical care and resuscitation",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a mechanically ventilated patient with ARDS, why is low tidal volume ventilation used?",
+      "o": [
+        "To reduce ventilator-induced lung injury",
+        "To directly reverse the underlying infection",
+        "To eliminate all need for PEEP",
+        "To guarantee normal arterial carbon dioxide"
+      ],
+      "a": 0,
+      "x": "Limiting excessive distention of the remaining aerated lung reduces volutrauma and associated injury.",
+      "w": [
+        "Ventilator strategy supports gas exchange and limits injury but does not eradicate infection.",
+        "PEEP may still be needed to maintain recruitment and oxygenation.",
+        "Lower tidal volume can increase carbon dioxide; permissive hypercapnia may be appropriate in selected circumstances."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Anaesthesia item 7; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-167",
+      "s": "Anaesthesia",
+      "t": "Anaesthesia for special populations",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Why can a pregnant patient near term become hypotensive when lying supine?",
+      "o": [
+        "Increased venous return from uterine compression",
+        "Aortocaval compression",
+        "Obligatory acute adrenal failure",
+        "Complete abolition of sympathetic tone"
+      ],
+      "a": 1,
+      "x": "The gravid uterus compresses major vessels, especially the inferior vena cava, reducing venous return; lateral displacement can help.",
+      "w": [
+        "Caval compression reduces rather than increases venous return.",
+        "Adrenal failure is not the routine mechanism of positional hypotension in late pregnancy.",
+        "Supine posture alone does not abolish sympathetic activity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Anaesthesia item 8; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-168",
+      "s": "Anaesthesia",
+      "t": "Complications and patient safety",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After volatile anesthetic exposure, a patient develops rapidly rising end-tidal carbon dioxide, rigidity and hyperthermia. Which specific drug targets the underlying malignant hyperthermia mechanism?",
+      "o": [
+        "Flumazenil",
+        "Atropine",
+        "Dantrolene",
+        "Naloxone"
+      ],
+      "a": 2,
+      "x": "It inhibits excessive skeletal muscle calcium release through the ryanodine receptor pathway, alongside emergency supportive treatment.",
+      "w": [
+        "Reverses benzodiazepine effects at GABA-A receptors, not malignant hyperthermia.",
+        "Blocks muscarinic receptors and can treat certain bradyarrhythmias but does not address malignant hyperthermia.",
+        "An opioid antagonist used for opioid toxicity; it does not correct abnormal skeletal muscle calcium release."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Anaesthesia item 9; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}

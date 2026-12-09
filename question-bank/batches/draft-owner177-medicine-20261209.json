@@ -1,0 +1,362 @@
+{
+  "batch_id": "draft-owner177-medicine-20261209",
+  "subject": "Medicine",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "owner177-090",
+      "s": "Medicine",
+      "t": "Cardiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which murmur classically increases with standing or the strain phase of Valsalva in hypertrophic obstructive cardiomyopathy?",
+      "o": [
+        "Dynamic left ventricular outflow systolic murmur",
+        "Typical aortic stenosis murmur",
+        "Aortic regurgitation early diastolic murmur",
+        "Mitral stenosis diastolic rumble"
+      ],
+      "a": 0,
+      "x": "Reduced preload narrows the ventricular cavity, increasing dynamic obstruction and murmur intensity.",
+      "w": [
+        "Reduced filling generally decreases flow across a fixed stenotic valve rather than augmenting it in the same way.",
+        "It reflects diastolic reverse flow through the aortic valve, not dynamic systolic obstruction.",
+        "This reflects flow across a narrowed mitral valve and is not the classic dynamic systolic response."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Medicine item 1; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-091",
+      "s": "Medicine",
+      "t": "Respiratory medicine",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which spirometric finding indicates an obstructive ventilatory defect?",
+      "o": [
+        "FEV1/FVC below the lower limit of normal",
+        "Reduced FVC alone with normal ratio",
+        "Reduced total lung capacity alone",
+        "Increased FEV1/FVC alone"
+      ],
+      "a": 0,
+      "x": "Expiratory airflow limitation disproportionately reduces FEV1 relative to FVC.",
+      "w": [
+        "This may suggest restriction or air trapping; lung volumes are needed to confirm restriction.",
+        "Low TLC defines a restrictive ventilatory defect rather than obstruction.",
+        "A preserved or high ratio is not the defining obstructive pattern."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Medicine item 2; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-092",
+      "s": "Medicine",
+      "t": "Gastroenterology and hepatology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In cirrhosis, a serum-ascites albumin gradient of 1.4 g/dL most strongly supports what mechanism?",
+      "o": [
+        "Portal hypertension",
+        "Isolated pancreatic duct leak",
+        "Peritoneal carcinomatosis without portal hypertension",
+        "Nephrotic syndrome as the sole mechanism"
+      ],
+      "a": 0,
+      "x": "A gradient of at least 1.1 g/dL suggests ascites driven by portal hypertensive physiology, although it is not exclusive to cirrhosis.",
+      "w": [
+        "Pancreatic ascites usually has a low gradient and elevated ascitic amylase.",
+        "Peritoneal disease commonly produces a low-gradient ascites pattern.",
+        "Severe hypoalbuminemia can produce low-gradient ascites rather than the typical portal hypertensive gradient."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Medicine item 3; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-093",
+      "s": "Medicine",
+      "t": "Nephrology and electrolyte disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Serum sodium is 140, chloride 104 and bicarbonate 12 mmol/L. What is the anion gap without potassium?",
+      "o": [
+        "256 mmol/L",
+        "12 mmol/L",
+        "36 mmol/L",
+        "24 mmol/L"
+      ],
+      "a": 3,
+      "x": "The conventional formula is Na minus (Cl plus HCO3): 140 minus 116 = 24, before albumin correction.",
+      "w": [
+        "Adding sodium and anions does not calculate the anion gap.",
+        "This is the bicarbonate value, not the calculated unmeasured ion gap.",
+        "This is Na minus Cl and omits bicarbonate from the calculation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Medicine item 4; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-094",
+      "s": "Medicine",
+      "t": "Endocrinology and metabolism",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "What laboratory pattern suggests primary hypothyroidism due to thyroid gland failure?",
+      "o": [
+        "Low TSH with high free T4",
+        "High TSH with low free T4",
+        "Low or inappropriately normal TSH with low free T4",
+        "High TSH with normal free T4"
+      ],
+      "a": 1,
+      "x": "Reduced thyroid hormone removes negative feedback, increasing pituitary TSH in overt primary hypothyroidism.",
+      "w": [
+        "This is consistent with primary hyperthyroidism.",
+        "This suggests central hypothyroidism or other contexts rather than classic primary failure.",
+        "This pattern may indicate subclinical primary hypothyroidism, not overt low-T4 failure."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Medicine item 5; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-095",
+      "s": "Medicine",
+      "t": "Neurology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient develops ptosis and diplopia worsening through the day, with preserved pupils. Which disorder is most likely?",
+      "o": [
+        "Myasthenia gravis",
+        "Horner syndrome",
+        "Botulism",
+        "Multiple sclerosis"
+      ],
+      "a": 0,
+      "x": "Autoimmune neuromuscular junction dysfunction produces fatigable weakness and generally spares pupils.",
+      "w": [
+        "It produces mild ptosis with miosis and may cause anhidrosis rather than fatigable ophthalmoplegia.",
+        "It may cause descending paralysis with autonomic and pupillary involvement.",
+        "Central demyelination can cause diplopia but typical fluctuating fatigable ptosis suggests neuromuscular junction disease."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Medicine item 6; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-096",
+      "s": "Medicine",
+      "t": "Infectious diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which blood culture organism is strongly associated with infective endocarditis and colonic neoplasia?",
+      "o": [
+        "Streptococcus gallolyticus",
+        "Bordetella pertussis",
+        "Neisseria meningitidis",
+        "Staphylococcus epidermidis"
+      ],
+      "a": 0,
+      "x": "S. gallolyticus bacteremia or endocarditis has an established association with colorectal lesions warranting appropriate evaluation.",
+      "w": [
+        "It causes whooping cough and is not a usual cause of this endocarditis association.",
+        "It causes meningitis and septicemia, not the characteristic colorectal neoplasia association.",
+        "It is associated particularly with implanted material and prosthetic valve infection, not the classic colonic association."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Medicine item 7; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-097",
+      "s": "Medicine",
+      "t": "Rheumatology and immunology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which antibody is particularly associated with limited cutaneous systemic sclerosis?",
+      "o": [
+        "Anti-Jo-1",
+        "Anti-CCP",
+        "Anticentromere antibody",
+        "Anti-double-stranded DNA"
+      ],
+      "a": 2,
+      "x": "Anticentromere antibodies are strongly associated with limited cutaneous systemic sclerosis and related vascular manifestations.",
+      "w": [
+        "It is associated with antisynthetase syndrome and inflammatory myopathy.",
+        "It is a relatively specific marker for rheumatoid arthritis.",
+        "This is associated with systemic lupus erythematosus, particularly renal involvement in some patients."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Medicine item 8; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-098",
+      "s": "Medicine",
+      "t": "Hematology and oncology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which iron study pattern is typical of uncomplicated iron deficiency anemia?",
+      "o": [
+        "Low ferritin with increased total iron-binding capacity",
+        "High transferrin saturation with high ferritin",
+        "Normal iron indices with isolated high methylmalonic acid",
+        "High ferritin with low TIBC"
+      ],
+      "a": 0,
+      "x": "Depleted iron stores lower ferritin and increased transferrin raises TIBC in classic iron deficiency.",
+      "w": [
+        "This suggests iron loading rather than uncomplicated iron depletion.",
+        "Elevated methylmalonic acid points toward cobalamin-related metabolic abnormalities.",
+        "This commonly occurs in inflammation-related iron restriction, though mixed patterns are possible."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Medicine item 9; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-099",
+      "s": "Medicine",
+      "t": "Emergency and critical care",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In acute hypovolemic shock before fluid replacement, which physiological response is expected?",
+      "o": [
+        "Increased systemic vascular resistance",
+        "Primary reduction in sympathetic tone",
+        "Increased venous return from blood loss itself",
+        "Marked rise in stroke volume due to hemorrhage"
+      ],
+      "a": 0,
+      "x": "Sympathetic vasoconstriction helps maintain perfusion pressure in response to reduced effective circulating volume.",
+      "w": [
+        "Baroreceptor unloading generally increases sympathetic outflow rather than reducing it.",
+        "Loss of circulating volume reduces venous return; compensatory venoconstriction may partly offset this.",
+        "Reduced preload generally lowers stroke volume despite compensation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Medicine item 10; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "owner177-100",
+      "s": "Medicine",
+      "t": "Dermatologic and multisystem medicine",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Palpable purpura on the lower limbs with arthralgia, abdominal pain and hematuria suggests what systemic process?",
+      "o": [
+        "Acne vulgaris",
+        "Chronic plaque psoriasis",
+        "IgA vasculitis",
+        "Vitiligo"
+      ],
+      "a": 2,
+      "x": "IgA-dominant small-vessel vasculitis can involve skin, joints, gastrointestinal tract and kidneys.",
+      "w": [
+        "It affects pilosebaceous units and does not explain nephritic or abdominal manifestations.",
+        "It causes scaly plaques but does not classically produce this multisystem purpuric syndrome.",
+        "It causes depigmented patches due to melanocyte loss rather than inflammatory purpura."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Owner-generated Ponnu_NEET_PG_INI_CET_High_Yield_177_MCQs.pdf, Medicine item 11; original option analysis from PDF; independent medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
