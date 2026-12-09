@@ -1,24 +1,27 @@
 import {filterSubjects} from "./catalog.mjs";
-const search = document.getElementById("search");
-const grid = document.getElementById("subjects");
-const count = document.getElementById("count");
-const selection = document.getElementById("selection");
-let selected = "";
-function render() {
-  const results = filterSubjects(search.value);
-  count.textContent = results.length + " subjects";
-  grid.replaceChildren(...results.map(subject => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.textContent = subject;
-    button.setAttribute("aria-pressed", String(subject === selected));
-    button.addEventListener("click", () => {
-      selected = subject;
-      selection.textContent = subject + " selected. Practice will be enabled after content clearance.";
-      for (const child of grid.children) child.setAttribute("aria-pressed", String(child.textContent === selected));
-    });
-    return button;
-  }));
+import {createSession,answer,advance,summary,readProgress,saveProgress} from "./practice.mjs";
+import {demoQuestions} from "./demo.mjs";
+const $=id=>document.getElementById(id);
+const search=$("search"), grid=$("subjects"), count=$("count"), selection=$("selection"), view=$("practice-view");
+let selected="", session=null, progress=readProgress({getItem:k=>window.localStorage.getItem(k)});
+const storage={setItem:(k,v)=>window.localStorage.setItem(k,v)};
+function element(tag,text,cls){const el=document.createElement(tag);el.textContent=text;if(cls)el.className=cls;return el;}
+function button(text,fn,cls="secondary"){const b=element("button",text,cls);b.type="button";b.addEventListener("click",fn);return b;}
+function renderSubjects(){
+ const results=filterSubjects(search.value); count.textContent=results.length+" subjects";
+ grid.replaceChildren(...results.map(subject=>{const b=button(subject,()=>{selected=subject;selection.textContent=subject+" selected. Medical practice awaits content clearance.";for(const child of grid.children)child.setAttribute("aria-pressed",String(child.textContent===selected));},"");b.setAttribute("aria-pressed",String(subject===selected));return b;}));
 }
-search.addEventListener("input", render);
-render();
+function progressLabel(){ $("progress").textContent=progress.sessions+" demo sets completed on this device"; }
+function renderPractice(){
+ view.replaceChildren(); if(!session)return;
+ if(session.finished){const a=summary(session);view.append(element("h3","Set complete"),element("p",a.correct+" correct · "+a.wrong+" incorrect · "+a.skipped+" skipped"),element("p",a.correct+" / "+a.total+" correct"));$("start-demo").disabled=false;return;}
+ const q=session.questions[session.index],result=session.answers[session.index];
+ view.append(element("p","Question "+(session.index+1)+" of "+session.questions.length,"eyebrow"),element("h3",q.q));
+ q.o.forEach((option,i)=>{const b=button(option,()=>{session=answer(session,i);renderPractice();},"option");if(result){b.disabled=true;if(i===q.a){b.classList.add("correct");b.textContent+=" — Correct answer";}else if(result.choice===i){b.classList.add("wrong");b.textContent+=" — Your answer";}}view.append(b);});
+ if(!result){view.append(button("Skip",()=>{session=answer(session,null);renderPractice();}));return;}
+ const feedback=element("div","","feedback");feedback.append(element("strong",result.skipped?"Skipped":result.correct?"Correct":"Not quite"),element("p",q.x));let j=0;q.o.forEach((option,i)=>{if(i!==q.a)feedback.append(element("p",option+": "+q.w[j++]));});view.append(feedback);
+ view.append(button(session.index+1===session.questions.length?"Finish set":"Next question",()=>{session=advance(session);if(session.finished){const saved=saveProgress(storage,progress,session);progress=saved.progress;progressLabel();renderPractice();if(!saved.saved)view.append(element("p","Progress could not be saved permanently on this device."));}else renderPractice();},"primary"));
+}
+$("start-demo").addEventListener("click",()=>{session=createSession(demoQuestions);$("start-demo").disabled=true;renderPractice();});
+$("reset-progress").addEventListener("click",()=>{if(!window.confirm("Clear local demo progress?"))return;try{window.localStorage.removeItem("bliss-medical.preview.v1");}catch{ $("progress").textContent="Unable to clear saved progress.";return;}progress={seen:[],sessions:0};session=null;view.replaceChildren();$("start-demo").disabled=false;progressLabel();});
+search.addEventListener("input",renderSubjects);renderSubjects();progressLabel();

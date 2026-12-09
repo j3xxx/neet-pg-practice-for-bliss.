@@ -1,0 +1,9 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {eligible,selectQuestions,createSession,answer,advance,summary,readProgress,saveProgress} from "../src/practice.mjs";
+import {demoQuestions as demo} from "../src/demo.mjs";
+const approved={...demo[0],s:"Anatomy",publication_status:"published",medical_review_status:"approved",medical_reviewer:"Synthetic test fixture",permission_verified:true,rights_status:"original"};
+test("medical gate rejects drafts, unlicensed and missing reviewers",()=>{assert.equal(eligible(demo[0]),false);assert.equal(eligible(approved),true);assert.equal(eligible({...approved,rights_status:"licensed"}),false);assert.equal(eligible({...approved,medical_reviewer:""}),false);});
+test("subject, seen, duplicate stem and ID boundaries",()=>{assert.equal(selectQuestions([approved,{...approved,id:"other"},approved],"Anatomy").length,1);assert.equal(selectQuestions([approved],"Anatomy",[approved.id]).length,0);assert.equal(selectQuestions([approved],"Physiology").length,0);});
+test("scoring, skip and repeated answer prevention",()=>{let s=createSession(demo);assert.equal(advance(s),s);s=answer(s,1);assert.equal(answer(s,2),s);s=advance(s);s=answer(s,0);s=advance(s);s=answer(s,null);s=advance(s);assert.equal(s.finished,true);assert.deepEqual(summary(s),{total:3,answered:3,correct:1,wrong:1,skipped:1});});
+test("progress roundtrip, corrupt data and blocked storage",()=>{let s=createSession(demo);for(const q of demo){s=advance(answer(s,q.a));}let raw=null;const storage={getItem:()=>raw,setItem:(_,v)=>{raw=v}};assert.equal(saveProgress(storage,readProgress(storage),s).saved,true);assert.equal(readProgress(storage).sessions,1);assert.equal(readProgress(storage).seen.length,3);assert.equal(saveProgress({setItem(){throw Error("blocked")}},readProgress(storage),s).saved,false);assert.equal(readProgress({getItem:()=>"{bad"}).sessions,0);});

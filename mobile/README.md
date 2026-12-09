@@ -16,3 +16,6 @@ Use Node 22+ and the platform toolchains required by Capacitor 8. From this dire
 Free tier: limited practice. Proposed premium: INR 299 monthly / INR 1,999 yearly, subject to demand and cost validation. Model store fee at 15% only where eligible. Budget AI limits, medical review, support, taxes, hosting and refunds before charging. Start with a small consenting beta cohort; track retention, question accuracy reports and willingness to pay, not personal health data. No ads or purchases in this preview.
 
 References: https://capacitorjs.com/docs/getting-started ; https://developer.apple.com/app-store/review/guidelines/ ; https://developer.apple.com/app-store/small-business-program/ ; https://support.google.com/googleplay/android-developer/answer/9858738 .
+
+## Interactive practice milestone
+Three explicitly non-medical fixtures demonstrate practice, wrong-answer feedback, skipping, scoring and local-only progress. The public medical catalog remains disabled. A separate selection engine rejects unreviewed, unlicensed and duplicate questions; these client checks are defense in depth, not a substitute for server-authorised publication. No payments or account services are integrated. Demo content must be removed from the release build. Tests cover core logic; device and signed builds remain pending.
