@@ -1,0 +1,21 @@
+name: BLISS AutoGen checks
+on:
+  pull_request:
+    paths:
+      - 'scripts/autogen.mjs'
+      - 'scripts/test-autogen.mjs'
+      - 'question-bank/evidence/**'
+      - '.github/workflows/autogen-check.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node scripts/test-autogen.mjs
+      - run: node scripts/autogen.mjs --pack question-bank/evidence/respiratory-pilot.json
+      - run: node scripts/validate-question-bank.mjs
