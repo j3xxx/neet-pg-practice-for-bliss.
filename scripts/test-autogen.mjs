@@ -25,5 +25,8 @@ try{
  const throttle=path.join(out,"throttle");let limited=0;
  const bad=await run({pack,jobs,out:throttle,index:makeIndex([]),provider:async()=>{limited++;const e=Error("rate limited");e.status=429;throw e;},delayMs:0});assert.equal(limited,2);assert.equal(bad.stopped,true);
  await assert.rejects(()=>gemini(jobs[0],pack,{key:"test",model:"test",fetcher:async()=>({ok:false,status:403})}),/HTTP 403/);
+ const low=await gemini(jobs[0],pack,{key:"test",model:"gemini-3.5-flash",fetcher:async(_url,opts)=>{assert.equal(JSON.parse(opts.body).generationConfig.thinkingConfig.thinkingLevel,"LOW");return {ok:true,json:async()=>({candidates:[{finishReason:"STOP",content:{parts:[{text:JSON.stringify(raw(jobs[0]))}]}}]})};}});assert.equal(low.result.length,10);
+ await assert.rejects(()=>gemini(jobs[0],pack,{key:"test",model:"gemini-3.5-flash",fetcher:async()=>{throw new DOMException("deadline","TimeoutError");}}),/Gemini request timed out/);
+ let timed=0;const timedOut=await run({pack,jobs,out:path.join(out,"timeout"),index:makeIndex([]),provider:async()=>{timed++;return gemini(jobs[0],pack,{key:"test",model:"gemini-3.5-flash",fetcher:async()=>{throw new DOMException("deadline","TimeoutError");}});},delayMs:0});assert.equal(timed,2);assert.equal(timedOut.stopped,true);assert.equal(timedOut.results[0].error,"Gemini request timed out");
  console.log("PASS: 100 synthetic records, 10 requests, concurrency cap, checkpoint resume, duplicates, option mapping and rate-limit stop. No live AI calls.");
 }finally{fs.rmSync(out,{recursive:true,force:true});}
