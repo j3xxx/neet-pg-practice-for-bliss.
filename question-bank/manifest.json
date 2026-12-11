@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 4198,
+  "draft_candidates": 4298,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -612,6 +612,16 @@
       "rights_status": "original",
       "permission_verified": true,
       "question_count": 2140,
+      "medical_review_status": "pending"
+    },
+    {
+      "batch_id": "draft-psychiatry-original-100-20261212-jkv",
+      "path": "question-bank/batches/draft-psychiatry-original-100-20261212-jkv.json",
+      "subject": "Psychiatry",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "question_count": 100,
       "medical_review_status": "pending"
     }
   ],
