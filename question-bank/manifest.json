@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 2020,
+  "draft_candidates": 2058,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -593,6 +593,16 @@
       "permission_verified": false,
       "medical_review_status": "pending",
       "question_count": 94
+    },
+    {
+      "batch_id": "draft-anatomy-gi-bulk-20261211",
+      "path": "question-bank/batches/draft-anatomy-gi-bulk-20261211.json",
+      "subject": "Anatomy",
+      "status": "draft",
+      "rights_status": "original",
+      "permission_verified": true,
+      "question_count": 38,
+      "medical_review_status": "pending"
     }
   ],
   "policy": {
