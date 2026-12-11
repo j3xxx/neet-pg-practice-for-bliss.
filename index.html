@@ -825,6 +825,7 @@ function readableQuestionMath(value){
  });
 }
 function normalizeQuestionDisplay(q){
+ if(String(q.s||"").trim().toLowerCase()==="anatomy" && /embryology/i.test(String(q.t||"")) && !/^general anatomy and embryology$/i.test(String(q.t||"")))q.t="Embryology";
  for(const k of ["q","x"])if(typeof q[k]==="string")q[k]=readableQuestionMath(q[k]);
  for(const k of ["o","w"])if(Array.isArray(q[k]))q[k]=q[k].map(readableQuestionMath);
  return q;
@@ -909,12 +910,13 @@ const anatomyTopicGroups={
 function matchesPracticeTopic(question,topic){
  const target=topicKey(topic),actual=topicKey(question.t);
  if(target==="all"||target===actual)return true;
+ if(topicKey(question.s)==="anatomy"&&target==="embryology"&&actual.includes("embryology"))return true;
  if(topicKey(question.s)!=="anatomy")return false;
  return Object.entries(anatomyTopicGroups).some(([parent,children])=>topicKey(parent)===target&&children.includes(actual));
 }
 function availablePracticeTopics(questions,subject){
  const topics=new Map();
- const add=t=>{let name=String(t||"").trim();if(topicKey(subject)==="anatomy"){if(topicKey(name)==="general embryology")name="Embryology";if(topicKey(name)==="general anatomy and embryology")name="General anatomy";}if(name&&!topics.has(topicKey(name)))topics.set(topicKey(name),name)};
+ const add=t=>{let name=String(t||"").trim();if(topicKey(subject)==="anatomy"){if(topicKey(name).includes("embryology")&&topicKey(name)!=="general anatomy and embryology")name="Embryology";if(topicKey(name)==="general anatomy and embryology")name="General anatomy";}if(name&&!topics.has(topicKey(name)))topics.set(topicKey(name),name)};
  const groups=TOPIC_BLUEPRINT.filter(g=>subject==="all"||topicKey(g.subject)===topicKey(subject));
  groups.forEach(g=>g.topics.forEach(t=>{if(questions.some(q=>topicKey(q.s)===topicKey(g.subject)&&matchesPracticeTopic(q,t)))add(t)}));
  questions.forEach(q=>add(q.t));
