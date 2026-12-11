@@ -1,0 +1,1661 @@
+{
+  "batch_id": "draft-psychiatry-original-b2b-20261212",
+  "subject": "Psychiatry",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "description": "50 original practice items, last five Psychiatry topic headings. Qualified medical review pending.",
+  "questions": [
+    {
+      "id": "psy-original-20261212-b2-051",
+      "s": "Psychiatry",
+      "t": "Substance use disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A malnourished patient with chronic alcohol use receives emergency care for suspected Wernicke encephalopathy. Which vitamin should be administered promptly by an appropriate parenteral route?",
+      "o": [
+        "Niacin",
+        "Thiamine",
+        "Ascorbic acid",
+        "Vitamin K"
+      ],
+      "a": 1,
+      "x": "Thiamine replacement is essential because Wernicke encephalopathy is a neurological emergency caused by vitamin B1 deficiency.",
+      "w": [
+        "Deficiency causes pellagra rather than the characteristic Wernicke syndrome.",
+        "Deficiency causes scurvy.",
+        "This is important for clotting factor activation, not Wernicke treatment."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Substance-related Disorders; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-052",
+      "s": "Psychiatry",
+      "t": "Substance use disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which medication used to maintain abstinence in alcohol use disorder is primarily eliminated through the kidneys and is contraindicated in severe renal impairment?",
+      "o": [
+        "Acamprosate",
+        "Disulfiram",
+        "Naltrexone",
+        "Chlordiazepoxide"
+      ],
+      "a": 0,
+      "x": "Acamprosate is renally cleared and requires renal function assessment before treatment.",
+      "w": [
+        "Its important cautions include hepatic toxicity and alcohol reactions.",
+        "Opioid use and hepatic considerations are important for selection.",
+        "This is primarily used for medically supervised withdrawal rather than maintenance of abstinence."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Substance-related Disorders; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-053",
+      "s": "Psychiatry",
+      "t": "Substance use disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient reports needing substantially larger amounts of a substance to achieve the same effect previously produced by a smaller amount. Which pharmacological phenomenon is described?",
+      "o": [
+        "Withdrawal",
+        "Sensitization",
+        "Cross-sectional prevalence",
+        "Tolerance"
+      ],
+      "a": 3,
+      "x": "Repeated exposure can reduce responsiveness, leading to a need for a larger dose for the same effect.",
+      "w": [
+        "Symptoms emerge after reducing or stopping exposure.",
+        "Responsiveness increases after repeated exposure.",
+        "This is an epidemiological measure."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Substance-related Disorders; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-054",
+      "s": "Psychiatry",
+      "t": "Substance use disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient abruptly stops prolonged high-dose sedative-hypnotic use. Which complication makes unsupervised withdrawal potentially dangerous?",
+      "o": [
+        "Miosis alone",
+        "Persistent constipation alone",
+        "Seizures",
+        "Isolated anosmia"
+      ],
+      "a": 2,
+      "x": "Withdrawal from benzodiazepines or similar sedatives can cause seizures and delirium, requiring appropriate medical assessment and supervised management.",
+      "w": [
+        "Pupil constriction is more typical of opioid intoxication.",
+        "This is not the main life-threatening withdrawal risk.",
+        "Loss of smell is not a typical defining complication."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Substance-related Disorders; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-055",
+      "s": "Psychiatry",
+      "t": "Substance use disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has repeated brief periods of amnesia during heavy drinking while continuing to converse and perform activities. What is the primary mechanism of an alcohol blackout?",
+      "o": [
+        "Loss of all procedural skills",
+        "Impaired formation of new long-term memories",
+        "Permanent global loss of semantic memory",
+        "Obligatory loss of consciousness"
+      ],
+      "a": 1,
+      "x": "Alcohol interferes with hippocampal encoding, so events may not be stored despite the person remaining awake.",
+      "w": [
+        "Motor skills and behavior can persist.",
+        "A blackout primarily affects encoding during intoxication.",
+        "A blackout does not require unconsciousness."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Substance-related Disorders; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-056",
+      "s": "Psychiatry",
+      "t": "Substance use disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with chronic alcohol-related brain injury has marked anterograde amnesia and fills memory gaps with inaccurate narratives without intending to deceive. Which syndrome is classically associated?",
+      "o": [
+        "Korsakoff syndrome",
+        "Tourette syndrome",
+        "Conversion disorder",
+        "Panic disorder"
+      ],
+      "a": 0,
+      "x": "Persistent amnesia and confabulation are characteristic of Korsakoff syndrome, frequently associated with severe thiamine deficiency.",
+      "w": [
+        "Motor and vocal tics are characteristic.",
+        "Functional neurological symptoms are central.",
+        "Recurrent unexpected panic attacks are characteristic."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Substance-related Disorders; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-057",
+      "s": "Psychiatry",
+      "t": "Substance use disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which clinical feature classically distinguishes phencyclidine intoxication from many other causes of acute agitation?",
+      "o": [
+        "Pinpoint pupils with hypoventilation",
+        "Isolated jaundice",
+        "Persistent bradykinesia alone",
+        "Vertical or horizontal nystagmus"
+      ],
+      "a": 3,
+      "x": "PCP intoxication may cause agitation, analgesia, hypertension and prominent nystagmus; medical assessment is needed.",
+      "w": [
+        "This more strongly suggests opioid poisoning.",
+        "This does not identify PCP intoxication.",
+        "This is not the classic acute toxidrome."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Substance-related Disorders; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-058",
+      "s": "Psychiatry",
+      "t": "Substance use disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A person stops a stimulant after repeated use and develops fatigue, excessive sleep and dysphoria. Which syndrome is most consistent?",
+      "o": [
+        "Alcohol withdrawal delirium",
+        "Opioid intoxication",
+        "Stimulant withdrawal",
+        "Anticholinergic poisoning"
+      ],
+      "a": 2,
+      "x": "Dysphoric mood and changes in sleep, energy and appetite are characteristic of withdrawal from stimulants.",
+      "w": [
+        "This typically includes marked autonomic activation and fluctuating confusion.",
+        "Respiratory depression and sedation are more characteristic.",
+        "Delirium and peripheral antimuscarinic signs are typical."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Substance-related Disorders; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-059",
+      "s": "Psychiatry",
+      "t": "Substance use disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient using inhalants develops acute palpitations and collapses. Which complication is especially concerning after volatile hydrocarbon inhalation?",
+      "o": [
+        "Chronic hyperprolactinemia",
+        "Ventricular arrhythmia",
+        "Isolated iron deficiency",
+        "Mild refractive error"
+      ],
+      "a": 1,
+      "x": "Volatile hydrocarbons can sensitize the myocardium to catecholamines and precipitate dangerous arrhythmias.",
+      "w": [
+        "This is not the characteristic acute risk.",
+        "This does not explain sudden collapse.",
+        "This is not an acute cardiac complication."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Substance-related Disorders; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-060",
+      "s": "Psychiatry",
+      "t": "Substance use disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which screening instrument is specifically designed to identify hazardous or harmful alcohol consumption?",
+      "o": [
+        "AUDIT",
+        "PHQ-9",
+        "GAD-7",
+        "MoCA"
+      ],
+      "a": 0,
+      "x": "The Alcohol Use Disorders Identification Test screens for risky alcohol consumption and related problems.",
+      "w": [
+        "This screens for depressive symptoms.",
+        "This assesses generalized anxiety symptoms.",
+        "This screens cognitive function."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Substance-related Disorders; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-061",
+      "s": "Psychiatry",
+      "t": "Personality and neurodevelopmental disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult consistently interprets harmless comments as malicious and is reluctant to confide in others because of longstanding unjustified distrust. Which personality disorder is most consistent?",
+      "o": [
+        "Paranoid personality disorder",
+        "Schizoid personality disorder",
+        "Dependent personality disorder",
+        "Histrionic personality disorder"
+      ],
+      "a": 0,
+      "x": "Pervasive suspiciousness and attribution of malevolent motives without sustained psychosis characterize this pattern.",
+      "w": [
+        "Detachment rather than distrust predominates.",
+        "Excessive reliance and fear of separation predominate.",
+        "Excessive emotional expression and attention seeking predominate."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Personality Disorders and Neurodevelopmental Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-062",
+      "s": "Psychiatry",
+      "t": "Personality and neurodevelopmental disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult becomes uncomfortable when not the center of attention, shows theatrical emotional expression and uses impressionistic speech. Which personality pattern is most characteristic?",
+      "o": [
+        "Avoidant personality disorder",
+        "Schizoid personality disorder",
+        "Obsessive-compulsive personality disorder",
+        "Histrionic personality disorder"
+      ],
+      "a": 3,
+      "x": "Pervasive attention seeking and excessive emotionality characterize this personality pattern.",
+      "w": [
+        "Social inhibition and sensitivity to rejection predominate.",
+        "Limited interest in social relationships predominates.",
+        "Rigidity, orderliness and perfectionism predominate."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Personality Disorders and Neurodevelopmental Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-063",
+      "s": "Psychiatry",
+      "t": "Personality and neurodevelopmental disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient expects special treatment, exaggerates accomplishments and shows a pervasive lack of empathy with a need for admiration. Which personality disorder is most consistent?",
+      "o": [
+        "Dependent personality disorder",
+        "Schizotypal personality disorder",
+        "Narcissistic personality disorder",
+        "Avoidant personality disorder"
+      ],
+      "a": 2,
+      "x": "Grandiosity, need for admiration and impaired empathy form the characteristic pervasive pattern.",
+      "w": [
+        "Submissiveness and need for care are central.",
+        "Eccentricity and cognitive-perceptual distortions are central.",
+        "Feelings of inadequacy and social inhibition are central."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Personality Disorders and Neurodevelopmental Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-064",
+      "s": "Psychiatry",
+      "t": "Personality and neurodevelopmental disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which grouping correctly identifies the anxious or fearful cluster of DSM personality disorders?",
+      "o": [
+        "Paranoid, schizoid and schizotypal personality disorders",
+        "Avoidant, dependent and obsessive-compulsive personality disorders",
+        "Antisocial, borderline and histrionic personality disorders",
+        "Narcissistic, paranoid and dependent personality disorders"
+      ],
+      "a": 1,
+      "x": "These three conditions constitute cluster C in the categorical DSM model.",
+      "w": [
+        "These constitute cluster A.",
+        "These belong to cluster B.",
+        "These span three different clusters."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Personality Disorders and Neurodevelopmental Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-065",
+      "s": "Psychiatry",
+      "t": "Personality and neurodevelopmental disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient alternately regards the same therapist as entirely wonderful and entirely cruel with little integration of these opposing views. Which defense mechanism is illustrated?",
+      "o": [
+        "Splitting",
+        "Sublimation",
+        "Displacement",
+        "Suppression"
+      ],
+      "a": 0,
+      "x": "Splitting describes polarized representations of self or others that are difficult to integrate.",
+      "w": [
+        "An impulse is directed into constructive activity.",
+        "Emotion is shifted to another target.",
+        "Distressing thoughts are consciously set aside."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Personality Disorders and Neurodevelopmental Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-066",
+      "s": "Psychiatry",
+      "t": "Personality and neurodevelopmental disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which finding is required for intellectual disability in addition to deficits in intellectual functioning and developmental onset?",
+      "o": [
+        "An IQ score alone",
+        "Presence of psychosis",
+        "Motor tics",
+        "Deficits in adaptive functioning"
+      ],
+      "a": 3,
+      "x": "Diagnosis requires impairments in conceptual, social or practical adaptive functioning that affect independent living or responsibility.",
+      "w": [
+        "A test score cannot establish the full diagnosis without adaptive assessment.",
+        "Psychosis is not required.",
+        "Tics are not diagnostic criteria."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Personality Disorders and Neurodevelopmental Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-067",
+      "s": "Psychiatry",
+      "t": "Personality and neurodevelopmental disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "How is the severity of intellectual disability primarily classified under DSM-5-TR?",
+      "o": [
+        "By chronological age alone",
+        "By the presence of epilepsy alone",
+        "By adaptive functioning",
+        "By academic grades alone"
+      ],
+      "a": 2,
+      "x": "Support needs and functioning across conceptual, social and practical domains guide severity classification rather than IQ alone.",
+      "w": [
+        "Age does not measure adaptive support needs.",
+        "Epilepsy can coexist but does not establish severity.",
+        "Grades do not capture the full range of adaptive skills."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Personality Disorders and Neurodevelopmental Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-068",
+      "s": "Psychiatry",
+      "t": "Personality and neurodevelopmental disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child has persistent difficulty with the social use of verbal and nonverbal communication, without restricted or repetitive behavior currently or historically. Which diagnosis should be considered?",
+      "o": [
+        "Autism spectrum disorder necessarily",
+        "Social pragmatic communication disorder",
+        "Selective mutism",
+        "Specific phobia"
+      ],
+      "a": 1,
+      "x": "Social communication deficits without the restricted repetitive behavior required for autism support this differential.",
+      "w": [
+        "Restricted repetitive behaviors are required for ASD.",
+        "This involves consistent failure to speak in particular settings.",
+        "A circumscribed fear does not explain pervasive pragmatic deficits."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Personality Disorders and Neurodevelopmental Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-069",
+      "s": "Psychiatry",
+      "t": "Personality and neurodevelopmental disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child makes persistent errors in number sense, calculation and mathematical reasoning despite appropriate instruction and targeted help. Which diagnosis is most consistent?",
+      "o": [
+        "Specific learning disorder with impairment in mathematics",
+        "Intellectual disability necessarily",
+        "Tourette syndrome",
+        "Separation anxiety disorder"
+      ],
+      "a": 0,
+      "x": "Persistent difficulty in mathematical academic skills despite intervention supports this diagnosis after other explanations are excluded.",
+      "w": [
+        "A specific academic impairment does not imply global intellectual and adaptive deficits.",
+        "Motor and vocal tics do not explain mathematics-specific impairment.",
+        "Fear of separation is not the described learning difficulty."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Personality Disorders and Neurodevelopmental Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-070",
+      "s": "Psychiatry",
+      "t": "Personality and neurodevelopmental disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child has markedly poor age-appropriate coordination affecting handwriting, dressing and sports from early development, without a neurological disease explaining it. Which disorder is suggested?",
+      "o": [
+        "Specific learning disorder with reading impairment",
+        "Conduct disorder",
+        "Social anxiety disorder",
+        "Developmental coordination disorder"
+      ],
+      "a": 3,
+      "x": "Motor skill acquisition and execution below developmental expectations with functional impairment support this disorder.",
+      "w": [
+        "This primarily affects reading skills.",
+        "This involves violation of rights or major rules.",
+        "Fear of negative evaluation is central."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Personality Disorders and Neurodevelopmental Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-071",
+      "s": "Psychiatry",
+      "t": "Child and geriatric psychiatry",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A six-year-old has persistent bedwetting twice weekly for four months, without a medical explanation. Which diagnosis is most consistent?",
+      "o": [
+        "Encopresis",
+        "Pica",
+        "Rumination disorder",
+        "Enuresis"
+      ],
+      "a": 3,
+      "x": "Repeated involuntary or intentional voiding into bed or clothes after the relevant developmental age supports enuresis when frequency or impairment criteria are met.",
+      "w": [
+        "This involves passage of feces in inappropriate places.",
+        "This involves eating nonfood substances.",
+        "This involves repeated regurgitation of food."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Disorders in Children and Cognitive Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-072",
+      "s": "Psychiatry",
+      "t": "Child and geriatric psychiatry",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A five-year-old repeatedly passes stool into inappropriate places over several months after medical assessment. Which elimination disorder is most consistent?",
+      "o": [
+        "Enuresis",
+        "Pica",
+        "Encopresis",
+        "Selective mutism"
+      ],
+      "a": 2,
+      "x": "Repeated fecal passage in inappropriate places in a child of appropriate developmental age defines encopresis.",
+      "w": [
+        "This involves urine rather than feces.",
+        "This involves eating nonfood materials.",
+        "This involves failure to speak in certain settings."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Disorders in Children and Cognitive Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-073",
+      "s": "Psychiatry",
+      "t": "Child and geriatric psychiatry",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child persistently eats paper and soil for two months despite being beyond the developmental stage of mouthing objects, and the behavior is not culturally sanctioned. Which diagnosis fits?",
+      "o": [
+        "Bulimia nervosa",
+        "Pica",
+        "Rumination disorder",
+        "Avoidant personality disorder"
+      ],
+      "a": 1,
+      "x": "Persistent ingestion of nonnutritive nonfood substances at a developmentally inappropriate age supports pica.",
+      "w": [
+        "Binge eating and compensatory behavior are characteristic.",
+        "Repeated regurgitation is central.",
+        "Social inhibition is central."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Disorders in Children and Cognitive Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-074",
+      "s": "Psychiatry",
+      "t": "Child and geriatric psychiatry",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child eats a very limited range of food because of sensory characteristics and develops nutritional deficiency without weight or shape concerns. Which eating disorder is suggested?",
+      "o": [
+        "Avoidant restrictive food intake disorder",
+        "Anorexia nervosa",
+        "Bulimia nervosa",
+        "Binge eating disorder"
+      ],
+      "a": 0,
+      "x": "Restriction driven by sensory aversion, fear or low interest can impair nutrition without body-image disturbance.",
+      "w": [
+        "Fear of weight gain or behaviors interfering with weight gain and body-image disturbance are characteristic.",
+        "Recurrent binge eating and compensation are characteristic.",
+        "Recurrent binge eating without regular compensation is central."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Disorders in Children and Cognitive Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-075",
+      "s": "Psychiatry",
+      "t": "Child and geriatric psychiatry",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child has a persistent pattern of arguing with adults, losing temper and deliberately annoying others for eight months without serious violations of others' rights. Which diagnosis is most consistent?",
+      "o": [
+        "Conduct disorder",
+        "Selective mutism",
+        "Schizophrenia",
+        "Oppositional defiant disorder"
+      ],
+      "a": 3,
+      "x": "Persistent angry, argumentative or vindictive behavior without the more severe rights violations characteristic of conduct disorder supports ODD.",
+      "w": [
+        "Serious aggression, destruction, deceit or rule violations are central.",
+        "Context-specific failure to speak is characteristic.",
+        "A psychotic syndrome is not described."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Disorders in Children and Cognitive Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-076",
+      "s": "Psychiatry",
+      "t": "Child and geriatric psychiatry",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child with ADHD is prescribed methylphenidate. Which routine monitoring is particularly relevant during treatment?",
+      "o": [
+        "Serum lithium concentration",
+        "Absolute neutrophil count every week universally",
+        "Growth, appetite, blood pressure and pulse",
+        "Serum amylase before every dose"
+      ],
+      "a": 2,
+      "x": "Stimulants can affect appetite, growth and cardiovascular parameters, so periodic monitoring is appropriate.",
+      "w": [
+        "Methylphenidate is not lithium.",
+        "Routine clozapine-style monitoring is not standard.",
+        "This is not standard stimulant monitoring."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Disorders in Children and Cognitive Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-077",
+      "s": "Psychiatry",
+      "t": "Child and geriatric psychiatry",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An older adult has progressive behavioral disinhibition, loss of empathy and compulsive routines with relatively preserved episodic memory early in illness. Which syndrome is most likely?",
+      "o": [
+        "Typical amnestic Alzheimer disease",
+        "Behavioral variant frontotemporal dementia",
+        "Delirium",
+        "Specific phobia"
+      ],
+      "a": 1,
+      "x": "Early changes in social behavior, personality and executive function are typical of this syndrome.",
+      "w": [
+        "Early episodic memory impairment is more characteristic.",
+        "Acute fluctuating inattention rather than gradual progression predominates.",
+        "Circumscribed fear does not explain progressive behavioral change."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Disorders in Children and Cognitive Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-078",
+      "s": "Psychiatry",
+      "t": "Child and geriatric psychiatry",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An older adult develops cognitive decline with focal neurological signs after several strokes and a stepwise course. Which cause is most consistent?",
+      "o": [
+        "Vascular cognitive impairment",
+        "Dissociative amnesia",
+        "Primary obsessive-compulsive disorder",
+        "Narcolepsy"
+      ],
+      "a": 0,
+      "x": "Cerebrovascular injury with temporal association, focal signs and possible stepwise decline supports a vascular etiology.",
+      "w": [
+        "This does not usually produce stroke-associated focal deficits.",
+        "Compulsions do not explain stroke-associated decline.",
+        "Daytime sleepiness and REM-related phenomena predominate."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Disorders in Children and Cognitive Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-079",
+      "s": "Psychiatry",
+      "t": "Child and geriatric psychiatry",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with dementia becomes acutely inattentive and unusually drowsy after a urinary infection. Which diagnosis best describes the new change?",
+      "o": [
+        "Expected irreversible dementia progression necessarily",
+        "Manic episode",
+        "Specific learning disorder",
+        "Hypoactive delirium superimposed on dementia"
+      ],
+      "a": 3,
+      "x": "Acute changes in attention and arousal after illness suggest delirium, even when preexisting dementia is present.",
+      "w": [
+        "The acute change should not be attributed to dementia alone.",
+        "Increased energy and mood symptoms would be expected.",
+        "This begins during development."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Disorders in Children and Cognitive Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-080",
+      "s": "Psychiatry",
+      "t": "Child and geriatric psychiatry",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An older adult with gait disturbance, urinary urgency and cognitive slowing has ventriculomegaly disproportionate to cortical atrophy. Which potentially treatable syndrome should be investigated?",
+      "o": [
+        "Huntington disease",
+        "Tourette syndrome",
+        "Normal pressure hydrocephalus",
+        "Wernicke encephalopathy"
+      ],
+      "a": 2,
+      "x": "The combination of gait disturbance, urinary symptoms, cognitive impairment and compatible imaging raises suspicion for NPH.",
+      "w": [
+        "Chorea and a characteristic inherited neurodegenerative syndrome are more typical.",
+        "Motor and vocal tics beginning in childhood are characteristic.",
+        "Acute confusion, ataxia and ocular signs are characteristic."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Disorders in Children and Cognitive Disorders; DSM-5-TR; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-081",
+      "s": "Psychiatry",
+      "t": "Psychopharmacology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which receptor is the primary target of the selective serotonin reuptake inhibitor class of antidepressants?",
+      "o": [
+        "Dopamine D2 receptor",
+        "Mu opioid receptor",
+        "Serotonin transporter",
+        "Voltage-gated sodium channel exclusively"
+      ],
+      "a": 2,
+      "x": "SSRIs inhibit the serotonin transporter, reducing presynaptic reuptake of serotonin.",
+      "w": [
+        "D2 blockade is a major mechanism of many antipsychotics.",
+        "This mediates many opioid effects.",
+        "This is not the defining SSRI target."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Antidepressants, Antipsychotics and Drug Prescribing Information; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-082",
+      "s": "Psychiatry",
+      "t": "Psychopharmacology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which antidepressant is a norepinephrine-dopamine reuptake inhibitor and is generally contraindicated in patients with a seizure disorder or current or prior bulimia nervosa?",
+      "o": [
+        "Escitalopram",
+        "Bupropion",
+        "Mirtazapine",
+        "Duloxetine"
+      ],
+      "a": 1,
+      "x": "Bupropion lowers seizure threshold and has specific contraindications related to seizure disorders and eating disorders.",
+      "w": [
+        "This is an SSRI without the same characteristic contraindication profile.",
+        "This has alpha2 and histamine receptor effects.",
+        "This inhibits serotonin and norepinephrine reuptake."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Antidepressants, Antipsychotics and Drug Prescribing Information; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-083",
+      "s": "Psychiatry",
+      "t": "Psychopharmacology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which adverse effect of tricyclic antidepressants is most directly attributable to muscarinic receptor blockade?",
+      "o": [
+        "Urinary retention",
+        "Hyperprolactinemia",
+        "Diarrhea from increased motility",
+        "Excessive salivation"
+      ],
+      "a": 0,
+      "x": "Antimuscarinic effects include urinary retention, constipation, dry mouth and blurred vision.",
+      "w": [
+        "This is more closely related to dopamine blockade.",
+        "Muscarinic blockade tends to reduce gastrointestinal motility.",
+        "Antimuscarinic effects typically reduce salivary secretion."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Antidepressants, Antipsychotics and Drug Prescribing Information; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-084",
+      "s": "Psychiatry",
+      "t": "Psychopharmacology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with tricyclic antidepressant poisoning develops hypotension and a markedly widened QRS complex. Which treatment is classically indicated for this cardiotoxicity under emergency monitoring?",
+      "o": [
+        "Flumazenil",
+        "Naloxone",
+        "Vitamin K",
+        "Intravenous sodium bicarbonate"
+      ],
+      "a": 3,
+      "x": "Sodium bicarbonate is used to treat significant TCA sodium-channel blockade and associated QRS widening or hemodynamic instability.",
+      "w": [
+        "This reverses benzodiazepine effects in selected cases and may provoke seizures in mixed overdose.",
+        "This reverses opioid effects.",
+        "This reverses certain anticoagulant effects."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Antidepressants, Antipsychotics and Drug Prescribing Information; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-085",
+      "s": "Psychiatry",
+      "t": "Psychopharmacology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which drug class can interact with tyramine-rich foods to precipitate a hypertensive crisis?",
+      "o": [
+        "Selective serotonin reuptake inhibitors alone",
+        "Benzodiazepines",
+        "Nonselective irreversible monoamine oxidase inhibitors",
+        "Lithium salts"
+      ],
+      "a": 2,
+      "x": "Reduced intestinal and hepatic tyramine metabolism can lead to excessive catecholamine release and severe hypertension.",
+      "w": [
+        "These do not cause the classic tyramine interaction.",
+        "These modulate GABA-A receptors.",
+        "Lithium does not inhibit monoamine oxidase."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Antidepressants, Antipsychotics and Drug Prescribing Information; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-086",
+      "s": "Psychiatry",
+      "t": "Psychopharmacology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient treated with valproate develops severe abdominal pain and vomiting. Which serious adverse effect should be considered?",
+      "o": [
+        "Acute dystonia",
+        "Acute pancreatitis",
+        "Nephrogenic diabetes insipidus",
+        "Tyramine-induced hypertension"
+      ],
+      "a": 1,
+      "x": "Valproate can rarely cause serious pancreatitis; compatible symptoms require prompt medical assessment.",
+      "w": [
+        "This is associated with dopamine receptor blockade.",
+        "This is classically associated with lithium.",
+        "This is associated with monoamine oxidase inhibitors."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Antidepressants, Antipsychotics and Drug Prescribing Information; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-087",
+      "s": "Psychiatry",
+      "t": "Psychopharmacology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which antiseizure mood stabilizer is associated with a risk of serious cutaneous reactions, particularly when titrated too rapidly or combined with valproate?",
+      "o": [
+        "Lamotrigine",
+        "Lithium",
+        "Buspirone",
+        "Propranolol"
+      ],
+      "a": 0,
+      "x": "Serious rash including Stevens-Johnson syndrome is a recognized risk; appropriate titration and attention to interactions are important.",
+      "w": [
+        "Its characteristic concerns include renal and thyroid effects.",
+        "This is a serotonergic anxiolytic, not an antiseizure mood stabilizer.",
+        "This is a beta blocker."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Antidepressants, Antipsychotics and Drug Prescribing Information; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-088",
+      "s": "Psychiatry",
+      "t": "Psychopharmacology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which neurotransmitter receptor mechanism explains the main action of benzodiazepines?",
+      "o": [
+        "Direct antagonism of dopamine D2 receptors",
+        "Irreversible MAO inhibition",
+        "Activation of NMDA receptors",
+        "Positive allosteric modulation of GABA-A receptors"
+      ],
+      "a": 3,
+      "x": "Benzodiazepines enhance GABA-mediated inhibitory signaling through GABA-A receptors.",
+      "w": [
+        "This is a mechanism of many antipsychotics.",
+        "This is an antidepressant mechanism.",
+        "This is not the principal benzodiazepine action."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Antidepressants, Antipsychotics and Drug Prescribing Information; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-089",
+      "s": "Psychiatry",
+      "t": "Psychopharmacology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which receptor is the primary pharmacological target associated with the anxiolytic action of buspirone?",
+      "o": [
+        "GABA-A benzodiazepine site",
+        "Mu opioid receptor",
+        "Serotonin 5-HT1A receptor",
+        "Histamine H2 receptor"
+      ],
+      "a": 2,
+      "x": "Buspirone acts principally as a partial agonist at 5-HT1A receptors and is used for anxiety disorders.",
+      "w": [
+        "Buspirone is not a benzodiazepine.",
+        "Buspirone does not act as an opioid agonist.",
+        "H2 antagonists primarily reduce gastric acid secretion."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Antidepressants, Antipsychotics and Drug Prescribing Information; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-090",
+      "s": "Psychiatry",
+      "t": "Psychopharmacology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which adverse effect is particularly associated with clozapine when a patient develops new chest pain, fever and unexplained tachycardia early in therapy?",
+      "o": [
+        "Tardive dyskinesia",
+        "Myocarditis",
+        "Nephrogenic diabetes insipidus",
+        "Tyramine reaction"
+      ],
+      "a": 1,
+      "x": "Clozapine-associated myocarditis is a potentially serious early adverse effect requiring urgent evaluation.",
+      "w": [
+        "This is a movement disorder rather than a cardiac inflammatory syndrome.",
+        "This classically occurs with lithium.",
+        "This is associated with monoamine oxidase inhibitors."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Antidepressants, Antipsychotics and Drug Prescribing Information; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-091",
+      "s": "Psychiatry",
+      "t": "Psychotherapies and emergencies",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A therapist encourages a patient to say whatever comes to mind without consciously censoring ideas. Which psychodynamic technique is being used?",
+      "o": [
+        "Exposure and response prevention",
+        "Free association",
+        "Behavioral activation",
+        "Token economy"
+      ],
+      "a": 1,
+      "x": "Uncensored verbalization is a traditional psychoanalytic method for exploring patterns of thought and conflict.",
+      "w": [
+        "This involves facing triggers while reducing ritual responses.",
+        "This increases engagement in rewarding activity.",
+        "This reinforces target behavior with exchangeable rewards."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Psychotherapies, Catatonia and Psychiatric Emergencies; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-092",
+      "s": "Psychiatry",
+      "t": "Psychotherapies and emergencies",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient responds to a therapist with emotional expectations originally associated with a parent. Which therapeutic process is illustrated?",
+      "o": [
+        "Transference",
+        "Countertransference",
+        "Extinction",
+        "Sublimation"
+      ],
+      "a": 0,
+      "x": "Feelings and expectations from significant earlier relationships can be redirected toward the therapist.",
+      "w": [
+        "This concerns the therapist's emotional reactions to the patient.",
+        "This is reduction of a conditioned response through learning.",
+        "This is channeling an impulse into constructive activity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Psychotherapies, Catatonia and Psychiatric Emergencies; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-093",
+      "s": "Psychiatry",
+      "t": "Psychotherapies and emergencies",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A therapist notices intense personal reactions to a patient that could affect clinical judgment. What is the term for the therapist's emotional response?",
+      "o": [
+        "Transference",
+        "Echopraxia",
+        "Confabulation",
+        "Countertransference"
+      ],
+      "a": 3,
+      "x": "Therapist emotional reactions can provide clinical information but require reflection, supervision and appropriate boundaries.",
+      "w": [
+        "This primarily describes the patient's redirected relational expectations.",
+        "This is imitation of another person's movement.",
+        "This is unintentional production of inaccurate memories."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Psychotherapies, Catatonia and Psychiatric Emergencies; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-094",
+      "s": "Psychiatry",
+      "t": "Psychotherapies and emergencies",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A residential program gives patients points for agreed adaptive behaviors that can later be exchanged for privileges. Which behavioral technique is illustrated?",
+      "o": [
+        "Flooding",
+        "Free association",
+        "Token economy",
+        "Cognitive restructuring"
+      ],
+      "a": 2,
+      "x": "Tokens act as conditioned reinforcers exchangeable for valued outcomes, within an ethical collaborative program.",
+      "w": [
+        "This is intensive exposure to a feared stimulus.",
+        "This involves uncensored spontaneous speech.",
+        "This examines and modifies maladaptive thinking."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Psychotherapies, Catatonia and Psychiatric Emergencies; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-095",
+      "s": "Psychiatry",
+      "t": "Psychotherapies and emergencies",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A person learns progressive muscle relaxation and then gradually imagines a hierarchy of feared situations while practicing relaxation. Which classical technique is described?",
+      "o": [
+        "Response cost",
+        "Systematic desensitization",
+        "Motivational interviewing",
+        "Dream interpretation"
+      ],
+      "a": 1,
+      "x": "Graded exposure combined with relaxation is the classic systematic desensitization approach.",
+      "w": [
+        "This involves removal of a reinforcer after a behavior.",
+        "This explores ambivalence and motivation.",
+        "This examines dream content in psychodynamic therapy."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Psychotherapies, Catatonia and Psychiatric Emergencies; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-096",
+      "s": "Psychiatry",
+      "t": "Psychotherapies and emergencies",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient recovering from schizophrenia and their family receive education about illness, communication, medication and early relapse signs. Which intervention is being described?",
+      "o": [
+        "Family psychoeducation",
+        "Aversion therapy",
+        "Electroconvulsive therapy",
+        "Free association"
+      ],
+      "a": 0,
+      "x": "Structured family education and problem-solving can support adherence, functioning and relapse prevention.",
+      "w": [
+        "This pairs a behavior with an unpleasant stimulus.",
+        "This is a medical procedure for selected severe conditions.",
+        "This is a psychodynamic technique."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Psychotherapies, Catatonia and Psychiatric Emergencies; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-097",
+      "s": "Psychiatry",
+      "t": "Psychotherapies and emergencies",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with chronic insomnia is spending many hours awake in bed. Which CBT-I component instructs the patient to associate bed primarily with sleep rather than prolonged wakefulness?",
+      "o": [
+        "Dream analysis",
+        "Token punishment",
+        "Cognitive testing",
+        "Stimulus control"
+      ],
+      "a": 3,
+      "x": "Stimulus control strengthens the association between the bed and sleep while reducing conditioned arousal.",
+      "w": [
+        "This explores dream meanings and is not a core CBT-I component.",
+        "This is not a standard insomnia intervention.",
+        "This assesses cognition rather than directly treating insomnia."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Psychotherapies, Catatonia and Psychiatric Emergencies; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-098",
+      "s": "Psychiatry",
+      "t": "Psychotherapies and emergencies",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient undergoing ECT asks about a common cognitive adverse effect. Which is the most accurate counseling point?",
+      "o": [
+        "All patients permanently lose all memories",
+        "No cognitive adverse effects are possible",
+        "Temporary confusion and memory disturbances may occur",
+        "Only peripheral motor weakness occurs"
+      ],
+      "a": 2,
+      "x": "ECT can cause post-treatment confusion and anterograde or retrograde memory problems; some autobiographical memory gaps may persist.",
+      "w": [
+        "Global permanent amnesia is not an inevitable ECT outcome.",
+        "Memory and confusion are recognized adverse effects.",
+        "This omits the important cognitive risks."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Psychotherapies, Catatonia and Psychiatric Emergencies; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-099",
+      "s": "Psychiatry",
+      "t": "Psychotherapies and emergencies",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A febrile patient with catatonic signs, autonomic instability and marked rigidity has not recently received dopamine-blocking medication. Which potentially life-threatening diagnosis should be considered?",
+      "o": [
+        "Uncomplicated specific phobia",
+        "Malignant catatonia",
+        "Schizoid personality disorder",
+        "Simple sleep terror"
+      ],
+      "a": 1,
+      "x": "Catatonia accompanied by fever and autonomic dysfunction is an emergency requiring rapid medical and psychiatric assessment and treatment.",
+      "w": [
+        "This does not cause the described syndrome.",
+        "This is a longstanding personality pattern, not an acute medical emergency.",
+        "This is an episodic parasomnia, not sustained autonomic instability and catatonia."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Psychotherapies, Catatonia and Psychiatric Emergencies; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "psy-original-20261212-b2-100",
+      "s": "Psychiatry",
+      "t": "Psychotherapies and emergencies",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient treated for depression reports suicidal thoughts but has no documented safety assessment. Which clinician action is most appropriate before deciding on outpatient management?",
+      "o": [
+        "Assess intent, plan, access to means, protective factors and ability to maintain safety",
+        "Rely only on a depression questionnaire score",
+        "Obtain a promise and omit further assessment",
+        "Assume risk is absent because the patient attends appointments"
+      ],
+      "a": 0,
+      "x": "A comprehensive individualized risk assessment is needed to determine immediate safety needs, support and level of care.",
+      "w": [
+        "A numerical score cannot replace a clinical suicide risk assessment.",
+        "A promise alone does not establish safety.",
+        "Attendance does not rule out imminent danger."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Psychotherapies, Catatonia and Psychiatric Emergencies; original educational item; reference alignment for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    }
+  ]
+}
