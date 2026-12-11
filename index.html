@@ -1639,6 +1639,11 @@ async function loadRemoteQuestionBank(){
         if(originalDraft&&(existing||sameStem))return;
         if(isVerifiedMockQuestion(existing)||isVerifiedMockQuestion(sameStem))return;
         const question={...q,id:existing?.id??id,s:String(q.s||"").trim(),t:String(q.t||"").trim(),d:String(q.d||"Moderate"),e:Array.isArray(q.e)?q.e:[q.e||"NEET PG"]};
+        if(question.s==="Anatomy"&&id.startsWith("owner-pack-anat-pdf-")){
+          const topic=question.t;
+          if(/mixed anatomy|NEET PG \/ INI-CET anatomy/i.test(topic))question.t="General anatomy";
+          else if(/mixed embryology/i.test(topic))question.t="General embryology";
+        }
         normalizeQuestionDisplay(question);
         if(originalDraft)question.reviewStatus="ai_draft";
         if(existing){
