@@ -874,7 +874,7 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A patient with major depression has marked anhedonia, nonreactive mood, early morning waking and worsening mood in the morning. Which specifier fits?",
+      "q": "A patient with major depression has marked anhedonia, nonreactive mood, early morning waking, worsening mood in the morning and excessive guilt. Which specifier fits?",
       "o": [
         "Seasonal pattern",
         "Atypical features",
@@ -1006,23 +1006,23 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A patient experiences recurrent unexpected panic attacks followed by two months of fear of further attacks and avoidance. Medical and drug causes are excluded. Which diagnosis fits?",
+      "q": "During a panic attack, a patient breathes rapidly and develops perioral tingling and carpopedal spasm. Which acid-base disturbance most directly explains these symptoms?",
       "o": [
-        "Acute stress disorder",
-        "Panic disorder",
-        "Generalized anxiety disorder",
-        "Specific phobia"
+        "Metabolic acidosis",
+        "Acute respiratory alkalosis",
+        "Respiratory acidosis",
+        "Metabolic alkalosis"
       ],
       "a": 1,
-      "x": "Panic disorder requires recurrent unexpected attacks and at least one month of persistent concern or maladaptive behavioral change.",
+      "x": "Hyperventilation lowers arterial carbon dioxide, producing acute respiratory alkalosis. Increased binding of calcium to albumin reduces ionized calcium and can cause paresthesias or carpopedal spasm.",
       "w": [
-        "Acute stress disorder follows qualifying traumatic exposure.",
-        "Generalized anxiety involves persistent worry across domains.",
-        "Specific phobia involves fear linked to a particular object or situation."
+        "Metabolic acidosis may provoke compensatory hyperventilation but is not the primary disturbance caused by panic-related overbreathing.",
+        "Respiratory acidosis results from carbon dioxide retention, rather than the increased carbon dioxide elimination seen here.",
+        "Metabolic alkalosis is primarily caused by an increase in bicarbonate or loss of hydrogen ions, rather than acute hyperventilation."
       ],
-      "question_type": "clinical_vignette",
+      "question_type": "integrated",
       "source_type": "original",
-      "source_reference": "DSM-5-TR; Merck Manual Professional, anxiety, obsessive-compulsive and trauma-related disorders; original practice item, not a released PYQ; qualified medical review pending.",
+      "source_reference": "Merck Manual Professional, Hyperventilation Syndrome and Respiratory Alkalosis; original practice item; qualified medical review pending.",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Ponnu NEET PG Practice Studio",
@@ -1138,7 +1138,7 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A patient reports intrusive violent memories, avoidance, hypervigilance and negative mood changes three months after a serious assault, with clinically significant impairment and no substance or medical cause. Which diagnosis is most likely?",
+      "q": "Three months after a serious assault, a patient reports trauma-related nightmares, avoids the site of the assault, has persistent exaggerated self-blame and detachment from others, and experiences hypervigilance and exaggerated startle. Symptoms cause significant impairment and are not due to a substance or medical condition. Which diagnosis is most likely?",
       "o": [
         "Panic disorder",
         "Post-traumatic stress disorder",
@@ -2755,23 +2755,23 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A patient develops repetitive lip smacking and tongue movements after years of dopamine receptor blocking treatment. What is the likely adverse effect?",
+      "q": "A patient with depression starts mirtazapine and subsequently experiences increased appetite and daytime sedation. Which receptor antagonism most directly explains the sedative effect?",
       "o": [
-        "Acute dystonia",
-        "Neuroleptic malignant syndrome",
-        "Akathisia",
-        "Tardive dyskinesia"
+        "Dopamine D2",
+        "Muscarinic M2",
+        "NMDA glutamate",
+        "Histamine H1"
       ],
       "a": 3,
-      "x": "Tardive dyskinesia is a delayed movement disorder often involving stereotyped orofacial movements after prolonged dopamine receptor blocker exposure.",
+      "x": "Mirtazapine has substantial histamine H1 receptor antagonism, which contributes to sedation. Increased appetite and weight gain are also recognized adverse effects.",
       "w": [
-        "Acute dystonia usually appears early and produces sustained contractions.",
-        "NMS causes an acute systemic syndrome with fever, rigidity and autonomic instability.",
-        "Akathisia causes restlessness rather than stereotyped oral movements."
+        "D2 blockade is characteristic of many antipsychotics and can produce extrapyramidal symptoms; it is not the principal mechanism of mirtazapine sedation.",
+        "M2 antagonism is not the principal mechanism of mirtazapine sedation; muscarinic blockade more typically produces anticholinergic effects.",
+        "NMDA antagonism is associated with drugs such as ketamine and is not the mechanism of mirtazapine-induced sedation."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "Standard psychiatric pharmacology; NICE CG178 and CG185: https://www.nice.org.uk/guidance/cg178 ; https://www.nice.org.uk/guidance/cg185; original practice item, not a released PYQ; qualified medical review pending.",
+      "source_reference": "Mirtazapine prescribing information, clinical pharmacology and adverse reactions; original practice item; qualified medical review pending.",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Ponnu NEET PG Practice Studio",
