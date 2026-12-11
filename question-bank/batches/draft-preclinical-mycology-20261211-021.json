@@ -1,0 +1,267 @@
+{
+  "batch_id": "draft-preclinical-mycology-20261211-021",
+  "subject": "Microbiology",
+  "topic": "Mycology",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "draft-preclinical-mycology-20261211-021-1",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with suspected histoplasmosis has serum immunodiffusion showing an H precipitin band. Which interpretation is most appropriate?",
+      "o": [
+        "Supports recent, severe acute or chronic histoplasmosis in context",
+        "Proves sterilizing immunity",
+        "Identifies Candida species",
+        "Measures antifungal minimum inhibitory concentration"
+      ],
+      "a": 0,
+      "x": "The H band is associated with severe acute or chronic histoplasmosis; antibodies can persist, so clinical correlation is necessary.",
+      "w": [
+        "Antibody detection does not establish protective immunity.",
+        "Histoplasma immunodiffusion is not a Candida identification assay.",
+        "Susceptibility testing measures drug inhibition, not precipitin bands."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.cdc.gov/histoplasmosis/hcp/clinical-overview/index.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261211-021-2",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with advanced immunosuppression develops suspected disseminated histoplasmosis. Why may serum antibody testing be falsely negative?",
+      "o": [
+        "Antibodies are always absent in fungal disease",
+        "Impaired host antibody response",
+        "Urine antigen destroys serum antibodies",
+        "Histoplasma lacks all antigens"
+      ],
+      "a": 1,
+      "x": "Immunosuppression can blunt antibody production; antigen testing can complement serology.",
+      "w": [
+        "Fungal infections can elicit measurable antibodies.",
+        "Urinary antigen does not destroy circulating antibodies.",
+        "Histoplasma expresses antigens that can be detected diagnostically."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.cdc.gov/histoplasmosis/hcp/clinical-overview/index.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261211-021-3",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A traveler with compatible pneumonia has a positive Coccidioides enzyme immunoassay but negative confirmatory immunodiffusion and complement fixation. What is a reasonable laboratory follow-up if suspicion persists?",
+      "o": [
+        "Declare lifelong immunity",
+        "Use a bacterial Gram stain as definitive serology",
+        "Repeat confirmatory serology in 2–4 weeks",
+        "Exclude infection permanently"
+      ],
+      "a": 2,
+      "x": "Discordant early results warrant repeat confirmatory testing when suspicion persists; antibody responses evolve over time.",
+      "w": [
+        "A positive assay does not establish lifelong protection.",
+        "Gram staining is not an antibody confirmation method.",
+        "Early discordance does not definitively exclude disease."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.cdc.gov/valley-fever/hcp/testing-algorithm/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261211-021-4",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with recent desert exposure develops pneumonia and erythema nodosum. Initial Coccidioides serology is negative very early in illness. Which explanation is most appropriate?",
+      "o": [
+        "Erythema nodosum excludes fungal infection",
+        "Serology directly measures fungal growth in culture",
+        "Negative serology proves bacterial pneumonia",
+        "Detectable antibodies may not yet have developed"
+      ],
+      "a": 3,
+      "x": "Early infection can precede detectable antibodies; repeat testing may be informative.",
+      "w": [
+        "Erythema nodosum can accompany coccidioidomycosis.",
+        "Serology detects host antibodies rather than growth in culture.",
+        "A negative fungal test does not establish bacterial etiology."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.cdc.gov/valley-fever/hcp/testing-algorithm/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261211-021-5",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with candidemia has a susceptible isolate and is clinically stable, but repeat blood cultures remain positive. Which finding argues against routine early step-down to oral fluconazole?",
+      "o": [
+        "Persistent bloodstream positivity",
+        "Ability to swallow tablets",
+        "Documented fluconazole susceptibility",
+        "Stable hemodynamics"
+      ],
+      "a": 0,
+      "x": "Persistent candidemia means clearance has not been documented, a key criterion for routine step-down.",
+      "w": [
+        "Oral intake supports rather than opposes oral therapy.",
+        "Susceptibility supports the proposed agent.",
+        "Clinical stability supports step-down when other criteria are met."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.idsociety.org/practice-guideline/candidiasis/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261211-021-6",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with Candida endophthalmitis has vitreal involvement. Which pharmacokinetic limitation makes echinocandin monotherapy a poor choice?",
+      "o": [
+        "Excessive absorption through intact skin",
+        "Poor penetration into the vitreous",
+        "Complete absence of antifungal activity in blood",
+        "Exclusive elimination through exhaled air"
+      ],
+      "a": 1,
+      "x": "Echinocandins reach limited concentrations in the vitreous despite their usefulness in bloodstream infection.",
+      "w": [
+        "Skin absorption does not determine intraocular drug exposure.",
+        "Echinocandins have established activity in candidemia.",
+        "Pulmonary exhalation is not their defining elimination pathway."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.idsociety.org/practice-guideline/candidiasis/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261211-021-7",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A bloodstream Candida isolate is identified as C. parapsilosis. Which additional laboratory test is specifically worth considering because of species-associated susceptibility characteristics?",
+      "o": [
+        "Widal test",
+        "Tuberculin skin test",
+        "Echinocandin susceptibility testing",
+        "Heterophile antibody test"
+      ],
+      "a": 2,
+      "x": "C. parapsilosis has comparatively elevated echinocandin MICs; susceptibility testing can inform interpretation without assuming universal resistance.",
+      "w": [
+        "Widal testing concerns Salmonella antibodies.",
+        "Tuberculin testing evaluates mycobacterial sensitization.",
+        "Heterophile antibodies are used in evaluation of infectious mononucleosis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.idsociety.org/practice-guideline/candidiasis/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261211-021-8",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient treated for uncomplicated candidemia has documented bloodstream clearance and resolution of attributable symptoms. According to the 2016 IDSA guideline, what is the minimum usual treatment duration after clearance in the absence of metastatic complications?",
+      "o": [
+        "One day",
+        "Three days",
+        "Seven days",
+        "Fourteen days"
+      ],
+      "a": 3,
+      "x": "The guideline recommends two weeks after documented clearance and resolution of attributable symptoms for uncomplicated candidemia.",
+      "w": [
+        "One day is shorter than the guideline minimum.",
+        "Three days does not meet the recommended duration.",
+        "Seven days is insufficient under this guideline."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.idsociety.org/practice-guideline/candidiasis/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
