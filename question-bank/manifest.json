@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 4298,
+  "draft_candidates": 4398,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -622,6 +622,26 @@
       "rights_status": "pending",
       "permission_verified": false,
       "question_count": 100,
+      "medical_review_status": "pending"
+    },
+    {
+      "batch_id": "draft-psychiatry-original-b2a-20261212",
+      "path": "question-bank/batches/draft-psychiatry-original-b2a-20261212.json",
+      "subject": "Psychiatry",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "question_count": 50,
+      "medical_review_status": "pending"
+    },
+    {
+      "batch_id": "draft-psychiatry-original-b2b-20261212",
+      "path": "question-bank/batches/draft-psychiatry-original-b2b-20261212.json",
+      "subject": "Psychiatry",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "question_count": 50,
       "medical_review_status": "pending"
     }
   ],
