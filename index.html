@@ -903,7 +903,8 @@ function topicKey(value){return String(value||"").trim().toLowerCase().replace(/
 const anatomyTopicGroups={
  "Upper limb":["upper limb","brachial plexus","cubital fossa","shoulder muscles","rotator cuff","shoulder and axilla","axilla","arm muscles","forearm muscles","hand anatomy","carpal tunnel"],
  "Abdomen and pelvis":["abdomen and pelvis","abdominal anatomy","abdomen","pelvis and perineum","pelvis","perineum"],
- "General anatomy and embryology":["general anatomy and embryology","embryology","general embryology","cardiovascular embryology","gastrointestinal embryology"]
+ "Embryology":["embryology","general embryology","cardiovascular embryology","gastrointestinal embryology"],
+ "General anatomy":["general anatomy","general anatomy and embryology"]
 };
 function matchesPracticeTopic(question,topic){
  const target=topicKey(topic),actual=topicKey(question.t);
@@ -913,7 +914,7 @@ function matchesPracticeTopic(question,topic){
 }
 function availablePracticeTopics(questions,subject){
  const topics=new Map();
- const add=t=>{const name=String(t||"").trim();if(name&&!topics.has(topicKey(name)))topics.set(topicKey(name),name)};
+ const add=t=>{let name=String(t||"").trim();if(topicKey(subject)==="anatomy"){if(topicKey(name)==="general embryology")name="Embryology";if(topicKey(name)==="general anatomy and embryology")name="General anatomy";}if(name&&!topics.has(topicKey(name)))topics.set(topicKey(name),name)};
  const groups=TOPIC_BLUEPRINT.filter(g=>subject==="all"||topicKey(g.subject)===topicKey(subject));
  groups.forEach(g=>g.topics.forEach(t=>{if(questions.some(q=>topicKey(q.s)===topicKey(g.subject)&&matchesPracticeTopic(q,t)))add(t)}));
  questions.forEach(q=>add(q.t));
@@ -1641,7 +1642,11 @@ async function loadRemoteQuestionBank(){
         const question={...q,id:existing?.id??id,s:String(q.s||"").trim(),t:String(q.t||"").trim(),d:String(q.d||"Moderate"),e:Array.isArray(q.e)?q.e:[q.e||"NEET PG"]};
         if(question.s==="Anatomy"&&id.startsWith("owner-pack-anat-pdf-")){
           const topic=question.t;
-          if(/mixed anatomy|NEET PG \/ INI-CET anatomy/i.test(topic))question.t="General anatomy";
+          if(/mixed anatomy/i.test(topic)){
+            const parts=id.match(/owner-pack-anat-pdf-(\d+)-(\d+)/);
+            const section=Number(parts?.[1]),n=Number(parts?.[2]);
+            question.t=section===1?(n<=100?"Neck triangles":n<=200?"Cranial nerves":"General embryology"):section===2?(n<=20?"Neck triangles":n<=60?"Cranial nerves":"General embryology"):"General anatomy";
+          }else if(/NEET PG \/ INI-CET anatomy/i.test(topic))question.t="General anatomy";
           else if(/mixed embryology/i.test(topic))question.t="General embryology";
         }
         normalizeQuestionDisplay(question);
