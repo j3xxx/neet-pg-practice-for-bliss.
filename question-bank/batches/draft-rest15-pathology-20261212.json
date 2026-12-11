@@ -1,0 +1,241 @@
+{
+  "batch_id": "draft-rest15-pathology-20261212",
+  "subject": "Pathology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "rest15a-20261212-8",
+      "s": "Pathology",
+      "t": "Cell injury and adaptation",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An ischemic cell swells but maintains plasma membrane integrity. Which mechanism primarily causes swelling?",
+      "o": [
+        "ATP-dependent sodium-potassium pump failure",
+        "Telomerase activation",
+        "Collagen synthesis",
+        "Nuclear fragmentation"
+      ],
+      "a": 0,
+      "x": "ATP depletion impairs ion transport, causing intracellular sodium and water accumulation.",
+      "w": [
+        "Telomerase maintains telomeres rather than regulating acute cell volume.",
+        "Collagen deposition occurs during tissue repair.",
+        "Karyorrhexis is a sign of cell death rather than the primary cause of reversible swelling."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Robbins and Cotran Pathologic Basis of Disease; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15a-20261212-9",
+      "s": "Pathology",
+      "t": "Inflammation and repair",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which molecules primarily mediate leukocyte rolling on activated endothelium?",
+      "o": [
+        "Integrins",
+        "Cadherins",
+        "Perforins",
+        "Selectins"
+      ],
+      "a": 3,
+      "x": "Transient selectin-mediated bonds allow leukocytes to roll before firm adhesion.",
+      "w": [
+        "Activated integrins mediate firm adhesion.",
+        "Cadherins primarily mediate cell-cell junctions.",
+        "Perforin participates in cytotoxic cell killing."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Robbins and Cotran Pathologic Basis of Disease; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15a-20261212-10",
+      "s": "Pathology",
+      "t": "Hemodynamic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with chronic left-sided heart failure develops brown induration of the lungs. Which cells account for the characteristic pigment?",
+      "o": [
+        "Melanin-containing melanocytes",
+        "Lipofuscin-rich fibroblasts",
+        "Hemosiderin-laden macrophages",
+        "Glycogen-filled neutrophils"
+      ],
+      "a": 2,
+      "x": "Pulmonary venous congestion causes erythrocyte leakage and iron accumulation in alveolar macrophages.",
+      "w": [
+        "Melanocytes do not explain chronic pulmonary congestion.",
+        "Lipofuscin is a wear-and-tear pigment.",
+        "These are not characteristic of pulmonary congestion."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Robbins and Cotran Pathologic Basis of Disease; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15a-20261212-11",
+      "s": "Pathology",
+      "t": "Immunopathology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which hypersensitivity mechanism explains classical serum sickness after foreign protein exposure?",
+      "o": [
+        "Type I",
+        "Type III immune complex reaction",
+        "Type II",
+        "Type IV"
+      ],
+      "a": 1,
+      "x": "Antigen-antibody complexes deposit in tissues, activate complement and trigger inflammation.",
+      "w": [
+        "This is immediate IgE-mediated mast cell activation.",
+        "Antibodies target cellular or extracellular matrix antigens.",
+        "This involves T-cell-mediated delayed inflammation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Robbins and Cotran Pathologic Basis of Disease; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15a-20261212-12",
+      "s": "Pathology",
+      "t": "Neoplasia",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which tumor suppressor protein binds E2F to restrict the G1-to-S transition?",
+      "o": [
+        "Retinoblastoma protein",
+        "BCR-ABL",
+        "HER2",
+        "BCL2"
+      ],
+      "a": 0,
+      "x": "Hypophosphorylated RB binds E2F and restrains transcription of S-phase genes.",
+      "w": [
+        "This is an oncogenic tyrosine kinase fusion.",
+        "This is a growth factor receptor that can be amplified.",
+        "This protein inhibits apoptosis."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Robbins and Cotran Pathologic Basis of Disease; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15a-20261212-13",
+      "s": "Pathology",
+      "t": "Hematology and transfusion medicine",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A blood film contains schistocytes in a patient with thrombocytopenia and anemia. Which process creates these red cell fragments?",
+      "o": [
+        "Impaired globin synthesis alone",
+        "Membrane surface area loss alone",
+        "Vitamin B12 deficiency alone",
+        "Mechanical erythrocyte fragmentation"
+      ],
+      "a": 3,
+      "x": "Abnormal small vessels and fibrin strands can shear red cells in microangiopathic hemolysis.",
+      "w": [
+        "Thalassemia commonly produces microcytosis and target cells.",
+        "Hereditary spherocytosis produces spherocytes.",
+        "Megaloblastic anemia produces macro-ovalocytes and hypersegmented neutrophils."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Robbins and Cotran Pathologic Basis of Disease; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15a-20261212-14",
+      "s": "Pathology",
+      "t": "Molecular pathology and laboratory methods",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which laboratory technique uses fluorescent nucleic acid probes to identify a targeted chromosomal rearrangement in interphase nuclei?",
+      "o": [
+        "Gram staining",
+        "Western blotting",
+        "Fluorescence in situ hybridization",
+        "Hematoxylin and eosin staining"
+      ],
+      "a": 2,
+      "x": "FISH visualizes selected DNA sequences and rearrangements in cells using labeled probes.",
+      "w": [
+        "This differentiates bacterial staining characteristics.",
+        "This detects selected proteins.",
+        "Routine morphology does not directly identify a targeted DNA rearrangement."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Robbins and Cotran Pathologic Basis of Disease; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    }
+  ]
+}

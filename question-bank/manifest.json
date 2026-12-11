@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 4398,
+  "draft_candidates": 4425,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -643,6 +643,46 @@
       "permission_verified": false,
       "question_count": 50,
       "medical_review_status": "pending"
+    },
+    {
+      "batch_id": "draft-rest15-biochemistry-20261212",
+      "subject": "Biochemistry",
+      "path": "question-bank/batches/draft-rest15-biochemistry-20261212.json",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 6
+    },
+    {
+      "batch_id": "draft-rest15-pathology-20261212",
+      "subject": "Pathology",
+      "path": "question-bank/batches/draft-rest15-pathology-20261212.json",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 7
+    },
+    {
+      "batch_id": "draft-rest15-pharmacology-20261212",
+      "subject": "Pharmacology",
+      "path": "question-bank/batches/draft-rest15-pharmacology-20261212.json",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 7
+    },
+    {
+      "batch_id": "draft-rest15-microbiology-20261212",
+      "subject": "Microbiology",
+      "path": "question-bank/batches/draft-rest15-microbiology-20261212.json",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 7
     }
   ],
   "policy": {
