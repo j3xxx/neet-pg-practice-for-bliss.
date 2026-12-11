@@ -1,0 +1,208 @@
+{
+  "batch_id": "draft-rest15-dermatology-20261212",
+  "subject": "Dermatology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "rest15d-20261212-1",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which primary cutaneous lesion is a circumscribed flat area of altered color without palpable elevation?",
+      "o": [
+        "Papule",
+        "Vesicle",
+        "Nodule",
+        "Macule"
+      ],
+      "a": 3,
+      "x": "A macule is a flat nonpalpable change in skin color; larger flat lesions are commonly termed patches.",
+      "w": [
+        "This is a small palpable solid elevation.",
+        "This is a small fluid-filled elevation.",
+        "This is a deeper palpable solid lesion."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Bolognia Dermatology; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-2",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has well-demarcated erythematous plaques with silvery scale over extensor elbows and nail pitting. Which diagnosis fits?",
+      "o": [
+        "Tinea versicolor",
+        "Urticaria",
+        "Plaque psoriasis",
+        "Vitiligo"
+      ],
+      "a": 2,
+      "x": "Extensor plaques with characteristic scale and nail pitting strongly support psoriasis.",
+      "w": [
+        "This commonly causes finely scaling pigmentary macules on the trunk.",
+        "This causes transient edematous wheals rather than persistent scaly plaques.",
+        "This causes depigmented macules or patches without characteristic scaling."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Bolognia Dermatology; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-3",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which immune mechanism primarily mediates allergic contact dermatitis after sensitization?",
+      "o": [
+        "Immediate IgE-mediated mast cell activation",
+        "Delayed T-cell-mediated hypersensitivity",
+        "Immune complex deposition alone",
+        "Antibody-mediated erythrocyte destruction"
+      ],
+      "a": 1,
+      "x": "Sensitized T lymphocytes mediate a type IV reaction upon subsequent exposure to a relevant contact allergen.",
+      "w": [
+        "This is more typical of immediate allergic responses such as contact urticaria.",
+        "This describes a type III mechanism.",
+        "This does not explain allergic contact dermatitis."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Bolognia Dermatology; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-4",
+      "s": "Dermatology",
+      "t": "Autoimmune blistering and connective tissue disease",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Flaccid blisters and painful oral erosions are accompanied by intercellular epidermal IgG staining in a net-like pattern. Which disorder is suggested?",
+      "o": [
+        "Pemphigus vulgaris",
+        "Bullous pemphigoid",
+        "Dermatitis herpetiformis",
+        "Epidermolysis bullosa simplex"
+      ],
+      "a": 0,
+      "x": "Autoantibodies against desmosomal proteins cause intraepidermal acantholysis and characteristic intercellular immunofluorescence.",
+      "w": [
+        "This causes subepidermal blistering with linear basement membrane staining.",
+        "This shows granular IgA deposition in dermal papillae.",
+        "This is usually an inherited mechanical blistering disorder."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Bolognia Dermatology; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-5",
+      "s": "Dermatology",
+      "t": "Bacterial, viral and fungal infections",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child has superficial facial erosions covered by honey-colored crusts. Which diagnosis is most likely?",
+      "o": [
+        "Herpes zoster",
+        "Psoriasis",
+        "Vitiligo",
+        "Nonbullous impetigo"
+      ],
+      "a": 3,
+      "x": "Superficial bacterial skin infection commonly produces erosions with characteristic honey-colored crusts.",
+      "w": [
+        "This typically causes painful grouped vesicles in a dermatomal distribution.",
+        "This commonly produces well-demarcated scaly plaques.",
+        "This produces depigmentation without crusting."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Bolognia Dermatology; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-6",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A hypopigmented skin plaque has definite sensory loss and an adjacent thickened peripheral nerve. Which infection should be suspected?",
+      "o": [
+        "Pityriasis versicolor",
+        "Uncomplicated tinea corporis",
+        "Leprosy",
+        "Impetigo"
+      ],
+      "a": 2,
+      "x": "Mycobacterium leprae affects skin and peripheral nerves, producing sensory loss and possible nerve thickening.",
+      "w": [
+        "Pigmentary changes occur but sensation is ordinarily preserved.",
+        "This typically causes annular scaling without nerve thickening.",
+        "This is a superficial bacterial infection with crusting."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Bolognia Dermatology; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    }
+  ]
+}

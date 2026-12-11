@@ -1,0 +1,208 @@
+{
+  "batch_id": "draft-rest15-radiology-20261212",
+  "subject": "Radiology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "rest15d-20261212-13",
+      "s": "Radiology",
+      "t": "Imaging physics and radiation safety",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which cross-sectional imaging modality uses magnetic fields and radiofrequency pulses without ionizing radiation?",
+      "o": [
+        "Computed tomography",
+        "Fluoroscopy",
+        "Conventional radiography",
+        "Magnetic resonance imaging"
+      ],
+      "a": 3,
+      "x": "MRI derives images from nuclear magnetic resonance signals rather than ionizing X-rays.",
+      "w": [
+        "CT uses ionizing X-rays.",
+        "This uses real-time X-ray imaging.",
+        "This produces projection images using ionizing radiation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Grainger & Allison's Diagnostic Radiology; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-14",
+      "s": "Radiology",
+      "t": "Chest imaging",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A chest radiograph shows a thin visceral pleural line with no visible peripheral lung markings beyond it. Which diagnosis is suggested?",
+      "o": [
+        "Lobar pneumonia",
+        "Pleural effusion",
+        "Pneumothorax",
+        "Pulmonary edema"
+      ],
+      "a": 2,
+      "x": "Pleural air separates lung from chest wall, creating a visceral pleural line without distal pulmonary vascular markings.",
+      "w": [
+        "This generally causes airspace opacity, often with air bronchograms.",
+        "This can produce a meniscus and blunted costophrenic angles.",
+        "This typically causes interstitial or airspace opacities."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Grainger & Allison's Diagnostic Radiology; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-15",
+      "s": "Radiology",
+      "t": "Abdominal and gastrointestinal imaging",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which sonographic appearance classically supports gallstones within the gallbladder lumen?",
+      "o": [
+        "Anechoic fluid with posterior enhancement alone",
+        "Mobile echogenic foci with posterior acoustic shadowing",
+        "Diffuse acoustic enhancement without echoes",
+        "Air bronchograms"
+      ],
+      "a": 1,
+      "x": "Gallstones strongly reflect ultrasound and commonly shadow posteriorly; mobility helps distinguish them from fixed lesions.",
+      "w": [
+        "This describes simple fluid rather than a calculus.",
+        "This does not identify calculi.",
+        "These describe a lung imaging finding."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Grainger & Allison's Diagnostic Radiology; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-16",
+      "s": "Radiology",
+      "t": "Neuroradiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which imaging examination is commonly used first to rapidly evaluate suspected acute stroke for intracranial hemorrhage?",
+      "o": [
+        "Noncontrast head CT",
+        "Plain skull radiograph",
+        "Barium contrast study",
+        "Routine abdominal ultrasound"
+      ],
+      "a": 0,
+      "x": "Noncontrast CT rapidly detects many acute intracranial hemorrhages and helps guide urgent stroke evaluation.",
+      "w": [
+        "This does not reliably assess intracranial hemorrhage.",
+        "This examines gastrointestinal structures.",
+        "This does not assess acute intracranial bleeding."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Grainger & Allison's Diagnostic Radiology; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-17",
+      "s": "Radiology",
+      "t": "Musculoskeletal imaging",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "What property of simple fluid commonly accounts for its high signal on conventional T2-weighted musculoskeletal MRI?",
+      "o": [
+        "Very short transverse relaxation time",
+        "Ionizing radiation absorption",
+        "High calcium concentration invariably",
+        "Long transverse relaxation time"
+      ],
+      "a": 3,
+      "x": "Water has relatively long T2 relaxation and retains signal at longer echo times on many conventional T2-weighted sequences.",
+      "w": [
+        "Rapid transverse signal decay generally leads to low T2 signal.",
+        "MRI does not use ionizing radiation.",
+        "Calcification commonly produces low or variable MRI signal rather than the characteristic fluid signal."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Grainger & Allison's Diagnostic Radiology; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-18",
+      "s": "Radiology",
+      "t": "Genitourinary and obstetric imaging",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Transvaginal ultrasound shows an adnexal gestational sac containing a yolk sac, separate from the uterus. Which diagnosis is established?",
+      "o": [
+        "Normal intrauterine pregnancy alone",
+        "Simple corpus luteum cyst",
+        "Ectopic pregnancy",
+        "Hydatidiform mole necessarily"
+      ],
+      "a": 2,
+      "x": "An extrauterine gestational sac with a yolk sac is diagnostic of ectopic gestation and requires prompt clinical management.",
+      "w": [
+        "The identified gestational sac is outside the uterus.",
+        "A corpus luteum does not contain a gestational yolk sac.",
+        "This is a trophoblastic disorder with different imaging features."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Grainger & Allison's Diagnostic Radiology; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    }
+  ]
+}

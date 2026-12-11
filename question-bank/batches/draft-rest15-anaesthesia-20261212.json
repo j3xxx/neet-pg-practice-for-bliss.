@@ -1,0 +1,208 @@
+{
+  "batch_id": "draft-rest15-anaesthesia-20261212",
+  "subject": "Anaesthesia",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "rest15d-20261212-7",
+      "s": "Anaesthesia",
+      "t": "Pre-anaesthetic assessment and monitoring",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "What does end-tidal carbon dioxide measured during continuous capnography represent most directly?",
+      "o": [
+        "Arterial oxygen saturation directly",
+        "Carbon dioxide at the end of expiration",
+        "Systolic blood pressure directly",
+        "Core temperature directly"
+      ],
+      "a": 1,
+      "x": "Capnography samples exhaled carbon dioxide and provides information about ventilation, airway integrity and circulation.",
+      "w": [
+        "This is estimated by pulse oximetry.",
+        "This requires blood pressure monitoring.",
+        "This requires a temperature measurement device."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Miller's Anesthesia; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-8",
+      "s": "Anaesthesia",
+      "t": "Airway management",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Immediately after intubation, which finding most reliably supports continued tracheal tube placement during effective circulation?",
+      "o": [
+        "Sustained waveform capnography over multiple breaths",
+        "Chest movement alone",
+        "Tube condensation alone",
+        "A single brief carbon dioxide reading alone"
+      ],
+      "a": 0,
+      "x": "Persistent exhaled carbon dioxide waveforms support tracheal ventilation and help distinguish tracheal from esophageal placement.",
+      "w": [
+        "Esophageal ventilation can produce misleading apparent movement.",
+        "Condensation is nonspecific.",
+        "Transient carbon dioxide can occur even with esophageal placement."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Miller's Anesthesia; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-9",
+      "s": "Anaesthesia",
+      "t": "General anaesthesia",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which inhalational anesthetic can trigger malignant hyperthermia in a genetically susceptible patient?",
+      "o": [
+        "Nitrous oxide",
+        "Propofol",
+        "Lidocaine",
+        "Sevoflurane"
+      ],
+      "a": 3,
+      "x": "Potent volatile anesthetics and succinylcholine can trigger malignant hyperthermia in susceptible individuals.",
+      "w": [
+        "This is not a recognized malignant hyperthermia trigger.",
+        "This intravenous anesthetic is not a recognized trigger.",
+        "This local anesthetic is not a recognized trigger."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Miller's Anesthesia; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-10",
+      "s": "Anaesthesia",
+      "t": "Regional and local anaesthesia",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which molecular target is inhibited by conventional local anesthetics to prevent propagation of nerve impulses?",
+      "o": [
+        "GABA-A receptors primarily",
+        "Beta-1 receptors",
+        "Voltage-gated sodium channels",
+        "Muscarinic M2 receptors"
+      ],
+      "a": 2,
+      "x": "Local anesthetics reduce sodium influx through these channels and inhibit action potential propagation.",
+      "w": [
+        "These are targets of several sedative and general anesthetic agents.",
+        "These mediate sympathetic cardiac responses.",
+        "These mediate vagal cardiac effects."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Miller's Anesthesia; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-11",
+      "s": "Anaesthesia",
+      "t": "Fluids, blood and transfusion",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient develops fever, flank pain, hypotension and hemoglobinuria during red cell transfusion. Which complication is most concerning?",
+      "o": [
+        "Mild allergic reaction",
+        "Acute hemolytic transfusion reaction",
+        "Delayed iron overload",
+        "Isolated citrate-related hypocalcemia"
+      ],
+      "a": 1,
+      "x": "Rapid immune destruction of incompatible red cells can cause hemoglobinuria and shock; transfusion must be stopped and urgent assessment arranged.",
+      "w": [
+        "This generally produces isolated urticaria or pruritus rather than hemoglobinuria and shock.",
+        "This develops following repeated transfusions rather than acutely.",
+        "This can accompany massive transfusion but does not explain characteristic hemoglobinuria."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Miller's Anesthesia; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15d-20261212-12",
+      "s": "Anaesthesia",
+      "t": "Complications and patient safety",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During general anesthesia a susceptible patient develops rapidly rising end-tidal carbon dioxide, rigidity and hypermetabolic signs. Which specific drug is indicated for suspected malignant hyperthermia?",
+      "o": [
+        "Dantrolene",
+        "Naloxone",
+        "Flumazenil",
+        "Neostigmine"
+      ],
+      "a": 0,
+      "x": "Dantrolene reduces abnormal skeletal muscle calcium release and is used alongside immediate trigger cessation and emergency supportive measures.",
+      "w": [
+        "This antagonizes opioid effects.",
+        "This antagonizes benzodiazepine receptor effects.",
+        "This inhibits acetylcholinesterase and may reverse certain neuromuscular blockers."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Miller's Anesthesia; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    }
+  ]
+}

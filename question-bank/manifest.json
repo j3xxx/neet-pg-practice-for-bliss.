@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 4480,
+  "draft_candidates": 4498,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -758,6 +758,36 @@
       "batch_id": "draft-rest15-orthopaedics-20261212",
       "subject": "Orthopaedics",
       "path": "question-bank/batches/draft-rest15-orthopaedics-20261212.json",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 6
+    },
+    {
+      "batch_id": "draft-rest15-dermatology-20261212",
+      "subject": "Dermatology",
+      "path": "question-bank/batches/draft-rest15-dermatology-20261212.json",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 6
+    },
+    {
+      "batch_id": "draft-rest15-anaesthesia-20261212",
+      "subject": "Anaesthesia",
+      "path": "question-bank/batches/draft-rest15-anaesthesia-20261212.json",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 6
+    },
+    {
+      "batch_id": "draft-rest15-radiology-20261212",
+      "subject": "Radiology",
+      "path": "question-bank/batches/draft-rest15-radiology-20261212.json",
       "status": "draft",
       "rights_status": "pending",
       "permission_verified": false,
