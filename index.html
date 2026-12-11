@@ -1630,7 +1630,7 @@ async function loadRemoteQuestionBank(){
         const id=String(q.id||"");
         const stem=normalizedQuestionStem(readableQuestionMath(q.q));
         const approvedPublished=status==="published"&&isVerifiedMockQuestion(q);
-        const originalDraft=status==="draft"&&q.publication_status==="draft"&&q.medical_review_status==="pending"&&((q.source_type==="original"&&q.rights_status==="original"&&q.permission_verified===true)||(q.owner_practice_authorized===true&&q.source_type==="adapted_from_supplied_pdf"&&String(q.id).startsWith("phys-owner100-20261209-")));
+        const originalDraft=status==="draft"&&q.publication_status==="draft"&&q.medical_review_status==="pending"&&((q.source_type==="original"&&q.rights_status==="original"&&q.permission_verified===true)||(q.owner_practice_authorized===true&&q.source_type==="adapted_from_supplied_pdf"&&(String(q.id).startsWith("phys-owner100-20261209-")||String(q.id).startsWith("owner-pack-anat-pdf-"))));
         if(!id||!stem||(!approvedPublished&&!originalDraft))return;
         if(!Array.isArray(q.o)||q.o.length!==4||!Number.isInteger(q.a)||q.a<0||q.a>3||!Array.isArray(q.w)||q.w.length!==3)return;
         const existingIndex=knownIds.get(id);
