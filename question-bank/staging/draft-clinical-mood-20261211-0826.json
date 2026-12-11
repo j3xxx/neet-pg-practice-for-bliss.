@@ -1,0 +1,269 @@
+{
+  "batch_id": "draft-clinical-mood-20261211-0826",
+  "subject": "Psychiatry",
+  "topic": "Mood disorders",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "rights_status": "original",
+  "permission_verified": true,
+  "source_register_id": "PROJECT-ORIGINAL",
+  "description": "Original practice drafts; references identified from standard clinical knowledge, direct source retrieval pending. Compared with both registered Psychiatry batches and visible prior drafts; staging and embedded bank not checked.",
+  "questions": [
+    {
+      "id": "clinical-mood-20261211-0826-1",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has four days of elevated mood, increased talkativeness and reduced need for sleep, with observable change in functioning but no marked impairment, hospitalization or psychosis. What episode is suggested if all other criteria are met?",
+      "o": [
+        "Hypomanic episode",
+        "Manic episode",
+        "Major depressive episode",
+        "Brief psychotic disorder"
+      ],
+      "a": 0,
+      "x": "Hypomania lasts at least four consecutive days under DSM-5-TR and does not cause marked impairment, hospitalization or psychosis.",
+      "w": [
+        "Mania involves marked impairment, hospitalization or psychosis and ordinarily lasts at least one week.",
+        "Major depression requires depressed mood or loss of interest with associated symptoms.",
+        "Brief psychotic disorder requires psychotic symptoms."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DSM-5-TR, Bipolar and Related Disorders, hypomanic episode criteria",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-mood-20261211-0826-2",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has a documented hypomanic episode and a major depressive episode, with no lifetime manic episode. Which diagnosis best fits after exclusions?",
+      "o": [
+        "Bipolar I disorder",
+        "Bipolar II disorder",
+        "Cyclothymic disorder",
+        "Persistent depressive disorder"
+      ],
+      "a": 1,
+      "x": "Bipolar II requires at least one hypomanic and one major depressive episode without a history of mania.",
+      "w": [
+        "Bipolar I requires a manic episode.",
+        "Cyclothymia involves subthreshold mood symptoms rather than this full episode pattern.",
+        "Persistent depressive disorder does not explain a qualifying hypomanic episode."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DSM-5-TR, Bipolar II Disorder diagnostic criteria",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-mood-20261211-0826-3",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult has numerous periods of subthreshold hypomanic and depressive symptoms for three years, present at least half the time with no symptom-free interval longer than two months. No full mood episode has occurred. Which diagnosis fits?",
+      "o": [
+        "Major depressive disorder",
+        "Bipolar I disorder",
+        "Cyclothymic disorder",
+        "Schizoaffective disorder"
+      ],
+      "a": 2,
+      "x": "Cyclothymia involves chronic fluctuating subthreshold hypomanic and depressive symptoms for at least two years in adults.",
+      "w": [
+        "Major depression requires a full depressive episode.",
+        "Bipolar I requires mania.",
+        "Schizoaffective disorder requires a characteristic psychotic illness."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DSM-5-TR, Cyclothymic Disorder diagnostic criteria",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-mood-20261211-0826-4",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with bipolar disorder has four distinct qualifying mood episodes within the preceding 12 months, separated by remission or a switch to opposite polarity. Which specifier applies?",
+      "o": [
+        "With anxious distress",
+        "With melancholic features",
+        "With seasonal pattern",
+        "With rapid cycling"
+      ],
+      "a": 3,
+      "x": "Rapid cycling denotes at least four qualifying mood episodes in a twelve-month period, with appropriate episode separation.",
+      "w": [
+        "Anxious distress describes concurrent anxiety symptoms.",
+        "Melancholic features describe a depressive symptom pattern.",
+        "Seasonal pattern requires a recurrent relationship to a season."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DSM-5-TR, bipolar disorder rapid cycling specifier",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-mood-20261211-0826-5",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient receiving long-term lithium develops polyuria and polydipsia with dilute urine despite elevated plasma osmolality. Which renal adverse effect is most likely?",
+      "o": [
+        "Nephrogenic diabetes insipidus",
+        "Syndrome of inappropriate antidiuresis",
+        "Acute glomerulonephritis",
+        "Renal artery stenosis"
+      ],
+      "a": 0,
+      "x": "Lithium can impair collecting duct responsiveness to vasopressin, reducing urinary concentrating ability.",
+      "w": [
+        "Inappropriate antidiuresis causes water retention and relatively concentrated urine.",
+        "Glomerulonephritis typically produces haematuria or proteinuria.",
+        "Renal artery stenosis typically presents with hypertension or impaired renal function."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Lithium prescribing information, DailyMed, warnings: lithium-induced polyuria",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-mood-20261211-0826-6",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which serious adverse effect is particularly associated with rapid escalation of lamotrigine during bipolar maintenance treatment?",
+      "o": [
+        "Agranulocytosis",
+        "Stevens-Johnson syndrome",
+        "Nephrogenic diabetes insipidus",
+        "Tardive dyskinesia"
+      ],
+      "a": 1,
+      "x": "Lamotrigine carries a serious rash warning; excessive initial doses or escalation increase concern for severe cutaneous reactions.",
+      "w": [
+        "Agranulocytosis is classically associated with clozapine.",
+        "Nephrogenic diabetes insipidus is associated with lithium.",
+        "Tardive dyskinesia is associated with dopamine receptor blocking drugs."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "LAMICTAL prescribing information, DailyMed, boxed warning: serious skin rashes",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-mood-20261211-0826-7",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with bipolar disorder has a depressive episode. Which proposed treatment is specifically discouraged as monotherapy in bipolar I depression because of mood destabilization concerns?",
+      "o": [
+        "Quetiapine",
+        "Lithium",
+        "Antidepressant monotherapy",
+        "Lamotrigine"
+      ],
+      "a": 2,
+      "x": "Antidepressant monotherapy is not recommended for bipolar I depression because of limited efficacy evidence and concern for mood switching.",
+      "w": [
+        "Quetiapine is an established bipolar depression treatment.",
+        "Lithium is a mood stabilizer used in bipolar disorder.",
+        "Lamotrigine is a guideline-supported option in selected bipolar depression contexts."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CANMAT/ISBD 2018 guidelines for bipolar disorder, section 4, acute bipolar I depression",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-mood-20261211-0826-8",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with recurrent depression consistently develops episodes in winter and remits in spring over several years, with no nonseasonal episodes in the last two years. Which specifier is supported if remaining criteria are met?",
+      "o": [
+        "With psychotic features",
+        "With catatonia",
+        "With mixed features",
+        "With seasonal pattern"
+      ],
+      "a": 3,
+      "x": "A recurring temporal relationship between depressive episodes and a particular season, with characteristic remission, supports seasonal pattern.",
+      "w": [
+        "Psychotic features require delusions or hallucinations.",
+        "Catatonia requires characteristic psychomotor signs.",
+        "Mixed features require concurrent symptoms of the opposite mood polarity."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DSM-5-TR, mood disorders seasonal pattern specifier",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
