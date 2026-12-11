@@ -1014,7 +1014,7 @@ function renderQuestion(){
  const positionRail=$("practicePositionRail");
  positionRail.max=pool.length;
  positionRail.value=index+1;
- $("qMeta").innerHTML='<span class="tag">'+esc(Array.isArray(x.e)?x.e.join(' + '):x.e)+'</span><span class="tag gold">'+esc(x.d)+'</span>'+(x.reviewStatus==="ai_draft"?'<span class="tag" style="border-color:#d99b55;color:#f3c78e">SUPPLEMENTARY AI DRAFT · NOT CLINICIAN-REVIEWED</span>':'<span class="tag">Existing practice question</span>');
+ $("qMeta").innerHTML='<span class="tag">'+esc(Array.isArray(x.e)?x.e.join(' + '):x.e)+'</span><span class="tag gold">'+esc(x.d)+'</span>'+(x.reviewStatus==="ai_draft"?'<span class="tag">Practice · review pending</span>':'<span class="tag">Practice question</span>');
 $("qText").textContent=x.q;$("options").innerHTML="";x.o.forEach((o,i)=>{let b=document.createElement("button");b.type="button";b.className="option";b.dataset.answerIndex=String(i);b.setAttribute("aria-label","Option "+String.fromCharCode(65+i)+": "+o);b.innerHTML='<span class="letter">'+String.fromCharCode(65+i)+'</span><span>'+esc(o)+'</span>';b.onclick=()=>answer(i);$("options").append(b)});
 $("bookmarkBtn").textContent=saved.bookmarks.includes(x.id)?"★ Bookmarked":"☆ Bookmark";syncSubjectPicker()}
 function practiceOptionLabel(question, index){
