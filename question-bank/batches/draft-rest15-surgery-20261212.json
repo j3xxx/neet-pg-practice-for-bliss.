@@ -1,0 +1,241 @@
+{
+  "batch_id": "draft-rest15-surgery-20261212",
+  "subject": "Surgery",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "rest15c-20261212-1",
+      "s": "Surgery",
+      "t": "General principles and perioperative care",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "When perioperative antibiotic prophylaxis is indicated, which timing principle reduces surgical site infection risk?",
+      "o": [
+        "Start only after closure",
+        "Continue indefinitely after every operation",
+        "Use one identical antibiotic for every operation",
+        "Achieve effective tissue concentrations before incision"
+      ],
+      "a": 3,
+      "x": "Appropriate preincision administration provides antimicrobial levels when contamination may occur; timing varies by drug.",
+      "w": [
+        "This misses the key prophylactic window.",
+        "Unnecessary prolonged antibiotics increase adverse effects and resistance.",
+        "Selection depends on procedure and likely organisms."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Bailey & Love's Short Practice of Surgery; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15c-20261212-2",
+      "s": "Surgery",
+      "t": "Wound healing and surgical infections",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which cell principally deposits collagen in the proliferative phase of wound repair?",
+      "o": [
+        "Erythrocyte",
+        "Platelet",
+        "Fibroblast",
+        "Neutrophil"
+      ],
+      "a": 2,
+      "x": "Fibroblasts synthesize extracellular matrix and collagen in granulation tissue.",
+      "w": [
+        "Red cells transport oxygen rather than synthesizing collagen.",
+        "Platelets participate in hemostasis and growth factor release.",
+        "Neutrophils primarily mediate early inflammation and antimicrobial defense."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Bailey & Love's Short Practice of Surgery; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15c-20261212-3",
+      "s": "Surgery",
+      "t": "Trauma and shock",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A trauma patient has profound hypotension, respiratory distress, unilateral markedly reduced breath sounds and distended neck veins. Which diagnosis is most concerning?",
+      "o": [
+        "Isolated uncomplicated rib fracture",
+        "Tension pneumothorax",
+        "Chronic bronchitis",
+        "Simple skin contusion"
+      ],
+      "a": 1,
+      "x": "Increased pleural pressure compromises ventilation and venous return, producing obstructive shock and requiring urgent emergency management.",
+      "w": [
+        "This does not typically cause obstructive shock.",
+        "This does not explain sudden post-trauma collapse.",
+        "This does not cause the described cardiopulmonary compromise."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Bailey & Love's Short Practice of Surgery; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15c-20261212-4",
+      "s": "Surgery",
+      "t": "Gastrointestinal surgery",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with abdominal distension and vomiting has imaging showing dilated proximal bowel with an abrupt transition to decompressed distal bowel. Which diagnosis fits?",
+      "o": [
+        "Mechanical intestinal obstruction",
+        "Uncomplicated gastroenteritis",
+        "Functional dyspepsia",
+        "Hemorrhoids"
+      ],
+      "a": 0,
+      "x": "A discrete transition point supports a physical obstruction rather than generalized failure of bowel motility.",
+      "w": [
+        "This generally lacks a discrete obstructive transition point.",
+        "This does not produce dilated obstructed bowel loops.",
+        "These do not explain proximal intestinal dilation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Bailey & Love's Short Practice of Surgery; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15c-20261212-5",
+      "s": "Surgery",
+      "t": "Hepatobiliary and pancreatic surgery",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which clinical sign refers to painful interruption of inspiration during right upper quadrant palpation over the gallbladder?",
+      "o": [
+        "Rovsing sign",
+        "Psoas sign",
+        "Trousseau sign",
+        "Murphy sign"
+      ],
+      "a": 3,
+      "x": "Inspiratory contact with the inflamed gallbladder can cause pain and arrest of inspiration in acute cholecystitis.",
+      "w": [
+        "This is right lower quadrant pain elicited by left lower quadrant palpation.",
+        "Pain during psoas stretching can indicate adjacent inflammation.",
+        "This describes other clinical phenomena, including hypocalcemic carpal spasm."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Bailey & Love's Short Practice of Surgery; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15c-20261212-6",
+      "s": "Surgery",
+      "t": "Breast and endocrine surgery",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A thyroid tumor has elevated calcitonin secretion and amyloid deposits in its stroma. Which malignancy is suggested?",
+      "o": [
+        "Papillary thyroid carcinoma",
+        "Follicular thyroid carcinoma",
+        "Medullary thyroid carcinoma",
+        "Anaplastic thyroid carcinoma"
+      ],
+      "a": 2,
+      "x": "This parafollicular C-cell tumor secretes calcitonin and may contain calcitonin-derived amyloid.",
+      "w": [
+        "This arises from follicular cells and has characteristic nuclear changes.",
+        "Capsular or vascular invasion is central to diagnosis.",
+        "This is an undifferentiated aggressive malignancy without characteristic calcitonin secretion."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Bailey & Love's Short Practice of Surgery; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "rest15c-20261212-7",
+      "s": "Surgery",
+      "t": "Urology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient experiences acute colicky flank pain radiating toward the groin with microscopic hematuria. Which diagnosis is most consistent?",
+      "o": [
+        "Uncomplicated cystitis",
+        "Ureteric calculus",
+        "Benign prostatic hyperplasia alone",
+        "Nephrotic syndrome"
+      ],
+      "a": 1,
+      "x": "A stone obstructing the ureter causes colic along its course and can produce hematuria.",
+      "w": [
+        "This usually causes dysuria and frequency rather than flank-to-groin colic.",
+        "This usually causes lower urinary tract symptoms.",
+        "This features heavy proteinuria rather than characteristic ureteric colic."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Bailey & Love's Short Practice of Surgery; original practice item; suggested reference for further review.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    }
+  ]
+}
