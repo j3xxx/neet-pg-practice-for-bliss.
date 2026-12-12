@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 2743,
+  "draft_candidates": 2750,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -878,6 +878,18 @@
       "medical_review_status": "pending",
       "question_count": 8,
       "source_sha256": "ec21a82b6436cb4f9ae4867c78cd74d21580904af9790bc66e2ad520ff8f0afb"
+    },
+    {
+      "batch_id": "draft-preclinical-mycology-20261211-021-screened",
+      "path": "question-bank/batches/draft-preclinical-mycology-20261211-021-screened.json",
+      "subject": "Microbiology",
+      "topic": "Mycology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 7,
+      "source_sha256": "32674cbe979599d6304e1f50d7893fd1784111bced2e9506a0d34f2293d1fb6d"
     }
   ],
   "policy": {
@@ -896,7 +908,7 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 2886,
+  "unique_practice_questions": 2893,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
