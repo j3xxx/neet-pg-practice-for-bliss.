@@ -1,0 +1,209 @@
+{
+  "batch_id": "draft-preclinical-mycology-20261212-042",
+  "subject": "Microbiology",
+  "topic": "Mycology",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "myco-20261212-042-1",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A stable adult with a urinary catheter has Candida in urine but no urinary symptoms, neutropenia or planned urologic procedure. What is the best initial action?",
+      "o": [
+        "Remove the catheter if feasible",
+        "Start intravenous amphotericin B",
+        "Start oral flucytosine",
+        "Start an echinocandin"
+      ],
+      "a": 0,
+      "x": "Asymptomatic candiduria usually represents colonization; removing a predisposing device is appropriate in this low-risk setting.",
+      "w": [
+        "Systemic amphotericin is not indicated for uncomplicated colonization and carries toxicity.",
+        "Flucytosine is reserved for selected infections, not routine asymptomatic colonization.",
+        "Echinocandins are not indicated here and achieve poor urinary concentrations."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "IDSA Candidiasis 2016, https://doi.org/10.1093/cid/civ933; section XIV, recommendation 97–98",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "myco-20261212-042-2",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with pulmonary fungal disease has positive urine antigen assays for both Histoplasma and Blastomyces. What is the best interpretation?",
+      "o": [
+        "Dual infection is proven",
+        "Cross-reactivity can explain both results",
+        "Both results establish bacterial pneumonia",
+        "The assays identify antifungal resistance"
+      ],
+      "a": 1,
+      "x": "Substantial antigen cross-reactivity occurs between these fungi; culture or tissue morphology may help distinguish them.",
+      "w": [
+        "Two positive assays do not establish two viable organisms because shared antigenic structures can react in both tests.",
+        "These assays detect fungal antigens, not bacterial causes of pneumonia.",
+        "Antigen detection does not measure susceptibility to antifungal agents."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC Testing Algorithm for Blastomycosis, https://www.cdc.gov/blastomycosis/hcp/testing-algorithm/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "myco-20261212-042-3",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with candidemia due to Candida krusei is being assessed for oral step-down therapy. Which drug should be avoided because of intrinsic resistance?",
+      "o": [
+        "Voriconazole",
+        "Caspofungin",
+        "Fluconazole",
+        "Liposomal amphotericin B"
+      ],
+      "a": 2,
+      "x": "Candida krusei is intrinsically resistant to fluconazole, so fluconazole is inappropriate even if oral therapy is convenient.",
+      "w": [
+        "Voriconazole can be used for selected susceptible isolates as oral step-down therapy.",
+        "Caspofungin is an intravenous echinocandin with activity against this species, not an oral step-down drug.",
+        "Liposomal amphotericin B is an intravenous treatment option, not intrinsically inactive against this species."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "IDSA Candidiasis 2016, https://doi.org/10.1093/cid/civ933; recommendations 9 and 19",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "myco-20261212-042-4",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with uncomplicated candidemia becomes asymptomatic after therapy. Which event determines the starting point for the minimum two-week treatment interval, assuming symptoms resolve?",
+      "o": [
+        "First fever spike",
+        "First antifungal dose",
+        "Insertion of the central line",
+        "Documented bloodstream clearance"
+      ],
+      "a": 3,
+      "x": "The interval is counted from documented clearance, with resolution of attributable symptoms and no metastatic complications.",
+      "w": [
+        "Fever onset does not establish when viable Candida has cleared.",
+        "Starting treatment does not establish microbiological clearance.",
+        "Line insertion is unrelated to the required treatment interval."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "IDSA Candidiasis 2016, https://doi.org/10.1093/cid/civ933; recommendations 11–12",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "myco-20261212-042-5",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with Candida chorioretinitis has extension into the vitreous. Which additional local intervention is recommended alongside systemic therapy?",
+      "o": [
+        "Intravitreal antifungal injection",
+        "Topical skin terbinafine",
+        "Oral nystatin alone",
+        "Topical antibacterial monotherapy"
+      ],
+      "a": 0,
+      "x": "Intravitreal amphotericin B or voriconazole provides direct ocular exposure in vitritis; specialist assessment for vitrectomy is also appropriate.",
+      "w": [
+        "Skin terbinafine is not an intraocular formulation and cannot treat vitreous infection.",
+        "Oral nystatin is poorly absorbed and cannot achieve therapeutic vitreous concentrations.",
+        "Antibacterial monotherapy does not treat Candida infection."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "IDSA Candidiasis 2016, https://doi.org/10.1093/cid/civ933; section XII, recommendation 89",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "myco-20261212-042-6",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient tested for acute pulmonary histoplasmosis five days after symptom onset has a negative antigen assay. Which interpretation is most appropriate if suspicion remains high?",
+      "o": [
+        "Histoplasmosis is permanently excluded",
+        "Early false-negative testing is possible; further testing may be needed",
+        "The result proves prior immunity",
+        "The result identifies the fungal species as Blastomyces"
+      ],
+      "a": 1,
+      "x": "Antigen detection can be negative early in infection; repeat or complementary testing and respiratory sampling may be appropriate.",
+      "w": [
+        "Early testing may miss infection, so a single negative result cannot definitively exclude it.",
+        "A negative antigen result does not establish protective immunity.",
+        "A negative Histoplasma assay does not identify another fungal species."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC Testing Algorithm for Histoplasmosis, https://www.cdc.gov/histoplasmosis/hcp/algorithm/index.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    }
+  ]
+}
