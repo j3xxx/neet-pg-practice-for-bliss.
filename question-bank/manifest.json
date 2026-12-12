@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 2791,
+  "draft_candidates": 2794,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -1190,6 +1190,42 @@
       "path": "question-bank/batches/draft-recovered-pr3-2-screened-radiology.json",
       "question_count": 1,
       "source_sha256": "aebc5e21af967319a3fd1eea6a2079346e36d4237ea977063ca2b7bb21ee2195"
+    },
+    {
+      "batch_id": "draft-recovered-precision-draft-0138",
+      "subject": "Community Medicine",
+      "topic": "Immunisation and cold chain",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-recovered-precision-draft-0138.json",
+      "question_count": 1,
+      "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a"
+    },
+    {
+      "batch_id": "draft-recovered-precision-an-ul-owner-001-019",
+      "subject": "Anatomy",
+      "topic": "Upper limb",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-recovered-precision-an-ul-owner-001-019.json",
+      "question_count": 1,
+      "source_sha256": "5624c65e2e6b28fd02d9792516206ab789a468cbfa050d3d62456ac45bca7435"
+    },
+    {
+      "batch_id": "draft-recovered-precision-b002-007",
+      "subject": "Forensic Medicine",
+      "topic": "Injuries and wound interpretation",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-recovered-precision-b002-007.json",
+      "question_count": 1,
+      "source_sha256": "aebc5e21af967319a3fd1eea6a2079346e36d4237ea977063ca2b7bb21ee2195"
     }
   ],
   "policy": {
@@ -1208,12 +1244,12 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 2934,
+  "unique_practice_questions": 2937,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
       "question_count": 39,
-      "reason": "Missing structured incorrect-option explanations and invalid question types. Excluded from the active bank until repaired and audited. Original remains quarantined; 24 independently screened and repaired IDs registered in subject shards on 2026-12-12.",
+      "reason": "Missing structured incorrect-option explanations and invalid question types. Excluded from the active bank until repaired and audited. Original remains quarantined; 24 independently screened and repaired IDs registered in subject shards on 2026-12-12. One additional item recovered after a focused precision correction on 2026-12-12.",
       "recovered_ids": [
         "draft-0128",
         "draft-0130",
@@ -1238,7 +1274,8 @@
         "draft-0161",
         "draft-0162",
         "draft-0163",
-        "draft-0164"
+        "draft-0164",
+        "draft-0138"
       ]
     },
     {
