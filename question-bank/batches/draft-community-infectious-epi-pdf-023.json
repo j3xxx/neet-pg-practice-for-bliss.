@@ -527,7 +527,7 @@
       ],
       "question_type": "conceptual",
       "source_type": "original",
-      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q67",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q67 | Source-screened 2026-12-12: WHO AFP guidance Annex 4 https://iris.who.int/bitstream/handle/10665/376603/9789240089662-eng.pdf#page=70",
       "rights_status": "original",
       "permission_verified": true,
       "author": "User-supplied practice bank",
@@ -612,7 +612,7 @@
         "Quarantined contacts"
       ],
       "a": 0,
-      "x": "In poliovirus (>90% subclinical) and *Neisseria meningitidis* (nasopharyngeal carriage), healthy carriers vastly outnumber clinical cases and transmit infection undetected.",
+      "x": "Asymptomatic people can shed poliovirus without appearing ill; CDC estimates about 70% of childhood infections are asymptomatic and another 24% cause minor illness. Asymptomatic nasopharyngeal carriage of meningococci also permits transmission. Such carriers are difficult to detect through symptom-based surveillance.",
       "w": [
         "Convalescent carriers had prior recognized clinical illness.",
         "Severely ill hospitalized patients are bedbound and isolated, limiting community mobility.",
@@ -620,7 +620,7 @@
       ],
       "question_type": "conceptual",
       "source_type": "original",
-      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q70",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q70 | Source-screened 2026-12-12: CDC Pink Book https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-18-poliomyelitis.html; CDC meningococcal surveillance manual https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-8-meningococcal-disease.html",
       "rights_status": "original",
       "permission_verified": true,
       "author": "User-supplied practice bank",
@@ -945,23 +945,23 @@
       "e": [
         "NEET PG"
       ],
-      "q": "In poliomyelitis epidemiology, what is the approximate ratio of **subclinical (inapparent) infections** to **paralytic poliomyelitis cases** for wild poliovirus infection?",
+      "q": "According to the WHO global polio fact sheet, approximately how many poliovirus infections occur for every case of irreversible paralysis?",
       "o": [
-        "1:1",
-        "10:1",
-        "100:1 to 1,000:1 (roughly <1% develop paralysis)",
-        "50% paralytic and 50% subclinical"
+        "1",
+        "10",
+        "200",
+        "2"
       ],
       "a": 2,
-      "x": "Over 90–95% of poliovirus infections are asymptomatic or mild febrile illnesses, with paralytic disease occurring in roughly 1 in 200 to 1 in 1,000 infections—explaining why a single AFP case signals wide silent community circulation.",
+      "x": "WHO estimates that approximately one in 200 poliovirus infections leads to irreversible paralysis. This is a population-level estimate using all infections, not just asymptomatic infections; rates vary by serotype and population.",
       "w": [
-        "Only a tiny fraction of poliovirus infections invade the anterior horn cells to cause paralysis.",
-        "10:1 grossly overestimates paralytic incidence.",
-        "Paralytic polio never occurs in 50% of infections."
+        "One infection per case of irreversible paralysis would imply every infection causes paralysis.",
+        "One in ten is much higher than the WHO estimate.",
+        "One in two would imply paralysis in half of infections, far above the reported estimate."
       ],
       "question_type": "conceptual",
       "source_type": "original",
-      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q81",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q81 | Source-screened 2026-12-12: WHO poliomyelitis fact sheet https://www.who.int/news-room/fact-sheets/detail/poliomyelitis/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "User-supplied practice bank",
@@ -979,20 +979,20 @@
       "q": "Why does **Oral Polio Vaccine (OPV)** induce superior **intestinal mucosal immunity** compared with **Inactivated Polio Vaccine (IPV)**?",
       "o": [
         "OPV contains aluminum adjuvant that targets Peyer’s patches",
-        "OPV replicates in the gut mucosa, stimulating local secretory IgA that blocks fecal-oral shedding and interrupts community transmission",
+        "OPV replicates in the intestinal mucosa and stimulates local secretory IgA, reducing viral shedding and transmission",
         "IPV stimulates only IgE without producing serum IgG",
         "OPV contains killed viral capsid proteins absorbed in the stomach"
       ],
       "a": 1,
-      "x": "Live attenuated OPV mimics natural infection in intestinal epithelial cells and Peyer’s patches, generating strong mucosal secretory IgA alongside systemic IgG.",
+      "x": "Live attenuated OPV mimics natural infection, inducing mucosal IgA as well as systemic antibodies. This reduces shedding after infection and helps interrupt transmission; it does not guarantee sterilizing immunity, and vaccine virus itself can be shed.",
       "w": [
         "Live attenuated OPV does not contain aluminum adjuvants.",
-        "IPV induces strong humoral serum IgG (preventing viremia and paralysis) but minimal gut secretory IgA.",
+        "IPV produces strong systemic neutralizing antibodies that protect against paralysis. In people who have never received OPV, it induces much weaker intestinal immunity; it can boost mucosal immunity after prior OPV exposure.",
         "OPV is a live attenuated virus vaccine, whereas IPV is the inactivated (killed) vaccine."
       ],
       "question_type": "conceptual",
       "source_type": "original",
-      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q82",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q82 | Source-screened 2026-12-12: GPEI vaccine options Annex I https://polioeradication.org/wp-content/uploads/2026/04/Standard-Operating-Procedures-for-responding-to-a-poliovirus-event-or-outbreak-Pre-publication-V5-20260520.pdf#page=112",
       "rights_status": "original",
       "permission_verified": true,
       "author": "User-supplied practice bank",
