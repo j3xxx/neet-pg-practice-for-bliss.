@@ -21,6 +21,8 @@ jobs:
         run: node scripts/test-fast-engine.mjs
       - name: Exercise practice loader retry and partial failure handling
         run: node scripts/test-practice-loader.mjs
+      - name: Verify practice topic aliases
+        run: node scripts/test-practice-topic-aliases.mjs
       - name: Validate entire registered question bank
         run: node scripts/validate-question-bank.mjs
       - name: Check inventory round trip
