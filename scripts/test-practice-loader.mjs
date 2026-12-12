@@ -1,0 +1,175 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import path from 'node:path';
+
+const args=process.argv.slice(2);
+const option=name=>args.includes(name)?args[args.indexOf(name)+1]:undefined;
+const repo=path.resolve(option('--repo')??process.cwd());
+const baselineRef=option('--baseline-ref');
+const baseline=baselineRef?execFileSync('git',['-C',repo,'show',baselineRef+':index.html'],{encoding:'utf8'}):null;
+const current=fs.readFileSync(path.join(repo,'index.html'),'utf8');
+function extract(source) {
+  const start = source.indexOf('let practiceBankLoadState=');
+  const end = source.indexOf('\nfillSubjects();updateStats();renderQuestion();loadRemoteQuestionBank();', start);
+  assert.ok(start >= 0 && end > start, 'loader script anchors found');
+  return source.slice(start,end);
+}
+function makeHarness(source, responder, initialBank = []) {
+  let now = 1700000000000, id = 0;
+  const requestTimes = [], timers = new Map(), warnings=[];
+  const epoch = now;
+  const label = {textContent:'',attributes:{},setAttribute(k,v){this.attributes[k]=v;}};
+  class SimDate extends Date {
+    constructor(...args) {super(...(args.length ? args : [now]));}
+    static now() {return now;}
+  }
+  const env = { 
+    console:{warn(...a){warnings.push(a.map(String).join(' '));}},
+    Date:SimDate,
+    AbortController,
+    Math:Object.assign(Object.create(Math), {random:()=>0.5}),
+    setTimeout(fn,delay){const token=++id;timers.set(token,{delay,at:now+delay,fn});return token;},
+    clearTimeout(token){timers.delete(token);},
+    fetch: async(path, options)=>{
+      requestTimes.push({path,elapsed:now-epoch});
+      const r = await responder({path,options,elapsed:now-epoch,requestTimes,now});
+      if(r.waitForAbort) {
+        await new Promise((resolve,reject)=>{
+          if(options.signal.aborted) reject(new DOMException('The operation was aborted','AbortError'));
+          else options.signal.addEventListener('abort',()=>reject(new DOMException('The operation was aborted','AbortError')),{once:true});
+        });
+      }
+      if (r.error) throw new TypeError(r.error);
+      return {ok:r.status >= 200 && r.status<300,status:r.status,headers:{get(k){return r.headers?.[k.toLowerCase()] ?? null;}},json:async()=>{if(r.jsonError)throw new SyntaxError(r.jsonError);return r.data??{ok:true};}};
+    },
+    $:id=>id==='bankCountLabel'?label:null,
+    bank:[...initialBank],
+    duplicatePracticeIds:new Set(),
+    normalizedQuestionStem:x=>x.toLowerCase().trim(),
+    readableQuestionMath:x=>x,
+    isVerifiedMockQuestion:()=>false,
+    normalizeQuestionDisplay:()=>{},
+    updateTopicOptions:()=>{},
+    renderTopicOverview:()=>{},
+    renderTopicBrowser:()=>{},
+    view:'home',
+    practiceSetKey:null,
+    current:()=>null,
+    startAnotherPracticeSet:()=>{throw new Error('unexpected startPractice')},
+    renderMockLauncher:()=>{},
+    mockStarted:false,
+  };
+  const ctx=vm.createContext(env);
+  vm.runInContext(extract(source),ctx);
+  const run=async exp=>{
+    let result, error, done=false;
+    Promise.resolve(vm.runInContext(exp,ctx)).then(v=>{result=v;done=true;},e=>{error=String(e);done=true;});
+    for(let step=0;step<100 && !done;step++){
+      await new Promise(setImmediate); // settle Promise chains before considering any timeout
+      if(done) break;
+      const next=[...timers.entries()].sort((a,b)=>a[1].at-b[1].at)[0];
+      if(!next) throw Error('unresolved promise, no timer');
+      timers.delete(next[0]);now=next[1].at;next[1].fn();
+    }
+    if(!done) throw Error('virtual timer budget exceeded');
+    return {result,error,requestTimes,warnings,elapsed:now-epoch,label:label.textContent,labelState:label.attributes['data-load-state'],state:vm.runInContext('practiceBankLoadState',ctx),bank:env.bank.map(q=>q.id)};
+  };
+  return run;
+}
+const fetchTest=(source,responder)=>makeHarness(source,responder)("fetchPracticeJSON('test.json')");
+const rateLimitedThenOk=({elapsed})=> elapsed>=1000?{status:200}:{status:429,headers:{'retry-after':'1'}};
+if(baseline) {
+  const baseline429=await fetchTest(baseline,rateLimitedThenOk);
+  console.log('BASELINE 429',JSON.stringify(baseline429));
+  assert.match(baseline429.error,/HTTP 429/);
+  assert.deepEqual(baseline429.requestTimes.map(r=>r.elapsed),[0,0]);
+}
+if(args.includes('--baseline-only')) {
+  assert.ok(baseline,'--baseline-only requires --baseline-ref');
+  process.exit(0);
+}
+const passed=[];
+function check(name,testResult,checks){
+  console.log(name,JSON.stringify(testResult));
+  checks(testResult);
+  passed.push(name);
+}
+check('rate-limit-seconds',await fetchTest(current,rateLimitedThenOk),r=>{
+  assert.equal(r.error,undefined);
+  assert.equal(r.requestTimes.length,2);
+  assert.ok(r.requestTimes[1].elapsed>=1000);
+});
+check('rate-limit-date',await fetchTest(current,({elapsed})=>elapsed>=2000?{status:200}:{status:429,headers:{'retry-after':new Date(1700000002000).toUTCString()}}),r=>{
+  assert.equal(r.error,undefined);assert.equal(r.requestTimes.length,2);assert.ok(r.requestTimes[1].elapsed>=2000);
+});
+check('transient-503',await fetchTest(current,({requestTimes})=>requestTimes.length===1?{status:503}:{status:200}),r=>{
+  assert.equal(r.error,undefined);assert.equal(r.requestTimes.length,2);assert.ok(r.requestTimes[1].elapsed>0);
+});
+check('network-error',await fetchTest(current,({requestTimes})=>requestTimes.length===1?{error:'Failed to fetch'}:{status:200}),r=>{
+  assert.equal(r.error,undefined);assert.equal(r.requestTimes.length,2);assert.ok(r.requestTimes[1].elapsed>0);
+});
+check('timeout-recovery',await fetchTest(current,({requestTimes})=>requestTimes.length===1?{waitForAbort:true}:{status:200}),r=>{
+  assert.equal(r.error,undefined);assert.equal(r.requestTimes.length,2);assert.ok(r.requestTimes[1].elapsed>=15000);
+});
+check('permanent-404',await fetchTest(current,()=>({status:404})),r=>{
+  assert.match(r.error,/HTTP 404/);assert.equal(r.requestTimes.length,1);
+});
+check('long-retry-after',await fetchTest(current,()=>({status:429,headers:{'retry-after':'120'}})),r=>{
+  assert.match(r.error,/HTTP 429/);assert.equal(r.requestTimes.length,1);assert.ok(r.elapsed<120000);
+});
+check('persistent-429',await fetchTest(current,()=>({status:429})),r=>{
+  assert.match(r.error,/HTTP 429/);assert.ok(r.requestTimes.length>1&&r.requestTimes.length<=5);assert.ok(r.requestTimes.every((v,i,a)=>!i||v.elapsed>a[i-1].elapsed));
+});
+check('malformed-json',await fetchTest(current,()=>({status:200,jsonError:'bad JSON'})),r=>{
+  assert.match(r.error,/SyntaxError/);assert.equal(r.requestTimes.length,1);
+});
+const manifest={batches:[
+  {path:'question-bank/batches/good.json',status:'draft',medical_review_status:'pending'},
+  {path:'question-bank/batches/bad.json',status:'draft',medical_review_status:'pending'}
+]};
+const draft={id:'draft-local-1',q:'Unique test question',o:['one','two','three','four'],a:0,w:['why two','why three','why four'],source_type:'original',rights_status:'original',permission_verified:true,publication_status:'draft',medical_review_status:'pending',s:'Anatomy',t:'Upper limb'};
+const legacy={...draft,id:'legacy',q:'Original embedded question'};
+function loaderResponder({path}){
+  if(path.endsWith('manifest.json'))return {status:200,data:manifest};
+  if(path.endsWith('good.json'))return {status:200,data:{questions:[draft]}};
+  return {status:429};
+}
+check('partial-loader-failure',await makeHarness(current,loaderResponder,[legacy])('loadRemoteQuestionBank()'),r=>{
+  assert.equal(r.error,undefined);assert.equal(r.state,'partial');assert.deepEqual(r.bank,['legacy','draft-local-1']);assert.match(r.label,/2/);assert.match(r.label,/partial|incomplete|missing|could not|unavailable/i);assert.equal(r.labelState,'partial');
+});
+check('manifest-failure',await makeHarness(current,()=>({status:404}),[legacy])('loadRemoteQuestionBank()'),r=>{
+  assert.equal(r.error,undefined);assert.equal(r.state,'partial');assert.deepEqual(r.bank,['legacy']);assert.match(r.label,/1/);assert.match(r.label,/partial|incomplete|missing|could not|unavailable/i);assert.equal(r.labelState,'partial');
+});
+const groupManifest={batches:Array.from({length:5},(_,i)=>({path:'question-bank/batches/group'+i+'.json',status:'draft',medical_review_status:'pending'}))};
+function groupResponder({path,elapsed}) {
+  if(path.endsWith('manifest.json'))return{status:200,data:groupManifest};
+  if(path.endsWith('group0.json')&&elapsed<2000)return{status:429,headers:{'retry-after':'2'}};
+  if(path.endsWith('group1.json')&&elapsed<1000)return{status:503};
+  const id=path.match(/group(\d+)\.json$/)?.[1];return{status:200,data:{questions:[{...draft,id:'group-'+id,q:'Unique group '+id}]}};
+}
+check('shared-cooldown-full-recovery',await makeHarness(current,groupResponder,[legacy])('loadRemoteQuestionBank()'),r=>{
+  assert.equal(r.state,'ready');assert.equal(r.bank.length,6);assert.ok(!/partial/i.test(r.label));assert.equal(r.labelState,'ready');
+  const group1=r.requestTimes.filter(v=>v.path.endsWith('group1.json'));assert.ok(group1.length===2&&group1[1].elapsed>=2000);
+  assert.ok(r.requestTimes.find(v=>v.path.endsWith('group4.json')).elapsed>=2000);
+});
+check('long-cooldown-stops-later-groups',await makeHarness(current,({path})=>{
+  if(path.endsWith('manifest.json'))return {status:200,data:groupManifest};
+  if(path.endsWith('group0.json'))return {status:429,headers:{'retry-after':'120'}};
+  return {status:200,data:{questions:[{...draft,id:path,q:path}]}};
+},[legacy])('loadRemoteQuestionBank()'),r=>{
+  assert.equal(r.state,'partial');assert.ok(/partial/i.test(r.label));assert.equal(r.bank.length,4);
+  assert.ok(!r.requestTimes.some(v=>v.path.endsWith('group4.json')));
+  assert.equal(r.requestTimes.filter(v=>v.path.endsWith('group0.json')).length,1);
+});
+check('exhausted-429-stops-later-groups',await makeHarness(current,({path})=>{
+  if(path.endsWith('manifest.json'))return {status:200,data:groupManifest};
+  if(path.endsWith('group0.json'))return {status:429};
+  return {status:200,data:{questions:[{...draft,id:path,q:path}]}};
+},[legacy])('loadRemoteQuestionBank()'),r=>{
+  assert.equal(r.state,'partial');assert.ok(/partial/i.test(r.label));assert.equal(r.bank.length,4);
+  assert.ok(!r.requestTimes.some(v=>v.path.endsWith('group4.json')));
+  assert.equal(r.requestTimes.filter(v=>v.path.endsWith('group0.json')).length,3);
+});
+console.log('PASS',passed.length,passed.join(', '));

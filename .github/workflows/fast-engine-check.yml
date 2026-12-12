@@ -2,6 +2,7 @@ name: Fast Engine regression
 on:
   pull_request:
     paths:
+      - 'index.html'
       - 'scripts/**'
       - 'question-bank/**'
       - '.github/workflows/fast-engine-check.yml'
@@ -18,6 +19,8 @@ jobs:
           persist-credentials: false
       - name: Run index parity tests
         run: node scripts/test-fast-engine.mjs
+      - name: Exercise practice loader retry and partial failure handling
+        run: node scripts/test-practice-loader.mjs
       - name: Validate entire registered question bank
         run: node scripts/validate-question-bank.mjs
       - name: Check inventory round trip

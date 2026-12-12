@@ -633,7 +633,7 @@ body[data-mood-theme] .hero,body[data-mood-theme] .today-focus,body[data-mood-th
   <article class="home-reminder study"><div class="hr-label">📚 TODAY'S STUDY REMINDER</div><h3 id="studyReminderTitle">A small session counts.</h3><p id="studyReminderText">Try 20 MCQs, review a few mistakes, and take a proper break.</p><button id="studyReminderBtn" type="button">Open study planner ↗</button></article>
   <article class="home-reminder jaisen" id="jaisenNote" hidden><div class="hr-label">A LITTLE NOTE FROM JAISEN 💌</div><h3>Hey Ponnu, take it gently today.</h3><p>You don't have to prove anything on a hard day. Take a breath, do one small thing if you can, and remember I'm always cheering for you. 💛</p></article>
  </section>
-<section class="hero"><div class="eyebrow">A little space to learn, grow & glow</div><h2>Welcome to your<br>study corner. ☁️</h2><p>Take a breath. Pick a topic, test what you know, collect little wins and make the tough concepts feel familiar.</p><div class="hero-actions"><button class="btn mock-home-cta" id="homeMockBtn">📝 Start a timed mock exam</button><button class="btn secondary" data-home-action="cases">🩺 Clinical Case Challenge</button><span id="bankCountLabel">Loading question bank count…</span><span>50-question exam · timer · negative marking</span></div></section>
+<section class="hero"><div class="eyebrow">A little space to learn, grow & glow</div><h2>Welcome to your<br>study corner. ☁️</h2><p>Take a breath. Pick a topic, test what you know, collect little wins and make the tough concepts feel familiar.</p><div class="hero-actions"><button class="btn mock-home-cta" id="homeMockBtn">📝 Start a timed mock exam</button><button class="btn secondary" data-home-action="cases">🩺 Clinical Case Challenge</button><span id="bankCountLabel" role="status" aria-atomic="true">Loading question bank count…</span><span>50-question exam · timer · negative marking</span></div></section>
 <section class="today-focus" aria-label="Today's featured study activity">
   <div class="focus-copy"><span class="focus-kicker">TODAY'S FEATURED CHALLENGE</span><h3>Think like a clinician.</h3><p>Work through a patient presentation, connect the clues and choose the next best step.</p><button type="button" class="focus-cta" data-home-action="cases">Explore clinical cases <span>↗</span></button></div>
   <div class="focus-art" aria-hidden="true"><div class="focus-orbit orbit-one"></div><div class="focus-orbit orbit-two"></div><div class="focus-cross">✚</div><div class="focus-label">CASE<br>01</div></div>
@@ -1583,23 +1583,66 @@ $("search").addEventListener("input",()=>{
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";if(b.dataset.view!=="mock"&&mockTimer){clearInterval(mockTimer);mockTimer=null;mockSubmitted=true}setView(b.dataset.view)});
 $("resetBtn").onclick=()=>{catReactionState={correct:0,wrong:0,best:0};session=0;runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";updateStats();if(view==="challenge")startFreshSet("challenge");else{index=0;renderQuestion()}};
 let practiceBankLoadState="loading";
+const PRACTICE_RETRY_WAIT_BUDGET_MS=8000;
+let practiceFetchNotBefore=0;
+let practiceFetchPaused=false;
+function practiceRetryAfterMs(response){
+ const value=response.headers?.get("Retry-After")?.trim();
+ if(!value)return null;
+ if(/^\d+$/.test(value))return Number(value)*1000;
+ const date=Date.parse(value);
+ return Number.isFinite(date)?Math.max(0,date-Date.now()):null;
+}
 async function fetchPracticeJSON(path){
- let lastError;
- for(let attempt=0;attempt<2;attempt++){
+ let lastError,waited=0,retryAt=0;
+ for(let attempt=0;attempt<3;attempt++){
+  // Share server-requested cooldown across the parallel batch requests.
+  // If the wait is too long for this page load, expose partial availability.
+  while(true){
+   if(practiceFetchPaused)throw lastError||new Error("Question bank fetch deferred due to server cooldown.");
+   const delay=Math.max(0,Math.max(practiceFetchNotBefore,retryAt)-Date.now());
+   if(!delay)break;
+   if(delay>PRACTICE_RETRY_WAIT_BUDGET_MS-waited)throw lastError||new Error("Question bank fetch deferred due to server cooldown.");
+   waited+=delay;
+   await new Promise(resolve=>setTimeout(resolve,delay));
+  }
   const controller=new AbortController();
   const timeout=setTimeout(()=>controller.abort(),15000);
+  const backoff=1000*(2**attempt)+Math.floor(Math.random()*250);
   try{
    const response=await fetch(path,{cache:"no-store",signal:controller.signal});
-   if(!response.ok)throw new Error("HTTP "+response.status+" for "+path);
-   return await response.json();
-  }catch(error){lastError=error;}finally{clearTimeout(timeout);}
+   if(response.ok)return await response.json();
+   lastError=new Error("HTTP "+response.status+" for "+path);
+   const transient=response.status===408||response.status===429||(response.status>=500&&response.status<600);
+   if(!transient)throw lastError;
+   const retryAfter=practiceRetryAfterMs(response);
+   if((retryAfter!==null&&retryAfter>PRACTICE_RETRY_WAIT_BUDGET_MS)||(response.status===429&&attempt===2)){
+    practiceFetchPaused=true;
+    throw lastError;
+   }
+   const delay=Math.max(backoff,retryAfter??0);
+   retryAt=Date.now()+delay;
+   if(response.status===429||response.status===503||retryAfter!==null)practiceFetchNotBefore=Math.max(practiceFetchNotBefore,retryAt);
+  }catch(error){
+   // Fetch transport failures and timeouts can recover; malformed JSON and
+   // permanent HTTP responses should not be requested repeatedly.
+   if(!["TypeError","AbortError","NetworkError","TimeoutError"].includes(error?.name))throw error;
+   lastError=error;
+   retryAt=Date.now()+backoff;
+  }finally{clearTimeout(timeout);}
  }
  throw lastError;
 }
 async function loadRemoteQuestionBank(){
   let incomplete=false;
   const countLabel=$("bankCountLabel");
-  const updateCount=()=>{if(countLabel)countLabel.textContent=(bank.length-duplicatePracticeIds.size)+" questions in the practice bank · target 17,700";if(typeof renderTopicBrowser==="function")renderTopicBrowser($("topicBrowseSearch")?.value||"");};
+  const updateCount=()=>{
+    if(countLabel){
+      countLabel.setAttribute?.("data-load-state",practiceBankLoadState);
+      countLabel.textContent=(bank.length-duplicatePracticeIds.size)+" questions in the practice bank · target 17,700"+(incomplete?" · Partial load: some question batches unavailable. Try again later.":"");
+    }
+    if(typeof renderTopicBrowser==="function")renderTopicBrowser($("topicBrowseSearch")?.value||"");
+  };
   try{
     const manifest=await fetchPracticeJSON("./question-bank/manifest.json");
     // Load both approved published questions and original AI draft questions into practice.
@@ -1615,8 +1658,9 @@ async function loadRemoteQuestionBank(){
     const knownIds=new Map(bank.map((q,i)=>[String(q.id),i]));
     const activeStems=new Map(bank.filter(q=>!duplicatePracticeIds.has(String(q.id))).map(q=>[normalizedQuestionStem(q.q),q]));
     let added=0;
-    for(let offset=0;offset<batches.length;offset+=6){
-      const group=batches.slice(offset,offset+6);
+    for(let offset=0;offset<batches.length;offset+=4){
+      if(practiceFetchPaused){incomplete=true;break;}
+      const group=batches.slice(offset,offset+4);
       const results=await Promise.allSettled(group.map(async batch=>{
         const data=await fetchPracticeJSON("./"+batch.path);
         const questions=Array.isArray(data)?data:(Array.isArray(data.questions)?data.questions:[]);
@@ -1674,13 +1718,12 @@ async function loadRemoteQuestionBank(){
       if(view==="practice"&&practiceSetKey!==null&&!current())startAnotherPracticeSet();
       if(view==="mock"&&!mockStarted)renderMockLauncher();
     }
-    updateCount();
   }catch(error){
     incomplete=true;
     console.warn("Remote question bank was not loaded:",error);
-    updateCount();
   }finally{
     practiceBankLoadState=incomplete?"partial":"ready";
+    updateCount();
     if($("practiceStartOverlay")?.open){
       updatePracticeTopicChoices($("startTopic").value);
       updatePracticeSetupAvailability();
@@ -1783,8 +1826,9 @@ function updatePracticeTopicChoices(rememberedTopic){
  const select=$("startTopic");
  const previous=rememberedTopic||select.value;
  const ordered=availablePracticeTopics(filterPracticeQuestions(filters),filters.subject);
- // Preserve only a valid remembered topic for this subject during loading.
- if(practiceBankLoadState==="loading"&&rememberedTopic&&rememberedTopic!=="all"&&!ordered.some(t=>topicKey(t)===topicKey(rememberedTopic))&&TOPIC_BLUEPRINT.some(g=>(filters.subject==="all"||topicKey(g.subject)===topicKey(filters.subject))&&g.topics.some(t=>topicKey(t)===topicKey(rememberedTopic))))ordered.push(rememberedTopic);
+ // A previously selected topic may have no loaded questions during startup or a partial load.
+ // Keep it selected rather than silently widening the practice scope to every topic.
+ if(practiceBankLoadState!=="ready"&&rememberedTopic&&rememberedTopic!=="all"&&!ordered.some(t=>topicKey(t)===topicKey(rememberedTopic)))ordered.push(rememberedTopic);
  select.innerHTML='<option value="all">All chapters / topics</option>'+ordered.map(t=>'<option value="'+esc(t)+'">'+esc(t)+'</option>').join("");
  select.value=ordered.find(t=>topicKey(t)===topicKey(previous))||"all";
 }
@@ -1796,15 +1840,17 @@ function updatePracticeSetupAvailability(){
  let status;
  if(total){
   status=total+' '+(total===1?'question':'questions')+' available · '+unseen+' unseen in this selection.';
-  if(!unseen)status+=' All questions seen. Choose another chapter for fresh practice.';
+  if(!unseen)status+=practiceBankLoadState==="partial"?' All loaded questions seen.':' All questions seen. Choose another chapter for fresh practice.';
   if(unseen)status+=' Start with '+Math.min(PRACTICE_SET_SIZE,unseen)+' questions; continue with another set whenever you like.';
   if(practiceBankLoadState==="loading")status+=' More questions are loading.';
  }else if(practiceBankLoadState==="loading"){
   status="Still loading questions for this selection.";
+ }else if(practiceBankLoadState==="partial"){
+  status="No questions loaded for this selection.";
  }else{
   status="No questions match. Try all chapters, mixed difficulty, or another subject.";
  }
- if(practiceBankLoadState==="partial")status+=" Some question batches could not load.";
+ if(practiceBankLoadState==="partial")status+=" Some question batches could not load. Try again later.";
  $("practiceSetupStatus").textContent=status;
  $("startPracticeNow").disabled=!unseen||practiceBankLoadState==="loading";
  return practiceBankLoadState==="loading"?0:unseen;
@@ -1938,6 +1984,7 @@ body{background:#111113;color:#f6f5f8}
 .hero::before{content:"";position:absolute;inset:-25%;z-index:-1;filter:blur(30px);opacity:.95;background:radial-gradient(40% 50% at 20% 25%,#ff9d5c,transparent 70%),radial-gradient(45% 55% at 85% 20%,#7b6bff,transparent 70%),radial-gradient(50% 60% at 60% 95%,#ff6f9a,transparent 70%),radial-gradient(40% 50% at 8% 92%,#4aa8ff,transparent 70%)}
 .hero::after{content:"";font-size:0;right:auto;top:auto;left:50%;bottom:18px;width:72px;height:6px;transform:translateX(-50%);background:radial-gradient(circle at 3px 3px,rgba(255,255,255,.9) 2.6px,transparent 3px) 0 0/12px 6px repeat-x}
 .hero .eyebrow,.hero-actions span{display:none}
+#bankCountLabel[data-load-state="partial"]{display:block}
 .hero h2{font-size:clamp(28px,7vw,38px);margin:0 0 10px;font-weight:700;letter-spacing:-.02em}
 .hero p{max-width:440px;color:rgba(255,255,255,.82);margin:0 auto}
 .hero-actions{justify-content:center}
