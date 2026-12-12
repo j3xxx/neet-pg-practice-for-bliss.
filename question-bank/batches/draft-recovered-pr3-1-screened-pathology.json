@@ -1,0 +1,61 @@
+{
+  "batch_id": "draft-recovered-pr3-1-screened-pathology",
+  "subject": "Pathology",
+  "topic": "Recovered original practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-PR3-1-RECOVERED",
+  "audit": {
+    "source_commit": "631f8e0ba4a6f1664ede7c3087cdbd06db109428",
+    "source_path": "question-bank/batches/draft-batch-001.json",
+    "source_git_blob": "27a9da315c1bf717627b4138ac6f2a88076cb9d0",
+    "source_sha256": "20cc4ae94e8761a5ec4d633d431950009a6bc1f621b932bdbb6c2e6516ac7dce",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist pr3-1 (not original author)",
+    "review_scope": "Independent reference and overlap screening; original source preserved in Git. Not qualified medical approval.",
+    "accepted_ids": [
+      "b001-004"
+    ],
+    "review_notes": {
+      "b001-004": "Independent AI reference screening 2026-12-12. Original topic 'Cell injury' normalized to 'Cell injury and adaptation'. NCBI PMC Mechanisms and Morphology of Cellular Injury, Adaptation, and Death, https://pmc.ncbi.nlm.nih.gov/articles/PMC7171462/ (comparative pathology morphology); NCBI StatPearls Necrosis Pathology, https://www.ncbi.nlm.nih.gov/books/NBK557627/. Cellular swelling is potentially reversible; nuclear dissolution and fragmentation and membrane rupture support irreversible injury/death. Existing rest15a-20261212-8 asks cause of edema rather than identifying the morphologic marker. Clarified rationale to distinguish potentially reversible marker from pathognomonic finding."
+    }
+  },
+  "questions": [
+    {
+      "id": "b001-004",
+      "s": "Pathology",
+      "t": "Cell injury and adaptation",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which finding is characteristic of reversible cell injury?",
+      "o": [
+        "Karyolysis",
+        "Cellular swelling",
+        "Nuclear fragmentation",
+        "Membrane rupture"
+      ],
+      "a": 1,
+      "x": "Failure of energy-dependent ion pumps causes intracellular sodium and water accumulation, producing cellular swelling. Swelling is not exclusive to reversible injury; early irreversible injury may also present with swelling.",
+      "w": [
+        "Karyolysis is a feature of irreversible injury.",
+        "Nuclear fragmentation indicates cell death.",
+        "Membrane rupture indicates irreversible damage."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank. Independent AI reference screening 2026-12-12: NCBI PMC Mechanisms and Morphology of Cellular Injury, Adaptation, and Death, https://pmc.ncbi.nlm.nih.gov/articles/PMC7171462/ (comparative pathology morphology); NCBI StatPearls Necrosis Pathology, https://www.ncbi.nlm.nih.gov/books/NBK557627/. Cellular swelling is potentially reversible; nuclear dissolution and fragmentation and membrane rupture support irreversible injury/death.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    }
+  ]
+}

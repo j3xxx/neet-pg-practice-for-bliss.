@@ -1,0 +1,61 @@
+{
+  "batch_id": "draft-recovered-pr3-2-screened-physiology",
+  "subject": "Physiology",
+  "topic": "Recovered original practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-PR3-2-RECOVERED",
+  "audit": {
+    "source_commit": "631f8e0ba4a6f1664ede7c3087cdbd06db109428",
+    "source_path": "question-bank/batches/draft-batch-002.json",
+    "source_git_blob": "1004fabc24bd3d1d7af1b73e2afc8e60e93395b7",
+    "source_sha256": "aebc5e21af967319a3fd1eea6a2079346e36d4237ea977063ca2b7bb21ee2195",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist pr3-2 (not original author)",
+    "review_scope": "Independent reference and overlap screening; original source preserved in Git. Not qualified medical approval.",
+    "accepted_ids": [
+      "b002-002"
+    ],
+    "review_notes": {
+      "b002-002": "Distinct release stimulus vs phys-cv-pdf-079, which tests renal receptor action. Osmoregulatory AVP release and three alternative hormonal stimuli supported. Original topic Endocrine physiology; canonical topic Endocrine physiology. Key and three distractors independently reference-screened; not qualified medical approval. References: https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/; https://www.ncbi.nlm.nih.gov/books/NBK470339/; https://www.ncbi.nlm.nih.gov/mesh/2028246; https://www.ncbi.nlm.nih.gov/books/NBK279023/"
+    }
+  },
+  "questions": [
+    {
+      "id": "b002-002",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A rise in plasma osmolality in a healthy person most directly stimulates release of which hormone?",
+      "o": [
+        "Aldosterone",
+        "ADH",
+        "Insulin",
+        "Calcitonin"
+      ],
+      "a": 1,
+      "x": "Hypothalamic osmoreceptors stimulate ADH release from the posterior pituitary, increasing collecting-duct water reabsorption.",
+      "w": [
+        "Aldosterone is primarily regulated by the renin-angiotensin system and potassium.",
+        "Insulin responds mainly to nutrient and glucose signals.",
+        "Calcitonin is released by thyroid C cells in response to calcium."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank. Independent reference screening (2026-12-12): https://www.ncbi.nlm.nih.gov/sites/books/NBK279157/; https://www.ncbi.nlm.nih.gov/books/NBK470339/; https://www.ncbi.nlm.nih.gov/mesh/2028246; https://www.ncbi.nlm.nih.gov/books/NBK279023/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    }
+  ]
+}

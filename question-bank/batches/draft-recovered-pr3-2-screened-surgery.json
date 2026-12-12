@@ -1,0 +1,61 @@
+{
+  "batch_id": "draft-recovered-pr3-2-screened-surgery",
+  "subject": "Surgery",
+  "topic": "Recovered original practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-PR3-2-RECOVERED",
+  "audit": {
+    "source_commit": "631f8e0ba4a6f1664ede7c3087cdbd06db109428",
+    "source_path": "question-bank/batches/draft-batch-002.json",
+    "source_git_blob": "1004fabc24bd3d1d7af1b73e2afc8e60e93395b7",
+    "source_sha256": "aebc5e21af967319a3fd1eea6a2079346e36d4237ea977063ca2b7bb21ee2195",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist pr3-2 (not original author)",
+    "review_scope": "Independent reference and overlap screening; original source preserved in Git. Not qualified medical approval.",
+    "accepted_ids": [
+      "b002-012"
+    ],
+    "review_notes": {
+      "b002-012": "Early mesenteric ischemia severe pain with minimal physical findings and embolic AF risk. All three differential pain locations checked. Distinct diagnosis from anatomy SMA territory. Original topic Acute abdomen; canonical topic Gastrointestinal surgery. Key and three distractors independently reference-screened; not qualified medical approval. References: https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-mesenteric-ischemia; https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis; https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acute-cholecystitis; https://www.merckmanuals.com/professional/gastrointestinal-disorders/pancreatitis/acute-pancreatitis"
+    }
+  },
+  "questions": [
+    {
+      "id": "b002-012",
+      "s": "Surgery",
+      "t": "Gastrointestinal surgery",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has sudden severe abdominal pain, pain out of proportion to examination and atrial fibrillation. What diagnosis is most concerning?",
+      "o": [
+        "Acute appendicitis",
+        "Acute mesenteric ischaemia",
+        "Acute cholecystitis",
+        "Pancreatitis"
+      ],
+      "a": 1,
+      "x": "Acute mesenteric ischaemia can present with severe pain out of proportion to early abdominal findings; atrial fibrillation raises concern for an embolic cause.",
+      "w": [
+        "Appendicitis typically localizes to the right lower quadrant over time.",
+        "Cholecystitis usually causes right upper quadrant pain and tenderness.",
+        "Pancreatitis commonly causes epigastric pain radiating to the back."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank. Independent reference screening (2026-12-12): https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-mesenteric-ischemia; https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/appendicitis; https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acute-cholecystitis; https://www.merckmanuals.com/professional/gastrointestinal-disorders/pancreatitis/acute-pancreatitis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "batch_id": "draft-recovered-pr3-2-screened-medicine",
+  "subject": "Medicine",
+  "topic": "Recovered original practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-PR3-2-RECOVERED",
+  "audit": {
+    "source_commit": "631f8e0ba4a6f1664ede7c3087cdbd06db109428",
+    "source_path": "question-bank/batches/draft-batch-002.json",
+    "source_git_blob": "1004fabc24bd3d1d7af1b73e2afc8e60e93395b7",
+    "source_sha256": "aebc5e21af967319a3fd1eea6a2079346e36d4237ea977063ca2b7bb21ee2195",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist pr3-2 (not original author)",
+    "review_scope": "Independent reference and overlap screening; original source preserved in Git. Not qualified medical approval.",
+    "accepted_ids": [
+      "b002-011"
+    ],
+    "review_notes": {
+      "b002-011": "Antithrombin urinary loss is one proposed contributor to nephrotic hypercoagulability; FVIII and fibrinogen may be elevated, vWF is not key anticoagulant. No material match found. Original topic Nephrology; canonical topic Nephrology and electrolyte disorders. Key and three distractors independently reference-screened; not qualified medical approval. References: https://pmc.ncbi.nlm.nih.gov/articles/PMC10480654/; https://pmc.ncbi.nlm.nih.gov/articles/PMC8128706/"
+    }
+  },
+  "questions": [
+    {
+      "id": "b002-011",
+      "s": "Medicine",
+      "t": "Nephrology and electrolyte disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with nephrotic syndrome develops renal vein thrombosis. Urinary loss of which anticoagulant contributes to this risk?",
+      "o": [
+        "Antithrombin III",
+        "Factor VIII",
+        "Fibrinogen",
+        " von Willebrand factor"
+      ],
+      "a": 0,
+      "x": "Nephrotic syndrome causes urinary loss of antithrombin III and other anticoagulant proteins, contributing to hypercoagulability.",
+      "w": [
+        "Factor VIII and fibrinogen may be increased rather than lost.",
+        "Fibrinogen is often increased as part of the hepatic response.",
+        "von Willebrand factor is not the key urinary anticoagulant loss."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank. Independent reference screening (2026-12-12): https://pmc.ncbi.nlm.nih.gov/articles/PMC10480654/; https://pmc.ncbi.nlm.nih.gov/articles/PMC8128706/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    }
+  ]
+}

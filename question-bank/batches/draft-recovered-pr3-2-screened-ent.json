@@ -1,0 +1,61 @@
+{
+  "batch_id": "draft-recovered-pr3-2-screened-ent",
+  "subject": "ENT",
+  "topic": "Recovered original practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-PR3-2-RECOVERED",
+  "audit": {
+    "source_commit": "631f8e0ba4a6f1664ede7c3087cdbd06db109428",
+    "source_path": "question-bank/batches/draft-batch-002.json",
+    "source_git_blob": "1004fabc24bd3d1d7af1b73e2afc8e60e93395b7",
+    "source_sha256": "aebc5e21af967319a3fd1eea6a2079346e36d4237ea977063ca2b7bb21ee2195",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist pr3-2 (not original author)",
+    "review_scope": "Independent reference and overlap screening; original source preserved in Git. Not qualified medical approval.",
+    "accepted_ids": [
+      "b002-009"
+    ],
+    "review_notes": {
+      "b002-009": "Characteristic pediatric unilateral foul-smelling discharge points to nasal foreign body; unlike owner177-080 airway aspiration. Allergic/vasomotor watery rhinorrhea and septal deviation obstruction not classic foul discharge. Original topic Rhinology; canonical topic Nose and paranasal sinuses. Key and three distractors independently reference-screened; not qualified medical approval. References: https://www.merckmanuals.com/professional/ear%2C-nose%2C-and-throat-disorders/nose-and-paranasal-sinus-disorders/nasal-foreign-bodies; https://www.merckmanuals.com/professional/multimedia/table/some-causes-of-nasal-congestion-and-rhinorrhea"
+    }
+  },
+  "questions": [
+    {
+      "id": "b002-009",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has unilateral foul-smelling nasal discharge. In a child, which diagnosis should be considered first?",
+      "o": [
+        "Allergic rhinitis",
+        "Nasal foreign body",
+        "Vasomotor rhinitis",
+        "Deviated nasal septum"
+      ],
+      "a": 1,
+      "x": "A nasal foreign body commonly causes unilateral, foul-smelling discharge in a child.",
+      "w": [
+        "Allergic rhinitis is usually bilateral with sneezing and itching.",
+        "Vasomotor rhinitis is generally bilateral and non-infective.",
+        "A deviated septum does not typically cause foul unilateral discharge."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank. Independent reference screening (2026-12-12): https://www.merckmanuals.com/professional/ear%2C-nose%2C-and-throat-disorders/nose-and-paranasal-sinus-disorders/nasal-foreign-bodies; https://www.merckmanuals.com/professional/multimedia/table/some-causes-of-nasal-congestion-and-rhinorrhea",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    }
+  ]
+}

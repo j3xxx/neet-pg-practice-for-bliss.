@@ -1,0 +1,61 @@
+{
+  "batch_id": "draft-recovered-pr3-1-screened-surgery",
+  "subject": "Surgery",
+  "topic": "Recovered original practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-PR3-1-RECOVERED",
+  "audit": {
+    "source_commit": "631f8e0ba4a6f1664ede7c3087cdbd06db109428",
+    "source_path": "question-bank/batches/draft-batch-001.json",
+    "source_git_blob": "27a9da315c1bf717627b4138ac6f2a88076cb9d0",
+    "source_sha256": "20cc4ae94e8761a5ec4d633d431950009a6bc1f621b932bdbb6c2e6516ac7dce",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist pr3-1 (not original author)",
+    "review_scope": "Independent reference and overlap screening; original source preserved in Git. Not qualified medical approval.",
+    "accepted_ids": [
+      "b001-012"
+    ],
+    "review_notes": {
+      "b001-012": "Independent AI reference screening 2026-12-12. Original topic 'Trauma' normalized to 'Trauma and shock'. MSD Manual Professional Cardiac Tamponade, https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/cardiac-tamponade and Overview of Thoracic Trauma, https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/overview-of-thoracic-trauma. Beck triad, breath sounds/hyperresonance in tension pneumothorax, paradoxical movement in flail chest, pulmonary contusion lung edema/hemorrhage verified. No equivalent tamponade objective found. Existing owner177-103 and rest15c-20261212-3 ask tension pneumothorax. Added brief triad reliability caveat."
+    }
+  },
+  "questions": [
+    {
+      "id": "b001-012",
+      "s": "Surgery",
+      "t": "Trauma and shock",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After penetrating chest trauma, a patient has hypotension, raised JVP and muffled heart sounds. What is the likely diagnosis?",
+      "o": [
+        "Tension pneumothorax",
+        "Cardiac tamponade",
+        "Flail chest",
+        "Pulmonary contusion"
+      ],
+      "a": 1,
+      "x": "Hypotension, raised venous pressure and muffled heart sounds form Beck triad and suggest cardiac tamponade. This classic triad is suggestive but may be absent in actual tamponade; bedside assessment and echocardiography can establish the diagnosis.",
+      "w": [
+        "Tension pneumothorax typically has unilateral absent breath sounds and hyperresonance.",
+        "Flail chest causes paradoxical chest-wall movement.",
+        "Pulmonary contusion causes respiratory compromise but not Beck triad."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank. Independent AI reference screening 2026-12-12: MSD Manual Professional Cardiac Tamponade, https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/cardiac-tamponade and Overview of Thoracic Trauma, https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/overview-of-thoracic-trauma. Beck triad, breath sounds/hyperresonance in tension pneumothorax, paradoxical movement in flail chest, pulmonary contusion lung edema/hemorrhage verified.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    }
+  ]
+}
