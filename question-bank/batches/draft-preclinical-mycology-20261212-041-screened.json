@@ -1,0 +1,226 @@
+{
+  "batch_id": "draft-preclinical-mycology-20261212-041-screened",
+  "subject": "Microbiology",
+  "topic": "Mycology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-DRAFT-PRECLINICAL-MYCOLOGY-20261212-041-SCREENED",
+  "audit": {
+    "source_path": "question-bank/staging/draft-preclinical-mycology-20261212-041.json",
+    "source_sha256": "41fcc3d5ad01e3a8309b2e7d153c7a95a5e5ce6e7810c1400d6440620a109c9d",
+    "screened_on": "2026-12-12",
+    "screened_by": "Studio integration reviewer (AI, independent of author)",
+    "review_scope": "Checked keyed answers and distractor rationales against CDC, WHO, NIH and IDSA/global guidance as applicable; compared normalized stems and nearest candidates in registered, embedded and staging pools. Retained stable IDs and original option order. Qualified medical review pending; practice only.",
+    "accepted_ids": [
+      "myco-20261212-041-1",
+      "myco-20261212-041-2",
+      "myco-20261212-041-3",
+      "myco-20261212-041-4",
+      "myco-20261212-041-5",
+      "myco-20261212-041-6"
+    ],
+    "withheld_ids": []
+  },
+  "questions": [
+    {
+      "id": "myco-20261212-041-1",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A farmer has a slowly enlarging verrucous ankle plaque. Scrapings reveal brown, thick-walled cells divided by both transverse and longitudinal septa. Which diagnosis is most likely?",
+      "o": [
+        "Chromoblastomycosis",
+        "Sporotrichosis",
+        "Tinea corporis",
+        "Cutaneous candidiasis"
+      ],
+      "a": 0,
+      "x": "Muriform cells are characteristic tissue forms of chromoblastomycosis, an implantation infection caused by melanized fungi.",
+      "w": [
+        "Sporotrichosis typically produces nodular lymphatic lesions and may show cigar-shaped yeasts.",
+        "Dermatophytes produce hyphae in keratinized tissue rather than muriform cells.",
+        "Candida typically shows budding yeast and sometimes pseudohyphae."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC Clinical Overview of Chromoblastomycosis, Diagnosis: https://www.cdc.gov/chromoblastomycosis/hcp/clinical-overview/index.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "myco-20261212-041-2",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A dimorphic fungus isolated from a patient with advanced HIV produces a diffusible red pigment in its mould phase but not its yeast phase. Which organism is most likely?",
+      "o": [
+        "Histoplasma capsulatum",
+        "Talaromyces marneffei",
+        "Blastomyces dermatitidis",
+        "Candida albicans"
+      ],
+      "a": 1,
+      "x": "Talaromyces marneffei produces red pigment in its mould phase, a useful identification clue alongside thermal dimorphism.",
+      "w": [
+        "Histoplasma is thermally dimorphic but does not characteristically produce this diffusible red pigment.",
+        "Blastomyces is dimorphic but lacks this characteristic pigment pattern.",
+        "Candida albicans forms yeast and hyphae but does not exhibit this diagnostic pigment transition."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NIH Talaromycosis guideline, Culture: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/talaromycosis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "myco-20261212-041-3",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with cryptococcal meningitis has persistent headache and a CSF opening pressure of 35 cm water despite antifungal therapy. There is no contraindication to lumbar puncture. Which intervention directly addresses the pressure elevation?",
+      "o": [
+        "Routine mannitol infusion",
+        "Acetazolamide alone",
+        "Therapeutic lumbar puncture",
+        "Routine dexamethasone"
+      ],
+      "a": 2,
+      "x": "Therapeutic lumbar puncture removes CSF and lowers pressure; repeated drainage may be needed according to symptoms and measured pressure.",
+      "w": [
+        "Mannitol is not recommended for routine control of cryptococcal intracranial hypertension.",
+        "Acetazolamide is not recommended for this indication and does not replace CSF drainage.",
+        "Routine corticosteroids do not improve this pressure complication and may cause harm."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Global cryptococcosis guideline 2024, raised intracranial pressure: https://pmc.ncbi.nlm.nih.gov/articles/PMC11526416/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "myco-20261212-041-4",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with confirmed blastomycosis develops a destructive bone lesion. Which interpretation best fits the known disease spectrum?",
+      "o": [
+        "Blastomycosis is restricted to the epidermis",
+        "Bone involvement excludes fungal infection",
+        "Bone lesions require direct traumatic inoculation",
+        "Pulmonary infection can disseminate to bone"
+      ],
+      "a": 3,
+      "x": "Blastomyces acquired by inhalation can spread beyond the lungs, including to bone and skin.",
+      "w": [
+        "Blastomycosis commonly begins in the lungs and is not limited to superficial skin.",
+        "Fungal osteoarticular disease is a recognized extrapulmonary manifestation.",
+        "Hematogenous dissemination can involve bone without direct inoculation at that site."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC Clinical Overview of Blastomycosis, Clinical features: https://www.cdc.gov/blastomycosis/hcp/clinical-overview/index.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "myco-20261212-041-5",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with long-standing chromoblastomycosis develops a rapidly enlarging ulcerated nodule within the affected plaque. Which complication warrants exclusion by biopsy?",
+      "o": [
+        "Basal cell carcinoma as the characteristic complication",
+        "Squamous cell carcinoma",
+        "Kaposi sarcoma",
+        "Cutaneous T-cell lymphoma"
+      ],
+      "a": 1,
+      "x": "Squamous cell carcinoma can arise in longstanding chronically inflamed lesions; a changing lesion warrants histological assessment.",
+      "w": [
+        "Basal cell carcinoma is not the characteristic malignant complication of chronic chromoblastomycosis.",
+        "Kaposi sarcoma is associated with HHV-8 rather than this characteristic chronic fungal complication.",
+        "Cutaneous T-cell lymphoma is not the recognized typical malignant transformation in this setting."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "WHO Chromoblastomycosis fact sheet: https://www.who.int/news-room/fact-sheets/detail/chromoblastomycosis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    },
+    {
+      "id": "myco-20261212-041-6",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with treated cryptococcal meningitis has recurrent symptoms. Which test best establishes whether viable Cryptococcus is still present in CSF?",
+      "o": [
+        "Serial serum cryptococcal antigen titre alone",
+        "CSF protein concentration",
+        "India ink alone",
+        "CSF fungal culture"
+      ],
+      "a": 3,
+      "x": "Culture demonstrates viable organisms and helps distinguish microbiological relapse from sterile inflammatory deterioration.",
+      "w": [
+        "Antigen may persist after successful treatment, so titres alone cannot establish viable infection.",
+        "Protein is a nonspecific marker of inflammation and does not demonstrate living fungi.",
+        "Microscopy can show organisms without establishing viability."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "WHO cryptococcal disease guideline, monitoring and recurrent symptoms: https://www.ncbi.nlm.nih.gov/books/NBK581826/; Global cryptococcosis guideline 2024, clinical relapse: https://pmc.ncbi.nlm.nih.gov/articles/PMC11526416/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-12"
+    }
+  ]
+}
