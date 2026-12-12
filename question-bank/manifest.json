@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 2712,
+  "draft_candidates": 2735,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -842,6 +842,30 @@
       "medical_review_status": "pending",
       "question_count": 6,
       "source_sha256": "b04ac097df111e5acb113f8c6a0122235778c0d425f4ca2708c819c9b92dbf16"
+    },
+    {
+      "batch_id": "draft-bacteriology-20261209-a-screened",
+      "path": "question-bank/batches/draft-bacteriology-20261209-a-screened.json",
+      "subject": "Microbiology",
+      "topic": "Bacteriology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 12,
+      "source_sha256": "d7329244cea909fa4fa16708707e2562530e477caa6e2e1d32bec5f92c4b7e8c"
+    },
+    {
+      "batch_id": "draft-renal-physiology-20261209-a-screened",
+      "path": "question-bank/batches/draft-renal-physiology-20261209-a-screened.json",
+      "subject": "Physiology",
+      "topic": "Renal physiology and acid-base",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 11,
+      "source_sha256": "1b3f44b1ca802fb232383bb3fc5eda9dcdf1a922537bc5aafd3538c89b1cd063"
     }
   ],
   "policy": {
@@ -860,7 +884,7 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 2855,
+  "unique_practice_questions": 2878,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
