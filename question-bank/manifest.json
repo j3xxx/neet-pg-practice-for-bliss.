@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 4498,
+  "draft_candidates": 2693,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -599,20 +599,21 @@
       "path": "question-bank/batches/draft-anatomy-gi-bulk-20261211.json",
       "subject": "Anatomy",
       "status": "draft",
-      "rights_status": "original",
-      "permission_verified": true,
+      "rights_status": "pending",
+      "permission_verified": false,
       "question_count": 38,
       "medical_review_status": "pending"
     },
     {
-      "batch_id": "draft-owner-anatomy-full-pack",
-      "path": "question-bank/batches/draft-owner-anatomy-full-pack.json",
+      "batch_id": "draft-owner-anatomy-full-pack-distinct",
+      "path": "question-bank/batches/draft-owner-anatomy-full-pack-distinct.json",
       "subject": "Anatomy",
       "status": "draft",
-      "rights_status": "original",
-      "permission_verified": true,
-      "question_count": 2140,
-      "medical_review_status": "pending"
+      "rights_status": "pending",
+      "permission_verified": false,
+      "question_count": 335,
+      "medical_review_status": "pending",
+      "source_sha256": "d55088666d4bad8f4bc975c9b84c925a56f76706d5fd63d8191553f40ec072da"
     },
     {
       "batch_id": "draft-psychiatry-original-100-20261212-jkv",
@@ -811,12 +812,17 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 2068,
+  "unique_practice_questions": 2836,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
       "question_count": 39,
       "reason": "Missing structured incorrect-option explanations and invalid question types. Excluded from the active bank until repaired and audited."
+    },
+    {
+      "path": "question-bank/batches/draft-owner-anatomy-full-pack.json",
+      "question_count": 2140,
+      "reason": "Preserved original owner-authorized source. The registered distinct shard retains the 335 loader-eligible IDs; 1,804 prior exact duplicate or ID-collision records and one embedded overlap remain here, outside the registered shard."
     }
   ]
 }
