@@ -910,6 +910,30 @@ const anatomyTopicGroups={
 // Legacy body-fluid and thermoregulation items share one raw heading. Map only
 // the two actual fluid-compartment items, not the unrelated temperature items.
 const bodyFluidQuestionIds=new Set(["phys-owner100-20261209-0174","phys-owner100-20261209-0175"]);
+// Additive, item-specific chapter access for conservatively classified Anatomy
+// learning objectives. Keep original topic labels and all question IDs intact.
+const anatomyObjectiveAliases=new Map([
+ ["histology and genetics",new Set([
+  "owner-pack-anat-pdf-03-029","owner-pack-anat-pdf-03-030","owner-pack-anat-pdf-03-031",
+  "owner-pack-anat-pdf-03-032","owner-pack-anat-pdf-03-075","owner-pack-anat-pdf-03-076",
+  "owner-pack-anat-pdf-03-077","owner-pack-anat-pdf-03-078","owner-pack-anat-pdf-03-079",
+  "owner-pack-anat-pdf-03-080","owner-pack-anat-pdf-03-081","owner-pack-anat-pdf-03-082",
+  "owner-pack-anat-pdf-03-083","owner-pack-anat-pdf-03-084","owner-pack-anat-pdf-03-085"
+ ])],
+ [topicKey("Cross-sectional and applied anatomy"),new Set([
+  "anat-cv-embryology-pdf-053","anat-abdomen-pdf-060","anat-thorax-pdf-071",
+  "anat-thorax-pdf-077","anat-neuro-pdf-076","anat-neuro-pdf-092",
+  "anat-gi-bulk-20261211-009"
+ ])],
+ ["embryology",new Set([
+  "owner-pack-anat-pdf-03-006","owner-pack-anat-pdf-03-007","owner-pack-anat-pdf-03-022",
+  "owner-pack-anat-pdf-03-023","owner-pack-anat-pdf-03-027","owner-pack-anat-pdf-03-028",
+  "owner-pack-anat-pdf-03-049","owner-pack-anat-pdf-03-050","owner-pack-anat-pdf-03-051",
+  "owner-pack-anat-pdf-03-055","owner-pack-anat-pdf-03-056","owner-pack-anat-pdf-03-068",
+  "owner-pack-anat-pdf-03-069","owner-pack-anat-pdf-03-074","owner-pack-anat-pdf-03-087",
+  "owner-pack-anat-pdf-03-089","owner-pack-anat-pdf-03-090","owner-pack-anat-pdf-03-096"
+ ])],
+]);
 function matchesPracticeTopic(question,topic){
  const target=topicKey(topic),actual=topicKey(question.t),subject=topicKey(question.s);
  if(target==="all"||target===actual)return true;
@@ -920,6 +944,7 @@ function matchesPracticeTopic(question,topic){
  if(subject==="obstetrics & gynaecology"&&target==="reproductive endocrinology and early pregnancy")return actual==="early pregnancy";
  if(subject==="anatomy"&&target==="embryology"&&actual.includes("embryology"))return true;
  if(subject!=="anatomy")return false;
+ if(anatomyObjectiveAliases.get(target)?.has(String(question.id)))return true;
  return Object.entries(anatomyTopicGroups).some(([parent,children])=>topicKey(parent)===target&&children.includes(actual));
 }
 function availablePracticeTopics(questions,subject){
