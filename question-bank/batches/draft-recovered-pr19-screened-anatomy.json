@@ -1,0 +1,93 @@
+{
+  "batch_id": "draft-recovered-pr19-screened-anatomy",
+  "subject": "Anatomy",
+  "topic": "Recovered original practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-PR19-RECOVERED",
+  "audit": {
+    "source_commit": "910d31ca752f0b8b81fee1f32a788bb2cac352e3",
+    "source_path": "question-bank/batches/draft-anatomy-upper-limb-owner-001.json",
+    "source_git_blob": "6ab403c999afedb1161331d66da99e3ec8a8cd7e",
+    "source_sha256": "5624c65e2e6b28fd02d9792516206ab789a468cbfa050d3d62456ac45bca7435",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist pr19 (not original author)",
+    "review_scope": "Independent reference and overlap screening; original source preserved in Git. Not qualified medical approval.",
+    "accepted_ids": [
+      "an-ul-owner-001-013",
+      "an-ul-owner-001-015"
+    ],
+    "review_notes": {
+      "an-ul-owner-001-013": "Independent AI screening of all four choices and explanations; original key, stem and explanations retained. Specific resisted index-finger abduction/first dorsal interosseous objective distinct from anat-upper-pdf-063 general finger abduction and anat-upper-pdf-098 innervation. Verified StatPearls Dorsal Interossei https://www.ncbi.nlm.nih.gov/books/NBK536922/ and Muscles https://www.ncbi.nlm.nih.gov/books/NBK482410/ (index attachment, dorsal/palmar interossei and lumbricals), Nerves https://www.ncbi.nlm.nih.gov/books/NBK526056/ (resisted abduction test), Adductor Pollicis https://www.ncbi.nlm.nih.gov/books/NBK526059/ (thumb adduction). Medical approval remains pending.",
+      "an-ul-owner-001-015": "Independent AI screening of all four choices and explanations; original key, stem and explanations retained. Snuffbox bony floor objective distinct from anat-upper-pdf-004 fracture and anat-upper-pdf-071/-072 (boundary/artery). Verified StatPearls Hand Anatomical Snuff Box https://www.ncbi.nlm.nih.gov/books/NBK482228/ (osseous floor: scaphoid/trapezium), Hand Carpal Bones https://www.ncbi.nlm.nih.gov/books/NBK535382/ (positions of pisiform, lunate, capitate). Medical approval remains pending."
+    }
+  },
+  "questions": [
+    {
+      "id": "an-ul-owner-001-013",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which intrinsic hand muscle is tested by asking the patient to abduct the index finger against resistance?",
+      "o": [
+        "First dorsal interosseous",
+        "First palmar interosseous",
+        "First lumbrical",
+        "Adductor pollicis"
+      ],
+      "a": 0,
+      "x": "First dorsal interosseous abducts the index finger away from the middle finger.",
+      "w": [
+        "Palmar interossei adduct digits toward the middle finger.",
+        "Lumbricals flex MCP and extend IP joints.",
+        "Adductor pollicis adducts the thumb."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass. Independent reference-screening (2026-12-12): Verified StatPearls Dorsal Interossei https://www.ncbi.nlm.nih.gov/books/NBK536922/ and Muscles https://www.ncbi.nlm.nih.gov/books/NBK482410/ (index attachment, dorsal/palmar interossei and lumbricals), Nerves https://www.ncbi.nlm.nih.gov/books/NBK526056/ (resisted abduction test), Adductor Pollicis https://www.ncbi.nlm.nih.gov/books/NBK526059/ (thumb adduction).",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    },
+    {
+      "id": "an-ul-owner-001-015",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which bone forms the floor of the anatomical snuffbox along with the trapezium?",
+      "o": [
+        "Pisiform",
+        "Lunate",
+        "Scaphoid",
+        "Capitate"
+      ],
+      "a": 2,
+      "x": "The scaphoid and trapezium form the bony floor of the anatomical snuffbox.",
+      "w": [
+        "Pisiform lies on the palmar ulnar side.",
+        "Lunate is centrally located in the proximal carpal row.",
+        "Capitate lies centrally in the distal row."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass. Independent reference-screening (2026-12-12): Verified StatPearls Hand Anatomical Snuff Box https://www.ncbi.nlm.nih.gov/books/NBK482228/ (osseous floor: scaphoid/trapezium), Hand Carpal Bones https://www.ncbi.nlm.nih.gov/books/NBK535382/ (positions of pisiform, lunate, capitate).",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    }
+  ]
+}

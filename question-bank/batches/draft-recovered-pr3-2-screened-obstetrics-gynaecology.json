@@ -1,0 +1,61 @@
+{
+  "batch_id": "draft-recovered-pr3-2-screened-obstetrics-gynaecology",
+  "subject": "Obstetrics & Gynaecology",
+  "topic": "Recovered original practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-PR3-2-RECOVERED",
+  "audit": {
+    "source_commit": "631f8e0ba4a6f1664ede7c3087cdbd06db109428",
+    "source_path": "question-bank/batches/draft-batch-002.json",
+    "source_git_blob": "1004fabc24bd3d1d7af1b73e2afc8e60e93395b7",
+    "source_sha256": "aebc5e21af967319a3fd1eea6a2079346e36d4237ea977063ca2b7bb21ee2195",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist pr3-2 (not original author)",
+    "review_scope": "Independent reference and overlap screening; original source preserved in Git. Not qualified medical approval.",
+    "accepted_ids": [
+      "b002-013"
+    ],
+    "review_notes": {
+      "b002-013": "Late deceleration nadir follows contraction peak; corrected original key rationale which incorrectly stated onset follows peak. Early/head compression and variable/cord compression checked. No material overlap found. Original topic Labour; canonical topic Normal labour and mechanism of delivery. Key and three distractors independently reference-screened; not qualified medical approval. References: https://www.ncbi.nlm.nih.gov/books/NBK546627/; https://www.ncbi.nlm.nih.gov/books/NBK615337/table/ch10.tab4/; https://www.ncbi.nlm.nih.gov/sites/books/NBK589158/"
+    }
+  },
+  "questions": [
+    {
+      "id": "b002-013",
+      "s": "Obstetrics & Gynaecology",
+      "t": "Normal labour and mechanism of delivery",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman in active labour has a fetal heart-rate tracing with recurrent late decelerations. What do these most strongly suggest?",
+      "o": [
+        "Fetal head compression",
+        "Uteroplacental insufficiency",
+        "Umbilical cord compression",
+        "Normal fetal sleep cycle"
+      ],
+      "a": 1,
+      "x": "The nadir of a late deceleration occurs after the peak of the uterine contraction and suggests impaired uteroplacental oxygen transfer. Interpret the entire fetal heart-rate tracing and clinical context and initiate appropriate intrauterine resuscitation when indicated.",
+      "w": [
+        "Early decelerations are classically associated with fetal head compression.",
+        "Variable decelerations are commonly associated with cord compression.",
+        "A sleep cycle does not explain recurrent late decelerations."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank. Independent reference screening (2026-12-12): https://www.ncbi.nlm.nih.gov/books/NBK546627/; https://www.ncbi.nlm.nih.gov/books/NBK615337/table/ch10.tab4/; https://www.ncbi.nlm.nih.gov/sites/books/NBK589158/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    }
+  ]
+}

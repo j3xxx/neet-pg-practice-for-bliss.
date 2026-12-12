@@ -112,3 +112,50 @@ Distinct objectives despite shared answers: anat-shoulder-pdf-011 vs -007 (infra
 - Withheld `draft-0160`: Material duplicate of draft-0048 (arcuate scotoma in glaucomatous optic neuropathy; early vs advanced wording does not require new reasoning).
 - Withheld `draft-0165`: Material duplicate of embedded 72, ABCDE primary survey; modern trauma protocols may prioritize catastrophic bleeding before airway.
 - Withheld `draft-0166`: Material duplicate of embedded 32 (unstable trauma, positive FAST intraperitoneal fluid, immediate laparotomy).
+
+## Original drafts recovered from stale open PRs (2026-12-12)
+
+- pr19: original source `question-bank/batches/draft-anatomy-upper-limb-owner-001.json` at commit `910d31ca752f0b8b81fee1f32a788bb2cac352e3`, blob `6ab403c999afedb1161331d66da99e3ec8a8cd7e`, SHA-256 `5624c65e2e6b28fd02d9792516206ab789a468cbfa050d3d62456ac45bca7435`. Independent AI evidence/overlap specialist screened 20 records, accepted 2 (an-ul-owner-001-013, an-ul-owner-001-015), withheld 18. Original source and stable IDs retained; no merge of stale manifest, no clinician approval.
+  - Withheld `an-ul-owner-001-001`: Material semantic overlap with owner-pack-anat-pdf-07-007.
+  - Withheld `an-ul-owner-001-002`: Material semantic overlap with anat-upper-pdf-013.
+  - Withheld `an-ul-owner-001-003`: Material semantic overlap with anat-cuff-pdf-034.
+  - Withheld `an-ul-owner-001-004`: Material semantic overlap with owner-pack-anat-pdf-06-096.
+  - Withheld `an-ul-owner-001-005`: Exact overlap with owner-pack-anat-pdf-06-072.
+  - Withheld `an-ul-owner-001-006`: Material semantic overlap with owner-pack-anat-pdf-06-075 and owner-pack-anat-pdf-07-036.
+  - Withheld `an-ul-owner-001-007`: Material semantic overlap with owner-pack-anat-pdf-06-063.
+  - Withheld `an-ul-owner-001-008`: Material semantic overlap with owner-pack-anat-pdf-06-086.
+  - Withheld `an-ul-owner-001-009`: Material semantic overlap with anat-upper-pdf-040.
+  - Withheld `an-ul-owner-001-010`: Material semantic overlap with anat-upper-pdf-017.
+  - Withheld `an-ul-owner-001-011`: Material semantic overlap with anat-upper-pdf-020.
+  - Withheld `an-ul-owner-001-012`: Material semantic overlap with anat-upper-pdf-056.
+  - Withheld `an-ul-owner-001-014`: Material semantic overlap with anat-upper-pdf-057.
+  - Withheld `an-ul-owner-001-016`: Exact overlap with anat-upper-pdf-072.
+  - Withheld `an-ul-owner-001-017`: Material semantic overlap with anat-upper-pdf-019.
+  - Withheld `an-ul-owner-001-018`: Material semantic overlap with anat-upper-pdf-098.
+  - Withheld `an-ul-owner-001-019`: Original stem reverses displacement direction: conoid primary stabilizer to superior clavicular displacement, AC joint capsular ligament to inferior displacement in biomechanical study. Withhold as inaccurate/ambiguous rather than import this wording. https://pubmed.ncbi.nlm.nih.gov/33010434/
+  - Withheld `an-ul-owner-001-020`: Material semantic overlap with owner-pack-anat-pdf-07-085.
+- pr3-1: original source `question-bank/batches/draft-batch-001.json` at commit `631f8e0ba4a6f1664ede7c3087cdbd06db109428`, blob `27a9da315c1bf717627b4138ac6f2a88076cb9d0`, SHA-256 `20cc4ae94e8761a5ec4d633d431950009a6bc1f621b932bdbb6c2e6516ac7dce`. Independent AI evidence/overlap specialist screened 19 records, accepted 6 (b001-002, b001-004, b001-011, b001-012, b001-013, b001-018), withheld 13. Original source and stable IDs retained; no merge of stale manifest, no clinician approval.
+  - Withheld `b001-001`: Material duplication of anat-upper-pdf-010 and owner-pack-anat-pdf-07-014: supraspinatus initiates classic first 15 degrees of shoulder abduction.
+  - Withheld `b001-003`: Material paraphrase of owner177-020: competitive enzyme inhibition increases apparent Km without changing Vmax.
+  - Withheld `b001-005`: Reciprocal formulation of owner177-042: ciprofloxacin inhibits DNA replication through topoisomerase inhibition; same fluoroquinolone mechanism.
+  - Withheld `b001-006`: Material duplicate of rest15a-20261212-23 and draft-0044: catalase/coagulase-positive clustered gram-positive cocci identify S. aureus.
+  - Withheld `b001-007`: Material duplicate of embedded ID 26: formic acid contributes to methanol-induced optic toxicity.
+  - Withheld `b001-008`: Material duplicate of psm-health-infect-pdf-37: lowering numerical diagnostic cutoff generally raises sensitivity and lowers specificity.
+  - Withheld `b001-009`: Material overlap with draft-0047 (same clinical diagnosis of otosclerosis with conductive hearing loss and normal tympanic membrane; existing question has stronger discriminatory audiometry clue). Negative Rinne alone is nonspecific for otosclerosis, embedded 66.
+  - Withheld `b001-010`: Material duplicate of draft-0029 and rest15b-20261212-18: acute angle closure diagnosed by pain, halos and mid-dilated pupil.
+  - Withheld `b001-014`: Material duplicate of embedded ID 34, draft-0033 and rest15c-20261212-16: premature neonate respiratory distress with characteristic radiograph is surfactant deficiency.
+  - Withheld `b001-015`: Exact stem match with embedded ID 15; also material duplicate of embedded ID 78.
+  - Withheld `b001-016`: Material duplicate of owner177-144, draft-0054 and rest15d-20261212-4: flaccid bullae and oral erosions with suprabasal acantholysis identify pemphigus vulgaris.
+  - Withheld `b001-017`: Material duplicate of draft-0017 and owner177-152: mania with elevated mood, reduced sleep, severe impairment/hospitalization.
+  - Withheld `b001-019`: Material duplicate of draft-0038 and owner177-172: biconvex lentiform extra-axial bleed is epidural hematoma.
+- pr3-2: original source `question-bank/batches/draft-batch-002.json` at commit `631f8e0ba4a6f1664ede7c3087cdbd06db109428`, blob `1004fabc24bd3d1d7af1b73e2afc8e60e93395b7`, SHA-256 `aebc5e21af967319a3fd1eea6a2079346e36d4237ea977063ca2b7bb21ee2195`. Independent AI evidence/overlap specialist screened 19 records, accepted 9 (b002-002, b002-006, b002-008, b002-009, b002-010, b002-011, b002-012, b002-013, b002-019), withheld 10. Original source and stable IDs retained; no merge of stale manifest, no clinician approval.
+  - Withheld `b002-001`: Same concept and answer as anat-revision-cranial-nerves-20261209-39 and multiple owner-pack records; inverse of anat-neuro-pdf-030.
+  - Withheld `b002-003`: Semantic duplicate rest15a-20261212-5 (RNA primer synthesis by primase).
+  - Withheld `b002-004`: Conservative material overlap with owner177-098: same low-ferritin diagnostic interpretation of iron deficiency, though stem adds smear morphology.
+  - Withheld `b002-005`: Semantic duplicate of embedded ID 44 and rest15a-20261212-17, ACE inhibitor cough/bradykinin.
+  - Withheld `b002-007`: Stem already calls it a patterned bruise; keyed broad option patterned abrasion or contusion does not precisely identify bruise as contusion. Tautological wording and ambiguity; no rewrite in current role.
+  - Withheld `b002-014`: Semantic duplicate owner177-125 and rest15c-20261212-18 (measles diagnosis from fever, three Cs and Koplik spots).
+  - Withheld `b002-015`: Semantic duplicate owner-pack-anat-pdf-03-017, anat-lower-limb-pdf-046 and owner177-140 (common fibular nerve lesion at fibular neck).
+  - Withheld `b002-016`: Semantic duplicate rest15d-20261212-6 (hypopigmented sensory loss patch and thickened nerve).
+  - Withheld `b002-017`: Semantic duplicate embedded ID 49 and draft-0036 (panic disorder from recurrent unexpected attacks and persistent concern).
+  - Withheld `b002-018`: Semantic duplicate owner177-160 (pulse oximetry noninvasive arterial oxygen saturation).

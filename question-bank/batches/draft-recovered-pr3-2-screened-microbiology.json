@@ -1,0 +1,61 @@
+{
+  "batch_id": "draft-recovered-pr3-2-screened-microbiology",
+  "subject": "Microbiology",
+  "topic": "Recovered original practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-PR3-2-RECOVERED",
+  "audit": {
+    "source_commit": "631f8e0ba4a6f1664ede7c3087cdbd06db109428",
+    "source_path": "question-bank/batches/draft-batch-002.json",
+    "source_git_blob": "1004fabc24bd3d1d7af1b73e2afc8e60e93395b7",
+    "source_sha256": "aebc5e21af967319a3fd1eea6a2079346e36d4237ea977063ca2b7bb21ee2195",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist pr3-2 (not original author)",
+    "review_scope": "Independent reference and overlap screening; original source preserved in Git. Not qualified medical approval.",
+    "accepted_ids": [
+      "b002-006"
+    ],
+    "review_notes": {
+      "b002-006": "First antibody isotype in primary response distinct from rest15a-20261212-24 acute HBV marker. Isotype functions checked. Original topic Immunology; canonical topic General microbiology and immunology. Key and three distractors independently reference-screened; not qualified medical approval. References: https://www.ncbi.nlm.nih.gov/books/NBK7795/; https://www.ncbi.nlm.nih.gov/books/NBK27162/"
+    }
+  },
+  "questions": [
+    {
+      "id": "b002-006",
+      "s": "Microbiology",
+      "t": "General microbiology and immunology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which immunoglobulin is the first to rise in a primary immune response?",
+      "o": [
+        "IgA",
+        "IgG",
+        "IgM",
+        "IgE"
+      ],
+      "a": 2,
+      "x": "IgM is generally the first antibody produced in a primary immune response, before class switching produces other isotypes.",
+      "w": [
+        "IgA is important at mucosal surfaces.",
+        "IgG predominates in many secondary responses.",
+        "IgE is involved in immediate hypersensitivity and parasite defence."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank. Independent reference screening (2026-12-12): https://www.ncbi.nlm.nih.gov/books/NBK7795/; https://www.ncbi.nlm.nih.gov/books/NBK27162/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    }
+  ]
+}

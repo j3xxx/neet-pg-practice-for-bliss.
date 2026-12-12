@@ -1,0 +1,61 @@
+{
+  "batch_id": "draft-recovered-pr3-1-screened-obstetrics-gynaecology",
+  "subject": "Obstetrics & Gynaecology",
+  "topic": "Recovered original practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-PR3-1-RECOVERED",
+  "audit": {
+    "source_commit": "631f8e0ba4a6f1664ede7c3087cdbd06db109428",
+    "source_path": "question-bank/batches/draft-batch-001.json",
+    "source_git_blob": "27a9da315c1bf717627b4138ac6f2a88076cb9d0",
+    "source_sha256": "20cc4ae94e8761a5ec4d633d431950009a6bc1f621b932bdbb6c2e6516ac7dce",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist pr3-1 (not original author)",
+    "review_scope": "Independent reference and overlap screening; original source preserved in Git. Not qualified medical approval.",
+    "accepted_ids": [
+      "b001-013"
+    ],
+    "review_notes": {
+      "b001-013": "Independent AI reference screening 2026-12-12. Original topic 'Obstetrics' normalized to 'Obstetric complications and emergencies'. MSD/Merck Manual Professional late pregnancy bleeding differential, https://www.merckmanuals.com/professional/multimedia/table/some-causes-of-bleeding-during-late-pregnancy, and intra-amniotic infection, https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/intraamniotic-infection. Verifies previa and abruption/rupture features, ultrasound, avoiding digital exam, and fever/uterine tenderness of infection. Different objective from anat-general-embryology-pdf-071 (ultrasound anatomical finding), and opposite presentation to owner177-113 and rest15c-20261212-10 (abruption)."
+    }
+  },
+  "questions": [
+    {
+      "id": "b001-013",
+      "s": "Obstetrics & Gynaecology",
+      "t": "Obstetric complications and emergencies",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At 32 weeks, a pregnant woman has painless bright-red vaginal bleeding and a soft, non-tender uterus. What is most likely?",
+      "o": [
+        "Placental abruption",
+        "Placenta praevia",
+        "Uterine rupture",
+        "Chorioamnionitis"
+      ],
+      "a": 1,
+      "x": "Placenta praevia classically causes painless third-trimester bleeding with a soft uterus; ultrasound localizes the placenta and digital examination is avoided until praevia is excluded.",
+      "w": [
+        "Abruption is more often painful with uterine tenderness.",
+        "Uterine rupture causes acute maternal-fetal compromise, often during labour.",
+        "Chorioamnionitis is associated with fever and uterine tenderness."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original draft authored for Ponnu NEET PG Practice Studio; not copied from an exam or coaching bank. Independent AI reference screening 2026-12-12: MSD/Merck Manual Professional late pregnancy bleeding differential, https://www.merckmanuals.com/professional/multimedia/table/some-causes-of-bleeding-during-late-pregnancy, and intra-amniotic infection, https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/intraamniotic-infection. Verifies previa and abruption/rupture features, ultrasound, avoiding digital exam, and fever/uterine tenderness of infection.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_reviewer": null,
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-06"
+    }
+  ]
+}
