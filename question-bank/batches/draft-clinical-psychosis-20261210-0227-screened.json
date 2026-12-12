@@ -1,0 +1,95 @@
+{
+  "batch_id": "draft-clinical-psychosis-20261210-0227-screened",
+  "subject": "Psychiatry",
+  "topic": "Schizophrenia and psychotic disorders",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-DRAFT-CLINICAL-PSYCHOSIS-20261210-0227-SCREENED",
+  "audit": {
+    "source_path": "question-bank/staging/draft-clinical-psychosis-20261210-0227.json",
+    "source_sha256": "150179105d89f7de3b7eeb7b3fdcda8d2beda992f4c5ead6955e5ad6863df474",
+    "screened_on": "2026-12-12",
+    "screened_by": "Studio integration reviewer (AI, independent of author)",
+    "review_scope": "Checked keys, option-order rationales and cited clinical guidance; compared against existing Psychiatry concepts and full registered exact-stem validator. Qualified medical review pending. Original staging is preserved.",
+    "accepted_ids": [
+      "draft-clinical-psychosis-20261210-0227-4",
+      "draft-clinical-psychosis-20261210-0227-8"
+    ],
+    "withheld_ids": [
+      "draft-clinical-psychosis-20261210-0227-1",
+      "draft-clinical-psychosis-20261210-0227-2",
+      "draft-clinical-psychosis-20261210-0227-3",
+      "draft-clinical-psychosis-20261210-0227-5",
+      "draft-clinical-psychosis-20261210-0227-6",
+      "draft-clinical-psychosis-20261210-0227-7"
+    ]
+  },
+  "questions": [
+    {
+      "id": "draft-clinical-psychosis-20261210-0227-4",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During follow-up of schizophrenia, a patient speaks with markedly reduced facial expression and vocal modulation, despite reporting normal subjective enjoyment. Which symptom is most directly demonstrated?",
+      "o": [
+        "Anhedonia",
+        "Avolition",
+        "Persecutory delusion",
+        "Diminished emotional expression"
+      ],
+      "a": 3,
+      "x": "Reduced facial and vocal expressiveness is a negative symptom distinct from subjective enjoyment.",
+      "w": [
+        "Anhedonia concerns reduced pleasure rather than outward emotional display.",
+        "Avolition concerns reduced goal-directed activity.",
+        "Persecutory delusions involve beliefs about being harmed or targeted."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "MSD Manual Professional, introduction to schizophrenia and related disorders: https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/introduction-to-schizophrenia-and-related-disorders; independently checked: https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-psychosis-20261210-0227-8",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A clinician considers ordering structural MRI solely to confirm schizophrenia in a patient with a typical clinical presentation. Which statement about diagnostic testing is most accurate?",
+      "o": [
+        "MRI establishes schizophrenia if ventricles are enlarged",
+        "EEG reliably distinguishes schizophrenia from bipolar psychosis",
+        "A normal MRI excludes schizophrenia",
+        "Diagnosis rests on clinical features and longitudinal course; tests may investigate alternative causes"
+      ],
+      "a": 3,
+      "x": "Clinical assessment establishes the syndrome; investigations are selected to evaluate potential secondary explanations.",
+      "w": [
+        "Ventricular enlargement is nonspecific and cannot establish the diagnosis.",
+        "EEG does not reliably distinguish these primary psychiatric diagnoses.",
+        "Normal structural imaging does not rule out schizophrenia."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "MSD Manual Professional, schizophrenia: https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia; independently checked: https://www.msdmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/schizophrenia",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
