@@ -907,11 +907,19 @@ const anatomyTopicGroups={
  "Embryology":["embryology","general embryology","cardiovascular embryology","gastrointestinal embryology"],
  "General anatomy":["general anatomy","general anatomy and embryology"]
 };
+// Legacy body-fluid and thermoregulation items share one raw heading. Map only
+// the two actual fluid-compartment items, not the unrelated temperature items.
+const bodyFluidQuestionIds=new Set(["phys-owner100-20261209-0174","phys-owner100-20261209-0175"]);
 function matchesPracticeTopic(question,topic){
- const target=topicKey(topic),actual=topicKey(question.t);
+ const target=topicKey(topic),actual=topicKey(question.t),subject=topicKey(question.s);
  if(target==="all"||target===actual)return true;
- if(topicKey(question.s)==="anatomy"&&target==="embryology"&&actual.includes("embryology"))return true;
- if(topicKey(question.s)!=="anatomy")return false;
+ // Parent headings are additive: keep raw labels, saved filters and IDs intact.
+ if(subject==="physiology"&&target==="blood and body fluids"){
+  return actual==="blood & haemostasis"||(actual==="body fluids & thermoregulation"&&bodyFluidQuestionIds.has(String(question.id)));
+ }
+ if(subject==="obstetrics & gynaecology"&&target==="reproductive endocrinology and early pregnancy")return actual==="early pregnancy";
+ if(subject==="anatomy"&&target==="embryology"&&actual.includes("embryology"))return true;
+ if(subject!=="anatomy")return false;
  return Object.entries(anatomyTopicGroups).some(([parent,children])=>topicKey(parent)===target&&children.includes(actual));
 }
 function availablePracticeTopics(questions,subject){
