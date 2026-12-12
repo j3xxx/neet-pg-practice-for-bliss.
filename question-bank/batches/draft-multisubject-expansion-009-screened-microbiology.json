@@ -1,0 +1,96 @@
+{
+  "batch_id": "draft-multisubject-expansion-009-screened-microbiology",
+  "subject": "Microbiology",
+  "topic": "Recovered legacy practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-009-SCREENED-MICROBIOLOGY",
+  "audit": {
+    "source_path": "question-bank/batches/draft-multisubject-expansion-009.json",
+    "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist(s), psm, preclinical, clinical (not original authors)",
+    "review_scope": "Independent reference and overlap screening and repair of malformed explanations. Qualified medical review pending, practice only.",
+    "accepted_ids": [
+      "draft-0153",
+      "draft-0154"
+    ],
+    "review_notes": {
+      "draft-0153": "Reference-screened on 2026-12-12; original key retained and distractor rationales checked. C3b, C5a, C9 and C1 inhibitor roles independently screened; no matching tested fact found. References: https://www.ncbi.nlm.nih.gov/books/NBK27100/; https://www.ncbi.nlm.nih.gov/sites/books/NBK10759/. Not clinically approved; remains practice-only.",
+      "draft-0154": "Reference-screened on 2026-12-12; original key retained and distractor rationales checked. Asplenia deficiency distinguished from oxidative burst, MHC I and IgE effects; no matching tested fact found. References: https://www.ncbi.nlm.nih.gov/sites/books/NBK538171/; https://www.ncbi.nlm.nih.gov/sites/books/NBK99496/; https://www.ncbi.nlm.nih.gov/books/NBK27098/; https://www.ncbi.nlm.nih.gov/books/NBK27112/. Not clinically approved; remains practice-only."
+    },
+    "withheld_reasons": {
+      "draft-0152": "Material duplicate of embedded ID 61, rest15a-20261212-22 (IgG placental transport) and owner177-047 (IgG predominance in serum)."
+    }
+  },
+  "questions": [
+    {
+      "id": "draft-0153",
+      "s": "Microbiology",
+      "t": "General microbiology and immunology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which complement component is the principal opsonin that enhances phagocytosis of microbes?",
+      "o": [
+        "C3b",
+        "C5a",
+        "C9",
+        "C1 inhibitor"
+      ],
+      "a": 0,
+      "x": "C3b binds to microbial surfaces and acts as a major opsonin, facilitating recognition and phagocytosis.",
+      "w": [
+        "C5a is a potent anaphylatoxin and chemotactic factor.",
+        "C9 participates in formation of the membrane attack complex.",
+        "C1 inhibitor limits complement activation by inhibiting activated C1r and C1s; it does not coat microbes as the primary opsonin."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Reference screening: https://www.ncbi.nlm.nih.gov/books/NBK27100/; https://www.ncbi.nlm.nih.gov/sites/books/NBK10759/. Not clinically approved; remains practice-only.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0154",
+      "s": "Microbiology",
+      "t": "General microbiology and immunology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient develops recurrent infections with encapsulated bacteria and has absent splenic function. Which immune mechanism is particularly impaired?",
+      "o": [
+        "Splenic clearance of opsonised encapsulated organisms",
+        "Neutrophil oxidative burst in all tissues",
+        "MHC class I presentation by every nucleated cell",
+        "IgE-mediated mast-cell degranulation"
+      ],
+      "a": 0,
+      "x": "The spleen filters blood and is important for clearance of opsonised encapsulated bacteria; asplenic patients are at increased risk of severe infection from organisms such as pneumococcus.",
+      "w": [
+        "Asplenia does not inherently cause a universal neutrophil oxidative-burst defect.",
+        "MHC class I expression is not the specific mechanism impaired by absent splenic function.",
+        "IgE-triggered mast-cell degranulation is a mechanism of immediate hypersensitivity, not the splenic clearance function lost in asplenia."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Reference screening: https://www.ncbi.nlm.nih.gov/sites/books/NBK538171/; https://www.ncbi.nlm.nih.gov/sites/books/NBK99496/; https://www.ncbi.nlm.nih.gov/books/NBK27098/; https://www.ncbi.nlm.nih.gov/books/NBK27112/. Not clinically approved; remains practice-only.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    }
+  ]
+}

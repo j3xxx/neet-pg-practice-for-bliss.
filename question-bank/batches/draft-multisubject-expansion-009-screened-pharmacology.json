@@ -1,0 +1,62 @@
+{
+  "batch_id": "draft-multisubject-expansion-009-screened-pharmacology",
+  "subject": "Pharmacology",
+  "topic": "Recovered legacy practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-009-SCREENED-PHARMACOLOGY",
+  "audit": {
+    "source_path": "question-bank/batches/draft-multisubject-expansion-009.json",
+    "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist(s), psm, preclinical, clinical (not original authors)",
+    "review_scope": "Independent reference and overlap screening and repair of malformed explanations. Qualified medical review pending, practice only.",
+    "accepted_ids": [
+      "draft-0150"
+    ],
+    "review_notes": {
+      "draft-0150": "Reference-screened on 2026-12-12; original key retained and distractor rationales checked. Nonselective blockade may precipitate bronchospasm; hypoglycaemia is possible but not universal. No matching stem/answer concept found. References: https://www.ncbi.nlm.nih.gov/books/NBK559069/; https://www.ncbi.nlm.nih.gov/sites/books/NBK532906/; https://www.ncbi.nlm.nih.gov/sites/books/NBK526134/. Not clinically approved; remains practice-only."
+    },
+    "withheld_reasons": {
+      "draft-0149": "Material duplicate of embedded draft-0024 (atropine for symptomatic bradycardia through competitive muscarinic blockade) and phys-cv-pdf-010.",
+      "draft-0151": "Material overlap inverse formulation of embedded ID 5 (tamsulosin alpha-1 blockade in BPH), although alpha-1A selectivity offers minor additional specificity."
+    }
+  },
+  "questions": [
+    {
+      "id": "draft-0150",
+      "s": "Pharmacology",
+      "t": "Autonomic nervous system drugs",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which adverse effect is most characteristic of non-selective beta-adrenergic blockade in a susceptible patient with asthma?",
+      "o": [
+        "Bronchospasm",
+        "Severe hypoglycaemia in every patient",
+        "Marked salivation",
+        "Miosis"
+      ],
+      "a": 0,
+      "x": "Non-selective beta blockers inhibit beta-2-mediated bronchodilation and may precipitate bronchospasm in susceptible patients.",
+      "w": [
+        "Beta blockers can mask adrenergic warning symptoms of hypoglycaemia, but they do not cause severe hypoglycaemia in every patient.",
+        "Marked salivation is not a characteristic beta-blocker effect.",
+        "Miosis is characteristic of muscarinic stimulation of the iris sphincter, not the key adverse effect of nonselective beta blockade in asthma."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Reference screening: https://www.ncbi.nlm.nih.gov/books/NBK559069/; https://www.ncbi.nlm.nih.gov/sites/books/NBK532906/; https://www.ncbi.nlm.nih.gov/sites/books/NBK526134/. Not clinically approved; remains practice-only.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    }
+  ]
+}

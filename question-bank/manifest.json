@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 2750,
+  "draft_candidates": 2774,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -890,6 +890,114 @@
       "medical_review_status": "pending",
       "question_count": 7,
       "source_sha256": "32674cbe979599d6304e1f50d7893fd1784111bced2e9506a0d34f2293d1fb6d"
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-community-medicine",
+      "subject": "Community Medicine",
+      "topic": "Recovered legacy practice drafts",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-community-medicine.json",
+      "question_count": 10,
+      "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a"
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-anatomy",
+      "subject": "Anatomy",
+      "topic": "Recovered legacy practice drafts",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-anatomy.json",
+      "question_count": 1,
+      "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a"
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-pathology",
+      "subject": "Pathology",
+      "topic": "Recovered legacy practice drafts",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-pathology.json",
+      "question_count": 3,
+      "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a"
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-pharmacology",
+      "subject": "Pharmacology",
+      "topic": "Recovered legacy practice drafts",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-pharmacology.json",
+      "question_count": 1,
+      "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a"
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-microbiology",
+      "subject": "Microbiology",
+      "topic": "Recovered legacy practice drafts",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-microbiology.json",
+      "question_count": 2,
+      "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a"
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-ent",
+      "subject": "ENT",
+      "topic": "Recovered legacy practice drafts",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-ent.json",
+      "question_count": 2,
+      "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a"
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-ophthalmology",
+      "subject": "Ophthalmology",
+      "topic": "Recovered legacy practice drafts",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-ophthalmology.json",
+      "question_count": 1,
+      "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a"
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-medicine",
+      "subject": "Medicine",
+      "topic": "Recovered legacy practice drafts",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-medicine.json",
+      "question_count": 3,
+      "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a"
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-surgery",
+      "subject": "Surgery",
+      "topic": "Recovered legacy practice drafts",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-surgery.json",
+      "question_count": 1,
+      "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a"
     }
   ],
   "policy": {
@@ -908,12 +1016,38 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 2893,
+  "unique_practice_questions": 2917,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
       "question_count": 39,
-      "reason": "Missing structured incorrect-option explanations and invalid question types. Excluded from the active bank until repaired and audited."
+      "reason": "Missing structured incorrect-option explanations and invalid question types. Excluded from the active bank until repaired and audited. Original remains quarantined; 24 independently screened and repaired IDs registered in subject shards on 2026-12-12.",
+      "recovered_ids": [
+        "draft-0128",
+        "draft-0130",
+        "draft-0131",
+        "draft-0132",
+        "draft-0133",
+        "draft-0134",
+        "draft-0135",
+        "draft-0136",
+        "draft-0137",
+        "draft-0139",
+        "draft-0141",
+        "draft-0146",
+        "draft-0147",
+        "draft-0148",
+        "draft-0150",
+        "draft-0153",
+        "draft-0154",
+        "draft-0156",
+        "draft-0157",
+        "draft-0159",
+        "draft-0161",
+        "draft-0162",
+        "draft-0163",
+        "draft-0164"
+      ]
     },
     {
       "path": "question-bank/batches/draft-owner-anatomy-full-pack.json",

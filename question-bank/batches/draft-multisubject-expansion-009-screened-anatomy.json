@@ -1,0 +1,62 @@
+{
+  "batch_id": "draft-multisubject-expansion-009-screened-anatomy",
+  "subject": "Anatomy",
+  "topic": "Recovered legacy practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-009-SCREENED-ANATOMY",
+  "audit": {
+    "source_path": "question-bank/batches/draft-multisubject-expansion-009.json",
+    "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist(s), psm, preclinical, clinical (not original authors)",
+    "review_scope": "Independent reference and overlap screening and repair of malformed explanations. Qualified medical review pending, practice only.",
+    "accepted_ids": [
+      "draft-0141"
+    ],
+    "review_notes": {
+      "draft-0141": "Reference-screened on 2026-12-12; original key retained and distractor rationales checked. Distinct from anat-neuro-pdf-014, which asks the tract identity, not the crossing site. References: https://www.ncbi.nlm.nih.gov/books/NBK535423/; https://www.ncbi.nlm.nih.gov/books/NBK546614/; https://www.ncbi.nlm.nih.gov/sites/books/NBK542287/; https://www.ncbi.nlm.nih.gov/books/NBK551509/. Not clinically approved; remains practice-only."
+    },
+    "withheld_reasons": {
+      "draft-0140": "Conservative material overlap with embedded ID 1 and phys-owner100-20261209-0155, which already test dorsal-column/medial lemniscus sensory modalities and decussation.",
+      "draft-0142": "Material duplicate: phys-owner100-20261209-0158 and anat-neuro-pdf-049 both test the dominant inferior frontal language area and nonfluent Broca aphasia."
+    }
+  },
+  "questions": [
+    {
+      "id": "draft-0141",
+      "s": "Anatomy",
+      "t": "Neuroanatomy",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "The corticospinal fibres chiefly responsible for voluntary skilled movement cross to the opposite side at which site?",
+      "o": [
+        "Pyramidal decussation in the caudal medulla",
+        "Anterior white commissure of the spinal cord",
+        "Optic chiasm",
+        "Midbrain tectum"
+      ],
+      "a": 0,
+      "x": "Most lateral corticospinal fibres decussate at the pyramidal decussation in the caudal medulla before descending in the spinal cord.",
+      "w": [
+        "The anterior white commissure is associated with crossing spinothalamic fibres near their spinal entry levels. Some anterior corticospinal fibres also cross there, but most skilled limb movement fibres cross in the medulla.",
+        "The optic chiasm carries crossing retinal fibres.",
+        "The midbrain tectum contains collicular nuclei involved in visual and auditory processing, not the chief crossing of the corticospinal tract."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Reference screening: https://www.ncbi.nlm.nih.gov/books/NBK535423/; https://www.ncbi.nlm.nih.gov/books/NBK546614/; https://www.ncbi.nlm.nih.gov/sites/books/NBK542287/; https://www.ncbi.nlm.nih.gov/books/NBK551509/. Not clinically approved; remains practice-only.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    }
+  ]
+}

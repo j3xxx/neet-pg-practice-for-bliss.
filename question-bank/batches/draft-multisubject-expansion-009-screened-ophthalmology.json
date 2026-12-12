@@ -1,0 +1,62 @@
+{
+  "batch_id": "draft-multisubject-expansion-009-screened-ophthalmology",
+  "subject": "Ophthalmology",
+  "topic": "Recovered legacy practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-009-SCREENED-OPHTHALMOLOGY",
+  "audit": {
+    "source_path": "question-bank/batches/draft-multisubject-expansion-009.json",
+    "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist(s), psm, preclinical, clinical (not original authors)",
+    "review_scope": "Independent reference and overlap screening and repair of malformed explanations. Qualified medical review pending, practice only.",
+    "accepted_ids": [
+      "draft-0159"
+    ],
+    "review_notes": {
+      "draft-0159": "Key and all distractors reference-screened; no material duplicate found in registered/batches/staging/embedded keyword and answer review. Original answer key and stem unchanged. Sources: https://www.ncbi.nlm.nih.gov/mesh/2103193; https://pubmed.ncbi.nlm.nih.gov/34519170/"
+    },
+    "withheld_reasons": {
+      "draft-0158": "Material duplicate of draft-0029 and rest15b-20261212-18, same syndrome, symptom cluster and diagnosis.",
+      "draft-0160": "Material duplicate of draft-0048 (arcuate scotoma in glaucomatous optic neuropathy; early vs advanced wording does not require new reasoning)."
+    }
+  },
+  "questions": [
+    {
+      "id": "draft-0159",
+      "s": "Ophthalmology",
+      "t": "Glaucoma",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which structure is the principal site of aqueous humour drainage through the conventional pathway?",
+      "o": [
+        "Trabecular meshwork into Schlemm canal",
+        "Ciliary body pars plana directly into the vitreous",
+        "Optic disc into the central retinal vein",
+        "Lens capsule into the posterior chamber"
+      ],
+      "a": 0,
+      "x": "Aqueous humour exits the anterior chamber through the trabecular meshwork and Schlemm canal before entering the episcleral venous system.",
+      "w": [
+        "The pars plana is not the conventional aqueous outflow route.",
+        "The optic disc and central retinal vein are not part of aqueous drainage.",
+        "The lens capsule encloses the lens; it does not drain aqueous humour into the venous circulation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Literature screen (2026-12-12, AI only; not clinician approval): https://www.ncbi.nlm.nih.gov/mesh/2103193; https://pubmed.ncbi.nlm.nih.gov/34519170/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    }
+  ]
+}
