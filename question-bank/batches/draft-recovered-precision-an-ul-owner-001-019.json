@@ -1,0 +1,59 @@
+{
+  "batch_id": "draft-recovered-precision-an-ul-owner-001-019",
+  "subject": "Anatomy",
+  "topic": "Upper limb",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-PRECISION-AN-UL-OWNER-001-019",
+  "audit": {
+    "source_path": "question-bank/batches/draft-anatomy-upper-limb-owner-001.json",
+    "source_commit": "910d31ca752f0b8b81fee1f32a788bb2cac352e3",
+    "source_git_blob": "6ab403c999afedb1161331d66da99e3ec8a8cd7e",
+    "source_sha256": "5624c65e2e6b28fd02d9792516206ab789a468cbfa050d3d62456ac45bca7435",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI medical-content auditor (hold_recheck)",
+    "accepted_ids": [
+      "an-ul-owner-001-019"
+    ],
+    "review_notes": {
+      "an-ul-owner-001-019": "Original key index and options unchanged. Correct direction from inferior to superior and clarify at acromioclavicular joint. Lee et al. identify conoid as primary superior-displacement restraint and AC capsular ligament as primary inferior-displacement restraint; shoulder anatomy review separately confirms coracoclavicular complex controls vertical stability, with main role preventing upward clavicle dislocation; also supports all other options. Closest comparators owner-pack-anat-pdf-03-057 asks fracture-site susceptibility (CC ligament only rationale), anat-cuff-pdf-020 asks coracoacromial ligament bony endpoints, and anat-cuff-pdf-021 asks coracoacromial arch composition; no matching key/objective. Source hashes match previous PR19 intake."
+    },
+    "review_scope": "Targeted reference and overlap screening; no medical clinician approval or timed mock eligibility. Original Git sources not edited. Only minimal changes proposed to recover original objectives; no new question authorship."
+  },
+  "questions": [
+    {
+      "id": "an-ul-owner-001-019",
+      "s": "Anatomy",
+      "t": "Upper limb",
+      "d": "Moderate",
+      "e": [
+        "NEET PG"
+      ],
+      "q": "Which of the following ligaments chiefly resists superior displacement of the distal clavicle at the acromioclavicular joint?",
+      "o": [
+        "Transverse humeral ligament",
+        "Coracoacromial ligament",
+        "Coracoclavicular ligament",
+        "Inferior glenohumeral ligament"
+      ],
+      "a": 2,
+      "x": "The coracoclavicular ligament complex links the clavicle to the coracoid and controls vertical stability of the acromioclavicular joint. Its conoid component is a major restraint to superior clavicular displacement; the trapezoid component also contributes to joint stability.",
+      "w": [
+        "The transverse humeral ligament region spans the intertubercular groove and relates to the long head of the biceps tendon, not vertical acromioclavicular stability.",
+        "The coracoacromial ligament links the coracoid to the acromion and forms part of the arch over the humeral head.",
+        "The inferior glenohumeral ligament complex stabilizes the glenohumeral joint, rather than the acromioclavicular joint."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored question; suggested reference for verification: Moore, Dalley and Agur, Clinically Oriented Anatomy, Upper Limb chapter. Reference not independently checked in this authoring pass. Independent reference screening (2026-12-12): Lee et al., Ligamentous and capsular restraints to anterior-posterior and superior-inferior laxity of the acromioclavicular joint, J Shoulder Elbow Surg. 2021, PMID 33010434, https://pubmed.ncbi.nlm.nih.gov/33010434/ ; Shoulder Anatomy and Normal Variants, ligament sections, https://pmc.ncbi.nlm.nih.gov/articles/PMC6251069/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-08"
+    }
+  ]
+}

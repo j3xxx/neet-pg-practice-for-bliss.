@@ -1,0 +1,60 @@
+{
+  "batch_id": "draft-recovered-precision-draft-0138",
+  "subject": "Community Medicine",
+  "topic": "Immunisation and cold chain",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-PRECISION-DRAFT-0138",
+  "audit": {
+    "source_path": "question-bank/batches/draft-multisubject-expansion-009.json",
+    "source_commit": "3ba5180ff0d7e809aee5c0cd6b0982bd5267ffd2",
+    "source_git_blob": "12732dfce1b04cde5cf0f517738b361ab49bece1",
+    "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI medical-content auditor (hold_recheck)",
+    "accepted_ids": [
+      "draft-0138"
+    ],
+    "review_notes": {
+      "draft-0138": "Original key and learning objective retained; replace ambiguous post-reconstitution distractors with freeze-dried formulations before reconstitution, scope stem to vaccine not diluent, and repair malformed distractor array/question_type. WHO Table A1.1 at cited URL explicitly includes hepatitis B in damaged-by-freezing group and OPV, measles and yellow fever in not-damaged-by-freezing group; the preceding text prohibits freezing diluents. Closest current questions draft-0137 (VVM measures heat accumulation and not freezing), draft-0139 (cold-chain purpose), b002-008 (live attenuated vaccine classification) test distinct learning objectives. Source SHA-256 matches recorded source-register entry. No assertion about post-reconstitution freeze stability."
+    },
+    "review_scope": "Targeted reference and overlap screening; no medical clinician approval or timed mock eligibility. Original Git sources not edited. Only minimal changes proposed to recover original objectives; no new question authorship."
+  },
+  "questions": [
+    {
+      "id": "draft-0138",
+      "s": "Community Medicine",
+      "t": "Immunisation and cold chain",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which vaccine itself is classically damaged by freezing? Consider the vaccine formulations before any reconstitution, not their diluents.",
+      "o": [
+        "Hepatitis B vaccine",
+        "Oral polio vaccine",
+        "Freeze-dried measles vaccine before reconstitution",
+        "Freeze-dried yellow fever vaccine before reconstitution"
+      ],
+      "a": 0,
+      "x": "The conventional adsorbed hepatitis B vaccine is freeze-sensitive, and freezing can reduce its potency. The WHO freeze-sensitivity table lists hepatitis B among vaccines damaged by freezing. The freeze stability of a dry vaccine does not imply that its diluent or a reconstituted vaccine can be frozen; follow the specific product storage guidance.",
+      "w": [
+        "Oral poliovirus vaccine is particularly heat-sensitive but is listed by WHO among vaccines not damaged by freezing.",
+        "Unreconstituted freeze-dried measles vaccine itself is not damaged by freezing according to the WHO table; this does not apply to its diluent or the reconstituted vaccine.",
+        "Unreconstituted freeze-dried yellow fever vaccine itself is not damaged by freezing in the WHO table; its diluent must not be frozen."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Independent reference screening (2026-12-12): WHO Vaccine Management Handbook, WHO/IVB/15.03, Annex 1 §A1.1, Table A1.1 (vaccine freeze sensitivity; diluents never frozen), https://iris.who.int/bitstream/handle/10665/183584/WHO_IVB_15.03_eng.pdf?sequence=1#page=23",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    }
+  ]
+}
