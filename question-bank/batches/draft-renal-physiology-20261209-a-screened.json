@@ -1,0 +1,390 @@
+{
+  "batch_id": "draft-renal-physiology-20261209-a-screened",
+  "subject": "Physiology",
+  "topic": "Renal physiology and acid-base",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-DRAFT-RENAL-PHYSIOLOGY-20261209-A-SCREENED",
+  "audit": {
+    "source_path": "question-bank/staging/draft-renal-physiology-20261209-a.json",
+    "source_sha256": "1b3f44b1ca802fb232383bb3fc5eda9dcdf1a922537bc5aafd3538c89b1cd063",
+    "screened_on": "2026-12-12",
+    "screened_by": "Studio integration reviewer (AI, independent of author)",
+    "review_scope": "Checked keys and all option rationales through ICMR/CDC laboratory references and peer-reviewed physiology/NCBI and OpenStax references; inspected normalized stems, answer concepts, nearest stems across registered, embedded and staging pools. Source references made more specific; original file preserved. Pending qualified medical review.",
+    "accepted_ids": [
+      "draft-renal-physiology-20261209-a-obstruction-pressure",
+      "draft-renal-physiology-20261209-a-starling-calc",
+      "draft-renal-physiology-20261209-a-slit-diaphragm",
+      "draft-renal-physiology-20261209-a-urea-recycling",
+      "draft-renal-physiology-20261209-a-medullary-washout",
+      "draft-renal-physiology-20261209-a-ammonium",
+      "draft-renal-physiology-20261209-a-alpha-intercalated",
+      "draft-renal-physiology-20261209-a-pendrin",
+      "draft-renal-physiology-20261209-a-net-acid",
+      "draft-renal-physiology-20261209-a-potassium-secretory",
+      "draft-renal-physiology-20261209-a-descending-limb"
+    ],
+    "withheld_ids": [
+      "draft-renal-physiology-20261209-a-myogenic"
+    ],
+    "withheld_reasons": {
+      "draft-renal-physiology-20261209-a-myogenic": "Same stretch-contraction concept as already registered phys-cv-pdf-070."
+    }
+  },
+  "questions": [
+    {
+      "id": "draft-renal-physiology-20261209-a-obstruction-pressure",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A ureteric calculus acutely raises hydrostatic pressure in Bowman space. Glomerular capillary pressure and filtration coefficient remain unchanged. What is the immediate effect on filtration?",
+      "o": [
+        "Reduced net filtration pressure and GFR",
+        "Increased net filtration pressure and GFR",
+        "Unchanged GFR because pressure acts only on the ureter",
+        "Reversal of plasma oncotic pressure"
+      ],
+      "a": 0,
+      "x": "Backpressure in Bowman space opposes capillary filtration. Raising this pressure reduces the net outward driving force and consequently GFR.",
+      "w": [
+        "The added downstream pressure opposes rather than promotes filtration.",
+        "Pressure transmitted upstream can influence filtration at the renal corpuscle even though the obstruction is distal.",
+        "Obstruction changes hydrostatic pressure, not the direction of the osmotic force exerted by plasma proteins."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Source-screened reference: https://www.ncbi.nlm.nih.gov/books/NBK500032/ | original educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-renal-physiology-20261209-a-starling-calc",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a simplified glomerular model, capillary hydrostatic pressure is 55 mmHg, Bowman space hydrostatic pressure is 15 mmHg, and capillary oncotic pressure is 30 mmHg. Bowman space oncotic pressure is negligible. What is the net filtration pressure?",
+      "o": [
+        "25 mmHg",
+        "10 mmHg",
+        "40 mmHg",
+        "100 mmHg"
+      ],
+      "a": 1,
+      "x": "The net driving force is 55 minus 15 minus 30, giving 10 mmHg directed into Bowman space.",
+      "w": [
+        "Twenty-five is not the result of subtracting both opposing forces from the outward hydrostatic pressure.",
+        "Forty subtracts only Bowman space pressure and ignores the opposing capillary oncotic pressure.",
+        "Adding all three pressures ignores that two of the forces act against filtration."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Source-screened reference: https://www.ncbi.nlm.nih.gov/books/NBK500032/ | original educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-renal-physiology-20261209-a-slit-diaphragm",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A hereditary defect in a protein forming the slit diaphragm between podocyte foot processes compromises the final epithelial component of the glomerular filtration barrier. Which finding is most directly expected?",
+      "o": [
+        "Failure of detrusor contraction",
+        "Reduced aldosterone secretion",
+        "Increased urinary protein loss",
+        "Loss of proximal tubular glucose transport alone"
+      ],
+      "a": 2,
+      "x": "Disruption of the selective barrier between podocyte foot processes allows abnormal protein passage into the ultrafiltrate, producing proteinuria.",
+      "w": [
+        "Bladder contraction is controlled by neural pathways and detrusor smooth muscle, not the glomerular slit diaphragm.",
+        "Adrenal aldosterone production is not directly mediated by podocyte slit proteins.",
+        "Glucose reabsorption depends on tubular transporters, which are separate from the glomerular epithelial barrier."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Source-screened reference: https://www.ncbi.nlm.nih.gov/books/NBK538339/ | original educational item; supplemental reference: https://www.ncbi.nlm.nih.gov/gene/4868",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-renal-physiology-20261209-a-urea-recycling",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An experimental defect selectively reduces urea permeability in the terminal inner medullary collecting duct. Which renal function is most likely impaired during water deprivation?",
+      "o": [
+        "Generation of maximally concentrated urine",
+        "Glomerular filtration of sodium",
+        "Parasympathetic activation of the bladder",
+        "Initial proximal tubular glucose uptake"
+      ],
+      "a": 0,
+      "x": "Urea normally accumulates in the inner medullary interstitium through recycling. Reduced recycling weakens the osmotic gradient used to conserve water.",
+      "w": [
+        "Small ions are filtered at the renal corpuscle; the specified collecting duct defect does not directly block their filtration.",
+        "Bladder emptying uses autonomic and somatic pathways, not medullary urea transport.",
+        "Glucose uptake occurs upstream through proximal sodium-glucose transporters."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Source-screened reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC2709207/ | original educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-renal-physiology-20261209-a-medullary-washout",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A research intervention markedly increases medullary blood flow while tubular solute transport and vasopressin remain unchanged. If solute washout predominates, what happens to the kidney's concentrating capacity?",
+      "o": [
+        "It increases because the corticomedullary gradient becomes steeper",
+        "It decreases because medullary interstitial hypertonicity is dissipated",
+        "It remains unchanged because vasopressin alone determines urine osmolality",
+        "It becomes independent of collecting duct water permeability"
+      ],
+      "a": 1,
+      "x": "Rapid medullary perfusion can remove accumulated solutes, weakening the osmotic driving force for water recovery from the collecting duct.",
+      "w": [
+        "Excessive solute removal reduces rather than steepens the medullary concentration gradient.",
+        "Vasopressin permits water movement but effective concentration also requires a sufficiently hyperosmotic medulla.",
+        "Water still needs a permeable epithelial pathway and a favorable osmotic gradient to leave the tubular lumen."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Source-screened reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC3561688/ | original educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-renal-physiology-20261209-a-ammonium",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During sustained metabolic acidosis, increased proximal tubular glutamine metabolism contributes to acid-base compensation. Which paired renal response is expected when the generated ammonium is excreted?",
+      "o": [
+        "Reduced ammonium excretion and reduced bicarbonate generation",
+        "Urinary bicarbonate wasting without acid excretion",
+        "Increased ammonium excretion with addition of new bicarbonate to blood",
+        "Increased urinary glucose excretion as the primary acid buffer"
+      ],
+      "a": 2,
+      "x": "Glutamine metabolism generates ammonium and bicarbonate; excretion of the ammonium permits a net gain of new bicarbonate in the systemic circulation.",
+      "w": [
+        "Acidosis stimulates renal ammonia production and excretion rather than reducing both processes.",
+        "Losing bicarbonate alone would worsen systemic acid accumulation.",
+        "Glucose is not the primary urinary acid buffer in this compensatory mechanism."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Source-screened reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC4527031/ | original educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-renal-physiology-20261209-a-alpha-intercalated",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A collecting duct cell expresses an apical proton ATPase and a basolateral chloride-bicarbonate exchanger. Which physiological role best matches this polarized transport arrangement?",
+      "o": [
+        "Secretion of bicarbonate into the tubular lumen",
+        "Apical sodium entry through ENaC as the defining function",
+        "Glomerular ultrafiltration",
+        "Urinary proton secretion with bicarbonate delivery to blood"
+      ],
+      "a": 3,
+      "x": "The arrangement describes an alpha intercalated cell, which secretes acid into urine while moving bicarbonate across the basolateral membrane.",
+      "w": [
+        "Apical bicarbonate secretion is characteristic of bicarbonate-secreting intercalated cells with a different transporter arrangement.",
+        "ENaC-mediated sodium absorption is a major principal-cell function, not the defining role of this acid-secreting cell.",
+        "Ultrafiltration takes place across the glomerular barrier, not collecting duct epithelium."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Source-screened reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC5757582/ | original educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-renal-physiology-20261209-a-pendrin",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A renal epithelial transporter exchanges luminal chloride for intracellular bicarbonate in beta intercalated cells. Which protein is responsible for this apical exchange?",
+      "o": [
+        "Pendrin (SLC26A4)",
+        "Aquaporin-2",
+        "NKCC2",
+        "SGLT2"
+      ],
+      "a": 0,
+      "x": "Pendrin mediates apical chloride-bicarbonate exchange in bicarbonate-secreting intercalated cells, contributing to renal base excretion.",
+      "w": [
+        "Aquaporin-2 is a water channel involved in vasopressin-sensitive water reabsorption in principal cells.",
+        "NKCC2 cotransports sodium, potassium and chloride in the thick ascending limb.",
+        "SGLT2 couples sodium movement to glucose uptake in the early proximal tubule."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Source-screened reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC5757582/ | original educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-renal-physiology-20261209-a-net-acid",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 24-hour urine collection contains 42 mEq of ammonium, 18 mEq of titratable acid, and 5 mEq of bicarbonate. What is the renal net acid excretion?",
+      "o": [
+        "65 mEq/day",
+        "55 mEq/day",
+        "37 mEq/day",
+        "60 mEq/day"
+      ],
+      "a": 1,
+      "x": "Net acid excretion equals ammonium plus titratable acid minus bicarbonate: 42 + 18 - 5 = 55 mEq per day.",
+      "w": [
+        "This value incorrectly adds bicarbonate excretion to the urinary acid components.",
+        "This omits the titratable acid contribution to urinary acid removal.",
+        "Sixty is the sum of the acid components before correcting for urinary base loss."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Source-screened reference: https://journals.physiology.org/doi/full/10.1152/ajprenal.00023.2024 | original educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-renal-physiology-20261209-a-potassium-secretory",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Aldosterone increases epithelial sodium channel activity in cortical collecting duct principal cells. With adequate distal sodium delivery and flow, how does this influence potassium secretion?",
+      "o": [
+        "It eliminates the electrochemical gradient for potassium secretion",
+        "It blocks potassium exit through apical channels",
+        "It favors potassium secretion by making the lumen relatively negative",
+        "It converts principal cells into podocytes"
+      ],
+      "a": 2,
+      "x": "Sodium absorption through ENaC produces a lumen-negative potential that helps drive potassium secretion through apical potassium channels.",
+      "w": [
+        "Electrogenic sodium uptake creates a voltage difference favoring cation movement toward the lumen.",
+        "Aldosterone generally supports potassium secretion in this nephron region rather than directly blocking its apical exit.",
+        "Principal cells retain their epithelial identity; podocytes are specialized glomerular cells."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Source-screened reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC5004664/ | original educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-renal-physiology-20261209-a-descending-limb",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "As tubular fluid passes down a water-permeable thin descending limb into a progressively more hyperosmotic medulla, which change is expected?",
+      "o": [
+        "Water enters the lumen and dilutes the fluid",
+        "Active sodium pumping is the defining transport process",
+        "The fluid always remains isotonic with plasma regardless of depth",
+        "Water leaves the lumen and tubular fluid becomes more concentrated"
+      ],
+      "a": 3,
+      "x": "Osmotic water withdrawal concentrates the remaining luminal solutes as the fluid travels into the medulla.",
+      "w": [
+        "The hyperosmotic surrounding interstitium favors water movement out of the tubular lumen.",
+        "The prominent active salt transport segment is the thick ascending limb, not the water-permeable descending segment.",
+        "The changing medullary gradient permits the tubular fluid to become more concentrated than plasma."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Source-screened reference: https://openstax.org/books/anatomy-and-physiology/pages/25-6-tubular-reabsorption | original educational item",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT direct authoring",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
