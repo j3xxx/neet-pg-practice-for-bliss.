@@ -91,3 +91,5 @@ Fast Engine emitted 21 pre-existing pair warnings on base `a26a9e3304e08feda4e4b
 | owner-pack-anat-pdf-19-047 | anat-revision-embryology-20261209-33 |
 
 Distinct objectives despite shared answers: anat-shoulder-pdf-011 vs -007 (infraspinatus vs supraspinatus); anat-oian-20261209-044 vs -024 (extensor vs flexor pollicis longus); owner-pack-anat-pdf-06-003 vs anat-shoulder-pdf-015 (deltoid vs teres minor); owner-pack-anat-pdf-06-043 vs -039 (rhomboid major vs minor). No records deleted or altered by this overlap triage.
+
+- `PROJECT-ORIGINAL-DRAFT-PRECLINICAL-MYCOLOGY-20261211-021-SCREENED` — seven original Mycology questions independently screened from previously unregistered `question-bank/batches/draft-preclinical-mycology-20261211-021.json` (SHA-256 32674cbe979599d6304e1f50d7893fd1784111bced2e9506a0d34f2293d1fb6d). Accepted IDs -1 through -7; -8 withheld as overlapping myco-20261212-042-4. Stable IDs and keys retained, two precision edits documented; original file preserved. Practice-only; qualified medical review pending.
