@@ -1,0 +1,129 @@
+{
+  "batch_id": "draft-multisubject-expansion-009-screened-medicine",
+  "subject": "Medicine",
+  "topic": "Recovered legacy practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-009-SCREENED-MEDICINE",
+  "audit": {
+    "source_path": "question-bank/batches/draft-multisubject-expansion-009.json",
+    "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist(s), psm, preclinical, clinical (not original authors)",
+    "review_scope": "Independent reference and overlap screening and repair of malformed explanations. Qualified medical review pending, practice only.",
+    "accepted_ids": [
+      "draft-0161",
+      "draft-0162",
+      "draft-0163"
+    ],
+    "review_notes": {
+      "draft-0161": "Key and all distractors reference-screened; no material duplicate found in registered/batches/staging/embedded keyword and answer review. Original answer key and stem unchanged. Sources: https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/overview-of-acute-coronary-syndromes-acs?ruleredirectid=741; https://www.aems.org/images/pdf/redbook/red-book-chapter-3-2026.pdf#page=129",
+      "draft-0162": "Key and all distractors reference-screened; no material duplicate found in registered/batches/staging/embedded keyword and answer review. Original answer key and stem unchanged. Sources: https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2021/10/27/14/06/2021-guideline-for-chest-pain-gl_chestpain; https://medlineplus.gov/lab-tests/amylase-test/; https://medlineplus.gov/lab-tests/alt-blood-test/; https://medlineplus.gov/lab-tests/d-dimer-test/",
+      "draft-0163": "Key and all distractors reference-screened; no material duplicate found in registered/batches/staging/embedded keyword and answer review. Original answer key and stem unchanged. Sources: https://www.acc.org/Latest-in-Cardiology/Articles/2022/06/01/12/11/Inpatient-Initiation-of-HFrEF-Therapies; https://professional.heart.org/en/science-news/2022-guideline-for-the-management-of-heart-failure/-/media/832EA0F4E73948848612F228F7FA2D35.ashx#page=82; https://professional.heart.org/en/science-news/2022-guideline-for-the-management-of-heart-failure/-/media/832EA0F4E73948848612F228F7FA2D35.ashx#page=83"
+    },
+    "withheld_reasons": {}
+  },
+  "questions": [
+    {
+      "id": "draft-0161",
+      "s": "Medicine",
+      "t": "Cardiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with chest pain has ST-segment elevation in leads II, III and aVF. Which myocardial territory is most likely involved?",
+      "o": [
+        "Inferior wall",
+        "Anterior wall",
+        "High lateral wall",
+        "Septal wall"
+      ],
+      "a": 0,
+      "x": "Leads II, III and aVF view the inferior surface of the heart; ST elevation in these leads suggests an inferior STEMI pattern.",
+      "w": [
+        "Anterior wall injury is commonly reflected in V3–V4, with anteroseptal extension into V1–V2.",
+        "High lateral wall injury is reflected in leads I and aVL; lateral injury may also involve V5–V6.",
+        "Septal injury is classically reflected in V1–V2, not in the inferior limb leads."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Literature screen (2026-12-12, AI only; not clinician approval): https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/overview-of-acute-coronary-syndromes-acs?ruleredirectid=741; https://www.aems.org/images/pdf/redbook/red-book-chapter-3-2026.pdf#page=129",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0162",
+      "s": "Medicine",
+      "t": "Cardiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which cardiac biomarker is preferred for detecting myocardial injury because of its high sensitivity and specificity in the appropriate clinical context?",
+      "o": [
+        "Cardiac troponin",
+        "Serum amylase",
+        "Alanine aminotransferase",
+        "D-dimer"
+      ],
+      "a": 0,
+      "x": "Cardiac troponin is the preferred biomarker for myocardial injury and should be interpreted with symptoms, ECG findings and serial change.",
+      "w": [
+        "Amylase is used in the assessment of pancreatic injury, not myocardial injury.",
+        "ALT is a marker of hepatocellular injury.",
+        "D-dimer is a fibrin breakdown product used in assessment of thromboembolism and is not a specific marker of myocardial cell injury."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Literature screen (2026-12-12, AI only; not clinician approval): https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2021/10/27/14/06/2021-guideline-for-chest-pain-gl_chestpain; https://medlineplus.gov/lab-tests/amylase-test/; https://medlineplus.gov/lab-tests/alt-blood-test/; https://medlineplus.gov/lab-tests/d-dimer-test/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0163",
+      "s": "Medicine",
+      "t": "Cardiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with chronic heart failure with reduced ejection fraction is clinically stable. Which drug class has established disease-modifying benefit and is part of foundational guideline-directed therapy, when tolerated?",
+      "o": [
+        "Evidence-based beta blockers such as carvedilol, metoprolol succinate or bisoprolol",
+        "Immediate-release nifedipine as routine monotherapy",
+        "Class I antiarrhythmics for all patients",
+        "Long-term NSAIDs to reduce cardiac workload"
+      ],
+      "a": 0,
+      "x": "Selected evidence-based beta blockers reduce mortality and hospitalisation in stable HFrEF and are part of foundational therapy, alongside other indicated guideline-directed medicines.",
+      "w": [
+        "Immediate-release nifedipine is not foundational HFrEF disease-modifying therapy and may be harmful in some settings.",
+        "Class I antiarrhythmics are not indicated routinely for all HFrEF patients and may increase risk.",
+        "NSAIDs can promote sodium and water retention and worsen heart failure rather than reduce cardiac workload."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Literature screen (2026-12-12, AI only; not clinician approval): https://www.acc.org/Latest-in-Cardiology/Articles/2022/06/01/12/11/Inpatient-Initiation-of-HFrEF-Therapies; https://professional.heart.org/en/science-news/2022-guideline-for-the-management-of-heart-failure/-/media/832EA0F4E73948848612F228F7FA2D35.ashx#page=82; https://professional.heart.org/en/science-news/2022-guideline-for-the-management-of-heart-failure/-/media/832EA0F4E73948848612F228F7FA2D35.ashx#page=83",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "batch_id": "draft-multisubject-expansion-009-screened-ent",
+  "subject": "ENT",
+  "topic": "Recovered legacy practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-009-SCREENED-ENT",
+  "audit": {
+    "source_path": "question-bank/batches/draft-multisubject-expansion-009.json",
+    "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist(s), psm, preclinical, clinical (not original authors)",
+    "review_scope": "Independent reference and overlap screening and repair of malformed explanations. Qualified medical review pending, practice only.",
+    "accepted_ids": [
+      "draft-0156",
+      "draft-0157"
+    ],
+    "review_notes": {
+      "draft-0156": "Key and all distractors reference-screened; no material duplicate found in registered/batches/staging/embedded keyword and answer review. Original answer key and stem unchanged. Sources: https://www.ncbi.nlm.nih.gov/books/NBK538335/; https://www.ncbi.nlm.nih.gov/books/NBK10863/",
+      "draft-0157": "Key and all distractors reference-screened; no material duplicate found in registered/batches/staging/embedded keyword and answer review. Original answer key and stem unchanged. Sources: https://www.nidcd.nih.gov/health/sudden-deafness"
+    },
+    "withheld_reasons": {
+      "draft-0155": "Material concept duplicate: embedded 66 (Rinne) and owner177-073 (Weber) plus draft-0009 and anat-revision-cranial-nerves-20261209-78/-79. Unilateral condition also under-specified in stem."
+    }
+  },
+  "questions": [
+    {
+      "id": "draft-0156",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "The organ of Corti, containing the sensory hair cells for hearing, is located in which structure?",
+      "o": [
+        "Scala media of the cochlea",
+        "Scala vestibuli",
+        "Middle-ear cavity",
+        "Semicircular duct ampulla"
+      ],
+      "a": 0,
+      "x": "The organ of Corti rests on the basilar membrane within the cochlear duct (scala media).",
+      "w": [
+        "The scala vestibuli is a perilymph-filled chamber above the vestibular membrane.",
+        "The middle-ear cavity contains the ossicles and air space, not the organ of Corti.",
+        "The semicircular duct ampulla houses the crista ampullaris for detection of angular acceleration, not the auditory organ of Corti."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Literature screen (2026-12-12, AI only; not clinician approval): https://www.ncbi.nlm.nih.gov/books/NBK538335/; https://www.ncbi.nlm.nih.gov/books/NBK10863/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0157",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has sudden sensorineural hearing loss developing over several hours. What is the most appropriate general approach?",
+      "o": [
+        "Urgent ENT assessment and prompt treatment consideration after excluding identifiable causes",
+        "Reassure and review after six months",
+        "Treat as cerumen impaction without otoscopy",
+        "Avoid audiometry because it delays diagnosis"
+      ],
+      "a": 0,
+      "x": "Sudden sensorineural hearing loss is an otologic emergency; prompt assessment, audiometry and timely treatment consideration are important because outcomes may depend on early intervention.",
+      "w": [
+        "A six-month delay risks missing a time-sensitive condition.",
+        "Cerumen impaction causes conductive loss and should not be presumed without examination.",
+        "Prompt pure-tone audiometry helps distinguish sensorineural from conductive hearing loss and must not be omitted."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Literature screen (2026-12-12, AI only; not clinician approval): https://www.nidcd.nih.gov/health/sudden-deafness",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    }
+  ]
+}

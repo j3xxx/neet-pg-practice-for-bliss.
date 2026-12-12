@@ -1,0 +1,129 @@
+{
+  "batch_id": "draft-multisubject-expansion-009-screened-pathology",
+  "subject": "Pathology",
+  "topic": "Recovered legacy practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-009-SCREENED-PATHOLOGY",
+  "audit": {
+    "source_path": "question-bank/batches/draft-multisubject-expansion-009.json",
+    "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist(s), psm, preclinical, clinical (not original authors)",
+    "review_scope": "Independent reference and overlap screening and repair of malformed explanations. Qualified medical review pending, practice only.",
+    "accepted_ids": [
+      "draft-0146",
+      "draft-0147",
+      "draft-0148"
+    ],
+    "review_notes": {
+      "draft-0146": "Reference-screened on 2026-12-12; original key retained and distractor rationales checked. Marked malignant cytology and disordered architecture support anaplasia; no matching tested fact found. References: https://www.gmch.gov.in/sites/default/files/documents/neoplasia2.pdf#page=24; https://seer.cancer.gov/archive/manuals/historic/training_aids.pdf#page=110; https://pmc.ncbi.nlm.nih.gov/articles/PMC7171462/. Not clinically approved; remains practice-only.",
+      "draft-0147": "Reference-screened on 2026-12-12; original key retained and distractor rationales checked. Classical p53 role verified; no matching tested fact found. References: https://www.medlineplus.gov/genetics/gene/tp53/; https://pmc.ncbi.nlm.nih.gov/articles/PMC4049238/; https://www.ncbi.nlm.nih.gov/books/NBK12538/; https://www.ncbi.nlm.nih.gov/books/NBK9840/; https://medlineplus.gov/genetics/gene/ret/. Not clinically approved; remains practice-only.",
+      "draft-0148": "Reference-screened on 2026-12-12; original key retained and distractor rationales checked. Classical model, not universal; distinct from rest15a-20261212-12 (RB binding E2F). References: https://pmc.ncbi.nlm.nih.gov/articles/PMC12201814/; https://pubmed.ncbi.nlm.nih.gov/16150895/; https://www.ncbi.nlm.nih.gov/books/NBK9894/. Not clinically approved; remains practice-only."
+    },
+    "withheld_reasons": {}
+  },
+  "questions": [
+    {
+      "id": "draft-0146",
+      "s": "Pathology",
+      "t": "Neoplasia",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A malignant tumour shows marked pleomorphism, hyperchromatic nuclei, atypical mitoses and loss of normal tissue architecture. These findings are collectively most consistent with:",
+      "o": [
+        "Anaplasia",
+        "Metaplasia",
+        "Dysplasia without invasion",
+        "Physiological hypertrophy"
+      ],
+      "a": 0,
+      "x": "Anaplasia describes lack of differentiation and is associated with pleomorphism, hyperchromasia, atypical mitoses and disordered architecture in malignant neoplasms.",
+      "w": [
+        "Metaplasia is a reversible change from one differentiated cell type to another.",
+        "Dysplasia can be premalignant; the described marked features in a malignant tumour indicate anaplasia.",
+        "Physiological hypertrophy refers to adaptive enlargement of existing cells, rather than loss of differentiation and atypical mitoses."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Reference screening: https://www.gmch.gov.in/sites/default/files/documents/neoplasia2.pdf#page=24; https://seer.cancer.gov/archive/manuals/historic/training_aids.pdf#page=110; https://pmc.ncbi.nlm.nih.gov/articles/PMC7171462/. Not clinically approved; remains practice-only.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0147",
+      "s": "Pathology",
+      "t": "Neoplasia",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which gene is classically called the guardian of the genome because it coordinates cell-cycle arrest, DNA repair and apoptosis after cellular stress?",
+      "o": [
+        "TP53",
+        "BCL2",
+        "MYC",
+        "RET"
+      ],
+      "a": 0,
+      "x": "TP53 encodes p53, which responds to cellular stress and DNA damage by regulating cell-cycle arrest, repair and apoptosis.",
+      "w": [
+        "BCL2 is anti-apoptotic and is implicated in some lymphomas.",
+        "MYC is a proto-oncogene that promotes growth and proliferation.",
+        "RET is a growth-factor signaling proto-oncogene, rather than the gene encoding the p53 stress-response protein."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Reference screening: https://www.medlineplus.gov/genetics/gene/tp53/; https://pmc.ncbi.nlm.nih.gov/articles/PMC4049238/; https://www.ncbi.nlm.nih.gov/books/NBK12538/; https://www.ncbi.nlm.nih.gov/books/NBK9840/; https://medlineplus.gov/genetics/gene/ret/. Not clinically approved; remains practice-only.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0148",
+      "s": "Pathology",
+      "t": "Neoplasia",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A tumour suppressor gene follows the classic two-hit hypothesis. What does this model propose?",
+      "o": [
+        "Both functional alleles generally need to be inactivated for loss of tumour-suppressor function",
+        "A single activating mutation in one allele always causes the same effect",
+        "Only mitochondrial DNA mutations can initiate cancer",
+        "Tumour suppressor genes act exclusively by stimulating angiogenesis"
+      ],
+      "a": 0,
+      "x": "Knudson's two-hit model proposes that both alleles of a tumour-suppressor gene are usually inactivated to abolish its growth-suppressive function; one hit may be inherited and the second acquired.",
+      "w": [
+        "The classic model concerns loss of function, not a single activating mutation.",
+        "Cancer development is not restricted to mitochondrial mutations.",
+        "Tumour suppressors generally restrain proliferation or promote apoptosis; their function is not confined to angiogenesis and is not exclusively proangiogenic."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Reference screening: https://pmc.ncbi.nlm.nih.gov/articles/PMC12201814/; https://pubmed.ncbi.nlm.nih.gov/16150895/; https://www.ncbi.nlm.nih.gov/books/NBK9894/. Not clinically approved; remains practice-only.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    }
+  ]
+}

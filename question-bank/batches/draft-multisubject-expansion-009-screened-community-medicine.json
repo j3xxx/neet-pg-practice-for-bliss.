@@ -1,0 +1,377 @@
+{
+  "batch_id": "draft-multisubject-expansion-009-screened-community-medicine",
+  "subject": "Community Medicine",
+  "topic": "Recovered legacy practice drafts",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-009-SCREENED-COMMUNITY-MEDICINE",
+  "audit": {
+    "source_path": "question-bank/batches/draft-multisubject-expansion-009.json",
+    "source_sha256": "b45dc362d877a6c5371206ea41c988ff8112a7de5153af2f47e2018ed0f87c5a",
+    "screened_on": "2026-12-12",
+    "screened_by": "Independent AI specialist(s), psm, preclinical, clinical (not original authors)",
+    "review_scope": "Independent reference and overlap screening and repair of malformed explanations. Qualified medical review pending, practice only.",
+    "accepted_ids": [
+      "draft-0128",
+      "draft-0130",
+      "draft-0131",
+      "draft-0132",
+      "draft-0133",
+      "draft-0134",
+      "draft-0135",
+      "draft-0136",
+      "draft-0137",
+      "draft-0139"
+    ],
+    "review_notes": {
+      "draft-0128": "Key and all four options screened against cited reference; retained original stem, options, answer key, and recovered first two distractor explanations. Added third and legitimate question type. Checked exact and material-paraphrase candidates against repository JSON batch/staging and embedded pool (5,268 rows excluding these 12 source IDs), no material duplicate identified. NIDDK Diabetes & Prediabetes Tests; FPG ≥126 requires confirmation: https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/diabetes/diabetes-prediabetes",
+      "draft-0130": "Key and all four options screened against cited reference; retained original stem, options, answer key, and recovered first two distractor explanations. Added third and legitimate question type. Checked exact and material-paraphrase candidates against repository JSON batch/staging and embedded pool (5,268 rows excluding these 12 source IDs), no material duplicate identified. WHO GHO prevalence of current tobacco use indicator tracks tobacco policy and links reduction to future NCD mortality: https://www.who.int/data/gho/data/indicators/indicator-details/gho/gho-tobacco-control-monitor-current-tobaccouse-tobaccosmoking-cigarrettesmoking-nonagestd-tobnonagestdcurr",
+      "draft-0131": "Key and all four options screened against cited reference; retained original stem, options, answer key, and recovered first two distractor explanations. Added third and legitimate question type. Checked exact and material-paraphrase candidates against repository JSON batch/staging and embedded pool (5,268 rows excluding these 12 source IDs), no material duplicate identified. WHO antenatal intervention schedule, includes routine blood tests and infection screening at first contact with BP every contact: https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/handbooks/programme-manager-s-handbook-mncah/recommendations-on-interventions-along-life-course/maternal",
+      "draft-0132": "Key and all four options screened against cited reference; retained original stem, options, answer key, and recovered first two distractor explanations. Added third and legitimate question type. Checked exact and material-paraphrase candidates against repository JSON batch/staging and embedded pool (5,268 rows excluding these 12 source IDs), no material duplicate identified. CDC NCHS observed infant and neonatal mortality definitions: https://data.cdc.gov/National-Center-for-Health-Statistics/NCHS-VSRR-Quarterly-provisional-estimates-for-infa/jqwm-z2g9 ; WHO GHO modeled IMR probability of death before age one: https://www.who.int/data/gho/data/indicators/indicator-details/GHO/infant-mortality-rate-%28probability-of-dying-between-birth-and-age-1-per-1000-live-births%29 ; WHO maternal mortality ratio: https://data.who.int/indicators/i/AC597B1 CDC vital-statistics observed IMR matches exam wording; WHO estimates are life-table probabilities, a measurement convention distinction.",
+      "draft-0133": "Key and all four options screened against cited reference; retained original stem, options, answer key, and recovered first two distractor explanations. Added third and legitimate question type. Checked exact and material-paraphrase candidates against repository JSON batch/staging and embedded pool (5,268 rows excluding these 12 source IDs), no material duplicate identified. AHA/AAP 2025 neonatal resuscitation guideline, see ventilatory support and chest compressions: https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation/",
+      "draft-0134": "Key and all four options screened against cited reference; retained original stem, options, answer key, and recovered first two distractor explanations. Added third and legitimate question type. Checked exact and material-paraphrase candidates against repository JSON batch/staging and embedded pool (5,268 rows excluding these 12 source IDs), no material duplicate identified. WHO TB continuum dashboard defines treatment success as cure or completion: https://data.who.int/dashboards/tuberculosis/people-notified-as-tb-case-but-not-successfully-treated",
+      "draft-0135": "Key and all four options screened against cited reference; retained original stem, options, answer key, and recovered first two distractor explanations. Added third and legitimate question type. Checked exact and material-paraphrase candidates against repository JSON batch/staging and embedded pool (5,268 rows excluding these 12 source IDs), no material duplicate identified. WHO TB consolidated module 4 care and support explains terminology and patient-centred adherence: https://hth-ksp.who.int/tb/consolidated-guidelines/treatment/module-4-treatment-and-care/content?id=2992 Current WHO terminology treatment support replaces historical DOT to emphasise patient-centred noncoercive care.",
+      "draft-0136": "Key and all four options screened against cited reference; retained original stem, options, answer key, and recovered first two distractor explanations. Added third and legitimate question type. Checked exact and material-paraphrase candidates against repository JSON batch/staging and embedded pool (5,268 rows excluding these 12 source IDs), no material duplicate identified. CDC Principles of Epidemiology, core functions, defines ongoing surveillance for action: https://stacks.cdc.gov/view/cdc/6914/cdc_6914_DS1.pdf?download-document-submit=Download#page=27",
+      "draft-0137": "Key and all four options screened against cited reference; retained original stem, options, answer key, and recovered first two distractor explanations. Added third and legitimate question type. Checked exact and material-paraphrase candidates against repository JSON batch/staging and embedded pool (5,268 rows excluding these 12 source IDs), no material duplicate identified. WHO vaccine vial monitor guidance, sections 1.1–1.2 distinguish heat from actual potency and freezing: https://iris.who.int/bitstream/handle/10665/67806/WHO_V-B_02.35_eng.pdf?sequence=1#page=9",
+      "draft-0139": "Key and all four options screened against cited reference; retained original stem, options, answer key, and recovered first two distractor explanations. Added third and legitimate question type. Checked exact and material-paraphrase candidates against repository JSON batch/staging and embedded pool (5,268 rows excluding these 12 source IDs), no material duplicate identified. CDC Vaccine Storage and Handling Toolkit July 2026, why cold chain matters: https://www.cdc.gov/vaccines/hcp/downloads/storage-handling-toolkit.pdf#page=7"
+    },
+    "withheld_reasons": {
+      "draft-0129": "Material paraphrase of draft-0098 (point prevalence at a specified time), also tested in draft-0079. Different disease example does not substantively distinguish the tested decision.",
+      "draft-0138": "Key hepatitis B is classically freeze-sensitive, but distractors specify reconstituted measles and yellow fever vaccines, not unopened lyophilised formulations. Source verifies freeze stability of measles/MR as supplied and hepatitis B freeze sensitivity but does not establish that these reconstituted products can be frozen. Do not imply they can; potentially ambiguous under product-specific storage requirements. Withhold rather than rewrite owner stem/options. WHO India handbook table 4.5: https://cdn.who.int/media/docs/default-source/searo/india/publications/immunization-handbook-107-198-part2.pdf#page=15"
+    }
+  },
+  "questions": [
+    {
+      "id": "draft-0128",
+      "s": "Community Medicine",
+      "t": "Non-communicable diseases",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 52-year-old man with no known diabetes attends a community screening camp. His fasting plasma glucose is 132 mg/dL on one occasion. What is the most appropriate next step in an asymptomatic person?",
+      "o": [
+        "Confirm the diagnosis with repeat testing on another day or an appropriate second test",
+        "Diagnose diabetes immediately from this single result",
+        "Start insulin without further assessment",
+        "Repeat the test only after five years"
+      ],
+      "a": 0,
+      "x": "In an asymptomatic person, a single abnormal result should generally be confirmed with repeat testing or a second diagnostic test unless hyperglycaemia is unequivocal.",
+      "w": [
+        "A single abnormal result in an asymptomatic person usually requires confirmation.",
+        "Insulin is not automatically indicated from one screening value; diagnosis and clinical assessment come first.",
+        "A result above the diagnostic threshold warrants further evaluation now, not a five-year delay."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Independent AI reference screening (2026-12-12): NIDDK Diabetes & Prediabetes Tests; FPG ≥126 requires confirmation: https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/diabetes/diabetes-prediabetes",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0130",
+      "s": "Community Medicine",
+      "t": "Non-communicable diseases",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A community intervention reduces tobacco use. Which outcome is the most appropriate intermediate indicator to assess before a measurable fall in cardiovascular mortality is expected?",
+      "o": [
+        "Prevalence of current tobacco use",
+        "Age-standardised cardiovascular mortality alone",
+        "All-cause life expectancy in the first month",
+        "Hospital bed occupancy"
+      ],
+      "a": 0,
+      "x": "Tobacco-use prevalence is a proximal behavioural outcome that can change before downstream cardiovascular events and mortality.",
+      "w": [
+        "Mortality is a distal outcome and may take years to reflect behavioural change.",
+        "Life expectancy is a long-term population measure, not a short-term intermediate indicator.",
+        "Hospital bed occupancy is influenced by many unrelated conditions and service factors and is not a specific measure of tobacco behaviour."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Independent AI reference screening (2026-12-12): WHO GHO prevalence of current tobacco use indicator tracks tobacco policy and links reduction to future NCD mortality: https://www.who.int/data/gho/data/indicators/indicator-details/gho/gho-tobacco-control-monitor-current-tobaccouse-tobaccosmoking-cigarrettesmoking-nonagestd-tobnonagestdcurr",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0131",
+      "s": "Community Medicine",
+      "t": "Maternal and child health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A pregnant woman attends her first antenatal visit at 10 weeks. Which intervention is an essential component of routine antenatal care from the outset?",
+      "o": [
+        "Screening for anaemia and relevant infections with counselling and follow-up",
+        "Waiting until labour to assess maternal haemoglobin",
+        "Routine antibiotic treatment for every pregnant woman",
+        "Avoiding assessment of blood pressure until the third trimester"
+      ],
+      "a": 0,
+      "x": "Early antenatal care includes assessment of maternal health, blood pressure, anaemia and relevant infections, along with counselling, preventive interventions and planned follow-up.",
+      "w": [
+        "Anaemia and infections should be identified early, not deferred until labour.",
+        "Antibiotics are prescribed for specific indications, not routinely for all pregnant women.",
+        "Blood pressure is measured at the first and subsequent antenatal contacts; waiting until the third trimester misses early assessment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Independent AI reference screening (2026-12-12): WHO antenatal intervention schedule, includes routine blood tests and infection screening at first contact with BP every contact: https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/handbooks/programme-manager-s-handbook-mncah/recommendations-on-interventions-along-life-course/maternal",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0132",
+      "s": "Community Medicine",
+      "t": "Maternal and child health",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which indicator is defined as the number of deaths of children under one year of age per 1,000 live births in a given period?",
+      "o": [
+        "Infant mortality rate",
+        "Neonatal mortality rate",
+        "Under-five mortality rate",
+        "Maternal mortality ratio"
+      ],
+      "a": 0,
+      "x": "Infant mortality rate uses deaths before the first birthday per 1,000 live births.",
+      "w": [
+        "Neonatal mortality is restricted to the first 28 completed days.",
+        "Under-five mortality includes deaths before age five.",
+        "The maternal mortality ratio counts maternal deaths that meet the definition per 100,000 live births, not deaths of infants per 1,000 live births."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Independent AI reference screening (2026-12-12): CDC NCHS observed infant and neonatal mortality definitions: https://data.cdc.gov/National-Center-for-Health-Statistics/NCHS-VSRR-Quarterly-provisional-estimates-for-infa/jqwm-z2g9 ; WHO GHO modeled IMR probability of death before age one: https://www.who.int/data/gho/data/indicators/indicator-details/GHO/infant-mortality-rate-%28probability-of-dying-between-birth-and-age-1-per-1000-live-births%29 ; WHO maternal mortality ratio: https://data.who.int/indicators/i/AC597B1",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0133",
+      "s": "Community Medicine",
+      "t": "Maternal and child health",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A newborn is not breathing after drying and stimulation. What is the immediate priority in basic newborn resuscitation?",
+      "o": [
+        "Provide effective positive-pressure ventilation when indicated",
+        "Begin chest compressions before establishing ventilation in every case",
+        "Administer intravenous antibiotics immediately",
+        "Delay intervention until the one-minute Apgar score is calculated"
+      ],
+      "a": 0,
+      "x": "For a newborn who remains apnoeic or gasping after initial steps, effective ventilation is the key initial resuscitation intervention; most neonatal bradycardia is related to inadequate ventilation.",
+      "w": [
+        "Ventilation is prioritised; compressions are considered only if the heart rate remains very low despite effective ventilation.",
+        "Antibiotics do not address immediate failure to breathe.",
+        "Resuscitation is based on breathing and heart rate, with ventilation initiated promptly when indicated rather than waiting for the Apgar score."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Independent AI reference screening (2026-12-12): AHA/AAP 2025 neonatal resuscitation guideline, see ventilatory support and chest compressions: https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0134",
+      "s": "Community Medicine",
+      "t": "National health programmes",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In programme evaluation, what is the main purpose of a treatment success indicator in tuberculosis control?",
+      "o": [
+        "To measure the proportion of notified patients who meet the programme-defined successful outcome",
+        "To measure only the number of diagnostic tests performed",
+        "To estimate the prevalence of diabetes in the same district",
+        "To count health facilities regardless of patient outcomes"
+      ],
+      "a": 0,
+      "x": "Treatment success is an outcome indicator that combines patients documented as cured and those who completed treatment, according to the applicable programme definitions.",
+      "w": [
+        "Diagnostic volume is a service-output measure, not treatment success.",
+        "Diabetes prevalence is unrelated to the TB treatment outcome.",
+        "The number of health facilities indicates service capacity, not whether patients are cured or complete treatment."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Independent AI reference screening (2026-12-12): WHO TB continuum dashboard defines treatment success as cure or completion: https://data.who.int/dashboards/tuberculosis/people-notified-as-tb-case-but-not-successfully-treated",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0135",
+      "s": "Community Medicine",
+      "t": "National health programmes",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "The principal public-health purpose of directly observed treatment support in tuberculosis care is to:",
+      "o": [
+        "Support adherence and help patients complete an effective treatment regimen",
+        "Replace microbiological diagnosis",
+        "Prevent the need for drug-susceptibility testing in all patients",
+        "Allow treatment to stop as soon as symptoms improve"
+      ],
+      "a": 0,
+      "x": "Treatment support aims to help patients adhere to and complete an appropriate regimen, while care should remain patient-centred and address barriers to adherence.",
+      "w": [
+        "Treatment support does not replace diagnostic confirmation.",
+        "Drug-susceptibility testing remains important when indicated; support does not remove that need.",
+        "Clinical improvement alone is not evidence of adequate completion; treatment support helps patients take prescribed doses for the recommended regimen."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Independent AI reference screening (2026-12-12): WHO TB consolidated module 4 care and support explains terminology and patient-centred adherence: https://hth-ksp.who.int/tb/consolidated-guidelines/treatment/module-4-treatment-and-care/content?id=2992",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0136",
+      "s": "Community Medicine",
+      "t": "National health programmes",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A surveillance system routinely collects, analyses and interprets health data and disseminates findings to those who need to act. This describes:",
+      "o": [
+        "Public-health surveillance",
+        "A one-time prevalence survey only",
+        "Clinical audit of a single physician",
+        "Randomised allocation"
+      ],
+      "a": 0,
+      "x": "Public-health surveillance is the ongoing systematic collection, analysis, interpretation and dissemination of health data for public-health action.",
+      "w": [
+        "A one-time survey is not ongoing surveillance.",
+        "A clinical audit evaluates care against standards in a defined service.",
+        "Randomised allocation assigns participants to study groups and is not a routine public-health monitoring and reporting process."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Independent AI reference screening (2026-12-12): CDC Principles of Epidemiology, core functions, defines ongoing surveillance for action: https://stacks.cdc.gov/view/cdc/6914/cdc_6914_DS1.pdf?download-document-submit=Download#page=27",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0137",
+      "s": "Community Medicine",
+      "t": "Immunisation and cold chain",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A vaccine vial monitor (VVM) on a vaccine vial primarily provides information about:",
+      "o": [
+        "Cumulative heat exposure of the vaccine vial",
+        "Whether the vaccine has been frozen",
+        "The exact number of viable organisms remaining",
+        "Whether the vial has been contaminated by bacteria"
+      ],
+      "a": 0,
+      "x": "A VVM changes colour in response to cumulative heat exposure and helps determine whether the vial has experienced excessive heat.",
+      "w": [
+        "A VVM does not directly detect freezing; freeze-sensitive vaccines require other safeguards and monitoring.",
+        "It does not quantify viable organisms.",
+        "The VVM contains heat-sensitive indicator material; it cannot detect bacterial contamination of the product."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Independent AI reference screening (2026-12-12): WHO vaccine vial monitor guidance, sections 1.1–1.2 distinguish heat from actual potency and freezing: https://iris.who.int/bitstream/handle/10665/67806/WHO_V-B_02.35_eng.pdf?sequence=1#page=9",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    },
+    {
+      "id": "draft-0139",
+      "s": "Community Medicine",
+      "t": "Immunisation and cold chain",
+      "d": "Easy",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "The main purpose of maintaining the recommended cold chain for vaccines is to:",
+      "o": [
+        "Preserve vaccine potency from manufacture through administration",
+        "Sterilise vaccines immediately before use",
+        "Increase the antigen dose in each vial",
+        "Prevent all adverse events following immunisation"
+      ],
+      "a": 0,
+      "x": "The cold chain maintains recommended temperature conditions to preserve vaccine potency until administration.",
+      "w": [
+        "Cold storage does not sterilise a vaccine.",
+        "Temperature control does not increase the antigen dose.",
+        "Temperature control reduces avoidable loss of potency but cannot prevent every adverse event following immunisation, including reactions to a correctly stored vaccine."
+      ],
+      "question_type": "one_liner",
+      "source_type": "original",
+      "source_reference": "Original AI-authored supplementary practice draft aligned to standard medical concepts and the NEET PG MBBS-level curriculum. Independently written; not copied from textbook passages, exam recalls or coaching banks. Requires qualified medical review. Independent AI reference screening (2026-12-12): CDC Vaccine Storage and Handling Toolkit July 2026, why cold chain matters: https://www.cdc.gov/vaccines/hcp/downloads/storage-handling-toolkit.pdf#page=7",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-07"
+    }
+  ]
+}
