@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 2693,
+  "draft_candidates": 2700,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -794,6 +794,30 @@
       "permission_verified": false,
       "medical_review_status": "pending",
       "question_count": 6
+    },
+    {
+      "batch_id": "draft-clinical-psychosis-20261210-1923-screened",
+      "path": "question-bank/batches/draft-clinical-psychosis-20261210-1923-screened.json",
+      "subject": "Psychiatry",
+      "topic": "Schizophrenia and psychotic disorders",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 5,
+      "source_sha256": "e9e47102520bc9a3991835b4ebe66028831ee7838bb6ce986521b06c1719d418"
+    },
+    {
+      "batch_id": "draft-clinical-psychosis-20261210-0227-screened",
+      "path": "question-bank/batches/draft-clinical-psychosis-20261210-0227-screened.json",
+      "subject": "Psychiatry",
+      "topic": "Schizophrenia and psychotic disorders",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 2,
+      "source_sha256": "150179105d89f7de3b7eeb7b3fdcda8d2beda992f4c5ead6955e5ad6863df474"
     }
   ],
   "policy": {
@@ -812,7 +836,7 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 2836,
+  "unique_practice_questions": 2843,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
