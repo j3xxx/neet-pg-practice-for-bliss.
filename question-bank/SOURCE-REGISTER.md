@@ -64,3 +64,30 @@ For each third-party licence, record licensor legal name, proof of ownership/aut
 - `staging/draft-anatomy-gi-owner-20261211-a.json` — SHA-256 `27fd0869463568280930c8fc96952bb5a7d0793bdb727fb84e71d645f109b282`. All ten stems and keyed option texts match existing `anat-gi-bulk-20261211-003` through `-012`. Retain the active IDs and the untouched source, no duplicate registration.
 - `staging/owner-physiology-005-dedup-20261209.json` — SHA-256 `e8fc8df668665aec575c8744a1b2e30cd4911d4650fb9b3a23a89e2528749fbd`. All fifteen stems and keyed option texts match `phys-owner100-20261209-` IDs with suffixes 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0088, 0089, 0091, 0092, 0093, 0094, 0096 and 0097. Keep the existing registered IDs, preserve staging and its pending rights status.
 - `staging/draft-clinical-mood-20261211-0826.json` — SHA-256 `2acf7e635449085aae78c236f0ed654b49053e15efa78dab71326adb9bc9724a`. Eight overlapping learning objectives, in source item order: `psy-original-20261212-jkv-023`, `-024`, `-025`, `psy-original-20261212-b2-022`, `psy-original-20261212-jkv-088`, `psy-original-20261212-b2-087`, `-030`, `-021`. Item 6 reverses the question/answer direction but repeats the lamotrigine serious rash/titration concept. Hold all eight outside the registered bank. This is a duplicate decision, not medical approval or an independent medical audit.
+
+- 2026-12-12 targeted post-import audit: `draft-community-infectious-epi-pdf-023.json` pre-edit SHA-256 b388330d45315bdab2e763a5718cbd7b37ca0cabfdaa25ba567dbf9a1590876d. Q71 now distinguishes classical particle-size teaching from WHO 2024 continuum terminology; Q78 specifies WHO 2024 HIV PEP timing and avoids unsupported absolute claims about viral integration. Original IDs, answer positions and practice-only status preserved. Two corrected items, zero new questions; no qualified medical approval.
+
+## Targeted registered-bank paraphrase triage (2026-12-12)
+
+Fast Engine emitted 21 pre-existing pair warnings on base `a26a9e3304e08feda4e4bf115a7cee6c564343d0`. Manual stem/key review found 17 material-overlap pairs, representing 16 potentially redundant IDs (one three-item cluster), and four distinct objectives. This is limited to the emitted warning set, not exhaustive semantic deduplication. Retain existing active IDs pending a progress-safe canonicalization; the current manifest total is a distinct-stem count, not distinct learning objectives.
+
+| Candidate ID | Existing counterpart |
+|---|---|
+| draft-0108 | draft-0080 |
+| anat-head-neck-pdf-097 | anat-neuro-pdf-050 |
+| anat-abdomen-pdf-044 | draft-0069 |
+| anat-revision-cranial-nerves-20261209-98 | anat-neuro-pdf-002 |
+| owner-pack-anat-pdf-01-153 | anat-neuro-pdf-050 (also anat-head-neck-pdf-097) |
+| owner-pack-anat-pdf-01-161 | anat-neuro-pdf-095 |
+| owner-pack-anat-pdf-03-090 | anat-revision-embryology-20261209-83 |
+| owner-pack-anat-pdf-04-028 | anat-upper-pdf-028 |
+| owner-pack-anat-pdf-04-029 | anat-upper-pdf-029 |
+| owner-pack-anat-pdf-04-030 | anat-upper-pdf-030 |
+| owner-pack-anat-pdf-05-004 | anat-cubital-pdf-004 |
+| owner-pack-anat-pdf-05-016 | anat-cubital-pdf-016 |
+| owner-pack-anat-pdf-05-090 | anat-upper-pdf-090 |
+| owner-pack-anat-pdf-06-070 | anat-upper-pdf-040 |
+| owner-pack-anat-pdf-06-098 | anat-cuff-pdf-042 |
+| owner-pack-anat-pdf-19-047 | anat-revision-embryology-20261209-33 |
+
+Distinct objectives despite shared answers: anat-shoulder-pdf-011 vs -007 (infraspinatus vs supraspinatus); anat-oian-20261209-044 vs -024 (extensor vs flexor pollicis longus); owner-pack-anat-pdf-06-003 vs anat-shoulder-pdf-015 (deltoid vs teres minor); owner-pack-anat-pdf-06-043 vs -039 (rhomboid major vs minor). No records deleted or altered by this overlap triage.

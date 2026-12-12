@@ -635,23 +635,23 @@
       "e": [
         "NEET PG"
       ],
-      "q": "A 34-year-old healthcare worker enters the room of a patient with active cavitary pulmonary tuberculosis without an N95 respirator. Which physical characteristic distinguishes **airborne (droplet nuclei)** transmission of Mycobacterium tuberculosis from **large droplet** transmission of Neisseria meningitidis?",
+      "q": "A healthcare worker enters a room occupied by a patient with infectious pulmonary tuberculosis without a respirator. Which transmission mechanism explains the need for airborne precautions?",
       "o": [
-        "Droplet nuclei are <5 μm in diameter, remain suspended in air currents for prolonged periods, and travel >2 meters",
-        "Droplet nuclei are >100 μm and fall to the floor within 1 meter",
-        "Large respiratory droplets require negative-pressure airborne isolation rooms",
-        "Airborne transmission occurs solely through direct skin contact"
+        "Infectious respiratory particles can remain suspended and be inhaled, including at a distance",
+        "All infectious particles immediately settle within one metre",
+        "Transmission requires direct skin contact",
+        "Transmission is possible only when visible droplets land directly on the skin"
       ],
       "a": 0,
-      "x": "Evaporated droplet nuclei (<5 μm) remain aerosolized over time and distance, requiring N95 respirators and negative-pressure airborne infection isolation rooms (AIIR).",
+      "x": "Infectious pulmonary TB can spread through inhalation of particles in the air. Conventional teaching often describes droplet nuclei as smaller than 5 micrometres; WHO 2024 guidance recognizes a continuum of particle sizes and does not assign a universal size or distance cutoff. Airborne precautions include appropriate environmental controls and fit-tested respiratory protection.",
       "w": [
-        "Particles >5–10 μm behave as large droplets that settle rapidly within ~1–2 meters.",
-        "Large droplet infections (meningococcus, pertussis, influenza) require surgical masks and droplet precautions rather than negative-pressure rooms.",
-        "Direct skin contact defines contact transmission, not airborne spread."
+        "Particles can remain suspended; distance and duration depend on ventilation and other conditions.",
+        "Direct skin contact is not the characteristic route of pulmonary TB transmission.",
+        "Inhalation does not require visible droplets or direct deposition on skin."
       ],
       "question_type": "conceptual",
       "source_type": "original",
-      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q71",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q71 | Current source screen 2026-12-12: WHO 2024 respiratory terminology https://www.who.int/news/item/18-04-2024-leading-health-agencies-outline-updated-terminology-for-pathogens-that-transmit-through-the-air; CDC TB control https://www.cdc.gov/tb-healthcare-settings/hcp/infection-control/; CDC meningococcal precautions https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/meningococcal-disease.html",
       "rights_status": "original",
       "permission_verified": true,
       "author": "User-supplied practice bank",
@@ -852,23 +852,23 @@
       "e": [
         "NEET PG"
       ],
-      "q": "A surgical resident sustains a deep hollow-bore needlestick injury from a patient with known untreated HIV infection. Within what optimal window should 3-drug HIV Post-Exposure Prophylaxis (PEP) be initiated, and for what duration?",
+      "q": "A surgical resident sustains a deep hollow-bore needlestick injury from a patient with known untreated HIV infection. According to WHO 2024 guidance, when should HIV post-exposure prophylaxis (PEP) be started and for how long?",
       "o": [
-        "Within 2 hours (and no later than 72 hours) for 28 days",
+        "As soon as possible, preferably within 24 hours and no later than 72 hours, for 28 days",
         "Within 7 days for 14 days",
         "Only after waiting 4 weeks for a repeat ELISA",
         "Single-dose stat regimen repeated at Day 14"
       ],
       "a": 0,
-      "x": "HIV PEP (e.g., Tenofovir + Lamivudine + Dolutegravir under NACO guidelines) should begin as soon as possible—ideally within 2 hours and strictly within 72 hours of exposure—and continue for 28 days.",
+      "x": "WHO recommends prompt assessment and initiation of PEP after an eligible HIV exposure, ideally during the first 24 hours and no later than 72 hours. Three antiretroviral drugs are preferred, with a 28-day course. Earlier initiation is better; do not wait for a later time window.",
       "w": [
-        "Starting beyond 72 hours is ineffective because viral integration has already occurred, and 14 days is inadequate.",
-        "Waiting 4 weeks forfeits the window to abort systemic HIV infection.",
-        "Continuous daily antiretroviral suppression for 28 days is required."
+        "Seven days is outside the standard initiation window and the recommended course is 28 days.",
+        "Delay for repeat serology would miss the recommended initiation window.",
+        "PEP is a continuous prescribed course, not an isolated dose."
       ],
       "question_type": "conceptual",
       "source_type": "original",
-      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q78",
+      "source_reference": "User-supplied Health Indicators & Infectious Disease Epidemiology PDF, Q78 | Current source screen 2026-12-12: WHO 2024 HIV PEP guidelines https://www.who.int/publications/i/item/9789240095137",
       "rights_status": "original",
       "permission_verified": true,
       "author": "User-supplied practice bank",
