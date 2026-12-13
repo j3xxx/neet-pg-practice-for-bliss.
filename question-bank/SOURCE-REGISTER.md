@@ -248,3 +248,35 @@ Base main `11346acfd0812084ef89f6bdb9330ff0338a1c79`; source `question-bank/batc
 The remaining ten have original options retained: Cubital fossa `owner-pack-anat-pdf-05-008` (key 3), `05-009` (1), `05-010` (1), `05-012` (2), `05-029` (0); Rotator cuff `owner-pack-anat-pdf-07-062` (2), `07-063` (0), `07-083` (1), `07-084` (3), `07-085` (0). The short fossa-context stems are retained because their explicit topic is shown in practice; no diagnosis inferred from a single test. Reference URLs appended per item; sources include https://www.ncbi.nlm.nih.gov/books/NBK459250/?report=printable and https://pmc.ncbi.nlm.nih.gov/articles/PMC9205326/ (cubital floor, contents and usual partial aponeurosis protection, including variation); https://www.ncbi.nlm.nih.gov/books/NBK448120/, https://www.ncbi.nlm.nih.gov/books/NBK537148/?report=printable, https://teachmeanatomy.info/back/muscles/superficial/ and https://www.ncbi.nlm.nih.gov/books/NBK441844/?report=classic (muscle-specific actions, scapular motion and cuff stability); https://www.ncbi.nlm.nih.gov/books/NBK559151/ and https://www.ncbi.nlm.nih.gov/books/NBK459125/ (clinical nerve localisation and shoulder dislocation).
 
 All 335 source rows retained, exact explanation-placeholder count decreases 155→140. No new questions, clinician approval, rights changes, mock promotion or application change. PDF export remains subject to existing rights gate. Original content is recoverable from above immutable base blob.
+
+## Additional Cubital Fossa and Rotator Cuff rationale completion (2026-12-13 IST)
+
+Base main `aa6102e27e166d6a2039ac63862c8402755409f9`; source `question-bank/batches/draft-owner-anatomy-full-pack-distinct.json`, original blob `cc1ed4ef109977c04a0a02df6c0166f63f1e079e`, SHA-256 `06f1c7295d1e06fdb2c45c599df0a6b397025c2b7b7453e9707def1e1013799b`. Two independent AI reference-screening specialists reviewed existing owner-authorized practice questions (15 Cubital Fossa and 10 Rotator Cuff). No new items; all 25 original stems, options, correct-answer positions, IDs, topic tags, source page references and rights/medical metadata preserved. Added 25 missing correct-answer explanations and 75 missing distractor explanations in original answer order. The usual inclusive description of cubital fossa includes the radial nerve at its lateral margin; item 05-021 explicitly acknowledges anatomical descriptions treating it as a border structure. No qualified medical approval inferred.
+
+- `owner-pack-anat-pdf-05-001` (key 3): https://www.ncbi.nlm.nih.gov/books/NBK459250/?report=printable, https://teachmeanatomy.info/upper-limb/areas/cubital-fossa/.
+- `owner-pack-anat-pdf-05-002` (key 3): https://www.ncbi.nlm.nih.gov/sites/books/NBK551674/, https://teachmeanatomy.info/upper-limb/areas/cubital-fossa/.
+- `owner-pack-anat-pdf-05-003` (key 1): https://www.ncbi.nlm.nih.gov/books/NBK459250/?report=printable, https://www.ncbi.nlm.nih.gov/sites/books/NBK551674/.
+- `owner-pack-anat-pdf-05-005` (key 1): https://teachmeanatomy.info/upper-limb/areas/cubital-fossa/, https://www.ncbi.nlm.nih.gov/sites/books/NBK551674/.
+- `owner-pack-anat-pdf-05-006` (key 3): https://teachmeanatomy.info/upper-limb/areas/cubital-fossa/, https://teachmeanatomy.info/upper-limb/muscles/upper-arm/.
+- `owner-pack-anat-pdf-05-013` (key 3): https://teachmeanatomy.info/upper-limb/areas/cubital-fossa/, https://teachmeanatomy.info/upper-limb/muscles/upper-arm/, https://www.ncbi.nlm.nih.gov/books/NBK580487/, https://www.ncbi.nlm.nih.gov/sites/books/NBK539761/.
+- `owner-pack-anat-pdf-05-014` (key 0): https://teachmeanatomy.info/upper-limb/areas/cubital-fossa/, https://www.ncbi.nlm.nih.gov/books/NBK538494/, https://www.ncbi.nlm.nih.gov/sites/books/NBK547735/.
+- `owner-pack-anat-pdf-05-015` (key 3): https://teachmeanatomy.info/upper-limb/areas/cubital-fossa/, https://www.ncbi.nlm.nih.gov/sites/books/NBK547735/.
+- `owner-pack-anat-pdf-05-018` (key 1): https://teachmeanatomy.info/upper-limb/areas/cubital-fossa/, https://www.ncbi.nlm.nih.gov/sites/books/NBK551674/, https://www.ncbi.nlm.nih.gov/sites/books/NBK547735/.
+- `owner-pack-anat-pdf-05-020` (key 3): https://www.ncbi.nlm.nih.gov/sites/books/NBK551674/, https://teachmeanatomy.info/upper-limb/areas/cubital-fossa/, https://www.ncbi.nlm.nih.gov/sites/books/NBK547735/.
+- `owner-pack-anat-pdf-05-021` (key 1): https://teachmeanatomy.info/upper-limb/areas/cubital-fossa/, https://www.ncbi.nlm.nih.gov/sites/books/NBK547735/, https://www.ncbi.nlm.nih.gov/books/NBK459250/?report=printable.
+- `owner-pack-anat-pdf-05-022` (key 2): https://www.ncbi.nlm.nih.gov/sites/books/NBK547735/, https://www.ncbi.nlm.nih.gov/books/NBK554514/, https://teachmeanatomy.info/upper-limb/areas/cubital-fossa/.
+- `owner-pack-anat-pdf-05-023` (key 2): https://teachmeanatomy.info/upper-limb/areas/cubital-fossa/, https://teachmeanatomy.info/upper-limb/muscles/upper-arm/, https://pmc.ncbi.nlm.nih.gov/articles/PMC11562466/, https://www.ncbi.nlm.nih.gov/books/NBK538490/, https://www.ncbi.nlm.nih.gov/books/NBK536975/.
+- `owner-pack-anat-pdf-05-024` (key 2): https://teachmeanatomy.info/upper-limb/muscles/upper-arm/, https://www.ncbi.nlm.nih.gov/sites/books/NBK551674/, https://www.ncbi.nlm.nih.gov/sites/books/NBK551630/.
+- `owner-pack-anat-pdf-05-025` (key 1): https://teachmeanatomy.info/upper-limb/muscles/upper-arm/, https://www.ncbi.nlm.nih.gov/books/NBK459250/?report=printable, https://pubmed.ncbi.nlm.nih.gov/17545433/.
+- `owner-pack-anat-pdf-07-065` (key 0): https://pmc.ncbi.nlm.nih.gov/articles/PMC8111677/, https://pubmed.ncbi.nlm.nih.gov/8504601/, https://www.ncbi.nlm.nih.gov/books/NBK538494/.
+- `owner-pack-anat-pdf-07-068` (key 3): https://pmc.ncbi.nlm.nih.gov/articles/PMC10356675/, https://pmc.ncbi.nlm.nih.gov/articles/PMC6251069/, https://www.ncbi.nlm.nih.gov/books/NBK441844/, https://www.ncbi.nlm.nih.gov/books/NBK580487/.
+- `owner-pack-anat-pdf-07-072` (key 0): https://www.ncbi.nlm.nih.gov/books/NBK441844/, https://pmc.ncbi.nlm.nih.gov/articles/PMC6251069/, https://www.ncbi.nlm.nih.gov/books/NBK580487/.
+- `owner-pack-anat-pdf-07-073` (key 1): https://www.ncbi.nlm.nih.gov/books/NBK441844/.
+- `owner-pack-anat-pdf-07-074` (key 3): https://www.ncbi.nlm.nih.gov/books/NBK580487/, https://www.ncbi.nlm.nih.gov/books/NBK441844/.
+- `owner-pack-anat-pdf-07-075` (key 2): https://www.ncbi.nlm.nih.gov/books/NBK580487/, https://www.ncbi.nlm.nih.gov/books/NBK537324/?report=classic.
+- `owner-pack-anat-pdf-07-078` (key 0): https://pmc.ncbi.nlm.nih.gov/articles/PMC8111677/, https://pmc.ncbi.nlm.nih.gov/articles/PMC5400211/.
+- `owner-pack-anat-pdf-07-080` (key 2): https://www.ncbi.nlm.nih.gov/books/NBK459125/?report=classic, https://www.ncbi.nlm.nih.gov/sites/books/NBK537018/.
+- `owner-pack-anat-pdf-07-081` (key 2): https://www.ncbi.nlm.nih.gov/books/NBK441844/.
+- `owner-pack-anat-pdf-07-082` (key 2): https://www.ncbi.nlm.nih.gov/books/NBK441844/.
+
+All 335 rows retained; exact placeholder-bearing records decrease 140→115. Practice-only status unchanged; no manifest, app, permissions, timed mock or export rights change.
