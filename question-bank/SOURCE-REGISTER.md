@@ -368,3 +368,50 @@ Base main `beccde624fdf2dbe6a39bcbc2a5aaa86d18f3ceb`; source `question-bank/batc
 - `owner-pack-anat-pdf-07-037` (key 1): https://www.ncbi.nlm.nih.gov/books/NBK531473/, https://www.ncbi.nlm.nih.gov/sites/books/NBK539895/?report=reader, https://www.ncbi.nlm.nih.gov/sites/books/NBK518994/.
 
 All 335 rows retained; exact placeholder-bearing records decrease 86→41. No mock promotion, rights or manifest/app change. Separate outstanding duplicate/context audit: 04-022 is an incomplete stem referring to the cubital fossa per original 04-021; existing anat-upper-pdf-022 has identical key/options with a complete stem and explanations. Also overlaps 05-006. Do not rewrite it as a duplicate or delete the original; needs a reviewed history-preserving disposition. No change to 04-022 in this batch.
+
+## Final scoped Upper Limb placeholder repair (2026-12-13 IST)
+
+Base main `cd8a9e0aed921847519ab22d1581e2a96f7710d8`; source `question-bank/batches/draft-owner-anatomy-full-pack-distinct.json`, original blob `b7c8c9128ca91f91332dced0c8f002d37e5ded6d`, SHA-256 `996c5080d76b40c2849b61b014d79cf7dfe77031f7f6f8d5a62f3601bda6e79d`. Five independent AI reference-screening specialists reviewed 40 existing owner-authorized practice records, including 35 normally active and five retained for history/fallback (same-filter dedup). Added 39 missing correct-answer explanations, expanded 1 prior correct rationales preserving their original text, and supplied 120 distractor explanations in original option order. All IDs, correct-answer indices/text, rights/medical metadata, topic tags and original page references are unchanged. 06-087 replaces the long-thoracic distractor (also at risk in flap surgery) with dorsal scapular; source https://www.ncbi.nlm.nih.gov/sites/books/NBK564377/?report=reader. 05-100 removes stray PDF footer only. 04-077 clarifies the paired spinal roots rather than singular root. No medical approval inferred.
+
+- `owner-pack-anat-pdf-04-001` (key 3): https://www.ncbi.nlm.nih.gov/sites/books/NBK547735/?report=reader, https://www.ncbi.nlm.nih.gov/sites/books/NBK539895/.
+- `owner-pack-anat-pdf-04-028` (key 2): https://www.ncbi.nlm.nih.gov/books/NBK531473/?report=printable, https://www.ncbi.nlm.nih.gov/books/NBK554335/.
+- `owner-pack-anat-pdf-04-029` (key 0): https://www.ncbi.nlm.nih.gov/books/NBK526056/, https://pmc.ncbi.nlm.nih.gov/articles/PMC10613850/.
+- `owner-pack-anat-pdf-04-030` (key 3): https://www.ncbi.nlm.nih.gov/books/NBK531473/?report=printable, https://www.ncbi.nlm.nih.gov/books/NBK554335/, https://www.ncbi.nlm.nih.gov/books/NBK532942/.
+- `owner-pack-anat-pdf-04-077` (key 1): https://www.ncbi.nlm.nih.gov/sites/books/NBK551629/, https://www.merckmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-reflexes.
+- `owner-pack-anat-pdf-04-088` (key 0): https://www.ncbi.nlm.nih.gov/sites/books/NBK539895/, https://pmc.ncbi.nlm.nih.gov/articles/PMC10342334/, https://www.ncbi.nlm.nih.gov/books/NBK535396/, https://www.ncbi.nlm.nih.gov/sites/books/NBK547735/?report=reader.
+- `owner-pack-anat-pdf-05-004` (key 1): https://www.ncbi.nlm.nih.gov/sites/books/NBK551674/, https://www.ncbi.nlm.nih.gov/sites/books/NBK545260/.
+- `owner-pack-anat-pdf-05-016` (key 3): https://www.ncbi.nlm.nih.gov/sites/books/NBK551674/, https://www.ncbi.nlm.nih.gov/books/NBK555929/, https://www.ncbi.nlm.nih.gov/books/NBK535396/.
+- `owner-pack-anat-pdf-05-076` (key 3): https://www.ncbi.nlm.nih.gov/books/NBK562238/, https://www.ncbi.nlm.nih.gov/sites/books/NBK507915/table/article-30534.table2/.
+- `owner-pack-anat-pdf-05-077` (key 1): https://www.ncbi.nlm.nih.gov/books/NBK562238/, https://www.ncbi.nlm.nih.gov/sites/books/NBK507915/table/article-30534.table2/.
+- `owner-pack-anat-pdf-05-081` (key 2): https://www.ncbi.nlm.nih.gov/books/NBK459250/, https://pmc.ncbi.nlm.nih.gov/articles/PMC9622221/.
+- `owner-pack-anat-pdf-05-082` (key 2): https://www.ncbi.nlm.nih.gov/books/NBK459250/, https://www.ncbi.nlm.nih.gov/sites/books/NBK547735/?report=classic, https://www.ncbi.nlm.nih.gov/sites/books/NBK551614/.
+- `owner-pack-anat-pdf-05-083` (key 1): https://www.ncbi.nlm.nih.gov/sites/books/NBK534199/, https://pubmed.ncbi.nlm.nih.gov/20941711/, https://www.ncbi.nlm.nih.gov/sites/books/NBK547735/?report=classic.
+- `owner-pack-anat-pdf-05-085` (key 0): https://www.ncbi.nlm.nih.gov/books/NBK459250/, https://www.ncbi.nlm.nih.gov/books/NBK138665/, https://pubmed.ncbi.nlm.nih.gov/20941711/.
+- `owner-pack-anat-pdf-05-086` (key 0): https://www.ncbi.nlm.nih.gov/books/NBK459250/, https://www.ncbi.nlm.nih.gov/sites/books/NBK551674/?report=classic.
+- `owner-pack-anat-pdf-05-087` (key 1): https://www.ncbi.nlm.nih.gov/books/NBK459250/, https://www.ncbi.nlm.nih.gov/sites/books/NBK551674/?report=classic, https://www.ncbi.nlm.nih.gov/sites/books/NBK551614/.
+- `owner-pack-anat-pdf-05-088` (key 0): https://www.ncbi.nlm.nih.gov/books/NBK459250/, https://www.ncbi.nlm.nih.gov/sites/books/NBK551674/?report=classic, https://www.ncbi.nlm.nih.gov/sites/books/NBK536975/?report=reader.
+- `owner-pack-anat-pdf-05-095` (key 2): https://www.ncbi.nlm.nih.gov/books/NBK541046/, https://www.ncbi.nlm.nih.gov/books/NBK537304/, https://www.ncbi.nlm.nih.gov/sites/books/NBK547735/?report=classic.
+- `owner-pack-anat-pdf-05-097` (key 0): https://www.ncbi.nlm.nih.gov/sites/books/NBK551614/, https://www.ncbi.nlm.nih.gov/books/NBK538494/, https://pubmed.ncbi.nlm.nih.gov/22971623/.
+- `owner-pack-anat-pdf-05-098` (key 0): https://www.ncbi.nlm.nih.gov/sites/books/NBK551614/, https://www.ncbi.nlm.nih.gov/books/NBK538494/.
+- `owner-pack-anat-pdf-05-099` (key 0): https://www.ncbi.nlm.nih.gov/books/NBK542175/, https://pubmed.ncbi.nlm.nih.gov/19032757/, https://pmc.ncbi.nlm.nih.gov/articles/PMC9622221/.
+- `owner-pack-anat-pdf-05-100` (key 0): https://www.ncbi.nlm.nih.gov/books/NBK459250/, https://www.ncbi.nlm.nih.gov/sites/books/NBK551674/?report=classic, https://www.ncbi.nlm.nih.gov/books/NBK138665/.
+- `owner-pack-anat-pdf-06-081` (key 2): https://www.ncbi.nlm.nih.gov/books/NBK538309/, https://www.ncbi.nlm.nih.gov/books/NBK546633/?report=classic.
+- `owner-pack-anat-pdf-06-082` (key 2): https://www.ncbi.nlm.nih.gov/books/NBK538309/, https://www.ncbi.nlm.nih.gov/books/NBK546633/?report=classic.
+- `owner-pack-anat-pdf-06-083` (key 1): https://www.ncbi.nlm.nih.gov/sites/books/NBK538319/?report=classic, https://www.ncbi.nlm.nih.gov/sites/books/NBK518994/, https://pmc.ncbi.nlm.nih.gov/articles/PMC9350558/.
+- `owner-pack-anat-pdf-06-084` (key 3): https://pmc.ncbi.nlm.nih.gov/articles/PMC9350558/, https://www.ncbi.nlm.nih.gov/books/NBK538319/?report=printable, https://www.ncbi.nlm.nih.gov/sites/books/NBK537216/table/article-32133.table1/?report=objectonly.
+- `owner-pack-anat-pdf-06-085` (key 0): https://www.ncbi.nlm.nih.gov/books/NBK448120/?report=printable, https://www.ncbi.nlm.nih.gov/books/NBK537216/table/article-32133.table1/, https://www.ncbi.nlm.nih.gov/sites/books/NBK534836/?report=reader, https://ncbi.nlm.nih.gov/sites/books/NBK532942/?report=classic.
+- `owner-pack-anat-pdf-06-086` (key 0): https://pmc.ncbi.nlm.nih.gov/articles/PMC10870804/, https://www.ncbi.nlm.nih.gov/books/NBK541046/, https://www.ncbi.nlm.nih.gov/sites/books/NBK546633/.
+- `owner-pack-anat-pdf-06-087` (key 1): https://www.ncbi.nlm.nih.gov/sites/books/NBK564377/?report=reader, https://www.ncbi.nlm.nih.gov/books/NBK448120/?report=printable, https://www.ncbi.nlm.nih.gov/sites/books/NBK459343/, https://www.ncbi.nlm.nih.gov/sites/books/NBK546633/.
+- `owner-pack-anat-pdf-06-088` (key 0): https://www.ncbi.nlm.nih.gov/sites/books/NBK546633/, https://www.ncbi.nlm.nih.gov/sites/books/NBK534836/?report=reader, https://www.ncbi.nlm.nih.gov/books/NBK538319/?report=printable.
+- `owner-pack-anat-pdf-06-089` (key 0): https://www.ncbi.nlm.nih.gov/sites/books/NBK546633/, https://www.ncbi.nlm.nih.gov/sites/books/NBK534836/?report=reader, https://www.ncbi.nlm.nih.gov/sites/books/NBK556059/, https://www.ncbi.nlm.nih.gov/books/NBK538319/?report=printable.
+- `owner-pack-anat-pdf-06-090` (key 3): https://www.ncbi.nlm.nih.gov/sites/books/NBK546633/, https://pubmed.ncbi.nlm.nih.gov/2712327/.
+- `owner-pack-anat-pdf-06-091` (key 3): https://www.ncbi.nlm.nih.gov/books/NBK535396/, https://pmc.ncbi.nlm.nih.gov/articles/PMC4525497/.
+- `owner-pack-anat-pdf-06-092` (key 0): https://www.ncbi.nlm.nih.gov/sites/books/NBK546633/, https://pubmed.ncbi.nlm.nih.gov/2712327/.
+- `owner-pack-anat-pdf-06-093` (key 1): https://pmc.ncbi.nlm.nih.gov/articles/PMC4525497/.
+- `owner-pack-anat-pdf-06-094` (key 1): https://www.ncbi.nlm.nih.gov/sites/books/NBK559151/, https://www.ncbi.nlm.nih.gov/books/NBK535396/, https://www.ncbi.nlm.nih.gov/sites/books/NBK546633/, https://www.ncbi.nlm.nih.gov/books/NBK539761/.
+- `owner-pack-anat-pdf-06-095` (key 2): https://www.ncbi.nlm.nih.gov/sites/books/NBK559151/, https://pmc.ncbi.nlm.nih.gov/articles/PMC11971187/.
+- `owner-pack-anat-pdf-06-096` (key 1): https://www.ncbi.nlm.nih.gov/sites/books/NBK546633/, https://pmc.ncbi.nlm.nih.gov/articles/PMC5039902/.
+- `owner-pack-anat-pdf-06-097` (key 0): https://pmc.ncbi.nlm.nih.gov/articles/PMC5218987/, https://pmc.ncbi.nlm.nih.gov/articles/PMC4935057/, https://www.ncbi.nlm.nih.gov/sites/books/NBK482410/.
+- `owner-pack-anat-pdf-06-099` (key 0): https://pmc.ncbi.nlm.nih.gov/articles/PMC3607722/, https://pmc.ncbi.nlm.nih.gov/articles/PMC5218987/, https://www.ncbi.nlm.nih.gov/sites/books/NBK546633/.
+
+All 335 rows retained; exact placeholder-bearing records decrease 41→1. Five completed fallback rows are not counted as newly available; mask rules are unchanged. Known contextless 04-022 remains unmodified pending separate duplicate disposition (see preceding note). Other repeated learning objectives identified for follow-up include 04-001 / embedded draft-0039, 04-077 / anat-upper-pdf-077 / 05-077 and 04-088 / embedded ID 20, 07-085. No new items, app/manifest, mock or rights changes.
