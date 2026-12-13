@@ -208,4 +208,40 @@ assert.equal(vm.runInContext("unseenPracticeQuestions(matching,'old').length",ro
 assert.equal(vm.runInContext("unseenPracticeQuestions(matching,'other').length",rotationContext),1);
 assert.equal(JSON.stringify(rotationContext.saved),oldHistory);
 passed.push('reviewed-pair-seen-history-within-filter-only');
+// Cross-filter reviewed copies: test that all variants remain loaded for
+// review history, while a selection picks the best matching one.
+const preferred={...draft,id:'draft-0080',s:'Community Medicine',t:'Epidemiology and study designs',d:'Moderate',e:['NEET PG','INI-CET'],q:'A screening test found 90 of 100 diseased participants positive.'};
+const alternative={...draft,id:'draft-0108',s:'Community Medicine',t:'Biostatistics and screening',d:'Easy',e:['NEET PG','INI-CET'],q:'A test detects 90 out of 100 people with disease.'};
+function crossResponder(missing){
+ return ({path})=>{
+  if(path.endsWith('manifest.json'))return {status:200,data:manifest};
+  const row=path.endsWith('good.json')?alternative:preferred;
+  return row.id===missing?{status:404}:{status:200,data:{questions:[row]}};
+ };
+}
+check('cross-filter-equivalents-keep-all-rows-count-one',await makeHarness(current,crossResponder(null),[legacy])('loadRemoteQuestionBank()'),r=>{
+ assert.equal(r.state,'ready');assert.deepEqual(r.bank,['legacy',alternative.id,preferred.id]);assert.deepEqual(r.excluded,[]);assert.match(r.label,/^2 questions/);
+});
+check('cross-filter-missing-preferred-keeps-alternate',await makeHarness(current,crossResponder(preferred.id),[legacy])('loadRemoteQuestionBank()'),r=>{
+ assert.equal(r.state,'partial');assert.deepEqual(r.bank,['legacy',alternative.id]);assert.deepEqual(r.excluded,[]);assert.match(r.label,/^2 questions/);
+});
+const crossCtx=vm.createContext({bank:[alternative,preferred],duplicatePracticeIds:new Set(),isVerifiedMockQuestion:()=>false,
+ matchesPracticeTopic:(x,t)=>t==='all'||x.t.toLowerCase()===t,saved:{practiceSeen:{old:['owner-pack-anat-pdf-01-153'],other:[]}}});
+const crossStart=current.indexOf('const reviewedPracticeDuplicatePairs='),crossEnd=current.indexOf('function maskReviewedPracticeDuplicates(',crossStart);
+const filterStart=current.indexOf('function filterPracticeRows('),filterEnd=current.indexOf('function matchingPracticeQuestions(',filterStart);
+assert.ok(crossStart>=0&&crossEnd>crossStart&&filterStart>=0&&filterEnd>filterStart);
+vm.runInContext(current.slice(crossStart,crossEnd)+current.slice(filterStart,filterEnd)+current.slice(rotationStart,rotationEnd),crossCtx);
+const f={subject:'Community Medicine',exam:'NEET PG',difficulty:'all',topic:'all',search:''};
+const ids=spec=>JSON.parse(vm.runInContext(`JSON.stringify(filterPracticeQuestions(${JSON.stringify({...f,...spec})}).map(q=>q.id))`,crossCtx));
+assert.deepEqual(ids({}),[preferred.id]);
+assert.deepEqual(ids({topic:alternative.t}),[alternative.id]);
+assert.deepEqual(ids({difficulty:'Easy'}),[alternative.id]);
+assert.deepEqual(ids({search:'detects 90'}),[alternative.id]);
+assert.deepEqual(ids({topic:preferred.t}),[preferred.id]);
+crossCtx.matching=[{id:'anat-head-neck-pdf-097'},{id:'anat-neuro-pdf-050'}];
+const beforeHistory=JSON.stringify(crossCtx.saved);
+assert.equal(vm.runInContext("unseenPracticeQuestions(matching,'old').length",crossCtx),0);
+assert.equal(vm.runInContext("unseenPracticeQuestions(matching,'other').length",crossCtx),2);
+assert.equal(JSON.stringify(crossCtx.saved),beforeHistory);
+passed.push('cross-filter-fallback-and-transitive-seen-history');
 console.log('PASS',passed.length,passed.join(', '));

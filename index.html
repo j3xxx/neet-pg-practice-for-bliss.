@@ -960,14 +960,14 @@ function renderTopicBrowser(query=""){
  const term=String(query||"").trim().toLowerCase();
  const rows=TOPIC_BLUEPRINT.map(group=>{
   const items=group.topics.map(topic=>{
-   const count=bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&String(q.s||"").trim().toLowerCase()===group.subject.toLowerCase()&&matchesPracticeTopic(q,topic)).length;
+   const count=collapseReviewedPracticeSelection(bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&String(q.s||"").trim().toLowerCase()===group.subject.toLowerCase()&&matchesPracticeTopic(q,topic))).length;
    return {topic,count};
   }).filter(x=>!term||group.subject.toLowerCase().includes(term)||x.topic.toLowerCase().includes(term));
   return {subject:group.subject,items};
  }).filter(group=>group.items.length);
  if(!rows.length){host.innerHTML='<div class="topic-empty">No matching topics. Try a different keyword.</div>';return;}
  host.innerHTML=rows.map(group=>{
-  const available=bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&topicKey(q.s)===topicKey(group.subject)&&group.items.some(item=>matchesPracticeTopic(q,item.topic))).length;
+  const available=collapseReviewedPracticeSelection(bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&topicKey(q.s)===topicKey(group.subject)&&group.items.some(item=>matchesPracticeTopic(q,item.topic)))).length;
   return '<details class="topic-subject"><summary><span>'+esc(group.subject)+'</span><small>'+available+' questions · '+group.items.length+' topics</small></summary><div class="topic-chip-grid">'+group.items.map(x=>'<button type="button" class="topic-chip '+(x.count?'ready':'planned')+'" data-topic-subject="'+esc(group.subject)+'" data-topic-name="'+esc(x.topic)+'" '+(x.count?'':'disabled')+'><span>'+esc(x.topic)+'</span><small>'+(x.count?x.count+' questions':'Planned')+'</small></button>').join('')+'</div></details>';
  }).join('');
 }
@@ -992,10 +992,14 @@ function updateTopicOptions(){
 function renderTopicOverview(){
  const subject=String($("subjectFilter").value||"all").trim().toLowerCase();
  const topic=String($("topicFilter").value||"all");
- const subset=bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&(subject==="all"||String(q.s||"").trim().toLowerCase()===subject)&&matchesPracticeTopic(q,topic));
- const topics=[...new Set(subset.map(q=>String(q.t||"").trim()).filter(Boolean))];
- const attempted=subset.filter(q=>saved.attempts[q.id]!==undefined).length;
- const correct=subset.filter(q=>saved.attempts[q.id]===true).length;
+ const rows=bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&(subject==="all"||String(q.s||"").trim().toLowerCase()===subject)&&matchesPracticeTopic(q,topic));
+ const groupMembers=new Map();
+ const subset=collapseReviewedPracticeSelection(rows,groupMembers);
+ const topics=[...new Set(rows.map(q=>String(q.t||"").trim()).filter(Boolean))];
+ // Count a selected objective once even when its historical attempt used a different matching variant.
+ const members=q=>groupMembers.get(String(q.id))||[q];
+ const attempted=subset.filter(q=>members(q).some(member=>saved.attempts[member.id]!==undefined)).length;
+ const correct=subset.filter(q=>members(q).some(member=>saved.attempts[member.id]===true)).length;
  const label=subject==="all"?"all subjects":esc(subjects.find(x=>x.toLowerCase()===subject)||subject);
  $("topicOverview").innerHTML='<b>Topic revision · '+label+'</b><br>'+topics.length+' topic(s) with questions · '+subset.length+' question(s) available · '+attempted+' attempted · '+correct+' correct. Choose a topic to focus your practice.';
 }
@@ -1006,7 +1010,7 @@ function readPracticeFilters(){
   search:$("search").value
  };
 }
-function filterPracticeQuestions({subject,exam,difficulty,topic,search}){
+function filterPracticeRows({subject,exam,difficulty,topic,search}){
   const [s,e,d,t,q]=[subject,exam,difficulty,topic,search].map(value=>value.trim().toLowerCase());
   return bank.filter(x=>{
     if(duplicatePracticeIds.has(String(x.id)))return false;
@@ -1018,6 +1022,9 @@ function filterPracticeQuestions({subject,exam,difficulty,topic,search}){
     const searchMatch=!q||(String(x.q||"")+" "+String(x.t||"")+" "+String(x.s||"")).toLowerCase().includes(q);
     return subjectMatch&&examMatch&&difficultyMatch&&topicMatch&&searchMatch;
   });
+}
+function filterPracticeQuestions(filters){
+ return collapseReviewedPracticeSelection(filterPracticeRows(filters));
 }
 function matchingPracticeQuestions(){
  updateTopicOptions();
@@ -1176,6 +1183,9 @@ function unseenPracticeQuestions(matching,key){
    seen.add(retained);
   }
  }
+ for(const ids of reviewedCrossFilterPracticeGroups()){
+  if(ids.some(id=>seen.has(id)))ids.forEach(id=>seen.add(id));
+ }
  return matching.filter(question=>!seen.has(String(question.id)));
 }
 function resetPracticeRun(){
@@ -1261,7 +1271,7 @@ function setView(v,practiceSize=null,reviewQuestion=null){
     practiceSetKey=null;
     practiceSetSize=null;
     resetPracticeRun();
-    pool=bank.filter(q=>!duplicatePracticeIds.has(String(q.id))).sort(()=>Math.random()-.5).slice(0,20);
+    pool=collapseReviewedPracticeSelection(bank.filter(q=>!duplicatePracticeIds.has(String(q.id)))).sort(()=>Math.random()-.5).slice(0,20);
     renderQuestion();
    }else if(reviewQuestion){
     practiceSetKey=null;
@@ -1637,6 +1647,32 @@ const reviewedPracticeDuplicatePairs=[
  ["owner-pack-anat-pdf-05-016","anat-cubital-pdf-016"],
  ["owner-pack-anat-pdf-19-047","anat-revision-embryology-20261209-33"]
 ];
+// Reviewed cross-filter objective groups in preferred-source order. The
+// representative must be present *within this selection*; do not globally hide
+// the alternatives that make narrow chapter, difficulty, exam and search filters work.
+// Hoisted declarations are also usable by the initial topic-browser render.
+function reviewedCrossFilterPracticeGroups(){
+ return [
+  ["draft-0080","draft-0108"],
+  ["anat-head-neck-pdf-097","anat-neuro-pdf-050","owner-pack-anat-pdf-01-153"],
+  ["anat-neuro-pdf-095","owner-pack-anat-pdf-01-161"],
+  ["draft-0069","anat-abdomen-pdf-044"],
+  ["anat-upper-pdf-090","owner-pack-anat-pdf-05-090"],
+  ["anat-upper-pdf-040","owner-pack-anat-pdf-06-070"],
+  ["anat-cuff-pdf-042","owner-pack-anat-pdf-06-098"]
+ ];
+}
+function collapseReviewedPracticeSelection(rows,groupMembers){
+ const byId=new Map(rows.map(q=>[String(q.id),q]));
+ const excluded=new Set();
+ for(const ids of reviewedCrossFilterPracticeGroups()){
+  const present=ids.map(id=>byId.get(id)).filter(q=>q&&!isVerifiedMockQuestion(q));
+  if(present.length<2)continue;
+  if(groupMembers)groupMembers.set(String(present[0].id),present);
+  for(const q of present.slice(1))excluded.add(String(q.id));
+ }
+ return rows.filter(q=>!excluded.has(String(q.id)));
+}
 function maskReviewedPracticeDuplicates(){
  const byId=new Map(bank.map(question=>[String(question.id),question]));
  for(const [duplicate,retained] of reviewedPracticeDuplicatePairs){
@@ -1702,7 +1738,7 @@ async function loadRemoteQuestionBank(){
   const updateCount=()=>{
     if(countLabel){
       countLabel.setAttribute?.("data-load-state",practiceBankLoadState);
-      countLabel.textContent=(bank.length-duplicatePracticeIds.size)+" questions in the practice bank · target 17,700"+(incomplete?" · Partial load: some question batches unavailable. Try again later.":"");
+      countLabel.textContent=collapseReviewedPracticeSelection(bank.filter(q=>!duplicatePracticeIds.has(String(q.id)))).length+" questions in the practice bank · target 17,700"+(incomplete?" · Partial load: some question batches unavailable. Try again later.":"");
     }
     if(typeof renderTopicBrowser==="function")renderTopicBrowser($("topicBrowseSearch")?.value||"");
   };
@@ -1889,7 +1925,7 @@ function updatePracticeTopicChoices(rememberedTopic){
  const filters={...readPracticeSetupFilters(),topic:"all",difficulty:"all"};
  const select=$("startTopic");
  const previous=rememberedTopic||select.value;
- const ordered=availablePracticeTopics(filterPracticeQuestions(filters),filters.subject);
+ const ordered=availablePracticeTopics(filterPracticeRows(filters),filters.subject);
  // A previously selected topic may have no loaded questions during startup or a partial load.
  // Keep it selected rather than silently widening the practice scope to every topic.
  if(practiceBankLoadState!=="ready"&&rememberedTopic&&rememberedTopic!=="all"&&!ordered.some(t=>topicKey(t)===topicKey(rememberedTopic)))ordered.push(rememberedTopic);

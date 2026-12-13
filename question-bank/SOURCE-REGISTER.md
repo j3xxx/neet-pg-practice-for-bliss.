@@ -196,3 +196,30 @@ Source files at base (Git blobs and SHA-256, all retained unchanged):
 Four false-positive warning pairs are retained as distinct learning objectives: `anat-shoulder-pdf-011` versus `anat-shoulder-pdf-007` (infraspinatus/supraspinatus); `anat-oian-20261209-044` versus `anat-oian-20261209-024` (extensor/flexor pollicis longus); `owner-pack-anat-pdf-06-003` versus `anat-shoulder-pdf-015` (deltoid/teres minor); `owner-pack-anat-pdf-06-043` versus `owner-pack-anat-pdf-06-039` (rhomboid major/minor).
 
 Nine remaining warning pairs are genuine overlap but not suppressed in this scoped release because the existing chapter, exam, or difficulty filters differ: `draft-0108` versus `draft-0080` (screening/epidemiology); superior orbital fissure cluster `owner-pack-anat-pdf-01-153`, `anat-head-neck-pdf-097`, `anat-neuro-pdf-050` (three pairs); `owner-pack-anat-pdf-01-161` versus `anat-neuro-pdf-095` (cranial nerves/neuroanatomy); `anat-abdomen-pdf-044` versus `draft-0069` (difficulty); `owner-pack-anat-pdf-05-090` versus `anat-upper-pdf-090`; `owner-pack-anat-pdf-06-070` versus `anat-upper-pdf-040`; `owner-pack-anat-pdf-06-098` versus `anat-cuff-pdf-042`. These require filter-aware handling rather than removal. Validator still reports all 21 pairs because the original source rows remain intact. PDF export eligibility is unchanged in this practice-selection-only release.
+
+## Filter-aware resolution of nine remaining paraphrase warnings (2026-12-13 IST)
+
+Current base `efdaafb832a5675d2e537f4805102c6468d5ac24`. The previous eight same-filter masks and four distinct-learning-objective dispositions remain unchanged. A separate independent reviewer rechecked the nine remaining warning pairs against the unchanged source rows, keys, options, explanations, exam/difficulty tags and actual 2,929 active-ID inventory. All 15 entries in seven equivalence groups are genuine shared objectives, not false positives. None is removed or globally masked: choose the first eligible representative only after applying the learner's current topic, exam, difficulty and search filters. If a preferred row is missing or out of scope, use the alternate. This preserves all existing chapter and history access, and same-key seen history recognizes any member of the group. No record, key, source right, draft status or saved user history is changed. No clinician approval or new question claimed.
+
+Ordered representatives (leftmost preferred only when included in the selection):
+- `draft-0080`, `draft-0108`: sensitivity 90/100 (Epidemiology/Screening, Moderate/Easy).
+- `anat-head-neck-pdf-097`, `anat-neuro-pdf-050`, `owner-pack-anat-pdf-01-153`: superior orbital fissure passage (Head and neck/Neuroanatomy/Cranial nerves).
+- `anat-neuro-pdf-095`, `owner-pack-anat-pdf-01-161`: principal sensory trigeminal nucleus for discriminative touch (NEET PG Neuroanatomy versus both-exam Cranial nerves).
+- `draft-0069`, `anat-abdomen-pdf-044`: inferior vena cava posterior to epiploic foramen (Easy/Moderate).
+- `anat-upper-pdf-090`, `owner-pack-anat-pdf-05-090`: lateral radius (Upper limb/Cubital fossa).
+- `anat-upper-pdf-040`, `owner-pack-anat-pdf-06-070`: pectoralis minor divides axillary artery (Upper limb/Shoulder muscles).
+- `anat-cuff-pdf-042`, `owner-pack-anat-pdf-06-098`: lift-off test and subscapularis (Rotator cuff/Shoulder muscles).
+
+Source batch snapshot at base (Git blob / SHA-256; all registered shards retained byte-for-byte):
+- `draft-abdominal-anatomy-004.json`: `24115ead1c8a41865740db20b61d3dd29aed32cd` / `93ba57722507ed3f69b5c51df566890e1ca61359c28c795a8b3085266b38c31b`.
+- `draft-community-epidemiology-005.json`: `7ecadaf63bc5b108c541fd132326c2c187c7669d` / `b5109a776fd88de1479f7be85281f3f4f83da895b694114b418dd25710cc3e18`.
+- `draft-community-screening-007.json`: `2c1c823912c4b617c797e902eaf64f3403b1dab1` / `5b68ce7633b7e49144ffc1b67b170fc21fdf9cba6978f454559c7470b18a6415`.
+- `draft-anatomy-neuroanatomy-pdf-021.json`: `4107ef02cc31adadb38db90fbd05dac5d505fcb9` / `c54f78b8f8cf76ad4ddc72ec51fdc48eca7d5fd40e27f542640839c6bee7d127`.
+- `draft-anatomy-head-neck-pdf-024.json`: `21d500c94709a6fb4326475958ef668717c4607d` / `6fae87566fc3a5e6f5053ec94aa1b347dd0ccfabfe22a553e1bb1fa4d56ab075`.
+- `draft-anatomy-abdomen-pdf-026.json`: `2d989b10b686505d7436964a0842f29607a23c87` / `ba9e809fce056b7b5f3c9db28de9fe2abdd7ccbfcbb349354e1591b401d0d0a6`.
+- `draft-anatomy-upper-limb-owner-pdf-20261209-b.json`: `d922215596540e1171b320b5f4cebb0fde110d25` / `7a97478e87532a34923026538bd65aec7222f4fc460f15456cdec6117bc1e05e`.
+- `draft-owner-pdf-upper-limb-20261209-d.json`: `f0afdfdbf9694485a63453eb19e0fe3d7e6f7d34` / `79c694282a81d9e9029690332c3013b6cb85fc0319aff656cb779faace63a9e6`.
+- `draft-owner-pdf-rotator-cuff-20261209-e.json`: `cb272098d5b3ad36b63693e1bf7779039d868752` / `0d8fb8b26a9b57a83b3288613d3f0ff4e2dc682fd196e55b32dc1f338be53c16`.
+- `draft-owner-anatomy-full-pack-distinct.json`: `d3fcc026cf2305d2ed3db55a5c5a1e40af90744a` / `4ff2c98d8aa1b76cb55ee9482c2739dcf67dce85260bee84e95dadcbf5e12427`.
+
+All 21 original validator warning pairs now have documented dispositions (8 same-filter exclusions, 9 filter-aware pair dispositions spanning 7 groups, 4 distinct learning objectives). The validator still sees all original rows and therefore retains its warnings; this is not a claim of complete semantic deduplication of the entire bank. PDF export rights and selection are unchanged.
