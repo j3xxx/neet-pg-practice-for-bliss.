@@ -74,7 +74,7 @@ function makeHarness(source, responder, initialBank = []) {
       timers.delete(next[0]);now=next[1].at;next[1].fn();
     }
     if(!done) throw Error('virtual timer budget exceeded');
-    return {result,error,requestTimes,warnings,elapsed:now-epoch,label:label.textContent,labelState:label.attributes['data-load-state'],state:vm.runInContext('practiceBankLoadState',ctx),bank:env.bank.map(q=>q.id)};
+    return {result,error,requestTimes,warnings,elapsed:now-epoch,label:label.textContent,labelState:label.attributes['data-load-state'],state:vm.runInContext('practiceBankLoadState',ctx),bank:env.bank.map(q=>q.id),excluded:[...env.duplicatePracticeIds]};
   };
   return run;
 }
@@ -172,4 +172,40 @@ check('exhausted-429-stops-later-groups',await makeHarness(current,({path})=>{
   assert.ok(!r.requestTimes.some(v=>v.path.endsWith('group4.json')));
   assert.equal(r.requestTimes.filter(v=>v.path.endsWith('group0.json')).length,3);
 });
+// Regressions for reviewed same-objective copies: both source IDs stay
+// loaded for history, but the redundant practice choice disappears only
+// when its retained representative is also available.
+const redundant={...draft,id:'owner-pack-anat-pdf-04-028',q:'Which roots form the upper trunk?'};
+const representative={...draft,id:'anat-upper-pdf-028',q:'Which roots form the upper trunk of the brachial plexus?'};
+function pairResponder(missing){
+  return ({path})=>{
+    if(path.endsWith('manifest.json'))return {status:200,data:manifest};
+    const q=path.endsWith('good.json')?redundant:representative;
+    return q.id===missing?{status:404}:{status:200,data:{questions:[q]}};
+  };
+}
+check('reviewed-pair-preserves-both-ids-and-masks-one',await makeHarness(current,pairResponder(null),[legacy])('loadRemoteQuestionBank()'),r=>{
+  assert.equal(r.state,'ready');assert.deepEqual(r.bank,['legacy',redundant.id,representative.id]);
+  assert.deepEqual(r.excluded,[redundant.id]);assert.match(r.label,/^2 questions/);
+});
+check('reviewed-pair-missing-representative-keeps-fallback',await makeHarness(current,pairResponder(representative.id),[legacy])('loadRemoteQuestionBank()'),r=>{
+  assert.equal(r.state,'partial');assert.deepEqual(r.bank,['legacy',redundant.id]);assert.deepEqual(r.excluded,[]);assert.match(r.label,/^2 questions/);
+});
+check('reviewed-pair-missing-duplicate-keeps-representative',await makeHarness(current,pairResponder(redundant.id),[legacy])('loadRemoteQuestionBank()'),r=>{
+  assert.equal(r.state,'partial');assert.deepEqual(r.bank,['legacy',representative.id]);assert.deepEqual(r.excluded,[]);assert.match(r.label,/^2 questions/);
+});
+// Use the actual reviewed-pair declarations and rotation function. Stored
+// arrays and other filter keys must not be mutated by alias-aware seen checks.
+const rotationContext=vm.createContext({saved:{practiceSeen:{old:[redundant.id],other:[]}},matching:[representative],duplicatePracticeIds:new Set([redundant.id]),bank:[redundant,representative]});
+const pairStart=current.indexOf('const reviewedPracticeDuplicatePairs=');
+const pairEnd=current.indexOf('function maskReviewedPracticeDuplicates(',pairStart);
+const rotationStart=current.indexOf('function unseenPracticeQuestions(');
+const rotationEnd=current.indexOf('function resetPracticeRun(',rotationStart);
+assert.ok(pairStart>=0&&pairEnd>pairStart&&rotationStart>=0&&rotationEnd>rotationStart);
+vm.runInContext(current.slice(pairStart,pairEnd)+current.slice(rotationStart,rotationEnd),rotationContext);
+const oldHistory=JSON.stringify(rotationContext.saved);
+assert.equal(vm.runInContext("unseenPracticeQuestions(matching,'old').length",rotationContext),0);
+assert.equal(vm.runInContext("unseenPracticeQuestions(matching,'other').length",rotationContext),1);
+assert.equal(JSON.stringify(rotationContext.saved),oldHistory);
+passed.push('reviewed-pair-seen-history-within-filter-only');
 console.log('PASS',passed.length,passed.join(', '));
