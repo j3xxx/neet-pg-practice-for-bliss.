@@ -1168,6 +1168,14 @@ function practiceRotationKey({subject,exam,difficulty,topic,search}=readPractice
 function unseenPracticeQuestions(matching,key){
  const previous=saved.practiceSeen[key];
  const seen=new Set(Array.isArray(previous)?previous.map(String):[]);
+ // Respect prior encounters of either reviewed equivalent within this exact
+ // rotation key, without rewriting saved history or marking other keys seen.
+ for(const [duplicate,retained] of reviewedPracticeDuplicatePairs){
+  if(seen.has(duplicate)||seen.has(retained)){
+   seen.add(duplicate);
+   seen.add(retained);
+  }
+ }
  return matching.filter(question=>!seen.has(String(question.id)));
 }
 function resetPracticeRun(){
@@ -1616,6 +1624,28 @@ $("search").addEventListener("input",()=>{
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";if(b.dataset.view!=="mock"&&mockTimer){clearInterval(mockTimer);mockTimer=null;mockSubmitted=true}setView(b.dataset.view)});
 $("resetBtn").onclick=()=>{catReactionState={correct:0,wrong:0,best:0};session=0;runAnswered=0;runCorrect=0;stopTimer();$("timer").textContent="00:00";updateStats();if(view==="challenge")startFreshSet("challenge");else{index=0;renderQuestion()}};
 let practiceBankLoadState="loading";
+// Independently reviewed same-objective practice pairs only. Retain both
+// source rows in bank so old bookmarks, mistakes and review cards still resolve.
+// Apply an exclusion only while the selected representative is available.
+const reviewedPracticeDuplicatePairs=[
+ ["anat-neuro-pdf-002","anat-revision-cranial-nerves-20261209-98"],
+ ["owner-pack-anat-pdf-03-090","anat-revision-embryology-20261209-83"],
+ ["owner-pack-anat-pdf-04-028","anat-upper-pdf-028"],
+ ["owner-pack-anat-pdf-04-029","anat-upper-pdf-029"],
+ ["owner-pack-anat-pdf-04-030","anat-upper-pdf-030"],
+ ["owner-pack-anat-pdf-05-004","anat-cubital-pdf-004"],
+ ["owner-pack-anat-pdf-05-016","anat-cubital-pdf-016"],
+ ["owner-pack-anat-pdf-19-047","anat-revision-embryology-20261209-33"]
+];
+function maskReviewedPracticeDuplicates(){
+ const byId=new Map(bank.map(question=>[String(question.id),question]));
+ for(const [duplicate,retained] of reviewedPracticeDuplicatePairs){
+  const candidate=byId.get(duplicate),representative=byId.get(retained);
+  if(!candidate||!representative||duplicatePracticeIds.has(retained))continue;
+  if(isVerifiedMockQuestion(candidate)||isVerifiedMockQuestion(representative))continue;
+  duplicatePracticeIds.add(duplicate);
+ }
+}
 const PRACTICE_RETRY_WAIT_BUDGET_MS=8000;
 let practiceFetchNotBefore=0;
 let practiceFetchPaused=false;
@@ -1745,6 +1775,7 @@ async function loadRemoteQuestionBank(){
         added++;
       });
     }
+    maskReviewedPracticeDuplicates();
     if(added){
       updateTopicOptions();
       renderTopicOverview();

@@ -170,3 +170,29 @@ Supersedes the earlier hold decisions only for the following three IDs. Original
 ## Anatomy factual clarification (2026-12-13 IST)
 
 - `owner-pack-anat-pdf-03-007`: source batch `question-bank/batches/draft-owner-anatomy-full-pack-distinct.json` at `6ed3719034629936442434e6d5cbea3b2036b473`, blob `d820c82ee09e0ff0a7cc27fbcc5a9b864edffc49`, SHA-256 `ca035fdb8e14f84be4e54c8867d60fa85ca33d70d81347d70d6bfe8844ad619d`. Targeted reference check after independent classifier flagged conflation of the sixth aortic arch with the definitive aortic arch. The left fourth arch contributes to the definitive arch; the dorsal left sixth forms the ductus arteriosus. The left recurrent laryngeal nerve loops beneath the aortic arch next to the ligamentum arteriosum. Clarify the stem's postnatal scope, answer wording and explanation; retain the original key index, stable ID, provenance, three distractors and practice-only owner authorization. Reference: Rosen and Bordoni, *Embryology, Aortic Arch*, StatPearls, updated March 6, 2023, https://www.ncbi.nlm.nih.gov/sites/books/NBK553173/ (Clinical Significance and Embryology sections). AI/reference check only, not clinician approval or rights clearance. No new question.
+
+## Active practice paraphrase audit (2026-12-13 IST)
+
+Base main `086982cdab35fec1b6bb8ebb975a2e071bae314d`. Three independent read-only overlap reviewers compared all 21 Fast Engine paraphrase warning pairs against options, keyed answers, explanations, exam/difficulty tags, current topic matches, and the 2,937-ID active loader inventory. This is a similarity disposition, not a medical approval. The following eight same-objective pairs have equivalent retained chapter availability and difficulty. Exclude the redundant ID from new practice selection only when the retained ID is loaded, keeping the original JSON rows and bank IDs available for saved bookmarks/mistakes/due reviews. Historical seen IDs are honored for the retained question in the same practice rotation key. No source rights, question status, answer, ID, or user data changed; no new questions.
+
+| Duplicate ID | Retained ID | Shared learning objective |
+|---|---|---|
+| anat-neuro-pdf-002 | anat-revision-cranial-nerves-20261209-98 | Medial medullary syndrome from the characteristic crossed deficits; retained supports both exams |
+| owner-pack-anat-pdf-03-090 | anat-revision-embryology-20261209-83 | Septum transversum contribution to central tendon of diaphragm |
+| owner-pack-anat-pdf-04-028 | anat-upper-pdf-028 | Upper brachial plexus trunk root levels |
+| owner-pack-anat-pdf-04-029 | anat-upper-pdf-029 | Middle brachial plexus trunk root level |
+| owner-pack-anat-pdf-04-030 | anat-upper-pdf-030 | Lower brachial plexus trunk root levels |
+| owner-pack-anat-pdf-05-004 | anat-cubital-pdf-004 | Superior boundary of cubital fossa |
+| owner-pack-anat-pdf-05-016 | anat-cubital-pdf-016 | Radial nerve at lateral cubital fossa margin |
+| owner-pack-anat-pdf-19-047 | anat-revision-embryology-20261209-33 | Umbilical vein carries most oxygenated placental blood to the fetus |
+
+Source files at base (Git blobs and SHA-256, all retained unchanged):
+- `draft-anatomy-neuroanatomy-pdf-021.json`: `4107ef02cc31adadb38db90fbd05dac5d505fcb9` / `c54f78b8f8cf76ad4ddc72ec51fdc48eca7d5fd40e27f542640839c6bee7d127`.
+- `draft-anatomy-upper-limb-owner-pdf-20261209-a.json`: `8808df10690e2e0a15136132b3f98a2f2da634db` / `6f8127e8b46b7dc84c4a2cf52807dd649fcd227901305d03dd30545949655dc7`.
+- `draft-owner-pdf-cubital-fossa-20261209-e.json`: `ae7e10f6586e5cba0194ca5e80a1f5c5b009a14e` / `5b2c0113ec31006a4fa19fd14e6a8ce28cfc1048bbd2f6d401e58ae421502a04`.
+- `draft-owner-anatomy-revision-20261209.json`: `d81dd1bd757dab02b2720ddbb56af0e763af4f8d` / `4d9ac5fb2a877dec0f09631a695903b6e2045ea8829297e32a41334f47e9d212`.
+- `draft-owner-anatomy-full-pack-distinct.json`: `d3fcc026cf2305d2ed3db55a5c5a1e40af90744a` / `4ff2c98d8aa1b76cb55ee9482c2739dcf67dce85260bee84e95dadcbf5e12427`.
+
+Four false-positive warning pairs are retained as distinct learning objectives: `anat-shoulder-pdf-011` versus `anat-shoulder-pdf-007` (infraspinatus/supraspinatus); `anat-oian-20261209-044` versus `anat-oian-20261209-024` (extensor/flexor pollicis longus); `owner-pack-anat-pdf-06-003` versus `anat-shoulder-pdf-015` (deltoid/teres minor); `owner-pack-anat-pdf-06-043` versus `owner-pack-anat-pdf-06-039` (rhomboid major/minor).
+
+Nine remaining warning pairs are genuine overlap but not suppressed in this scoped release because the existing chapter, exam, or difficulty filters differ: `draft-0108` versus `draft-0080` (screening/epidemiology); superior orbital fissure cluster `owner-pack-anat-pdf-01-153`, `anat-head-neck-pdf-097`, `anat-neuro-pdf-050` (three pairs); `owner-pack-anat-pdf-01-161` versus `anat-neuro-pdf-095` (cranial nerves/neuroanatomy); `anat-abdomen-pdf-044` versus `draft-0069` (difficulty); `owner-pack-anat-pdf-05-090` versus `anat-upper-pdf-090`; `owner-pack-anat-pdf-06-070` versus `anat-upper-pdf-040`; `owner-pack-anat-pdf-06-098` versus `anat-cuff-pdf-042`. These require filter-aware handling rather than removal. Validator still reports all 21 pairs because the original source rows remain intact. PDF export eligibility is unchanged in this practice-selection-only release.
