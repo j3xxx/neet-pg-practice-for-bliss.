@@ -1,0 +1,173 @@
+{
+  "batch_id": "draft-clinical-mood-20261216-0422",
+  "subject": "Psychiatry",
+  "topic": "Mood disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "question_count": 5,
+  "description": "Original practice drafts. NICE CG185 reference screened. Compared concepts against seven registered Psychiatry batches; unregistered staging and embedded legacy not screened. Independent review pending.",
+  "questions": [
+    {
+      "id": "draft-clinical-mood-20261216-0422-1",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with bipolar I disorder has remained well on lithium for two years and requests immediate discontinuation because he feels cured. Which strategy best reduces avoidable relapse risk?",
+      "o": [
+        "Gradual supervised taper with relapse surveillance",
+        "Abrupt cessation once euthymic",
+        "Alternate-day dosing indefinitely without review",
+        "Replace lithium with an antidepressant alone"
+      ],
+      "a": 0,
+      "x": "Tapering under supervision and monitoring for emerging mood episodes reduces risks associated with sudden withdrawal.",
+      "w": [
+        "Abrupt withdrawal increases relapse risk.",
+        "Unsupervised intermittent dosing is not a planned taper.",
+        "Antidepressant monotherapy is unsuitable maintenance for bipolar I disorder."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG185, recommendation 1.10.25–26; https://www.nice.org.uk/guidance/cg185/chapter/recommendations; accessed 2026-12-16",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-mood-20261216-0422-2",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman with bipolar disorder has a new manic episode while taking an antidepressant alone. Which medication strategy is most appropriate?",
+      "o": [
+        "Increase the antidepressant dose",
+        "Review stopping the antidepressant and initiate an appropriate antipsychotic",
+        "Add a second antidepressant",
+        "Continue unchanged until the next routine appointment"
+      ],
+      "a": 1,
+      "x": "Emergent mania requires prompt assessment and antimanic treatment; the antidepressant should be reviewed for discontinuation.",
+      "w": [
+        "Escalation may aggravate manic symptoms.",
+        "Adding another antidepressant does not address mania.",
+        "Waiting without assessment risks deterioration."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG185, recommendation 1.5.2–3; https://www.nice.org.uk/guidance/cg185/chapter/recommendations; accessed 2026-12-16",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-mood-20261216-0422-3",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A euthymic patient on maintenance lithium has progressively declining eGFR on three consecutive assessments. Which response is most appropriate?",
+      "o": [
+        "Ignore the trend if mood remains stable",
+        "Double lithium without checking its level",
+        "Increase renal and lithium monitoring and assess the decline",
+        "Automatically substitute an SSRI"
+      ],
+      "a": 2,
+      "x": "Serial renal deterioration warrants closer monitoring and assessment, with specialist input as appropriate.",
+      "w": [
+        "Stable mood does not eliminate renal risk.",
+        "Dose escalation without assessment may increase toxicity.",
+        "An SSRI is not an equivalent bipolar maintenance treatment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG185, recommendation 1.10.22–23; https://www.nice.org.uk/guidance/cg185/chapter/recommendations; accessed 2026-12-16",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-mood-20261216-0422-4",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient starting lithium for bipolar disorder has known ischemic heart disease. Which additional baseline investigation is specifically indicated by this history?",
+      "o": [
+        "Electroencephalogram",
+        "Brain MRI",
+        "Spirometry",
+        "Electrocardiogram"
+      ],
+      "a": 3,
+      "x": "Existing cardiovascular disease warrants baseline ECG assessment before lithium treatment.",
+      "w": [
+        "EEG is not routinely indicated by ischemic heart disease.",
+        "Brain imaging does not assess cardiac conduction.",
+        "Spirometry evaluates pulmonary rather than cardiac electrical function."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG185, recommendation 1.10.14; https://www.nice.org.uk/guidance/cg185/chapter/recommendations; accessed 2026-12-16",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-mood-20261216-0422-5",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with bipolar disorder is stable on lithium but develops persistent vomiting during an acute gastrointestinal illness. What is the most appropriate advice?",
+      "o": [
+        "Seek prompt medical assessment because fluid loss may compromise lithium safety",
+        "Double the next lithium dose",
+        "Restrict oral fluids",
+        "Wait until the next scheduled monitoring visit"
+      ],
+      "a": 0,
+      "x": "Acute fluid loss can increase lithium toxicity risk and warrants timely clinical assessment.",
+      "w": [
+        "Extra lithium can worsen toxicity risk.",
+        "Fluid restriction may aggravate dehydration.",
+        "Delayed review may miss evolving toxicity."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG185, recommendation 1.10.17; https://www.nice.org.uk/guidance/cg185/chapter/recommendations; accessed 2026-12-16",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
