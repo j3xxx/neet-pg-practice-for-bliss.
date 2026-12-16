@@ -1,0 +1,175 @@
+{
+  "batch_id": "draft-clinical-depression-20261216-0722",
+  "subject": "Psychiatry",
+  "topic": "Mood disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "audit": {
+    "source": "NICE NG222 recommendations checked 2026-12-16",
+    "duplicate_scope": "Seven registered Psychiatry batches; exact stem comparison; semantic review limited to visible relevant stems; unregistered staging and embedded legacy not comprehensively checked"
+  },
+  "questions": [
+    {
+      "id": "draft-clinical-depression-20261216-0722-1",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After remission of a third depressive episode, a patient wishes to discontinue medication but wants a structured psychological intervention to reduce recurrence. Which intervention is specifically supported by NICE?",
+      "o": [
+        "Mindfulness-based cognitive therapy",
+        "Habit reversal",
+        "Flooding for specific phobia",
+        "Dream interpretation alone"
+      ],
+      "a": 0,
+      "x": "Mindfulness-based cognitive therapy teaches recognition of recurrent depressive thinking and relapse prevention.",
+      "w": [
+        "Habit reversal targets repetitive habits.",
+        "Flooding addresses conditioned fears rather than depressive recurrence.",
+        "Dream interpretation alone is not the recommended relapse prevention intervention."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.8.5; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-depression-20261216-0722-2",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient develops dizziness and electric shock sensations two days after missing several venlafaxine doses. What best explains the abrupt onset?",
+      "o": [
+        "New manic episode",
+        "Antidepressant withdrawal",
+        "Persistent depressive disorder",
+        "Neuroleptic malignant syndrome"
+      ],
+      "a": 1,
+      "x": "The temporal association and sensory symptoms favor withdrawal rather than a new depressive episode.",
+      "w": [
+        "Mania requires a characteristic mood and energy change.",
+        "Persistent depressive disorder is chronic rather than abrupt.",
+        "Neuroleptic malignant syndrome typically involves rigidity, fever and autonomic disturbance."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.4.13–1.4.19; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-depression-20261216-0722-3",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with depression has no improvement after four weeks of a prescribed therapeutic antidepressant dose. Before declaring pharmacological failure, which step is most appropriate?",
+      "o": [
+        "Immediately prescribe three antidepressants",
+        "Assume irreversible depression",
+        "Assess adherence and contributing medical or psychosocial factors",
+        "Stop all follow-up"
+      ],
+      "a": 2,
+      "x": "Apparent nonresponse warrants assessment of actual treatment exposure and factors that may impede recovery.",
+      "w": [
+        "Multiple drugs increase adverse effects without establishing the cause of nonresponse.",
+        "Early nonresponse does not establish irreversible illness.",
+        "Follow-up is needed to reassess symptoms and treatment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.9.1; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-depression-20261216-0722-4",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has achieved stable remission after an acute ECT course for severe unipolar depression. Which plan best addresses subsequent relapse risk?",
+      "o": [
+        "Discharge without ongoing treatment",
+        "Start an anxiolytic alone indefinitely",
+        "Repeat acute ECT automatically every day",
+        "Arrange ongoing antidepressant treatment or appropriate psychological therapy"
+      ],
+      "a": 3,
+      "x": "Successful acute ECT does not eliminate recurrence risk; continuation treatment should be planned.",
+      "w": [
+        "No ongoing care leaves relapse risk unaddressed.",
+        "Anxiolytic monotherapy is not standard depression relapse prevention.",
+        "Daily indefinite ECT is not a routine continuation plan."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.13.8–1.13.9; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-depression-20261216-0722-5",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An older adult taking a thiazide develops confusion after starting an SSRI for depression. Which electrolyte disturbance deserves particular consideration?",
+      "o": [
+        "Hyponatraemia",
+        "Hyperphosphataemia",
+        "Hypermagnesaemia",
+        "Isolated hyperchloraemia"
+      ],
+      "a": 0,
+      "x": "Older age and diuretic exposure increase concern for SSRI-associated low serum sodium; prompt medical assessment is needed.",
+      "w": [
+        "Raised phosphate is not the characteristic interaction concern.",
+        "Raised magnesium is not the typical SSRI-associated electrolyte effect.",
+        "Isolated chloride elevation is not the characteristic risk highlighted for this combination."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.4.24; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
