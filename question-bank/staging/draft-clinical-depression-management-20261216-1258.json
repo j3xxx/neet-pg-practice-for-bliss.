@@ -1,0 +1,205 @@
+{
+  "batch_id": "draft-clinical-depression-management-20261216-1258",
+  "subject": "Psychiatry",
+  "topic": "Mood disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "source_screening": "NICE NG222 recommendations retrieved 2026-12-16; original vignettes",
+  "duplicate_scope": "Seven registered Psychiatry batches (225 records); mood stems and targeted treatment keywords inspected; unregistered staging and legacy not screened.",
+  "questions": [
+    {
+      "id": "psy-original-20261216-1258-dep-1",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 22-year-old with major depression begins an SSRI. There is no immediate safety crisis and a safety plan is in place. Under NICE NG222, when should the first review specifically assess suicidality?",
+      "o": [
+        "One week after initiation",
+        "Three months after initiation",
+        "Only after remission",
+        "Only if the patient requests it"
+      ],
+      "a": 0,
+      "x": "Young adults require early follow-up to assess emerging suicidal thoughts and treatment safety.",
+      "w": [
+        "Three months delays assessment during the early risk period.",
+        "Remission is not a prerequisite for safety monitoring.",
+        "Clinician-initiated follow-up is needed even without a request."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.4.22; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-original-20261216-1258-dep-2",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient in remission develops dizziness and electric shock-like sensations two days after abruptly stopping an antidepressant. Which explanation best fits the timing and symptom pattern?",
+      "o": [
+        "New manic episode",
+        "Antidepressant withdrawal",
+        "Recurrent melancholic depression",
+        "Delusional disorder"
+      ],
+      "a": 1,
+      "x": "Rapid onset of sensory and vestibular symptoms after cessation favors withdrawal over depressive recurrence.",
+      "w": [
+        "Mania requires a characteristic mood and energy syndrome.",
+        "Melancholia does not explain the abrupt sensory symptoms after cessation.",
+        "Delusional disorder requires persistent delusional beliefs."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.4.13–1.4.19; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-original-20261216-1258-dep-3",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with unipolar depression reports no improvement after four weeks at a therapeutic antidepressant dose. Which assessment should precede a decision to escalate treatment?",
+      "o": [
+        "Assume irreversible treatment resistance",
+        "Order routine brain biopsy",
+        "Review adherence, adverse effects and contributing conditions",
+        "Automatically add an MAOI to the existing SSRI"
+      ],
+      "a": 2,
+      "x": "Assessing treatment exposure and factors that impede response helps identify remediable causes before escalation.",
+      "w": [
+        "One unsuccessful trial does not establish irreversible resistance.",
+        "Brain biopsy is not a routine depression assessment.",
+        "Combining an MAOI with an SSRI is potentially dangerous."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.9.1–1.9.2; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-original-20261216-1258-dep-4",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has severe unipolar depression with mood-congruent delusions and accepts specialist pharmacological treatment. Which regimen is appropriate to consider?",
+      "o": [
+        "Stimulant monotherapy",
+        "Benzodiazepine monotherapy",
+        "Anticholinergic monotherapy",
+        "Antidepressant plus an antipsychotic"
+      ],
+      "a": 3,
+      "x": "Combined pharmacotherapy can address depressive and psychotic symptoms under specialist supervision.",
+      "w": [
+        "Stimulant monotherapy is not standard treatment for psychotic depression.",
+        "Benzodiazepines do not adequately treat the underlying syndrome.",
+        "Anticholinergics do not treat depression with psychosis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.12.1–1.12.2; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-original-20261216-1258-dep-5",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient achieves stable remission after an acute course of ECT for severe depression. What is the appropriate next management principle?",
+      "o": [
+        "Arrange ongoing relapse-prevention treatment",
+        "Discontinue all psychiatric follow-up",
+        "Continue acute ECT indefinitely regardless of response",
+        "Prescribe an anticholinergic solely to prevent depressive recurrence"
+      ],
+      "a": 0,
+      "x": "Remission after ECT requires a continuation strategy such as medication or psychological treatment to reduce recurrence risk.",
+      "w": [
+        "Follow-up remains important after remission.",
+        "An acute ECT course should not continue indefinitely after stable remission.",
+        "Anticholinergics are not established relapse-prevention treatment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.13.8–1.13.9; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-original-20261216-1258-dep-6",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with a confirmed depressive episode also meets criteria for a personality disorder. What is the appropriate treatment principle?",
+      "o": [
+        "Exclude the patient from depression services",
+        "Offer depression treatment despite the comorbidity",
+        "Delay all treatment until personality traits disappear",
+        "Use only sedatives regardless of depressive severity"
+      ],
+      "a": 1,
+      "x": "A coexisting personality disorder is not a reason to deny appropriate depression treatment.",
+      "w": [
+        "Exclusion prevents access to indicated care.",
+        "Personality symptoms need not resolve before depression is treated.",
+        "Sedatives alone are not adequate depression treatment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.11.1; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
