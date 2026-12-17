@@ -1,0 +1,209 @@
+{
+  "batch_id": "draft-clinical-social-phobia-20261217-1529",
+  "subject": "Psychiatry",
+  "topic": "Anxiety, OCD and trauma-related disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "question_count": 6,
+  "description": "Original practice drafts; not verified timed mocks.",
+  "audit": {
+    "source_screening": "NICE CG159 recommendations checked 2026-12-17",
+    "duplicate_scope": "Manual comparison against 29 registered canonical chapter stems across seven Psychiatry batches; staging and legacy not exhaustively checked."
+  },
+  "questions": [
+    {
+      "id": "clinical-socialphobia-20261217-1529-1",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A trainee with social anxiety believes her face looks visibly distorted whenever she speaks. Her therapist records a brief conversation and reviews the recording with her. What is the primary therapeutic purpose?",
+      "o": [
+        "Correct an exaggerated negative mental image",
+        "Induce a dissociative state",
+        "Assess auditory hallucinations",
+        "Reinforce avoidance of conversation"
+      ],
+      "a": 0,
+      "x": "Comparing predicted appearance with observed behaviour can challenge distorted self-perception.",
+      "w": [
+        "Dissociation is not the aim of this exercise.",
+        "The exercise targets self-image rather than hallucinations.",
+        "Avoidance maintains fear rather than testing predictions."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159 recommendation 1.3.13; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-socialphobia-20261217-1529-2",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with social anxiety completes twelve weeks of sertraline with partial improvement but still avoids meetings. Under NICE CG159, which next intervention is preferred?",
+      "o": [
+        "Stop all treatment immediately",
+        "Add disorder-specific individual CBT",
+        "Add routine long-term diazepam",
+        "Begin electroconvulsive therapy"
+      ],
+      "a": 1,
+      "x": "Adding targeted CBT addresses residual symptoms after a partial medication response.",
+      "w": [
+        "Abrupt cessation risks withdrawal and loss of benefit.",
+        "Maintenance benzodiazepines are not routine treatment for this disorder.",
+        "ECT is not indicated for uncomplicated social anxiety."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159 recommendation 1.3.9; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-socialphobia-20261217-1529-3",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with social anxiety drinks alcohol before every social gathering and now meets criteria for alcohol dependence. Which management principle is appropriate?",
+      "o": [
+        "Exclude the patient from anxiety treatment permanently",
+        "Treat alcohol use as proof that anxiety is fabricated",
+        "Address social anxiety and consider specialist addiction referral",
+        "Recommend alcohol before exposure exercises"
+      ],
+      "a": 2,
+      "x": "Both conditions merit attention; dependence warrants consideration of specialist addiction care.",
+      "w": [
+        "Substance misuse does not automatically exclude anxiety treatment.",
+        "Alcohol use may represent an attempt to manage genuine anxiety.",
+        "Alcohol is not an appropriate therapeutic exposure aid."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159 recommendation 1.2.11; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-socialphobia-20261217-1529-4",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult develops significant social avoidance for the first time during a major depressive episode. Before that episode social interactions were comfortable. Under NICE CG159, which condition should initially guide treatment?",
+      "o": [
+        "Specific phobia regardless of history",
+        "Obsessive-compulsive disorder",
+        "Schizophrenia",
+        "Depression"
+      ],
+      "a": 3,
+      "x": "The temporal relationship suggests treating the depressive episode first and reassessing social symptoms.",
+      "w": [
+        "No isolated feared stimulus is established.",
+        "No obsessions or compulsions are described.",
+        "No psychotic symptoms are described."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159 recommendation 1.2.10; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-socialphobia-20261217-1529-5",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient receiving CBT for social anxiety wants an outcome measure specific to social fear and avoidance. Which instrument is most appropriate?",
+      "o": [
+        "Liebowitz Social Anxiety Scale",
+        "Young Mania Rating Scale",
+        "Abnormal Involuntary Movement Scale",
+        "Glasgow Coma Scale"
+      ],
+      "a": 0,
+      "x": "The LSAS measures fear and avoidance across social and performance situations.",
+      "w": [
+        "This scale measures manic symptom severity.",
+        "This scale assesses abnormal involuntary movements.",
+        "This scale measures level of consciousness."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159 recommendation 1.2.6; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-socialphobia-20261217-1529-6",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with social anxiety declines both cognitive behavioural interventions and medication but requests another structured talking therapy. Which alternative does NICE CG159 suggest considering?",
+      "o": [
+        "Aversion conditioning",
+        "Disorder-specific short-term psychodynamic psychotherapy",
+        "Routine supportive therapy alone",
+        "Hypnotic regression"
+      ],
+      "a": 1,
+      "x": "A targeted brief psychodynamic approach can be considered when preferred first-line options are declined, although evidence is less favourable.",
+      "w": [
+        "Aversion conditioning is not the recommended alternative.",
+        "Supportive therapy alone is not routinely recommended for this indication.",
+        "Hypnotic regression is not the specified evidence-based alternative."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159 recommendation 1.3.7; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
