@@ -1,0 +1,210 @@
+{
+  "batch_id": "draft-clinical-functional-neurology-20261217-0929",
+  "subject": "Psychiatry",
+  "topic": "Somatic symptom and dissociative disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "source_type": "original",
+  "question_count": 6,
+  "audit": {
+    "source_screen": "Author screened public reference excerpts; independent review pending",
+    "duplicate_scope": "Compared concepts against 21 registered chapter stems retrieved from seven Psychiatry batches; staging and legacy not checked",
+    "schema_check": "Manual field and option checks only"
+  },
+  "questions": [
+    {
+      "id": "clinical-fnd-20261217-0929-1",
+      "s": "Psychiatry",
+      "t": "Somatic symptom and dissociative disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During examination of a patient with a variable hand tremor, the tremor frequency changes to match rhythmic tapping performed by the opposite hand. What is this positive sign called?",
+      "o": [
+        "Entrainment",
+        "Clonus",
+        "Dysmetria",
+        "Cogwheel rigidity"
+      ],
+      "a": 0,
+      "x": "Entrainment is a change in tremor rhythm to match a separately performed rhythmic task and supports functional tremor in the appropriate clinical context.",
+      "w": [
+        "Clonus is rhythmic contraction elicited by sustained stretch.",
+        "Dysmetria is inaccurate targeting of voluntary movement.",
+        "Cogwheel rigidity is ratchet-like resistance during passive movement."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://doi.org/10.1176/appi.neuropsych.19120357",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-fnd-20261217-0929-2",
+      "s": "Psychiatry",
+      "t": "Somatic symptom and dissociative disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with established functional tremor develops persistent asymmetric bradykinesia and rigidity. What is the appropriate diagnostic approach?",
+      "o": [
+        "Attribute all findings to functional tremor",
+        "Assess for coexisting Parkinson disease",
+        "Diagnose malingering",
+        "Exclude neurological disease permanently"
+      ],
+      "a": 1,
+      "x": "Functional movement symptoms can coexist with Parkinson disease; new consistent parkinsonian signs warrant independent assessment.",
+      "w": [
+        "A previous functional diagnosis does not explain every subsequent sign.",
+        "Intentional symptom production cannot be inferred from these findings.",
+        "A prior diagnosis does not rule out later neurological illness."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://doi.org/10.1176/appi.neuropsych.19120357",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-fnd-20261217-0929-3",
+      "s": "Psychiatry",
+      "t": "Somatic symptom and dissociative disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A neurologist identifies convincing positive signs of functional motor symptoms in a patient without a recent psychological stressor. Which statement is correct?",
+      "o": [
+        "A recent trauma is mandatory",
+        "Depression must be present",
+        "Absence of a stressor does not exclude the diagnosis",
+        "A normal MRI alone establishes the diagnosis"
+      ],
+      "a": 2,
+      "x": "A demonstrable psychological precipitant is not required; diagnosis rests on compatible clinical findings and appropriate differential assessment.",
+      "w": [
+        "Trauma is a possible risk factor, not a required criterion.",
+        "Depression is a possible comorbidity rather than a requirement.",
+        "Normal imaging alone is insufficient to establish functional symptoms."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://doi.org/10.1136/bmj.m3745",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-fnd-20261217-0929-4",
+      "s": "Psychiatry",
+      "t": "Somatic symptom and dissociative disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with episodic collapse has an uncertain differential between syncope and functional seizures after specialist history and examination. Which investigation can help distinguish these possibilities?",
+      "o": [
+        "Serum lithium concentration",
+        "Routine skull radiograph",
+        "Skin allergy testing",
+        "ECG monitoring and tilt-table assessment when appropriate"
+      ],
+      "a": 3,
+      "x": "Recording cardiovascular physiology during representative events can help establish whether syncope accounts for the episodes.",
+      "w": [
+        "Lithium levels are relevant to lithium exposure and toxicity.",
+        "Skull radiography cannot establish the physiology of transient collapse.",
+        "Allergy testing does not address this differential diagnosis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://doi.org/10.1212/WNL.0000000000214466",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-fnd-20261217-0929-5",
+      "s": "Psychiatry",
+      "t": "Somatic symptom and dissociative disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with confirmed functional neurological disorder has no psychiatric comorbidity or other medication indication. Which statement about drug treatment is most accurate?",
+      "o": [
+        "No medication has established efficacy specifically for the core functional symptoms",
+        "Haloperidol is obligatory",
+        "Lithium is universally indicated",
+        "Levodopa is standard first-line therapy"
+      ],
+      "a": 0,
+      "x": "Management is individualized and multidisciplinary; medication may treat associated conditions but is not an established specific treatment for core functional symptoms.",
+      "w": [
+        "Antipsychotics are not obligatory treatment for functional symptoms.",
+        "Lithium is used for specific mood disorder indications.",
+        "Levodopa treats selected parkinsonian syndromes, not functional symptoms routinely."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.merckmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-fnd-20261217-0929-6",
+      "s": "Psychiatry",
+      "t": "Somatic symptom and dissociative disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient reports disabling memory lapses but consistently recalls detailed examples of those lapses during spontaneous conversation, with substantially poorer performance on direct testing. Which finding supports consideration of functional cognitive disorder?",
+      "o": [
+        "Progressive focal motor deficit",
+        "Internal inconsistency in cognitive performance",
+        "A positive blood culture",
+        "Fixed pupillary asymmetry"
+      ],
+      "a": 1,
+      "x": "A discrepancy between spontaneous cognitive ability and performance during explicit testing may support functional cognitive symptoms after appropriate assessment.",
+      "w": [
+        "A progressive focal deficit warrants assessment for other neurological pathology.",
+        "Blood culture positivity suggests infection rather than a functional cognitive sign.",
+        "Pupillary asymmetry requires its own clinical assessment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://doi.org/10.1136/bmjno-2024-000970",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
