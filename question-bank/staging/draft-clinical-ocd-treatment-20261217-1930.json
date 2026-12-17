@@ -1,0 +1,211 @@
+{
+  "batch_id": "draft-clinical-ocd-treatment-20261217-1930",
+  "subject": "Psychiatry",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "topic": "Anxiety, OCD and trauma-related disorders",
+  "duplicate_screening": "Compared against 29 registered chapter stems from seven Psychiatry batches; staging and legacy not exhaustively screened.",
+  "source_screening": "NICE CG31 recommendation-level author screening; independent audit pending.",
+  "questions": [
+    {
+      "id": "psy-ocd-20261217-1930-1",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with OCD cannot permit a therapist into his home because of contamination fears and is unable to attend a clinic. Which alternative delivery method may be considered?",
+      "o": [
+        "Telephone CBT",
+        "Compulsory inpatient admission solely for CBT",
+        "Hypnosis alone",
+        "Unsupervised sedative treatment"
+      ],
+      "a": 0,
+      "x": "Remote CBT can provide access when both clinic and home visits are impracticable.",
+      "w": [
+        "Admission is not automatically required for this barrier.",
+        "Hypnosis lacks established efficacy as specific OCD treatment.",
+        "Sedation does not address the underlying compulsive cycle."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.2.6, https://www.nice.org.uk/guidance/cg31/chapter/Recommendations (accessed 2026-12-17)",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-17"
+    },
+    {
+      "id": "psy-ocd-20261217-1930-2",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman with OCD declines exposure exercises despite discussion of their benefits. Which alternative psychological intervention can be considered?",
+      "o": [
+        "Dream interpretation",
+        "Individual cognitive therapy adapted for OCD",
+        "Supportive reassurance rituals",
+        "Aversion using painful stimuli"
+      ],
+      "a": 1,
+      "x": "OCD-specific cognitive therapy is an option when ERP is unacceptable or impracticable.",
+      "w": [
+        "Dream interpretation is not an established specific intervention.",
+        "Repeated reassurance can perpetuate symptoms.",
+        "Painful aversion is not a recommended alternative."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.2.7, https://www.nice.org.uk/guidance/cg31/chapter/Recommendations (accessed 2026-12-17)",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-17"
+    },
+    {
+      "id": "psy-ocd-20261217-1930-3",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A man with OCD has completed adequate trials of an SSRI, combined SSRI and ERP, and clomipramine without response. What is the appropriate next referral?",
+      "o": [
+        "Routine surgical clinic",
+        "General fitness programme",
+        "Specialist multidisciplinary OCD team",
+        "Discharge without follow-up"
+      ],
+      "a": 2,
+      "x": "Persistent symptoms after these treatments warrant specialist reassessment and planning.",
+      "w": [
+        "Surgical referral is not the standard next step.",
+        "Exercise alone cannot replace specialist assessment.",
+        "Discharge leaves significant refractory illness unaddressed."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.4.5, https://www.nice.org.uk/guidance/cg31/chapter/Recommendations (accessed 2026-12-17)",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-17"
+    },
+    {
+      "id": "psy-ocd-20261217-1930-4",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with OCD and substantial cardiovascular risk is being considered for clomipramine. Which baseline assessments are specifically recommended?",
+      "o": [
+        "Spirometry and peak flow",
+        "Audiometry and fundoscopy",
+        "EEG and lumbar puncture",
+        "ECG and blood pressure"
+      ],
+      "a": 3,
+      "x": "Cardiac electrical assessment and blood pressure help evaluate cardiovascular safety before clomipramine.",
+      "w": [
+        "Pulmonary testing does not address the relevant risk.",
+        "Hearing and retinal testing do not assess cardiac safety.",
+        "Neurological tests are not the recommended baseline measures."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.4.12, https://www.nice.org.uk/guidance/cg31/chapter/Recommendations (accessed 2026-12-17)",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-17"
+    },
+    {
+      "id": "psy-ocd-20261217-1930-5",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 15-year-old with disabling OCD has not improved after 12 weeks of family-involved CBT with ERP. Following multidisciplinary review, which treatment is appropriate?",
+      "o": [
+        "Add an SSRI with close monitoring while continuing CBT",
+        "Replace CBT with antipsychotic monotherapy",
+        "Stop all treatment",
+        "Start a benzodiazepine as definitive treatment"
+      ],
+      "a": 0,
+      "x": "For adolescents with substantial impairment, adding an SSRI to psychological care is recommended after inadequate response.",
+      "w": [
+        "Antipsychotic monotherapy is not standard OCD treatment.",
+        "Persistent impairment warrants further treatment.",
+        "Benzodiazepines do not provide definitive OCD treatment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.5.3, https://www.nice.org.uk/guidance/cg31/chapter/Recommendations (accessed 2026-12-17)",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-17"
+    },
+    {
+      "id": "psy-ocd-20261217-1930-6",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with OCD responds well to clomipramine. According to NICE, what minimum continuation period is recommended if it remains effective?",
+      "o": [
+        "Two weeks",
+        "Twelve months",
+        "One month",
+        "Three days"
+      ],
+      "a": 1,
+      "x": "Sustained treatment for at least a year allows continued improvement and maintenance of benefit.",
+      "w": [
+        "Two weeks is insufficient continuation.",
+        "One month is shorter than recommended.",
+        "Three days cannot constitute maintenance treatment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.4.14, https://www.nice.org.uk/guidance/cg31/chapter/Recommendations (accessed 2026-12-17)",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-17"
+    }
+  ]
+}
