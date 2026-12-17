@@ -1,0 +1,205 @@
+{
+  "batch_id": "draft-preclinical-mycology-20261217-172",
+  "subject": "Microbiology",
+  "topic": "Mycology",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-DRAFT-PRECLINICAL-MYCOLOGY-20261217-172",
+  "description": "Original reference-screened practice drafts; eight registered Microbiology shards screened for Talaromyces overlap; full staging duplicate audit pending; not for verified mocks.",
+  "questions": [
+    {
+      "id": "draft-preclinical-mycology-20261217-172-1",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which microscopic feature distinguishes dividing Talaromyces marneffei tissue forms from Histoplasma capsulatum?",
+      "o": [
+        "Transverse septum",
+        "Broad-based budding",
+        "Multiple peripheral buds",
+        "Spherules containing endospores"
+      ],
+      "a": 0,
+      "x": "T. marneffei divides by fission, leaving a transverse septum rather than a bud.",
+      "w": [
+        "Broad-based budding is typical of Blastomyces.",
+        "Multiple buds suggest Paracoccidioides.",
+        "Endospore-containing spherules suggest Coccidioides."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "NIH Talaromycosis guideline, updated July 14 2025, Microscopy, https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/talaromycosis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-172-2",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with advanced HIV and disseminated talaromycosis develops anemia and thrombocytopenia. Which mechanism best explains both findings?",
+      "o": [
+        "Isolated splenic artery stenosis",
+        "Bone marrow infiltration",
+        "Selective factor VIII deficiency",
+        "Isolated iron malabsorption"
+      ],
+      "a": 1,
+      "x": "Fungal involvement of marrow can impair blood cell production, causing both cytopenias.",
+      "w": [
+        "Arterial stenosis does not explain the characteristic marrow-associated cytopenias.",
+        "Factor VIII deficiency causes bleeding rather than primary thrombocytopenia.",
+        "Iron malabsorption can cause anemia but does not explain the typical combined cytopenias."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NIH Talaromycosis guideline, updated July 14 2025, Clinical manifestations, https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/talaromycosis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-172-3",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which agent is preferred for induction of disseminated talaromycosis in an adult with HIV when liposomal formulations are available?",
+      "o": [
+        "Oral itraconazole alone",
+        "Oral fluconazole",
+        "Intravenous liposomal amphotericin B",
+        "Oral terbinafine"
+      ],
+      "a": 2,
+      "x": "Liposomal amphotericin B is preferred for initial systemic treatment.",
+      "w": [
+        "Itraconazole is used after induction rather than as preferred initial therapy.",
+        "Fluconazole is not the recommended induction agent.",
+        "Terbinafine is not a recommended induction regimen for disseminated disease."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "NIH Talaromycosis guideline, updated July 14 2025, Treating disease, https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/talaromycosis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-172-4",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Following successful two-week amphotericin induction for disseminated talaromycosis, what is the usual consolidation regimen in an adult with HIV?",
+      "o": [
+        "Nystatin for one week",
+        "Terbinafine for two weeks",
+        "No further antifungal therapy",
+        "Itraconazole for ten weeks"
+      ],
+      "a": 3,
+      "x": "Itraconazole for ten weeks follows amphotericin induction in the standard regimen.",
+      "w": [
+        "Nystatin taken orally lacks adequate systemic absorption.",
+        "Terbinafine is not the recommended consolidation agent.",
+        "Stopping after induction omits consolidation and risks recurrence."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "NIH Talaromycosis guideline, updated July 14 2025, Treating disease, https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/talaromycosis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-172-5",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with advanced HIV has fever and hepatosplenomegaly after residence in Vietnam, but no skin lesions. Which statement about talaromycosis is most accurate?",
+      "o": [
+        "Absence of skin lesions does not exclude it",
+        "Skin lesions are obligatory",
+        "Only immunocompetent people develop disseminated disease",
+        "The infection is restricted to the epidermis"
+      ],
+      "a": 0,
+      "x": "Cutaneous findings can be absent even in systemic infection; exposure and immunosuppression warrant investigation.",
+      "w": [
+        "Skin lesions are not universal and may develop late.",
+        "Advanced HIV is a major risk factor for dissemination.",
+        "The fungus can involve internal organs and blood, not merely skin."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NIH Talaromycosis guideline, updated July 14 2025, Diagnosis, https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/talaromycosis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-172-6",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which Indian geographical exposure is particularly relevant when evaluating possible endemic talaromycosis?",
+      "o": [
+        "Ladakh alone",
+        "Northeastern India",
+        "Lakshadweep alone",
+        "No region of India"
+      ],
+      "a": 1,
+      "x": "Northeastern India is a recognized endemic area for T. marneffei.",
+      "w": [
+        "Ladakh is not the classical endemic Indian region.",
+        "Lakshadweep alone is not the recognized endemic focus.",
+        "Indian endemic exposure is documented, particularly in the northeast."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "CDC Talaromycosis Basics, May 14 2024, https://www.cdc.gov/talaromycosis/about/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
