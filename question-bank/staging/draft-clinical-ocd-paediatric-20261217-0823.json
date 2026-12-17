@@ -1,0 +1,206 @@
+{
+  "batch_id": "draft-clinical-ocd-paediatric-20261217-0823",
+  "subject": "Psychiatry",
+  "topic": "Anxiety, OCD and trauma-related disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "question_count": 6,
+  "source_screening": "NICE CG31 recommendations checked 2026-12-17; original wording",
+  "duplicate_scope": "Compared concepts against 29 registered canonical anxiety/OCD chapter stems across seven Psychiatry batches; staging and legacy not checked.",
+  "questions": [
+    {
+      "id": "draft-clinical-ocd-paediatric-20261217-0823-1",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 15-year-old with disabling OCD has completed 12 weeks of family-inclusive CBT with ERP without adequate improvement. Following multidisciplinary review, what is the preferred next step?",
+      "o": [
+        "Add an SSRI while continuing CBT",
+        "Replace CBT with diazepam",
+        "Stop treatment until adulthood",
+        "Use antipsychotic monotherapy"
+      ],
+      "a": 0,
+      "x": "An SSRI can augment ongoing ERP after inadequate psychological treatment in adolescents with substantial impairment.",
+      "w": [
+        "Diazepam does not address core obsessive-compulsive symptoms.",
+        "Deferring care prolongs functional impairment.",
+        "Antipsychotic monotherapy is not the recommended next step."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.5.3; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-ocd-paediatric-20261217-0823-2",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A specialist plans clomipramine for a 14-year-old with refractory OCD. Which baseline test specifically screens for conduction abnormalities?",
+      "o": [
+        "Spirometry",
+        "Electrocardiogram",
+        "Audiometry",
+        "Urine microscopy"
+      ],
+      "a": 1,
+      "x": "An ECG can identify pre-existing cardiac conduction abnormalities relevant to tricyclic treatment.",
+      "w": [
+        "Spirometry measures respiratory function.",
+        "Audiometry evaluates hearing.",
+        "Urine microscopy cannot assess cardiac conduction."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.6.13; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-ocd-paediatric-20261217-0823-3",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A teenager with OCD has tolerated an SSRI for three weeks but reports little improvement. What information about expected onset is most appropriate?",
+      "o": [
+        "Benefit must occur within 24 hours",
+        "Failure is established after three days",
+        "Meaningful benefit may take up to 12 weeks",
+        "Benefit is impossible before one year"
+      ],
+      "a": 2,
+      "x": "OCD response to SSRIs may be delayed; assess adherence, tolerability and response over an adequate trial.",
+      "w": [
+        "Immediate benefit is not expected.",
+        "Three days is insufficient to assess efficacy.",
+        "A year is not necessary to begin assessing response."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.6.7; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-ocd-paediatric-20261217-0823-4",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 16-year-old with OCD has sustained remission on an SSRI and CBT. According to NICE, what minimum continuation period after remission is recommended for the SSRI?",
+      "o": [
+        "One week",
+        "One month",
+        "Three months",
+        "Six months"
+      ],
+      "a": 3,
+      "x": "Continuation for at least six months after remission helps consolidate recovery in young patients.",
+      "w": [
+        "One week is too short.",
+        "One month falls below the recommended period.",
+        "Three months is below the recommended minimum."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.6.11; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-ocd-paediatric-20261217-0823-5",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A young patient with OCD elects to taper medication after sustained remission. Which accompanying intervention may help reduce relapse?",
+      "o": [
+        "Continue psychological treatment during tapering",
+        "Stop all psychological care immediately",
+        "Replace ERP with avoidance training",
+        "Encourage ritual completion"
+      ],
+      "a": 0,
+      "x": "Maintaining psychological care during medication withdrawal supports relapse prevention.",
+      "w": [
+        "Stopping therapy removes a useful source of support.",
+        "Avoidance reinforces feared associations.",
+        "Completing rituals maintains compulsive behavior."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.6.18; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-ocd-paediatric-20261217-0823-6",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child with OCD has rituals that repeatedly disrupt classroom activities. With appropriate consent, which additional step supports the psychological treatment plan?",
+      "o": [
+        "Exclude school staff from all planning",
+        "Coordinate with teachers and relevant school professionals",
+        "Recommend permanent school withdrawal",
+        "Ask teachers to enforce rituals"
+      ],
+      "a": 1,
+      "x": "Coordination with school professionals can address functional impairment and support treatment goals.",
+      "w": [
+        "Excluding school staff may hinder implementation.",
+        "Permanent withdrawal is not a routine therapeutic intervention.",
+        "Facilitating rituals can reinforce symptoms."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.2.12; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
