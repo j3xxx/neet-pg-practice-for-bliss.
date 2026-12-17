@@ -1,0 +1,205 @@
+{
+  "batch_id": "draft-preclinical-mycology-20261217-177",
+  "subject": "Microbiology",
+  "topic": "Mycology",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-DRAFT-PRECLINICAL-MYCOLOGY-20261217-177",
+  "description": "Original reference-screened practice drafts; eight registered Microbiology shards checked for Coccidioides terms; full staging duplicate audit pending; not for verified mocks.",
+  "questions": [
+    {
+      "id": "draft-preclinical-mycology-20261217-177-1",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which serological method is particularly useful for estimating disease burden and following trends in established coccidioidomycosis?",
+      "o": [
+        "Complement fixation titre",
+        "Serum total IgE",
+        "Heterophile antibody test",
+        "Antistreptolysin O titre"
+      ],
+      "a": 0,
+      "x": "Complement fixation measures coccidioidal IgG titres, which can help assess severity alongside clinical findings.",
+      "w": [
+        "Total IgE is nonspecific and does not quantify coccidioidal antibodies.",
+        "Heterophile antibodies are used in evaluating infectious mononucleosis.",
+        "Antistreptolysin O reflects immune response to streptococcal infection."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "CDC Clinical Overview of Valley Fever, Diagnosis; https://www.cdc.gov/valley-fever/hcp/clinical-overview/index.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-177-2",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with HIV has suspected coccidioidal meningitis but a negative CSF fungal culture. Which interpretation is best?",
+      "o": [
+        "Meningitis is excluded",
+        "Culture has limited sensitivity and other CSF evidence is needed",
+        "The result establishes viral meningitis",
+        "The result establishes antifungal resistance"
+      ],
+      "a": 1,
+      "x": "CSF culture is positive in only a minority of cases; CSF antibody testing and clinical findings remain important.",
+      "w": [
+        "A negative culture cannot exclude this infection.",
+        "Negative fungal culture does not identify a viral cause.",
+        "Resistance cannot be inferred without an organism and appropriate testing."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "NIH Coccidioidomycosis OI guideline, updated 29 Oct 2024, reviewed 16 Mar 2026; https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/coccidioidomycosis; Diagnosis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-177-3",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with confirmed nonsevere coccidioidal arthritis without limb-threatening disease requires systemic therapy. Which class is preferred initially?",
+      "o": [
+        "Aminoglycosides",
+        "Echinocandins",
+        "Oral azole antifungals",
+        "Macrolides"
+      ],
+      "a": 2,
+      "x": "Oral azoles are preferred for most bone and joint infections without severe skeletal compromise.",
+      "w": [
+        "Aminoglycosides target bacterial ribosomes rather than this fungus.",
+        "Echinocandins are not the recommended initial therapy for this indication.",
+        "Macrolides are antibacterial agents and do not treat this mycosis."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "IDSA Coccidioidomycosis guideline 2016; https://www.idsociety.org/practice-guideline/coccidioidomycosis/; recommendation 16",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-177-4",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A pregnant patient in the first trimester has newly diagnosed nonmeningeal coccidioidomycosis requiring antifungal therapy. Which is the guideline-preferred agent?",
+      "o": [
+        "Oral griseofulvin",
+        "Oral terbinafine",
+        "Topical clotrimazole",
+        "Intravenous amphotericin B"
+      ],
+      "a": 3,
+      "x": "Intravenous amphotericin B is preferred in the first trimester when treatment is required, avoiding fetal exposure to potentially teratogenic systemic azoles.",
+      "w": [
+        "Griseofulvin targets dermatophytes and is not indicated here.",
+        "Terbinafine is not the recommended systemic treatment for this infection.",
+        "Topical clotrimazole cannot treat systemic disease."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "IDSA Coccidioidomycosis guideline 2016; https://www.idsociety.org/practice-guideline/coccidioidomycosis/; recommendation 36",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-177-5",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with HIV and coccidioidomycosis has a CD4 count of 90 cells/mm³ and unsuppressed HIV RNA. Which factor best explains increased risk of severe disease?",
+      "o": [
+        "Impaired cellular immunity",
+        "Isolated complement C9 deficiency",
+        "Excess erythropoietin",
+        "Increased platelet aggregation"
+      ],
+      "a": 0,
+      "x": "Loss of effective T-cell immunity increases susceptibility to severe endemic fungal infection.",
+      "w": [
+        "Terminal complement deficiency chiefly predisposes to invasive Neisseria infections.",
+        "Erythropoietin regulates erythrocyte production, not the relevant antifungal immune response.",
+        "Platelet aggregation does not explain the association with advanced HIV."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "NIH Coccidioidomycosis OI guideline, updated 29 Oct 2024, reviewed 16 Mar 2026; https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/coccidioidomycosis; Epidemiology",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-177-6",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with coccidioidal vertebral disease has imminent spinal cord compromise. Which antifungal approach is recommended initially?",
+      "o": [
+        "Topical azole alone",
+        "Amphotericin B followed by long-term azole therapy",
+        "Single-dose oral fluconazole",
+        "Oral nystatin alone"
+      ],
+      "a": 1,
+      "x": "Severe skeletal disease warrants initial amphotericin B and subsequent prolonged azole therapy, alongside urgent surgical evaluation.",
+      "w": [
+        "Topical drugs do not reach infected vertebral tissue adequately.",
+        "A single fluconazole dose is inadequate for vertebral infection.",
+        "Oral nystatin is poorly absorbed and cannot treat deep skeletal disease."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "IDSA Coccidioidomycosis guideline 2016; https://www.idsociety.org/practice-guideline/coccidioidomycosis/; recommendations 16–17",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
