@@ -1,0 +1,205 @@
+{
+  "batch_id": "draft-preclinical-mycology-20261217-169",
+  "subject": "Microbiology",
+  "topic": "Mycology",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-DRAFT-PRECLINICAL-MYCOLOGY-20261217-169",
+  "description": "Original source-screened practice drafts; partial registered-batch overlap review; not for verified mocks.",
+  "questions": [
+    {
+      "id": "draft-preclinical-mycology-20261217-169-1",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An ART-naive adult with HIV has confirmed cryptococcal meningitis and starts effective antifungal therapy. According to WHO, when should ART generally begin?",
+      "o": [
+        "On the same day",
+        "After 4–6 weeks",
+        "After 24 hours",
+        "Only after one year"
+      ],
+      "a": 1,
+      "x": "Deferring ART for 4–6 weeks reduces the risk associated with early immune recovery during CNS infection.",
+      "w": [
+        "Immediate ART increases mortality in this setting.",
+        "A one-day delay is insufficient under the WHO recommendation.",
+        "A year-long delay unnecessarily prolongs untreated HIV."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "WHO advanced HIV disease recommendations, https://hth-ksp.who.int/hiv/guidelines/prevention/who-guidelines-on-the-management-of-advanced-hiv-disease/content?id=707198955070.0253",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-169-2",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient recovering from cryptococcal meningitis has persistently positive serum cryptococcal antigen. Which interpretation is most appropriate?",
+      "o": [
+        "It proves antifungal resistance",
+        "It proves viable organisms remain in CSF",
+        "It establishes a need for lifelong induction therapy",
+        "Antigen persistence alone does not establish treatment failure"
+      ],
+      "a": 3,
+      "x": "Antigen can persist after successful therapy; clinical assessment and appropriate cultures are more informative when relapse is suspected.",
+      "w": [
+        "Resistance requires susceptibility and clinical evidence, not antigen positivity alone.",
+        "Antigen detection does not establish organism viability.",
+        "Induction duration cannot be determined by antigen persistence alone."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "WHO cryptococcal disease guidelines 2022, https://www.ncbi.nlm.nih.gov/books/NBK581826/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-169-3",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A respiratory sample is PCR-positive for Pneumocystis jirovecii in a patient without compatible pulmonary symptoms. What is the principal limitation of this result?",
+      "o": [
+        "PCR alone may not distinguish colonization from pneumonia",
+        "PCR detects only host antibodies",
+        "PCR identifies fungal susceptibility to all drugs",
+        "PCR excludes other pulmonary pathogens"
+      ],
+      "a": 0,
+      "x": "Detection of fungal DNA can reflect colonization; organism burden and clinical context matter.",
+      "w": [
+        "PCR amplifies nucleic acid rather than measuring antibodies.",
+        "A detection assay is not a comprehensive susceptibility test.",
+        "Detection of one organism does not exclude coinfection."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NIH Pneumocystis Pneumonia OI guideline, Diagnosis and Prevention, https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-169-4",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with HIV is about to initiate ART and has a CD4 count of 145 cells/mm³. There are no contraindications to standard Pneumocystis prophylaxis. Which drug is preferred?",
+      "o": [
+        "Fluconazole",
+        "Acyclovir",
+        "Trimethoprim-sulfamethoxazole",
+        "Azithromycin"
+      ],
+      "a": 2,
+      "x": "TMP-SMX is preferred for primary PCP prevention in this setting and also provides protection against toxoplasmosis.",
+      "w": [
+        "Fluconazole is used for susceptible fungal infections but is not standard PCP prophylaxis.",
+        "Acyclovir targets herpesviruses rather than Pneumocystis.",
+        "Azithromycin is used for selected bacterial infections, not standard PCP prophylaxis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NIH Pneumocystis Pneumonia OI guideline, Diagnosis and Prevention, https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-169-5",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A nonpregnant adult with uncomplicated lymphocutaneous sporotrichosis has complete lesion resolution during itraconazole therapy. Under the ECMM/ISHAM guideline, how long should therapy generally continue after resolution?",
+      "o": [
+        "Stop immediately",
+        "Another 2–4 weeks",
+        "Exactly one day",
+        "Indefinitely in every patient"
+      ],
+      "a": 1,
+      "x": "Continuing for 2–4 weeks beyond lesion resolution helps complete treatment; total duration is usually 3–6 months.",
+      "w": [
+        "Immediate cessation omits the recommended post-resolution treatment interval.",
+        "One day is shorter than the recommended continuation period.",
+        "Indefinite treatment is not routinely required for uncomplicated disease."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ECMM/ISHAM global endemic mycoses guideline 2021, Sporotrichosis recommendations, https://pmc.ncbi.nlm.nih.gov/articles/PMC9450022/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-169-6",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has severe disseminated sporotrichosis with systemic illness. Which agent is recommended for initial treatment in the ECMM/ISHAM guideline?",
+      "o": [
+        "Topical ketoconazole",
+        "Oral nystatin",
+        "Topical terbinafine",
+        "Intravenous liposomal amphotericin B"
+      ],
+      "a": 3,
+      "x": "Liposomal amphotericin B is recommended initially for severe disseminated disease, with subsequent itraconazole when response permits.",
+      "w": [
+        "Topical therapy cannot adequately treat disseminated infection.",
+        "Oral nystatin has negligible systemic absorption.",
+        "Topical terbinafine is unsuitable for systemic disease."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ECMM/ISHAM global endemic mycoses guideline 2021, Sporotrichosis recommendations, https://pmc.ncbi.nlm.nih.gov/articles/PMC9450022/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
