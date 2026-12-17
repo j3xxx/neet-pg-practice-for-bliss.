@@ -1,0 +1,205 @@
+{
+  "batch_id": "draft-preclinical-mycology-20261217-174",
+  "subject": "Microbiology",
+  "topic": "Mycology",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-DRAFT-PRECLINICAL-MYCOLOGY-20261217-174",
+  "description": "Original reference-screened practice drafts; eight registered Microbiology shards inspected for selected terms; full staging duplicate and schema audit pending; not for verified mocks.",
+  "questions": [
+    {
+      "id": "draft-preclinical-mycology-20261217-174-1",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A neutropenic patient has septate hyphae in a skin biopsy and a positive blood culture growing a filamentous fungus. Which organism is particularly associated with bloodstream recovery in disseminated mould infection?",
+      "o": [
+        "Aspergillus fumigatus",
+        "Fusarium species",
+        "Rhizopus arrhizus",
+        "Microsporum canis"
+      ],
+      "a": 1,
+      "x": "Fusarium can disseminate with circulating fungal propagules, making blood cultures diagnostically useful.",
+      "w": [
+        "Aspergillus rarely grows in routine blood cultures despite invasive disease.",
+        "Rhizopus causes angioinvasion but is not characteristically recovered from routine blood cultures.",
+        "Microsporum typically infects keratinised superficial tissues."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Hoenigl et al., ECMM/ISHAM/ASM global rare mould guideline, 2021, doi:10.1016/S1473-3099(20)30784-2; Diagnosis of fusariosis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-174-2",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A neutropenic patient has culture-confirmed invasive fusariosis and a positive Aspergillus galactomannan assay. What best explains the assay result?",
+      "o": [
+        "Proof of simultaneous aspergillosis",
+        "Detection of bacterial endotoxin",
+        "Measurement of antifungal drug concentration",
+        "Cross-reactivity with Fusarium antigens"
+      ],
+      "a": 3,
+      "x": "Fusarium antigens can react in galactomannan assays; the result is not genus-specific.",
+      "w": [
+        "Coinfection is possible but cannot be established by this assay alone.",
+        "Galactomannan assays detect fungal carbohydrate antigens, not bacterial endotoxin.",
+        "Therapeutic drug monitoring measures drug concentrations using separate assays."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Australasian consensus non-Aspergillus mould guideline, 22 Dec 2021, doi:10.1111/imj.15592; Galactomannan assay",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-174-3",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which agent is recommended as first-line treatment for invasive scedosporiosis caused by Scedosporium apiospermum under the 2021 rare mould guideline?",
+      "o": [
+        "Voriconazole",
+        "Fluconazole",
+        "Micafungin monotherapy",
+        "Amphotericin B deoxycholate"
+      ],
+      "a": 0,
+      "x": "Voriconazole is the preferred initial agent for invasive scedosporiosis; species identification and susceptibility inform management.",
+      "w": [
+        "Fluconazole lacks reliable activity against this mould.",
+        "Micafungin alone is not the preferred regimen for this infection.",
+        "Scedosporium often has poor amphotericin susceptibility, making this an unsuitable preferred choice."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Hoenigl et al., ECMM/ISHAM/ASM global rare mould guideline, 2021, doi:10.1016/S1473-3099(20)30784-2; Scedosporiosis treatment",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-174-4",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which combination is preferred in the 2021 consensus guideline for invasive Lomentospora prolificans infection?",
+      "o": [
+        "Fluconazole and flucytosine",
+        "Nystatin and griseofulvin",
+        "Voriconazole and terbinafine",
+        "Caspofungin and fluconazole"
+      ],
+      "a": 2,
+      "x": "Voriconazole plus terbinafine is recommended despite limited clinical evidence and extensive intrinsic resistance.",
+      "w": [
+        "This combination is associated with cryptococcal therapy only in selected settings and lacks reliable activity against Lomentospora.",
+        "Neither agent provides a recommended systemic regimen for this resistant mould.",
+        "This combination is not the preferred regimen for Lomentospora."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Australasian consensus non-Aspergillus mould guideline, 22 Dec 2021, doi:10.1111/imj.15592; Lomentospora treatment",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-174-5",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A biopsy from a patient with suspected invasive mould infection shows acute-angle branching septate hyphae. Which additional approach best distinguishes Fusarium from Aspergillus?",
+      "o": [
+        "Repeat haematoxylin staining alone",
+        "Culture with species identification or validated molecular testing",
+        "Serum sodium measurement",
+        "Counting peripheral eosinophils"
+      ],
+      "a": 1,
+      "x": "Culture or validated molecular identification can resolve the overlapping tissue morphology and guide antifungal selection.",
+      "w": [
+        "Routine histological morphology overlaps between these genera and cannot reliably distinguish them.",
+        "Sodium concentration does not identify fungal genera.",
+        "Eosinophil counts are nonspecific and cannot identify the invading mould."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Hoenigl et al., ECMM/ISHAM/ASM global rare mould guideline, 2021, doi:10.1016/S1473-3099(20)30784-2; Diagnosis of fusariosis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-preclinical-mycology-20261217-174-6",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with acute leukaemia has suspected invasive pulmonary aspergillosis despite a normal chest radiograph. Which imaging investigation is recommended next?",
+      "o": [
+        "Repeat radiograph only after six weeks",
+        "Abdominal ultrasound",
+        "Plain skull radiograph",
+        "Chest computed tomography"
+      ],
+      "a": 3,
+      "x": "Chest CT is recommended when invasive pulmonary aspergillosis is suspected even if the initial radiograph is normal.",
+      "w": [
+        "Waiting risks delayed recognition of invasive disease in a high-risk patient.",
+        "Abdominal ultrasound does not adequately evaluate pulmonary nodules.",
+        "Skull radiography does not assess lung parenchyma."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "IDSA Aspergillosis guideline 2016, recommendation 13, https://www.idsociety.org/practice-guideline/aspergillosis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
