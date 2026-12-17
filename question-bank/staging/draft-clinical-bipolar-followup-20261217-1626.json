@@ -1,0 +1,209 @@
+{
+  "batch_id": "draft-clinical-bipolar-followup-20261217-1626",
+  "subject": "Psychiatry",
+  "topic": "Mood disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "question_count": 6,
+  "description": "Original practice drafts; not verified timed mocks.",
+  "audit": {
+    "source_screening": "NICE CG185 recommendations checked 2026-12-17",
+    "duplicate_scope": "Compared against 21 registered Mood disorders stems across seven Psychiatry batches; staging and legacy not exhaustively checked. Related prior conversation drafts considered."
+  },
+  "questions": [
+    {
+      "id": "clinical-bipolar-20261217-1626-1",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with bipolar disorder has recovered from mania and elects to continue the acute treatment rather than immediately change to a maintenance regimen. Under NICE CG185, when should this continued course be reviewed?",
+      "o": [
+        "After a further 3–6 months",
+        "Only after five years",
+        "After one day regardless of response",
+        "Never if symptoms resolve"
+      ],
+      "a": 0,
+      "x": "A further three to six months of treatment followed by reassessment is recommended when continuation is chosen.",
+      "w": [
+        "Five years delays reassessment excessively.",
+        "A single day is not the recommended continuation interval.",
+        "Recovery does not eliminate the need for review."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG185 recommendation 1.5.14–1.5.15; https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-bipolar-20261217-1626-2",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient taking lithium for bipolar disorder develops a manic relapse despite reporting regular medication use. Which medication-specific measurement should guide optimization?",
+      "o": [
+        "Serum prolactin",
+        "Plasma lithium concentration",
+        "Serum bilirubin alone",
+        "Urinary ketones"
+      ],
+      "a": 1,
+      "x": "Measuring lithium exposure helps determine whether the existing regimen can be optimized before or alongside additional treatment.",
+      "w": [
+        "Prolactin does not quantify lithium exposure.",
+        "Bilirubin alone cannot establish lithium exposure.",
+        "Ketones do not measure lithium concentration."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG185 recommendation 1.5.8; https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-bipolar-20261217-1626-3",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with bipolar disorder is euthymic but wants psychological treatment to prevent future episodes. Which component is particularly appropriate in a structured bipolar-specific intervention?",
+      "o": [
+        "Avoid discussing previous episodes",
+        "Discourage recording mood changes",
+        "Identify personal warning signs and plan responses to relapse",
+        "Stop all follow-up once mood improves"
+      ],
+      "a": 2,
+      "x": "Recognizing individual warning signs and planning responses supports early intervention and relapse prevention.",
+      "w": [
+        "Reviewing previous episodes can help identify warning signs.",
+        "Mood tracking is a useful component of self-management.",
+        "Euthymia does not remove the risk of recurrence."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG185 recommendation 1.7.3–1.7.4; https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-bipolar-20261217-1626-4",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with established bipolar disorder develops concurrent prominent manic and depressive symptoms. According to NICE CG185, which acute management framework is appropriate?",
+      "o": [
+        "Treat as uncomplicated unipolar depression",
+        "Use antidepressant monotherapy as the default",
+        "Defer treatment until one symptom cluster disappears",
+        "Follow the mania treatment pathway while monitoring depressive symptoms"
+      ],
+      "a": 3,
+      "x": "A mixed affective presentation is managed using the mania pathway with close attention to depressive symptoms.",
+      "w": [
+        "This ignores the manic component.",
+        "Antidepressant monotherapy is inappropriate as a default in this setting.",
+        "Deferral can prolong a clinically significant episode."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG185 recommendation 1.5.11; https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-bipolar-20261217-1626-5",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient receiving an antidepressant alongside a mood stabilizer develops clear hypomania. Which change to the antidepressant should be considered under NICE CG185?",
+      "o": [
+        "Discontinuation under clinical supervision",
+        "Automatic doubling of the dose",
+        "Addition of a second antidepressant regardless of symptoms",
+        "Continuation indefinitely without reassessment"
+      ],
+      "a": 0,
+      "x": "Emergent hypomania warrants reviewing the antidepressant and considering its withdrawal even when a mood stabilizer is prescribed.",
+      "w": [
+        "Increasing the antidepressant is not the recommended response.",
+        "Adding another antidepressant does not address the emerging mood elevation.",
+        "The new symptoms require a treatment review."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG185 recommendation 1.5.7; https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "clinical-bipolar-20261217-1626-6",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with bipolar disorder has a prolonged, severe manic episode despite appropriate treatment trials. Which intervention can be considered for rapid short-term control?",
+      "o": [
+        "Routine exposure therapy",
+        "Electroconvulsive therapy",
+        "Light therapy alone",
+        "Memory rehabilitation alone"
+      ],
+      "a": 1,
+      "x": "ECT is an option for severe or prolonged mania when other interventions have failed or the episode threatens life.",
+      "w": [
+        "Exposure therapy targets fear-related conditions rather than refractory mania.",
+        "Light therapy alone is not an appropriate rescue intervention for mania.",
+        "Memory rehabilitation does not treat acute severe mania."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG185 recommendation 1.5.13; https://www.nice.org.uk/guidance/cg185/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
