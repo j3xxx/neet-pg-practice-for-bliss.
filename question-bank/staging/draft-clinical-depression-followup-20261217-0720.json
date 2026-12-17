@@ -1,0 +1,207 @@
+{
+  "batch_id": "draft-clinical-depression-followup-20261217-0720",
+  "subject": "Psychiatry",
+  "topic": "Mood disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "audit_metadata": {
+    "source_screen": "NICE NG222 recommendations retrieved 2026-12-17",
+    "duplicate_scope": "Compared against registered Psychiatry mood-disorder stems in seven batches; staging and legacy not checked; cross-topic overlap not excluded."
+  },
+  "questions": [
+    {
+      "id": "psy-depfu-20261217-0720-1",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 22-year-old starts an antidepressant for depression. According to NICE, when should the first review normally occur in this age group?",
+      "o": [
+        "One week",
+        "Six months",
+        "Three months",
+        "Only after remission"
+      ],
+      "a": 0,
+      "x": "Early review at one week is recommended for adults aged 18–25 to assess safety and emerging suicidal thoughts.",
+      "w": [
+        "Six months misses early safety concerns.",
+        "Three months delays early assessment.",
+        "Waiting for remission omits early monitoring."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 recommendation 1.4.11; https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-depfu-20261217-0720-2",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with recurrent depression has improved but still has residual symptoms. Which feature increases the risk of another depressive episode?",
+      "o": [
+        "Complete sustained recovery",
+        "Incomplete response to treatment",
+        "Absence of previous episodes",
+        "Resolution of ongoing stressors"
+      ],
+      "a": 1,
+      "x": "Residual depressive symptoms indicate incomplete recovery and increase relapse risk.",
+      "w": [
+        "Sustained recovery is not the risk factor described.",
+        "No previous episodes removes a recurrence risk marker.",
+        "Resolved stressors are not ongoing precipitants."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 recommendation 1.8.2; https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-depfu-20261217-0720-3",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient taking lithium to augment antidepressant treatment has a dose change. At what post-dose interval should the scheduled serum sample be collected according to NICE?",
+      "o": [
+        "Immediately after swallowing",
+        "Two hours",
+        "Twelve hours",
+        "Thirty minutes"
+      ],
+      "a": 2,
+      "x": "A standardized 12-hour post-dose sample allows meaningful interpretation of lithium concentrations.",
+      "w": [
+        "Immediate sampling is not the recommended interval.",
+        "Two hours is too early for standardized monitoring.",
+        "Thirty minutes is not the recommended sampling interval."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 recommendation 1.4.27; https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-depfu-20261217-0720-4",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with recurrent depression in remission prefers a psychological approach to relapse prevention rather than continuing antidepressants. Which option is supported?",
+      "o": [
+        "Dream interpretation alone",
+        "Aversion conditioning",
+        "Routine hypnosis",
+        "Group mindfulness-based cognitive therapy"
+      ],
+      "a": 3,
+      "x": "Mindfulness-based cognitive therapy is an option for relapse prevention in people at increased risk who prefer psychological treatment.",
+      "w": [
+        "Dream interpretation is not the recommended relapse intervention.",
+        "Aversion conditioning is not a standard depression relapse intervention.",
+        "Routine hypnosis is not the recommended approach."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 recommendation 1.8.5; https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-depfu-20261217-0720-5",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has no improvement after four weeks at a therapeutic antidepressant dose. What should be assessed before declaring the medication ineffective?",
+      "o": [
+        "Adherence and contributing clinical or social factors",
+        "Hair colour",
+        "Hand dominance",
+        "Blood group"
+      ],
+      "a": 0,
+      "x": "Review actual medication use and potentially remediable factors before choosing further treatment.",
+      "w": [
+        "Hair colour does not establish treatment adherence or response.",
+        "Hand dominance does not explain antidepressant nonresponse.",
+        "Blood group is not a routine determinant of antidepressant response."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 recommendation 1.9.1; https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-depfu-20261217-0720-6",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 76-year-old taking a thiazide starts an antidepressant. Which electrolyte disturbance warrants particular vigilance?",
+      "o": [
+        "Hypermagnesaemia",
+        "Hyponatraemia",
+        "Hyperphosphataemia",
+        "Hypercalcaemia"
+      ],
+      "a": 1,
+      "x": "Older adults taking diuretics have increased susceptibility to low serum sodium during antidepressant treatment.",
+      "w": [
+        "High magnesium is not the highlighted risk.",
+        "High phosphate is not the highlighted risk.",
+        "High calcium is not the highlighted risk."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 recommendation 1.4.24; https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
