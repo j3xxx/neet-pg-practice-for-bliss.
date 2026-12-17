@@ -1,0 +1,216 @@
+{
+  "batch_id": "draft-clinical-depression-relapse-20261217-1828",
+  "subject": "Psychiatry",
+  "topic": "Mood disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "question_count": 6,
+  "source_register_id": "PROJECT-ORIGINAL",
+  "audit": {
+    "source_screen": "NICE NG222 recommendations checked 2026-12-17",
+    "duplicate_scope": "Compared learning objectives with 21 mood disorder stems in seven registered Psychiatry batches; staging and legacy not exhaustively checked",
+    "schema_check": "Manual field and structural check; automated validator pending"
+  },
+  "questions": [
+    {
+      "id": "draft-clinical-depression-relapse-20261217-1828-1",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 42-year-old with recurrent major depression is in remission after medication alone. She wants to stop medication gradually and asks for a structured psychological intervention to reduce recurrence. Which is specifically recommended by NICE NG222?",
+      "o": [
+        "Mindfulness-based cognitive therapy",
+        "Exposure and response prevention",
+        "Habit reversal training",
+        "Imaginal exposure alone"
+      ],
+      "a": 0,
+      "x": "Mindfulness-based cognitive therapy is a relapse-prevention option for patients at elevated recurrence risk who prefer not to continue antidepressants.",
+      "w": [
+        "ERP primarily targets compulsions and obsessions.",
+        "Habit reversal targets repetitive habits such as tics or hair pulling.",
+        "Imaginal exposure alone is not the recommended depression relapse-prevention programme."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.8.5; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-17"
+    },
+    {
+      "id": "draft-clinical-depression-relapse-20261217-1828-2",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with mild depression reports spontaneous improvement and declines active treatment. Under NICE NG222 active monitoring, when should the next assessment normally occur?",
+      "o": [
+        "After twelve months",
+        "In two to four weeks",
+        "Only if hospitalization occurs",
+        "After six months"
+      ],
+      "a": 1,
+      "x": "A planned review within two to four weeks allows reassessment of symptoms, functioning and risk despite initial improvement.",
+      "w": [
+        "A year is too long for initial active monitoring.",
+        "Hospitalization is not a prerequisite for reassessment.",
+        "Six months is too late for the initial review."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.5.1; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-17"
+    },
+    {
+      "id": "draft-clinical-depression-relapse-20261217-1828-3",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has recovered from recurrent depression and continues antidepressants specifically to prevent relapse. According to NICE NG222, what is the minimum routine review frequency in a stable patient?",
+      "o": [
+        "Every two years",
+        "Only when symptoms recur",
+        "At least every six months",
+        "No review after remission"
+      ],
+      "a": 2,
+      "x": "Maintenance treatment requires review at least twice yearly, including mood, adverse effects and ongoing preference for treatment.",
+      "w": [
+        "Two-year intervals are less frequent than recommended.",
+        "Waiting for recurrence misses adverse effects and emerging risks.",
+        "Remission does not remove the need for monitoring."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.8.11; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-17"
+    },
+    {
+      "id": "draft-clinical-depression-relapse-20261217-1828-4",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman with depression reports that persistent conflict with her partner contributes substantially to her symptoms. Both partners are willing to participate and there is no identified abuse. Which intervention specifically addresses this maintaining factor?",
+      "o": [
+        "Habit reversal training",
+        "Exposure and response prevention",
+        "Cognitive remediation for schizophrenia",
+        "Behavioural couples therapy"
+      ],
+      "a": 3,
+      "x": "Behavioural couples therapy is a reasonable depression intervention when relationship difficulties contribute to symptoms and partner involvement may help.",
+      "w": [
+        "Habit reversal is designed for repetitive behaviours.",
+        "ERP is primarily an OCD intervention.",
+        "Cognitive remediation addresses cognitive deficits rather than relationship conflict."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.7.1; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-17"
+    },
+    {
+      "id": "draft-clinical-depression-relapse-20261217-1828-5",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has chronic depressive symptoms maintained by social avoidance and repetitive negative thinking. Which focus is most appropriate for a tailored cognitive behavioural intervention?",
+      "o": [
+        "Address avoidance, rumination and interpersonal difficulties",
+        "Focus exclusively on dream symbolism",
+        "Reinforce withdrawal from social activities",
+        "Avoid discussing maintaining behaviours"
+      ],
+      "a": 0,
+      "x": "CBT tailored to chronic depression addresses processes that perpetuate symptoms, including withdrawal and repetitive negative thinking.",
+      "w": [
+        "Dream interpretation is not the specified CBT focus.",
+        "Reinforcing avoidance may maintain depression.",
+        "Ignoring maintaining behaviours defeats the purpose of tailored CBT."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.10.3; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-17"
+    },
+    {
+      "id": "draft-clinical-depression-relapse-20261217-1828-6",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with recurrent depression has improved on individual CBT and wishes to continue the same therapy specifically for relapse prevention. Under NICE NG222, what is the minimum additional course recommended?",
+      "o": [
+        "One session",
+        "Four sessions",
+        "Twenty-four sessions in every case",
+        "No further sessions"
+      ],
+      "a": 1,
+      "x": "At least four additional sessions of the same therapy adapted to relapse prevention are recommended for those choosing to continue it.",
+      "w": [
+        "One session falls below the recommended minimum.",
+        "Twenty-four sessions are not universally required.",
+        "No additional sessions would not constitute the recommended continuation course."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.8.10; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-17"
+    }
+  ]
+}
