@@ -1,0 +1,281 @@
+{
+  "batch_id": "draft-clinical-depression-followup-20261219-0425",
+  "subject": "Psychiatry",
+  "topic": "Mood disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-DRAFT-CLINICAL-DEPRESSION-FOLLOWUP-20261219-0425",
+  "audit": {
+    "source_screen": "NICE NG222 recommendations retrieved this run",
+    "duplicate_scope": "21 registered Mood disorders stems manually compared; previous conversation lithium monitoring batch distinct; other staging and legacy not checked",
+    "medical_approval": false
+  },
+  "questions": [
+    {
+      "id": "psy-original-20261219-0425-1",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient in remission from recurrent depression still has residual insomnia and low motivation. Which finding increases the risk of another depressive episode?",
+      "o": [
+        "Residual depressive symptoms",
+        "Complete sustained recovery",
+        "Absence of previous episodes",
+        "Resolution of psychosocial stress"
+      ],
+      "a": 0,
+      "x": "Residual symptoms indicate incomplete recovery and predict recurrence.",
+      "w": [
+        "Sustained recovery is not the risk factor described.",
+        "No prior episodes removes a recognized recurrence risk factor.",
+        "Resolution of stress removes rather than adds a potential maintaining factor."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.8.2; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-19"
+    },
+    {
+      "id": "psy-original-20261219-0425-2",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with recurrent depression has recovered on medication but prefers a psychological approach to prevent recurrence. Which structured intervention is suitable?",
+      "o": [
+        "Dream interpretation alone",
+        "Mindfulness-based cognitive therapy",
+        "Aversion conditioning",
+        "Compulsory inpatient observation"
+      ],
+      "a": 1,
+      "x": "Mindfulness-based cognitive therapy can help prevent depressive relapse in higher-risk patients.",
+      "w": [
+        "Dream interpretation alone is not the recommended relapse prevention intervention.",
+        "Aversion conditioning is not a standard depression relapse prevention approach.",
+        "Inpatient observation is not indicated solely for relapse prevention."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.8.5; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-19"
+    },
+    {
+      "id": "psy-original-20261219-0425-3",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient in remission continues antidepressant treatment specifically to prevent relapse. According to NICE, what is the minimum routine review frequency?",
+      "o": [
+        "Every two years",
+        "Only when symptoms recur",
+        "At least every six months",
+        "No review while asymptomatic"
+      ],
+      "a": 2,
+      "x": "Six-monthly review assesses mood, adverse effects and ongoing treatment preferences.",
+      "w": [
+        "Two years exceeds the recommended interval.",
+        "Waiting for recurrence misses preventive monitoring.",
+        "Asymptomatic patients still require medication review."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.8.11; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-19"
+    },
+    {
+      "id": "psy-original-20261219-0425-4",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient develops severe dizziness and sensory disturbances immediately after abruptly stopping an antidepressant. Assessment supports withdrawal. Which clinician-directed approach is reasonable?",
+      "o": [
+        "Diagnose mania automatically",
+        "Begin indefinite antipsychotic treatment",
+        "Repeat abrupt discontinuation",
+        "Consider reinstatement followed by a slower taper"
+      ],
+      "a": 3,
+      "x": "Reinstatement followed by gradual reductions can address severe withdrawal.",
+      "w": [
+        "Withdrawal symptoms alone do not establish mania.",
+        "Antipsychotics are not the standard response to antidepressant withdrawal.",
+        "Another abrupt cessation may reproduce the symptoms."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.4.21; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-19"
+    },
+    {
+      "id": "psy-original-20261219-0425-5",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with chronic depression repeatedly withdraws from activities and dwells on perceived failures. Which focus is appropriate in tailored cognitive behavioural therapy?",
+      "o": [
+        "Avoidance and rumination",
+        "Increasing avoidance",
+        "Suppressing all social contact",
+        "Reinforcing self-critical beliefs"
+      ],
+      "a": 0,
+      "x": "Addressing avoidance and rumination targets processes that maintain chronic depression.",
+      "w": [
+        "Increasing avoidance can perpetuate disability.",
+        "Social isolation can reinforce depressive patterns.",
+        "Reinforcing self-criticism contradicts therapeutic goals."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.10.3; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-19"
+    },
+    {
+      "id": "psy-original-20261219-0425-6",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has achieved stable remission during an acute ECT course for severe depression. According to NICE, what should happen to the acute course?",
+      "o": [
+        "Continue daily indefinitely",
+        "End the acute course and plan relapse prevention",
+        "Stop all follow-up",
+        "Replace follow-up with routine sedation"
+      ],
+      "a": 1,
+      "x": "Stable remission is a stopping criterion for acute ECT; ongoing preventive care remains important.",
+      "w": [
+        "Indefinite acute treatment is not indicated after stable remission.",
+        "Follow-up is needed because depression can recur.",
+        "Sedation is not a substitute for relapse prevention."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.13.8–1.13.9; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-19"
+    },
+    {
+      "id": "psy-original-20261219-0425-7",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient recovering from depression identifies poor sleep as a personal warning sign of relapse. What is the most useful addition to a relapse prevention plan?",
+      "o": [
+        "Ignore sleep changes until severe impairment",
+        "Avoid discussing future symptoms",
+        "Agree on concrete actions if the warning sign returns",
+        "Discontinue all treatment immediately"
+      ],
+      "a": 2,
+      "x": "A specific contingency plan helps the patient respond early to deterioration.",
+      "w": [
+        "Ignoring warning signs delays intervention.",
+        "Discussing warning signs supports prevention.",
+        "Immediate discontinuation is unrelated to the warning sign and may increase risk."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.8.7; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-19"
+    },
+    {
+      "id": "psy-original-20261219-0425-8",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with depression reports that persistent conflict with a partner contributes to symptoms. Both wish to participate in treatment. Which intervention specifically addresses this context?",
+      "o": [
+        "Exposure and response prevention",
+        "Habit reversal training",
+        "Electroencephalographic monitoring",
+        "Behavioural couples therapy"
+      ],
+      "a": 3,
+      "x": "Behavioural couples therapy can address relationship problems contributing to depression.",
+      "w": [
+        "Exposure and response prevention principally targets obsessive-compulsive symptoms.",
+        "Habit reversal targets repetitive habits and tics.",
+        "EEG does not address relationship difficulties."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, recommendation 1.7.1; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-19"
+    }
+  ]
+}
