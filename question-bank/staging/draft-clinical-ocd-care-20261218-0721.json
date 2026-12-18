@@ -1,0 +1,214 @@
+{
+  "batch_id": "draft-clinical-ocd-care-20261218-0721",
+  "subject": "Psychiatry",
+  "topic": "Anxiety, OCD and trauma-related disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-DRAFT-CLINICAL-OCD-CARE-20261218-0721",
+  "audit_scope": {
+    "reference": "NICE CG31 author screening 2026-12-18",
+    "duplicates": "Compared chapter stems from all seven registered Psychiatry batches (29 chapter items); staging and embedded legacy not checked; independent audit pending."
+  },
+  "questions": [
+    {
+      "id": "psy-ocd-care-20261218-0721-1",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with disabling OCD cannot leave home because of rituals, but welcomes a therapist into the house. Which adaptation is most appropriate?",
+      "o": [
+        "Home-based CBT",
+        "Mandatory inpatient admission",
+        "Unsupervised sedative escalation",
+        "Discharge from psychological services"
+      ],
+      "a": 0,
+      "x": "Delivering CBT at home can overcome access barriers while addressing OCD symptoms.",
+      "w": [
+        "Admission is not automatically indicated by difficulty travelling.",
+        "Sedation does not address the underlying compulsive cycle.",
+        "Discharge would remove access to an indicated intervention."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.2.5; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-ocd-care-20261218-0721-2",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with OCD declines exposure exercises after informed discussion but wants a structured psychological intervention. Which alternative can be considered?",
+      "o": [
+        "Dream interpretation",
+        "OCD-specific individual cognitive therapy",
+        "Electroconvulsive therapy",
+        "Aversion conditioning"
+      ],
+      "a": 1,
+      "x": "Adapted cognitive therapy is an option when exposure-based treatment cannot be undertaken.",
+      "w": [
+        "Dream interpretation lacks established specific efficacy for OCD.",
+        "ECT is not routine treatment for OCD itself.",
+        "Aversion conditioning is not the recommended alternative."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.2.7; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-ocd-care-20261218-0721-3",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 15-year-old with moderate OCD remains impaired after 12 weeks of adequate family-involved CBT with ERP. Following multidisciplinary review, what is the recommended next step?",
+      "o": [
+        "Stop all treatment",
+        "Replace CBT with hypnosis",
+        "Add an SSRI with close monitoring",
+        "Start maintenance benzodiazepines"
+      ],
+      "a": 2,
+      "x": "An SSRI can augment ongoing CBT in this age group after inadequate response.",
+      "w": [
+        "Stopping care leaves significant symptoms untreated.",
+        "Hypnosis lacks established efficacy for this indication.",
+        "Benzodiazepines are not standard maintenance therapy for OCD."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.5.3; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-ocd-care-20261218-0721-4",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A clinician cannot distinguish culturally accepted religious observance from a patient's distressing compulsive rituals. The patient agrees to consultation. Who may help clarify the cultural context?",
+      "o": [
+        "A radiologist",
+        "A laboratory technician",
+        "A pharmacist alone",
+        "An appropriate religious or community leader"
+      ],
+      "a": 3,
+      "x": "Culturally informed consultation can help distinguish customary practice from pathological rituals.",
+      "w": [
+        "Imaging expertise does not resolve this cultural distinction.",
+        "Laboratory testing cannot establish cultural norms.",
+        "Medication expertise alone does not clarify customary religious practice."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.1.3.1; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-ocd-care-20261218-0721-5",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A parent's compulsive rituals require a dependent child to participate for hours daily, and the clinician suspects emotional harm. What additional assessment is indicated?",
+      "o": [
+        "Independent assessment of the child",
+        "Only a serum drug level in the parent",
+        "No assessment until adulthood",
+        "A routine EEG of the child"
+      ],
+      "a": 0,
+      "x": "The child's welfare and psychological needs warrant separate evaluation.",
+      "w": [
+        "Drug levels do not assess the child's welfare.",
+        "Deferring assessment risks ongoing harm.",
+        "EEG does not evaluate the psychosocial impact of rituals."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.1.4.2; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-ocd-care-20261218-0721-6",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A teenager with OCD has completed CBT successfully but develops a different ritual several months later. Which skill should the therapist encourage the teenager to reuse?",
+      "o": [
+        "Avoidance of every trigger",
+        "Previously learned exposure and response prevention",
+        "Repeated reassurance from teachers",
+        "Suppression of every intrusive thought"
+      ],
+      "a": 1,
+      "x": "Previously acquired ERP skills can be applied to newly emerging symptoms.",
+      "w": [
+        "Avoidance maintains fear and restricts functioning.",
+        "Reassurance can reinforce dependence on rituals.",
+        "Thought suppression is not the central therapeutic skill."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.2.12; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    }
+  ]
+}
