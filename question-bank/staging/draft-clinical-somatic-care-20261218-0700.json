@@ -1,0 +1,214 @@
+{
+  "batch_id": "draft-clinical-somatic-care-20261218-0700",
+  "subject": "Psychiatry",
+  "topic": "Somatic symptom and dissociative disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-DRAFT-CLINICAL-SOMATIC-CARE-20261218-0700",
+  "audit_scope": {
+    "reference": "Merck Manual Professional author screening 2026-12-18",
+    "duplicates": "Compared 21 registered chapter stems across seven Psychiatry batches. Other staging and embedded legacy not screened. Independent audit pending."
+  },
+  "questions": [
+    {
+      "id": "psy-somatic-care-20261218-0700-1",
+      "s": "Psychiatry",
+      "t": "Somatic symptom and dissociative disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with established somatic symptom disorder develops new objectively documented unilateral leg swelling. What is the most appropriate response?",
+      "o": [
+        "Evaluate the new finding for medical causes",
+        "Attribute swelling to the psychiatric diagnosis",
+        "Repeat every previous investigation regardless of relevance",
+        "Defer assessment until psychotherapy ends"
+      ],
+      "a": 0,
+      "x": "A new objective finding warrants targeted medical evaluation even in a patient with established somatic symptom disorder.",
+      "w": [
+        "Diagnostic overshadowing can miss new disease.",
+        "Testing should be directed by the new clinical finding.",
+        "Psychotherapy does not replace timely medical assessment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, somatic symptom disorder, Diagnosis; https://www.merckmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/somatic-symptom-disorder",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-somatic-care-20261218-0700-2",
+      "s": "Psychiatry",
+      "t": "Somatic symptom and dissociative disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with functional hand tremor shows a marked reduction in tremor while performing a rhythmic task with the opposite hand. Which examination property does this illustrate?",
+      "o": [
+        "Fixed dermatomal loss",
+        "Distractibility",
+        "Lead-pipe rigidity",
+        "Extensor plantar response"
+      ],
+      "a": 1,
+      "x": "Modulation of tremor during distraction is a positive finding supporting a functional movement disorder in the appropriate clinical context.",
+      "w": [
+        "Dermatomal loss describes sensory distribution, not tremor modulation.",
+        "Rigidity is resistance to passive movement.",
+        "An extensor plantar response suggests corticospinal dysfunction."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, functional neurological symptom disorder, Diagnosis; https://www.merckmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-somatic-care-20261218-0700-3",
+      "s": "Psychiatry",
+      "t": "Somatic symptom and dissociative disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with functional neurological symptom disorder has no coexisting psychiatric indication for medication. Which statement about drug treatment is most accurate?",
+      "o": [
+        "Antipsychotics are mandatory",
+        "Lithium is first-line for functional weakness",
+        "No established drug treatment directly targets the disorder",
+        "Long-term benzodiazepines are routinely required"
+      ],
+      "a": 2,
+      "x": "Management emphasizes explanation and individualized rehabilitation or psychotherapy; medication may address separate comorbid conditions.",
+      "w": [
+        "Antipsychotics require a separate indication.",
+        "Lithium is not a treatment for functional weakness.",
+        "Routine long-term benzodiazepines lack an established role."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, functional neurological symptom disorder, Treatment; https://www.merckmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-somatic-care-20261218-0700-4",
+      "s": "Psychiatry",
+      "t": "Somatic symptom and dissociative disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with asthma repeatedly avoids prescribed inhalers because of maladaptive beliefs, resulting in documented exacerbations. There is no deliberate fabrication or excessive preoccupation with physical symptoms. Which diagnostic category best describes the adverse influence of these beliefs on asthma?",
+      "o": [
+        "Factitious disorder",
+        "Dissociative amnesia",
+        "Malingering",
+        "Psychological factors affecting other medical conditions"
+      ],
+      "a": 3,
+      "x": "Psychological or behavioral factors that adversely influence an established medical disease can fall within this diagnostic category.",
+      "w": [
+        "Factitious disorder involves deceptive falsification or induction.",
+        "Dissociative amnesia involves autobiographical memory loss.",
+        "Malingering requires intentional deception for external incentive."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, overview of somatization, Overview; https://www.merckmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/overview-of-somatization",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-somatic-care-20261218-0700-5",
+      "s": "Psychiatry",
+      "t": "Somatic symptom and dissociative disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with somatic symptom disorder has completed appropriate evaluation of stable symptoms and asks for repeated imaging at each visit. Which longitudinal care plan is preferable?",
+      "o": [
+        "Scheduled follow-up with a coordinating clinician and clinically indicated testing",
+        "Discharge from all medical care",
+        "Repeat imaging at every appointment",
+        "Refer to a different specialist at every visit"
+      ],
+      "a": 0,
+      "x": "Continuity of care allows symptom management and reassessment while reducing unnecessary procedures for unchanged symptoms.",
+      "w": [
+        "Discharge undermines continuity and safety.",
+        "Routine imaging without indication can cause harm.",
+        "Fragmented referrals can lead to redundant investigations."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, somatic symptom disorder, Treatment; https://www.merckmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/somatic-symptom-disorder",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-somatic-care-20261218-0700-6",
+      "s": "Psychiatry",
+      "t": "Somatic symptom and dissociative disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with functional visual symptoms reports a visual field of the same absolute width at two substantially different testing distances. Which finding is suggested?",
+      "o": [
+        "Bitemporal hemianopia",
+        "Tubular visual field",
+        "Homonymous quadrantanopia",
+        "Central scotoma"
+      ],
+      "a": 1,
+      "x": "A tubular field fails to expand with testing distance as expected geometrically and can support functional visual symptoms after appropriate assessment.",
+      "w": [
+        "Bitemporal loss affects the temporal hemifields.",
+        "Quadrantanopia affects corresponding quadrants.",
+        "A central scotoma affects central vision."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, functional neurological symptom disorder, Diagnosis; https://www.merckmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/functional-neurological-symptom-disorder",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    }
+  ]
+}
