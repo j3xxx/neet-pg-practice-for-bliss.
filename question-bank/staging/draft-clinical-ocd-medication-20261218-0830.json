@@ -1,0 +1,214 @@
+{
+  "batch_id": "draft-clinical-ocd-medication-20261218-0830",
+  "subject": "Psychiatry",
+  "topic": "Anxiety, OCD and trauma-related disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-DRAFT-CLINICAL-OCD-MEDICATION-20261218-0830",
+  "audit_scope": {
+    "reference": "NICE CG31 author screening 2026-12-18",
+    "duplicates": "Compared 29 chapter stems across seven registered Psychiatry batches and preceding OCD care staging batch (partially displayed); other staging and embedded legacy not screened. Independent audit pending."
+  },
+  "questions": [
+    {
+      "id": "psy-ocd-med-20261218-0830-1",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with OCD and established ischaemic heart disease is being considered for clomipramine after unsuccessful SSRI therapy. Which baseline assessment is specifically recommended by NICE?",
+      "o": [
+        "ECG and blood pressure",
+        "Routine EEG and lumbar puncture",
+        "Audiometry and fundoscopy",
+        "Spirometry and peak flow"
+      ],
+      "a": 0,
+      "x": "Cardiac conduction and haemodynamic effects of clomipramine warrant baseline ECG and blood pressure assessment in patients with cardiovascular risk.",
+      "w": [
+        "EEG and lumbar puncture do not assess cardiac risk.",
+        "Hearing and retinal examinations do not assess cardiac conduction.",
+        "Pulmonary function tests do not assess clomipramine-related conduction risk."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.4.12; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-ocd-med-20261218-0830-2",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with OCD reports no improvement after a prescribed full SSRI course, but the clinician has not established whether the medication was taken consistently. What should precede a declaration of drug resistance?",
+      "o": [
+        "Immediate referral for neurosurgery",
+        "Review adherence, actual dose and substance use",
+        "Replace treatment with a hypnotic",
+        "Assume a psychotic disorder"
+      ],
+      "a": 1,
+      "x": "Apparent nonresponse may reflect inadequate exposure or interfering substance use; these should be assessed before escalating therapy.",
+      "w": [
+        "Neurosurgery is not justified before evaluating adequacy of treatment.",
+        "Hypnotics do not provide standard OCD treatment.",
+        "Nonresponse alone does not establish psychosis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.3.12; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-ocd-med-20261218-0830-3",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with OCD has tolerated a standard SSRI dose for five weeks with minimal benefit. Under NICE guidance, which medication adjustment can be considered within prescribing limits?",
+      "o": [
+        "Abrupt cessation",
+        "Add a second SSRI without review",
+        "Gradual dose escalation with adverse-effect monitoring",
+        "Switch immediately to maintenance diazepam"
+      ],
+      "a": 2,
+      "x": "After four to six weeks of insufficient response without significant adverse effects, gradual titration can be considered according to product guidance.",
+      "w": [
+        "Abrupt cessation risks withdrawal and prematurely ends treatment.",
+        "Combining SSRIs without review introduces avoidable interaction risk.",
+        "Diazepam is not standard maintenance therapy for OCD."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.3.13–14; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-ocd-med-20261218-0830-4",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with OCD has failed adequate trials of an SSRI, combined SSRI plus ERP, and clomipramine monotherapy. What is the recommended next step under NICE guidance?",
+      "o": [
+        "Discharge because treatment is futile",
+        "Indefinite unsupervised sedative use",
+        "Repeat the identical regimen without assessment",
+        "Refer to a multidisciplinary team with OCD expertise"
+      ],
+      "a": 3,
+      "x": "Specialist multidisciplinary reassessment is indicated after these adequate treatment trials have failed.",
+      "w": [
+        "Treatment failure does not establish futility.",
+        "Unsupervised sedatives do not address refractory OCD safely.",
+        "Repeating a failed regimen without reassessment overlooks alternative strategies."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.4.5; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-ocd-med-20261218-0830-5",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with OCD has achieved remission with an SSRI and asks whether maintenance therapy is necessary. What minimum duration of effective SSRI treatment does NICE recommend to reduce relapse risk?",
+      "o": [
+        "At least 12 months",
+        "Two weeks",
+        "One month",
+        "Six weeks"
+      ],
+      "a": 0,
+      "x": "Continuing effective SSRI therapy for at least a year reduces relapse risk and allows further improvement; later continuation is individualized.",
+      "w": [
+        "Two weeks is insufficient for maintenance.",
+        "One month is shorter than recommended maintenance.",
+        "Six weeks is also shorter than recommended maintenance."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.3.15; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    },
+    {
+      "id": "psy-ocd-med-20261218-0830-6",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with OCD has not improved adequately with a full course of therapist-delivered ERP alone exceeding ten therapist hours. Following multidisciplinary review, which treatment strategy is recommended?",
+      "o": [
+        "Replace ERP with aversion conditioning",
+        "Combine ERP-based CBT with an SSRI",
+        "Use an antipsychotic as sole first-line treatment",
+        "Stop psychological care and observe indefinitely"
+      ],
+      "a": 1,
+      "x": "Combined psychological and serotonergic treatment is recommended after an adequate single-modality course has produced insufficient benefit.",
+      "w": [
+        "Aversion conditioning is not the recommended escalation.",
+        "Antipsychotic monotherapy is not standard OCD treatment.",
+        "Persistent impairment warrants active treatment rather than indefinite observation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 recommendation 1.5.4.2; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "AI clinical question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-18"
+    }
+  ]
+}
