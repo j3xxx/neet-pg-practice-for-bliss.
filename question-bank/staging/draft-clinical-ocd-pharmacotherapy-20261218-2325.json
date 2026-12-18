@@ -1,0 +1,205 @@
+{
+  "batch_id": "draft-clinical-ocd-pharmacotherapy-20261218-2325",
+  "subject": "Psychiatry",
+  "topic": "Anxiety, OCD and trauma-related disorders",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "rights_status": "original",
+  "permission_verified": true,
+  "question_count": 6,
+  "duplicate_scope": "Compared 29 registered canonical chapter stems across seven Psychiatry batches and six prior OCD care staging questions; prior visible run summaries compared. Other staging, cross-chapter and legacy overlap not exhaustively checked.",
+  "questions": [
+    {
+      "id": "psy-ocdpharm-20261218-2325-1",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with OCD has taken sertraline intermittently for three months and reports no improvement. Before declaring pharmacological resistance, what should the clinician establish?",
+      "o": [
+        "Whether the prescribed regimen was actually taken consistently",
+        "Whether the patient has a dominant hand",
+        "Whether an EEG shows alpha activity",
+        "Whether the patient can recall childhood dreams"
+      ],
+      "a": 0,
+      "x": "Irregular exposure prevents a valid assessment of medication efficacy.",
+      "w": [
+        "Hand dominance does not establish drug response.",
+        "EEG alpha activity is not a marker of OCD treatment adequacy.",
+        "Dream recall does not establish adherence."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 1.5.3.12; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-ocdpharm-20261218-2325-2",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with OCD has tolerated a standard SSRI dose for five weeks but has insufficient improvement. What is a reasonable next prescribing step under NICE guidance?",
+      "o": [
+        "Immediately add two antipsychotics",
+        "Consider gradual titration within prescribing guidance",
+        "Stop all treatment because resistance is established",
+        "Switch to a stimulant"
+      ],
+      "a": 1,
+      "x": "A cautious dose increase may be appropriate when tolerability is good and response remains inadequate.",
+      "w": [
+        "Multiple antipsychotics are not justified at this stage.",
+        "Five weeks does not establish definitive treatment resistance.",
+        "Stimulants are not standard OCD pharmacotherapy."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 1.5.3.13–14; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-ocdpharm-20261218-2325-3",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with OCD and established coronary artery disease is being considered for clomipramine after an unsuccessful SSRI trial. Which baseline assessment is particularly indicated?",
+      "o": [
+        "Visual field testing",
+        "Pure tone audiometry",
+        "ECG and blood pressure",
+        "Skin prick testing"
+      ],
+      "a": 2,
+      "x": "Cardiovascular risk warrants assessment of conduction and blood pressure before clomipramine.",
+      "w": [
+        "Visual fields do not assess cardiac risk.",
+        "Audiometry does not evaluate conduction abnormalities.",
+        "Skin prick testing is not routine cardiac screening."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 1.5.4.12; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-ocdpharm-20261218-2325-4",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with disabling OCD has not responded to adequate SSRI monotherapy, combined SSRI and ERP, or clomipramine monotherapy. What is the appropriate next level of care?",
+      "o": [
+        "Discharge without follow-up",
+        "Repeat the same regimen indefinitely without reassessment",
+        "Start unsupervised combination antidepressants",
+        "Refer to a multidisciplinary OCD specialist team"
+      ],
+      "a": 3,
+      "x": "Multiple adequate treatment failures warrant specialist reassessment and individualized planning.",
+      "w": [
+        "Discharge leaves substantial impairment untreated.",
+        "Repeating ineffective care without review is inappropriate.",
+        "Complex combinations require specialist oversight."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 1.5.4.5–6; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-ocdpharm-20261218-2325-5",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with OCD and substantial suicide risk is prescribed clomipramine following specialist assessment. Which dispensing precaution is appropriate?",
+      "o": [
+        "Supply limited quantities with regular clinical monitoring",
+        "Supply a year's medication at once",
+        "Remove all follow-up appointments",
+        "Allow unrestricted self-adjustment of dosage"
+      ],
+      "a": 0,
+      "x": "Limited dispensing and monitoring reduce risk associated with the drug's toxicity in overdose.",
+      "w": [
+        "Large supplies increase access to potentially toxic medication.",
+        "Follow-up is especially important when risk is elevated.",
+        "Unsupervised dose changes can increase harm."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 1.5.4.11; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-ocdpharm-20261218-2325-6",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with OCD has responded well to an SSRI and asks whether treatment should routinely end after two months. Which minimum continuation duration does NICE recommend for effective treatment?",
+      "o": [
+        "Two months",
+        "At least twelve months",
+        "One week",
+        "Four weeks"
+      ],
+      "a": 1,
+      "x": "Continuation for at least a year supports relapse prevention and further improvement.",
+      "w": [
+        "Two months is shorter than recommended.",
+        "One week is inadequate continuation.",
+        "Four weeks is also insufficient."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG31 1.5.3.15; https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
