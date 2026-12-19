@@ -1,0 +1,272 @@
+{
+  "batch_id": "draft-clinical-gad-panic-20261220-042851",
+  "subject": "Psychiatry",
+  "topic": "Anxiety, OCD and trauma-related disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "audit": {
+    "source_screen": "NICE CG113 recommendations checked 2026-12-20",
+    "duplicate_scope": "27 registered chapter stems and keys across seven Psychiatry batches manually compared; staging and legacy not exhaustively checked",
+    "validation": "basic item structure checked; independent audit pending"
+  },
+  "questions": [
+    {
+      "id": "psy-gadpanic-20261220-042851-1",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 46-year-old with disabling GAD prefers a structured non-drug treatment but declines cognitive restructuring. Which alternative high-intensity intervention is supported by NICE?",
+      "o": [
+        "Applied relaxation",
+        "Dream interpretation",
+        "Aversion conditioning",
+        "Sleep restriction"
+      ],
+      "a": 0,
+      "x": "Training in recognition of tension and deliberate relaxation is an evidence-based GAD intervention.",
+      "w": [
+        "Dream interpretation is not the recommended alternative.",
+        "Aversion conditioning is not a standard GAD intervention.",
+        "Sleep restriction targets insomnia rather than generalized worry."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG113 recommendation 1.2.18; https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-gadpanic-20261220-042851-2",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with GAD has intolerable adverse effects with both SSRIs and SNRIs. After assessing misuse risk and contraindications, which alternative may be considered?",
+      "o": [
+        "Haloperidol",
+        "Pregabalin",
+        "Donepezil",
+        "Levodopa"
+      ],
+      "a": 1,
+      "x": "Pregabalin is an alternative when both antidepressant classes are poorly tolerated.",
+      "w": [
+        "Haloperidol is not routine GAD treatment.",
+        "Donepezil is used for cognitive disorders.",
+        "Levodopa treats parkinsonian motor symptoms."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG113 recommendation 1.2.25; https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-gadpanic-20261220-042851-3",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 72-year-old taking naproxen regularly is starting an SSRI for GAD. Which additional adverse outcome deserves particular attention?",
+      "o": [
+        "Retinal detachment",
+        "Hypercalcaemia",
+        "Gastrointestinal bleeding",
+        "Conductive hearing loss"
+      ],
+      "a": 2,
+      "x": "SSRIs impair platelet serotonin uptake and NSAIDs add gastrointestinal bleeding risk.",
+      "w": [
+        "Retinal detachment is not the characteristic interaction.",
+        "Hypercalcaemia is not the expected interaction.",
+        "Conductive hearing loss is not the characteristic interaction."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG113 recommendation 1.2.29; https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-gadpanic-20261220-042851-4",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 24-year-old begins an SNRI for GAD. Under NICE guidance, when should the first review specifically addressing emerging self-harm risk occur?",
+      "o": [
+        "After six months",
+        "After three months",
+        "After eight weeks",
+        "Within one week"
+      ],
+      "a": 3,
+      "x": "Early review is recommended for patients younger than 30 starting these medicines.",
+      "w": [
+        "Six months is too late for early safety monitoring.",
+        "Three months misses the early risk window.",
+        "Eight weeks delays the recommended initial assessment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG113 recommendation 1.2.30; https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-gadpanic-20261220-042851-5",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with panic disorder begins an antidepressant and asks when the first scheduled efficacy and adverse-effect review should occur under NICE guidance. Which interval is appropriate?",
+      "o": [
+        "Within two weeks",
+        "At six months",
+        "At one year",
+        "Only after relapse"
+      ],
+      "a": 0,
+      "x": "Early review permits assessment of tolerability and initial response.",
+      "w": [
+        "Six months delays detection of adverse effects.",
+        "One year is unsuitable for initial monitoring.",
+        "Waiting for relapse omits routine safety assessment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG113 recommendation 1.3.41; https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-gadpanic-20261220-042851-6",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with panic disorder prefers CBT and asks about the usual total therapist contact time recommended by NICE. Which range is appropriate?",
+      "o": [
+        "One to two hours",
+        "Seven to fourteen hours",
+        "Forty to sixty hours",
+        "At least one hundred hours"
+      ],
+      "a": 1,
+      "x": "A structured course in this range is recommended for panic disorder.",
+      "w": [
+        "This is shorter than the recommended optimal range.",
+        "This exceeds the usual recommended range.",
+        "Such prolonged contact is not routinely required."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG113 recommendation 1.3.15; https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-gadpanic-20261220-042851-7",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with GAD develops transient agitation and insomnia shortly after starting an SSRI. Which recognized early adverse effect best explains this pattern, assuming assessment excludes mania and other causes?",
+      "o": [
+        "Anticholinergic delirium",
+        "Tardive dyskinesia",
+        "Antidepressant activation",
+        "Neuroleptic malignant syndrome"
+      ],
+      "a": 2,
+      "x": "Early activation can manifest as increased arousal and sleep difficulty.",
+      "w": [
+        "Delirium requires disturbance of attention and awareness.",
+        "Tardive dyskinesia involves involuntary movements.",
+        "Neuroleptic malignant syndrome typically involves fever and rigidity."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG113 recommendation 1.2.28; https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-gadpanic-20261220-042851-8",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A clinician wants a patient-reported instrument to monitor avoidance-related disability in panic disorder with agoraphobia. Which instrument is most relevant?",
+      "o": [
+        "Glasgow Coma Scale",
+        "Mini-Mental State Examination",
+        "Apgar score",
+        "Agoraphobic Mobility Inventory"
+      ],
+      "a": 3,
+      "x": "This instrument assesses avoidance of situations associated with agoraphobia.",
+      "w": [
+        "This measures consciousness rather than avoidance.",
+        "This screens cognitive function.",
+        "This assesses newborn adaptation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG113 recommendation 1.3.45; https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
