@@ -1,0 +1,268 @@
+{
+  "batch_id": "draft-preclinical-mycology-20261219-215-blasto",
+  "subject": "Microbiology",
+  "topic": "Mycology",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "description": "Original blastomycosis practice drafts; partial registered-shard screening; independent audit and source-register entry pending.",
+  "questions": [
+    {
+      "id": "myco-20261219-215-blasto-1",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A lung biopsy shows a thick-walled yeast with a single broad-based bud. Which organism is most consistent with this morphology?",
+      "o": [
+        "Histoplasma capsulatum",
+        "Blastomyces dermatitidis",
+        "Coccidioides immitis",
+        "Talaromyces marneffei"
+      ],
+      "a": 1,
+      "x": "Broad attachment of the daughter cell to the parent yeast is characteristic of classical Blastomyces.",
+      "w": [
+        "Histoplasma usually appears as small intracellular yeasts with narrow buds.",
+        "Coccidioides forms tissue spherules containing endospores.",
+        "Talaromyces divides by fission with a transverse septum."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC Emerging Infectious Diseases 2019, Blastomycosis Misdiagnosed as Tuberculosis, India; https://wwwnc.cdc.gov/eid/article/25/9/19-0587_article",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Studio AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "myco-20261219-215-blasto-2",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A stable adult with suspected pulmonary blastomycosis has a negative urine antigen result but persistent clinical suspicion. Which next investigation is most useful?",
+      "o": [
+        "Repeat routine bacterial serology",
+        "Serum total IgE",
+        "Tuberculin skin test alone",
+        "Bronchoalveolar lavage fungal culture and microscopy"
+      ],
+      "a": 3,
+      "x": "Respiratory sampling permits direct detection and culture despite a negative antigen result.",
+      "w": [
+        "Bacterial serology does not identify the suspected fungus.",
+        "Total IgE is nonspecific and cannot establish invasive blastomycosis.",
+        "Tuberculin testing does not establish the fungal diagnosis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC Testing Algorithm, additional testing; https://www.cdc.gov/blastomycosis/hcp/testing-algorithm/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Studio AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "myco-20261219-215-blasto-3",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An immunocompetent adult has confirmed mild pulmonary blastomycosis without CNS involvement. Which oral agent is preferred?",
+      "o": [
+        "Itraconazole",
+        "Griseofulvin",
+        "Nystatin",
+        "Terbinafine"
+      ],
+      "a": 0,
+      "x": "Itraconazole provides systemic activity and is recommended for mild to moderate blastomycosis.",
+      "w": [
+        "Griseofulvin primarily targets dermatophytes.",
+        "Oral nystatin is poorly absorbed and unsuitable for pulmonary infection.",
+        "Terbinafine is not standard therapy for this systemic mycosis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC Clinical Overview, treatment; https://www.cdc.gov/blastomycosis/hcp/clinical-overview/index.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Studio AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "myco-20261219-215-blasto-4",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with pulmonary blastomycosis develops severe hypoxemic respiratory failure. Which initial antifungal is most appropriate?",
+      "o": [
+        "Topical ketoconazole",
+        "Oral griseofulvin",
+        "Intravenous liposomal amphotericin B",
+        "Oral nystatin"
+      ],
+      "a": 2,
+      "x": "Severe pulmonary disease warrants initial amphotericin B therapy; lipid formulations reduce nephrotoxicity relative to conventional amphotericin.",
+      "w": [
+        "Topical ketoconazole cannot achieve therapeutic pulmonary exposure.",
+        "Griseofulvin is not indicated for invasive blastomycosis.",
+        "Oral nystatin has negligible systemic absorption."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC Clinical Overview, treatment; https://www.cdc.gov/blastomycosis/hcp/clinical-overview/index.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Studio AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "myco-20261219-215-blasto-5",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with suspected blastomycosis has a positive urine antigen assay. Which test provides definitive organism identification when positive?",
+      "o": [
+        "Total serum IgE",
+        "Fungal culture with species confirmation",
+        "Peripheral eosinophil count",
+        "Serum C-reactive protein"
+      ],
+      "a": 1,
+      "x": "Culture with confirmatory identification establishes the organism, unlike nonspecific inflammatory markers or cross-reactive antigen assays.",
+      "w": [
+        "IgE is not a species identification assay.",
+        "Eosinophilia cannot identify a fungal species.",
+        "C-reactive protein measures inflammation rather than microbial identity."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC Clinical Overview, diagnosis; https://www.cdc.gov/blastomycosis/hcp/clinical-overview/index.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Studio AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "myco-20261219-215-blasto-6",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient returns from northern Wisconsin with pneumonia unresponsive to empirical antibacterial therapy and new ulcerated skin nodules. Which investigation can directly assess the suspected extrapulmonary fungal disease?",
+      "o": [
+        "Serum troponin",
+        "Spirometry alone",
+        "Urine bacterial nitrite",
+        "Skin lesion biopsy for fungal histopathology and culture"
+      ],
+      "a": 3,
+      "x": "Biopsy samples the affected tissue and permits histological and microbiological evaluation for disseminated blastomycosis.",
+      "w": [
+        "Troponin assesses myocardial injury rather than skin infection.",
+        "Spirometry assesses lung function but cannot establish the skin lesion etiology.",
+        "Urinary nitrite is used in assessment of bacterial urinary infection."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC Testing Algorithm, additional considerations; https://www.cdc.gov/blastomycosis/hcp/testing-algorithm/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Studio AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "myco-20261219-215-blasto-7",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Several people develop blastomycosis after working near disturbed woodland soil. Which exposure best explains the cluster?",
+      "o": [
+        "Inhalation of environmental conidia",
+        "Mosquito bites",
+        "Ingestion of unpasteurized milk",
+        "Routine person-to-person respiratory transmission"
+      ],
+      "a": 0,
+      "x": "Airborne conidia from disturbed soil can initiate pulmonary infection.",
+      "w": [
+        "Mosquitoes are not established vectors.",
+        "Milk ingestion is not the characteristic acquisition route.",
+        "Ordinary interpersonal transmission is not the usual mechanism."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC Clinical Overview, how it spreads; https://www.cdc.gov/blastomycosis/hcp/clinical-overview/index.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Studio AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "myco-20261219-215-blasto-8",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with severe pulmonary blastomycosis improves after initial amphotericin B treatment and is ready for oral step-down therapy. There is no CNS involvement. Which agent is preferred?",
+      "o": [
+        "Acyclovir",
+        "Ceftriaxone",
+        "Itraconazole",
+        "Topical clotrimazole"
+      ],
+      "a": 2,
+      "x": "Itraconazole is the recommended oral continuation agent after initial amphotericin B for non-CNS disease.",
+      "w": [
+        "Acyclovir targets herpesviruses, not Blastomyces.",
+        "Ceftriaxone is antibacterial and does not treat fungal infection.",
+        "Topical clotrimazole cannot provide adequate systemic exposure."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC Clinical Overview, treatment; https://www.cdc.gov/blastomycosis/hcp/clinical-overview/index.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Studio AI question author",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
