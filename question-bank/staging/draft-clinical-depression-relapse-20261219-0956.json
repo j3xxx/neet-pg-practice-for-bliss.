@@ -1,0 +1,269 @@
+{
+  "batch_id": "draft-clinical-depression-relapse-20261219-0956",
+  "subject": "Psychiatry",
+  "topic": "Mood disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "question_count": 8,
+  "duplicate_scope": "21 registered mood disorder stems inspected; prior conversation batches compared; staging and legacy not exhaustively screened",
+  "questions": [
+    {
+      "id": "psy-relapse-20261219-0956-1",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman has recovered from her third depressive episode but continues to experience mild loss of interest. Which feature particularly increases her risk of another episode?",
+      "o": [
+        "Residual depressive symptoms",
+        "Normal serum sodium",
+        "Absence of hallucinations",
+        "Normal neurological examination"
+      ],
+      "a": 0,
+      "x": "Residual symptoms indicate incomplete recovery and predict recurrence.",
+      "w": [
+        "Normal sodium does not establish recurrence risk.",
+        "Absence of psychosis does not identify increased relapse risk.",
+        "A normal neurological examination does not predict depressive recurrence."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, 1.8.2, https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-relapse-20261219-0956-2",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient in remission from recurrent depression prefers a psychological approach instead of continuing medication. Which intervention specifically supports relapse prevention?",
+      "o": [
+        "Aversion therapy",
+        "Mindfulness-based cognitive therapy",
+        "Hypnotic age regression",
+        "Exposure and response prevention for contamination"
+      ],
+      "a": 1,
+      "x": "Mindfulness-based cognitive therapy is an evidence-supported option for preventing depressive relapse.",
+      "w": [
+        "Aversion therapy is not a standard depression relapse intervention.",
+        "Age regression is not an established preventive treatment.",
+        "Contamination-focused ERP targets OCD rather than depressive relapse."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, 1.8.5, https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-relapse-20261219-0956-3",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two days after missing several venlafaxine doses, a patient develops dizziness and brief electric-shock sensations. What is the most likely explanation?",
+      "o": [
+        "New manic episode",
+        "Tardive dyskinesia",
+        "Antidepressant withdrawal",
+        "Neuroleptic malignant syndrome"
+      ],
+      "a": 2,
+      "x": "The timing and sensory symptoms favor antidepressant withdrawal over recurrence of depression.",
+      "w": [
+        "Mania requires a characteristic mood and activation syndrome.",
+        "Tardive dyskinesia involves involuntary movements.",
+        "Neuroleptic malignant syndrome typically features fever and rigidity."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, 1.4.13–1.4.14, https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-relapse-20261219-0956-4",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which antidepressant has a prolonged duration of action that generally reduces abrupt concentration fluctuations during discontinuation?",
+      "o": [
+        "Paroxetine",
+        "Venlafaxine",
+        "Duloxetine",
+        "Fluoxetine"
+      ],
+      "a": 3,
+      "x": "Fluoxetine and its active metabolite persist for a prolonged period, buffering concentration changes.",
+      "w": [
+        "Paroxetine has relatively prominent withdrawal risk.",
+        "Venlafaxine has relatively prominent withdrawal risk.",
+        "Duloxetine does not share fluoxetine's prolonged elimination profile."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, 1.4.18, https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-relapse-20261219-0956-5",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient develops troublesome withdrawal symptoms during a planned antidepressant taper. Which principle should guide the next reduction?",
+      "o": [
+        "Wait until symptoms settle or become tolerable",
+        "Continue reductions regardless of symptoms",
+        "Double the size of every reduction",
+        "Stop all clinical monitoring"
+      ],
+      "a": 0,
+      "x": "Tapering should be individualized according to symptom burden and clinical circumstances.",
+      "w": [
+        "Rigid reductions can worsen withdrawal.",
+        "Larger reductions may exacerbate symptoms.",
+        "Monitoring helps distinguish withdrawal from recurrence."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, 1.4.16–1.4.17, https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-relapse-20261219-0956-6",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient remains well on maintenance antidepressant therapy after recurrent depression. According to NICE, what is the minimum routine review frequency for relapse prevention treatment?",
+      "o": [
+        "Every three years",
+        "At least every six months",
+        "Only when symptoms recur",
+        "Only when the prescription changes"
+      ],
+      "a": 1,
+      "x": "Six-monthly or more frequent review allows assessment of mood, tolerability and ongoing treatment preferences.",
+      "w": [
+        "Three years is too long between routine reviews.",
+        "Waiting for recurrence misses preventive opportunities.",
+        "Unchanged prescriptions still require clinical review."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, 1.8.11, https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-relapse-20261219-0956-7",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient recognizes that insomnia and social withdrawal preceded previous depressive episodes. What should a relapse prevention plan emphasize?",
+      "o": [
+        "Avoid discussing prior episodes",
+        "Wait for severe impairment",
+        "Identify early warning signs and agree on a response plan",
+        "Stop all enjoyable activities"
+      ],
+      "a": 2,
+      "x": "Recognizing personal warning signs allows earlier intervention when symptoms begin returning.",
+      "w": [
+        "Prior episodes provide useful preventive information.",
+        "Delayed intervention can permit deterioration.",
+        "Activity restriction may undermine recovery."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, 1.8.7, https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-relapse-20261219-0956-8",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has achieved remission with psychotherapy alone and has substantial recurrence risk. What is the appropriate approach to further psychological treatment?",
+      "o": [
+        "Mandatory lifelong inpatient care",
+        "Automatic substitution with antipsychotics",
+        "Prohibit further psychotherapy",
+        "Discuss continuation of therapy tailored to relapse prevention"
+      ],
+      "a": 3,
+      "x": "Shared planning can extend useful psychological skills into maintenance care.",
+      "w": [
+        "Inpatient care is not routinely required for stable remission.",
+        "Antipsychotics are not automatically indicated.",
+        "Stopping psychotherapy is not mandatory."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222, 1.8.8–1.8.10, https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
