@@ -1,0 +1,164 @@
+{
+  "audit_id": "audit-rejections-draft-clinical-social-anxiety-20261220-155305-20261221",
+  "stage": "independently_screened_rejections_only",
+  "source_batch_id": "draft-clinical-social-anxiety-20261220-155305",
+  "source_path": "question-bank/staging/draft-clinical-social-anxiety-20261220-155305.json",
+  "source_blob_sha": "c4f8560311c5067d08ac43f0d7347d1f3985e747",
+  "reviewed_at": "2026-12-21",
+  "reviewer": "Independent AI content auditor",
+  "subject": "Psychiatry",
+  "topic": "Anxiety, OCD and trauma-related disorders",
+  "reviewed_count": 8,
+  "passed_to_handoff": 0,
+  "corrected_count": 0,
+  "withheld_count": 8,
+  "registered_added_count": 0,
+  "source_validation": {
+    "verified_source": "NICE CG159 Social anxiety disorder recommendations",
+    "url": "https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+    "basis": "Retrieved official NICE recommendations by search (sections 1.2.6, 1.2.11, 1.3.4, 1.3.9, 1.3.13, 1.5.3–1.5.5, 1.6.1–1.6.2) on 2026-12-21; eight correct keys supported. Clinical guidance is cited, not exam-item provenance.",
+    "rights": "All source items marked project-original draft practice; no verified PYQ or external clinician approval. No registration or publication performed."
+  },
+  "structural_notes": [
+    "All eight item-level records supply four distinct options, defined answer index 0–3, correct explanation and three wrong-option explanations in option order; exam tags and canonical heading are valid.",
+    "Original batch-level rights_status=original does not conform to validator's approved/pending batch-level field options; no derivative batch created because all items were withheld.",
+    "Medical review remains pending and publication remains draft."
+  ],
+  "duplicate_screen": {
+    "registered_psychiatry_records": 225,
+    "comparison_staging_batches": 38,
+    "comparison_staging_records": 245,
+    "exact_normalized_matches": 0,
+    "material_overlaps": 8,
+    "method": "Normalized exact comparison plus manual learning-objective triage of relevant registered and newly staged clinical questions. Old unregistered batches and all non-Psychiatry embedded or registered content were not exhaustively screened; no global clearance claimed. Earlier counterparts themselves are not certified by this ledger."
+  },
+  "reviewed_original_ids": [
+    "draft-clinical-social-anxiety-20261220-155305-1",
+    "draft-clinical-social-anxiety-20261220-155305-2",
+    "draft-clinical-social-anxiety-20261220-155305-3",
+    "draft-clinical-social-anxiety-20261220-155305-4",
+    "draft-clinical-social-anxiety-20261220-155305-5",
+    "draft-clinical-social-anxiety-20261220-155305-6",
+    "draft-clinical-social-anxiety-20261220-155305-7",
+    "draft-clinical-social-anxiety-20261220-155305-8"
+  ],
+  "decisions": [
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-1",
+      "decision": "withheld_material_duplicate",
+      "correct_index": 0,
+      "key_verified": true,
+      "rationale_alignment": "supported",
+      "reference": "NICE CG159, recommendation 1.3.13; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "clinical_assessment": "Correct key and aligned distractor rationales; abstract explanation adequate to identify video feedback.",
+      "overlapping_objective": "Review recorded conversation or presentation to compare distorted negative self-image with observable appearance.",
+      "prior_staged_counterparts": [
+        "psy-social-20261216-0624-1",
+        "clinical-socialphobia-20261217-1529-1",
+        "draft-clinical-social-anxiety-20261219-165950-1"
+      ],
+      "reason": "Earlier staged item(s) test materially the same learning objective; changed vignette wording or distractors do not make this a distinct practice question."
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-2",
+      "decision": "withheld_material_duplicate",
+      "correct_index": 1,
+      "key_verified": true,
+      "rationale_alignment": "supported",
+      "reference": "NICE CG159, recommendation 1.3.13; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "clinical_assessment": "Correct key; explicit externally directed attention supported; rehearsal detail does not create a separate learning objective.",
+      "overlapping_objective": "Shift attention away from self-monitoring toward the other person or surroundings.",
+      "prior_staged_counterparts": [
+        "psy-social-20261216-0624-2",
+        "draft-clinical-social-anxiety-20261219-165950-7"
+      ],
+      "reason": "Earlier staged item(s) test materially the same learning objective; changed vignette wording or distractors do not make this a distinct practice question."
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-3",
+      "decision": "withheld_material_duplicate",
+      "correct_index": 2,
+      "key_verified": true,
+      "rationale_alignment": "supported",
+      "reference": "NICE CG159, recommendation 1.3.9; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "clinical_assessment": "Correct key; NICE specifies 10–12 weeks and add individual CBT to SSRI; routine benzodiazepines and antipsychotics not recommended.",
+      "overlapping_objective": "Add individual disorder-specific CBT after partial response to sertraline at approximately 10–12 weeks.",
+      "prior_staged_counterparts": [
+        "clinical-socialphobia-20261217-1529-2",
+        "draft-clinical-social-anxiety-20261219-165950-5"
+      ],
+      "reason": "Earlier staged item(s) test materially the same learning objective; changed vignette wording or distractors do not make this a distinct practice question."
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-4",
+      "decision": "withheld_material_duplicate",
+      "correct_index": 3,
+      "key_verified": true,
+      "rationale_alignment": "supported",
+      "reference": "NICE CG159, recommendation 1.5.3–1.5.5; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "clinical_assessment": "Correct key; NICE supports individual or group social-anxiety CBT, with caregivers as appropriate and no routine drug treatment in children.",
+      "overlapping_objective": "Developmentally adapted individual or group CBT for childhood social anxiety, with appropriate caregiver involvement.",
+      "prior_staged_counterparts": [
+        "psy-social-20261216-0624-3"
+      ],
+      "reason": "Earlier staged item(s) test materially the same learning objective; changed vignette wording or distractors do not make this a distinct practice question."
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-5",
+      "decision": "withheld_material_duplicate",
+      "correct_index": 0,
+      "key_verified": true,
+      "rationale_alignment": "supported",
+      "reference": "NICE CG159, recommendation 1.2.6; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "clinical_assessment": "Correct key; LSAS is a validated social-anxiety measure, while other scales assess unrelated domains.",
+      "overlapping_objective": "Use LSAS to monitor social anxiety severity.",
+      "prior_staged_counterparts": [
+        "clinical-socialphobia-20261217-1529-5"
+      ],
+      "reason": "Earlier staged item(s) test materially the same learning objective; changed vignette wording or distractors do not make this a distinct practice question."
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-6",
+      "decision": "withheld_material_duplicate",
+      "correct_index": 1,
+      "key_verified": true,
+      "rationale_alignment": "supported",
+      "reference": "NICE CG159, recommendation 1.2.11; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "clinical_assessment": "Correct key; hazardous use merits brief intervention; distinct from harmful/dependent use where specialist referral is considered.",
+      "overlapping_objective": "Manage hazardous alcohol use with brief intervention alongside social anxiety treatment.",
+      "prior_staged_counterparts": [
+        "psy-social-20261216-0624-6"
+      ],
+      "reason": "Earlier staged item(s) test materially the same learning objective; changed vignette wording or distractors do not make this a distinct practice question."
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-7",
+      "decision": "withheld_material_duplicate",
+      "correct_index": 2,
+      "key_verified": true,
+      "rationale_alignment": "supported",
+      "reference": "NICE CG159, recommendation 1.3.4; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "clinical_assessment": "Correct key; NICE states supported CBT self-help when CBT declined and a psychological intervention sought.",
+      "overlapping_objective": "Offer supported CBT-based self-help when adult declines therapist-delivered CBT but seeks psychological treatment.",
+      "prior_staged_counterparts": [
+        "draft-clinical-social-anxiety-20261219-165950-4"
+      ],
+      "reason": "Earlier staged item(s) test materially the same learning objective; changed vignette wording or distractors do not make this a distinct practice question."
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-8",
+      "decision": "withheld_material_duplicate",
+      "correct_index": 3,
+      "key_verified": true,
+      "rationale_alignment": "supported",
+      "reference": "NICE CG159, recommendation 1.3.13; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "clinical_assessment": "Correct key; prolonged review after social interaction is post-event processing.",
+      "overlapping_objective": "Identify post-event processing of perceived social mistakes.",
+      "prior_staged_counterparts": [
+        "draft-clinical-social-anxiety-20261219-165950-3"
+      ],
+      "reason": "Earlier staged item(s) test materially the same learning objective; changed vignette wording or distractors do not make this a distinct practice question."
+    }
+  ],
+  "integrator_note": "This is a rejection ledger, not a question batch. Do not load or register it. Retain original author batch and older counterpart IDs intact. The independent audit agent should evaluate the earlier candidates separately, including duplicate comparison against the wider bank. No medical approval asserted."
+}
