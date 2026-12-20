@@ -1,0 +1,270 @@
+{
+  "batch_id": "draft-clinical-depression-relapse-20261220-053011",
+  "subject": "Psychiatry",
+  "topic": "Mood disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "source_register_id": "PROJECT-ORIGINAL-DRAFT-CLINICAL-DEPRESSION-RELAPSE-20261220-053011",
+  "duplicate_scope": "Manual comparison against 21 Mood disorders stems in seven registered Psychiatry shards (225 total records); staging search returned no results, not proof of absence; legacy and exhaustive staging checks pending.",
+  "reference_alignment": "NICE NG222 recommendations checked 2026-12-20; independent review pending",
+  "questions": [
+    {
+      "id": "psy-deprel-20261220-053011-1",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with recurrent major depression has improved substantially but still has persistent low mood between episodes. Which finding increases the likelihood of another episode?",
+      "o": [
+        "Residual depressive symptoms",
+        "Complete sustained remission",
+        "Absence of previous episodes",
+        "Resolution of ongoing stressors"
+      ],
+      "a": 0,
+      "x": "Residual symptoms indicate incomplete recovery and predict increased relapse risk.",
+      "w": [
+        "Sustained remission is not the risk factor described.",
+        "No previous episodes removes a recurrence risk marker.",
+        "Resolution of stressors reduces rather than adds a risk factor."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.8.2; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-deprel-20261220-053011-2",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with depression and recurrent marital conflict wants their partner involved in treatment. Which structured intervention directly addresses this context?",
+      "o": [
+        "Exposure and response prevention",
+        "Behavioural couples therapy",
+        "Habit reversal training",
+        "Trauma-focused exposure alone"
+      ],
+      "a": 1,
+      "x": "Behavioural couples therapy can address relationship difficulties contributing to depression.",
+      "w": [
+        "ERP primarily targets obsessive-compulsive symptoms.",
+        "Habit reversal targets repetitive habits such as tics.",
+        "Trauma-focused exposure is not specifically directed at marital conflict."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.7.1; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-deprel-20261220-053011-3",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient reports no benefit from a therapeutic antidepressant dose after four weeks. Before declaring drug resistance, what should the clinician assess?",
+      "o": [
+        "Blood group compatibility",
+        "Handedness",
+        "Adherence and barriers to treatment",
+        "Visual refraction"
+      ],
+      "a": 2,
+      "x": "Missed doses and contextual barriers can explain apparent nonresponse and should be evaluated.",
+      "w": [
+        "Blood group does not establish antidepressant exposure.",
+        "Handedness does not explain routine treatment failure.",
+        "Refraction does not assess adherence or mood response."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.9.1; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-deprel-20261220-053011-4",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient in remission after recurrent depression chooses a psychological approach rather than continued medication for relapse prevention. Which intervention is appropriate?",
+      "o": [
+        "Flooding for specific phobia",
+        "Habit reversal alone",
+        "Unstructured reassurance alone",
+        "Mindfulness-based cognitive therapy"
+      ],
+      "a": 3,
+      "x": "Mindfulness-based cognitive therapy is an evidence-based relapse prevention option for recurrent depression.",
+      "w": [
+        "Flooding targets phobic avoidance rather than depressive relapse.",
+        "Habit reversal is not a standard depression relapse intervention.",
+        "Reassurance alone lacks the structured relapse prevention component."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.8.5; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-deprel-20261220-053011-5",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During a course of ECT for severe depression, the patient reaches stable remission. What is the appropriate decision about the acute ECT course?",
+      "o": [
+        "End the acute course and plan relapse prevention",
+        "Continue acute ECT indefinitely regardless of response",
+        "Increase treatment frequency automatically",
+        "Stop all psychiatric follow-up"
+      ],
+      "a": 0,
+      "x": "Stable remission is a reason to conclude acute ECT and arrange ongoing depression care.",
+      "w": [
+        "Indefinite acute treatment is not routinely indicated.",
+        "Automatic escalation is inappropriate after remission.",
+        "Follow-up remains important because relapse can occur."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.13.8–1.13.9; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-deprel-20261220-053011-6",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with depression has persistent symptoms despite two antidepressant trials in the current episode. Which drug is specifically identified as an option in NICE NG222 via TA367?",
+      "o": [
+        "Donepezil",
+        "Vortioxetine",
+        "Levodopa",
+        "Carbamazepine"
+      ],
+      "a": 1,
+      "x": "Vortioxetine is an option under the specified NICE appraisal after inadequate response to two antidepressants.",
+      "w": [
+        "Donepezil is used for cognitive disorders, not this indication.",
+        "Levodopa is a dopaminergic Parkinson disease treatment.",
+        "Carbamazepine is not the antidepressant identified in TA367."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.9.7; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-deprel-20261220-053011-7",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with psychotic depression improves on combined medication. Which symptom domain should be tracked specifically alongside depressive symptoms?",
+      "o": [
+        "Visual acuity",
+        "Deep tendon reflexes",
+        "Hallucinations and abnormal beliefs",
+        "Peak expiratory flow"
+      ],
+      "a": 2,
+      "x": "Monitoring psychotic experiences helps establish whether the psychotic component has responded.",
+      "w": [
+        "Visual acuity does not measure psychotic response.",
+        "Reflexes do not quantify delusions or hallucinations.",
+        "Peak flow measures respiratory function."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.12.4; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-deprel-20261220-053011-8",
+      "s": "Psychiatry",
+      "t": "Mood disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient in remission from depression continues an antidepressant specifically to prevent recurrence. Under NICE NG222, what is the minimum routine review frequency for this maintenance treatment?",
+      "o": [
+        "Every five years",
+        "Only when symptoms recur",
+        "Every two years",
+        "At least once every six months"
+      ],
+      "a": 3,
+      "x": "Six-monthly or more frequent review permits assessment of mood, adverse effects and continuing need.",
+      "w": [
+        "Five years is too long for recommended routine monitoring.",
+        "Waiting for recurrence misses preventive assessment.",
+        "Two years exceeds the recommended interval."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE NG222 (2022), recommendation 1.8.11; https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
