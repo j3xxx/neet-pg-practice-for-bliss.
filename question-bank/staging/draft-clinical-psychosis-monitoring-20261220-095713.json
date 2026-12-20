@@ -1,0 +1,272 @@
+{
+  "batch_id": "draft-clinical-psychosis-monitoring-20261220-095713",
+  "subject": "Psychiatry",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "description": "Original practice questions; not verified mocks.",
+  "audit_metadata": {
+    "duplicate_scope": "Manual stem/key comparison with seven registered Psychiatry batches, 225 records total; relevant psychosis and psychopharmacology stems inspected. Staging and legacy not exhaustively checked.",
+    "source_screen": "NICE CG178 recommendations retrieved 2026-12-20; author screening only.",
+    "validation": "Basic field, option count, answer index, rationale length and ID checks; independent audit pending."
+  },
+  "questions": [
+    {
+      "id": "psy-monitor-20261220-095713-1",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with schizophrenia starts an oral antipsychotic today. Under NICE CG178, how frequently should body weight be recorded during the initial six weeks?",
+      "o": [
+        "Every week",
+        "Only at week six",
+        "Every six months",
+        "Only when the patient reports weight gain"
+      ],
+      "a": 0,
+      "x": "Early weekly measurements help identify emerging weight gain before it becomes substantial.",
+      "w": [
+        "A single end-of-period measurement misses early trends.",
+        "Six-month intervals are too long during initiation.",
+        "Subjective reporting cannot replace scheduled measurement."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.3.6.4; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-monitor-20261220-095713-2",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has completed baseline metabolic testing before starting antipsychotic treatment. According to NICE CG178, when is the first scheduled repeat of HbA1c or fasting glucose and lipid testing?",
+      "o": [
+        "At two weeks",
+        "At twelve weeks",
+        "At two years",
+        "Only after symptomatic diabetes develops"
+      ],
+      "a": 1,
+      "x": "The first scheduled metabolic reassessment is at twelve weeks; clinical indications may justify earlier testing.",
+      "w": [
+        "Two weeks is not the standard scheduled interval.",
+        "Two years delays detection of metabolic complications.",
+        "Waiting for symptoms misses asymptomatic abnormalities."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.3.6.4; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-monitor-20261220-095713-3",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with schizophrenia has stable weight but increasing central adiposity during maintenance therapy. Which additional anthropometric measure does NICE CG178 recommend recording annually?",
+      "o": [
+        "Head circumference",
+        "Forearm length",
+        "Waist circumference",
+        "Standing height alone"
+      ],
+      "a": 2,
+      "x": "Waist measurement captures central adiposity that may not be evident from body weight alone.",
+      "w": [
+        "Head size does not assess abdominal adiposity.",
+        "Forearm length does not reflect metabolic risk.",
+        "Height alone cannot quantify central adiposity."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.3.6.4; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-monitor-20261220-095713-4",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient started antipsychotic treatment fourteen months ago but remains clinically unstable. Under NICE CG178, who should retain responsibility for monitoring treatment effects and physical health?",
+      "o": [
+        "The patient alone",
+        "The dispensing pharmacist alone",
+        "No clinician after twelve months",
+        "The secondary care team"
+      ],
+      "a": 3,
+      "x": "Specialist monitoring continues beyond the initial year if clinical stabilization has not yet occurred.",
+      "w": [
+        "Self-monitoring cannot substitute for clinical oversight.",
+        "Dispensing alone does not constitute comprehensive monitoring.",
+        "The first year is a minimum rather than an automatic endpoint."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.3.6.5; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-monitor-20261220-095713-5",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A clinically stable patient with schizophrenia requests ongoing management in primary care. What monitoring arrangement is consistent with NICE CG178 after responsibility has been formally transferred?",
+      "o": [
+        "Comprehensive physical health assessment at least annually",
+        "No assessment unless psychosis relapses",
+        "Only an annual mental-state examination",
+        "Physical assessment only when medication changes"
+      ],
+      "a": 0,
+      "x": "Annual comprehensive assessment helps detect physical comorbidity even during psychiatric stability.",
+      "w": [
+        "Physical illness may develop independently of relapse.",
+        "Mental-state assessment alone misses physical disease.",
+        "Stable medication does not eliminate physical health risks."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.5.3.2; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-monitor-20261220-095713-6",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with schizophrenia is offered two clinically suitable antipsychotics with different adverse-effect profiles. Which approach to selection is recommended by NICE CG178?",
+      "o": [
+        "Select solely according to the prescriber's preference",
+        "Discuss benefits and adverse effects and decide jointly with the patient",
+        "Choose solely according to tablet colour",
+        "Exclude the patient from discussion if symptoms are present"
+      ],
+      "a": 1,
+      "x": "Shared selection incorporates the patient's priorities and the expected clinical benefits and risks.",
+      "w": [
+        "Prescriber preference alone disregards patient values.",
+        "Tablet colour does not establish therapeutic suitability.",
+        "Symptoms alone do not justify excluding a patient from decisions."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.3.5.1; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-monitor-20261220-095713-7",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Before starting antipsychotic therapy, a clinician documents subtle pre-existing involuntary movements. Why is this assessment useful?",
+      "o": [
+        "It establishes the diagnosis of schizophrenia",
+        "It eliminates the need for future examination",
+        "It provides a comparator for treatment-emergent motor adverse effects",
+        "It proves that all future movements are drug-induced"
+      ],
+      "a": 2,
+      "x": "A pretreatment motor examination helps distinguish existing abnormalities from changes arising during therapy.",
+      "w": [
+        "Motor abnormalities are not diagnostic of schizophrenia.",
+        "Follow-up remains necessary to detect changes.",
+        "Later abnormalities may have other causes and need assessment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.3.6.1 and 1.3.6.4; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "psy-monitor-20261220-095713-8",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient receiving an antipsychotic wants to begin an over-the-counter herbal preparation. Which response follows NICE CG178?",
+      "o": [
+        "Assume all herbal preparations are harmless",
+        "Stop psychiatric treatment automatically",
+        "Prohibit discussion of complementary therapies",
+        "Assess safety, evidence and possible interference with current treatment"
+      ],
+      "a": 3,
+      "x": "Reviewing complementary products helps identify potential interactions and supports informed decisions without assuming benefit or harm.",
+      "w": [
+        "Natural origin does not establish safety.",
+        "Automatic discontinuation may destabilize illness.",
+        "Avoiding discussion can conceal clinically important exposures."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.3.6.6; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
