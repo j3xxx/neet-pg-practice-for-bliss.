@@ -1,0 +1,272 @@
+{
+  "batch_id": "draft-clinical-social-anxiety-20261220-155305",
+  "subject": "Psychiatry",
+  "topic": "Anxiety, OCD and trauma-related disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "audit_metadata": {
+    "reference_screen": "NICE CG159 retrieved 2026-12-20",
+    "duplicate_scope": "225 registered Psychiatry records retrieved; anxiety-related stems inspected; staging and embedded legacy not exhaustively checked",
+    "independent_audit": "pending"
+  },
+  "questions": [
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-1",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A trainee with social anxiety predicts that her face looks visibly distorted whenever she speaks. During Clark and Wells CBT, which technique directly tests this inaccurate visual self-image?",
+      "o": [
+        "Review a recording of her conversation",
+        "Interpret dream symbols",
+        "Practise compulsive checking",
+        "Avoid all conversations"
+      ],
+      "a": 0,
+      "x": "Recorded feedback can compare her feared appearance with observable behaviour.",
+      "w": [
+        "Dream interpretation does not directly test the visual prediction.",
+        "Checking can maintain anxiety rather than correct the appraisal.",
+        "Avoidance prevents corrective learning."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159, recommendation 1.3.13; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-2",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During conversations a patient monitors his heartbeat and rehearses every word internally. Which attentional intervention is most appropriate in disorder-specific CBT?",
+      "o": [
+        "Increase monitoring of pulse",
+        "Practise attending to the conversation partner",
+        "Suppress all external sounds",
+        "End conversations at the first sign of anxiety"
+      ],
+      "a": 1,
+      "x": "External attention reduces reliance on internal threat cues.",
+      "w": [
+        "Pulse monitoring increases internal attention.",
+        "Suppressing sounds interferes with engagement.",
+        "Early escape reinforces avoidance."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159, recommendation 1.3.13; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-3",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with social anxiety has improved only partially after 12 weeks of tolerated sertraline. According to NICE, what should be offered alongside the medication?",
+      "o": [
+        "Routine long-term diazepam",
+        "Electroconvulsive therapy",
+        "Individual disorder-specific CBT",
+        "Antipsychotic monotherapy"
+      ],
+      "a": 2,
+      "x": "Adding individual CBT is recommended after partial SSRI response.",
+      "w": [
+        "Long-term benzodiazepines are not routine treatment.",
+        "ECT is not indicated for uncomplicated social anxiety.",
+        "Antipsychotic monotherapy is not routine treatment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159, recommendation 1.3.9; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-4",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 10-year-old with social anxiety avoids classroom participation. Which initial treatment is most appropriate under NICE guidance?",
+      "o": [
+        "Routine phenelzine",
+        "Daily sedative medication",
+        "Psychoanalysis as the only option",
+        "Age-adapted CBT with caregiver involvement as appropriate"
+      ],
+      "a": 3,
+      "x": "Developmentally adapted CBT addresses avoidance and can involve caregivers.",
+      "w": [
+        "MAO inhibitors are not routine paediatric treatment.",
+        "Sedatives are not routine first-line treatment.",
+        "Psychoanalysis is not the recommended initial intervention."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159, recommendation 1.5.3–1.5.5; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-5",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A psychiatrist wants a validated instrument to track social anxiety severity across treatment visits. Which is most suitable?",
+      "o": [
+        "Liebowitz Social Anxiety Scale",
+        "Glasgow Coma Scale",
+        "Mini-Mental State Examination",
+        "Young Mania Rating Scale"
+      ],
+      "a": 0,
+      "x": "LSAS measures fear and avoidance across social situations.",
+      "w": [
+        "GCS measures consciousness.",
+        "MMSE screens cognitive impairment.",
+        "YMRS assesses manic symptoms."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159, recommendation 1.2.6; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-6",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient drinks before meetings to manage fear of scrutiny and reports hazardous alcohol use without dependence. What is the appropriate management approach?",
+      "o": [
+        "Withhold anxiety treatment until lifelong abstinence",
+        "Address hazardous drinking while treating social anxiety",
+        "Recommend alcohol as exposure preparation",
+        "Diagnose alcohol dependence solely from this history"
+      ],
+      "a": 1,
+      "x": "A brief alcohol intervention can accompany anxiety care.",
+      "w": [
+        "Substance misuse need not exclude anxiety treatment.",
+        "Alcohol is not a therapeutic exposure aid.",
+        "Hazardous use alone does not establish dependence."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159, recommendation 1.2.11; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-7",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with social anxiety declines therapist-led CBT but wants a structured psychological alternative. Which option is recommended by NICE?",
+      "o": [
+        "Unsupervised sedative use",
+        "Routine inpatient admission",
+        "CBT-based supported self-help",
+        "Avoidance of all feared situations"
+      ],
+      "a": 2,
+      "x": "Guided CBT materials offer an alternative with practitioner support.",
+      "w": [
+        "Sedatives do not constitute psychological treatment.",
+        "Admission is not routinely required.",
+        "Avoidance maintains the disorder."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159, recommendation 1.3.4; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-social-anxiety-20261220-155305-8",
+      "s": "Psychiatry",
+      "t": "Anxiety, OCD and trauma-related disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After a work meeting, a patient spends hours replaying perceived conversational mistakes. Which CBT target best describes this process?",
+      "o": [
+        "Thought insertion",
+        "Compulsive motor stereotypy",
+        "Flight of ideas",
+        "Post-event processing"
+      ],
+      "a": 3,
+      "x": "Post-event rumination sustains negative social appraisals.",
+      "w": [
+        "Thought insertion involves perceived external placement of thoughts.",
+        "Motor stereotypy describes repetitive movements.",
+        "Flight of ideas describes rapidly shifting associations."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG159, recommendation 1.3.13; https://www.nice.org.uk/guidance/cg159/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
