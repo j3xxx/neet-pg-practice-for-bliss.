@@ -1,0 +1,273 @@
+{
+  "batch_id": "draft-clinical-psychosis-recovery-20261220-075703",
+  "subject": "Psychiatry",
+  "topic": "Schizophrenia and psychotic disorders",
+  "status": "draft",
+  "rights_status": "original",
+  "permission_verified": true,
+  "medical_review_status": "pending",
+  "question_count": 8,
+  "audit": {
+    "source_screen": "NICE CG178 recommendations checked 2026-12-20",
+    "duplicate_scope": "28 registered chapter stems inspected; staging and legacy not inspected; semantic uniqueness provisional",
+    "validation": "basic structural checks only; independent audit pending"
+  },
+  "questions": [
+    {
+      "id": "draft-clinical-psychosis-recovery-20261220-075703-1",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient recovering from schizophrenia wants to resume paid work but needs help finding and retaining a job. Which intervention best matches this goal?",
+      "o": [
+        "Supported employment",
+        "Compulsory inpatient care",
+        "Routine ECT",
+        "Unstructured bed rest"
+      ],
+      "a": 0,
+      "x": "Vocational support helps patients enter or return to employment.",
+      "w": [
+        "Admission is not indicated solely by vocational difficulty.",
+        "ECT does not address vocational placement.",
+        "Bed rest does not develop occupational participation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.5.8.1; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-psychosis-recovery-20261220-075703-2",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with schizophrenia repeatedly disengages from outpatient services despite ongoing clinical needs. Which service model should be considered?",
+      "o": [
+        "Annual postal review alone",
+        "Intensive case management",
+        "Discharge without follow-up",
+        "Elective neurosurgery"
+      ],
+      "a": 1,
+      "x": "Intensive case management can improve engagement with ongoing care.",
+      "w": [
+        "Infrequent contact may miss deterioration.",
+        "Discharge removes support despite ongoing needs.",
+        "Neurosurgery is not an indicated engagement strategy."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.5.1.2; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-psychosis-recovery-20261220-075703-3",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient starts a course of CBT for psychosis during admission and is discharged before completing it. What is the appropriate plan?",
+      "o": [
+        "Cancel remaining sessions",
+        "Restart only after another admission",
+        "Arrange continuity of the remaining therapy",
+        "Replace therapy with routine sedation"
+      ],
+      "a": 2,
+      "x": "Continuing the course across discharge preserves therapeutic continuity.",
+      "w": [
+        "Cancellation interrupts a potentially useful intervention.",
+        "Readmission is not a prerequisite for psychological care.",
+        "Sedation is not a substitute for psychological treatment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.4.4.5; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-psychosis-recovery-20261220-075703-4",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A stable patient with schizophrenia prefers injections to daily tablets after discussing risks and benefits. Which maintenance option should be considered?",
+      "o": [
+        "Routine intermittent oral dosing only",
+        "Withdrawal of all treatment",
+        "Daily benzodiazepine monotherapy",
+        "Long-acting injectable antipsychotic"
+      ],
+      "a": 3,
+      "x": "A long-acting formulation can accommodate the patient's administration preference.",
+      "w": [
+        "Intermittent dosing is not routinely preferred.",
+        "Withdrawal may increase relapse risk.",
+        "Benzodiazepines do not provide adequate antipsychotic maintenance."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.5.5.3; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-psychosis-recovery-20261220-075703-5",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with schizophrenia is prescribed chlorpromazine and works outdoors. Which specific adverse effect warrants preventive counseling?",
+      "o": [
+        "Photosensitivity",
+        "Conductive deafness",
+        "Retinal detachment",
+        "Dental enamel hypoplasia"
+      ],
+      "a": 0,
+      "x": "Chlorpromazine can increase susceptibility to sunlight-related skin reactions.",
+      "w": [
+        "Conductive deafness is not the characteristic sunlight-related risk.",
+        "Retinal detachment is not the relevant counseling target.",
+        "Enamel hypoplasia is not the expected adverse effect in this setting."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.3.6.11; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-psychosis-recovery-20261220-075703-6",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with established schizophrenia moves to another region while receiving community psychiatric care. Which action best preserves continuity?",
+      "o": [
+        "Wait until relapse before referral",
+        "Coordinate a transition with the receiving team and share the care plan appropriately",
+        "Discard the existing care plan",
+        "Require a new diagnosis before arranging follow-up"
+      ],
+      "a": 1,
+      "x": "A coordinated handover supports uninterrupted treatment and follow-up.",
+      "w": [
+        "Waiting for relapse creates an avoidable gap in care.",
+        "Discarding the plan loses relevant treatment information.",
+        "A new diagnosis is not required merely because the patient relocates."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.5.3.9; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-psychosis-recovery-20261220-075703-7",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with persistent negative symptoms of schizophrenia is interested in creative group activities as part of recovery. Which adjunct may be considered under NICE guidance?",
+      "o": [
+        "Aversion conditioning",
+        "Routine ECT for all negative symptoms",
+        "Arts therapy",
+        "Sleep deprivation"
+      ],
+      "a": 2,
+      "x": "Arts therapy may support expression and recovery in patients with negative symptoms.",
+      "w": [
+        "Aversion conditioning is not the recommended adjunct for this purpose.",
+        "Routine ECT is not recommended for general schizophrenia management.",
+        "Sleep deprivation is not a recommended recovery intervention."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.4.4.3; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "draft-clinical-psychosis-recovery-20261220-075703-8",
+      "s": "Psychiatry",
+      "t": "Schizophrenia and psychotic disorders",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with first-episode psychosis declines medication after an informed discussion but accepts CBT and family intervention. Under NICE CG178, when should treatment options be reviewed?",
+      "o": [
+        "After five years",
+        "Only when the patient requests admission",
+        "After twelve months",
+        "Within one month"
+      ],
+      "a": 3,
+      "x": "Early review allows reconsideration of medication and assessment of clinical progress.",
+      "w": [
+        "Five years is too long to reassess untreated psychosis.",
+        "Review should not depend on admission.",
+        "A year exceeds the recommended initial review interval."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NICE CG178 recommendation 1.3.4.2; https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Clinical MCQ Production",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
