@@ -1,0 +1,172 @@
+{
+  "batch_id": "draft-preclinical-mycology-20261221-1014-dermatophytes",
+  "subject": "Microbiology",
+  "topic": "Mycology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "description": "Original dermatophyte practice candidates; independent audit pending. Named Mycology shards inspected; mixed and embedded coverage not exhaustively checked.",
+  "questions": [
+    {
+      "id": "myco-20261221-1014-derm-1",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child has culture-confirmed tinea capitis caused by Microsporum canis. Which oral agent is generally preferred on the basis of species-specific efficacy?",
+      "o": [
+        "Terbinafine",
+        "Griseofulvin",
+        "Nystatin",
+        "Topical clotrimazole alone"
+      ],
+      "a": 1,
+      "x": "Griseofulvin generally has better efficacy against Microsporum scalp infection; systemic therapy reaches infected hair structures.",
+      "w": [
+        "Terbinafine is particularly effective for Trichophyton scalp infection but is less effective for Microsporum.",
+        "Nystatin is not effective against dermatophytes.",
+        "Topical clotrimazole alone cannot reliably eradicate infected hair."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "MSD Manual Professional, Tinea Capitis, Treatment; https://www.msdmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/tinea-capitis-scalp-ringworm",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Preclinical author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "myco-20261221-1014-derm-2",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with extensive recurrent tinea has a culture reported as T. mentagrophytes. Resistance to terbinafine raises suspicion of T. indotineae. Which method best resolves the species identification?",
+      "o": [
+        "Wood lamp examination",
+        "KOH microscopy",
+        "Routine colony colour assessment",
+        "ITS region sequencing"
+      ],
+      "a": 3,
+      "x": "Sequencing the internal transcribed spacer region can distinguish closely related dermatophytes that routine phenotypic methods may misidentify.",
+      "w": [
+        "Wood lamp fluorescence cannot reliably distinguish these species.",
+        "KOH detects fungal elements but does not reliably resolve species.",
+        "Colony morphology overlaps among these closely related dermatophytes."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC MMWR 2023;72:536–537, First Reported U.S. Cases of Tinea Caused by Trichophyton indotineae; https://www.cdc.gov/mmwr/volumes/72/wr/mm7219a4.htm",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Preclinical author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "myco-20261221-1014-derm-3",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with dystrophic toenails is being considered for prolonged oral antifungal therapy. Which investigation directly demonstrates fungal structures in a nail clipping?",
+      "o": [
+        "Periodic acid–Schiff staining",
+        "Serum cryptococcal antigen",
+        "Blood culture",
+        "Serum galactomannan"
+      ],
+      "a": 0,
+      "x": "PAS staining highlights fungal cell wall polysaccharides in nail material, supporting a fungal cause of nail dystrophy before systemic treatment.",
+      "w": [
+        "Cryptococcal antigen evaluates cryptococcosis, not nail dermatophytosis.",
+        "Blood culture is not an appropriate test for localized nail infection.",
+        "Galactomannan is used mainly in evaluation of invasive aspergillosis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Caplan et al. Diagnosis and Management of Tinea Infections. Am Fam Physician 2025;112:382–392, onychomycosis diagnostic recommendations; https://www.aafp.org/afp/2025/1000/tinea-infections",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Preclinical author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "myco-20261221-1014-derm-4",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child with tinea capitis begins an appropriate oral antifungal. Why might selenium sulfide shampoo also be prescribed?",
+      "o": [
+        "To replace systemic therapy after one wash",
+        "To reverse established scarring alopecia",
+        "To reduce shedding and transmission of infectious fungal material",
+        "To establish the fungal species"
+      ],
+      "a": 2,
+      "x": "Adjunctive shampoo can reduce infectious material on the scalp and thereby reduce transmission; it does not replace systemic treatment.",
+      "w": [
+        "Shampoo alone does not reliably clear infected hair shafts.",
+        "Established scarring alopecia is not reversed by shampoo.",
+        "Species identification requires appropriate mycological testing."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "MSD Manual Professional, Tinea Capitis, Treatment; https://www.msdmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/tinea-capitis-scalp-ringworm",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Preclinical author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "myco-20261221-1014-derm-5",
+      "s": "Microbiology",
+      "t": "Mycology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has extensive confirmed dermatophytosis that persists despite an adequate course of terbinafine with documented adherence. Which laboratory investigation most directly evaluates reduced drug susceptibility?",
+      "o": [
+        "Repeat Wood lamp examination",
+        "Antifungal susceptibility testing of the isolate",
+        "Serum total IgE",
+        "Repeat skin biopsy with routine H&E alone"
+      ],
+      "a": 1,
+      "x": "Susceptibility testing assesses the isolate's response to antifungal agents in vitro and may help investigate resistance, although results require clinical interpretation.",
+      "w": [
+        "Fluorescence does not measure antifungal susceptibility.",
+        "IgE reflects immune responses and does not measure fungal drug susceptibility.",
+        "Routine histology can demonstrate tissue changes but does not measure susceptibility."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC Clinician Brief: Emerging Ringworm, Antimicrobial-resistant infections, reviewed October 13 2026; https://www.cdc.gov/ringworm/hcp/clinical-overview/emerging-ringworm-facts-for-clinicians.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Preclinical author (AI)",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
