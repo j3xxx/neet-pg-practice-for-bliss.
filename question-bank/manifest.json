@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 2800,
+  "draft_candidates": 2900,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -1239,6 +1239,17 @@
       "question_count": 6,
       "source_blob_sha": "6e8201025e810048919dc27512aac3fb450eaf50",
       "audit_handoff_blob_sha": "31a51a936fbaf102e5f83803e1b8d64acb794bd1"
+    },
+    {
+      "batch_id": "draft-ophthalmology-neuro-100-20261221",
+      "subject": "Ophthalmology",
+      "topic": "Neuro-ophthalmology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 100,
+      "path": "question-bank/batches/draft-ophthalmology-neuro-100-20261221.json"
     }
   ],
   "policy": {
@@ -1257,7 +1268,7 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 2927,
+  "unique_practice_questions": 3027,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
