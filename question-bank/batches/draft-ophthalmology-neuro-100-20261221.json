@@ -361,38 +361,6 @@
       "publication_status": "draft"
     },
     {
-      "id": "oph-neuro-20261221-013",
-      "s": "Ophthalmology",
-      "t": "Neuro-ophthalmology",
-      "d": "Easy",
-      "e": [
-        "NEET PG",
-        "INI-CET"
-      ],
-      "q": "Which thalamic structure is the principal relay receiving retinal ganglion cell input for conscious visual perception before projection to primary visual cortex?",
-      "o": [
-        "Lateral geniculate nucleus",
-        "Medial geniculate nucleus",
-        "Ventral posterolateral nucleus",
-        "Anterior thalamic nucleus"
-      ],
-      "a": 0,
-      "x": "The lateral geniculate nucleus receives retinotopically organized input from optic tracts and sends axons through optic radiations to the striate cortex.",
-      "w": [
-        "The medial geniculate nucleus relays auditory input.",
-        "The ventral posterolateral nucleus primarily relays somatosensory signals from the body.",
-        "Anterior thalamic nuclei participate in limbic circuitry."
-      ],
-      "question_type": "conceptual",
-      "source_type": "original",
-      "source_reference": "Neuroanatomy, Visual Pathway, StatPearls: https://www.ncbi.nlm.nih.gov/books/NBK553189/",
-      "rights_status": "original",
-      "permission_verified": true,
-      "author": "Studio original AI",
-      "medical_review_status": "pending",
-      "publication_status": "draft"
-    },
-    {
       "id": "oph-neuro-20261221-015",
       "s": "Ophthalmology",
       "t": "Neuro-ophthalmology",
@@ -3170,6 +3138,38 @@
       "question_type": "clinical_vignette",
       "source_type": "original",
       "source_reference": "Spatial neglect clinical review, https://pmc.ncbi.nlm.nih.gov/articles/PMC4602245/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Studio original AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "oph-neuro-20261221-106",
+      "s": "Ophthalmology",
+      "t": "Neuro-ophthalmology",
+      "d": "Moderate",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with bilateral occipitoparietal infarcts sees details of a picture but cannot appreciate the whole scene, has difficulty guiding the hand toward a visible object, and cannot voluntarily redirect gaze normally. Which syndrome is most likely?",
+      "o": [
+        "Prosopagnosia",
+        "Bálint syndrome",
+        "Horner syndrome",
+        "Charles Bonnet syndrome"
+      ],
+      "a": 1,
+      "x": "Bálint syndrome is classically characterized by simultanagnosia, optic ataxia and ocular motor apraxia after bilateral occipitoparietal injury. These represent impairment of higher-order visuospatial processing rather than primary visual acuity.",
+      "w": [
+        "Prosopagnosia selectively affects recognition of familiar faces and does not account for the visuospatial triad.",
+        "Horner syndrome features an oculosympathetic deficit causing miosis and mild ptosis.",
+        "Charles Bonnet syndrome is associated with visual hallucinations in people with visual impairment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Higher cortical visual deficits, https://pmc.ncbi.nlm.nih.gov/articles/PMC10563980/ ; Spatial Neglect, https://www.ncbi.nlm.nih.gov/books/NBK562184/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Studio original AI",
