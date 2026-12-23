@@ -1078,7 +1078,6 @@ function renderPracticeFeedback(question, picked, reaction){
  const correct=picked===question.a;
  const result=correct?"Correct":"Incorrect";
  const rightAnswer=practiceOptionLabel(question,question.a);
- const chosenAnswer=practiceOptionLabel(question,picked);
  const notes=Array.isArray(question.w)?question.w:[];
  const others=question.o.map((_,index)=>index).filter(index=>index!==question.a);
  // These legacy notes include a rationale for every option, including the answer.
@@ -1093,11 +1092,10 @@ function renderPracticeFeedback(question, picked, reaction){
   '<h4 id="practiceFeedbackTitle" class="practice-answer-result '+(correct?'is-correct':'is-incorrect')+'">'+result+'</h4>'+
   renderStudyReaction(reaction,correct)+
   '<p class="practice-correct-option"><strong>Correct answer</strong> '+esc(rightAnswer)+'</p>'+
-  (correct?'':'<p class="practice-chosen-option"><strong>Your choice</strong> '+esc(chosenAnswer)+'</p>')+
   '<p class="practice-answer-reason">'+esc(question.x)+'</p>'+
   (items.length?'<h5>'+(mapped?'Why the other options are incorrect':'Notes on the other options')+'</h5><ul class="practice-distractors">'+items.join("")+'</ul>':'')+
   '</section>';
- $("practiceAnswerStatus").textContent=result+". Correct answer "+rightAnswer+"."+(correct?"":" Your choice "+chosenAnswer+".");
+ $("practiceAnswerStatus").textContent=result+". Correct answer "+rightAnswer+".";
 }
 function takeUnseenReaction(category,lines){
  const key=KEY+":reaction-history:"+category;
