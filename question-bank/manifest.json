@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 4400,
+  "draft_candidates": 4500,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -1280,6 +1280,16 @@
       "medical_review_status": "pending",
       "question_count": 500,
       "path": "question-bank/batches/draft-physiology-cell-homeostasis-owner-20261223.json"
+    },
+    {
+      "batch_id": "draft-physiology-hormonal-signaling-owner-20261223",
+      "subject": "Physiology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 100,
+      "path": "question-bank/batches/draft-physiology-hormonal-signaling-owner-20261223.json"
     }
   ],
   "policy": {
