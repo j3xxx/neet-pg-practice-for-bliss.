@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 3400,
+  "draft_candidates": 3900,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -1260,6 +1260,16 @@
       "medical_review_status": "pending",
       "question_count": 500,
       "path": "question-bank/batches/draft-ophthalmology-claude-500-20261223.json"
+    },
+    {
+      "batch_id": "draft-ophthalmology-claude-second-500-20261223",
+      "subject": "Ophthalmology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 500,
+      "path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json"
     }
   ],
   "policy": {
