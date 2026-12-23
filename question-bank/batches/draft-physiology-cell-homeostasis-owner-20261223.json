@@ -4402,17 +4402,17 @@
       ],
       "q": "Pc 30, Pi −3, plasma oncotic pressure 28 and interstitial oncotic pressure 8 mmHg (reflection coefficient 1). Net filtration pressure is:",
       "o": [
-        "+13 mmHg",
-        "+7 mmHg",
-        "−13 mmHg",
-        "+29 mmHg"
+        "Plus 13 mmHg",
+        "Plus 7 mmHg",
+        "Minus 13 mmHg",
+        "Plus 29 mmHg"
       ],
       "a": 0,
       "x": "(30 − (−3)) − (28 − 8) = 33 − 20 = 13. Pearl: a negative interstitial pressure favours filtration.",
       "w": [
-        "This treats interstitial pressure as +3.",
-        "The sign is reversed.",
-        "This omits interstitial oncotic pressure."
+        "Treating interstitial pressure as positive 3 gives 27 minus 20, or 7 mmHg.",
+        "A positive net pressure favors filtration; a negative sign reverses the calculated direction.",
+        "Omitting the interstitial oncotic pressure gives 33 minus 28, or 5 mmHg, not 29."
       ],
       "question_type": "calculation",
       "source_type": "original",
@@ -4634,9 +4634,9 @@
       "a": 2,
       "x": "Washdown of interstitial protein is a safety factor. Pearl: abrupt changes are less well compensated.",
       "w": [
-        "Filtration continues.",
-        "It does.",
-        "It rises with fluid."
+        "Capillary filtration continues despite the compensatory reduction in interstitial protein.",
+        "Albumin is a major contributor to plasma oncotic pressure.",
+        "Interstitial hydrostatic pressure generally rises as interstitial fluid accumulates."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -4698,9 +4698,9 @@
       "a": 1,
       "x": "The primary defect is protein and fluid clearance. Pearl: compression therapy is the mainstay.",
       "w": [
-        "They can.",
-        "It is interstitial.",
-        "It is usually normal."
+        "Diuretics can reduce plasma volume but do not restore obstructed lymphatic drainage.",
+        "Lymphoedema is accumulation of protein-rich interstitial fluid, not intracellular fluid.",
+        "Plasma albumin need not be reduced in localized lymphatic obstruction."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -6106,9 +6106,9 @@
       "a": 1,
       "x": "Water enters cells only when ECF tonicity falls. Pearl: ECF rises in both.",
       "w": [
-        "It rises in both.",
-        "Cells swell.",
-        "It rises."
+        "Extracellular volume increases in both isotonic and hypotonic expansion.",
+        "Hypotonic expansion lowers extracellular tonicity, causing water to enter cells.",
+        "Isotonic expansion increases extracellular and plasma volume."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -6482,10 +6482,10 @@
       ],
       "q": "Blood volume is calculated from plasma volume (PV) and haematocrit fraction (H) as:",
       "o": [
-        "PV × H",
-        "PV / (1 − H)",
-        "PV / H",
-        "PV × (1 − H)"
+        "PV multiplied by H",
+        "PV divided by (1 minus H)",
+        "PV divided by H",
+        "PV multiplied by (1 minus H)"
       ],
       "a": 1,
       "x": "Plasma forms the fraction 1 − H of blood. Clinical pearl: Enter haematocrit as a fraction, not a percentage.",
@@ -9714,10 +9714,10 @@
       ],
       "q": "For a monovalent cation at 37°C, inside concentration is 10 times outside. Its Nernst potential is closest to:",
       "o": [
-        "+61 mV",
-        "−6.1 mV",
-        "−61 mV",
-        "−122 mV"
+        "Plus 61 mV",
+        "Minus 6.1 mV",
+        "Minus 61 mV",
+        "Minus 122 mV"
       ],
       "a": 2,
       "x": "E = 61 log10(outside/inside) = 61 log10(0.1). Clinical pearl: The sign follows ion charge and gradient.",
@@ -14162,13 +14162,13 @@
       ],
       "q": "A man has urine output 2 L/day with urine Na+ + K+ = 150 mEq/L and serum Na+ 125 mEq/L. His electrolyte-free water clearance is:",
       "o": [
-        "+0.4 L/day",
-        "−0.4 L/day",
-        "−1.6 L/day",
-        "+2.0 L/day"
+        "Plus 0.4 L/day",
+        "Minus 0.4 L/day",
+        "Minus 1.6 L/day",
+        "Plus 2.0 L/day"
       ],
       "a": 1,
-      "x": "CeH2O = V × [1 − (UNa + UK)/PNa] = 2 × (1 − 150/125) = −0.4 L/day. Pearl: a negative value means the urine is adding free water to the body and lowering Na+.",
+      "x": "CeH2O = V × [1 − (UNa + UK)/PNa] = 2 × (1 − 150/125) = −0.4 L/day. Negative electrolyte-free water clearance indicates renal retention of electrolyte-free water relative to solute excretion, tending to lower serum sodium, other inputs and losses being equal.",
       "w": [
         "The sign is reversed.",
         "This misapplies the ratio.",
@@ -15002,9 +15002,9 @@
       "a": 1,
       "x": "Acidosis, vasomotor failure and cellular injury continue despite restoring volume. Pearl: early resuscitation prevents irreversibility.",
       "w": [
-        "Compensation has failed.",
-        "They can.",
-        "This does not happen."
+        "Normal negative feedback compensation has failed in progressive shock.",
+        "Red cells can still be transfused, although restoring volume alone may not reverse established tissue injury.",
+        "Baroreflex compensation is limited and does not increase without bound."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -15898,9 +15898,9 @@
       "a": 3,
       "x": "Anaesthetics reduce sympathetic tone and baroreflex gain. Pearl: normal pressure does not exclude shock.",
       "w": [
-        "It does not.",
-        "It falls.",
-        "Resistance falls."
+        "Anaesthetic induction does not abruptly restore lost circulating blood volume.",
+        "Anaesthetics can blunt baroreflex responses rather than increasing their gain.",
+        "Loss of sympathetic vasoconstriction tends to decrease systemic vascular resistance."
       ],
       "question_type": "integrated",
       "source_type": "original",
