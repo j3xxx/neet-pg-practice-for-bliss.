@@ -2467,6 +2467,23 @@ body{background:#111113;color:#f6f5f8}
       '<button class="bd-module" type="button" data-bd-action="challenge"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 10-12h-7z"/></svg></span><b>Daily Challenge</b><small>A quick mixed question set</small></button>'+
     '</div><div class="hidden" aria-hidden="true"><p id="bdPlanSummary"></p><i id="bdPlanBar"></i><span id="bdPlanLeft"></span><span id="bdPlanPct"></span><span id="bdPlanLabel"></span><div id="bdTaskList"></div><span id="bdDueCount"></span><span id="bdMistakeCount"></span><span id="bdReviewBadge"></span><p id="bdReviewSummary"></p><span id="bdCaseDone"></span><span id="bdCaseCorrect"></span><div id="bdFocusList"></div></div><p class="bd-footnote" id="bdHistoryNote">Your study spaces use the progress saved in this profile.</p></section>';
   hero.insertAdjacentElement("afterend",dashboard);
+  const library=document.createElement("section");
+  library.className="bj-library";
+  library.innerHTML='<div class="bj-eyebrow">YOUR LITTLE LIBRARY</div><h3>Explore your subjects</h3><div class="bj-books"></div>';
+  const books=library.querySelector(".bj-books");
+  subjects.forEach((subject,i)=>{
+    const button=document.createElement("button");button.type="button";button.className="bj-book";
+    const colors=["#b67791","#9876a8","#779b86","#ba906a","#8496be"];
+    button.style.setProperty("--book-ink",colors[i%colors.length]);
+    button.innerHTML='<svg viewBox="0 0 80 65" aria-hidden="true"><rect x="20" y="7" width="44" height="52" rx="5" fill="currentColor" opacity=".25" transform="rotate(9 42 33)"/><rect x="15" y="4" width="44" height="52" rx="5" fill="currentColor"/><path d="M23 5v50M31 20h20M31 27h15" stroke="white" opacity=".7" stroke-width="2"/><path d="M44 4v15l4-3 4 3V4" fill="#fff8f5"/></svg>';
+    const title=document.createElement("span");title.textContent=subject;button.append(title);
+    button.addEventListener("click",()=>{openPracticeSetup();const select=document.getElementById("startSubject");select.value=subject;select.dispatchEvent(new Event("change",{bubbles:true}));});
+    books.append(button);
+  });
+  dashboard.querySelector(".bd-tools-title").before(library);
+  const buddy=dashboard.querySelector(".bliss-buddy");
+  if(buddy){const kittens=document.createElement("div");kittens.className="bj-kittens";kittens.setAttribute("aria-hidden","true");for(let i=0;i<3;i++){const k=document.createElement("span");k.innerHTML='<svg viewBox="0 0 42 42"><path d="M7 17L6 3 18 12 25 12 36 3 35 18" fill="#46404c"/><ellipse cx="21" cy="24" rx="17" ry="14" fill="#46404c"/><ellipse cx="15" cy="22" rx="2" ry="3" fill="#e6cd9b"/><ellipse cx="27" cy="22" rx="2" ry="3" fill="#e6cd9b"/><path d="M19 29h4l-2 2z" fill="#d8a5b6"/></svg>';kittens.append(k);}buddy.append(kittens);}
+
   (function(){
     const tasks=["Watch a lecture","Complete 20 MCQs","Review mistakes","Revise flashcards"];
     const now=new Date(), key="bliss-preview-goals-"+now.getFullYear()+"-"+(now.getMonth()+1)+"-"+now.getDate();
@@ -3515,6 +3532,9 @@ body:has(#blissDashboard:not(.hidden)) #blissDashboard{background:transparent!im
 #blissDashboard #moodHomeCard,#blissDashboard #moodHomeCard .mh-scripture{background:#fff8f5!important;box-shadow:none!important;border-color:#e5ccd8!important}
 #blissDashboard #bdStatsSlot .stats,#blissDashboard #bdStatsSlot .stat{background:#f7eaf0!important;box-shadow:none!important;border-color:#e5ccd8!important;min-height:0!important}
 #blissDashboard .bd-footnote{color:#795e6b!important}
+</style>
+<style id="bj-library-and-notebook">
+.bj-library{margin:20px 0;color:#49343e}.bj-library h3{font:400 25px Georgia,serif;margin:8px 0 14px}.bj-books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.bj-books .bj-book{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;background:#f7eaf0!important;border:0!important;border-radius:14px!important;padding:10px 4px!important;min-height:100px;color:var(--book-ink)!important}.bj-book svg{width:54px;height:45px}.bj-book span{color:#49343e;font-size:12px;line-height:1.3;overflow-wrap:anywhere}.bj-book:active{transform:scale(.97)}.bj-kittens{display:flex;gap:2px;align-self:end}.bj-kittens span{animation:bj-breathe 3s ease-in-out infinite}.bj-kittens span:nth-child(2){animation-delay:.5s}.bj-kittens span:nth-child(3){animation-delay:1s}#blissDashboard .bj-kittens svg{width:25px!important;animation:none!important}.bliss-buddy{flex-wrap:wrap}.revision-notebook .revision-paper{background:repeating-linear-gradient(#fffdf3 0px,#fffdf3 27px,#dce4ee 28px)!important;color:#345583!important;border:1px solid #e4c5d2!important;border-left:3px solid #d99bb3!important;padding:18px!important;font-family:Noteworthy,"Bradley Hand","Segoe Print",cursive!important;line-height:1.8!important}.revision-paper h4{color:#98566d!important}.revision-paper h5{color:#345583!important}.revision-paper .revision-key{background:#f8e8bb!important;color:#345583!important}.revision-paper .revision-trap{color:#a34e63!important}@media(prefers-reduced-motion:reduce){.bj-kittens span{animation:none}}
 </style>
 </body>
 </html>
