@@ -3496,5 +3496,25 @@ body.auth-ready:has(#blissDashboard:not(.hidden)) .mobile-dock button.active{col
 @keyframes bj-breathe{50%{transform:translateY(-3px) scaleY(1.025)}}
 @media(prefers-reduced-motion:reduce){#blissDashboard .bliss-buddy svg{animation:none}}
 </style>
+<style id="bliss-home-compact">
+/* Preview only: normalize legacy dashboard surfaces and remove excess spacing. */
+body:has(#blissDashboard:not(.hidden)) #blissDashboard{background:transparent!important;color:#49343e!important;padding:0!important;margin:12px 0!important;min-height:0!important}
+#blissDashboard .bd-workspace{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important;min-height:0!important}
+#blissDashboard .bd-head{display:none!important}
+#blissDashboard .study-feature{grid-template-columns:1fr!important;gap:8px!important}
+#blissDashboard .study-feature-links{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:auto!important;gap:8px!important}
+#blissDashboard .study-feature-link{min-height:72px!important;padding:12px!important;border-radius:14px!important}
+#blissDashboard .study-feature-link b{font-size:15px!important;line-height:1.25!important;color:inherit!important}
+#blissDashboard .study-feature-link small{font-size:11px!important;line-height:1.4!important;color:inherit!important}
+#blissDashboard .study-practice{min-height:130px!important;padding:18px!important;box-shadow:none!important}
+#blissDashboard .study-practice-title{font-size:28px!important;color:#593747!important}
+#blissDashboard .bd-tools-grid .bd-module{min-height:90px!important;box-shadow:none!important}
+#blissDashboard .bd-tools-grid .bd-module:before,#blissDashboard .study-practice:before,#blissDashboard .study-practice:after{display:none!important}
+#blissDashboard .bliss-buddy{padding:0!important;margin:0 0 12px!important}
+#blissDashboard .bliss-buddy svg{width:90px!important}
+#blissDashboard #moodHomeCard,#blissDashboard #moodHomeCard .mh-scripture{background:#fff8f5!important;box-shadow:none!important;border-color:#e5ccd8!important}
+#blissDashboard #bdStatsSlot .stats,#blissDashboard #bdStatsSlot .stat{background:#f7eaf0!important;box-shadow:none!important;border-color:#e5ccd8!important;min-height:0!important}
+#blissDashboard .bd-footnote{color:#795e6b!important}
+</style>
 </body>
 </html>
