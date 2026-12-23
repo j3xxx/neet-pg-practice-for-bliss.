@@ -1,0 +1,55 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1021",
+    "oph-claude-1022",
+    "oph-claude-1023",
+    "oph-claude-1024",
+    "oph-claude-1025"
+  ],
+  "eligible_questions": [],
+  "findings": [
+    {
+      "id": "oph-claude-1021",
+      "decision": "recommend_revision",
+      "topic": "Glaucoma",
+      "evidence": "https://www.ncbi.nlm.nih.gov/books/NBK553209/",
+      "recommendation": "Retain bicarbonate key; remove unsupported quantitative 90% inhibition pearl pending specific evidence."
+    },
+    {
+      "id": "oph-claude-1022",
+      "decision": "duplicate_candidate",
+      "counterpart": "oph-claude-1223",
+      "topic": "Conjunctiva and cornea",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3199349/",
+      "recommendation": "Both test endothelial pump maintenance of stromal hydration; compare full rationales before progress-safe canonicalization. Retain earlier ID provisionally. Qualify cell density threshold as approximate."
+    },
+    {
+      "id": "oph-claude-1023",
+      "decision": "classification_candidate",
+      "topic": "Lens and cataract"
+    },
+    {
+      "id": "oph-claude-1024",
+      "decision": "classification_candidate",
+      "topic": "Retina and vitreous"
+    },
+    {
+      "id": "oph-claude-1025",
+      "decision": "classification_candidate",
+      "topic": "Retina and vitreous"
+    }
+  ],
+  "duplicate_coverage": "Targeted stem/key regex across both 500-item batches; not exhaustive semantic screening.",
+  "unresolved_checks": [
+    "Full registered/embedded/staged comparison and rejection history",
+    "Loader mapping",
+    "Independent evidence for 1023–1025 and all distractor details",
+    "Rights provenance beyond declared metadata",
+    "Validator not run"
+  ],
+  "medical_review_status": "pending",
+  "integration_clearance": false
+}
