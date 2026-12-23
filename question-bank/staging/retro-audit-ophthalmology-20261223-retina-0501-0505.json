@@ -1,0 +1,53 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-500-20261223.json",
+  "source_blob_sha": "76f2f129d8f5cd85ae2676a830511bd76c34221c",
+  "comparison_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-0501",
+    "oph-claude-0502",
+    "oph-claude-0503",
+    "oph-claude-0504",
+    "oph-claude-0505"
+  ],
+  "questions": [],
+  "findings": [
+    {
+      "id": "oph-claude-0501",
+      "decision": "pending",
+      "note": "Key D and rationale order plausible; 0703 and 1025 test distinct cone subtype and scotopic objectives; retain pending full evidence."
+    },
+    {
+      "id": "oph-claude-0502",
+      "decision": "pending",
+      "note": "Key A and rationale order plausible; 1026 tests outer rather than inner barrier; not duplicate."
+    },
+    {
+      "id": "oph-claude-0503",
+      "decision": "revise",
+      "field": "x",
+      "note": "Remove ambiguous pearl equating enlargement of dark foveal zone with capillary dropout without specifying angiographic FAZ boundary; pigment masking and capillary nonperfusion are distinct phenomena. Verify with angiography-specific reference before applying."
+    },
+    {
+      "id": "oph-claude-0504",
+      "decision": "key_supported",
+      "evidence": "https://www.aaojournal.org/article/S0161-6420%25252824%25252900784-X/fulltext",
+      "note": "B; incorrect rationales ordered A,C,D; earliest visible microaneurysm supported. No matching stem in targeted two-batch search."
+    },
+    {
+      "id": "oph-claude-0505",
+      "decision": "revise",
+      "field": "q",
+      "note": "Explicitly state no IRMA to exclude very severe NPDR under expanded ETDRS grading; retain key A if absent. Verify grading table before applying.",
+      "evidence": "https://www.ncbi.nlm.nih.gov/books/NBK544520/"
+    }
+  ],
+  "limitations": [
+    "Targeted regex comparison across two fetched batches only; other registered and embedded banks and rejection history not checked.",
+    "No full clearance or clinician approval; recommendations require integration verification; no live changes."
+  ],
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending"
+}
