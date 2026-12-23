@@ -2453,6 +2453,7 @@ body{background:#111113;color:#f6f5f8}
           '<button class="study-feature-link study-feature-mock" type="button" data-bd-action="mock"><span><b>Timed mocks</b><small>Practise at exam pace</small></span><span aria-hidden="true">↗</span></button>'+
         '</div>'+
       '</div><div id="bdStatsSlot"></div>'+
+      '<section class="bj-planner" aria-label="Daily goals"><div class="bj-eyebrow">TODAY’S LITTLE GOALS</div><h3>Make today count.</h3><progress id="bjProgress" max="4" value="0"></progress><div id="bjTasks"></div><button type="button" data-bd-action="planner">Open full study planner ↗</button></section><section class="bj-focus" aria-label="Focus timer"><div class="bj-eyebrow">A LITTLE TIME FOR FOCUS</div><output id="bjClock" role="timer">25:00</output><div class="bj-controls"><button type="button" data-bj-min="25">25 min</button><button type="button" data-bj-min="45">45 min</button><button type="button" data-bj-min="60">60 min</button></div><div class="bj-controls"><button type="button" id="bjStart">Start</button><button type="button" id="bjReset">Reset</button></div><p id="bjStatus" aria-live="polite"></p></section>'+ 
       '<h4 class="bd-tools-title">Study tools</h4><div class="bd-workspace-grid bd-tools-grid"><button class="bd-module" type="button" data-bd-action="flashlib"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6"/></svg></span><b>Flashcards</b><small>Active recall & revision</small></button>'+
       '<button class="bd-module" type="button" data-bd-action="review"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7H4l4-4M4 17h16l-4 4M20 7l-4 4M4 17l4-4"/></svg></span><b>Spaced Revision</b><small>Questions due for review</small></button>'+
       '<button class="bd-module" type="button" data-bd-action="mistakes"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg></span><b>Mistake Notebook</b><small>Learn from incorrect answers</small></button>'+
@@ -2466,6 +2467,23 @@ body{background:#111113;color:#f6f5f8}
       '<button class="bd-module" type="button" data-bd-action="challenge"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 10-12h-7z"/></svg></span><b>Daily Challenge</b><small>A quick mixed question set</small></button>'+
     '</div><div class="hidden" aria-hidden="true"><p id="bdPlanSummary"></p><i id="bdPlanBar"></i><span id="bdPlanLeft"></span><span id="bdPlanPct"></span><span id="bdPlanLabel"></span><div id="bdTaskList"></div><span id="bdDueCount"></span><span id="bdMistakeCount"></span><span id="bdReviewBadge"></span><p id="bdReviewSummary"></p><span id="bdCaseDone"></span><span id="bdCaseCorrect"></span><div id="bdFocusList"></div></div><p class="bd-footnote" id="bdHistoryNote">Your study spaces use the progress saved in this profile.</p></section>';
   hero.insertAdjacentElement("afterend",dashboard);
+  (function(){
+    const tasks=["Watch a lecture","Complete 20 MCQs","Review mistakes","Revise flashcards"];
+    const now=new Date(), key="bliss-preview-goals-"+now.getFullYear()+"-"+(now.getMonth()+1)+"-"+now.getDate();
+    let done=[];try{done=JSON.parse(localStorage.getItem(key)||"[]");if(!Array.isArray(done))done=[];}catch{}
+    const list=dashboard.querySelector("#bjTasks"),progress=dashboard.querySelector("#bjProgress");
+    function update(){progress.value=tasks.filter((_,i)=>done.includes(i)).length;}
+    tasks.forEach((task,i)=>{const label=document.createElement("label"),check=document.createElement("input");check.type="checkbox";check.checked=done.includes(i);label.append(check,document.createTextNode(task));list.append(label);check.addEventListener("change",()=>{done=done.filter(x=>x!==i);if(check.checked)done.push(i);try{localStorage.setItem(key,JSON.stringify(done));}catch{}update();});});update();
+    let duration=1500,remaining=duration,end=0,interval=0;
+    const clock=dashboard.querySelector("#bjClock"),start=dashboard.querySelector("#bjStart"),status=dashboard.querySelector("#bjStatus");
+    function paint(){clock.textContent=String(Math.floor(remaining/60)).padStart(2,"0")+":"+String(remaining%60).padStart(2,"0");}
+    function pause(){clearInterval(interval);interval=0;start.textContent="Start";}
+    function tick(){remaining=Math.max(0,Math.ceil((end-Date.now())/1000));paint();if(!remaining){pause();status.textContent="Session complete. Take a little break.";}}
+    start.addEventListener("click",()=>{if(interval){tick();pause();return;}if(!remaining)remaining=duration;end=Date.now()+remaining*1000;interval=setInterval(tick,250);start.textContent="Pause";status.textContent="";paint();});
+    dashboard.querySelector("#bjReset").addEventListener("click",()=>{pause();remaining=duration;status.textContent="";paint();});
+    dashboard.querySelectorAll("[data-bj-min]").forEach(btn=>btn.addEventListener("click",()=>{pause();duration=Number(btn.dataset.bjMin)*60;remaining=duration;status.textContent="";paint();}));
+  })();
+
   const mood=document.getElementById("moodHomeCard");
   const stats=document.querySelector(".stats");
   const statsSlot=dashboard.querySelector("#bdStatsSlot");
@@ -3462,6 +3480,21 @@ body.auth-ready:has(#blissDashboard:not(.hidden)) .mobile-dock{background:#fff8f
 body.auth-ready:has(#blissDashboard:not(.hidden)) .mobile-dock button{color:#795e6b!important}
 body.auth-ready:has(#blissDashboard:not(.hidden)) .mobile-dock button.active{color:#98566d!important}
 @media(max-width:350px){body.auth-ready #blissDashboard .bd-tools-grid .bd-module{padding:12px!important}}
+</style>
+<style id="bliss-journal-functional">
+#blissDashboard .bj-planner,#blissDashboard .bj-focus{margin:18px 0;padding:20px;background:#f4e3eb;color:#543d48;border-radius:20px}
+#blissDashboard .bj-focus{background:#eae3f4;text-align:center}
+.bj-eyebrow{font-size:10px;font-weight:700;letter-spacing:.13em;color:#80536a}
+.bj-planner h3{font:400 26px Georgia,serif;margin:8px 0}
+.bj-planner progress{width:100%;height:8px;accent-color:#98566d}
+#bjTasks label{display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px}
+#bjTasks input{width:20px;height:20px;accent-color:#98566d}
+#blissDashboard .bj-planner button,#blissDashboard .bj-focus button{background:#fff8f5!important;color:#684558!important;border:1px solid #d9c5d2!important;border-radius:12px!important;min-height:44px;padding:8px 12px;font-size:13px}
+#bjClock{display:block;font:400 52px Georgia,serif;margin:12px 0;color:#594675;font-variant-numeric:tabular-nums}
+.bj-controls{display:flex;justify-content:center;gap:8px;margin:8px 0;flex-wrap:wrap}
+#blissDashboard .bliss-buddy svg{animation:bj-breathe 4s ease-in-out infinite;transform-origin:center bottom}
+@keyframes bj-breathe{50%{transform:translateY(-3px) scaleY(1.025)}}
+@media(prefers-reduced-motion:reduce){#blissDashboard .bliss-buddy svg{animation:none}}
 </style>
 </body>
 </html>
