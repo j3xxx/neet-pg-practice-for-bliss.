@@ -1,0 +1,57 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1031",
+    "oph-claude-1032",
+    "oph-claude-1033",
+    "oph-claude-1034",
+    "oph-claude-1035"
+  ],
+  "questions": [],
+  "decisions": [
+    {
+      "id": "oph-claude-1031",
+      "topic": "Neuro-ophthalmology",
+      "decision": "classification recommendation; key plausible, independent source verification pending"
+    },
+    {
+      "id": "oph-claude-1032",
+      "topic": "Neuro-ophthalmology",
+      "decision": "retain provisionally; compare 0725: clinical field-defect localization versus fibre anatomy, not sufficient to remove; qualify chiasmal distractor as typical rather than universal"
+    },
+    {
+      "id": "oph-claude-1033",
+      "topic": "Neuro-ophthalmology",
+      "decision": "key and distractors supported; retain distinct from 0622 which tests first synapse",
+      "evidence": [
+        "https://nba.uth.tmc.edu/neuroanatomy/L8/Lab08p20_index.html",
+        "https://neuro-ophthalmology.stanford.edu/2019/10/neuro-ophthalmology-illustrated-chapter-12-the-pupil-2/"
+      ]
+    },
+    {
+      "id": "oph-claude-1034",
+      "topic": "Neuro-ophthalmology",
+      "decision": "key and distractors supported by reflex arc; remove or separately substantiate CPA tumour pearl; distinct from 0681 which tests nerve pair rather than lesion localization",
+      "evidence": [
+        "https://www.neuroanatomy.ca/syllabi/BrainstemReflexes_2024.pdf",
+        "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter07.html"
+      ]
+    },
+    {
+      "id": "oph-claude-1035",
+      "topic": "Retina and vitreous",
+      "decision": "classification recommendation; key plausible; independent visual-cycle evidence pending; 1047 tests regeneration rather than photon absorption"
+    }
+  ],
+  "duplicate_coverage": "Targeted stem and keyed-option keyword search across both 500-question batches; not exhaustive semantic screening or other banks.",
+  "unresolved_checks": [
+    "Full registered/embedded/staged comparison",
+    "Independent sources for 1031, 1032, 1035 and ancillary pearls",
+    "Original rights provenance beyond declared metadata",
+    "Loader and validator execution"
+  ],
+  "integration_clearance": false,
+  "medical_review_status": "pending"
+}
