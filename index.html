@@ -2440,6 +2440,7 @@ body{background:#111113;color:#f6f5f8}
     '<div class="bd-head"><div><div class="bd-kicker">YOUR STUDY SPACE</div><h2 id="bdGreeting">A little progress goes a long way ✨</h2><p id="bdSubline">Your learning, priorities and next steps in one place.</p></div><div class="bd-date" id="bdDate"></div></div>'+
     '<div id="bdMoodSlot"></div>'+
     '<section class="bd-workspace" aria-labelledby="studyTodayTitle">'+
+      '<div class="bliss-buddy"><div><strong>Ready when you are, Ponnu.</strong><p>One chapter at a time. ♡</p></div><svg viewBox="0 0 140 130" aria-hidden="true"><ellipse cx="70" cy="116" rx="57" ry="7" fill="#eedde4"/><path d="M102 94Q135 99 126 67" stroke="#46404c" stroke-width="10" fill="none" stroke-linecap="round"/><ellipse cx="75" cy="86" rx="32" ry="30" fill="#46404c"/><path d="M35 45L33 12Q52 15 62 34L82 34Q96 14 112 13L109 48" fill="#46404c"/><path d="M40 34L40 22L53 35M92 35L105 22L103 36" fill="#cb9ead"/><ellipse cx="72" cy="56" rx="39" ry="32" fill="#46404c"/><ellipse cx="56" cy="53" rx="6" ry="8" fill="#e6cd9b"/><ellipse cx="87" cy="53" rx="6" ry="8" fill="#e6cd9b"/><path d="M56 48v10M87 48v10" stroke="#27242b" stroke-width="3" stroke-linecap="round"/><path d="M68 65Q72 60 76 65L72 69Z" fill="#d8a5b6"/><path d="M72 69Q66 77 61 71M72 69Q78 77 83 71" fill="none" stroke="#d8a5b6"/><path d="M25 94Q43 87 70 101Q96 87 118 94L112 117Q92 109 70 120Q49 109 30 117Z" fill="#dda8bf" stroke="#ad7893"/><path d="M70 101V120M34 98L60 107M81 107L109 98" stroke="#fff1f6" fill="none"/></svg></div>'+
       '<div class="bd-workspace-head"><h3 id="studyTodayTitle">Study today</h3></div>'+
       '<div class="study-feature">'+
         '<button class="study-practice" type="button" data-bd-action="practice">'+
@@ -3418,6 +3419,49 @@ body.auth-ready #blissAiLauncher{bottom:calc(82px + env(safe-area-inset-bottom))
 #blissDashboard #bdStatsSlot .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;row-gap:8px!important}
 #blissDashboard #bdStatsSlot .stat{padding:10px 4px!important}
 }
+</style>
+<style id="bliss-pastel-journal">
+/* Scoped home refresh; existing practice, authentication and progress logic untouched. */
+body.auth-ready:has(#blissDashboard:not(.hidden)){background:#fff8f5!important}
+body.auth-ready:has(#blissDashboard:not(.hidden)) .app{--text:#49343e;--muted:#795e6b;--mood-accent:#98566d;--mint:#98566d;color:#49343e}
+body.auth-ready:has(#blissDashboard:not(.hidden)) .app .top{color:#49343e!important}
+body.auth-ready:has(#blissDashboard:not(.hidden)) .app .brand h1{color:#98566d!important}
+body.auth-ready:has(#blissDashboard:not(.hidden)) .app .profile-trigger{color:#98566d!important}
+body.auth-ready:has(#blissDashboard:not(.hidden)) .welcome-strip h2{font-family:Georgia,serif!important;font-weight:400!important;color:#98566d!important;letter-spacing:-.04em!important}
+body.auth-ready #blissDashboard{--text:#49343e;--muted:#795e6b;--mood-accent:#98566d;color:#49343e!important}
+#blissDashboard .bd-workspace-head h3{font-family:Georgia,serif!important;font-size:34px!important;font-weight:400!important;letter-spacing:-.04em!important;color:#49343e!important}
+#blissDashboard .study-feature{gap:12px!important}
+#blissDashboard .study-practice{background:#f4dfe7!important;color:#593747!important;min-height:180px!important;gap:22px!important;border-radius:24px!important}
+#blissDashboard .study-practice-title{font-family:Georgia,serif!important;font-weight:400!important;font-size:34px!important;max-width:75%}
+#blissDashboard .study-practice-ticket{background:#fff8f5!important;color:#80536a!important}
+#blissDashboard .study-practice-ticket>span:last-child{background:#98566d!important;color:white!important}
+#blissDashboard .study-feature-link.study-feature-cases{background:#e2ede4!important;color:#345a43!important;border:0!important}
+#blissDashboard .study-feature-link.study-feature-mock{background:#eae3f4!important;color:#594675!important;border:0!important}
+#blissDashboard .study-feature-link>span:last-child{color:inherit!important}
+#blissDashboard .bd-tools-title{font:400 25px/1.3 Georgia,serif!important;color:#49343e!important}
+body.auth-ready #blissDashboard .bd-tools-grid{gap:10px!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+body.auth-ready #blissDashboard .bd-tools-grid .bd-module{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:6px!important;padding:16px!important;min-height:118px!important;border:0!important;border-radius:18px!important;background:#f3e2e8!important;color:#49343e!important;text-align:left!important}
+body.auth-ready #blissDashboard .bd-tools-grid .bd-module:nth-child(4n+2){background:#eae3f4!important}
+body.auth-ready #blissDashboard .bd-tools-grid .bd-module:nth-child(4n+3){background:#e2ede4!important}
+body.auth-ready #blissDashboard .bd-tools-grid .bd-module:nth-child(4n+4){background:#f7e7d7!important}
+#blissDashboard .bd-tools-grid .bd-module:after{display:none!important}
+#blissDashboard .bd-tools-grid .bd-module>span{color:#80536a!important}
+#blissDashboard .bd-tools-grid .bd-module b{color:#49343e!important;font-size:15px!important;line-height:1.25!important}
+#blissDashboard .bd-tools-grid .bd-module small{color:#725a67!important;font-size:12px!important}
+#blissDashboard #bdStatsSlot .stats{border-color:#e6d4dc!important}
+#blissDashboard #bdStatsSlot .stat strong{color:#49343e!important}
+#blissDashboard #bdStatsSlot .stat span{color:#795e6b!important}
+#blissDashboard #moodHomeCard{color:#49343e!important}
+#blissDashboard #moodHomeCard :is(p,b,strong,small){color:#614452!important}
+#blissDashboard #moodHomeCard .mh-scripture p{font:italic 20px/1.5 Georgia,serif!important;color:#80536a!important}
+#blissDashboard .bliss-buddy{display:flex;align-items:center;gap:14px;padding:12px 0 20px;color:#614452}
+#blissDashboard .bliss-buddy p{margin:4px 0;font-size:13px;color:#795e6b}
+#blissDashboard .bliss-buddy strong{font:400 23px/1.2 Georgia,serif}
+#blissDashboard .bliss-buddy svg{width:112px;flex:none}
+body.auth-ready:has(#blissDashboard:not(.hidden)) .mobile-dock{background:#fff8f5!important;border-color:#e6d4dc!important}
+body.auth-ready:has(#blissDashboard:not(.hidden)) .mobile-dock button{color:#795e6b!important}
+body.auth-ready:has(#blissDashboard:not(.hidden)) .mobile-dock button.active{color:#98566d!important}
+@media(max-width:350px){body.auth-ready #blissDashboard .bd-tools-grid .bd-module{padding:12px!important}}
 </style>
 </body>
 </html>
