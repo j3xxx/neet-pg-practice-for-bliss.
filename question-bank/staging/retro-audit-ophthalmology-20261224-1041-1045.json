@@ -1,0 +1,54 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "questions": [],
+  "reviewed_ids": [
+    "oph-claude-1041",
+    "oph-claude-1042",
+    "oph-claude-1043",
+    "oph-claude-1044",
+    "oph-claude-1045"
+  ],
+  "findings": [
+    {
+      "id": "oph-claude-1041",
+      "topic": "Neuro-ophthalmology",
+      "decision": "pending",
+      "note": "Collateral explanation plausible; independent source check outstanding."
+    },
+    {
+      "id": "oph-claude-1042",
+      "topic": "Neuro-ophthalmology",
+      "decision": "revise",
+      "note": "Specify lesion includes midline central caudal nucleus and crossing superior rectus fibers; bilateral ptosis is not inevitable in a strictly unilateral lesion.",
+      "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795710/"
+    },
+    {
+      "id": "oph-claude-1043",
+      "topic": "Neuro-ophthalmology",
+      "decision": "pending",
+      "note": "Key D supported by crossed trochlear innervation; distractor mapping consistent.",
+      "evidence": "https://eyewiki.aao.org/Basic_Approach_to_Diplopia"
+    },
+    {
+      "id": "oph-claude-1044",
+      "topic": "Glaucoma",
+      "decision": "pending",
+      "note": "Arithmetic and distractor calculations correct: 17 mmHg. Independent equation reference outstanding."
+    },
+    {
+      "id": "oph-claude-1045",
+      "topic": "Neuro-ophthalmology",
+      "decision": "pending",
+      "note": "Key A consistent with parasympathetic ganglion anatomy; independent source check outstanding."
+    }
+  ],
+  "unresolved_checks": [
+    "full semantic duplicate comparison",
+    "rights provenance",
+    "validator",
+    "remaining source verification"
+  ],
+  "integration_clearance": false
+}
