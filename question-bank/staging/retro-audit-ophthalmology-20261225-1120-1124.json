@@ -1,0 +1,80 @@
+{
+  "stage": "retro_audit_partial",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1120",
+    "oph-claude-1121",
+    "oph-claude-1122",
+    "oph-claude-1123",
+    "oph-claude-1124"
+  ],
+  "items": [
+    {
+      "id": "oph-claude-1120",
+      "key": 2,
+      "evidence": [
+        "https://eyewiki.aao.org/Distichiasis",
+        "https://www.merckmanuals.com/professional/eye-disorders/eyelid-and-lacrimal-disorders/trichiasis"
+      ],
+      "finding": "Key and differential supported; FOXC2 pearl requires separate verification.",
+      "decision": "withhold_clearance",
+      "canonical_topic_issue": "Eyelid disorders absent from canonical map; coordinator mapping required; do not invent heading."
+    },
+    {
+      "id": "oph-claude-1121",
+      "key": 1,
+      "evidence": [
+        "https://iris.who.int/bitstream/handle/10665/376633/9789240089242-eng.pdf"
+      ],
+      "finding": "Surgery supported; revise epilation pearl: high-quality epilation may be offered for selected minor cases without corneal contact or when surgery is declined. Candidate 1193 overlaps surgery but also tests distinct signs; do not remove solely on overlap.",
+      "decision": "withhold_clearance",
+      "canonical_topic_issue": "Eyelid disorders absent from canonical map; coordinator mapping required; do not invent heading."
+    },
+    {
+      "id": "oph-claude-1122",
+      "key": 2,
+      "evidence": [
+        "https://www.aao.org/eyenet/article/diagnosis-management-of-involutional-entropion",
+        "https://www.eyerounds.org/tutorials/lower-eyelid-malpositions/index.htm"
+      ],
+      "finding": "Three mechanisms supported; use lid distraction and snap-back terminology.",
+      "decision": "withhold_clearance",
+      "canonical_topic_issue": "Eyelid disorders absent from canonical map; coordinator mapping required; do not invent heading."
+    },
+    {
+      "id": "oph-claude-1123",
+      "key": 0,
+      "evidence": [
+        "https://www.aao.org/eyenet/article/diagnosis-management-of-involutional-entropion",
+        "https://eyewiki.aao.org/Entropion"
+      ],
+      "finding": "Quickert sutures supported for brief intervention; emphasize corneal abrasion assessment and protection, recurrence and follow-up.",
+      "decision": "withhold_clearance",
+      "canonical_topic_issue": "Eyelid disorders absent from canonical map; coordinator mapping required; do not invent heading."
+    },
+    {
+      "id": "oph-claude-1124",
+      "key": 0,
+      "evidence": [
+        "https://www.eyerounds.org/tutorials/lower-eyelid-malpositions/index.htm"
+      ],
+      "finding": "Medial spindle plausible; specific procedure evidence not independently confirmed in retrieved excerpt.",
+      "decision": "withhold_clearance",
+      "canonical_topic_issue": "Eyelid disorders absent from canonical map; coordinator mapping required; do not invent heading."
+    }
+  ],
+  "duplicate_coverage": "Both registered 500-item batches searched by stem and correct option keywords; not exhaustive semantic or full-bank screening.",
+  "unresolved_checks": [
+    "full-bank duplicate screening",
+    "independent originality verification",
+    "complete rationale evidence",
+    "validator",
+    "prior audit coverage reconciliation"
+  ],
+  "questions": [],
+  "medical_review_status": "pending",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false
+}
