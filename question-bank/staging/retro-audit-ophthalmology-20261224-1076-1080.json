@@ -1,0 +1,83 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "date": "2026-12-24",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [],
+  "reviewed_original_ids": [
+    "oph-claude-1076",
+    "oph-claude-1077",
+    "oph-claude-1078",
+    "oph-claude-1079",
+    "oph-claude-1080"
+  ],
+  "duplicate_coverage": {
+    "records": 1000,
+    "method": "keyword candidate retrieval and manual comparison; not exhaustive",
+    "confirmed": [],
+    "candidates": [
+      "oph-claude-0911",
+      "oph-claude-0865",
+      "oph-claude-1057",
+      "oph-claude-1084"
+    ],
+    "finding": "Distinct objectives: spherical working distance versus meridional cylinder calculation; traumatic subluxation versus aphakia signs; vertex power versus aniseikonia; atropine tonus versus cylinder calculation."
+  },
+  "decisions": [
+    {
+      "id": "oph-claude-1076",
+      "key": 3,
+      "topic": "Basic optics and refraction",
+      "recommendation": "Retain key provisionally; qualify magnification as approximate and dependent on lens design and vertex distance. Replace fixed contact lens percentage and blanket secondary IOL preference with individualized correction. Distractors: spectacles do not induce corneal curvature change, restore no true accommodation, and high plus lenses magnify rather than minify.",
+      "evidence": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK592414/",
+        "https://pubmed.ncbi.nlm.nih.gov/6619475/"
+      ]
+    },
+    {
+      "id": "oph-claude-1077",
+      "key": 2,
+      "topic": "Lens and cataract",
+      "recommendation": "Iridodonesis plausible; independent authoritative signs reference still needed. Avoid implying jet-black pupil is universal. Distractor ordering matches key.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1078",
+      "key": 1,
+      "topic": "Basic optics and refraction",
+      "recommendation": "Retain key provisionally; change distractor label loss of pupillary accommodation to loss of accommodation; explain peripheral retinal detachment can cause a field defect but not a spectacle-edge-dependent ring. Do not claim all IOLs/contact lenses eliminate every peripheral visual symptom.",
+      "evidence": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK592414/"
+      ]
+    },
+    {
+      "id": "oph-claude-1079",
+      "key": 3,
+      "topic": "Basic optics and refraction",
+      "recommendation": "Specify relaxed accommodation and no trial lens in place; at 1 m far point neutrality is -1 D, greater myopia against, lesser myopia/emmetropia/hyperopia with. Distractors in correct order.",
+      "evidence": [
+        "https://eyewiki.org/Retinoscopy"
+      ]
+    },
+    {
+      "id": "oph-claude-1080",
+      "key": 2,
+      "topic": "Basic optics and refraction",
+      "recommendation": "Specify relaxed accommodation and net objective distance refraction, not final subjective prescription. Subtract 1.50 D from both meridians; horizontal +2, vertical zero; plus cylinder axis 90. First distractor gross powers, second adds unwanted sphere, fourth wrong axis.",
+      "evidence": [
+        "https://eyewiki.org/Retinoscopy"
+      ]
+    }
+  ],
+  "unresolved_checks": [
+    "Full registered/embedded/staged duplicate corpus",
+    "Independent rights provenance beyond item declarations",
+    "Full clinical evidence for 1077 and quantitative claims in 1076",
+    "Validator not executed"
+  ],
+  "eligible_count": 0
+}
