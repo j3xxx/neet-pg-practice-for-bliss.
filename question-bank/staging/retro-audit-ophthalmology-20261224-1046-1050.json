@@ -1,0 +1,61 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "date": "2026-12-24",
+  "eligible_questions": [],
+  "reviewed_original_ids": [
+    "oph-claude-1046",
+    "oph-claude-1047",
+    "oph-claude-1048",
+    "oph-claude-1049",
+    "oph-claude-1050"
+  ],
+  "decisions": [
+    {
+      "id": "oph-claude-1046",
+      "key": 0,
+      "decision": "retain key; recommend canonical topic correction",
+      "topic": "Paediatric ophthalmology and squint",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/3174012/",
+        "https://jamanetwork.com/journals/jamaophthalmology/fullarticle/2687216",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5811735/"
+      ],
+      "notes": "Typical anterior ciliary vessel counts support A (6), B (1), C (5), D (3); all three distractor explanations align. Qualify greatest risk as anatomical expectation, not universal patient-specific prediction. PG surgical complication objective."
+    },
+    {
+      "id": "oph-claude-1047",
+      "decision": "pending independent evidence",
+      "topic": "Retina and vitreous",
+      "notes": "Qualify gene therapy pearl to confirmed biallelic RPE65-associated retinal dystrophy with sufficient viable retinal cells; verify label before applying."
+    },
+    {
+      "id": "oph-claude-1048",
+      "decision": "pending independent evidence",
+      "topic": "Retina and vitreous",
+      "notes": "Verify timing and distinguish absent rod-mediated recovery on test from absolute absence of rod function."
+    },
+    {
+      "id": "oph-claude-1049",
+      "decision": "pending independent evidence",
+      "topic": "Neuro-ophthalmology",
+      "notes": "Verify laminar versus prelaminar vascular supply and qualify anatomical variation."
+    },
+    {
+      "id": "oph-claude-1050",
+      "decision": "pending independent evidence",
+      "topic": "Paediatric ophthalmology and squint",
+      "notes": "Verify scleral thickness values and surgical perforation guidance."
+    }
+  ],
+  "duplicate_coverage": "Targeted stem keyword scan of both named batches only; no confirmed duplicates; semantic and other registered/embedded/staged comparisons outstanding.",
+  "unresolved_checks": [
+    "Independent references for 1047–1050",
+    "Originality provenance beyond metadata",
+    "Exhaustive semantic duplicate screening",
+    "Validator and loader checks"
+  ],
+  "medical_review_status": "pending",
+  "integration_clearance": false
+}
