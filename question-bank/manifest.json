@@ -9,6 +9,17 @@
   "subject_shards": true,
   "batches": [
     {
+      "batch_id": "draft-physiology-endocrine-owner-20261224",
+      "subject": "Physiology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 500,
+      "path": "question-bank/batches/draft-physiology-endocrine-owner-20261224.json",
+      "topic": "Endocrine physiology"
+    },
+    {
       "batch_id": "draft-abdominal-anatomy-004",
       "path": "question-bank/batches/draft-abdominal-anatomy-004.json",
       "subject": "Anatomy",
@@ -1290,17 +1301,6 @@
       "medical_review_status": "pending",
       "question_count": 100,
       "path": "question-bank/batches/draft-physiology-hormonal-signaling-owner-20261223.json"
-    },
-    {
-      "batch_id": "draft-physiology-endocrine-owner-20261224",
-      "subject": "Physiology",
-      "status": "draft",
-      "rights_status": "pending",
-      "permission_verified": false,
-      "medical_review_status": "pending",
-      "question_count": 500,
-      "path": "question-bank/batches/draft-physiology-endocrine-owner-20261224.json",
-      "topic": "Endocrine physiology"
     }
   ],
   "policy": {
