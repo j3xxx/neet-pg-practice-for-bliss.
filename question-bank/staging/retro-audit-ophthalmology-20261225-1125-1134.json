@@ -1,0 +1,123 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1125",
+    "oph-claude-1126",
+    "oph-claude-1127",
+    "oph-claude-1128",
+    "oph-claude-1129",
+    "oph-claude-1130",
+    "oph-claude-1131",
+    "oph-claude-1132",
+    "oph-claude-1133",
+    "oph-claude-1134"
+  ],
+  "questions": [],
+  "findings": [
+    {
+      "id": "oph-claude-1125",
+      "decision": "hold_clearance",
+      "recommendation": "Scar release and anterior lamellar replacement plausible; verify graft indications independently.",
+      "evidence": [],
+      "canonical_topic_recommendation": null
+    },
+    {
+      "id": "oph-claude-1126",
+      "decision": "hold_clearance",
+      "recommendation": "MRD1 key supported; normal range and distractor details still require verification.",
+      "evidence": [
+        "https://www.aao.org/young-ophthalmologists/yo-info/article/lifting-lids"
+      ],
+      "canonical_topic_recommendation": null
+    },
+    {
+      "id": "oph-claude-1127",
+      "decision": "hold_clearance",
+      "recommendation": "Frontalis neutralization key supported; distractors anatomically consistent.",
+      "evidence": [
+        "https://www.aao.org/young-ophthalmologists/yo-info/article/lifting-lids",
+        "https://eyewiki.aao.org/Aponeurotic_Ptosis"
+      ],
+      "canonical_topic_recommendation": null
+    },
+    {
+      "id": "oph-claude-1128",
+      "decision": "hold_clearance",
+      "recommendation": "Aponeurotic key supported by high crease, preserved excursion and downgaze worsening; avoid implying contact lens wear always causal.",
+      "evidence": [
+        "https://www.aao.org/young-ophthalmologists/yo-info/article/lifting-lids",
+        "https://eyewiki.aao.org/Aponeurotic_Ptosis"
+      ],
+      "canonical_topic_recommendation": null
+    },
+    {
+      "id": "oph-claude-1129",
+      "decision": "hold_clearance",
+      "recommendation": "Jaw-winking key plausible; verify exact aberrant pathway and associated findings.",
+      "evidence": [],
+      "canonical_topic_recommendation": "Paediatric ophthalmology and squint"
+    },
+    {
+      "id": "oph-claude-1130",
+      "decision": "hold_clearance",
+      "recommendation": "Hering phenomenon key supported; avoid implying identical mechanical response in both lids.",
+      "evidence": [
+        "https://eyewiki.aao.org/Aponeurotic_Ptosis",
+        "https://eyewiki.aao.org/Neurogenic_Blepharoptosis_%28Ptosis%29"
+      ],
+      "canonical_topic_recommendation": null
+    },
+    {
+      "id": "oph-claude-1131",
+      "decision": "hold_clearance",
+      "recommendation": "Horner mechanism supported; add urgent etiologic evaluation for acute onset, phenylephrine response alone not diagnostic.",
+      "evidence": [
+        "https://www.aao.org/young-ophthalmologists/yo-info/article/lifting-lids",
+        "https://eyewiki.aao.org/Neurogenic_Blepharoptosis_%28Ptosis%29"
+      ],
+      "canonical_topic_recommendation": "Neuro-ophthalmology"
+    },
+    {
+      "id": "oph-claude-1132",
+      "decision": "hold_clearance",
+      "recommendation": "Frontalis suspension supported for poor function; replace absolute claim that resection cannot provide adequate lift with generally preferred sling; alternative procedures exist.",
+      "evidence": [
+        "https://www.aao.org/eyenet/article/acquired-ptosis-evaluation-management",
+        "https://www.aao.org/young-ophthalmologists/yo-info/article/lifting-lids"
+      ],
+      "canonical_topic_recommendation": "Paediatric ophthalmology and squint"
+    },
+    {
+      "id": "oph-claude-1133",
+      "decision": "hold_clearance",
+      "recommendation": "Conservative elevation plausible given poor Bell phenomenon; verify CPEO-specific surgical evidence and cardiac screening recommendation.",
+      "evidence": [
+        "https://www.aao.org/young-ophthalmologists/yo-info/article/lifting-lids"
+      ],
+      "canonical_topic_recommendation": "Neuro-ophthalmology"
+    },
+    {
+      "id": "oph-claude-1134",
+      "decision": "hold_clearance",
+      "recommendation": "Lid loading plausible; verify facial palsy-specific evidence and corneal protection alternatives.",
+      "evidence": [],
+      "canonical_topic_recommendation": null
+    }
+  ],
+  "duplicate_coverage": {
+    "records": 1000,
+    "method": "keyword retrieval of both batches and manual comparison",
+    "confirmed_duplicates": [],
+    "limitations": "Not exhaustive; other registered, embedded and staged banks not screened. Horner and CPEO candidates test different objectives."
+  },
+  "unresolved_checks": [
+    "Full rationale and rights verification",
+    "Canonical mapping for remaining eyelid items; no exact heading",
+    "Validator not run",
+    "Full-bank duplicate screening"
+  ],
+  "medical_review_status": "pending",
+  "eligible_count": 0
+}
