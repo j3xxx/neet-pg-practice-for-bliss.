@@ -1,0 +1,52 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1071",
+    "oph-claude-1072",
+    "oph-claude-1073",
+    "oph-claude-1074",
+    "oph-claude-1075"
+  ],
+  "questions": [],
+  "decisions": [
+    {
+      "id": "oph-claude-1071",
+      "topic": "Basic optics and refraction",
+      "finding": "Key 0 supported; remove unsupported tropical-population generalization; age-related lens stiffness is principal mechanism.",
+      "evidence": "https://www.merckmanuals.com/professional/eye-disorders/refractive-error/overview-of-refractive-error"
+    },
+    {
+      "id": "oph-claude-1072",
+      "topic": "Basic optics and refraction",
+      "finding": "Key 2 mathematically supported: 1/0.33 minus 1 = 2.03 D, rounded to +2 D. Distractor order correct. Clinical reserve rule source not independently retrieved."
+    },
+    {
+      "id": "oph-claude-1073",
+      "topic": "Basic optics and refraction",
+      "finding": "Key 3 plausible among options; specify suspected latent hyperopia after routine refraction; independent diagnostic guidance pending."
+    },
+    {
+      "id": "oph-claude-1074",
+      "topic": "Paediatric ophthalmology and squint",
+      "finding": "Key 2 supported. Qualify low myopia and symmetric low hyperopia rationales: risk depends on magnitude, age and duration; avoid categorical guarantees. Earlier 0777 tests diagnosis rather than comparative risk; retain both provisionally.",
+      "evidence": "https://www.aaojournal.org/article/S0161-6420%2822%2900865-X/abstract"
+    },
+    {
+      "id": "oph-claude-1075",
+      "topic": "Basic optics and refraction",
+      "finding": "Key 3 supported as geometric optics. Specify correcting lens second principal plane at anterior focal point; avoid implying universal clinical preference, since retinal stretching limits applicability.",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/10553112/"
+    }
+  ],
+  "duplicate_coverage": "Keyword candidate retrieval across both 500-item batches; not exhaustive semantic or registered/embedded screening.",
+  "unresolved_checks": [
+    "Full semantic duplicate comparison",
+    "Original rights independently verified",
+    "Complete source and rationale verification",
+    "Validator execution"
+  ],
+  "eligible_count": 0,
+  "medical_review_status": "pending"
+}
