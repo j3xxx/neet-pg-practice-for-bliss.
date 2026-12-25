@@ -1,0 +1,115 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1215",
+    "oph-claude-1216",
+    "oph-claude-1217",
+    "oph-claude-1218",
+    "oph-claude-1219",
+    "oph-claude-1220",
+    "oph-claude-1221",
+    "oph-claude-1222",
+    "oph-claude-1223",
+    "oph-claude-1224"
+  ],
+  "questions": [],
+  "findings": [
+    {
+      "id": "oph-claude-1215",
+      "decision": "withhold_clearance_pending_checks",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "OSSN likely; definitive histology; verify dye claim and all distractors.",
+      "evidence": [
+        "https://www.aao.org/eyenet/article/conjunctival-pigmented-lesions-diagnosis-managemen",
+        "https://eyewiki.aao.org/Conjunctival_Melanocytic_Tumors"
+      ]
+    },
+    {
+      "id": "oph-claude-1216",
+      "decision": "withhold_clearance_pending_checks",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "AAO supports abrupt transition and thick hyperreflective epithelium; avoid implying OCT alone establishes histology.",
+      "evidence": [
+        "https://www.aao.org/eyenet/article/conjunctival-pigmented-lesions-diagnosis-managemen",
+        "https://eyewiki.aao.org/Conjunctival_Melanocytic_Tumors"
+      ]
+    },
+    {
+      "id": "oph-claude-1217",
+      "decision": "withhold_clearance_pending_checks",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "No-touch excision reasonable; verify margin size and adjuvant choices against specialist guidance.",
+      "evidence": [
+        "https://www.aao.org/eyenet/article/conjunctival-pigmented-lesions-diagnosis-managemen",
+        "https://eyewiki.aao.org/Conjunctival_Melanocytic_Tumors"
+      ]
+    },
+    {
+      "id": "oph-claude-1218",
+      "decision": "withhold_clearance_pending_checks",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "AAO supports baseline photography and periodic observation; growth or vascularity warrants evaluation, puberty changes may be benign. Key A supported.",
+      "evidence": [
+        "https://www.aao.org/eyenet/article/conjunctival-pigmented-lesions-diagnosis-managemen",
+        "https://eyewiki.aao.org/Conjunctival_Melanocytic_Tumors"
+      ]
+    },
+    {
+      "id": "oph-claude-1219",
+      "decision": "withhold_clearance_pending_checks",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Verify uveal melanoma and glaucoma surveillance with specific source; avoid categorical distractor claims.",
+      "evidence": [
+        "https://www.aao.org/eyenet/article/conjunctival-pigmented-lesions-diagnosis-managemen",
+        "https://eyewiki.aao.org/Conjunctival_Melanocytic_Tumors"
+      ]
+    },
+    {
+      "id": "oph-claude-1220",
+      "decision": "withhold_clearance_pending_checks",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "AAO supports atypia as risk factor; histology required, biopsy strategy depends on extent. Key C supported.",
+      "evidence": [
+        "https://www.aao.org/eyenet/article/conjunctival-pigmented-lesions-diagnosis-managemen",
+        "https://eyewiki.aao.org/Conjunctival_Melanocytic_Tumors"
+      ]
+    },
+    {
+      "id": "oph-claude-1221",
+      "decision": "withhold_clearance_pending_checks",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Qualify absolute permanent scar claim; verify regeneration of Descemet membrane and basement membrane.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1222",
+      "decision": "withhold_clearance_pending_checks",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Verify relative long versus short ciliary contribution; key A plausible.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1223",
+      "decision": "withhold_clearance_pending_checks",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Verify endothelial pump mechanism; remove unsupported comparative edema severity claim.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1224",
+      "decision": "withhold_clearance_pending_checks",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Verify corneal permeability model; qualify simplistic endothelial barrier and molecular solubility claims.",
+      "evidence": []
+    }
+  ],
+  "unresolved_checks": [
+    "full semantic duplicate screening",
+    "independent originality",
+    "complete rationale evidence",
+    "validator"
+  ],
+  "medical_review_status": "pending"
+}
