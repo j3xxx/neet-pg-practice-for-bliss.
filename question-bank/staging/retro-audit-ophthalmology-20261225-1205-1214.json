@@ -1,0 +1,107 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1205",
+    "oph-claude-1206",
+    "oph-claude-1207",
+    "oph-claude-1208",
+    "oph-claude-1209",
+    "oph-claude-1210",
+    "oph-claude-1211",
+    "oph-claude-1212",
+    "oph-claude-1213",
+    "oph-claude-1214"
+  ],
+  "questions": [],
+  "findings": [
+    {
+      "id": "oph-claude-1205",
+      "decision": "pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Key C plausible; acute SJS with epithelial defects warrants urgent specialist care; verify AMT timing and adjunct steroid wording.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1206",
+      "decision": "pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Key D plausible; verify comparative recurrence evidence.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1207",
+      "decision": "pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Key A plausible; verify size threshold and timing of repeat biometry.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1208",
+      "decision": "pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Key B plausible; avoid absolute attachment/probe claims until sourced.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1209",
+      "decision": "pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Key D plausible; verify histology and supervised steroid recommendation.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1210",
+      "decision": "recommend_duplicate_quarantine",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Duplicate objective with earlier oph-claude-0956 (X1B equals Bitot spots); recommend quarantine later item pending earlier eligibility; bacterial claim unverified.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1211",
+      "decision": "pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Key A supported by WHO age-specific schedule; specify WHO and third dose at least two weeks later; MSF uses day 8.",
+      "evidence": [
+        "https://indexmedicus.afro.who.int/iah/fulltext/Integration_vitamin_A_supplementation_community-directed_treatment_ivermectin.pdf#page=21",
+        "https://medicalguidelines.msf.org/en/viewport/CG/english/xerophthalmia-vitamin-a-deficiency-16689721.html",
+        "https://eyewiki.aao.org/Xerophthalmia"
+      ]
+    },
+    {
+      "id": "oph-claude-1212",
+      "decision": "pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Arithmetic 100000 + 8*200000 = 1700000; official Indian schedule and historical distractor not verified.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1213",
+      "decision": "pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Key D supported by WHO low-dose limits; duration varies by guideline, AAO EyeWiki supports three months, MSF at least four weeks; specify reference and specialist supervision.",
+      "evidence": [
+        "https://indexmedicus.afro.who.int/iah/fulltext/Integration_vitamin_A_supplementation_community-directed_treatment_ivermectin.pdf#page=21",
+        "https://medicalguidelines.msf.org/en/viewport/CG/english/xerophthalmia-vitamin-a-deficiency-16689721.html",
+        "https://eyewiki.aao.org/Xerophthalmia"
+      ]
+    },
+    {
+      "id": "oph-claude-1214",
+      "decision": "recommend_safety_quarantine",
+      "canonical_topic": "Ocular trauma",
+      "recommendation": "Safety hold recommended: stem asks what to exclude first but omits occult open globe from options; revise stem to ask associated fracture or add open globe option and re-key with evidence.",
+      "evidence": []
+    }
+  ],
+  "duplicate_coverage": "Targeted stem keyword comparison across both 500-question batches; not exhaustive or cross-bank.",
+  "unresolved_checks": [
+    "Full rationale evidence",
+    "Independent originality verification",
+    "Registered and embedded bank comparison",
+    "Validator execution"
+  ],
+  "medical_review_status": "pending",
+  "eligible_count": 0
+}
