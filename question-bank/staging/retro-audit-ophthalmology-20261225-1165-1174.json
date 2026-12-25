@@ -1,0 +1,137 @@
+{
+  "stage": "retro_audit_partial",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1165",
+    "oph-claude-1166",
+    "oph-claude-1167",
+    "oph-claude-1168",
+    "oph-claude-1169",
+    "oph-claude-1170",
+    "oph-claude-1171",
+    "oph-claude-1172",
+    "oph-claude-1173",
+    "oph-claude-1174"
+  ],
+  "questions": [],
+  "findings": [
+    {
+      "id": "oph-claude-1165",
+      "decision": "retain_pending",
+      "note": "DCR bypass supported in principle; exact middle meatus and bone wording not independently verified.",
+      "canonical_mapping": "unresolved: Lacrimal apparatus absent from canonical map",
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1166",
+      "decision": "revise_before_clearance",
+      "note": "Suspected sac tumor warrants CT/MRI and specialist oncologic assessment; do not imply simple DCT is universally definitive or DCR inevitably spreads tumor.",
+      "canonical_mapping": "unresolved: Lacrimal apparatus absent from canonical map",
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1167",
+      "decision": "retain_pending",
+      "note": "Canaliculotomy and concretion removal plausible; independent procedure and antibiotic evidence not retrieved this run.",
+      "canonical_mapping": "unresolved: Lacrimal apparatus absent from canonical map",
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1168",
+      "decision": "retain_pending",
+      "note": "Classic pleomorphic adenoma presentation; verify contemporary biopsy policy and qualify capsular breach risk.",
+      "canonical_mapping": "unresolved: Lacrimal apparatus absent from canonical map",
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1169",
+      "decision": "retain_pending",
+      "note": "Mucin wettability concept plausible; verify modern tear film model and all rationales.",
+      "canonical_mapping": "unresolved: Lacrimal apparatus absent from canonical map",
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1170",
+      "decision": "revise_before_clearance",
+      "note": "Key D supported by classical Jones II interpretation. Replace absolute normal-system distractor rationale: negative Jones I can occur with patent drainage; test results are suggestive, not definitive.",
+      "canonical_mapping": "unresolved: Lacrimal apparatus absent from canonical map",
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1171",
+      "decision": "revise_before_clearance",
+      "note": "Key B supported by classical interpretation; clear irrigant suggests proximal entry/pump dysfunction but cannot establish precise lesion alone. Correlate with examination and irrigation.",
+      "canonical_mapping": "unresolved: Lacrimal apparatus absent from canonical map",
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1172",
+      "decision": "retain_pending",
+      "note": "Key C supported by soft stop plus opposite punctum reflux bilaterally; same-punctum reflux suggests individual canalicular block. Verify exact anatomy and remaining clinical pearl.",
+      "canonical_mapping": "unresolved: Lacrimal apparatus absent from canonical map",
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1173",
+      "decision": "revise_before_clearance",
+      "note": "Remove unsupported universal 8 mm threshold; verify procedure selection with specialist reference.",
+      "canonical_mapping": "unresolved: Lacrimal apparatus absent from canonical map",
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1174",
+      "decision": "retain_pending",
+      "note": "Verify neonatal dacryocystocele terminology, differential and airway escalation; consider Paediatric ophthalmology and squint mapping only with coordinator agreement.",
+      "canonical_mapping": "unresolved: Lacrimal apparatus absent from canonical map",
+      "medical_review_status": "pending"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://eyewiki.aao.org/Secondary_Acquired_Nasolacrimal_Duct_Obstruction",
+      "ids": [
+        1166,
+        1170,
+        1171
+      ]
+    },
+    {
+      "url": "https://www.aaojournal.org/article/S0161-6420%2898%2999002-9/fulltext",
+      "ids": [
+        1170,
+        1171
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK587369/",
+      "ids": [
+        1170,
+        1171
+      ]
+    },
+    {
+      "url": "https://eyewiki.aao.org/Canalicular_Obstruction",
+      "ids": [
+        1172
+      ]
+    },
+    {
+      "url": "https://www.aao.org/eyenet/article/tearing-patient-diagnosis-management",
+      "ids": [
+        1170,
+        1171,
+        1172
+      ]
+    }
+  ],
+  "duplicate_coverage": "Not completed; no duplicate clearance",
+  "unresolved_checks": [
+    "Full semantic comparison",
+    "Independent originality verification",
+    "All-option evidence",
+    "Validator execution",
+    "Canonical mapping"
+  ],
+  "eligible_count": 0
+}
