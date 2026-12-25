@@ -1,0 +1,124 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "status": "draft",
+  "medical_review_status": "pending",
+  "reviewed_original_ids": [
+    "oph-claude-1145",
+    "oph-claude-1146",
+    "oph-claude-1147",
+    "oph-claude-1148",
+    "oph-claude-1149",
+    "oph-claude-1150",
+    "oph-claude-1151",
+    "oph-claude-1152",
+    "oph-claude-1153",
+    "oph-claude-1154"
+  ],
+  "questions": [],
+  "findings": [
+    {
+      "id": "oph-claude-1145",
+      "decision": "pending_full_review",
+      "recommendation": "Hughes flap key plausible; verify defect-size thresholds and staged reconstruction reference.",
+      "evidence": [],
+      "canonical_mapping": null,
+      "canonical_issue": "Original chapter absent from current canonical map"
+    },
+    {
+      "id": "oph-claude-1146",
+      "decision": "pending_full_review",
+      "recommendation": "Hasner key supported as congenital obstruction site; exact anatomy and distractor valve names need verification.",
+      "evidence": [
+        "https://eyewiki.aao.org/Dacryocystitis"
+      ],
+      "canonical_mapping": null,
+      "canonical_issue": "Original chapter absent from current canonical map"
+    },
+    {
+      "id": "oph-claude-1147",
+      "decision": "pending_full_review",
+      "recommendation": "Meibomian lipid key plausible; map to Conjunctiva and cornea; clarify modern mucoaqueous model.",
+      "evidence": [],
+      "canonical_mapping": "Conjunctiva and cornea",
+      "canonical_issue": "Original chapter absent from current canonical map"
+    },
+    {
+      "id": "oph-claude-1148",
+      "decision": "recommend_quarantine_duplicate",
+      "recommendation": "Material inverse duplicate of oph-claude-0928: same fluorescein TBUT 10-second threshold. Recommend progress-safe quarantine of later ID; verify method-specific thresholds.",
+      "evidence": [
+        "https://aao.org/eyenet/article/tearing-patient-diagnosis-management"
+      ],
+      "canonical_mapping": "Conjunctiva and cornea",
+      "canonical_issue": "Original chapter absent from current canonical map"
+    },
+    {
+      "id": "oph-claude-1149",
+      "decision": "pending_full_review",
+      "recommendation": "Classical Actinomyces key plausible; avoid absolute exclusion of other organisms in polymicrobial canaliculitis.",
+      "evidence": [],
+      "canonical_mapping": null,
+      "canonical_issue": "Original chapter absent from current canonical map"
+    },
+    {
+      "id": "oph-claude-1150",
+      "decision": "pending_full_review",
+      "recommendation": "Conservative initial management supported; avoid absolute probing/intubation timing rules, individualize persistent or complicated cases.",
+      "evidence": [
+        "https://eyewiki.aao.org/Dacryocystitis",
+        "https://www.aao.org/eye-health/diseases/what-is-blocked-tear-duct"
+      ],
+      "canonical_mapping": null,
+      "canonical_issue": "Original chapter absent from current canonical map"
+    },
+    {
+      "id": "oph-claude-1151",
+      "decision": "pending_full_review",
+      "recommendation": "Acute dacryoadenitis key plausible; verify differential and avoid rigid duration for pleomorphic adenoma.",
+      "evidence": [],
+      "canonical_mapping": null,
+      "canonical_issue": "Original chapter absent from current canonical map"
+    },
+    {
+      "id": "oph-claude-1152",
+      "decision": "pending_full_review",
+      "recommendation": "Avoid acute irrigation/probing supported; add escalation for orbital signs/systemic illness; qualify DCR timing as specialist-dependent.",
+      "evidence": [
+        "https://eyeandear.org.au/wp-content/uploads/2021/08/Dacryocystitis-Clinical-Practice-Guideline.pdf",
+        "https://eyewiki.aao.org/Dacryocystitis"
+      ],
+      "canonical_mapping": null,
+      "canonical_issue": "Original chapter absent from current canonical map"
+    },
+    {
+      "id": "oph-claude-1153",
+      "decision": "pending_full_review",
+      "recommendation": "Orbital ducts traverse palpebral lobe key plausible; surgical biopsy recommendation needs specific reference.",
+      "evidence": [],
+      "canonical_mapping": null,
+      "canonical_issue": "Original chapter absent from current canonical map"
+    },
+    {
+      "id": "oph-claude-1154",
+      "decision": "pending_full_review",
+      "recommendation": "Pterygopalatine ganglion key plausible; verify pathway and cross-subject duplicates.",
+      "evidence": [],
+      "canonical_mapping": null,
+      "canonical_issue": "Original chapter absent from current canonical map"
+    }
+  ],
+  "duplicate_coverage": "Keyword search of stems and keyed answers across both 500-item batches; not exhaustive or full-bank.",
+  "unresolved_checks": [
+    "Full option rationale source verification",
+    "Originality and rights independent verification",
+    "Full-bank semantic comparison",
+    "Validator execution",
+    "Canonical mapping for remaining items"
+  ],
+  "withheld_ids": [
+    "oph-claude-1148"
+  ],
+  "eligible_count": 0
+}
