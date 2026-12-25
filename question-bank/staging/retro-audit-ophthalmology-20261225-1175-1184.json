@@ -1,0 +1,104 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1175",
+    "oph-claude-1176",
+    "oph-claude-1177",
+    "oph-claude-1178",
+    "oph-claude-1179",
+    "oph-claude-1180",
+    "oph-claude-1181",
+    "oph-claude-1182",
+    "oph-claude-1183",
+    "oph-claude-1184"
+  ],
+  "findings": [
+    {
+      "id": "oph-claude-1175",
+      "decision": "pending_full_screen",
+      "recommendation": "retain key provisionally; qualify treatment as individualized multidisciplinary surgery/radiotherapy; no canonical lacrimal heading",
+      "evidence": [],
+      "note": "Clinical source verification pending"
+    },
+    {
+      "id": "oph-claude-1176",
+      "decision": "pending_full_screen",
+      "recommendation": "retain key provisionally; storiform fibrosis may be absent in orbital IgG4 disease; exclude lymphoma; no canonical lacrimal heading",
+      "evidence": [],
+      "note": "Clinical source verification pending"
+    },
+    {
+      "id": "oph-claude-1177",
+      "decision": "pending_full_screen",
+      "recommendation": "retain key provisionally; remove assertion that lesion must be proximal to geniculate ganglion; consider Neuro-ophthalmology mapping",
+      "evidence": [],
+      "note": "Clinical source verification pending"
+    },
+    {
+      "id": "oph-claude-1178",
+      "decision": "pending_full_screen",
+      "recommendation": "retain key provisionally; cytokine retention is theoretical, not universal; map Conjunctiva and cornea",
+      "evidence": [],
+      "note": "Clinical source verification pending"
+    },
+    {
+      "id": "oph-claude-1179",
+      "decision": "pending_full_screen",
+      "recommendation": "retain key provisionally; normal Schirmer does not exclude mixed disease; map Conjunctiva and cornea",
+      "evidence": [],
+      "note": "Clinical source verification pending"
+    },
+    {
+      "id": "oph-claude-1180",
+      "decision": "pending_full_screen",
+      "recommendation": "retain key provisionally; confirm ostium obstruction with endoscopy; no canonical lacrimal heading",
+      "evidence": [],
+      "note": "Clinical source verification pending"
+    },
+    {
+      "id": "oph-claude-1181",
+      "decision": "pending_full_screen",
+      "recommendation": "retain key provisionally; verify historical zinc and tetracycline treatment before retaining; map Conjunctiva and cornea",
+      "evidence": [],
+      "note": "Clinical source verification pending"
+    },
+    {
+      "id": "oph-claude-1182",
+      "decision": "pending_full_screen",
+      "recommendation": "retain key index 1; CDC recommends ceftriaxone 1 g IM once, consider single saline lavage, urgent ophthalmology and STI assessment; do not imply disseminated infection or confirmed genital infection; map Conjunctiva and cornea",
+      "evidence": [
+        "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm",
+        "https://www.aaojournal.org/article/S0161-6420%2824%2900009-5/fulltext"
+      ],
+      "note": "AAO appendix differs on dose; specify CDC guideline if dose is tested."
+    },
+    {
+      "id": "oph-claude-1183",
+      "decision": "pending_full_screen",
+      "recommendation": "retain key provisionally; bleeding distinction not absolute; map Conjunctiva and cornea",
+      "evidence": [],
+      "note": "Clinical source verification pending"
+    },
+    {
+      "id": "oph-claude-1184",
+      "decision": "pending_full_screen",
+      "recommendation": "retain key provisionally; amoxicillin-clavulanate for purulent conjunctivitis with AOM requires pediatric guideline check; map Conjunctiva and cornea",
+      "evidence": [],
+      "note": "Clinical source verification pending"
+    }
+  ],
+  "questions": [],
+  "duplicate_coverage": "Not completed",
+  "unresolved_checks": [
+    "independent rights verification",
+    "full semantic comparison",
+    "complete rationale evidence",
+    "validator"
+  ],
+  "medical_review_status": "pending",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false
+}
