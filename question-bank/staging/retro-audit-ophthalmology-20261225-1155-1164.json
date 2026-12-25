@@ -1,0 +1,107 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1155",
+    "oph-claude-1156",
+    "oph-claude-1157",
+    "oph-claude-1158",
+    "oph-claude-1159",
+    "oph-claude-1160",
+    "oph-claude-1161",
+    "oph-claude-1162",
+    "oph-claude-1163",
+    "oph-claude-1164"
+  ],
+  "questions": [],
+  "findings": [
+    {
+      "id": "oph-claude-1155",
+      "decision": "retain_pending",
+      "note": "Basal secretion best answer supported; distinct from 0927 (without anesthesia). Test is imperfect, residual reflex secretion possible.",
+      "proposed_topic": "Conjunctiva and cornea",
+      "evidence": "https://www.aao.org/Assets/1ed0848e-ae1f-4393-86f6-e7f0d49df805/639305391401170000/dry-eye-disease-ppp-11-17-26-pdf#page=19"
+    },
+    {
+      "id": "oph-claude-1156",
+      "decision": "recommend_quarantine",
+      "note": "Same objective and answer as 0998; retain earlier candidate subject to eligibility. Avoid claiming dye selectively identifies dead cells.",
+      "proposed_topic": "Conjunctiva and cornea",
+      "evidence": "https://eyewiki.aao.org/Dry_Eye_Disease"
+    },
+    {
+      "id": "oph-claude-1157",
+      "decision": "retain_pending",
+      "note": "Reflex tearing from MGD best listed answer; 4-second TBUT abnormal even under updated cutoff. Tumor distractor rationale too categorical.",
+      "proposed_topic": "Conjunctiva and cornea",
+      "evidence": "https://www.aao.org/Assets/1ed0848e-ae1f-4393-86f6-e7f0d49df805/639305391401170000/dry-eye-disease-ppp-11-17-26-pdf#page=19"
+    },
+    {
+      "id": "oph-claude-1158",
+      "decision": "needs_verification",
+      "note": "Doxycycline plausible; qualify blanket breastfeeding and childhood restriction by duration and clinical context; verify treatment guideline.",
+      "proposed_topic": "Conjunctiva and cornea",
+      "evidence": null
+    },
+    {
+      "id": "oph-claude-1159",
+      "decision": "needs_verification",
+      "note": "Calcineurin mechanism and distractor mapping plausible; verify drug labels.",
+      "proposed_topic": "Conjunctiva and cornea",
+      "evidence": null
+    },
+    {
+      "id": "oph-claude-1160",
+      "decision": "needs_verification",
+      "note": "Anti-SSA plausible; clarify biopsy focus score and eligibility/exclusions for classification.",
+      "proposed_topic": "Conjunctiva and cornea",
+      "evidence": null
+    },
+    {
+      "id": "oph-claude-1161",
+      "decision": "needs_verification",
+      "note": "Hard stop and contralateral reflux favor distal obstruction; verify lacrimal examination reference.",
+      "proposed_topic": null,
+      "evidence": null
+    },
+    {
+      "id": "oph-claude-1162",
+      "decision": "needs_verification",
+      "note": "Dacryoscintigraphy plausible; verify physiological drainage reference.",
+      "proposed_topic": null,
+      "evidence": null
+    },
+    {
+      "id": "oph-claude-1163",
+      "decision": "needs_verification",
+      "note": "Probing plausible; verify timing and avoid absolute age rule.",
+      "proposed_topic": "Paediatric ophthalmology and squint",
+      "evidence": null
+    },
+    {
+      "id": "oph-claude-1164",
+      "decision": "needs_verification",
+      "note": "Treat infected sac before elective intraocular surgery plausible; verify preoperative recommendations and DCT indications.",
+      "proposed_topic": "Lens and cataract",
+      "evidence": null
+    }
+  ],
+  "duplicate_coverage": "Targeted keyword candidate search across both 500-item batches; not exhaustive or cross-bank.",
+  "additional_correction": {
+    "ids": [
+      "oph-claude-0928",
+      "oph-claude-1148"
+    ],
+    "note": "Reopen prior threshold recommendation: AAO November 2026 PPP distinguishes noninvasive TBUT <10 seconds from minimal-volume fluorescein TBUT <5 seconds. Verify wording and update retained item before clearance.",
+    "evidence": "https://www.aao.org/Assets/1ed0848e-ae1f-4393-86f6-e7f0d49df805/639305391401170000/dry-eye-disease-ppp-11-17-26-pdf#page=19"
+  },
+  "unresolved_checks": [
+    "Full rationale source verification",
+    "Originality and rights independent verification",
+    "Full bank semantic comparison",
+    "Validator execution",
+    "Live eligibility of retained duplicate candidate"
+  ],
+  "medical_review_status": "pending"
+}
