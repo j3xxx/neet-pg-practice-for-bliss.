@@ -1,0 +1,103 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "question_count": 0,
+  "questions": [],
+  "inspected_original_ids": [
+    "oph-claude-1135",
+    "oph-claude-1136",
+    "oph-claude-1137",
+    "oph-claude-1138",
+    "oph-claude-1139",
+    "oph-claude-1140",
+    "oph-claude-1141",
+    "oph-claude-1142",
+    "oph-claude-1143",
+    "oph-claude-1144"
+  ],
+  "findings": [
+    {
+      "id": "oph-claude-1135",
+      "decision": "pending_full_review",
+      "recommendation": "Key provisionally appropriate; independent source not rechecked this run.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1136",
+      "decision": "pending_full_review",
+      "recommendation": "Qualify apraclonidine as off-label symptomatic relief; contraindications and prescribing reference pending.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1137",
+      "decision": "pending_full_review",
+      "recommendation": "FOXL2 association provisionally appropriate; verify genetics and surgical timing.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1138",
+      "decision": "pending_full_review",
+      "recommendation": "Normal lid margin distinction provisionally appropriate; verify surgical indications.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1139",
+      "decision": "pending_full_review",
+      "recommendation": "Propranolol key provisionally appropriate; verify pediatric guideline and screening.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1140",
+      "decision": "pending_full_review",
+      "recommendation": "Recommend mapping to Conjunctiva and cornea because objective is management of lesion-associated follicular conjunctivitis; qualify HIV testing by clinical context. Source verification pending.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1141",
+      "decision": "pending_full_review",
+      "recommendation": "Lower eyelid key supported by South India cohort (19/37). Replace broad prevalence pearl with geographic qualification: sebaceous carcinoma may predominate in Indian series. Avoid absolute orbital invasion ranking.",
+      "evidence": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7852420/",
+        "https://pubmed.ncbi.nlm.nih.gov/42112693/"
+      ]
+    },
+    {
+      "id": "oph-claude-1142",
+      "decision": "pending_full_review",
+      "recommendation": "Morphoeaform key supported as aggressive infiltrative subtype; margin-controlled surgery supported. Do not imply all noduloulcerative lesions have reliably defined histological margins.",
+      "evidence": [
+        "https://www.ocl-online.de/en/periocular-basal-cell-carcinoma",
+        "https://pubmed.ncbi.nlm.nih.gov/32907383/"
+      ]
+    },
+    {
+      "id": "oph-claude-1143",
+      "decision": "pending_full_review",
+      "recommendation": "Hedgehog pathway supported; advanced BCC systemic therapy supported. Syndrome-specific radiotherapy avoidance and distractor rationales still require verification.",
+      "evidence": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10944901/"
+      ]
+    },
+    {
+      "id": "oph-claude-1144",
+      "decision": "pending_full_review",
+      "recommendation": "Pagetoid spread provisionally appropriate; verify sebaceous-specific reference and avoid implying perineural invasion is exclusive to SCC.",
+      "evidence": []
+    }
+  ],
+  "duplicate_coverage": "1000 source records searched by selected tumor and molluscum terms; no additional matching candidates for 1141–1144; not exhaustive semantic screening",
+  "canonical_issue": "All ten use Eyelid disorders, absent from canonical Ophthalmology map. Do not count toward canonical coverage without justified mapping.",
+  "unresolved_checks": [
+    "full option rationale verification",
+    "full bank semantic comparison",
+    "originality verification",
+    "validator",
+    "prior rejection inventory"
+  ],
+  "integration_instruction": "Recommendations only; do not import as new questions or automatically remove existing IDs."
+}
