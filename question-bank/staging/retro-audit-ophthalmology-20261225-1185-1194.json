@@ -1,0 +1,120 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1185",
+    "oph-claude-1186",
+    "oph-claude-1187",
+    "oph-claude-1188",
+    "oph-claude-1189",
+    "oph-claude-1190",
+    "oph-claude-1191",
+    "oph-claude-1192",
+    "oph-claude-1193",
+    "oph-claude-1194"
+  ],
+  "findings": [
+    {
+      "id": "oph-claude-1185",
+      "decision": "pending_full_screen",
+      "recommendation": "Classical serotypes plausible; verify modern typing and distractor associations.",
+      "evidence": [],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva"
+    },
+    {
+      "id": "oph-claude-1186",
+      "decision": "pending_full_screen",
+      "recommendation": "Verify steroid indication, monitoring and exclusion of active infection; avoid absolute antiviral claim.",
+      "evidence": [],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva"
+    },
+    {
+      "id": "oph-claude-1187",
+      "decision": "pending_full_screen",
+      "recommendation": "Verify EV70 neurological association and distractor claims.",
+      "evidence": [],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva"
+    },
+    {
+      "id": "oph-claude-1188",
+      "decision": "pending_full_screen",
+      "recommendation": "Verify Herbert pits and distractor histology; compare integrated 1193, not automatically duplicate.",
+      "evidence": [],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva"
+    },
+    {
+      "id": "oph-claude-1189",
+      "decision": "pending_full_screen",
+      "recommendation": "Specify doxycycline preference for nonpregnant adults where applicable; verify ocular and STI guidance.",
+      "evidence": [],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva"
+    },
+    {
+      "id": "oph-claude-1190",
+      "decision": "key_and_distractors_supported",
+      "recommendation": "Index 3; all three numeric distractors incorrect by WHO definition. Verify loupe detail separately.",
+      "evidence": [
+        "https://www.who.int/teams/control-of-neglected-tropical-diseases/trachoma/diagnosis"
+      ],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva"
+    },
+    {
+      "id": "oph-claude-1191",
+      "decision": "revision_recommended",
+      "recommendation": "Index 2 supported; TT, TF, TS distractors correctly distinguished. Replace 'severe active infection' with clinical inflammatory sign; infection not necessarily present.",
+      "evidence": [
+        "https://www.who.int/teams/control-of-neglected-tropical-diseases/trachoma/diagnosis",
+        "https://www.who.int/news-room/questions-and-answers/item/trachoma"
+      ],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva"
+    },
+    {
+      "id": "oph-claude-1192",
+      "decision": "key_supported_revision_recommended",
+      "recommendation": "Index 0 supported; specify all eligible residents usually offered annual treatment, rounds based on prevalence; retain facial cleanliness and environmental measures. Other options fail population strategy.",
+      "evidence": [
+        "https://www.who.int/publications/journals/weekly-epidemiological-record/WER101-28"
+      ],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva"
+    },
+    {
+      "id": "oph-claude-1193",
+      "decision": "pending_full_screen",
+      "recommendation": "Tarsal rotation supported; overlaps 1121 and 1188 but integrated sign identification may be distinct. Verify all named signs and procedures.",
+      "evidence": [
+        "https://www.who.int/publications/journals/weekly-epidemiological-record/WER101-29"
+      ],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva"
+    },
+    {
+      "id": "oph-claude-1194",
+      "decision": "duplicate_quarantine_recommended",
+      "recommendation": "Earlier 0961 tests same neonatal day 2–5 hyperpurulent presentation and gonococcal organism; retain earlier if eligible. Verify neonatal ceftriaxone contraindications before any reuse.",
+      "evidence": [],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva"
+    }
+  ],
+  "questions": [],
+  "duplicate_coverage": "Targeted keyword candidates from both registered 500-question files; not exhaustive; other registered/embedded/staged banks not screened.",
+  "unresolved_checks": [
+    "full semantic comparison",
+    "independent originality verification",
+    "complete clinical evidence and rationale checks",
+    "validator"
+  ],
+  "medical_review_status": "pending",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false
+}
