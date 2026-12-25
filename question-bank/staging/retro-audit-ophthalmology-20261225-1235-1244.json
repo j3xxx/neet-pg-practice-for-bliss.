@@ -1,0 +1,121 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1235",
+    "oph-claude-1236",
+    "oph-claude-1237",
+    "oph-claude-1238",
+    "oph-claude-1239",
+    "oph-claude-1240",
+    "oph-claude-1241",
+    "oph-claude-1242",
+    "oph-claude-1243",
+    "oph-claude-1244"
+  ],
+  "findings": [
+    {
+      "id": "oph-claude-1235",
+      "original_answer_index": 3,
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "pending_full_review",
+      "recommendation": "Verify Candida amphotericin concentration and alternative treatment; no specific source retrieved.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1236",
+      "original_answer_index": 2,
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "pending_full_review",
+      "recommendation": "Culture key plausible; verify E. coli overlay and distractor media independently.",
+      "evidence": [
+        "https://www.cdc.gov/acanthamoeba/hcp/clinical-overview-acanthamoeba-keratitis/index.html"
+      ]
+    },
+    {
+      "id": "oph-claude-1237",
+      "original_answer_index": 0,
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "pending_full_review",
+      "recommendation": "Diagnosis supported; avoid absolute exclusion of radial keratoneuritis in other infections; ring infiltrate usually later.",
+      "evidence": [
+        "https://www.aao.org/eyenet/article/acanthamoeba-keratitis-early-diagnosis-is-critical",
+        "https://www.cdc.gov/acanthamoeba/hcp/clinical-overview-acanthamoeba-keratitis/index.html"
+      ]
+    },
+    {
+      "id": "oph-claude-1238",
+      "original_answer_index": 2,
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "recommend_duplicate_quarantine",
+      "recommendation": "Biguanide supported; overlaps earlier 0987 treatment objective, recommend duplicate quarantine pending earlier eligibility. Relapse can have other causes.",
+      "evidence": [
+        "https://www.cdc.gov/acanthamoeba/hcp/clinical-overview-acanthamoeba-keratitis/index.html",
+        "https://www.aao.org/eyenet/article/acanthamoeba-keratitis-early-diagnosis-is-critical"
+      ]
+    },
+    {
+      "id": "oph-claude-1239",
+      "original_answer_index": 2,
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "pending_full_review",
+      "recommendation": "Scraping and PCR supported; clarify prompt specialist sampling and treatment, not delayed review; debridement benefit not independently established.",
+      "evidence": [
+        "https://www.cdc.gov/acanthamoeba/hcp/clinical-overview-acanthamoeba-keratitis/index.html",
+        "https://www.aao.org/eyenet/article/acanthamoeba-keratitis-early-diagnosis-is-critical"
+      ]
+    },
+    {
+      "id": "oph-claude-1240",
+      "original_answer_index": 1,
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "pending_full_review",
+      "recommendation": "Potential overlap with 0998 and 1156 staining mechanism; retain only if HSV-specific differential objective demonstrably distinct.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1241",
+      "original_answer_index": 2,
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "pending_full_review",
+      "recommendation": "Verify nasociliary distribution and predictive value; absence does not exclude ocular disease.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1242",
+      "original_answer_index": 1,
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "pending_full_review",
+      "recommendation": "Verify scar terminology and glaucoma mechanism.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1243",
+      "original_answer_index": 3,
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "pending_full_review",
+      "recommendation": "Verify antiviral dose and steroid contraindication in active epithelial HSV.",
+      "evidence": []
+    },
+    {
+      "id": "oph-claude-1244",
+      "original_answer_index": 1,
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "pending_full_review",
+      "recommendation": "Verify antiviral treatment intensity for HSV endotheliitis; avoid implying purely immune mechanism or universally prophylactic dosing.",
+      "evidence": []
+    }
+  ],
+  "duplicate_coverage": "Keyword candidate retrieval across both 500-item batches; not exhaustive or all-bank.",
+  "unresolved_checks": [
+    "full rationale evidence",
+    "originality",
+    "validator",
+    "earlier duplicate eligibility",
+    "all-bank semantic comparison"
+  ],
+  "questions": [],
+  "medical_review_status": "pending",
+  "publication_status": "draft"
+}
