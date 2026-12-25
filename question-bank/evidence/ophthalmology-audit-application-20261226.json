@@ -1,0 +1,510 @@
+{
+  "base_commit": "7fdad845b091f5d2e34f318f68f42fe66def81fe",
+  "scope": "Application of selected existing independent audit findings to practice. Original source records are preserved below. Medical review remains pending.",
+  "corrected_count": 6,
+  "withheld_count": 5,
+  "actions": [
+    {
+      "id": "oph-claude-0503",
+      "source_path": "question-bank/batches/draft-ophthalmology-claude-500-20261223.json",
+      "source_blob_sha": "76f2f129d8f5cd85ae2676a830511bd76c34221c",
+      "audit": {
+        "path": "question-bank/staging/retro-audit-ophthalmology-20261223-retina-0501-0505.json",
+        "blob": "3d5df7180c5c3ba2e81ab116654d0806063d6b21"
+      },
+      "original": {
+        "id": "oph-claude-0503",
+        "s": "Ophthalmology",
+        "t": "Retina and vitreous",
+        "d": "Moderate",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "A dye study of a normal eye shows persistent hypofluorescence at the fovea in all phases. The best explanation is",
+        "o": [
+          "Absence of choriocapillaris beneath the fovea",
+          "Failure of fluorescein to cross fenestrated choroidal vessels",
+          "Xanthophyll pigment and tall, densely pigmented RPE cells blocking choroidal fluorescence in an avascular zone",
+          "Occlusion of the cilioretinal artery"
+        ],
+        "a": 2,
+        "x": "Macular pigment and RPE mask the background choroidal flush, while no retinal capillaries fill the zone. Clinical pearl: Loss or enlargement of the dark foveal zone suggests leakage or capillary dropout respectively.",
+        "w": [
+          "The choriocapillaris is dense under the fovea.",
+          "Fluorescein leaks freely from choriocapillaris.",
+          "This would be pathological and would cause retinal whitening and visual loss."
+        ],
+        "question_type": "integrated",
+        "source_type": "original",
+        "source_reference": "Kanski's Clinical Ophthalmology — Investigations in retinal disease | Original chapter: Retina",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      "decision": "corrected",
+      "reason": "Removed the unsupported inference from the size of the dark foveal zone.",
+      "fields": [
+        "x"
+      ]
+    },
+    {
+      "id": "oph-claude-0505",
+      "source_path": "question-bank/batches/draft-ophthalmology-claude-500-20261223.json",
+      "source_blob_sha": "76f2f129d8f5cd85ae2676a830511bd76c34221c",
+      "audit": {
+        "path": "question-bank/staging/retro-audit-ophthalmology-20261223-retina-0501-0505.json",
+        "blob": "3d5df7180c5c3ba2e81ab116654d0806063d6b21"
+      },
+      "original": {
+        "id": "oph-claude-0505",
+        "s": "Ophthalmology",
+        "t": "Retina and vitreous",
+        "d": "Moderate",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "A 56-year-old with type 2 diabetes has intraretinal haemorrhages in all four quadrants (more than 20 each), venous beading in one quadrant and no new vessels. The grade is",
+        "o": [
+          "Severe non-proliferative diabetic retinopathy",
+          "Moderate non-proliferative diabetic retinopathy",
+          "Very severe non-proliferative diabetic retinopathy",
+          "Early proliferative diabetic retinopathy"
+        ],
+        "a": 0,
+        "x": "Meeting any one component of the 4-2-1 rule without neovascularisation defines severe NPDR. Clinical pearl: 4-2-1: haemorrhages in 4 quadrants, beading in 2, IRMA in 1. Here haemorrhages alone satisfy it; beading needs 2 quadrants.",
+        "w": [
+          "Moderate disease does not meet any 4-2-1 criterion.",
+          "Very severe disease requires two or more of the three criteria; venous beading here is in only one quadrant.",
+          "Proliferative disease requires neovascularisation or preretinal/vitreous haemorrhage."
+        ],
+        "question_type": "clinical_vignette",
+        "source_type": "original",
+        "source_reference": "Kanski's Clinical Ophthalmology — Diabetic retinopathy | Original chapter: Retina",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      "decision": "corrected",
+      "reason": "Made the other severe NPDR criteria and proliferative findings explicitly absent to support a single grade.",
+      "fields": [
+        "q",
+        "w"
+      ],
+      "reference": "https://www.aao.org/asset.axd?id=b465da67-9d41-4061-8d65-328b54310f03"
+    },
+    {
+      "id": "oph-claude-0961",
+      "source_path": "question-bank/batches/draft-ophthalmology-claude-500-20261223.json",
+      "source_blob_sha": "76f2f129d8f5cd85ae2676a830511bd76c34221c",
+      "audit": {
+        "path": "question-bank/staging/retro-audit-ophthalmology-20261225-1185-1194.json",
+        "blob": "623807bec6caf6b722c00cbc77b0e8c38d3bc908"
+      },
+      "original": {
+        "id": "oph-claude-0961",
+        "s": "Ophthalmology",
+        "t": "Conjunctiva and cornea",
+        "d": "Moderate",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "Ophthalmia neonatorum appearing on days 2–5 with profuse purulent discharge needs urgent treatment for",
+        "o": [
+          "Chemical conjunctivitis",
+          "Neisseria gonorrhoeae",
+          "Chlamydia trachomatis",
+          "Congenital nasolacrimal duct obstruction"
+        ],
+        "a": 1,
+        "x": "It can penetrate intact cornea and perforate. Clinical pearl: Give systemic ceftriaxone or cefotaxime and frequent saline irrigation.",
+        "w": [
+          "It appears within 24 hours.",
+          "Onset is usually 5–14 days.",
+          "It gives watering without hyperacute pus."
+        ],
+        "question_type": "integrated",
+        "source_type": "original",
+        "source_reference": "Khurana, Comprehensive Ophthalmology / NPCB&VI and WHO guidance — Childhood blindness and screening | Original chapter: Community ophthalmology",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      "decision": "corrected",
+      "reason": "Kept the earlier diagnosis item and qualified the neonatal antibiotic rationale flagged by the duplicate audit.",
+      "fields": [
+        "x"
+      ],
+      "reference": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-neonates.htm"
+    },
+    {
+      "id": "oph-claude-1021",
+      "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+      "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+      "audit": {
+        "path": "question-bank/staging/retro-audit-ophthalmology-20261224-1021-1025.json",
+        "blob": "dd6f9ed328bf118884dff61376e99f72c8ea6719"
+      },
+      "original": {
+        "id": "oph-claude-1021",
+        "s": "Ophthalmology",
+        "t": "Ocular anatomy and physiology",
+        "d": "Moderate",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "Inhibiting carbonic anhydrase in the ciliary epithelium reduces aqueous formation mainly by decreasing the availability of which ion for secretion?",
+        "o": [
+          "Magnesium",
+          "Calcium",
+          "Bicarbonate",
+          "Phosphate"
+        ],
+        "a": 2,
+        "x": "Carbonic anhydrase generates bicarbonate and hydrogen ions, which support ion transport by the ciliary epithelium; with less bicarbonate, solute and water movement into the posterior chamber fall. Clinical pearl: over 90% of enzyme activity must be inhibited before aqueous production drops appreciably.",
+        "w": [
+          "Magnesium is not generated by the enzyme and does not drive aqueous secretion.",
+          "Calcium handling is not the product of the carbonic anhydrase reaction.",
+          "The enzyme catalyses hydration of carbon dioxide and has no direct role in phosphate supply."
+        ],
+        "question_type": "integrated",
+        "source_type": "original",
+        "source_reference": "AAO BCSC - aqueous secretion",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      "decision": "corrected",
+      "reason": "Removed an unsupported percentage while retaining the ciliary epithelial mechanism.",
+      "fields": [
+        "x"
+      ]
+    },
+    {
+      "id": "oph-claude-1046",
+      "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+      "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+      "audit": {
+        "path": "question-bank/staging/retro-audit-ophthalmology-20261224-1046-1050.json",
+        "blob": "a12fb45d264cc4101c39a08c846f929a92a694cc"
+      },
+      "original": {
+        "id": "oph-claude-1046",
+        "s": "Ophthalmology",
+        "t": "Ocular anatomy and physiology",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "An elderly patient is planned for squint surgery. Simultaneous disinsertion of which set of muscles carries the greatest risk of anterior segment ischaemia?",
+        "o": [
+          "Superior, inferior and medial recti",
+          "Lateral rectus and both oblique muscles",
+          "Superior, inferior and lateral recti",
+          "Medial rectus, lateral rectus and inferior oblique"
+        ],
+        "a": 0,
+        "x": "Anterior ciliary arteries travel with the recti, usually two with each except one with the lateral rectus. Detaching the superior, inferior and medial recti removes about six of these vessels, more than any other three-muscle set that includes the lateral rectus. Clinical pearl: risk rises with age and vascular disease, so muscle-sparing or staged surgery is preferred.",
+        "w": [
+          "The obliques do not carry anterior ciliary arteries, so only one vessel is lost.",
+          "This removes about five anterior ciliary arteries, fewer than the set containing the medial instead of lateral rectus.",
+          "Only about three anterior ciliary arteries are interrupted."
+        ],
+        "question_type": "clinical_vignette",
+        "source_type": "original",
+        "source_reference": "Kanski's Clinical Ophthalmology - anterior segment circulation",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      "decision": "corrected",
+      "reason": "Mapped the strabismus item to its canonical chapter and asked about anatomical vessel interruption.",
+      "fields": [
+        "t",
+        "q",
+        "x"
+      ]
+    },
+    {
+      "id": "oph-claude-1071",
+      "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+      "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+      "audit": {
+        "path": "question-bank/staging/retro-audit-ophthalmology-20261224-1071-1075.json",
+        "blob": "01c589f83102d3d5a5ecc65c18070749c91b5c98"
+      },
+      "original": {
+        "id": "oph-claude-1071",
+        "s": "Ophthalmology",
+        "t": "Optics and refraction",
+        "d": "Easy",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "The principal cause of presbyopia is:",
+        "o": [
+          "Loss of lens elasticity",
+          "Loss of pupil reaction",
+          "Shortening of the globe",
+          "Flattening of the cornea"
+        ],
+        "a": 0,
+        "x": "With age the crystalline lens becomes stiffer and less able to change shape when zonular tension is released, so the amplitude of accommodation falls. Symptoms usually appear around 40 years. Clinical pearl: tropical populations and uncorrected hypermetropes tend to notice it earlier.",
+        "w": [
+          "The pupil becomes smaller with age but still reacts, and this does not cause presbyopia.",
+          "Axial length does not shorten significantly in middle age.",
+          "Corneal curvature change is not the mechanism of age-related near difficulty."
+        ],
+        "question_type": "one_liner",
+        "source_type": "original",
+        "source_reference": "Khurana Comprehensive Ophthalmology - presbyopia",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      "decision": "corrected",
+      "reason": "Mapped to the canonical chapter and removed the unsupported population generalization.",
+      "fields": [
+        "t",
+        "x"
+      ]
+    },
+    {
+      "id": "oph-claude-1148",
+      "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+      "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+      "audit": {
+        "path": "question-bank/staging/retro-audit-ophthalmology-20261225-1145-1154.json",
+        "blob": "395fb64567d6f5f552cea3381d04632728e5faa9"
+      },
+      "original": {
+        "id": "oph-claude-1148",
+        "s": "Ophthalmology",
+        "t": "Lacrimal apparatus",
+        "d": "Easy",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "The tear film break-up time is generally considered abnormal when it is less than:",
+        "o": [
+          "45 seconds",
+          "20 seconds",
+          "10 seconds",
+          "30 seconds"
+        ],
+        "a": 2,
+        "x": "After instilling fluorescein, the interval between the last blink and the first dry spot is timed under cobalt blue light; less than 10 seconds indicates tear film instability. Clinical pearl: measure it before any drops or lid manipulation that could disturb the film.",
+        "w": [
+          "This is not a recognised cut-off; many healthy people blink well before this interval.",
+          "A film that stays intact for 10 to 20 seconds is within the accepted normal range.",
+          "This is far longer than the accepted threshold and would label most normal eyes as abnormal."
+        ],
+        "question_type": "one_liner",
+        "source_type": "original",
+        "source_reference": "Kanski's Clinical Ophthalmology - Dry eye investigations",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      "decision": "withheld",
+      "reason": "Inverse duplicate of the same fluorescein tear break-up time threshold.",
+      "retained_id": "oph-claude-0928"
+    },
+    {
+      "id": "oph-claude-1194",
+      "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+      "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+      "audit": {
+        "path": "question-bank/staging/retro-audit-ophthalmology-20261225-1185-1194.json",
+        "blob": "623807bec6caf6b722c00cbc77b0e8c38d3bc908"
+      },
+      "original": {
+        "id": "oph-claude-1194",
+        "s": "Ophthalmology",
+        "t": "Conjunctiva",
+        "d": "Easy",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "A newborn develops hyperpurulent discharge with tense lid swelling in both eyes on the third day of life. Which organism must be considered first?",
+        "o": [
+          "Chlamydia trachomatis",
+          "Chemical irritation",
+          "Herpes simplex virus",
+          "Neisseria gonorrhoeae"
+        ],
+        "a": 3,
+        "x": "Gonococcal ophthalmia neonatorum typically presents within 2-5 days with profuse purulent discharge and marked lid oedema. It is an emergency because of rapid corneal ulceration and perforation. Clinical pearl: take Gram stain and culture, then start ceftriaxone without waiting.",
+        "w": [
+          "It usually presents later, about 5-14 days after birth, with milder mucopurulent discharge.",
+          "It appears within the first 24 hours, is mild and self-limiting, and follows prophylactic drops.",
+          "It usually appears around one to two weeks with serous discharge, vesicles or keratitis."
+        ],
+        "question_type": "clinical_vignette",
+        "source_type": "original",
+        "source_reference": "Kanski's Clinical Ophthalmology - Neonatal conjunctivitis",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      "decision": "withheld",
+      "reason": "Duplicate of the same neonatal presentation and keyed organism.",
+      "retained_id": "oph-claude-0961"
+    },
+    {
+      "id": "oph-claude-1210",
+      "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+      "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+      "audit": {
+        "path": "question-bank/staging/retro-audit-ophthalmology-20261225-1205-1214.json",
+        "blob": "8e030b85146a08281b078bce52075d041bcccf1d"
+      },
+      "original": {
+        "id": "oph-claude-1210",
+        "s": "Ophthalmology",
+        "t": "Conjunctiva",
+        "d": "Moderate",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "A 3-year-old has triangular foamy grey patches on the temporal bulbar conjunctiva with dry, lustreless surrounding conjunctiva. What is the correct WHO grade?",
+        "o": [
+          "X3A",
+          "X2",
+          "X1A",
+          "X1B"
+        ],
+        "a": 3,
+        "x": "Foamy triangular Bitot spots on a xerotic conjunctiva are graded X1B. They contain keratinised epithelial debris and gas-forming bacteria such as Corynebacterium xerosis. Clinical pearl: the temporal side is affected most often.",
+        "w": [
+          "X3A is corneal ulceration or keratomalacia affecting less than one third of the cornea.",
+          "X2 is corneal xerosis, and the cornea is not described as involved.",
+          "X1A is conjunctival xerosis without a Bitot spot."
+        ],
+        "question_type": "clinical_vignette",
+        "source_type": "original",
+        "source_reference": "Kanski's Clinical Ophthalmology - Xerophthalmia",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      "decision": "withheld",
+      "reason": "Reverse duplicate of the WHO X1B and Bitot spot association.",
+      "retained_id": "oph-claude-0956"
+    },
+    {
+      "id": "oph-claude-1214",
+      "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+      "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+      "audit": {
+        "path": "question-bank/staging/retro-audit-ophthalmology-20261225-1205-1214.json",
+        "blob": "8e030b85146a08281b078bce52075d041bcccf1d"
+      },
+      "original": {
+        "id": "oph-claude-1214",
+        "s": "Ophthalmology",
+        "t": "Conjunctiva",
+        "d": "Moderate",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "After a fall on the head, a man has a dense temporal subconjunctival haemorrhage whose posterior limit cannot be seen on extreme gaze. What must be excluded first?",
+        "o": [
+          "Adenoviral haemorrhagic keratoconjunctivitis",
+          "Vitamin A deficiency with xerosis",
+          "Acute angle-closure with scleral congestion",
+          "Fracture of the skull base or orbit"
+        ],
+        "a": 3,
+        "x": "Blood tracking forward from the orbit or anterior cranial fossa produces a haemorrhage with no visible posterior border, so imaging and neurological assessment are needed. Occult globe rupture must also be considered. Clinical pearl: a spontaneous localised haemorrhage usually needs only reassurance and a blood pressure check.",
+        "w": [
+          "Viral disease causes discharge and follicles and does not follow head trauma.",
+          "Xerosis causes dryness and Bitot spots, not traumatic bleeding.",
+          "Angle closure gives ciliary congestion, pain and a mid-dilated pupil, not a sheet of blood."
+        ],
+        "question_type": "clinical_vignette",
+        "source_type": "original",
+        "source_reference": "Kanski's Clinical Ophthalmology - Subconjunctival haemorrhage",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      "decision": "withheld",
+      "reason": "The original asks what to exclude first but omits occult open-globe injury. Held pending a safety-focused rewrite.",
+      "retained_id": null
+    },
+    {
+      "id": "oph-claude-1223",
+      "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+      "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+      "audit": {
+        "path": "question-bank/staging/retro-audit-ophthalmology-20261225-1215-1224.json",
+        "blob": "fa2a9870d876add5ef9e2c233f650e0a2dc2b3e3"
+      },
+      "original": {
+        "id": "oph-claude-1223",
+        "s": "Ophthalmology",
+        "t": "Cornea",
+        "d": "Moderate",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "The normal corneal stroma is kept in a relatively dehydrated state chiefly by which mechanism?",
+        "o": [
+          "Aqueous drainage into stromal vessels",
+          "Active endothelial ionic pump",
+          "Evaporation from the tear film",
+          "Active water secretion by keratocytes"
+        ],
+        "a": 1,
+        "x": "Endothelial Na+/K+-ATPase and bicarbonate transport move ions into the aqueous and water follows, countering the swelling pressure of stromal glycosaminoglycans. The endothelial and epithelial barriers support this, but the pump is the main active force. Clinical pearl: endothelial failure causes stromal oedema that is far more marked than that from an epithelial defect.",
+        "w": [
+          "The normal stroma is avascular, so there are no vessels to drain fluid.",
+          "Evaporation raises tear tonicity and draws a little water out, but it is a minor, waking-hours effect.",
+          "Keratocytes maintain collagen and matrix; they do not pump water out of the stroma."
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Khurana Comprehensive Ophthalmology - Physiology of cornea",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      "decision": "withheld",
+      "reason": "Same corneal endothelial pump objective. Kept the earlier clinical application.",
+      "retained_id": "oph-claude-1022"
+    }
+  ]
+}
