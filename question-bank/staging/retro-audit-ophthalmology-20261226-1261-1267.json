@@ -1,0 +1,94 @@
+{
+  "stage": "retro_audit_partial",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1261",
+    "oph-claude-1262",
+    "oph-claude-1263",
+    "oph-claude-1264",
+    "oph-claude-1265",
+    "oph-claude-1266",
+    "oph-claude-1267"
+  ],
+  "eligible_questions": [],
+  "findings": [
+    {
+      "id": "oph-claude-1261",
+      "decision": "withhold_pending",
+      "reason": "Supportive hydrops management plausible; dedicated corneal edema guideline needed; absence of infiltrate does not categorically exclude infection.",
+      "canonical_topic": "Conjunctiva and cornea",
+      "evidence": [
+        "https://www.aaojournal.org/article/S0161-6420%2824%2900010-1/fulltext"
+      ],
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1262",
+      "decision": "revise",
+      "reason": "Key D supported; describe rubbing as associated with progression rather than proven direct collagen weakening.",
+      "canonical_topic": "Conjunctiva and cornea",
+      "evidence": [
+        "https://www.aaojournal.org/article/S0161-6420%2824%2900010-1/fulltext"
+      ],
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1263",
+      "decision": "revise",
+      "reason": "Key C supported; specify conventional riboflavin/UVA, avoid implying every alternative photosensitizer protocol is nonexistent.",
+      "canonical_topic": "Conjunctiva and cornea",
+      "evidence": [
+        "https://www.aaojournal.org/article/S0161-6420%2824%2900010-1/fulltext"
+      ],
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1264",
+      "decision": "revise",
+      "reason": "Key D supported; thickness threshold applies at irradiation, not merely preoperative pachymetry; remove absolute claim debridement cannot perforate.",
+      "canonical_topic": "Conjunctiva and cornea",
+      "evidence": [
+        "https://www.aaojournal.org/article/S0161-6420%2824%2900010-1/fulltext"
+      ],
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1265",
+      "decision": "retain_pending",
+      "reason": "Key A and all distractor calculations verified: 10 min, 8.1, 10.8, 1.62 J/cm² respectively. Equal fluence does not imply equal biological effect.",
+      "canonical_topic": "Conjunctiva and cornea",
+      "evidence": [
+        "https://www.aaojournal.org/article/S0161-6420%2824%2900010-1/fulltext"
+      ],
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1266",
+      "decision": "revise",
+      "reason": "Key C supported for progressive ectasia; verify thickness at irradiation; avoid universal progression rate in adolescents.",
+      "canonical_topic": "Conjunctiva and cornea",
+      "evidence": [
+        "https://www.aaojournal.org/article/S0161-6420%2824%2900010-1/fulltext"
+      ],
+      "medical_review_status": "pending"
+    },
+    {
+      "id": "oph-claude-1267",
+      "decision": "revise",
+      "reason": "Key B supported; 250 µm historical threshold is not a guarantee of safety; tomography and other risk factors matter.",
+      "canonical_topic": "Conjunctiva and cornea",
+      "evidence": [
+        "https://www.aaojournal.org/article/S0161-6420%2824%2900010-1/fulltext"
+      ],
+      "medical_review_status": "pending"
+    }
+  ],
+  "duplicate_coverage": "Both registered batch stems searched for cross-linking and related terms; no exhaustive semantic or all-bank clearance. 1263–1266 test different objectives; 1104 tests residual bed calculation rather than risk factor.",
+  "unresolved_checks": [
+    "Full rationale evidence and originality checks",
+    "All-bank semantic duplicate screening",
+    "Validator execution"
+  ],
+  "note": "Recommendations only; do not register as new questions or mark approved."
+}
