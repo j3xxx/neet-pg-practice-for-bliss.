@@ -1,0 +1,143 @@
+{
+  "stage": "partial_retro_audit",
+  "date": "2026-12-25",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "reviewed_original_ids": [
+    "oph-claude-1195",
+    "oph-claude-1196",
+    "oph-claude-1197",
+    "oph-claude-1198",
+    "oph-claude-1199",
+    "oph-claude-1200",
+    "oph-claude-1201",
+    "oph-claude-1202",
+    "oph-claude-1203",
+    "oph-claude-1204"
+  ],
+  "questions": [],
+  "findings": [
+    {
+      "id": "oph-claude-1195",
+      "decision": "pending",
+      "recommendation": "Prior provisional CDC finding not independently refreshed for dosage; change parents must be treated to mother and sexual partners evaluated and treated as indicated.",
+      "evidence": [
+        "https://www.aaojournal.org/article/S0161-6420%2824%2900009-5/fulltext"
+      ],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva",
+      "clearance": false
+    },
+    {
+      "id": "oph-claude-1196",
+      "decision": "pending",
+      "recommendation": "Precise age of lymphoid maturation and all distractors require direct evidence.",
+      "evidence": [],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva",
+      "clearance": false
+    },
+    {
+      "id": "oph-claude-1197",
+      "decision": "key_supported",
+      "recommendation": "VKC phenotype supported; qualify AKC age and distribution as typical rather than exclusive. Full distractor evidence pending.",
+      "evidence": [
+        "https://www.aiimsrishikesh.edu.in/documents/standard-treatment-guidelines.pdf#page=188",
+        "https://www.aaojournal.org/article/S0161-6420%2824%2900009-5/fulltext"
+      ],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva",
+      "clearance": false
+    },
+    {
+      "id": "oph-claude-1198",
+      "decision": "pending",
+      "recommendation": "Direct histological evidence for composition and distractors needed.",
+      "evidence": [],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva",
+      "clearance": false
+    },
+    {
+      "id": "oph-claude-1199",
+      "decision": "pending",
+      "recommendation": "Cameron grade and debridement indications need direct surgical evidence.",
+      "evidence": [],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva",
+      "clearance": false
+    },
+    {
+      "id": "oph-claude-1200",
+      "decision": "pending",
+      "recommendation": "AKC plausible; pemphigoid can occur without advanced age and may coexist with atopy. Avoid absolute exclusion; cataract association needs direct evidence.",
+      "evidence": [
+        "https://www.aaojournal.org/article/S0161-6420%2824%2900009-5/fulltext",
+        "https://onlinelibrary.wiley.com/doi/10.1111/ddg.14905"
+      ],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva",
+      "clearance": false
+    },
+    {
+      "id": "oph-claude-1201",
+      "decision": "pending",
+      "recommendation": "Do not infer TB etiology from malnutrition alone; contemporary regional prevalence and alternative staphylococcal antigen require evidence. Consider asking classical association explicitly.",
+      "evidence": [],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva",
+      "clearance": false
+    },
+    {
+      "id": "oph-claude-1202",
+      "decision": "revision",
+      "recommendation": "Key B supported. Specify direct immunofluorescence of appropriately sampled noninflamed conjunctiva or nonlesional oral mucosa; negative result does not exclude ocular MMP. Distractor-specific evidence incomplete.",
+      "evidence": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8518905/",
+        "https://onlinelibrary.wiley.com/doi/10.1111/ddg.14905",
+        "https://www.msdmanuals.com/professional/eye-disorders/conjunctival-and-scleral-disorders/ocular-mucous-membrane-pemphigoid"
+      ],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva",
+      "clearance": false
+    },
+    {
+      "id": "oph-claude-1203",
+      "decision": "key_supported",
+      "recommendation": "B is reasonable among options for severe progressive disease; systemic therapy individualized by specialist, with toxicity monitoring; elective reconstruction after sustained control. Specific regimen and dapsone comparison need further verification.",
+      "evidence": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8518905/",
+        "https://www.msdmanuals.com/professional/eye-disorders/conjunctival-and-scleral-disorders/ocular-mucous-membrane-pemphigoid"
+      ],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva",
+      "clearance": false
+    },
+    {
+      "id": "oph-claude-1204",
+      "decision": "revision",
+      "recommendation": "D reasonable as initial step only with supervised alternative IOP control and prompt specialist evaluation for ocular MMP. Negative DIF does not rule out MMP; do not delay necessary systemic treatment solely because biopsy negative. Replace third distractor rationale accordingly.",
+      "evidence": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/ddg.14905",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8518905/",
+        "https://www.msdmanuals.com/professional/eye-disorders/conjunctival-and-scleral-disorders/ocular-mucous-membrane-pemphigoid"
+      ],
+      "canonical_topic": "Conjunctiva and cornea",
+      "original_topic": "Conjunctiva",
+      "clearance": false
+    }
+  ],
+  "duplicate_coverage": {
+    "records": 1000,
+    "method": "Targeted keyword retrieval across both 500-question source batches; no additional candidates returned for searched terms outside this group. Not exhaustive semantic screening.",
+    "confirmed_duplicates": []
+  },
+  "unresolved_checks": [
+    "All registered and embedded bank duplicate comparison",
+    "Independent originality verification",
+    "Complete option-specific evidence",
+    "Validator execution"
+  ],
+  "medical_review_status": "pending",
+  "eligible_count": 0
+}
