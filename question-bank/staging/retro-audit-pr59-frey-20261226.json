@@ -1,0 +1,51 @@
+{
+  "audit_type": "revision_audit",
+  "pr": 59,
+  "stage": "partial_review_withheld",
+  "source_path": "question-bank/batches/draft-owner-anatomy-full-pack-distinct.json",
+  "source_ref": "content/mcq-difficulty-anatomy",
+  "source_blob_sha": "4a1245007b430ec3fcf5c45c27dbc252e60fe59e",
+  "main_blob_sha": "f13a46c7d3ff066d0c45ee75c11580e9b5f76fb0",
+  "reviewed_original_ids": [
+    "owner-pack-anat-pdf-03-003"
+  ],
+  "questions": [],
+  "withheld": [
+    {
+      "id": "owner-pack-anat-pdf-03-003",
+      "decision": "withhold_revision_clearance",
+      "reason": "Material overlap with anat-head-neck-pdf-018: both identify auriculotemporal injury from postoperative gustatory sweating; revised item additionally tests fiber origin but explicitly names Frey syndrome. Preserve both existing IDs pending coordinator objective-level adjudication. Do not count as new.",
+      "clinical_review": "Corrected explanation accurately distinguishes otic postganglionic parasympathetic fibers from normal sympathetic cholinergic eccrine innervation. Four distinct options, index 0 unchanged, correct option and stem unchanged, three wrong rationales in displayed order. Great auricular sensory injury does not explain gustatory sweating; cervical facial branch is motor to platysma; greater petrosal pathway supplies lacrimal/nasal glands. Distractors improved in form but facial motor branch with submandibular ganglion is a relatively weak pairing.",
+      "evidence": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK562247/",
+          "section": "Pathophysiology",
+          "supports": "Frey mechanism, otic ganglion and sympathetic cholinergic sweat gland supply"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5457802/",
+          "section": "Pathophysiology",
+          "supports": "Aberrant postganglionic parasympathetic reinnervation"
+        }
+      ],
+      "rights": "Unchanged adapted_from_supplied_pdf, permission_pending, permission_verified=false, owner_practice_authorized=true, draft, medical review pending; no new rights clearance.",
+      "duplicate_scope": [
+        "draft-owner-anatomy-full-pack-distinct.json",
+        "draft-anatomy-head-neck-pdf-024.json",
+        "draft-anatomy-neuroanatomy-pdf-021.json",
+        "draft-owner-anatomy-revision-20261209.json"
+      ],
+      "unresolved": [
+        "Full-bank semantic search",
+        "Canonical loader mapping for legacy topic label",
+        "Independent references for all distractor anatomy",
+        "Schema validator and existing authorization extension",
+        "Qualified medical review"
+      ]
+    }
+  ],
+  "medical_review_status": "pending",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false
+}
