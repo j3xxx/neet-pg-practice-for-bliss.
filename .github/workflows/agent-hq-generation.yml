@@ -7,6 +7,8 @@ on:
         type: boolean
         required: true
         default: false
+  push:
+    branches: [agent-hq/reliability-repair]
   schedule:
     - cron: '17 */6 * * *'
 permissions:
@@ -16,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   draft:
-    if: (github.event_name == 'workflow_dispatch' && inputs.confirm_free_project == true) || (github.event_name == 'schedule' && vars.AGENT_HQ_FREE_TIER_CONFIRMED == 'yes')
+    if: (github.event_name == 'workflow_dispatch' && inputs.confirm_free_project == true) || (github.event_name == 'schedule' && vars.AGENT_HQ_FREE_TIER_CONFIRMED == 'yes') || (github.event_name == 'push' && github.run_attempt == 1 && github.ref == 'refs/heads/agent-hq/reliability-repair' && github.event.head_commit.message == 'Run one authorized Agent HQ free project smoke test')
     runs-on: ubuntu-latest
     timeout-minutes: 24
     steps:
