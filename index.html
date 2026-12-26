@@ -934,6 +934,12 @@ const anatomyObjectiveAliases=new Map([
   "owner-pack-anat-pdf-03-089","owner-pack-anat-pdf-03-090","owner-pack-anat-pdf-03-096"
  ])],
 ]);
+const ophthalmologyTopicAliases=new Map([
+ ["basic optics and refraction", ["optics and refraction"]],
+ ["conjunctiva and cornea", ["conjunctiva","cornea"]],
+ ["retina and vitreous", ["retina"]],
+ ["uvea", ["uvea and uveitis"]],
+]);
 function matchesPracticeTopic(question,topic){
  const target=topicKey(topic),actual=topicKey(question.t),subject=topicKey(question.s);
  if(target==="all"||target===actual)return true;
@@ -942,6 +948,7 @@ function matchesPracticeTopic(question,topic){
   return actual==="blood & haemostasis"||(actual==="body fluids & thermoregulation"&&bodyFluidQuestionIds.has(String(question.id)));
  }
  if(subject==="obstetrics & gynaecology"&&target==="reproductive endocrinology and early pregnancy")return actual==="early pregnancy";
+ if(subject==="ophthalmology")return ophthalmologyTopicAliases.get(target)?.includes(actual)??false;
  if(subject==="anatomy"&&target==="embryology"&&actual.includes("embryology"))return true;
  if(subject!=="anatomy")return false;
  if(anatomyObjectiveAliases.get(target)?.has(String(question.id)))return true;

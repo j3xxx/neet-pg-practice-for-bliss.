@@ -49,3 +49,48 @@ for(const [topic,ids] of groups){
  }
 }
 console.log('PASS: 40 item-specific Anatomy aliases and negative matches');
+
+const ophthalmologyAliases = [
+  [
+    "Basic optics and refraction",
+    [
+      "Optics and refraction"
+    ]
+  ],
+  [
+    "Conjunctiva and cornea",
+    [
+      "Conjunctiva",
+      "Cornea"
+    ]
+  ],
+  [
+    "Retina and vitreous",
+    [
+      "Retina"
+    ]
+  ],
+  [
+    "Uvea",
+    [
+      "Uvea and uveitis"
+    ]
+  ]
+];
+for (const [chapter, labels] of ophthalmologyAliases) {
+ for (const label of labels) {
+  const question = {s:'Ophthalmology',t:label};
+  assert.equal(match(question,chapter),true);
+  assert.equal(match(question,label),true);
+  assert.equal(match({...question,s:'Anatomy'},chapter),false);
+  for (const [other] of ophthalmologyAliases) {
+   if (other!==chapter) assert.equal(match(question,other),false);
+  }
+ }
+}
+for (const label of ['Eyelid disorders','Lacrimal apparatus','Sclera and episclera','Ocular anatomy and physiology']) {
+ for (const [chapter] of ophthalmologyAliases) {
+  assert.equal(match({s:'Ophthalmology',t:label},chapter),false);
+ }
+}
+console.log('PASS: Ophthalmology chapter aliases and subject isolation');
