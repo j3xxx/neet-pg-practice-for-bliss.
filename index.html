@@ -681,7 +681,7 @@ body[data-mood-theme] .hero,body[data-mood-theme] .today-focus,body[data-mood-th
 </div>
 <div class="meta" id="qMeta"></div><div class="question" id="qText" tabindex="-1">Loading your questions…</div><div class="options" id="options"></div><p id="practiceAnswerStatus" role="status" aria-live="polite" aria-atomic="true"></p><div id="explanation"></div><div class="actions"><button class="btn secondary" id="bookmarkBtn">☆ Bookmark</button><button class="btn secondary" id="skipBtn">Skip</button><button class="btn" id="nextBtn" disabled>Next question →</button></div></div>
 <div id="listView" class="hidden"><h3 id="listTitle">Your collection</h3><div id="listContent"></div></div>
-<div id="progressView" class="hidden"><h3>Your progress</h3><div id="progressContent"></div></div><div id="coachView" class="hidden"><div id="coachContent"></div></div><div id="casesView" class="hidden"><div id="casesContent"></div></div><div id="plannerView" class="hidden"><div id="plannerContent"></div></div><div id="roadmapView" class="hidden"><div id="roadmapContent"></div></div><div id="flashLibraryView" class="hidden"><div id="flashLibraryContent"></div></div><div id="mockView" class="hidden"><div id="mockContent"></div></div>
+<div id="progressView" class="hidden"><h3 id="studyProgressHeading" tabindex="-1">Your progress</h3><div id="progressContent"></div></div><div id="coachView" class="hidden"><div id="coachContent"></div></div><div id="casesView" class="hidden"><div id="casesContent"></div></div><div id="plannerView" class="hidden"><div id="plannerContent"></div></div><div id="roadmapView" class="hidden"><div id="roadmapContent"></div></div><div id="flashLibraryView" class="hidden"><div id="flashLibraryContent"></div></div><div id="mockView" class="hidden"><div id="mockContent"></div></div>
 <div id="exploreView" class="hidden"><h3>Your little study corner ✨</h3><p class="explore-intro">A few ways to learn beyond answering MCQs. Pick a corner and explore at your own pace.</p><div id="exploreContent"></div></div>
 </section><aside class="side"><section class="panel"><h3>Quick session</h3><div class="sidebox"><strong id="sessionCount">0 / 20</strong><span>Questions in this session</span><div class="progress"><i id="sessionBar"></i></div></div><div class="sidebox"><strong class="timer" id="timer">00:00</strong><span>Practice timer · starts with first answer</span></div><button class="btn secondary" style="width:100%" id="resetBtn">Reset session</button></section></aside></div>
 <section class="home-hub" id="studyHub">
@@ -897,16 +897,18 @@ let view="practice",pool=bank.slice(0,PRACTICE_SET_SIZE),index=0,chosen=null,ans
 const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const PONNU_SUPABASE_CONFIG={url:"https://smnikuwcjoemszchzdhn.supabase.co",key:"sb_publishable_T85pCwu08EAp5GC6pa7XaA__bhYLRnk"};
 let cloudClient=null,cloudUser=null,cloudSaveTimer=null,cloudSaving=false;
+let studyReportReadyUser=null;
 function cloudStatus(message){$("cloudStatus").textContent=message;}
 function queueCloudSave(){if(!cloudClient||!cloudUser)return;clearTimeout(cloudSaveTimer);cloudSaveTimer=setTimeout(saveCloudProgress,1200);}
 async function saveCloudProgress(){if(!cloudClient||!cloudUser||cloudSaving)return;cloudSaving=true;cloudStatus("Saving your latest progress…",true);try{const {error}=await cloudClient.from("user_progress").upsert({user_id:cloudUser.id,progress:saved,updated_at:new Date().toISOString()},{onConflict:"user_id"});if(error)throw error;cloudStatus("Your progress is backed up and syncing.",true);}catch(e){cloudStatus("Cloud save failed: "+(e.message||"Please try again."),false);}finally{cloudSaving=false;}}
-async function loadCloudProgress(){if(!cloudClient||!cloudUser)return;cloudStatus("Checking your cloud backup…",true);try{const {data,error}=await cloudClient.from("user_progress").select("progress,updated_at").eq("user_id",cloudUser.id).maybeSingle();if(error)throw error;if(data&&data.progress){saved=normalizeProgress(data.progress);try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(storageError){cloudStatus("Cloud backup restored. This browser blocked local saving, but practice answers are still available.",true);}updateStats();renderMoodHome();renderQuestion();cloudStatus("Cloud backup restored. Your progress is synced on this device.",true);}else{await saveCloudProgress();cloudStatus("Your profile is ready. This device’s existing progress has been backed up.",true);}}catch(e){cloudStatus("Could not load cloud progress: "+(e.message||"Check the database setup."),false);}}
+async function loadCloudProgress(){if(!cloudClient||!cloudUser)return;const reportUser=cloudUser.id;studyReportReadyUser=null;if(view==="progress")renderProgress();cloudStatus("Checking your cloud backup…",true);try{const {data,error}=await cloudClient.from("user_progress").select("progress,updated_at").eq("user_id",cloudUser.id).maybeSingle();if(error)throw error;if(data&&data.progress){saved=normalizeProgress(data.progress);try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(storageError){cloudStatus("Cloud backup restored. This browser blocked local saving, but practice answers are still available.",true);}updateStats();renderMoodHome();renderQuestion();cloudStatus("Cloud backup restored. Your progress is synced on this device.",true);}else{await saveCloudProgress();cloudStatus("Your profile is ready. This device’s existing progress has been backed up.",true);}if(cloudUser?.id===reportUser)studyReportReadyUser=reportUser;}catch(e){cloudStatus("Could not load cloud progress: "+(e.message||"Check the database setup."),false);}finally{if(view==="progress")renderProgress();}}
 function updateCloudAccountUI(){
  const signedIn=!!cloudUser;
  document.body.classList.toggle("auth-ready",signedIn);
  $("cloudAccount").classList.toggle("hidden",signedIn);
  $("cloudAdminReset")?.classList.toggle("hidden",cloudUser?.email?.toLowerCase()!=="jaisenkvalsen2010@gmail.com");
- if(!signedIn)setCloudAuthMode("login");
+ if(!signedIn){studyReportReadyUser=null;setCloudAuthMode("login");}
+ if(view==="progress")renderProgress();
 }
 async function initCloudSync(){try{if(!window.supabase?.createClient){cloudStatus("Cloud service could not load. Check your internet connection.");return;}cloudClient=window.supabase.createClient(PONNU_SUPABASE_CONFIG.url,PONNU_SUPABASE_CONFIG.key);const {data,error}=await cloudClient.auth.getSession();if(error)throw error;cloudUser=data.session?.user||null;updateCloudAccountUI();if(cloudUser)await loadCloudProgress();cloudClient.auth.onAuthStateChange((event,session)=>{if(event==="PASSWORD_RECOVERY"){cloudUser=null;updateCloudAccountUI();setCloudAuthMode("recovery");return;}const previousUserId=cloudUser?.id;cloudUser=session?.user||null;if(previousUserId===cloudUser?.id)return;updateCloudAccountUI();if(cloudUser&&event!=="SIGNED_IN")setTimeout(()=>loadCloudProgress().then(()=>showDailyMoodCheckin()),0);});}catch(e){cloudStatus("Cloud setup needs attention: "+(e.message||"Please refresh and try again."));}}
 async function cloudSignUp(){const email=$("cloudEmail").value.trim(),password=$("cloudPassword").value,name=$("cloudName").value.trim();if(!cloudClient){cloudStatus("Cloud isn't ready yet. Refresh the page and try again. If this continues, Supabase Auth may still be unavailable.",false);return;}if(!email||password.length<6){cloudStatus("Enter an email and a password with at least 6 characters.",false);return;}const btn=$("cloudSignup"),login=$("cloudLogin");if(btn)btn.disabled=true;if(login)login.disabled=true;cloudStatus("Creating your profile…",false);try{const {data,error}=await cloudClient.auth.signUp({email,password,options:{data:{full_name:name}}});if(error)throw error;if(data.session){cloudUser=data.user;updateCloudAccountUI();await loadCloudProgress();showDailyMoodCheckin();}else cloudStatus("Account request received. Check your email for a confirmation link, then use Log in.",true);}catch(e){cloudStatus("Couldn't create the account: "+(e.message||"Please try again."),false);}finally{if(btn)btn.disabled=false;if(login)login.disabled=false;}}
@@ -1197,7 +1199,7 @@ function finishSet(){
  const remainingNote=remaining===null?"":'<p class="finish-coach-line">'+remaining+' unseen questions remaining in this selection.</p>';
  $("qMeta").innerHTML='<span class="tag">SET COMPLETE</span><span class="tag gold">'+total+' answered</span><span class="tag">'+misses+' mistakes</span>';
  $("qText").innerHTML='<div class="finish-card"><h3>'+esc(heading)+'</h3>'+catSummary+'<div class="finish-stats"><div><strong>'+correct+'/'+total+'</strong><span>CORRECT</span></div><div><strong>'+accuracy+'</strong><span>ACCURACY</span></div><div><strong>'+misses+'</strong><span>MISTAKES</span></div></div>'+(coachLine?'<p class="finish-coach-line">'+coachLine+'</p>':"")+remainingNote+'<div class="finish-actions"><button class="btn" id="againBtn" '+(remaining===0?'disabled':'')+'>'+esc(nextSetLabel)+'</button><button class="btn secondary" id="reviewBtn">Review mistakes</button><button class="btn secondary" id="practiceAgainBtn">Back to practice</button><button class="btn secondary" id="shareProgressBtn" type="button">View &amp; share progress</button></div></div>';
- $("options").innerHTML="";$("explanation").innerHTML="";$("practiceAnswerStatus").textContent="";$("nextBtn").disabled=true;$("nextBtn").textContent="Set complete";$("skipBtn").disabled=true;showRevisionSheet();$("shareProgressBtn").onclick=()=>setView("progress");
+ $("options").innerHTML="";$("explanation").innerHTML="";$("practiceAnswerStatus").textContent="";$("nextBtn").disabled=true;$("nextBtn").textContent="Set complete";$("skipBtn").disabled=true;showRevisionSheet();$("shareProgressBtn").onclick=()=>{setView("progress");const heading=$("studyProgressHeading");heading?.focus({preventScroll:true});heading?.scrollIntoView({block:"start"});};
 }
 function startFreshSet(mode){setView(mode==="challenge"?"challenge":"practice");}
 function practiceRotationKey({subject,exam,difficulty,topic,search}=readPracticeFilters()){
@@ -1673,7 +1675,7 @@ function buildStudyProgressSummary(progress,questions,now=new Date()){
 }
 function studyProgressSummaryText(report){
  const accuracy=report.accuracy===null?"Not available yet":report.accuracy+"%";
- const lines=["NEET PG study summary","Today: "+report.today+" recorded MCQ answers","Last 7 days: "+report.week+" recorded MCQ answers (includes repeats)","Distinct questions answered: "+report.total,"Latest recorded accuracy: "+accuracy+" ("+report.right+"/"+report.total+" correct)","Mock exam results saved: "+report.mocks];
+ const lines=["NEET PG study summary","Today: "+report.today+" recorded practice MCQ answers","Last 7 days: "+report.week+" recorded practice MCQ answers (includes repeats; excludes mocks)","Distinct questions answered: "+report.total,"Latest recorded accuracy: "+accuracy+" ("+report.right+"/"+report.total+" correct)","Recent mock exam results saved: "+report.mocks];
  if(report.subjects.length){lines.push("","Subject results (latest answers):",...report.subjects.map(x=>x.subject+": "+x.right+"/"+x.n+" correct"));}
  if(report.weak.length){lines.push("","Chapters to revise (3+ answered):",...report.weak.map(x=>x.subject+" · "+x.chapter+": "+x.right+"/"+x.n+" correct"));}
  if(report.unmatched)lines.push(report.unmatched+" recorded questions could not be matched to the loaded bank.");
@@ -1681,25 +1683,28 @@ function studyProgressSummaryText(report){
 }
 function renderProgress(){
  const target=$("progressContent");if(!target)return;
+ if(!cloudUser||studyReportReadyUser!==cloudUser.id){target.innerHTML='<div class="empty" role="status">Study progress will appear once your current cloud profile is restored. If it does not load, refresh the app.</div>';return;}
+ const reportSource=saved,reportUser=cloudUser.id;
+ const stillCurrent=()=>cloudUser?.id===reportUser&&studyReportReadyUser===reportUser&&saved===reportSource;
  const report=buildStudyProgressSummary(saved,bank);
  const accuracy=report.accuracy===null?"—":report.accuracy+"%";
  const metric=(value,label)=>'<div class="study-report-metric"><strong>'+esc(value)+'</strong><span>'+esc(label)+'</span></div>';
  const row=(label,value)=>'<div class="study-report-row"><b>'+esc(label)+'</b><span>'+esc(value)+'</span></div>';
  const score=x=>x.right+'/'+x.n+' correct ('+Math.round(x.right/x.n*100)+'%)';
- target.innerHTML='<div class="study-report-grid">'+metric(report.today,"MCQ answers today")+metric(report.week,"MCQ answers in 7 days")+metric(report.total,"Distinct questions answered")+metric(accuracy,"Latest recorded accuracy")+'</div>'+
- '<p class="study-report-note">Daily totals include repeats. Accuracy uses the latest recorded answer for each question, not an exam-rank prediction.</p>'+
+ target.innerHTML='<div class="study-report-grid">'+metric(report.today,"Practice MCQ answers today")+metric(report.week,"Practice MCQ answers in 7 days")+metric(report.total,"Distinct questions answered")+metric(accuracy,"Latest recorded accuracy")+'</div>'+
+ '<p class="study-report-note">Daily practice totals include repeats and exclude mock exams. Accuracy uses the latest recorded answer for each question, not an exam-rank prediction.</p>'+
  '<section class="study-report-section"><h4>Chapters to revise</h4>'+(report.weak.length?report.weak.map(x=>row(x.subject+" · "+x.chapter,score(x))).join(""):'<p class="study-report-note">Chapter recommendations appear after at least 3 questions in a chapter, with one or more incorrect results.</p>')+'</section>'+
  '<section class="study-report-section"><h4>Subject results</h4>'+(report.subjects.length?report.subjects.map(x=>row(x.subject,score(x))).join(""):'<p class="study-report-note">Your subject results will appear as you practice.</p>')+
  (report.chapters.length?'<details><summary>View all answered chapters</summary>'+report.chapters.map(x=>row(x.subject+" · "+x.chapter,score(x))).join("")+'</details>':'')+
  (report.unmatched?'<p class="study-report-note">'+report.unmatched+' saved question(s) are not matched to the loaded bank yet.</p>':'')+
- '<p class="study-report-note">'+report.mocks+' saved mock exam result(s).</p></section>'+
+ '<p class="study-report-note">'+report.mocks+' recent mock exam result(s) saved (up to 30).</p></section>'+
  '<section class="study-report-section" aria-labelledby="studyReportTitle"><h4 id="studyReportTitle">Share study summary</h4><p class="study-report-note">You choose who receives this snapshot. Nothing is sent automatically. Only the study totals and chapter/subject results shown below are included.</p><label for="studyReportPreview">Summary preview</label><textarea id="studyReportPreview" class="study-report-preview" rows="8" readonly></textarea><div class="study-report-actions"><button type="button" class="btn" id="studyReportShare">Share summary</button><button type="button" class="btn secondary" id="studyReportCopy">Copy summary</button></div><p id="studyReportStatus" class="study-report-status" role="status" aria-live="polite"></p></section>';
  const summary=studyProgressSummaryText(report),preview=$("studyReportPreview"),status=$("studyReportStatus");
  preview.value=summary;
  const share=$("studyReportShare"),copy=$("studyReportCopy");
  if(typeof navigator.share!=="function")share.hidden=true;
- share.onclick=async()=>{try{await navigator.share({text:summary});status.textContent="Share action completed.";}catch(error){status.textContent=error?.name==="AbortError"?"Nothing shared.":"Sharing unavailable. You can copy the summary instead.";}};
- copy.onclick=async()=>{try{if(!navigator.clipboard?.writeText)throw new Error("Clipboard unavailable");await navigator.clipboard.writeText(summary);status.textContent="Summary copied. Paste it wherever you choose.";}catch(_){preview.focus();preview.select();status.textContent="Long-press the selected summary and choose Copy.";}};
+ share.onclick=async()=>{if(!stillCurrent()){renderProgress();return;}try{await navigator.share({text:summary});status.textContent="Share action completed.";}catch(error){status.textContent=error?.name==="AbortError"?"Nothing shared.":"Sharing unavailable. You can copy the summary instead.";}};
+ copy.onclick=async()=>{if(!stillCurrent()){renderProgress();return;}try{if(!navigator.clipboard?.writeText)throw new Error("Clipboard unavailable");await navigator.clipboard.writeText(summary);status.textContent="Summary copied. Paste it wherever you choose.";}catch(_){preview.focus();preview.select();status.textContent="Long-press the selected summary and choose Copy.";}};
 }
 $("nextBtn").onclick=next;$("skipBtn").onclick=next;$("bookmarkBtn").onclick=()=>{let id=current()?.id;if(!id)return;if(saved.bookmarks.includes(id))saved.bookmarks=saved.bookmarks.filter(x=>x!==id);else saved.bookmarks.push(id);persist();$("bookmarkBtn").textContent=saved.bookmarks.includes(id)?"★ Bookmarked":"☆ Bookmark"};
 function applyPracticeFilterChange(){
@@ -1908,7 +1913,7 @@ async function loadRemoteQuestionBank(){
       renderTopicOverview();
       if(view==="practice"&&practiceSetKey!==null&&!current())startAnotherPracticeSet();
       if(view==="mock"&&!mockStarted)renderMockLauncher();
-      if(view==="progress")renderProgress();
+      if(view==="progress"&&!$("progressContent")?.contains(document.activeElement))renderProgress();
     }
   }catch(error){
     incomplete=true;
