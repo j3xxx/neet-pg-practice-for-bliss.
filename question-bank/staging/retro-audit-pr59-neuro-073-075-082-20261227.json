@@ -1,0 +1,58 @@
+{
+  "stage": "partial_revision_audit",
+  "pr": 59,
+  "source_path": "question-bank/batches/draft-anatomy-neuroanatomy-pdf-021.json",
+  "source_blob_sha": "07a95d1a1a6fce61bf11df66a6f0c964807bd444",
+  "main_blob_sha": "4107ef02cc31adadb38db90fbd05dac5d505fcb9",
+  "reviewed_original_ids": [
+    "anat-neuro-pdf-073",
+    "anat-neuro-pdf-075",
+    "anat-neuro-pdf-082"
+  ],
+  "eligible_questions": [],
+  "medical_review_status": "pending",
+  "duplicate_scope": "Main neuroanatomy, owner revision, owner full pack and head-neck batches; keyword and objective comparison, not full bank.",
+  "findings": [
+    {
+      "id": "anat-neuro-pdf-073",
+      "answer_index": 0,
+      "decision": "withhold_pending_duplicate_adjudication",
+      "evidence": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK499834/?report=classic (Nerves)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6420596/ (XI and XII sections)"
+      ],
+      "finding": "Stem, key, index, chapter and metadata unchanged. All three revised wrong-option mappings anatomically consistent: jugular IX-XI, foramen magnum spinal XI roots/vertebral arteries/brainstem transition, stylomastoid VII. Clarify spinal XI roots ascend through foramen magnum. Basic recall rather than moderate clinical reasoning. Same objective as anat-revision-cranial-nerves-20261209-95 and anat-head-neck-pdf-076; preserve IDs, adjudicate representative."
+    },
+    {
+      "id": "anat-neuro-pdf-075",
+      "answer_index": 2,
+      "decision": "withhold_pending_duplicate_adjudication",
+      "evidence": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK499834/?report=classic (Nerves)",
+        "https://www.ncbi.nlm.nih.gov/books/NBK546621/ (Structure and Function)"
+      ],
+      "finding": "Stem, key, index, chapter and metadata unchanged. Orbital openings improve distractor homogeneity; SOF ocular motor nerves/V1, rotundum V2 correct. Inferior orbital fissure branch detail needs direct section verification. Basic recall; near-identical objective to anat-head-neck-pdf-058. Preserve IDs."
+    },
+    {
+      "id": "anat-neuro-pdf-082",
+      "answer_index": 2,
+      "decision": "withhold_pending_revision_and_duplicate_adjudication",
+      "evidence": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK539877/ (Structure and Function)",
+        "https://teachmeanatomy.info/head/cranial-nerves/glossopharyngeal-nerve/ (sensory, motor, parasympathetic functions)"
+      ],
+      "finding": "Stem, key, index, chapter and metadata unchanged. CN IX is best answer; two overlapping objectives in anat-revision-cranial-nerves-20261209-31 and -80, combined vignette may offer distinct integration but requires adjudication. Correct option alone has Roman numeral; remove parenthetical IX to avoid cue. Specify lingual nerve intrinsic general sensation and chorda tympani taste fibers traveling with it; do not imply lingual nerve never carries taste fibers. Internal laryngeal and chorda tympani details require direct independent references. Preserve answer index."
+    }
+  ],
+  "unresolved_checks": [
+    "Full-bank duplicate comparison and representative selection",
+    "Independent provenance verification: source references identify user-provided bank, original rights metadata unchanged but not independently established",
+    "Remaining branch-specific rationale evidence",
+    "Validator and loader checks"
+  ],
+  "rejected_or_withheld_ids": [
+    "anat-neuro-pdf-073",
+    "anat-neuro-pdf-075",
+    "anat-neuro-pdf-082"
+  ]
+}
