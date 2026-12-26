@@ -390,16 +390,16 @@
       "q": "A patient has unilateral facial paralysis including inability to wrinkle the forehead and close the eye. Which nerve provides the final motor innervation to these muscles?",
       "o": [
         "Facial nerve (VII)",
+        "Oculomotor nerve (III)",
         "Mandibular division (V3)",
-        "Ophthalmic division (V1)",
-        "Maxillary division (V2)"
+        "Greater petrosal nerve"
       ],
       "a": 0,
       "x": "CN VII innervates muscles of facial expression, including frontalis and orbicularis oculi. A peripheral lesion affects upper and lower face on the same side; a typical unilateral supranuclear lesion relatively spares the forehead.",
       "w": [
-        "V3 is the mixed trigeminal division; its motor fibers supply muscles of mastication, including lateral pterygoid, and its mental branch supplies chin sensation. It exits through foramen ovale.",
-        "V1 is purely sensory and supplies the forehead, upper eyelid and cornea. The supraorbital nerve is a branch of its frontal nerve; V1 enters the orbit through the superior orbital fissure.",
-        "V2 carries sensory fibers from the midface, upper teeth and palate. It traverses foramen rotundum; its infraorbital continuation is vulnerable in orbital floor trauma."
+        "III raises the lid (levator); eye closure and forehead wrinkling are VII functions.",
+        "V3 is motor to muscles of mastication, not facial expression.",
+        "A VII branch carrying lacrimal/nasal secretomotor fibres, not motor fibres to facial muscles."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -976,19 +976,19 @@
       "e": [
         "NEET PG"
       ],
-      "q": "Following a lesion, visual acuity is lost in one eye and illuminating that eye produces no direct or consensual light response, but both pupils react when the other eye is illuminated. Which nerve is damaged?",
+      "q": "Visual acuity is lost in one eye. Illuminating that eye produces no direct or consensual light response, but both pupils constrict when the other eye is illuminated. Where is the lesion?",
       "o": [
-        "Trochlear nerve (IV)",
-        "Oculomotor nerve (III)",
+        "Optic tract",
+        "Ipsilateral oculomotor nerve (III)",
         "Optic nerve (II)",
-        "Abducens nerve (VI)"
+        "Pretectal area of the midbrain"
       ],
       "a": 2,
       "x": "CN II is the afferent limb of the pupillary light reflex and carries retinal visual input. An isolated severe afferent lesion prevents bilateral constriction only when light enters the affected eye; efferent CN III pathways can remain intact.",
       "w": [
-        "CN IV supplies superior oblique, which depresses the adducted eye and intorts it. Its palsy causes vertical or torsional diplopia, especially on looking down while the eye is adducted.",
-        "CN III supplies most extraocular muscles, levator palpebrae and preganglionic parasympathetic fibers to the ciliary ganglion. Superficial pupillomotor fibers are especially vulnerable to external compression.",
-        "CN VI innervates lateral rectus. Its long intracranial course and passage through Dorello's canal make it vulnerable to traction in raised intracranial pressure."
+        "Causes a contralateral homonymous hemianopia, not monocular blindness.",
+        "The affected pupil would not constrict even when the opposite eye is lit; vision would be preserved.",
+        "Impairs pupillary light responses without monocular visual loss."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1040,17 +1040,17 @@
       ],
       "q": "A patient has hoarseness, dysphagia and uvular deviation away from the weak side. Which nerve is most directly implicated?",
       "o": [
-        "Hypoglossal nerve (XII)",
-        "Accessory nerve (XI)",
+        "Recurrent laryngeal nerve",
+        "Glossopharyngeal nerve (IX)",
         "Vagus nerve (X)",
-        "Glossopharyngeal nerve (IX)"
+        "Superior laryngeal nerve"
       ],
       "a": 2,
       "x": "CN X supplies most palatal, pharyngeal and laryngeal muscles. A unilateral motor lesion weakens the ipsilateral palate; the intact side elevates more, pulling the uvula away from the affected side.",
       "w": [
-        "CN XII supplies intrinsic and most extrinsic tongue muscles, except palatoglossus. A lower motor neuron lesion weakens ipsilateral genioglossus, so unopposed contralateral action deviates the tongue toward the lesion.",
-        "The spinal accessory nerve supplies sternocleidomastoid and trapezius. Its superficial course across the posterior triangle makes it vulnerable during lymph node procedures.",
-        "CN IX carries posterior tongue taste and general sensation, carotid sinus/body afferents and the conventional afferent gag limb. It also supplies stylopharyngeus and contributes parasympathetic fibers to the parotid gland."
+        "Causes hoarseness but does not supply the palate, so no uvular deviation.",
+        "Loses the gag afferent and posterior-third taste; it does not move the uvula or vocal folds.",
+        "Affects supraglottic sensation and cricothyroid; palatal motor branches arise separately."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1135,15 +1135,15 @@
       "o": [
         "Mesencephalic trigeminal nucleus",
         "Principal sensory trigeminal nucleus",
-        "Facial motor nucleus",
+        "Nucleus of the solitary tract",
         "Spinal trigeminal nucleus"
       ],
       "a": 3,
       "x": "This nucleus extends from the pons through medulla into upper cervical cord and receives pain and temperature afferents from the face, including contributions carried by other cranial nerves.",
       "w": [
-        "This nucleus contains primary proprioceptive neurons from muscles of mastication and periodontal structures. It contributes the afferent limb of the jaw jerk reflex, unlike most primary sensory neurons housed in peripheral ganglia.",
-        "The principal sensory nucleus in the pons receives mechanosensory input from the face, with ascending projections chiefly toward the thalamic VPM. It is distinct from the pain-temperature pathway.",
-        "The facial motor nucleus lies in the caudal pons. Its axons loop around the abducens nucleus to form the internal genu of CN VII before exiting the brainstem."
+        "Jaw proprioception.",
+        "Discriminative touch and pressure.",
+        "Taste and visceral afferents, not facial pain or temperature."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1379,19 +1379,19 @@
       "e": [
         "NEET PG"
       ],
-      "q": "Raised intracranial pressure causes an isolated failure of eye abduction. Which nerve is most likely stretched?",
+      "q": "A patient with raised intracranial pressure has horizontal diplopia worse on right gaze. The right eye fails to abduct, while the left eye adducts normally. Which structure is most likely affected?",
       "o": [
         "Abducens nerve (VI)",
+        "Abducens nucleus",
         "Oculomotor nerve (III)",
-        "Optic nerve (II)",
-        "Trochlear nerve (IV)"
+        "Medial longitudinal fasciculus"
       ],
       "a": 0,
       "x": "CN VI innervates lateral rectus. Its long intracranial course and passage through Dorello's canal make it vulnerable to traction in raised intracranial pressure.",
       "w": [
-        "CN III supplies most extraocular muscles, levator palpebrae and preganglionic parasympathetic fibers to the ciliary ganglion. Superficial pupillomotor fibers are especially vulnerable to external compression.",
-        "CN II is the afferent limb of the pupillary light reflex and carries retinal visual input. An isolated severe afferent lesion prevents bilateral constriction only when light enters the affected eye; efferent CN III pathways can remain intact.",
-        "CN IV supplies superior oblique, which depresses the adducted eye and intorts it. Its palsy causes vertical or torsional diplopia, especially on looking down while the eye is adducted."
+        "A nuclear lesion causes ipsilateral conjugate gaze palsy, so the left eye would also fail to adduct.",
+        "Supplies medial rectus, not lateral rectus; abduction is preserved.",
+        "Causes failure of adduction (internuclear ophthalmoplegia), not abduction."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1536,17 +1536,17 @@
       ],
       "q": "Which passage transmits CN III, IV, V1 and VI into the orbit?",
       "o": [
-        "Jugular foramen",
+        "Inferior orbital fissure",
         "Optic canal",
         "Superior orbital fissure",
-        "Hypoglossal canal"
+        "Foramen rotundum"
       ],
       "a": 2,
       "x": "The superior orbital fissure transmits the ocular motor nerves and branches of V1, along with venous structures. CN II uses the optic canal and V2 passes through foramen rotundum.",
       "w": [
-        "The jugular foramen transmits CN IX, X and XI and major venous drainage structures. A lesion here may combine dysphagia, hoarseness and trapezius weakness.",
-        "The optic canal connects the middle cranial fossa with the orbit and transmits CN II and the ophthalmic artery. The ocular motor nerves use the superior orbital fissure instead.",
-        "CN XII exits through the hypoglossal canal in the occipital bone. A local lesion can produce isolated ipsilateral lower motor neuron tongue weakness, unlike jugular foramen lesions."
+        "Transmits infraorbital and zygomatic branches of V2, not III, IV or VI.",
+        "Carries the optic nerve and ophthalmic artery.",
+        "Carries V2 to the pterygopalatine fossa."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1815,17 +1815,17 @@
       ],
       "q": "After posterior triangle lymph node surgery, a patient cannot shrug the shoulder against resistance. Which nerve was injured?",
       "o": [
-        "Glossopharyngeal nerve (IX)",
-        "Hypoglossal nerve (XII)",
-        "Vagus nerve (X)",
+        "Dorsal scapular nerve",
+        "Suprascapular nerve",
+        "Long thoracic nerve",
         "Accessory nerve (XI)"
       ],
       "a": 3,
       "x": "The spinal accessory nerve supplies sternocleidomastoid and trapezius. Its superficial course across the posterior triangle makes it vulnerable during lymph node procedures.",
       "w": [
-        "CN IX carries posterior tongue taste and general sensation, carotid sinus/body afferents and the conventional afferent gag limb. It also supplies stylopharyngeus and contributes parasympathetic fibers to the parotid gland.",
-        "CN XII supplies intrinsic and most extrinsic tongue muscles, except palatoglossus. A lower motor neuron lesion weakens ipsilateral genioglossus, so unopposed contralateral action deviates the tongue toward the lesion.",
-        "CN X supplies most palatal, pharyngeal and laryngeal muscles. A unilateral motor lesion weakens the ipsilateral palate; the intact side elevates more, pulling the uvula away from the affected side."
+        "Supplies the rhomboids (and often levator scapulae); shoulder shrug against resistance mainly tests trapezius.",
+        "Supplies supraspinatus and infraspinatus, affecting abduction initiation and external rotation.",
+        "Supplies serratus anterior and produces medial scapular winging."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1908,17 +1908,17 @@
       ],
       "q": "A patient protrudes the tongue toward the side with atrophy and fasciculations. Which nerve is affected?",
       "o": [
-        "Accessory nerve (XI)",
+        "Corticobulbar fibres to the hypoglossal nucleus",
         "Hypoglossal nerve (XII)",
-        "Vagus nerve (X)",
-        "Glossopharyngeal nerve (IX)"
+        "Lingual nerve",
+        "Vagus nerve (X)"
       ],
       "a": 1,
       "x": "CN XII supplies intrinsic and most extrinsic tongue muscles, except palatoglossus. A lower motor neuron lesion weakens ipsilateral genioglossus, so unopposed contralateral action deviates the tongue toward the lesion.",
       "w": [
-        "The spinal accessory nerve supplies sternocleidomastoid and trapezius. Its superficial course across the posterior triangle makes it vulnerable during lymph node procedures.",
-        "CN X supplies most palatal, pharyngeal and laryngeal muscles. A unilateral motor lesion weakens the ipsilateral palate; the intact side elevates more, pulling the uvula away from the affected side.",
-        "CN IX carries posterior tongue taste and general sensation, carotid sinus/body afferents and the conventional afferent gag limb. It also supplies stylopharyngeus and contributes parasympathetic fibers to the parotid gland."
+        "An upper motor neuron lesion deviates the tongue away from the lesion without marked atrophy or fasciculations.",
+        "Carries tongue sensation; it is not motor.",
+        "Supplies palatoglossus and palate/larynx; it does not cause hemiatrophy of the tongue."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2003,15 +2003,15 @@
       "o": [
         "Spinal trigeminal nucleus",
         "Mesencephalic trigeminal nucleus",
-        "Facial motor nucleus",
+        "Trigeminal motor nucleus",
         "Principal sensory trigeminal nucleus"
       ],
       "a": 1,
       "x": "This nucleus contains primary proprioceptive neurons from muscles of mastication and periodontal structures. It contributes the afferent limb of the jaw jerk reflex, unlike most primary sensory neurons housed in peripheral ganglia.",
       "w": [
-        "This nucleus extends from the pons through medulla into upper cervical cord and receives pain and temperature afferents from the face, including contributions carried by other cranial nerves.",
-        "The facial motor nucleus lies in the caudal pons. Its axons loop around the abducens nucleus to form the internal genu of CN VII before exiting the brainstem.",
-        "The principal sensory nucleus in the pons receives mechanosensory input from the face, with ascending projections chiefly toward the thalamic VPM. It is distinct from the pain-temperature pathway."
+        "Contains second-order neurons for pain and temperature.",
+        "Contains motor neurons to muscles of mastication.",
+        "Contains second-order neurons for discriminative touch."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2250,16 +2250,16 @@
       "q": "Which canal transmits the nerve supplying most tongue muscles?",
       "o": [
         "Hypoglossal canal",
-        "Superior orbital fissure",
-        "Optic canal",
-        "Jugular foramen"
+        "Jugular foramen",
+        "Foramen magnum",
+        "Stylomastoid foramen"
       ],
       "a": 0,
       "x": "CN XII exits through the hypoglossal canal in the occipital bone. A local lesion can produce isolated ipsilateral lower motor neuron tongue weakness, unlike jugular foramen lesions.",
       "w": [
-        "The superior orbital fissure transmits the ocular motor nerves and branches of V1, along with venous structures. CN II uses the optic canal and V2 passes through foramen rotundum.",
-        "The optic canal connects the middle cranial fossa with the orbit and transmits CN II and the ophthalmic artery. The ocular motor nerves use the superior orbital fissure instead.",
-        "The jugular foramen transmits CN IX, X and XI and major venous drainage structures. A lesion here may combine dysphagia, hoarseness and trapezius weakness."
+        "Transmits IX, X and XI, not XII.",
+        "Transmits the medulla-cord junction, vertebral arteries and spinal roots of XI.",
+        "Transmits the facial nerve."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2311,17 +2311,17 @@
       ],
       "q": "Which opening transmits the optic nerve together with the ophthalmic artery?",
       "o": [
-        "Hypoglossal canal",
         "Superior orbital fissure",
+        "Inferior orbital fissure",
         "Optic canal",
-        "Jugular foramen"
+        "Foramen rotundum"
       ],
       "a": 2,
       "x": "The optic canal connects the middle cranial fossa with the orbit and transmits CN II and the ophthalmic artery. The ocular motor nerves use the superior orbital fissure instead.",
       "w": [
-        "CN XII exits through the hypoglossal canal in the occipital bone. A local lesion can produce isolated ipsilateral lower motor neuron tongue weakness, unlike jugular foramen lesions.",
-        "The superior orbital fissure transmits the ocular motor nerves and branches of V1, along with venous structures. CN II uses the optic canal and V2 passes through foramen rotundum.",
-        "The jugular foramen transmits CN IX, X and XI and major venous drainage structures. A lesion here may combine dysphagia, hoarseness and trapezius weakness."
+        "Carries III, IV, V1 branches, VI and ophthalmic veins, not the optic nerve.",
+        "Carries infraorbital and zygomatic branches of V2.",
+        "Carries the maxillary nerve."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2528,17 +2528,17 @@
       ],
       "q": "A patient loses taste from the posterior third of the tongue and has a reduced afferent gag response. Which nerve is involved?",
       "o": [
-        "Hypoglossal nerve (XII)",
-        "Vagus nerve (X)",
+        "Internal laryngeal nerve",
+        "Chorda tympani",
         "Glossopharyngeal nerve (IX)",
-        "Accessory nerve (XI)"
+        "Lingual nerve"
       ],
       "a": 2,
       "x": "CN IX carries posterior tongue taste and general sensation, carotid sinus/body afferents and the conventional afferent gag limb. It also supplies stylopharyngeus and contributes parasympathetic fibers to the parotid gland.",
       "w": [
-        "CN XII supplies intrinsic and most extrinsic tongue muscles, except palatoglossus. A lower motor neuron lesion weakens ipsilateral genioglossus, so unopposed contralateral action deviates the tongue toward the lesion.",
-        "CN X supplies most palatal, pharyngeal and laryngeal muscles. A unilateral motor lesion weakens the ipsilateral palate; the intact side elevates more, pulling the uvula away from the affected side.",
-        "The spinal accessory nerve supplies sternocleidomastoid and trapezius. Its superficial course across the posterior triangle makes it vulnerable during lymph node procedures."
+        "Supplies sensation around the epiglottis and supraglottis, not the posterior third as a whole.",
+        "Carries taste from the anterior two-thirds.",
+        "General sensation from the anterior two-thirds; no posterior-third taste or gag afferent."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2746,16 +2746,16 @@
       "q": "A patient with a posterior communicating artery aneurysm develops ptosis, a down-and-out eye and a dilated pupil. Which nerve is compressed?",
       "o": [
         "Oculomotor nerve (III)",
-        "Optic nerve (II)",
-        "Trochlear nerve (IV)",
-        "Abducens nerve (VI)"
+        "Superior division of the oculomotor nerve",
+        "Inferior division of the oculomotor nerve",
+        "Sympathetic plexus on the internal carotid artery"
       ],
       "a": 0,
       "x": "CN III supplies most extraocular muscles, levator palpebrae and preganglionic parasympathetic fibers to the ciliary ganglion. Superficial pupillomotor fibers are especially vulnerable to external compression.",
       "w": [
-        "CN II is the afferent limb of the pupillary light reflex and carries retinal visual input. An isolated severe afferent lesion prevents bilateral constriction only when light enters the affected eye; efferent CN III pathways can remain intact.",
-        "CN IV supplies superior oblique, which depresses the adducted eye and intorts it. Its palsy causes vertical or torsional diplopia, especially on looking down while the eye is adducted.",
-        "CN VI innervates lateral rectus. Its long intracranial course and passage through Dorello's canal make it vulnerable to traction in raised intracranial pressure."
+        "Explains ptosis and elevation weakness only; not the down-and-out eye with mydriasis.",
+        "Can dilate the pupil and weaken adduction/depression, but does not supply levator (no major ptosis).",
+        "Causes mild ptosis with a small pupil (Horner), without ophthalmoplegia."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2776,17 +2776,17 @@
       ],
       "q": "A needle is placed near the supraorbital notch to anesthetize sensation over the forehead. Which cranial nerve division carries these fibers?",
       "o": [
-        "Maxillary division (V2)",
-        "Mandibular division (V3)",
+        "Zygomaticotemporal branch of V2",
+        "Auriculotemporal branch of V3",
         "Ophthalmic division (V1)",
-        "Facial nerve (VII)"
+        "Temporal branch of the facial nerve"
       ],
       "a": 2,
       "x": "V1 is purely sensory and supplies the forehead, upper eyelid and cornea. The supraorbital nerve is a branch of its frontal nerve; V1 enters the orbit through the superior orbital fissure.",
       "w": [
-        "V2 carries sensory fibers from the midface, upper teeth and palate. It traverses foramen rotundum; its infraorbital continuation is vulnerable in orbital floor trauma.",
-        "V3 is the mixed trigeminal division; its motor fibers supply muscles of mastication, including lateral pterygoid, and its mental branch supplies chin sensation. It exits through foramen ovale.",
-        "CN VII innervates muscles of facial expression, including frontalis and orbicularis oculi. A peripheral lesion affects upper and lower face on the same side; a typical unilateral supranuclear lesion relatively spares the forehead."
+        "Supplies a small area of the anterior temple.",
+        "Supplies the temple and area in front of the ear.",
+        "Motor to frontalis; it carries no forehead skin sensation."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2808,16 +2808,16 @@
       "q": "Which venous sinus lies lateral to the sella and contains the internal carotid artery and abducens nerve within its venous compartment?",
       "o": [
         "Cavernous sinus",
-        "Tentorium cerebelli",
-        "Superior sagittal sinus",
-        "Falx cerebri"
+        "Inferior petrosal sinus",
+        "Superior petrosal sinus",
+        "Sphenoparietal sinus"
       ],
       "a": 0,
       "x": "The cavernous sinus contains the internal carotid artery and CN VI within the sinus proper; III, IV, V1 and V2 are associated with its lateral wall. Infection or thrombosis may produce multiple ocular motor deficits.",
       "w": [
-        "The tentorium roofs the posterior cranial fossa and forms the tentorial notch around the midbrain. Transtentorial herniation may compress CN III and brainstem structures.",
-        "The superior sagittal sinus collects venous blood from the cerebral convexities and receives CSF drainage via arachnoid granulations. It generally drains toward the confluence of sinuses.",
-        "The falx cerebri separates cerebral hemispheres and contains superior and inferior sagittal sinuses along its attached and free margins. It does not separate cerebellum from occipital lobes."
+        "Drains the cavernous sinus posteriorly to the internal jugular vein; it does not contain the carotid.",
+        "Runs along the petrous ridge to the transverse sinus.",
+        "Runs below the lesser wing and drains into the cavernous sinus."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2933,15 +2933,15 @@
       "o": [
         "Mesencephalic trigeminal nucleus",
         "Principal sensory trigeminal nucleus",
-        "Facial motor nucleus",
+        "Nucleus of the solitary tract",
         "Spinal trigeminal nucleus"
       ],
       "a": 1,
       "x": "The principal sensory nucleus in the pons receives mechanosensory input from the face, with ascending projections chiefly toward the thalamic VPM. It is distinct from the pain-temperature pathway.",
       "w": [
-        "This nucleus contains primary proprioceptive neurons from muscles of mastication and periodontal structures. It contributes the afferent limb of the jaw jerk reflex, unlike most primary sensory neurons housed in peripheral ganglia.",
-        "The facial motor nucleus lies in the caudal pons. Its axons loop around the abducens nucleus to form the internal genu of CN VII before exiting the brainstem.",
-        "This nucleus extends from the pons through medulla into upper cervical cord and receives pain and temperature afferents from the face, including contributions carried by other cranial nerves."
+        "Proprioception from jaw muscles.",
+        "Taste and visceral afferents.",
+        "Mainly pain, temperature and crude touch."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -3086,17 +3086,17 @@
       ],
       "q": "A patient develops vertical diplopia while descending stairs and compensates by tilting the head away from the affected side. Which nerve is affected?",
       "o": [
-        "Oculomotor nerve (III)",
+        "Superior division of the oculomotor nerve",
         "Trochlear nerve (IV)",
         "Abducens nerve (VI)",
-        "Optic nerve (II)"
+        "Inferior division of the oculomotor nerve"
       ],
       "a": 1,
       "x": "CN IV supplies superior oblique, which depresses the adducted eye and intorts it. Its palsy causes vertical or torsional diplopia, especially on looking down while the eye is adducted.",
       "w": [
-        "CN III supplies most extraocular muscles, levator palpebrae and preganglionic parasympathetic fibers to the ciliary ganglion. Superficial pupillomotor fibers are especially vulnerable to external compression.",
-        "CN VI innervates lateral rectus. Its long intracranial course and passage through Dorello's canal make it vulnerable to traction in raised intracranial pressure.",
-        "CN II is the afferent limb of the pupillary light reflex and carries retinal visual input. An isolated severe afferent lesion prevents bilateral constriction only when light enters the affected eye; efferent CN III pathways can remain intact."
+        "Supplies superior rectus and levator; weakness is mainly in upgaze with ptosis.",
+        "Produces horizontal diplopia.",
+        "Affects medial rectus, inferior rectus and inferior oblique, usually with pupillary involvement rather than this isolated pattern."
       ],
       "question_type": "conceptual",
       "source_type": "original",
