@@ -1,0 +1,48 @@
+{
+  "base_commit": "921a6d6d66ca0eee5c2cb3cbe76af3337dad252d",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "ec120695231a7320c9ebcc6c6b179a59233ebf11",
+  "audit_path": "question-bank/staging/retro-audit-ophthalmology-20261226-1281-1284.json",
+  "audit_blob_sha": "577d88d6bff149b45a2e2668ae734a9137f3a92a",
+  "medical_review_status": "pending",
+  "actions": [
+    {
+      "id": "oph-claude-1281",
+      "decision": "withheld",
+      "retained_id": "oph-claude-0993",
+      "reason": "The same drug exposure, clinical findings and keyed diagnosis test the same recognition objective. The earlier ID remains eligible for regular practice in the canonical chapter, with medical review pending.",
+      "original": {
+        "id": "oph-claude-1281",
+        "s": "Ophthalmology",
+        "t": "Cornea",
+        "d": "Easy",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "A patient on long-term amiodarone has bilateral golden-brown whorl-like epithelial deposits in the inferior cornea, with good vision. What is this called?",
+        "o": [
+          "Band keratopathy",
+          "Kayser-Fleischer ring",
+          "Cornea verticillata",
+          "Arcus senilis"
+        ],
+        "a": 2,
+        "x": "Amiodarone binds cellular lipids and produces vortex keratopathy (cornea verticillata). It is usually asymptomatic and does not require stopping the drug. Clinical pearl: the same pattern occurs with chloroquine and in Fabry disease.",
+        "w": [
+          "This is a calcific interpalpebral plaque at Bowman layer.",
+          "This is copper deposition in peripheral Descemet membrane.",
+          "This is a peripheral stromal lipid ring separated from the limbus by a clear zone."
+        ],
+        "question_type": "clinical_vignette",
+        "source_type": "original",
+        "source_reference": "Kanski's Clinical Ophthalmology - Corneal deposits",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    }
+  ]
+}
