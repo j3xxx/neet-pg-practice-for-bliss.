@@ -1,0 +1,71 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "ec120695231a7320c9ebcc6c6b179a59233ebf11",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [],
+  "reviewed_original_ids": [],
+  "findings": [
+    {
+      "id": "oph-claude-1268",
+      "decision": "revision_recommended_pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Retain provisional PMD key; avoid treating crab-claw topography as specific.",
+      "evidence": null
+    },
+    {
+      "id": "oph-claude-1269",
+      "decision": "revision_recommended_pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Keratoglobus key plausible; qualify protective eyewear as risk reduction, not guaranteed protection.",
+      "evidence": null
+    },
+    {
+      "id": "oph-claude-1270",
+      "decision": "revision_recommended_pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "EBMD key plausible; distinguish peripheral stromal puncture from central-axis treatment.",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/38359414/"
+    },
+    {
+      "id": "oph-claude-1271",
+      "decision": "revision_recommended_pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Lattice key plausible; delete unsupported comparative erosion frequency claim.",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/38359414/"
+    },
+    {
+      "id": "oph-claude-1272",
+      "decision": "revision_recommended_pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Macular key plausible; clarify abnormal keratan sulfate sulfation rather than universal unsulfated deposits.",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/38359414/"
+    },
+    {
+      "id": "oph-claude-1273",
+      "decision": "revision_recommended_pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Specify granular dystrophy type 1 in stem and explanation.",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/38359414/"
+    },
+    {
+      "id": "oph-claude-1274",
+      "decision": "revision_recommended_pending_full_screen",
+      "canonical_topic": "Conjunctiva and cornea",
+      "recommendation": "Schnyder key plausible; lipid testing addresses systemic risk, not diagnostic confirmation.",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/38359414/"
+    }
+  ],
+  "unresolved_checks": [
+    "Full option rationale evidence",
+    "Cross-bank semantic duplicates",
+    "Independent originality",
+    "Validator",
+    "Prior audit reconciliation"
+  ],
+  "duplicate_coverage": "Not completed; no duplicate decisions",
+  "eligible_count": 0
+}
