@@ -1,0 +1,2411 @@
+{
+  "schema_version": 1,
+  "purpose": "Coverage and generation-priority queue, not a loader result or medical audit. Seeded from exact manifest topic metadata; the coverage agent must verify actual per-question canonical mapping, unique eligible practice and pending candidates before computing deficits.",
+  "as_of_date_ist": "2026-12-27",
+  "manifest_blob_sha": "9aea301c24bbc5dc3cc753df7e914de3d850f190",
+  "topic_map_blob_sha": "52e673502374adfb6eea2b0665846a127004b121",
+  "canonical_heading_count": 177,
+  "target_per_heading": 100,
+  "registered_batch_count": 118,
+  "manifest_reported_unique_practice_count": 5221,
+  "verified_live_count": null,
+  "manifest_exact_topic_mapped_batches": 40,
+  "manifest_unmapped_or_multi_topic_batches": 78,
+  "notes": [
+    "Exact topic-declared counts are not unique, not complete chapter totals, and must not be used to compute coverage deficits.",
+    "Null signifies unverified or unavailable, never zero.",
+    "Map questions within unmatched batches using actual loader aliases and item-level metadata; account for embedded legacy, duplicates, eligibility and staging separately.",
+    "Coverage agent is the sole scheduled editor of this evidence file. It must recheck source hashes, preserve verified chapter checkpoints, and update only with new verified evidence."
+  ],
+  "focus_order": [
+    "Ophthalmology (all nine canonical chapters; owner earlier priority)",
+    "Community Medicine (repository priority)",
+    "Physiology and other undercovered canonical chapters"
+  ],
+  "chapters": [
+    {
+      "subject": "Anatomy",
+      "topic": "General anatomy and embryology",
+      "registered_exact_topic_declared_count": 109,
+      "registered_exact_topic_batch_ids": [
+        "draft-anatomy-gi-embryology-012",
+        "draft-anatomy-cardiovascular-embryology-015",
+        "draft-anatomy-general-embryology-pdf-028"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anatomy",
+      "topic": "Upper limb",
+      "registered_exact_topic_declared_count": 99,
+      "registered_exact_topic_batch_ids": [
+        "draft-anatomy-upper-limb-pdf-031",
+        "draft-anatomy-upper-limb-owner-pdf-20261209-a",
+        "draft-anatomy-upper-limb-owner-pdf-20261209-b",
+        "draft-anatomy-upper-limb-owner-pdf-20261209-c",
+        "draft-owner-pdf-upper-limb-20261209-d",
+        "draft-recovered-precision-an-ul-owner-001-019"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anatomy",
+      "topic": "Lower limb",
+      "registered_exact_topic_declared_count": 100,
+      "registered_exact_topic_batch_ids": [
+        "draft-anatomy-lower-limb-pdf-030"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anatomy",
+      "topic": "Thorax",
+      "registered_exact_topic_declared_count": 100,
+      "registered_exact_topic_batch_ids": [
+        "draft-anatomy-thorax-pdf-025"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anatomy",
+      "topic": "Abdomen and pelvis",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anatomy",
+      "topic": "Head and neck",
+      "registered_exact_topic_declared_count": 100,
+      "registered_exact_topic_batch_ids": [
+        "draft-anatomy-head-neck-pdf-024"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anatomy",
+      "topic": "Neuroanatomy",
+      "registered_exact_topic_declared_count": 100,
+      "registered_exact_topic_batch_ids": [
+        "draft-anatomy-neuroanatomy-pdf-021"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anatomy",
+      "topic": "Histology and genetics",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anatomy",
+      "topic": "Cross-sectional and applied anatomy",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Physiology",
+      "topic": "General and cellular physiology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Physiology",
+      "topic": "Blood and body fluids",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Physiology",
+      "topic": "Nerve and muscle",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Physiology",
+      "topic": "Cardiovascular physiology",
+      "registered_exact_topic_declared_count": 100,
+      "registered_exact_topic_batch_ids": [
+        "draft-physiology-cardiovascular-pdf-020"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Physiology",
+      "topic": "Respiratory physiology",
+      "registered_exact_topic_declared_count": 8,
+      "registered_exact_topic_batch_ids": [
+        "draft-autogen-pilot-chatgpt-respiratory-20261209-screened"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Physiology",
+      "topic": "Renal physiology and acid-base",
+      "registered_exact_topic_declared_count": 111,
+      "registered_exact_topic_batch_ids": [
+        "draft-physiology-renal-hard-20261226",
+        "draft-renal-physiology-20261209-a-screened"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Physiology",
+      "topic": "Gastrointestinal physiology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Physiology",
+      "topic": "Endocrine physiology",
+      "registered_exact_topic_declared_count": 500,
+      "registered_exact_topic_batch_ids": [
+        "draft-physiology-endocrine-owner-20261224"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Physiology",
+      "topic": "Reproductive physiology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Physiology",
+      "topic": "Central nervous system and special senses",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Biochemistry",
+      "topic": "Biomolecules and enzymes",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Biochemistry",
+      "topic": "Carbohydrate metabolism",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Biochemistry",
+      "topic": "Lipid metabolism",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Biochemistry",
+      "topic": "Amino acids and protein metabolism",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Biochemistry",
+      "topic": "Molecular biology and genetics",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Biochemistry",
+      "topic": "Vitamins and minerals",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Biochemistry",
+      "topic": "Nutrition",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Biochemistry",
+      "topic": "Clinical biochemistry and laboratory interpretation",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Biochemistry",
+      "topic": "Heme metabolism and porphyrias",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pathology",
+      "topic": "Cell injury and adaptation",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pathology",
+      "topic": "Inflammation and repair",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pathology",
+      "topic": "Hemodynamic disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pathology",
+      "topic": "Immunopathology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pathology",
+      "topic": "Neoplasia",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pathology",
+      "topic": "Hematology and transfusion medicine",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pathology",
+      "topic": "Systemic pathology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pathology",
+      "topic": "Infectious pathology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pathology",
+      "topic": "Molecular pathology and laboratory methods",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pharmacology",
+      "topic": "General pharmacology and pharmacokinetics",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pharmacology",
+      "topic": "Autonomic nervous system drugs",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pharmacology",
+      "topic": "Cardiovascular and renal drugs",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pharmacology",
+      "topic": "CNS and psychiatric drugs",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pharmacology",
+      "topic": "Antimicrobials",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pharmacology",
+      "topic": "Endocrine and reproductive drugs",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pharmacology",
+      "topic": "Chemotherapy and immunomodulators",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pharmacology",
+      "topic": "Autacoids and inflammation",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Pharmacology",
+      "topic": "Toxicology and adverse drug reactions",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Microbiology",
+      "topic": "General microbiology and immunology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Microbiology",
+      "topic": "Bacteriology",
+      "registered_exact_topic_declared_count": 12,
+      "registered_exact_topic_batch_ids": [
+        "draft-bacteriology-20261209-a-screened"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Microbiology",
+      "topic": "Virology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Microbiology",
+      "topic": "Mycology",
+      "registered_exact_topic_declared_count": 19,
+      "registered_exact_topic_batch_ids": [
+        "draft-preclinical-mycology-20261212-041-screened",
+        "draft-preclinical-mycology-20261212-042-screened",
+        "draft-preclinical-mycology-20261211-021-screened"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Microbiology",
+      "topic": "Parasitology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Microbiology",
+      "topic": "Clinical microbiology and specimen diagnosis",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Microbiology",
+      "topic": "Sterilisation and infection control",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Microbiology",
+      "topic": "Vaccines and immunoprophylaxis",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Forensic Medicine",
+      "topic": "Legal procedures and medical ethics",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Forensic Medicine",
+      "topic": "Identification and forensic anthropology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Forensic Medicine",
+      "topic": "Injuries and wound interpretation",
+      "registered_exact_topic_declared_count": 1,
+      "registered_exact_topic_batch_ids": [
+        "draft-recovered-precision-b002-007"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Forensic Medicine",
+      "topic": "Violence and sexual offences",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Forensic Medicine",
+      "topic": "Death, postmortem and time since death",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Forensic Medicine",
+      "topic": "Forensic toxicology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Forensic Medicine",
+      "topic": "Medicolegal aspects of clinical practice",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Community Medicine",
+      "topic": "Epidemiology and study designs",
+      "registered_exact_topic_declared_count": 30,
+      "registered_exact_topic_batch_ids": [
+        "draft-community-epidemiology-005",
+        "draft-community-epidemiology-006"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Community Medicine",
+      "topic": "Biostatistics and screening",
+      "registered_exact_topic_declared_count": 10,
+      "registered_exact_topic_batch_ids": [
+        "draft-community-screening-007"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Community Medicine",
+      "topic": "Communicable diseases",
+      "registered_exact_topic_declared_count": 60,
+      "registered_exact_topic_batch_ids": [
+        "draft-community-communicable-008",
+        "draft-community-infectious-epi-pdf-023"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Community Medicine",
+      "topic": "Non-communicable diseases",
+      "registered_exact_topic_declared_count": 6,
+      "registered_exact_topic_batch_ids": [
+        "draft-community-ncd-019"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Community Medicine",
+      "topic": "National health programmes",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Community Medicine",
+      "topic": "Maternal and child health",
+      "registered_exact_topic_declared_count": 8,
+      "registered_exact_topic_batch_ids": [
+        "draft-community-maternal-child-017"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Community Medicine",
+      "topic": "Nutrition and environmental health",
+      "registered_exact_topic_declared_count": 8,
+      "registered_exact_topic_batch_ids": [
+        "draft-community-nutrition-011"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Community Medicine",
+      "topic": "Occupational health",
+      "registered_exact_topic_declared_count": 8,
+      "registered_exact_topic_batch_ids": [
+        "draft-community-occupation-014"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Community Medicine",
+      "topic": "Health systems and demography",
+      "registered_exact_topic_declared_count": 6,
+      "registered_exact_topic_batch_ids": [
+        "draft-community-demography-013"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Community Medicine",
+      "topic": "Immunisation and cold chain",
+      "registered_exact_topic_declared_count": 7,
+      "registered_exact_topic_batch_ids": [
+        "draft-community-immunisation-016",
+        "draft-recovered-precision-draft-0138"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "ENT",
+      "topic": "Ear anatomy and physiology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "ENT",
+      "topic": "Hearing loss and audiology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "ENT",
+      "topic": "Otitis and ear complications",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "ENT",
+      "topic": "Vestibular disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "ENT",
+      "topic": "Nose and paranasal sinuses",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "ENT",
+      "topic": "Pharynx and tonsils",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "ENT",
+      "topic": "Larynx and voice",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "ENT",
+      "topic": "Head and neck disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "ENT",
+      "topic": "ENT emergencies and instruments",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Ophthalmology",
+      "topic": "Basic optics and refraction",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Ophthalmology",
+      "topic": "Conjunctiva and cornea",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Ophthalmology",
+      "topic": "Lens and cataract",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Ophthalmology",
+      "topic": "Glaucoma",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Ophthalmology",
+      "topic": "Uvea",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Ophthalmology",
+      "topic": "Retina and vitreous",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Ophthalmology",
+      "topic": "Neuro-ophthalmology",
+      "registered_exact_topic_declared_count": 100,
+      "registered_exact_topic_batch_ids": [
+        "draft-ophthalmology-neuro-100-20261221"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Ophthalmology",
+      "topic": "Ocular trauma",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Ophthalmology",
+      "topic": "Paediatric ophthalmology and squint",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Medicine",
+      "topic": "Cardiology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Medicine",
+      "topic": "Respiratory medicine",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Medicine",
+      "topic": "Gastroenterology and hepatology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Medicine",
+      "topic": "Nephrology and electrolyte disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Medicine",
+      "topic": "Endocrinology and metabolism",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Medicine",
+      "topic": "Neurology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Medicine",
+      "topic": "Infectious diseases",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Medicine",
+      "topic": "Rheumatology and immunology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Medicine",
+      "topic": "Hematology and oncology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Medicine",
+      "topic": "Emergency and critical care",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Medicine",
+      "topic": "Dermatologic and multisystem medicine",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Surgery",
+      "topic": "General principles and perioperative care",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Surgery",
+      "topic": "Wound healing and surgical infections",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Surgery",
+      "topic": "Trauma and shock",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Surgery",
+      "topic": "Gastrointestinal surgery",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Surgery",
+      "topic": "Hepatobiliary and pancreatic surgery",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Surgery",
+      "topic": "Breast and endocrine surgery",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Surgery",
+      "topic": "Vascular surgery",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Surgery",
+      "topic": "Urology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Surgery",
+      "topic": "Neurosurgery and thoracic surgery",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Surgery",
+      "topic": "Transplantation and surgical oncology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Maternal physiology and antenatal care",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Normal labour and mechanism of delivery",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Obstetric complications and emergencies",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Hypertensive disorders and medical disorders in pregnancy",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Postpartum care and haemorrhage",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Contraception and family planning",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Menstrual disorders and infertility",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Benign gynaecology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Gynaecological malignancy",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Reproductive endocrinology and early pregnancy",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Paediatrics",
+      "topic": "Growth and development",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Paediatrics",
+      "topic": "Neonatology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Paediatrics",
+      "topic": "Nutrition and deficiency disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Paediatrics",
+      "topic": "Immunisation",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Paediatrics",
+      "topic": "Paediatric infections",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Paediatrics",
+      "topic": "Respiratory and cardiovascular disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Paediatrics",
+      "topic": "Gastrointestinal and renal disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Paediatrics",
+      "topic": "Neurology and developmental disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Paediatrics",
+      "topic": "Haematology and oncology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Paediatrics",
+      "topic": "Paediatric emergencies and genetics",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Orthopaedics",
+      "topic": "Basic science and bone healing",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Orthopaedics",
+      "topic": "Fractures and dislocations",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Orthopaedics",
+      "topic": "Upper limb injuries",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Orthopaedics",
+      "topic": "Lower limb injuries",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Orthopaedics",
+      "topic": "Spine and spinal disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Orthopaedics",
+      "topic": "Bone and soft-tissue tumours",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Orthopaedics",
+      "topic": "Infections and metabolic bone disease",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Orthopaedics",
+      "topic": "Arthritis and joint replacement",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Orthopaedics",
+      "topic": "Paediatric orthopaedics",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Orthopaedics",
+      "topic": "Nerve injuries and rehabilitation",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Dermatology",
+      "topic": "Basic dermatology and lesion morphology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Dermatology",
+      "topic": "Papulosquamous disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Dermatology",
+      "topic": "Eczema and drug eruptions",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Dermatology",
+      "topic": "Autoimmune blistering and connective tissue disease",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Dermatology",
+      "topic": "Bacterial, viral and fungal infections",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Dermatology",
+      "topic": "Leprosy and tropical dermatoses",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Dermatology",
+      "topic": "Pigmentary and hair disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Dermatology",
+      "topic": "Sexually transmitted infections",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Dermatology",
+      "topic": "Cutaneous malignancy",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Psychiatry",
+      "topic": "Foundations, assessment and classification",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Psychiatry",
+      "topic": "Schizophrenia and psychotic disorders",
+      "registered_exact_topic_declared_count": 7,
+      "registered_exact_topic_batch_ids": [
+        "draft-clinical-psychosis-20261210-1923-screened",
+        "draft-clinical-psychosis-20261210-0227-screened"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Psychiatry",
+      "topic": "Mood disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Psychiatry",
+      "topic": "Anxiety, OCD and trauma-related disorders",
+      "registered_exact_topic_declared_count": 8,
+      "registered_exact_topic_batch_ids": [
+        "draft-psychiatry-anxiety-018"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Psychiatry",
+      "topic": "Somatic symptom and dissociative disorders",
+      "registered_exact_topic_declared_count": 6,
+      "registered_exact_topic_batch_ids": [
+        "draft-clinical-functional-neurology-20261217-0929-screened"
+      ],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Psychiatry",
+      "topic": "Substance use disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Psychiatry",
+      "topic": "Personality and neurodevelopmental disorders",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Psychiatry",
+      "topic": "Child and geriatric psychiatry",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Psychiatry",
+      "topic": "Psychopharmacology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Psychiatry",
+      "topic": "Psychotherapies and emergencies",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anaesthesia",
+      "topic": "Pre-anaesthetic assessment and monitoring",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anaesthesia",
+      "topic": "Airway management",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anaesthesia",
+      "topic": "General anaesthesia",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anaesthesia",
+      "topic": "Regional and local anaesthesia",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anaesthesia",
+      "topic": "Fluids, blood and transfusion",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anaesthesia",
+      "topic": "Pain medicine",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anaesthesia",
+      "topic": "Critical care and resuscitation",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anaesthesia",
+      "topic": "Anaesthesia for special populations",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Anaesthesia",
+      "topic": "Complications and patient safety",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Radiology",
+      "topic": "Imaging physics and radiation safety",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Radiology",
+      "topic": "Chest imaging",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Radiology",
+      "topic": "Abdominal and gastrointestinal imaging",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Radiology",
+      "topic": "Neuroradiology",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Radiology",
+      "topic": "Musculoskeletal imaging",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Radiology",
+      "topic": "Genitourinary and obstetric imaging",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Radiology",
+      "topic": "Breast and thyroid imaging",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Radiology",
+      "topic": "Paediatric imaging",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    },
+    {
+      "subject": "Radiology",
+      "topic": "Interventional radiology and contrast reactions",
+      "registered_exact_topic_declared_count": 0,
+      "registered_exact_topic_batch_ids": [],
+      "verified_playable_unique_count": null,
+      "pending_unique_candidates": null,
+      "verified_deficit_to_100": null,
+      "verification_status": "pending"
+    }
+  ],
+  "unmapped_or_multi_topic_manifest_batches": [
+    {
+      "batch_id": "draft-abdominal-anatomy-004",
+      "path": "question-bank/batches/draft-abdominal-anatomy-004.json",
+      "subject": "Anatomy",
+      "manifest_topic": null,
+      "declared_question_count": 20
+    },
+    {
+      "batch_id": "draft-community-transmission-010",
+      "path": "question-bank/batches/draft-community-transmission-010.json",
+      "subject": "Community Medicine",
+      "manifest_topic": null,
+      "declared_question_count": 8
+    },
+    {
+      "batch_id": "draft-community-health-indicators-pdf-022",
+      "path": "question-bank/batches/draft-community-health-indicators-pdf-022.json",
+      "subject": "Community Medicine",
+      "manifest_topic": "Health indicators",
+      "declared_question_count": 50
+    },
+    {
+      "batch_id": "draft-anatomy-abdomen-pdf-026",
+      "path": "question-bank/batches/draft-anatomy-abdomen-pdf-026.json",
+      "subject": "Anatomy",
+      "manifest_topic": "Abdominal anatomy",
+      "declared_question_count": 100
+    },
+    {
+      "batch_id": "draft-anatomy-pelvis-pdf-027",
+      "path": "question-bank/batches/draft-anatomy-pelvis-pdf-027.json",
+      "subject": "Anatomy",
+      "manifest_topic": "Pelvis and perineum",
+      "declared_question_count": 100
+    },
+    {
+      "batch_id": "draft-anatomy-cv-embryology-pdf-029",
+      "path": "question-bank/batches/draft-anatomy-cv-embryology-pdf-029.json",
+      "subject": "Anatomy",
+      "manifest_topic": "Cardiovascular embryology",
+      "declared_question_count": 98
+    },
+    {
+      "batch_id": "draft-owner177-physiology-20261209",
+      "path": "question-bank/batches/draft-owner177-physiology-20261209.json",
+      "subject": "Physiology",
+      "manifest_topic": null,
+      "declared_question_count": 8
+    },
+    {
+      "batch_id": "draft-owner177-biochemistry-20261209",
+      "path": "question-bank/batches/draft-owner177-biochemistry-20261209.json",
+      "subject": "Biochemistry",
+      "manifest_topic": null,
+      "declared_question_count": 9
+    },
+    {
+      "batch_id": "draft-owner177-pathology-20261209",
+      "path": "question-bank/batches/draft-owner177-pathology-20261209.json",
+      "subject": "Pathology",
+      "manifest_topic": null,
+      "declared_question_count": 9
+    },
+    {
+      "batch_id": "draft-owner177-pharmacology-20261209",
+      "path": "question-bank/batches/draft-owner177-pharmacology-20261209.json",
+      "subject": "Pharmacology",
+      "manifest_topic": null,
+      "declared_question_count": 9
+    },
+    {
+      "batch_id": "draft-owner177-microbiology-20261209",
+      "path": "question-bank/batches/draft-owner177-microbiology-20261209.json",
+      "subject": "Microbiology",
+      "manifest_topic": null,
+      "declared_question_count": 7
+    },
+    {
+      "batch_id": "draft-owner177-forensic-medicine-20261209",
+      "path": "question-bank/batches/draft-owner177-forensic-medicine-20261209.json",
+      "subject": "Forensic Medicine",
+      "manifest_topic": null,
+      "declared_question_count": 7
+    },
+    {
+      "batch_id": "draft-owner177-ent-20261209",
+      "path": "question-bank/batches/draft-owner177-ent-20261209.json",
+      "subject": "ENT",
+      "manifest_topic": null,
+      "declared_question_count": 9
+    },
+    {
+      "batch_id": "draft-owner177-ophthalmology-20261209",
+      "path": "question-bank/batches/draft-owner177-ophthalmology-20261209.json",
+      "subject": "Ophthalmology",
+      "manifest_topic": null,
+      "declared_question_count": 8
+    },
+    {
+      "batch_id": "draft-owner177-medicine-20261209",
+      "path": "question-bank/batches/draft-owner177-medicine-20261209.json",
+      "subject": "Medicine",
+      "manifest_topic": null,
+      "declared_question_count": 11
+    },
+    {
+      "batch_id": "draft-owner177-surgery-20261209",
+      "path": "question-bank/batches/draft-owner177-surgery-20261209.json",
+      "subject": "Surgery",
+      "manifest_topic": null,
+      "declared_question_count": 10
+    },
+    {
+      "batch_id": "draft-owner177-obstetrics-gynaecology-20261209",
+      "path": "question-bank/batches/draft-owner177-obstetrics-gynaecology-20261209.json",
+      "subject": "Obstetrics & Gynaecology",
+      "manifest_topic": null,
+      "declared_question_count": 9
+    },
+    {
+      "batch_id": "draft-owner177-paediatrics-20261209",
+      "path": "question-bank/batches/draft-owner177-paediatrics-20261209.json",
+      "subject": "Paediatrics",
+      "manifest_topic": null,
+      "declared_question_count": 10
+    },
+    {
+      "batch_id": "draft-owner177-orthopaedics-20261209",
+      "path": "question-bank/batches/draft-owner177-orthopaedics-20261209.json",
+      "subject": "Orthopaedics",
+      "manifest_topic": null,
+      "declared_question_count": 10
+    },
+    {
+      "batch_id": "draft-owner177-dermatology-20261209",
+      "path": "question-bank/batches/draft-owner177-dermatology-20261209.json",
+      "subject": "Dermatology",
+      "manifest_topic": null,
+      "declared_question_count": 9
+    },
+    {
+      "batch_id": "draft-owner177-psychiatry-20261209",
+      "path": "question-bank/batches/draft-owner177-psychiatry-20261209.json",
+      "subject": "Psychiatry",
+      "manifest_topic": null,
+      "declared_question_count": 10
+    },
+    {
+      "batch_id": "draft-owner177-anaesthesia-20261209",
+      "path": "question-bank/batches/draft-owner177-anaesthesia-20261209.json",
+      "subject": "Anaesthesia",
+      "manifest_topic": null,
+      "declared_question_count": 9
+    },
+    {
+      "batch_id": "draft-owner177-radiology-20261209",
+      "path": "question-bank/batches/draft-owner177-radiology-20261209.json",
+      "subject": "Radiology",
+      "manifest_topic": null,
+      "declared_question_count": 9
+    },
+    {
+      "batch_id": "draft-owner-pdf-shoulder-muscles-20261209-d",
+      "path": "question-bank/batches/draft-owner-pdf-shoulder-muscles-20261209-d.json",
+      "subject": "Anatomy",
+      "manifest_topic": "Shoulder muscles",
+      "declared_question_count": 47
+    },
+    {
+      "batch_id": "draft-owner-pdf-cubital-fossa-20261209-e",
+      "path": "question-bank/batches/draft-owner-pdf-cubital-fossa-20261209-e.json",
+      "subject": "Anatomy",
+      "manifest_topic": "Cubital fossa",
+      "declared_question_count": 45
+    },
+    {
+      "batch_id": "draft-owner-pdf-rotator-cuff-20261209-e",
+      "path": "question-bank/batches/draft-owner-pdf-rotator-cuff-20261209-e.json",
+      "subject": "Anatomy",
+      "manifest_topic": "Rotator cuff",
+      "declared_question_count": 56
+    },
+    {
+      "batch_id": "draft-owner-anatomy-revision-20261209",
+      "path": "question-bank/batches/draft-owner-anatomy-revision-20261209.json",
+      "subject": "Anatomy",
+      "manifest_topic": null,
+      "declared_question_count": 297
+    },
+    {
+      "batch_id": "draft-physiology-owner100-20261209",
+      "path": "question-bank/batches/draft-physiology-owner100-20261209.json",
+      "subject": "Physiology",
+      "manifest_topic": null,
+      "declared_question_count": 95
+    },
+    {
+      "batch_id": "draft-anatomy-muscle-oian-20261209",
+      "path": "question-bank/batches/draft-anatomy-muscle-oian-20261209.json",
+      "subject": "Anatomy",
+      "manifest_topic": null,
+      "declared_question_count": 94
+    },
+    {
+      "batch_id": "draft-anatomy-gi-bulk-20261211",
+      "path": "question-bank/batches/draft-anatomy-gi-bulk-20261211.json",
+      "subject": "Anatomy",
+      "manifest_topic": null,
+      "declared_question_count": 38
+    },
+    {
+      "batch_id": "draft-owner-anatomy-full-pack-distinct",
+      "path": "question-bank/batches/draft-owner-anatomy-full-pack-distinct.json",
+      "subject": "Anatomy",
+      "manifest_topic": null,
+      "declared_question_count": 335
+    },
+    {
+      "batch_id": "draft-psychiatry-original-100-20261212-jkv",
+      "path": "question-bank/batches/draft-psychiatry-original-100-20261212-jkv.json",
+      "subject": "Psychiatry",
+      "manifest_topic": null,
+      "declared_question_count": 100
+    },
+    {
+      "batch_id": "draft-psychiatry-original-b2a-20261212",
+      "path": "question-bank/batches/draft-psychiatry-original-b2a-20261212.json",
+      "subject": "Psychiatry",
+      "manifest_topic": null,
+      "declared_question_count": 50
+    },
+    {
+      "batch_id": "draft-psychiatry-original-b2b-20261212",
+      "path": "question-bank/batches/draft-psychiatry-original-b2b-20261212.json",
+      "subject": "Psychiatry",
+      "manifest_topic": null,
+      "declared_question_count": 50
+    },
+    {
+      "batch_id": "draft-rest15-biochemistry-20261212",
+      "path": "question-bank/batches/draft-rest15-biochemistry-20261212.json",
+      "subject": "Biochemistry",
+      "manifest_topic": null,
+      "declared_question_count": 6
+    },
+    {
+      "batch_id": "draft-rest15-pathology-20261212",
+      "path": "question-bank/batches/draft-rest15-pathology-20261212.json",
+      "subject": "Pathology",
+      "manifest_topic": null,
+      "declared_question_count": 7
+    },
+    {
+      "batch_id": "draft-rest15-pharmacology-20261212",
+      "path": "question-bank/batches/draft-rest15-pharmacology-20261212.json",
+      "subject": "Pharmacology",
+      "manifest_topic": null,
+      "declared_question_count": 7
+    },
+    {
+      "batch_id": "draft-rest15-microbiology-20261212",
+      "path": "question-bank/batches/draft-rest15-microbiology-20261212.json",
+      "subject": "Microbiology",
+      "manifest_topic": null,
+      "declared_question_count": 7
+    },
+    {
+      "batch_id": "draft-rest15-forensic-medicine-20261212",
+      "path": "question-bank/batches/draft-rest15-forensic-medicine-20261212.json",
+      "subject": "Forensic Medicine",
+      "manifest_topic": null,
+      "declared_question_count": 7
+    },
+    {
+      "batch_id": "draft-rest15-ent-20261212",
+      "path": "question-bank/batches/draft-rest15-ent-20261212.json",
+      "subject": "ENT",
+      "manifest_topic": null,
+      "declared_question_count": 7
+    },
+    {
+      "batch_id": "draft-rest15-ophthalmology-20261212",
+      "path": "question-bank/batches/draft-rest15-ophthalmology-20261212.json",
+      "subject": "Ophthalmology",
+      "manifest_topic": null,
+      "declared_question_count": 7
+    },
+    {
+      "batch_id": "draft-rest15-medicine-20261212",
+      "path": "question-bank/batches/draft-rest15-medicine-20261212.json",
+      "subject": "Medicine",
+      "manifest_topic": null,
+      "declared_question_count": 7
+    },
+    {
+      "batch_id": "draft-rest15-surgery-20261212",
+      "path": "question-bank/batches/draft-rest15-surgery-20261212.json",
+      "subject": "Surgery",
+      "manifest_topic": null,
+      "declared_question_count": 7
+    },
+    {
+      "batch_id": "draft-rest15-obstetrics-gynaecology-20261212",
+      "path": "question-bank/batches/draft-rest15-obstetrics-gynaecology-20261212.json",
+      "subject": "Obstetrics & Gynaecology",
+      "manifest_topic": null,
+      "declared_question_count": 7
+    },
+    {
+      "batch_id": "draft-rest15-paediatrics-20261212",
+      "path": "question-bank/batches/draft-rest15-paediatrics-20261212.json",
+      "subject": "Paediatrics",
+      "manifest_topic": null,
+      "declared_question_count": 7
+    },
+    {
+      "batch_id": "draft-rest15-orthopaedics-20261212",
+      "path": "question-bank/batches/draft-rest15-orthopaedics-20261212.json",
+      "subject": "Orthopaedics",
+      "manifest_topic": null,
+      "declared_question_count": 6
+    },
+    {
+      "batch_id": "draft-rest15-dermatology-20261212",
+      "path": "question-bank/batches/draft-rest15-dermatology-20261212.json",
+      "subject": "Dermatology",
+      "manifest_topic": null,
+      "declared_question_count": 6
+    },
+    {
+      "batch_id": "draft-rest15-anaesthesia-20261212",
+      "path": "question-bank/batches/draft-rest15-anaesthesia-20261212.json",
+      "subject": "Anaesthesia",
+      "manifest_topic": null,
+      "declared_question_count": 6
+    },
+    {
+      "batch_id": "draft-rest15-radiology-20261212",
+      "path": "question-bank/batches/draft-rest15-radiology-20261212.json",
+      "subject": "Radiology",
+      "manifest_topic": null,
+      "declared_question_count": 6
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-community-medicine",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-community-medicine.json",
+      "subject": "Community Medicine",
+      "manifest_topic": "Recovered legacy practice drafts",
+      "declared_question_count": 10
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-anatomy",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-anatomy.json",
+      "subject": "Anatomy",
+      "manifest_topic": "Recovered legacy practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-pathology",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-pathology.json",
+      "subject": "Pathology",
+      "manifest_topic": "Recovered legacy practice drafts",
+      "declared_question_count": 3
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-pharmacology",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-pharmacology.json",
+      "subject": "Pharmacology",
+      "manifest_topic": "Recovered legacy practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-microbiology",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-microbiology.json",
+      "subject": "Microbiology",
+      "manifest_topic": "Recovered legacy practice drafts",
+      "declared_question_count": 2
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-ent",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-ent.json",
+      "subject": "ENT",
+      "manifest_topic": "Recovered legacy practice drafts",
+      "declared_question_count": 2
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-ophthalmology",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-ophthalmology.json",
+      "subject": "Ophthalmology",
+      "manifest_topic": "Recovered legacy practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-medicine",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-medicine.json",
+      "subject": "Medicine",
+      "manifest_topic": "Recovered legacy practice drafts",
+      "declared_question_count": 3
+    },
+    {
+      "batch_id": "draft-multisubject-expansion-009-screened-surgery",
+      "path": "question-bank/batches/draft-multisubject-expansion-009-screened-surgery.json",
+      "subject": "Surgery",
+      "manifest_topic": "Recovered legacy practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr19-screened-anatomy",
+      "path": "question-bank/batches/draft-recovered-pr19-screened-anatomy.json",
+      "subject": "Anatomy",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 2
+    },
+    {
+      "batch_id": "draft-recovered-pr3-1-screened-physiology",
+      "path": "question-bank/batches/draft-recovered-pr3-1-screened-physiology.json",
+      "subject": "Physiology",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-1-screened-pathology",
+      "path": "question-bank/batches/draft-recovered-pr3-1-screened-pathology.json",
+      "subject": "Pathology",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-1-screened-medicine",
+      "path": "question-bank/batches/draft-recovered-pr3-1-screened-medicine.json",
+      "subject": "Medicine",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-1-screened-surgery",
+      "path": "question-bank/batches/draft-recovered-pr3-1-screened-surgery.json",
+      "subject": "Surgery",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-1-screened-obstetrics-gynaecology",
+      "path": "question-bank/batches/draft-recovered-pr3-1-screened-obstetrics-gynaecology.json",
+      "subject": "Obstetrics & Gynaecology",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-1-screened-anaesthesia",
+      "path": "question-bank/batches/draft-recovered-pr3-1-screened-anaesthesia.json",
+      "subject": "Anaesthesia",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-2-screened-physiology",
+      "path": "question-bank/batches/draft-recovered-pr3-2-screened-physiology.json",
+      "subject": "Physiology",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-2-screened-microbiology",
+      "path": "question-bank/batches/draft-recovered-pr3-2-screened-microbiology.json",
+      "subject": "Microbiology",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-2-screened-community-medicine",
+      "path": "question-bank/batches/draft-recovered-pr3-2-screened-community-medicine.json",
+      "subject": "Community Medicine",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-2-screened-ent",
+      "path": "question-bank/batches/draft-recovered-pr3-2-screened-ent.json",
+      "subject": "ENT",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-2-screened-ophthalmology",
+      "path": "question-bank/batches/draft-recovered-pr3-2-screened-ophthalmology.json",
+      "subject": "Ophthalmology",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-2-screened-medicine",
+      "path": "question-bank/batches/draft-recovered-pr3-2-screened-medicine.json",
+      "subject": "Medicine",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-2-screened-surgery",
+      "path": "question-bank/batches/draft-recovered-pr3-2-screened-surgery.json",
+      "subject": "Surgery",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-2-screened-obstetrics-gynaecology",
+      "path": "question-bank/batches/draft-recovered-pr3-2-screened-obstetrics-gynaecology.json",
+      "subject": "Obstetrics & Gynaecology",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-recovered-pr3-2-screened-radiology",
+      "path": "question-bank/batches/draft-recovered-pr3-2-screened-radiology.json",
+      "subject": "Radiology",
+      "manifest_topic": "Recovered original practice drafts",
+      "declared_question_count": 1
+    },
+    {
+      "batch_id": "draft-ophthalmology-claude-500-20261223",
+      "path": "question-bank/batches/draft-ophthalmology-claude-500-20261223.json",
+      "subject": "Ophthalmology",
+      "manifest_topic": null,
+      "declared_question_count": 500
+    },
+    {
+      "batch_id": "draft-ophthalmology-claude-second-500-20261223",
+      "path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+      "subject": "Ophthalmology",
+      "manifest_topic": null,
+      "declared_question_count": 494
+    },
+    {
+      "batch_id": "draft-physiology-cell-homeostasis-owner-20261223",
+      "path": "question-bank/batches/draft-physiology-cell-homeostasis-owner-20261223.json",
+      "subject": "Physiology",
+      "manifest_topic": null,
+      "declared_question_count": 500
+    },
+    {
+      "batch_id": "draft-physiology-hormonal-signaling-owner-20261223",
+      "path": "question-bank/batches/draft-physiology-hormonal-signaling-owner-20261223.json",
+      "subject": "Physiology",
+      "manifest_topic": null,
+      "declared_question_count": 100
+    }
+  ]
+}
