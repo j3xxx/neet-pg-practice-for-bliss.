@@ -45,6 +45,14 @@ class Tests(unittest.TestCase):
         with patch.object(hq,"api",side_effect=TimeoutError),patch.object(hq.time,"sleep"):
             with self.assertRaises(hq.Blocked): c.call("test")
         self.assertEqual(c.calls,2)
+    def test_numeric_false_pass(self):
+        v=dict(answer=0,verdict="pass",rationale="The calculation is inconsistent, closest option.")
+        q=dict(q="Calculate the result",o=["27.3%","15%","10%","20%"],a=0)
+        self.assertEqual(hq.screening_reasons(q,v,v),["review_rationale_uncertainty","numeric_options_require_independent_calculation"])
+    def test_confounded_direction_false_pass(self):
+        v=dict(answer=0,verdict="pass",rationale="Reviewer agrees.")
+        q=dict(q="What is the causal role?",o=["Toward the null","Away from the null","No bias","Other"],a=0)
+        self.assertEqual(hq.screening_reasons(q,v,v),["causal_direction_requires_independent_premise_check"])
     def test_malformed_review(self):
         with self.assertRaises(hq.Blocked): hq.review_index([{"id":"fake"}],[{"id":"real"}])
 if __name__=="__main__": unittest.main()
