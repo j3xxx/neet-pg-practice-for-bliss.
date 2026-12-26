@@ -1,0 +1,58 @@
+{
+  "stage": "partial_revision_audit",
+  "pr": 59,
+  "source_path": "question-bank/batches/draft-owner-anatomy-revision-20261209.json",
+  "source_blob_sha": "1e7bff35332031a999152a636093b851af9d87dd",
+  "main_blob_sha": "d81dd1bd757dab02b2720ddbb56af0e763af4f8d",
+  "reviewed_original_ids": [
+    "anat-revision-triangles-20261209-88"
+  ],
+  "questions": [],
+  "findings": [
+    {
+      "id": "anat-revision-triangles-20261209-88",
+      "decision": "correct_before_clearance",
+      "canonical_topic": "Head and neck",
+      "stable_id": true,
+      "stable_answer_index": 2,
+      "learning_objective_preserved": true,
+      "clinical_finding": "SCM branch is proximal to the stipulated lesion; all three trapezius distractors are downstream under the stated anatomy, but variable branching and cervical contributions should not be generalized.",
+      "quality_finding": "Stem explicitly names the correct answer; three distractors are repetitive subdivisions of one muscle. Not a discriminating PG question.",
+      "recommended_stem": "During posterior triangle lymph node biopsy, the spinal accessory nerve is transected immediately after it emerges from sternocleidomastoid. Which muscle region retains its proximal CN XI motor supply?",
+      "recommended_options": [
+        "Upper trapezius",
+        "Middle trapezius",
+        "Sternocleidomastoid",
+        "Lower trapezius"
+      ],
+      "recommended_answer_index": 2,
+      "recommendation_limit": "Candidate wording only; further distractor quality review required.",
+      "evidence": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK551521/",
+          "section": "Nerves",
+          "supports": "SCM and trapezius supply and course"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11143051/",
+          "section": "Abstract and extracranial course",
+          "supports": "Anatomical variation and cervical contributions"
+        }
+      ],
+      "duplicate_scope": "Main source batch stems containing accessory or trapezius: three other items, none same objective; full bank not checked.",
+      "rights": "Original metadata unchanged; underlying owner source not independently verified.",
+      "unresolved": [
+        "Full-bank semantic duplicates",
+        "Rights provenance",
+        "Loader eligibility",
+        "Validator",
+        "Further distractor refinement"
+      ]
+    }
+  ],
+  "withheld_ids": [
+    "anat-revision-triangles-20261209-88"
+  ],
+  "medical_review_status": "pending",
+  "publication_status": "draft"
+}
