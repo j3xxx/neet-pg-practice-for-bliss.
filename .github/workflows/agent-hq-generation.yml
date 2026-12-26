@@ -1,0 +1,63 @@
+name: Agent HQ generation
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: agent-hq-generation
+  cancel-in-progress: false
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate ten isolated draft questions
+        env:
+          GEMINI_API_KEY: ${{ secrets.AGENT_GEMINI_API_KEY }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error, pathlib
+          key = os.environ.get("GEMINI_API_KEY")
+          if not key:
+              raise SystemExit("Missing agent API key")
+          prompt = """Write exactly 10 distinct original hard NEET PG/INI-CET single-best-answer questions on Community Medicine, Epidemiology and study designs. Use established epidemiological concepts from Park's Textbook of Preventive and Social Medicine; do not invent page numbers or claim verified citations. No recalled exam questions or copied banks. Return a JSON array of objects with q (stem), o (four distinct options), a (zero-based correct index), x (detailed explanation), w (three wrong-option explanations in display order skipping correct option). Prefer challenging clinical and numerical scenarios. No patient data."""
+          payload = {"contents":[{"parts":[{"text":prompt}]}],"generationConfig":{"responseMimeType":"application/json","maxOutputTokens":8192}}
+          req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",data=json.dumps(payload).encode(),headers={"x-goog-api-key":key,"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=120) as response:
+                  result=json.load(response)
+          except urllib.error.HTTPError as exc:
+              raise SystemExit(f"Generation failed: HTTP {exc.code}; no retry or paid fallback")
+          candidate=result["candidates"][0]
+          if candidate.get("finishReason") != "STOP":
+              raise SystemExit("Incomplete generation")
+          rows=json.loads("".join(p.get("text","") for p in candidate["content"]["parts"] if not p.get("thought")))
+          if not isinstance(rows,list) or len(rows)!=10:
+              raise SystemExit("Expected exactly ten questions")
+          seen=set()
+          for i,q in enumerate(rows):
+              if not isinstance(q,dict) or set(q)!={"q","o","a","x","w"}:
+                  raise SystemExit("Unexpected question fields")
+              if not isinstance(q["q"],str) or len(q["q"].strip())<20 or not isinstance(q["x"],str) or len(q["x"].strip())<30:
+                  raise SystemExit("Invalid stem or rationale")
+              if not isinstance(q["o"],list) or len(q["o"])!=4 or any(not isinstance(v,str) or not v.strip() for v in q["o"]) or len({v.strip().casefold() for v in q["o"]})!=4:
+                  raise SystemExit("Invalid options")
+              if type(q["a"]) is not int or not 0<=q["a"]<=3 or not isinstance(q["w"],list) or len(q["w"])!=3 or any(not isinstance(v,str) or len(v.strip())<10 for v in q["w"]):
+                  raise SystemExit("Invalid answer mapping or explanations")
+              stem=" ".join(q["q"].casefold().split())
+              if stem in seen:
+                  raise SystemExit("Duplicate stem in batch")
+              seen.add(stem)
+              q.update(id=f"agent-hq-{os.environ['RUN_ID']}-{i+1}",s="Community Medicine",t="Epidemiology and study designs",d="Hard",e="NEET PG / INI-CET",question_type="conceptual",source_type="original",source_reference="Park's Textbook of Preventive and Social Medicine (reference suggested; verification pending)",rights_status="original",permission_verified=True,author="Agent HQ Gemini",medical_review_status="pending",publication_status="draft")
+          pathlib.Path("agent-drafts.json").write_text(json.dumps(rows,indent=2,ensure_ascii=False))
+          print("Generated 10 isolated drafts; basic structural checks passed. Repository-wide duplicates, full schema and medical review pending.")
+          PY
+      - name: Save draft artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-hq-drafts-${{ github.run_id }}
+          path: agent-drafts.json
+          retention-days: 7
