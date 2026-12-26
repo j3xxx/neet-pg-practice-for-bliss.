@@ -8202,7 +8202,7 @@
     {
       "id": "oph-claude-1262",
       "s": "Ophthalmology",
-      "t": "Cornea",
+      "t": "Conjunctiva and cornea",
       "d": "Easy",
       "e": [
         "NEET PG",
@@ -8216,7 +8216,7 @@
         "Vigorous eye rubbing"
       ],
       "a": 3,
-      "x": "Chronic vigorous eye rubbing, common in vernal and atopic disease, causes repeated mechanical trauma that weakens corneal collagen. It is a modifiable risk factor. Clinical pearl: control allergy and counsel against rubbing in every patient with ectasia.",
+      "x": "Vigorous eye rubbing is a modifiable habit associated with keratoconus progression. Ocular itch from allergy can contribute to rubbing.",
       "w": [
         "Near work is linked to myopia progression rather than corneal ectasia.",
         "Blinking distributes the tear film and does not produce ectasia.",
@@ -8224,7 +8224,7 @@
       ],
       "question_type": "one_liner",
       "source_type": "original",
-      "source_reference": "Kanski's Clinical Ophthalmology - Keratoconus",
+      "source_reference": "https://www.aaojournal.org/article/S0161-6420%2824%2900010-1/abstract",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -8234,13 +8234,13 @@
     {
       "id": "oph-claude-1263",
       "s": "Ophthalmology",
-      "t": "Cornea",
+      "t": "Conjunctiva and cornea",
       "d": "Easy",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which combination is used in corneal collagen cross-linking?",
+      "q": "Which combination is used in conventional epithelium-off corneal collagen cross-linking?",
       "o": [
         "Rose bengal with ultraviolet B",
         "Verteporfin with red laser",
@@ -8250,13 +8250,13 @@
       "a": 2,
       "x": "Riboflavin acts as a photosensitiser when activated by UVA of about 370 nm, generating reactive oxygen species that create new covalent bonds in the stroma. It also absorbs UVA and protects deeper structures. Clinical pearl: the aim of cross-linking is to arrest progression, not to restore normal shape.",
       "w": [
-        "UVB is damaging to ocular tissue and this is not the cross-linking protocol.",
+        "Rose bengal and UVB are not the conventional epithelium-off riboflavin protocol.",
         "This is photodynamic therapy, used for choroidal neovascularisation.",
         "Argon laser is a thermal photocoagulating laser and is not used to activate riboflavin for cross-linking."
       ],
       "question_type": "one_liner",
       "source_type": "original",
-      "source_reference": "Kanski's Clinical Ophthalmology - Corneal collagen cross-linking",
+      "source_reference": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203324s010lbl.pdf",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -8266,13 +8266,13 @@
     {
       "id": "oph-claude-1264",
       "s": "Ophthalmology",
-      "t": "Cornea",
+      "t": "Conjunctiva and cornea",
       "d": "Moderate",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "In standard epithelium-off cross-linking, why is a minimum stromal thickness of about 400 micrometres required?",
+      "q": "In conventional epithelium-off cross-linking, why must corneal thickness be at least 400 micrometres before starting UVA irradiation?",
       "o": [
         "To prevent perforation during debridement",
         "To avoid a rise in intraocular pressure",
@@ -8280,15 +8280,15 @@
         "To protect the endothelium from UVA damage"
       ],
       "a": 3,
-      "x": "Riboflavin-saturated stroma absorbs most of the UVA before it reaches the back of the cornea. With less than about 400 micrometres, irradiance at the endothelium may reach toxic levels. Clinical pearl: thin corneas can be swollen with hypo-osmolar riboflavin or treated with modified protocols.",
+      "x": "The riboflavin-soaked cornea attenuates UVA. The conventional protocol checks corneal thickness after epithelial removal and riboflavin loading, before irradiation, to limit endothelial UVA exposure.",
       "w": [
-        "Debridement removes only epithelium and does not threaten perforation.",
+        "The thickness threshold addresses UVA exposure at the endothelium after epithelial removal.",
         "Stromal thickness does not determine pressure changes during the procedure.",
         "Aqueous penetration is not the purpose of the thickness threshold."
       ],
       "question_type": "conceptual",
       "source_type": "original",
-      "source_reference": "Kanski's Clinical Ophthalmology - Corneal collagen cross-linking",
+      "source_reference": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203324s010lbl.pdf",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -8330,7 +8330,7 @@
     {
       "id": "oph-claude-1266",
       "s": "Ophthalmology",
-      "t": "Cornea",
+      "t": "Conjunctiva and cornea",
       "d": "Hard",
       "e": [
         "NEET PG",
@@ -8344,7 +8344,7 @@
         "Review after one year with glasses"
       ],
       "a": 2,
-      "x": "There is documented progression in a young patient with a clear cornea and adequate thickness, which is the ideal setting for cross-linking. Visual correction with spectacles or contact lenses continues alongside. Clinical pearl: in adolescents keratoconus progresses fast, so do not delay once progression is seen.",
+      "x": "The documented progression supports cross-linking. The preoperative measurement is favorable, but thickness must still be confirmed after epithelial removal and riboflavin loading, before UVA exposure. Spectacles or contact lenses can still be used for visual correction.",
       "w": [
         "LASIK removes stroma and is contraindicated because it accelerates ectasia.",
         "Grafting is reserved for scarring, contact lens failure or very advanced disease.",
@@ -8352,7 +8352,7 @@
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "Kanski's Clinical Ophthalmology - Keratoconus - management",
+      "source_reference": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203324s010lbl.pdf",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -8362,7 +8362,7 @@
     {
       "id": "oph-claude-1267",
       "s": "Ophthalmology",
-      "t": "Cornea",
+      "t": "Conjunctiva and cornea",
       "d": "Hard",
       "e": [
         "NEET PG",
@@ -8376,7 +8376,7 @@
         "High endothelial cell count"
       ],
       "a": 1,
-      "x": "Progressive steepening after LASIK indicates post-refractive ectasia. A thin residual stromal bed, from high ablation on a thin cornea or a thick flap, and unrecognised forme fruste keratoconus are key risk factors. Clinical pearl: screen with tomography and keep an adequate residual bed, traditionally at least 250 micrometres and preferably more.",
+      "x": "The tomography and progressive astigmatism are consistent with post-LASIK ectasia. A thinner residual stromal bed is a risk factor. Preoperative assessment also considers tomography and other factors. A single thickness cutoff cannot guarantee safety.",
       "w": [
         "Corneal diameter is not an established major risk factor for ectasia.",
         "Lenticular astigmatism arises in the lens and does not weaken the cornea.",
@@ -8384,7 +8384,7 @@
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "Kanski's Clinical Ophthalmology - Post-LASIK ectasia",
+      "source_reference": "https://www.aaojournal.org/article/S0161-6420%2824%2900010-1/abstract",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",

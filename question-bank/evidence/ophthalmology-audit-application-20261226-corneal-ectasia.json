@@ -1,0 +1,224 @@
+{
+  "base_commit": "67f477902271aab9ca483ede551667bf20aa5923",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "17925251eee10ac0c6b8908dfda87a4e2b750b2a",
+  "audited_source_blob_sha": "2584e9cca9a3e3557743fedb047ac8d27d615a67",
+  "audit_path": "question-bank/staging/retro-audit-ophthalmology-20261226-1261-1267.json",
+  "audit_blob_sha": "56e88e4b813abc90568d7aa98428249fe1002f3b",
+  "medical_review_status": "pending",
+  "actions": [
+    {
+      "id": "oph-claude-1262",
+      "decision": "corrected",
+      "reason": "Key D supported; describe rubbing as associated with progression rather than proven direct collagen weakening.",
+      "fields": [
+        "t",
+        "x",
+        "source_reference"
+      ],
+      "original": {
+        "id": "oph-claude-1262",
+        "s": "Ophthalmology",
+        "t": "Cornea",
+        "d": "Easy",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "Which habit is most strongly implicated in the development and progression of keratoconus?",
+        "o": [
+          "Prolonged near work",
+          "Frequent blinking",
+          "Reading in dim light",
+          "Vigorous eye rubbing"
+        ],
+        "a": 3,
+        "x": "Chronic vigorous eye rubbing, common in vernal and atopic disease, causes repeated mechanical trauma that weakens corneal collagen. It is a modifiable risk factor. Clinical pearl: control allergy and counsel against rubbing in every patient with ectasia.",
+        "w": [
+          "Near work is linked to myopia progression rather than corneal ectasia.",
+          "Blinking distributes the tear film and does not produce ectasia.",
+          "Dim illumination causes no structural change in the cornea."
+        ],
+        "question_type": "one_liner",
+        "source_type": "original",
+        "source_reference": "Kanski's Clinical Ophthalmology - Keratoconus",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "id": "oph-claude-1263",
+      "decision": "corrected",
+      "reason": "Key C supported; specify conventional riboflavin/UVA, avoid implying every alternative photosensitizer protocol is nonexistent.",
+      "fields": [
+        "t",
+        "q",
+        "w",
+        "source_reference"
+      ],
+      "original": {
+        "id": "oph-claude-1263",
+        "s": "Ophthalmology",
+        "t": "Cornea",
+        "d": "Easy",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "Which combination is used in corneal collagen cross-linking?",
+        "o": [
+          "Rose bengal with ultraviolet B",
+          "Verteporfin with red laser",
+          "Riboflavin with ultraviolet A light",
+          "Riboflavin with argon laser"
+        ],
+        "a": 2,
+        "x": "Riboflavin acts as a photosensitiser when activated by UVA of about 370 nm, generating reactive oxygen species that create new covalent bonds in the stroma. It also absorbs UVA and protects deeper structures. Clinical pearl: the aim of cross-linking is to arrest progression, not to restore normal shape.",
+        "w": [
+          "UVB is damaging to ocular tissue and this is not the cross-linking protocol.",
+          "This is photodynamic therapy, used for choroidal neovascularisation.",
+          "Argon laser is a thermal photocoagulating laser and is not used to activate riboflavin for cross-linking."
+        ],
+        "question_type": "one_liner",
+        "source_type": "original",
+        "source_reference": "Kanski's Clinical Ophthalmology - Corneal collagen cross-linking",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "id": "oph-claude-1264",
+      "decision": "corrected",
+      "reason": "Key D supported; thickness threshold applies at irradiation, not merely preoperative pachymetry; remove absolute claim debridement cannot perforate.",
+      "fields": [
+        "t",
+        "q",
+        "x",
+        "w",
+        "source_reference"
+      ],
+      "original": {
+        "id": "oph-claude-1264",
+        "s": "Ophthalmology",
+        "t": "Cornea",
+        "d": "Moderate",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "In standard epithelium-off cross-linking, why is a minimum stromal thickness of about 400 micrometres required?",
+        "o": [
+          "To prevent perforation during debridement",
+          "To avoid a rise in intraocular pressure",
+          "To allow riboflavin to reach the aqueous",
+          "To protect the endothelium from UVA damage"
+        ],
+        "a": 3,
+        "x": "Riboflavin-saturated stroma absorbs most of the UVA before it reaches the back of the cornea. With less than about 400 micrometres, irradiance at the endothelium may reach toxic levels. Clinical pearl: thin corneas can be swollen with hypo-osmolar riboflavin or treated with modified protocols.",
+        "w": [
+          "Debridement removes only epithelium and does not threaten perforation.",
+          "Stromal thickness does not determine pressure changes during the procedure.",
+          "Aqueous penetration is not the purpose of the thickness threshold."
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Kanski's Clinical Ophthalmology - Corneal collagen cross-linking",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "id": "oph-claude-1266",
+      "decision": "corrected",
+      "reason": "Key C supported for progressive ectasia; verify thickness at irradiation; avoid universal progression rate in adolescents.",
+      "fields": [
+        "t",
+        "x",
+        "source_reference"
+      ],
+      "original": {
+        "id": "oph-claude-1266",
+        "s": "Ophthalmology",
+        "t": "Cornea",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "A 17-year-old has keratoconus in the right eye with an increase of 1.5 D in maximum keratometry over 9 months. Best spectacle-corrected vision is 6/12, the thinnest pachymetry is 455 micrometres and the cornea is clear. What is the best next step?",
+        "o": [
+          "Laser in situ keratomileusis",
+          "Deep anterior lamellar keratoplasty",
+          "Epithelium-off corneal cross-linking",
+          "Review after one year with glasses"
+        ],
+        "a": 2,
+        "x": "There is documented progression in a young patient with a clear cornea and adequate thickness, which is the ideal setting for cross-linking. Visual correction with spectacles or contact lenses continues alongside. Clinical pearl: in adolescents keratoconus progresses fast, so do not delay once progression is seen.",
+        "w": [
+          "LASIK removes stroma and is contraindicated because it accelerates ectasia.",
+          "Grafting is reserved for scarring, contact lens failure or very advanced disease.",
+          "Further waiting allows irreversible steepening despite proven progression."
+        ],
+        "question_type": "clinical_vignette",
+        "source_type": "original",
+        "source_reference": "Kanski's Clinical Ophthalmology - Keratoconus - management",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    },
+    {
+      "id": "oph-claude-1267",
+      "decision": "corrected",
+      "reason": "Key B supported; 250 µm historical threshold is not a guarantee of safety; tomography and other risk factors matter.",
+      "fields": [
+        "t",
+        "x",
+        "source_reference"
+      ],
+      "original": {
+        "id": "oph-claude-1267",
+        "s": "Ophthalmology",
+        "t": "Cornea",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "q": "A 27-year-old presents 2 years after LASIK for -8 D myopia with increasing myopic astigmatism. Tomography shows inferior steepening and forward bulging of the posterior surface. Which preoperative feature most likely predisposed to this complication?",
+        "o": [
+          "Large white-to-white diameter",
+          "Low residual stromal bed thickness",
+          "Against-the-rule lenticular astigmatism",
+          "High endothelial cell count"
+        ],
+        "a": 1,
+        "x": "Progressive steepening after LASIK indicates post-refractive ectasia. A thin residual stromal bed, from high ablation on a thin cornea or a thick flap, and unrecognised forme fruste keratoconus are key risk factors. Clinical pearl: screen with tomography and keep an adequate residual bed, traditionally at least 250 micrometres and preferably more.",
+        "w": [
+          "Corneal diameter is not an established major risk factor for ectasia.",
+          "Lenticular astigmatism arises in the lens and does not weaken the cornea.",
+          "A healthy endothelium maintains hydration and does not predispose to ectasia."
+        ],
+        "question_type": "clinical_vignette",
+        "source_type": "original",
+        "source_reference": "Kanski's Clinical Ophthalmology - Post-LASIK ectasia",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Claude",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    }
+  ]
+}
