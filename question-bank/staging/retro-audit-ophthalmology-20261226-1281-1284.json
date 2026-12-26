@@ -1,0 +1,60 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "ec120695231a7320c9ebcc6c6b179a59233ebf11",
+  "reviewed_original_ids": [
+    "oph-claude-1281",
+    "oph-claude-1282",
+    "oph-claude-1283",
+    "oph-claude-1284"
+  ],
+  "questions": [],
+  "findings": [
+    {
+      "id": "oph-claude-1281",
+      "decision": "recommend_quarantine_duplicate",
+      "duplicate_of": "oph-claude-0993",
+      "reason": "Both stems ask recognition of amiodarone-associated whorled epithelial deposits with preserved vision; identical answer and objective.",
+      "evidence": [
+        "https://clinicalpub.com/corneal-deposits/"
+      ],
+      "recommendation": "Retain earlier item subject to its own clearance; preserve later ID in audit history."
+    },
+    {
+      "id": "oph-claude-1282",
+      "decision": "revise",
+      "recommendation": "Retain Descemet membrane key; qualify monitoring claim and verify superior/inferior progression against Wilson-specific reference.",
+      "evidence": [
+        "https://clinicalpub.com/corneal-deposits/"
+      ]
+    },
+    {
+      "id": "oph-claude-1283",
+      "decision": "provisional_key_supported",
+      "recommendation": "Retain topical cysteamine key; current consensus supports combined systemic and topical therapy. Distractors are in correct order; EDTA treats calcium, penicillamine is a copper chelator, ciclosporin is immunomodulatory.",
+      "evidence": [
+        "https://www.nature.com/articles/s41581-026-01089-7",
+        "https://www.aao.org/eyenet/article/crystalline-keratopathy-spectrum-of-disease-diagno"
+      ]
+    },
+    {
+      "id": "oph-claude-1284",
+      "decision": "provisional_key_supported",
+      "recommendation": "Retain Terrien key; qualify typical noninflammatory presentation and rare perforation; verify furrow degeneration distractor separately.",
+      "evidence": [
+        "https://www.eupo.eu/download.php?dof_id=21#page=37"
+      ]
+    }
+  ],
+  "canonical_topic": "Conjunctiva and cornea",
+  "duplicate_coverage": "Keyword and objective comparison across both named ophthalmology batches; not all registered, embedded or staged items.",
+  "unresolved_checks": [
+    "Full option-level source verification",
+    "Full bank semantic duplicate screening",
+    "Independent originality verification",
+    "Validator execution",
+    "Qualified medical review"
+  ],
+  "medical_review_status": "pending",
+  "eligible_count": 0
+}
