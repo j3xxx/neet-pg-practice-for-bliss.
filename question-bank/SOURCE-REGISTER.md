@@ -419,3 +419,44 @@ All 335 rows retained; exact placeholder-bearing records decrease 41→1. Five c
 ## 2026-12-21 — Independently screened functional-neurology practice batch
 
 - Source register ID: PROJECT-ORIGINAL-DRAFT-CLINICAL-FUNCTIONAL-NEUROLOGY-20261217-0929-SCREENED. Six project-original NEET PG/INI-CET practice drafts; independent AI reviewer checked answer keys, each distractor explanation, source validity, clinical accuracy and relevant learning-objective duplicates. Two precision/reference improvements, original IDs and keys retained. See `question-bank/staging/draft-clinical-functional-neurology-20261217-0929.json` (blob 6e8201025e810048919dc27512aac3fb450eaf50) and `question-bank/staging/audited-draft-clinical-functional-neurology-20261217-0929-20261221.json` (blob 31a51a936fbaf102e5f83803e1b8d64acb794bd1) for per-item references, decisions and limitations. The author and independent auditor documented later material overlaps for withholding; do not count these staged duplicates. Full-bank validator and CI are required before merge; no qualified medical approval is claimed. Practice-only, not verified timed mocks.
+
+## 2026-12-26 owner-supplied original cranial nerve nuclei and columns batch
+
+- **draft-anatomy-brainstem-columns-20261226** — received 100 declared original Claude-generated questions via the owner; accepted 67 after independent AI screening and cross-subject objective deduplication; withheld 33 conceptual equivalents. No recall or official PYQ claims. Source SHA-256: `89b31fdecc3fec3240186acd8c2d74b9e69ff17f08e45349d66fda764133b7a7`. Author-provided chapter references were not verified at exact page level; selected supplementary screening references are recorded on individual items. All accepted items remain draft and medical review pending; no approved mock items. No existing IDs or question text were changed.
+- Accepted topic counts: Cranial nerve nuclei and brainstem column organisation: 8; Neural tube embryology, alar plate, basal plate and sulcus limitans: 9; GSE (General Somatic Efferent) nuclei: 8; SVE (Special Visceral Efferent) nuclei: 9; GVE (General Visceral Efferent) nuclei: 10; GVA and SVA nuclei: 11; GSA and SSA nuclei: 12.
+- Corrected or qualified accepted item IDs: ANAT-BSC-261226-002, ANAT-EMB-261226-009, ANAT-GSE-261226-005, ANAT-GSE-261226-008, ANAT-SVE-261226-011, ANAT-SVE-261226-013, ANAT-SVE-261226-014, ANAT-SVE-261226-015, ANAT-SVE-261226-016, ANAT-GVE-261226-008, ANAT-GVE-261226-011, ANAT-GVE-261226-014, ANAT-GVE-261226-015, ANAT-VA-261226-005, ANAT-VA-261226-008, ANAT-VA-261226-009, ANAT-VA-261226-013, ANAT-VA-261226-014, ANAT-SA-261226-016.
+- Withheld conceptual equivalents (new ID → retained existing ID):
+  - `ANAT-BSC-261226-003` → `anat-neuro-pdf-009`
+  - `ANAT-BSC-261226-009` → `anat-neuro-pdf-057`
+  - `ANAT-EMB-261226-005` → `owner-pack-anat-pdf-03-055`
+  - `ANAT-GSE-261226-003` → `anat-revision-cranial-nerves-20261209-65`
+  - `ANAT-GSE-261226-004` → `anat-neuro-pdf-099`
+  - `ANAT-GSE-261226-010` → `anat-revision-cranial-nerves-20261209-52`
+  - `ANAT-GSE-261226-011` → `anat-neuro-pdf-040`
+  - `ANAT-GSE-261226-013` → `anat-revision-cranial-nerves-20261209-99`
+  - `ANAT-SVE-261226-003` → `anat-revision-cranial-nerves-20261209-67`
+  - `ANAT-SVE-261226-004` → `anat-revision-embryology-20261209-13`
+  - `ANAT-SVE-261226-005` → `anat-revision-cranial-nerves-20261209-21`
+  - `ANAT-SVE-261226-006` → `anat-neuro-pdf-034`
+  - `ANAT-SVE-261226-007` → `anat-neuro-pdf-009`
+  - `ANAT-SVE-261226-008` → `anat-revision-cranial-nerves-20261209-12`
+  - `ANAT-SVE-261226-009` → `owner-pack-anat-pdf-03-092`
+  - `ANAT-GVE-261226-001` → `anat-neuro-pdf-004`
+  - `ANAT-GVE-261226-002` → `owner-pack-anat-pdf-01-184`
+  - `ANAT-GVE-261226-016` → `anat-head-neck-pdf-043`
+  - `ANAT-VA-261226-001` → `anat-revision-cranial-nerves-20261209-29`
+  - `ANAT-VA-261226-002` → `anat-revision-cranial-nerves-20261209-69`
+  - `ANAT-VA-261226-004` → `anat-revision-cranial-nerves-20261209-80`
+  - `ANAT-VA-261226-010` → `anat-revision-triangles-20261209-40`
+  - `ANAT-SA-261226-002` → `anat-neuro-pdf-065`
+  - `ANAT-SA-261226-004` → `anat-neuro-pdf-095`
+  - `ANAT-SA-261226-015` → `anat-neuro-pdf-095`
+  - `ANAT-GSE-261226-009` → `oph-neuro-20261221-077`
+  - `ANAT-GSE-261226-012` → `oph-claude-0656`
+  - `ANAT-GSE-261226-016` → `oph-claude-0650`
+  - `ANAT-GVE-261226-006` → `oph-claude-1033`
+  - `ANAT-GVE-261226-010` → `oph-neuro-20261221-029`
+  - `ANAT-GVE-261226-012` → `oph-claude-1177`
+  - `ANAT-VA-261226-003` → `phys-cv-pdf-061`
+  - `ANAT-SA-261226-010` → `phys-owner100-20261209-0161`
+- Existing item `owner-pack-anat-pdf-03-092` has contradictory facial nerve localization wording flagged for separate review; not changed in this intake.
