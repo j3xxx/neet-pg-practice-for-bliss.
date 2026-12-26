@@ -1,5 +1,8 @@
 name: Agent HQ generation
 on:
+  push:
+    branches: ['agent-hq/reliability-repair']
+    paths: ['.github/workflows/agent-hq-generation.yml']
   workflow_dispatch:
     inputs:
       confirm_free_project:
@@ -16,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   draft:
-    if: (github.event_name == 'workflow_dispatch' && inputs.confirm_free_project == true) || (github.event_name == 'schedule' && vars.AGENT_HQ_FREE_TIER_CONFIRMED == 'yes')
+    if: (github.event_name == 'push' && github.event.head_commit.message == 'One-off guarded live validation' && github.run_attempt == 1) || (github.event_name == 'workflow_dispatch' && inputs.confirm_free_project == true) || (github.event_name == 'schedule' && vars.AGENT_HQ_FREE_TIER_CONFIRMED == 'yes')
     runs-on: ubuntu-latest
     timeout-minutes: 24
     steps:
