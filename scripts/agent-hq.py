@@ -108,6 +108,8 @@ def screening_reasons(q, first, second):
         reasons.append("numeric_options_require_independent_calculation")
     if DIRECTION.search(q["q"]+" "+" ".join(q["o"])):
         reasons.append("causal_direction_requires_independent_premise_check")
+    if re.search(r"\b(?:inevitable|always|guaranteed|invariably)\b",q["q"],re.I) or (re.search(r"\b(?:threshold|cutoff)\b",q["q"],re.I) and re.search(r"\b(?:predictive value|PPV|NPV)\b"," ".join(q["o"]),re.I)):
+        reasons.append("absolute_or_threshold_claim_requires_independent_check")
     return reasons
 
 def bank_stems():
