@@ -1,0 +1,81 @@
+{
+  "stage": "partial_retro_audit",
+  "source_path": "question-bank/batches/draft-ophthalmology-claude-second-500-20261223.json",
+  "source_blob_sha": "ec120695231a7320c9ebcc6c6b179a59233ebf11",
+  "reviewed_original_ids": [
+    "oph-claude-1275",
+    "oph-claude-1276",
+    "oph-claude-1277",
+    "oph-claude-1278",
+    "oph-claude-1279",
+    "oph-claude-1280"
+  ],
+  "eligible_questions": [],
+  "medical_review_status": "pending",
+  "findings": [
+    {
+      "id": "oph-claude-1275",
+      "answer_index": 0,
+      "recommendation": "Qualify overnight swelling: reduced evaporation contributes; avoid implying sole mechanism. Current run did not independently verify all distractors.",
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "revision_recommended_pending_full_screen"
+    },
+    {
+      "id": "oph-claude-1276",
+      "answer_index": 0,
+      "recommendation": "Combined endothelial keratoplasty and cataract surgery is reasonable; staged surgery can also be appropriate. Do not imply PK is never indicated.",
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "revision_recommended_pending_full_screen"
+    },
+    {
+      "id": "oph-claude-1277",
+      "answer_index": 3,
+      "recommendation": "Retain typical unilateral sporadic adult presentation as provisional key; verify all comparative claims.",
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "revision_recommended_pending_full_screen"
+    },
+    {
+      "id": "oph-claude-1278",
+      "answer_index": 3,
+      "recommendation": "Retain provisional CHED key; qualify glaucoma signs as typical rather than universal.",
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "revision_recommended_pending_full_screen"
+    },
+    {
+      "id": "oph-claude-1279",
+      "answer_index": 0,
+      "evidence": [
+        "https://www.aaojournal.org/article/S0161-6420%2824%2900011-3/fulltext",
+        "https://morancore.utah.edu/section-08-external-disease-and-cornea/band-keratopathy/"
+      ],
+      "recommendation": "Retain key; qualify full-thickness graft distractor as unnecessary for typical superficial deposits, not universally. Consider calcium, phosphate and renal function when no local cause is evident. Cross-linking and acetylcysteine do not chelate calcium.",
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "revision_recommended_pending_full_screen"
+    },
+    {
+      "id": "oph-claude-1280",
+      "answer_index": 0,
+      "evidence": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12472898/"
+      ],
+      "recommendation": "Retain provisional key; describe tear pooling as proposed mechanism rather than established universal cause; Hudson–Stähli line at junction of middle and lower thirds. Verify all named line associations before clearance.",
+      "canonical_topic": "Conjunctiva and cornea",
+      "decision": "revision_recommended_pending_full_screen"
+    }
+  ],
+  "limitations": [
+    "No full cross-bank duplicate comparison or independent originality verification",
+    "No validator execution",
+    "1275–1278 findings provisional; current-run source verification incomplete",
+    "No qualified medical approval or integration authorization"
+  ],
+  "duplicate_coverage": "not completed",
+  "withheld_from_clearance": [
+    "oph-claude-1275",
+    "oph-claude-1276",
+    "oph-claude-1277",
+    "oph-claude-1278",
+    "oph-claude-1279",
+    "oph-claude-1280"
+  ]
+}
