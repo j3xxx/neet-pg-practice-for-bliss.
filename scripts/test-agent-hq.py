@@ -53,6 +53,10 @@ class Tests(unittest.TestCase):
         v=dict(answer=0,verdict="pass",rationale="Reviewer agrees.")
         q=dict(q="What is the causal role?",o=["Toward the null","Away from the null","No bias","Other"],a=0)
         self.assertEqual(hq.screening_reasons(q,v,v),["causal_direction_requires_independent_premise_check"])
+    def test_absolute_threshold_claim(self):
+        v=dict(answer=0,verdict="pass",rationale="Reviewer agrees.")
+        q=dict(q="What is the inevitable effect of lowering the cutoff?",o=["Increase PPV","Decrease PPV","No effect","Other"],a=0)
+        self.assertEqual(hq.screening_reasons(q,v,v),["absolute_or_threshold_claim_requires_independent_check"])
     def test_malformed_review(self):
         with self.assertRaises(hq.Blocked): hq.review_index([{"id":"fake"}],[{"id":"real"}])
 if __name__=="__main__": unittest.main()
