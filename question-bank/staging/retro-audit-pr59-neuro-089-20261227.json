@@ -1,0 +1,36 @@
+{
+  "stage": "partial_revision_audit",
+  "pr": 59,
+  "source_path": "question-bank/batches/draft-anatomy-neuroanatomy-pdf-021.json",
+  "source_blob_sha": "07a95d1a1a6fce61bf11df66a6f0c964807bd444",
+  "main_blob_sha": "4107ef02cc31adadb38db90fbd05dac5d505fcb9",
+  "reviewed_original_ids": [
+    "anat-neuro-pdf-089"
+  ],
+  "eligible_questions": [],
+  "medical_review_status": "pending",
+  "duplicate_scope": "Keyword search aneurysm/posterior communicating in main neuroanatomy, head-neck, owner revision and owner full pack distinct batches; not exhaustive.",
+  "findings": [
+    {
+      "id": "anat-neuro-pdf-089",
+      "answer_index": 0,
+      "decision": "withhold_pending_duplicate_adjudication_and_revision",
+      "evidence": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795710/ (Oculomotor nerve anatomy and divisions)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6133666/ (Neural Relationships)",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK406/?report=reader (Basic Science)",
+        "https://teachmeanatomy.info//head/cranial-nerves/oculomotor/ (Anatomical Course)"
+      ],
+      "finding": "Main and proposed stem, key, index, chapter, rights and review metadata unchanged. CN III trunk is correct; PCom aneurysm lies near cisternal nerve before division. Superior division supplies levator and superior rectus; inferior division supplies medial/inferior rectus and inferior oblique and carries pupilloconstrictor fibers. Sympathetic lesion produces miosis and mild ptosis, not the combined motor palsy; direct Horner reference remains to be checked. Revised options are closer but mix trunk, divisions and autonomic plexus. Recommend clarify superior division rationale: levator weakness and impaired elevation in abduction, not complete III palsy. Inferior division rationale should include impaired elevation in adduction. Keep index 0. Reverse-direction overlap with anat-revision-cranial-nerves-20261209-6 (pupil-involving III palsy to PCom aneurysm); adjudicate whether distinct localization objective merits retention. No deletion."
+    }
+  ],
+  "unresolved_checks": [
+    "Direct Horner syndrome reference",
+    "Full-bank semantic comparison",
+    "Independent provenance verification of user-provided bank",
+    "Validator and loader checks"
+  ],
+  "rejected_or_withheld_ids": [
+    "anat-neuro-pdf-089"
+  ]
+}
