@@ -1,0 +1,45 @@
+{
+  "stage": "partial_revision_audit",
+  "pr": 59,
+  "source_path": "question-bank/batches/draft-anatomy-neuroanatomy-pdf-021.json",
+  "source_blob_sha": "07a95d1a1a6fce61bf11df66a6f0c964807bd444",
+  "main_blob_sha": "4107ef02cc31adadb38db90fbd05dac5d505fcb9",
+  "reviewed_original_ids": [
+    "anat-neuro-pdf-013",
+    "anat-neuro-pdf-032",
+    "anat-neuro-pdf-034"
+  ],
+  "questions": [],
+  "medical_review_status": "pending",
+  "findings": [
+    {
+      "id": "anat-neuro-pdf-013",
+      "decision": "withhold",
+      "answer_index": 0,
+      "evidence": "Clinical Methods chapter 50, CN III/V/VII examination; https://www.ncbi.nlm.nih.gov/books/NBK373/ ; supports facial motor versus lid elevation and mastication. Greater petrosal secretomotor detail not independently confirmed in this run.",
+      "recommendation": "Retain key; replace weak greater petrosal distractor with a comparable nerve or redesign all options at equivalent anatomical level. Qualify peripheral localization: nuclear/fascicular lesions also cause ipsilateral whole-face weakness."
+    },
+    {
+      "id": "anat-neuro-pdf-032",
+      "decision": "withhold",
+      "answer_index": 2,
+      "evidence": "University of Aberdeen clinical methods workbook p31, https://www.abdn.ac.uk/medical/electives/elective_information/download/73/Foundations_of_Clinical_Method_Workbook_Year_2_2013.pdf ; supports II afferent and III efferent. MSD https://www.msdmanuals.com/professional/neurologic-disorders/neurologic-examination/how-to-assess-the-cranial-nerves CN II examination.",
+      "recommendation": "Key plausible and improved localization distractors. Specify complete monocular visual loss and best listed site; severe retinal disease can mimic afferent deficit. Independently verify optic tract and pretectal rationales before clearance."
+    },
+    {
+      "id": "anat-neuro-pdf-034",
+      "decision": "withhold",
+      "answer_index": 2,
+      "evidence": "Clinical Methods chapter 50 CN IX/X examination https://www.ncbi.nlm.nih.gov/books/NBK373/ ; supports combined voice/swallow/palatal assessment.",
+      "recommendation": "Key plausible; replace categorical 'no uvular deviation' with 'isolated recurrent laryngeal lesion does not explain palatal weakness'; specify isolated lesions and proximal vagal lesion. Verify superior laryngeal and IX branch-specific rationales."
+    }
+  ],
+  "duplicate_scope": "Only targeted stems in source batch inspected; no bank-wide clearance.",
+  "unresolved_checks": [
+    "full semantic duplicate comparison",
+    "independent provenance confirmation (existing original metadata retained but user-provided source reference)",
+    "branch-specific evidence as noted",
+    "repository validator and loader eligibility"
+  ],
+  "metadata_comparison": "IDs, answer indices, canonical Neuroanatomy chapter and source/rights/pending draft metadata unchanged in all three; four options and three ordered wrong rationales present. No author branch changes."
+}
