@@ -5,7 +5,7 @@
   "rights_status": "pending",
   "permission_verified": false,
   "medical_review_status": "pending",
-  "question_count": 495,
+  "question_count": 494,
   "questions": [
     {
       "id": "oph-claude-1001",
@@ -8801,38 +8801,6 @@
       "question_type": "one_liner",
       "source_type": "original",
       "source_reference": "Kanski's Clinical Ophthalmology - Corneal pigmentation",
-      "rights_status": "original",
-      "permission_verified": true,
-      "author": "Claude",
-      "medical_review_status": "pending",
-      "publication_status": "draft"
-    },
-    {
-      "id": "oph-claude-1281",
-      "s": "Ophthalmology",
-      "t": "Cornea",
-      "d": "Easy",
-      "e": [
-        "NEET PG",
-        "INI-CET"
-      ],
-      "q": "A patient on long-term amiodarone has bilateral golden-brown whorl-like epithelial deposits in the inferior cornea, with good vision. What is this called?",
-      "o": [
-        "Band keratopathy",
-        "Kayser-Fleischer ring",
-        "Cornea verticillata",
-        "Arcus senilis"
-      ],
-      "a": 2,
-      "x": "Amiodarone binds cellular lipids and produces vortex keratopathy (cornea verticillata). It is usually asymptomatic and does not require stopping the drug. Clinical pearl: the same pattern occurs with chloroquine and in Fabry disease.",
-      "w": [
-        "This is a calcific interpalpebral plaque at Bowman layer.",
-        "This is copper deposition in peripheral Descemet membrane.",
-        "This is a peripheral stromal lipid ring separated from the limbus by a clear zone."
-      ],
-      "question_type": "clinical_vignette",
-      "source_type": "original",
-      "source_reference": "Kanski's Clinical Ophthalmology - Corneal deposits",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
