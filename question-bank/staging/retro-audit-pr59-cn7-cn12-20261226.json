@@ -1,0 +1,49 @@
+{
+  "stage": "partial_revision_audit",
+  "pr": 59,
+  "source_path": "question-bank/batches/draft-owner-anatomy-full-pack-distinct.json",
+  "source_blob_sha": "4a1245007b430ec3fcf5c45c27dbc252e60fe59e",
+  "main_blob_sha": "f13a46c7d3ff066d0c45ee75c11580e9b5f76fb0",
+  "reviewed_original_ids": [
+    "owner-pack-anat-pdf-03-034",
+    "owner-pack-anat-pdf-03-092"
+  ],
+  "questions": [],
+  "findings": [
+    {
+      "id": "owner-pack-anat-pdf-03-034",
+      "decision": "withhold_duplicate_adjudication",
+      "clinical": "Revised stem removes extraneous Horner syndrome and correctly distinguishes nuclear/infranuclear denervation from supranuclear weakness. Index 1 unchanged; all three distractor rationales supported, with typical rather than absolute supranuclear laterality. Four homogeneous localization choices.",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK388/",
+      "section": "Definition, Technique, Basic Science, Clinical Significance",
+      "duplicates": [
+        "anat-neuro-pdf-062",
+        "anat-revision-cranial-nerves-20261209-40",
+        "anat-head-neck-pdf-099"
+      ],
+      "recommendation": "Retain existing records and progress; adjudicate same LMN localization objective, especially first two matches, before revision clearance."
+    },
+    {
+      "id": "owner-pack-anat-pdf-03-092",
+      "decision": "withhold_pending_minor_correction_and_remaining_checks",
+      "clinical": "Index 0 unchanged; corrected stem resolves contradiction. Complete lesion after greater petrosal and before stapedius explains findings. IAM distractor would also interrupt lacrimal fibers; segment after stapedius spares stapedius. Stylomastoid option should specify distal to chorda tympani origin because origin varies. Key is conspicuously long relative to two options.",
+      "recommendation": "Specify option B as extratemporal facial trunk after chorda tympani departure; balance option lengths without changing index. Preserve existing learning objective.",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK385/?report=reader",
+      "section": "Basic Science, Tables 62.3 and 62.4"
+    }
+  ],
+  "duplicate_scope": [
+    "main draft-owner-anatomy-full-pack-distinct (keyword subset)",
+    "main draft-anatomy-neuroanatomy-pdf-021",
+    "main draft-anatomy-head-neck-pdf-024",
+    "main draft-owner-anatomy-revision-20261209"
+  ],
+  "unresolved": [
+    "Full-bank semantic and exact duplicate review",
+    "Actual loader chapter mapping",
+    "Owner authorization metadata preserved in both versions; underlying redistribution rights remain pending/unverified",
+    "Schema validator not executed; pre-existing extra owner_practice_authorized field",
+    "No clinician approval"
+  ],
+  "eligible_count": 0
+}
