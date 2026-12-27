@@ -1,0 +1,72 @@
+{
+  "kind": "agent-hq-independent-audit-v1",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "source_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "stage": "independently_screened",
+  "medical_review_status": "pending",
+  "eligible_questions": [],
+  "findings": [
+    {
+      "id": "agent-hq-52001499745-1-2",
+      "decision": "quarantine",
+      "original_answer_index": 0,
+      "learning_objective": "Identifiability of matching-factor main effect in pair-stratified conditional logistic regression",
+      "source_url": "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html",
+      "source_section": "Matching in Case–Control Studies",
+      "additional_sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9188848/",
+          "section": "Introduction and discussion of effect modification"
+        },
+        {
+          "url": "https://www.bmj.com/content/352/bmj.i969",
+          "section": "Abstract"
+        }
+      ],
+      "evidence": "Original age matching within ±1 year is not exact age matching; original rationale falsely equates matching with confounding control. Original distractors use obvious absolutes. Corrected exact age and specified conditional analysis. Independent solution: pair-constant age main effect cancels, whereas varying exposures and age-exposure interaction can be identifiable.",
+      "duplicate_scope": "Ten stems from source run and ten from run 52000554538 attempt 1 inspected; remaining staged runs, registered and embedded banks not screened.",
+      "duplicate_findings": [
+        "agent-hq-52000554538-1-3 covers matching on a mediator, related but different objective."
+      ],
+      "rights": "Original declared; independent provenance not established",
+      "unresolved_checks": [
+        "Remaining staged runs and registered/embedded duplicate screening",
+        "Park and Indian official references",
+        "Repository validator not executed",
+        "Difficulty calibration"
+      ],
+      "corrected_candidate": {
+        "q": "A hospital-based case-control study individually matches each breast cancer case to a control of exactly the same completed age. Investigators fit a conditional logistic regression stratified by matched pair. Which parameter cannot be estimated from within-pair contrasts?",
+        "o": [
+          "Main effect of age on disease odds",
+          "Main effect of dietary fat intake",
+          "Interaction of age with dietary fat intake",
+          "Main effect of a varying smoking exposure"
+        ],
+        "a": 0,
+        "x": "Age is constant within each exactly matched pair, so its main effect cancels from the conditional likelihood. Exposure effects can be estimated from discordant pairs; age-related modification of exposure effects can be estimated if there is sufficient variation and information across pairs. Matching itself does not eliminate confounding; appropriate analysis is needed.",
+        "w": [
+          "Dietary fat effects can be estimated when exposure differs within pairs.",
+          "Age-by-diet interaction can vary within pairs through dietary exposure and across pairs through age; adequate data are required.",
+          "Smoking effects can be estimated if smoking varies within pairs and the model is identifiable."
+        ],
+        "id": "agent-hq-52001499745-1-2",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "CDC Field Epidemiology Manual, Matching in Case–Control Studies, https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html ; Greenland et al., Case–control matching: effects, misconceptions, and recommendations, https://pmc.ncbi.nlm.nih.gov/articles/PMC9188848/ ; Pearce, Analysis of matched case-control studies, https://www.bmj.com/content/352/bmj.i969",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    }
+  ]
+}
