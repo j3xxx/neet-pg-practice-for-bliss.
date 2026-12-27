@@ -1,0 +1,323 @@
+{
+  "kind": "agent-hq-artifact-v1",
+  "run_id": 52117178963,
+  "attempt": 1,
+  "artifact_id": 17978184584,
+  "source_url": "https://github.com/j3xxx/neet-pg-practice-for-bliss./actions/runs/52117178963/artifacts/17978184584",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "drafts": {
+    "batch_id": "agent-hq-52117178963-1",
+    "subject": "Anatomy",
+    "topic": "Cross-sectional and applied anatomy",
+    "status": "draft",
+    "rights_status": "pending",
+    "permission_verified": false,
+    "medical_review_status": "pending",
+    "questions": [
+      {
+        "q": "A 45-year-old male undergoes surgical excision of a deep retroperitoneal sarcoma involving the psoas major muscle. Postoperatively, the patient exhibits an inability to flex the thigh against resistance and a complete loss of cutaneous sensation over the anterior and anteromedial thigh, while sensation over the medial leg and foot remains fully intact. Which specific anatomical structure is most critically implicated in this exact constellation of motor and sensory deficits?",
+        "o": [
+          "Femoral nerve within the psoas compartment",
+          "Lateral femoral cutaneous nerve beneath the inguinal ligament",
+          "Obturator nerve within the obturator canal",
+          "Lumbosacral trunk as it crosses the pelvic brim"
+        ],
+        "a": 0,
+        "x": "The femoral nerve lies deep within the psoas major muscle and emerges lateral to it in the lower part of its course. Injury here impairs iliopsoas and quadriceps (thigh flexion and knee extension) and causes sensory loss over the anterior/anteromedial thigh. The saphenous branch supplies the medial leg/foot, which can be spared depending on the exact level of proximal trunk involvement or selective fascicular injury, but the primary anterior thigh sensory loss points directly to the femoral nerve.",
+        "w": [
+          "Compression or entrapment of the lateral femoral cutaneous nerve causes meralgia paresthetica, presenting purely with lateral thigh paresthesia without motor deficits of thigh flexion.",
+          "The obturator nerve innervates the medial compartment of the thigh (adductors) and provides a small patch of sensory supply to the distal medial thigh; it does not cause thigh flexion weakness or anterior thigh sensory loss.",
+          "The lumbosacral trunk contributes to the sciatic nerve and superior/inferior gluteal nerves, leading to foot drop or gluteal weakness, distinct from isolated femoral nerve deficits."
+        ],
+        "id": "agent-hq-52117178963-1-1",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "During a radical neck dissection for advanced squamous cell carcinoma, a surgeon accidentally transects a nerve lying precisely on the surface of the levator scapulae muscle within the posterior triangle of the neck. Postoperatively, the patient experiences profound weakness in shrugging the ipsilateral shoulder, coupled with a noticeable lateral displacement and winging of the scapula that worsens specifically when attempting to abduct the arm past 90 degrees. What is the precise anatomical pathway of the nerve injured distal to its origin?",
+        "o": [
+          "It courses inferiorly across the posterior triangle, deep to the investing layer of deep cervical fascia and superficial to the levator scapulae and scalenus medius, to terminate in the trapezius.",
+          "It pierces the middle scalene muscle, travels horizontally across the floor of the posterior triangle, and supplies the rhomboid major and minor muscles.",
+          "It descends vertically behind the carotid sheath, crosses anterior to the subclavian artery, and enters the thoracic inlet to innervate the diaphragm.",
+          "It emerges from the upper trunk of the brachial plexus, passes inferior to the clavicle, and supplies the subclavius muscle."
+        ],
+        "a": 0,
+        "x": "The spinal accessory nerve (CN XI) runs across the posterior triangle on the levator scapulae muscle deep to the investing layer of deep cervical fascia before entering the deep surface of the trapezius. Transection here causes trapezius paralysis, manifesting as shoulder drop, inability to elevate the shoulder against resistance, and scapular winging accentuated during arm abduction.",
+        "w": [
+          "The dorsal scapular nerve pierces the middle scalene and supplies the rhomboids and levator scapulae, causing a different pattern of scapular winging where the scapula is displaced laterally and slightly downward, but shoulder elevation is primarily preserved.",
+          "The phrenic nerve descends anterior to the scalenus anterior muscle and supplies the diaphragm, not the trapezius or levator scapulae.",
+          "The nerve to subclavius arises from the upper trunk and does not cross the posterior triangle to innervate scapular stabilizers."
+        ],
+        "id": "agent-hq-52117178963-1-2",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A patient presents with acute thrombosis of the cavernous sinus secondary to a severe facial infection. Magnetic resonance venography confirms the occlusion. Cross-sectional anatomy reveals multiple vital neurovascular structures embedded within the endothelial-lined venous channels. Which specific arrangement of structures is anatomically accurate regarding their traversal through the cavernous sinus from medial to lateral relative to the internal carotid artery?",
+        "o": [
+          "Abducens nerve lies immediately lateral to the internal carotid artery, whereas the oculomotor, trochlear, and ophthalmic nerves are embedded within the lateral dural wall.",
+          "Oculomotor nerve lies medial to the internal carotid artery, while the abducens nerve runs within the superior orbital fissure separate from the lateral wall.",
+          "Maxillary nerve lies within the central venous channel directly superior to the internal carotid artery alongside the trochlear nerve.",
+          "Trochlear and abducens nerves share a common sheath lateral to the internal carotid artery, medial to the ophthalmic division of the trigeminal nerve."
+        ],
+        "a": 0,
+        "x": "Within the cavernous sinus, the internal carotid artery is accompanied by the abducens nerve (CN VI) directly lateral to it inside the venous space. The oculomotor (CN III), trochlear (CN IV), ophthalmic (V1), and maxillary (V2) nerves are embedded within the lateral wall of the sinus, with CN III being most superior and V2 most inferior within that lateral dural layer.",
+        "w": [
+          "The oculomotor nerve is located in the upper part of the lateral dural wall, not medial to the internal carotid artery.",
+          "The maxillary nerve runs through the lower part of the lateral wall of the cavernous sinus and exits via the foramen rotundum; it does not lie superior to the internal carotid artery.",
+          "The trochlear and abducens nerves do not share a common sheath; the trochlear nerve is in the lateral wall while the abducens nerve is intra-cavernous and lies adjacent and lateral to the carotid artery."
+        ],
+        "id": "agent-hq-52117178963-1-3",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A forensic pathologist is examining a transverse cross-section of the mid-forearm at the junction of the upper and middle thirds. A deep penetrating knife wound has cleanly severed a nerve running strictly between the deep flexor muscles (flexor digitorum profundus and flexor pollicis longus) and the interosseous membrane, accompanied by the anterior interosseous artery. Clinically, this nerve lesion spares all cutaneous sensation in the hand but abolishes the ability to perform the 'OK' sign due to specific muscle paralysis. Which motor deficit exclusively defines this cross-sectional injury?",
+        "o": [
+          "Inability to flex the distal phalanx of the thumb and the index finger, along with weakness of the pronator quadratus.",
+          "Paralysis of all lumbricals and interossei muscles leading to a complete claw hand deformity.",
+          "Inability to abduct the thumb and opposition of the thumb accompanied by thenar muscle wasting.",
+          "Loss of flexion at the metacarpophalangeal joints of the medial two fingers with anesthesia over the hypothenar eminence."
+        ],
+        "a": 0,
+        "x": "The anterior interosseous nerve (a branch of the median nerve) travels on the interosseous membrane between the flexor digitorum profundus and flexor pollicis longus. It supplies the flexor pollicis longus, the lateral part of flexor digitorum profundus (index/middle), and the pronator quadratus. Its injury impairs flexion of the thumb IP joint and index DIP joint, preventing the formation of an 'OK' sign (pincer grasp), with zero cutaneous loss.",
+        "w": [
+          "Paralysis of lumbricals and interossei is caused by ulnar nerve injury at the wrist or elbow, resulting in a claw hand, which is distinct from anterior interosseous syndrome.",
+          "Thumb abduction, opposition, and thenar wasting are characteristic of recurrent motor branch lesions of the median nerve at the carpal tunnel, not the anterior interosseous nerve.",
+          "Loss of MCP flexion and hypothenar anesthesia directly point to ulnar nerve pathology rather than anterior interosseous nerve damage."
+        ],
+        "id": "agent-hq-52117178963-1-4",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "During a complex retroperitoneal lymph node dissection, a surgeon identifies the ureter crossing anterior to the common iliac artery bifurcation and meticulously preserves it. However, deep to the peritoneum in this exact anatomical cross-section, a fine nervous network closely applied to the ureter and the branching iliac vessels is damaged. The patient subsequently develops retrograde ejaculation. Which specific autonomic pathway and anatomical landmark are directly responsible for this distinct postsurgical complication?",
+        "o": [
+          "Injury to the superior hypogastric plexus or hypogastric nerves as they course anterior to the aortic bifurcation and common iliac vessels.",
+          "Damage to the sacral splanchnic nerves directly within the obturator fossa inferior to the pelvic brim.",
+          "Transection of the pelvic splanchnic nerves (S2-S4) as they emerge from the anterior sacral foramina.",
+          "Severing of the pudendal nerve as it enters the lesser sciatic foramen after crossing the ischial spine."
+        ],
+        "a": 0,
+        "x": "Retrograde ejaculation following retroperitoneal surgery or aortic bifurcation procedures results from injury to the sympathetic pathways mediating bladder neck closure during emission. The superior hypogastric plexus and its downward continuation as the right and left hypogastric nerves lie precisely in the retroperitoneal tissue anterior to the aortic bifurcation and common iliac vessels, closely related to the medial aspect of the ureters.",
+        "w": [
+          "Sacral splanchnic nerves carry sympathetic fibers to the pelvic plexuses, but the primary master plexus susceptible during high retroperitoneal dissection near the iliac bifurcation is the superior hypogastric/hypogastric nerve network.",
+          "Pelvic splanchnic nerves carry parasympathetic fibers (S2-S4) responsible for erection, not primary sympathetic emission leading to retrograde ejaculation.",
+          "The pudendal nerve carries somatic motor and sensory innervation to the perineum and external genitalia; injury here causes somatic incontinence or perineal anesthesia, not autonomic retrograde ejaculation."
+        ],
+        "id": "agent-hq-52117178963-1-5",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    ]
+  },
+  "original_report": {
+    "status": "blocked",
+    "failure": "Provider HTTP 503",
+    "generated": 5,
+    "screened": 4,
+    "flagged": 1,
+    "unreviewed": 0,
+    "requests": 5,
+    "medical_approval": false,
+    "external_reference_verification": false,
+    "registered_exact_stem_screen": true,
+    "reviews": [
+      {
+        "stage": "blind",
+        "model": "models/gemini-3.1-flash-lite",
+        "author": "models/gemini-3.5-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52117178963-1-1",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The femoral nerve innervates the iliopsoas (hip flexion) and provides sensory supply to the anterior and anteromedial thigh (via intermediate and medial cutaneous nerves of the thigh). The medial leg/foot is supplied by the saphenous nerve (a branch of the femoral), but the prompt notes sensation there is intact. However, given the options, the femoral nerve is the only structure that accounts for the motor and sensory loss described in the thigh.",
+            "reference_hint": "Femoral nerve distribution: L2-L4, innervates the anterior compartment of the thigh."
+          },
+          {
+            "id": "agent-hq-52117178963-1-2",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The accessory nerve (CN XI) traverses the posterior triangle of the neck, superficial to the levator scapulae, and deep to the investing cervical fascia to supply the trapezius. Injury causes shoulder shrug weakness and scapular winging.",
+            "reference_hint": "Anatomy of the posterior triangle: Spinal accessory nerve course."
+          },
+          {
+            "id": "agent-hq-52117178963-1-3",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Within the cavernous sinus, the internal carotid artery is located medially. The abducens nerve (CN VI) runs within the sinus alongside the artery, lateral to it. The oculomotor (CN III), trochlear (CN IV), and ophthalmic (V1) nerves are situated within the lateral dural wall of the sinus.",
+            "reference_hint": "Cross-sectional anatomy of the cavernous sinus."
+          },
+          {
+            "id": "agent-hq-52117178963-1-4",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The anterior interosseous nerve (AIN) runs on the interosseous membrane. It innervates the flexor pollicis longus (thumb distal phalanx flexion), the lateral half of the flexor digitorum profundus (index finger distal phalanx flexion), and the pronator quadratus. Damage leads to inability to form the 'OK' sign.",
+            "reference_hint": "Anterior interosseous nerve palsy."
+          },
+          {
+            "id": "agent-hq-52117178963-1-5",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Retrograde ejaculation following retroperitoneal surgery is classic for damage to the superior hypogastric plexus or the hypogastric nerves, which are located anterior to the aortic/iliac bifurcations and carry sympathetic fibers responsible for closing the bladder neck during ejaculation.",
+            "reference_hint": "Autonomic control of ejaculation and surgery of the retroperitoneum."
+          }
+        ]
+      },
+      {
+        "stage": "critique",
+        "model": "models/gemini-3.1-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52117178963-1-1",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The femoral nerve originates from L2-L4, descends through the psoas major, and exits the psoas compartment. It innervates the iliopsoas and quadriceps. Damage here leads to thigh flexion weakness (iliopsoas) and knee extension weakness (quadriceps), with sensory loss over the anterior thigh. The medial leg is supplied by the saphenous nerve, which can be spared depending on the lesion site, confirming the anatomy.",
+            "reference_hint": "Moore's Clinically Oriented Anatomy"
+          },
+          {
+            "id": "agent-hq-52117178963-1-2",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The spinal accessory nerve (CN XI) is the only nerve in the posterior triangle that lies superficial to the levator scapulae and is covered only by the investing layer of deep cervical fascia. Transection leads to trapezius paralysis, manifesting as the inability to abduct the arm past 90 degrees (trapezius stabilizes the scapula for abduction) and shoulder droop.",
+            "reference_hint": "Gray's Anatomy"
+          },
+          {
+            "id": "agent-hq-52117178963-1-3",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The arrangement of the cavernous sinus is: CN III, IV, V1, and V2 are in the lateral dural wall (superior to inferior order). The internal carotid artery runs through the sinus, and the abducens nerve (CN VI) runs directly lateral to the carotid artery within the venous compartment.",
+            "reference_hint": "Netter's Atlas of Human Anatomy"
+          },
+          {
+            "id": "agent-hq-52117178963-1-4",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The anterior interosseous nerve (AIN) is a pure motor branch of the median nerve. It innervates the FPL, the radial half of the FDP (index/middle), and the pronator quadratus. Its loss causes the 'pincer' or 'OK sign' deficit (inability to flex the DIP of the index and the IP of the thumb). It provides no sensory cutaneous innervation.",
+            "reference_hint": "Clinical Anatomy by Regions (Snell)"
+          },
+          {
+            "id": "agent-hq-52117178963-1-5",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Retrograde ejaculation occurs due to sympathetic failure (failure of the internal urethral sphincter to close). The superior hypogastric plexus and the hypogastric nerves (sympathetic) are located in the retroperitoneal tissue directly anterior to the aortic/iliac bifurcation, making them susceptible during lymph node dissection.",
+            "reference_hint": "Campbell-Walsh-Wein Urology"
+          }
+        ]
+      }
+    ],
+    "screening_decisions": {
+      "agent-hq-52117178963-1-1": [],
+      "agent-hq-52117178963-1-2": [],
+      "agent-hq-52117178963-1-3": [],
+      "agent-hq-52117178963-1-4": [],
+      "agent-hq-52117178963-1-5": [
+        "numeric_options_require_independent_calculation"
+      ]
+    },
+    "subject": "Anatomy",
+    "topic": "Cross-sectional and applied anatomy",
+    "selection": {
+      "method": "provisional_exact_canonical_candidate_counts",
+      "canonical_headings": 177,
+      "selected_candidate_count": 0,
+      "unmapped_unique_items": 1438,
+      "verified_playable_count": null
+    }
+  },
+  "screening_decisions": {
+    "agent-hq-52117178963-1-1": [
+      "incomplete_run_provider_503",
+      "concept_first_and_independent_screen_pending"
+    ],
+    "agent-hq-52117178963-1-2": [
+      "incomplete_run_provider_503",
+      "concept_first_and_independent_screen_pending"
+    ],
+    "agent-hq-52117178963-1-3": [
+      "incomplete_run_provider_503",
+      "concept_first_and_independent_screen_pending"
+    ],
+    "agent-hq-52117178963-1-4": [
+      "incomplete_run_provider_503",
+      "concept_first_and_independent_screen_pending"
+    ],
+    "agent-hq-52117178963-1-5": [
+      "numeric_options_require_independent_calculation",
+      "incomplete_run_provider_503",
+      "concept_first_and_independent_screen_pending"
+    ]
+  },
+  "notes": [
+    "Preserved as a blocked partial checkpoint. The saved report and exact ZIP contain 5 drafts (4 AI-screened without flags, 1 flagged); an earlier log line displayed 10. All 5 are held. No workflow retry or provider call was made.",
+    "ZIP SHA-256 c0a2deb8d21d8a598607e2a641f8d453bf1470e99469817b57aef274d291bd0e. Latest expected 23:53 IST occurrence on 27 December was absent from the queried recent commit results. Cause unknown."
+  ]
+}
