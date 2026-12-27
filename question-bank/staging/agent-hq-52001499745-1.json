@@ -1,0 +1,558 @@
+{
+  "kind": "agent-hq-artifact-v1",
+  "run_id": 52001499745,
+  "attempt": 1,
+  "artifact_id": 17931964780,
+  "source_url": "https://github.com/j3xxx/neet-pg-practice-for-bliss./actions/runs/52001499745/artifacts/17931964780",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "drafts": {
+    "batch_id": "agent-hq-52001499745-1",
+    "subject": "Community Medicine",
+    "topic": "Epidemiology and study designs",
+    "status": "draft",
+    "rights_status": "pending",
+    "permission_verified": false,
+    "medical_review_status": "pending",
+    "questions": [
+      {
+        "q": "A research team plans to investigate the association between a rare occupational toxin exposure and a rare form of angiosarcoma. Given that the outcome occurs in fewer than 0.01% of the population, which methodological approach represents the most efficient study design choice to establish preliminary evidence of this specific etiology?",
+        "o": [
+          "Retrospective cohort study using employee payroll archives",
+          "Case-control study ascertaining exposures after disease diagnosis",
+          "Nested case-control study within a national workforce registry",
+          "Cross-sectional survey of current industrial plant workers"
+        ],
+        "a": 1,
+        "x": "For extremely rare outcomes, a case-control design is the most efficient because it conditions on the outcome status, ensuring an adequate number of cases are studied without requiring massive cohort sizes.",
+        "w": [
+          "A retrospective cohort study would be inefficient and statistically underpowered due to the extreme rarity of the outcome.",
+          "A nested case-control study is typically reserved for situations where biological banking of samples for a large cohort already exists to save assay costs, but a standard case-control is more direct for sparse registry-based rare outcomes.",
+          "A cross-sectional survey cannot establish temporal sequence and suffers from survival bias for rapidly fatal conditions like angiosarcoma."
+        ],
+        "id": "agent-hq-52001499745-1-1",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "An investigator is designing a case-control study to evaluate the relationship between dietary fat intake and breast cancer. To control for the confounding effect of age, the investigator decides to pair each case with a control of the exact same age (± 1 year). What is the primary methodological consequence of this specific design choice?",
+        "o": [
+          "Age can no longer be evaluated as an independent risk factor for breast cancer in the analysis.",
+          "The odds ratio will inherently overestimate the true population risk difference.",
+          "Confounding by all unmeasured lifestyle factors is automatically eliminated.",
+          "Selection bias is permanently prevented at the stage of data collection."
+        ],
+        "a": 0,
+        "x": "Matching on a variable in a case-control study makes the distribution of that variable identical between cases and controls, which precludes the estimation of the matched variable's independent effect on the outcome.",
+        "w": [
+          "Matching does not alter the mathematical relationship of the odds ratio to represent risk differences.",
+          "Matching only controls for the specific variables matched on; it does not control for unmeasured confounders and can even introduce confounding if overmatching occurs.",
+          "Matching actually increases susceptibility to selection bias if the matching process inadvertently selects controls unrepresentative of the source population."
+        ],
+        "id": "agent-hq-52001499745-1-2",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "In a multicenter randomized controlled trial evaluating a surgical intervention versus medical management, the principal investigator wants to ensure that investigators enrolling patients cannot foresee whether the next randomized participant will receive surgery or medication. Which procedure directly achieves this methodological goal?",
+        "o": [
+          "Stratified block randomization administered via a centralized interactive web-response system",
+          "Generating a computer-based random number sequence prior to trial initiation",
+          "Double-blinding the outcome assessors and the treating physicians",
+          "Using a table of random numbers managed by the lead trial statistician"
+        ],
+        "a": 0,
+        "x": "Allocation concealment (preventing foreknowledge of treatment assignment) is specifically guaranteed by utilizing a centralized, third-party system (such as an interactive web-response system) that conceals the assignment sequence until the exact moment of allocation.",
+        "w": [
+          "Generating a random number sequence is randomization, but without secure operational concealment, investigators might decipher the sequence.",
+          "Double-blinding prevents performance and detection bias after allocation, but does not prevent selection bias prior to or during allocation concealment.",
+          "A random number table managed by study staff does not inherently provide real-time operational concealment from enrolling personnel."
+        ],
+        "id": "agent-hq-52001499745-1-3",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A public health agency intends to estimate the current prevalence of chronic kidney disease across a sprawling metropolitan region. To construct an ideal sampling frame, what is the most critical methodological property the chosen list of individuals must possess?",
+        "o": [
+          "It must encompass every single resident without exception or omission.",
+          "It must be completely devoid of any systematic misclassification of disease status.",
+          "It must provide an equal probability of selection for every demographic subgroup.",
+          "It must list individuals in a randomized order to prevent serial correlation."
+        ],
+        "a": 0,
+        "x": "A valid sampling frame should ideally be an exhaustive, comprehensive list of the entire target population to minimize undercoverage bias.",
+        "w": [
+          "Disease status is measured during the study; the sampling frame defines the population, not the clinical findings.",
+          "Equal probability of selection is a property of simple random sampling, not a mandatory feature of the sampling frame itself (which can be stratified).",
+          "Random ordering of a list is unnecessary for constructing an accurate sampling frame."
+        ],
+        "id": "agent-hq-52001499745-1-4",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A clinical trial evaluates a novel oral hypoglycemic agent against a placebo. To ensure that baseline prognostic factors are balanced between the two study arms regardless of known and unknown confounders, which procedural step must be executed?",
+        "o": [
+          "Restriction of the study entry criteria to patients with identical baseline HbA1c levels",
+          "Randomization of the study participants immediately following eligibility confirmation",
+          "Stratified matching of treatment groups during the statistical analysis phase",
+          "Blind adjudication of all clinical endpoint events by an independent committee"
+        ],
+        "a": 1,
+        "x": "Randomization is the only procedural technique capable of simultaneously balancing both known and unknown confounding variables across comparison groups.",
+        "w": [
+          "Restriction eliminates confounding for the restricted variable but limits external validity and does not handle unknown confounders.",
+          "Stratified matching during analysis is an analytical adjustment for confounding, not a procedural method to balance baseline unknowns prior to treatment.",
+          "Blind adjudication prevents ascertainment bias during outcome assessment, not confounding at baseline."
+        ],
+        "id": "agent-hq-52001499745-1-5",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A clinical investigator is designing a diagnostic accuracy study to evaluate a novel serum biomarker for an early-stage malignancy. To avoid spectrum bias, which of the following patient selection strategies must the investigator implement?",
+        "o": [
+          "Enroll consecutive patients presenting with signs and symptoms suspicious for the target condition rather than distinct groups of advanced cases and healthy volunteers",
+          "Ensure that the physicians interpreting the index biomarker are fully blinded to the final consensus reference standard diagnosis",
+          "Select an equal number of disease-positive and disease-negative individuals to artificially stabilize the predictive values",
+          "Perform the reference standard test only on patients who test positive on the novel biomarker to minimize verification bias"
+        ],
+        "a": 0,
+        "x": "Spectrum bias occurs when a diagnostic test is evaluated in patient samples that are not representative of the clinical spectrum seen in practice (e.g., comparing healthy controls to severe cases). Enrolling consecutive patients presenting with diagnostic uncertainty preserves the true disease spectrum.",
+        "w": [
+          "Blinding prevents review bias or incorporation bias, not spectrum bias.",
+          "Artificially forcing a 50-50 disease prevalence alters predictive values and does not correct the underlying spectrum of disease severity.",
+          "Performing the reference standard only on test positives creates verification (workup) bias, which overestimates sensitivity."
+        ],
+        "id": "agent-hq-52001499745-1-6",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A research team evaluates a screening test for a chronic neurological disorder. They observe that as the cutoff threshold for a positive test is raised, the positive predictive value (PPV) of the test increases significantly in a high-prevalence clinical referral center, but the sensitivity drops precipitously. Which underlying epidemiological principle explains this phenomenon?",
+        "o": [
+          "PPV is mathematically dependent on disease prevalence and the test's specificity, whereas sensitivity reflects the inherent true-positive rate independent of threshold-driven false negatives",
+          "Raising the cutoff threshold increases the number of false positives, thereby driving up the proportion of true positives among all screen-positives",
+          "As sensitivity decreases, the false-negative rate increases, which mathematically inflates the denominator of the PPV fraction",
+          "Diagnostic tests operating in high-prevalence settings experience effect modification where specificity automatically increases alongside sensitivity"
+        ],
+        "a": 0,
+        "x": "Positive predictive value is heavily dependent on pre-test probability (prevalence) and test specificity. Raising the cutoff reduces false positives (increasing specificity and PPV) while missing true cases (lowering sensitivity).",
+        "w": [
+          "Raising the cutoff decreases false positives, it does not increase them.",
+          "An increase in false negatives expands the false-negative pool, which does not directly inflate the PPV denominator (which consists of true positives plus false positives).",
+          "Specificity and sensitivity are intrinsic test properties and do not automatically shift based on setting; prevalence affects predictive values, not validity parameters."
+        ],
+        "id": "agent-hq-52001499745-1-7",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A public health surveillance unit monitors an endemic infectious disease through mandatory clinician reporting. Over a three-year period, the local health department launches an educational campaign urging physicians to report all suspected cases immediately. Consequently, the weekly reported case count doubles, yet hospital admissions and laboratory-confirmed severe infections remain entirely flat. This operational artifact best exemplifies which surveillance phenomenon?",
+        "o": [
+          "A change in diagnostic or reporting sensitivity leading to artifactual surveillance inflation without an actual shift in disease incidence",
+          "A classic outbreak surge driven by active cluster investigation and aggressive contact tracing",
+          "An ecological fallacy where aggregated population data mask individual-level clinical improvements",
+          "Lead-time bias caused by earlier detection of asymptomatic carriers through active screening programs"
+        ],
+        "a": 0,
+        "x": "An educational campaign alters reporting behavior, increasing the sensitivity of the passive surveillance system (detection rate) without any change in the true underlying frequency of disease occurrences.",
+        "w": [
+          "An actual outbreak surge would be accompanied by a proportional increase in laboratory confirmations and healthcare utilization.",
+          "Ecological fallacy pertains to drawing causal inferences about individuals from group-level data, which is unrelated to reporting artifacts.",
+          "Lead-time bias refers to apparent survival prolongation due to earlier detection, which applies to screening rather than surveillance reporting artifacts."
+        ],
+        "id": "agent-hq-52001499745-1-8",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "An epidemiologic study investigates the relationship between physical inactivity and metabolic syndrome. The researchers discover that the magnitude of the relative risk associated with physical inactivity varies substantially depending on whether the stratified analysis is run among individuals with or without chronic sleep deprivation, even though sleep deprivation itself is neither a confounder nor an intermediate step on the causal pathway. Which analytical concept does sleep deprivation represent in this context?",
+        "o": [
+          "Effect modification",
+          "Information bias",
+          "Random misclassification",
+          "Publication bias"
+        ],
+        "a": 0,
+        "x": "When the association between an exposure and an outcome differs across strata of a third variable, that third variable is an effect modifier (or interaction term), representing biological or clinical heterogeneity of the effect.",
+        "w": [
+          "Information bias involves measurement errors in exposure or outcome data.",
+          "Random misclassification introduces nondifferential error that typically attenuates measures of association toward the null uniformly across strata.",
+          "Publication bias occurs when study results influence the likelihood of being published, which is a meta-analytic phenomenon."
+        ],
+        "id": "agent-hq-52001499745-1-9",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A pharmaceutical company conducts a prospective cohort study to evaluate the safety profile of a newly marketed biologic agent. To ensure optimal internal validity regarding the ascertainment of the primary clinical outcome, the outcomes adjudication committee must be structured in a specific manner. What is the fundamental methodological requirement for this committee?",
+        "o": [
+          "Adjudicators must evaluate all suspected clinical endpoint events while remaining strictly masked to the participants' specific exposure status",
+          "Adjudicators must be selected exclusively from physicians who participated in the initial patient enrollment phase to maintain clinical context",
+          "Adjudicators must be informed of the study's primary statistical hypothesis to prioritize high-risk events",
+          "Adjudicators must utilize unblinded laboratory logs to cross-verify exposure compliance before confirming event status"
+        ],
+        "a": 0,
+        "x": "Masking (blinding) outcome assessors to exposure status prevents ascertainment (detection) bias, ensuring that the classification of endpoints is not systematically influenced by knowing whether the patient received the drug or placebo.",
+        "w": [
+          "Involving enrollment physicians introduces potential bias if those physicians have preconceived notions about the intervention.",
+          "Knowing the study hypothesis or statistical goals can induce confirmation bias during endpoint classification.",
+          "Unblinding exposure status during adjudication directly undermines the purpose of objective, unbiased endpoint review."
+        ],
+        "id": "agent-hq-52001499745-1-10",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    ]
+  },
+  "original_report": {
+    "status": "complete",
+    "failure": null,
+    "generated": 10,
+    "screened": 7,
+    "flagged": 3,
+    "unreviewed": 0,
+    "requests": 7,
+    "medical_approval": false,
+    "external_reference_verification": false,
+    "registered_exact_stem_screen": true,
+    "reviews": [
+      {
+        "stage": "blind",
+        "model": "models/gemini-3.1-flash-lite",
+        "author": "models/gemini-3.5-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52001499745-1-1",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "For rare outcomes (e.g., <0.01%), cohort studies are inefficient due to the massive sample size required to observe enough cases. A case-control study is the standard design for investigating rare outcomes, as it starts with the diseased individuals and retrospectively examines exposure history.",
+            "reference_hint": "Epidemiology: Study Design for Rare Diseases"
+          },
+          {
+            "id": "agent-hq-52001499745-1-2",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Matching on a variable in a case-control study makes it impossible to assess the independent effect of the matching variable on the outcome, as the matching process forces the distribution of that variable to be the same in both groups.",
+            "reference_hint": "Matching in Case-Control Studies"
+          },
+          {
+            "id": "agent-hq-52001499745-1-3",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Centralized allocation systems (IWRS) combined with randomization techniques ensure 'allocation concealment', which prevents investigators from predicting the next treatment assignment, unlike static lists or pre-generated sequences.",
+            "reference_hint": "Allocation Concealment in Clinical Trials"
+          },
+          {
+            "id": "agent-hq-52001499745-1-4",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "A sampling frame represents the population from which the sample is drawn. Coverage error (undercoverage) occurs when the sampling frame excludes segments of the population, which is the most critical methodological threat to obtaining an unbiased estimate of prevalence.",
+            "reference_hint": "Survey Methodology: Sampling Frames"
+          },
+          {
+            "id": "agent-hq-52001499745-1-5",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Randomization is the only method that effectively balances both known and unknown prognostic factors between treatment groups by removing selection bias in the assignment process.",
+            "reference_hint": "Randomization in Clinical Trials"
+          }
+        ]
+      },
+      {
+        "stage": "critique",
+        "model": "models/gemini-3.1-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52001499745-1-1",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Case-control studies are specifically indicated for rare outcomes, as they allow for the efficient recruitment of cases while selecting controls, avoiding the massive sample sizes required for cohort studies to observe sufficient events.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine; Epidemiology chapter."
+          },
+          {
+            "id": "agent-hq-52001499745-1-2",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Matching on a confounder ensures that the distribution of that variable is constant across both groups, which effectively removes the investigator's ability to measure its independent association with the outcome because the variance is eliminated by design.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine; Confounding and Bias section."
+          },
+          {
+            "id": "agent-hq-52001499745-1-3",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Allocation concealment is the crucial methodological step to prevent selection bias by ensuring that the future treatment assignment is unknown at the point of enrollment; centralized systems effectively prevent subversion of the randomization sequence.",
+            "reference_hint": "Consolidated Standards of Reporting Trials (CONSORT) guidelines; Park's textbook randomization section."
+          },
+          {
+            "id": "agent-hq-52001499745-1-4",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The sampling frame is defined as the list from which the sample is drawn. Coverage error (undercoverage) occurs when the frame does not encompass the entire target population, making comprehensiveness the primary requirement for valid inference to the population.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine; Sampling methods."
+          },
+          {
+            "id": "agent-hq-52001499745-1-5",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Randomization is the gold standard method because it uses chance to allocate treatments, which theoretically distributes both measured and unmeasured prognostic factors (confounders) equally between trial arms, removing systematic differences.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine; Experimental studies and randomized controlled trials."
+          }
+        ]
+      },
+      {
+        "stage": "blind",
+        "model": "models/gemini-3.1-flash-lite",
+        "author": "models/gemini-3.5-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52001499745-1-6",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Spectrum bias occurs when the sample of participants does not represent the full range of disease severity (e.g., only advanced cases vs. healthy controls). Enrolling consecutive patients based on signs/symptoms is the standard method to ensure the study population reflects the intended clinical spectrum.",
+            "reference_hint": "Spectrum bias in diagnostic test evaluation"
+          },
+          {
+            "id": "agent-hq-52001499745-1-7",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "PPV = (Sensitivity * Prevalence) / ((Sensitivity * Prevalence) + ((1 - Specificity) * (1 - Prevalence))). As the threshold is raised, specificity increases and false positives decrease, which increases PPV, while sensitivity inherently drops as false negatives increase.",
+            "reference_hint": "Relationship between threshold, sensitivity, specificity, and predictive values"
+          },
+          {
+            "id": "agent-hq-52001499745-1-8",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The phenomenon describes an increase in recorded cases (surveillance inflation) without a corresponding change in the underlying disease burden (stable hospitalizations/confirmed cases), which is characteristic of improved reporting practices or sensitivity in detection systems.",
+            "reference_hint": "Surveillance artifacts and reporting bias"
+          },
+          {
+            "id": "agent-hq-52001499745-1-9",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Effect modification (or interaction) occurs when the strength or direction of an association between an exposure and an outcome differs across strata of a third variable. It is not a confounder or intermediate in the causal pathway.",
+            "reference_hint": "Concept of effect modification vs. confounding"
+          },
+          {
+            "id": "agent-hq-52001499745-1-10",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Blinding (masking) the adjudication committee to the participant's exposure status is a fundamental methodological requirement to prevent assessment bias, ensuring that the classification of outcomes is objective and not influenced by knowledge of the treatment received.",
+            "reference_hint": "Methodological requirements for outcome adjudication in clinical trials"
+          }
+        ]
+      },
+      {
+        "stage": "critique",
+        "model": "models/gemini-3.1-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52001499745-1-6",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Correct. Consecutive sampling in a representative clinical population avoids the bias introduced by selecting extreme cases (diseased) and healthy controls, which inflates test accuracy measures.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine - Diagnostic Test Evaluation."
+          },
+          {
+            "id": "agent-hq-52001499745-1-7",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Correct. PPV is the ratio of true positives to total positives (TP + FP). Increasing the threshold increases specificity (decreases FPs) and consequently increases PPV, while decreasing sensitivity (increasing FNs).",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine - Screening for disease."
+          },
+          {
+            "id": "agent-hq-52001499745-1-8",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Correct. The situation describes an increase in the sensitivity of the reporting system rather than an actual change in incidence, as evidenced by the lack of change in hard clinical outcomes (hospitalizations/severe cases).",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine - Surveillance systems."
+          },
+          {
+            "id": "agent-hq-52001499745-1-9",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Correct. Effect modification occurs when the strength or direction of an association changes based on the level of a third variable, distinct from confounding.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine - Confounding and interaction."
+          },
+          {
+            "id": "agent-hq-52001499745-1-10",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Correct. Independent, blinded adjudication of endpoints is the gold standard for minimizing ascertainment bias in cohort studies.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine - Study Designs."
+          }
+        ]
+      }
+    ],
+    "screening_decisions": {
+      "agent-hq-52001499745-1-1": [],
+      "agent-hq-52001499745-1-2": [
+        "causal_direction_requires_independent_premise_check"
+      ],
+      "agent-hq-52001499745-1-3": [],
+      "agent-hq-52001499745-1-4": [],
+      "agent-hq-52001499745-1-5": [
+        "numeric_options_require_independent_calculation"
+      ],
+      "agent-hq-52001499745-1-6": [],
+      "agent-hq-52001499745-1-7": [
+        "absolute_or_threshold_claim_requires_independent_check"
+      ],
+      "agent-hq-52001499745-1-8": [],
+      "agent-hq-52001499745-1-9": [],
+      "agent-hq-52001499745-1-10": []
+    }
+  },
+  "screening_decisions": {
+    "agent-hq-52001499745-1-1": [],
+    "agent-hq-52001499745-1-2": [
+      "causal_direction_requires_independent_premise_check"
+    ],
+    "agent-hq-52001499745-1-3": [],
+    "agent-hq-52001499745-1-4": [],
+    "agent-hq-52001499745-1-5": [
+      "numeric_options_require_independent_calculation"
+    ],
+    "agent-hq-52001499745-1-6": [],
+    "agent-hq-52001499745-1-7": [
+      "absolute_or_threshold_claim_requires_independent_check"
+    ],
+    "agent-hq-52001499745-1-8": [],
+    "agent-hq-52001499745-1-9": [],
+    "agent-hq-52001499745-1-10": []
+  },
+  "notes": "AI screening only. No independent reference review, semantic duplicate clearance, or publication authorization; do not register from this record directly."
+}

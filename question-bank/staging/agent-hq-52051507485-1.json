@@ -1,0 +1,577 @@
+{
+  "kind": "agent-hq-artifact-v1",
+  "run_id": 52051507485,
+  "attempt": 1,
+  "artifact_id": 17952133075,
+  "source_url": "https://github.com/j3xxx/neet-pg-practice-for-bliss./actions/runs/52051507485/artifacts/17952133075",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "drafts": {
+    "batch_id": "agent-hq-52051507485-1",
+    "subject": "Anatomy",
+    "topic": "Histology and genetics",
+    "status": "draft",
+    "rights_status": "pending",
+    "permission_verified": false,
+    "medical_review_status": "pending",
+    "questions": [
+      {
+        "q": "A 32-year-old male with a history of recurrent pulmonary infections and infertility undergoes diagnostic workup. Electron microscopy of the nasal respiratory epithelium reveals immotile cilia lacking outer dynein arms. However, further genetic analysis identifies a mutation not in dynein heavy chains, but in a gene encoding a cytoplasmic AAA+ ATPase required for pre-assembly of dynein arms in the cytosol prior to axonal transport. Which specific molecular chaperone complex is defective in this patient?",
+        "o": [
+          "DNAAF1/LRRC50 complex",
+          "COP9 signalosome complex",
+          "TRiC/CCT chaperonin complex",
+          "Proteasome 26S regulatory particle"
+        ],
+        "a": 0,
+        "x": "Primary ciliary dyskinesia (PCD) can be caused by mutations in cytoplasmic dynein axonemal assembly factors (DNAAFs), such as DNAAF1 (LRRC50), which function as molecular chaperones in the cytoplasm to pre-assemble dynein regulatory complexes before they are transported into the cilia.",
+        "w": [
+          "The COP9 signalosome is primarily involved in the deneddylation of cullin-RING ubiquitin ligases, not dynein arm pre-assembly.",
+          "While TRiC/CCT is a major cytosolic chaperonin, it assists in the folding of actins and tubulins rather than serving as the dedicated cytoplasmic assembly factor for axonemal dynein arms.",
+          "The 26S proteasome degrades ubiquitinated proteins and is unrelated to the specific cytoplasmic pre-assembly of ciliary dynein arms."
+        ],
+        "id": "agent-hq-52051507485-1-1",
+        "s": "Anatomy",
+        "t": "Histology and genetics",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "During the examination of a human lymph node histology slide under high-power magnification, a pathologist focuses on the deep cortical (paracortical) zone. Which distinct structural and cellular feature differentiates this region from both the outer cortex and the medullary cords?",
+        "o": [
+          "Presence of high endothelial venules with cuboidal endothelium expressing L-selectin ligands",
+          "Dominance of primary lymphoid follicles rich in follicular dendritic cells and IgM-expressing mature B cells",
+          "Abundance of plasma cells and macrophages organized into irregular branching cords surrounding medullary sinuses",
+          "Network of reticular cells producing dense type I collagen bundles that completely obliterate the interstitial space"
+        ],
+        "a": 0,
+        "x": "The paracortex (deep cortex) is populated mainly by T lymphocytes and interdigitating dendritic cells, and is characterized diagnostically by the presence of high endothelial venules (HEVs) lined by cuboidal cells that express peripheral node addressins (PNAd) to bind L-selectin on naive lymphocytes.",
+        "w": [
+          "Primary lymphoid follicles rich in follicular dendritic cells and mature B cells are characteristic of the outer cortex, not the paracortex.",
+          "Abundant plasma cells and macrophages organized into cords are found in the medulla, not the paracortex.",
+          "Reticular fibers in lymphoid organs are composed primarily of type III collagen (reticulin), not dense type I collagen bundles."
+        ],
+        "id": "agent-hq-52051507485-1-2",
+        "s": "Anatomy",
+        "t": "Histology and genetics",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A research team is studying the structural specialization of the blood-testis barrier in the seminiferous epithelium. They note that the junctions between adjacent Sertoli cells are unique because they combine elements of tight junctions, gap junctions, and basal ectoplasmic specializations. Which cytoskeletal element is uniquely enriched and anchored at these basal ectoplasmic specializations to maintain structural integrity?",
+        "o": [
+          "Actin microfilaments coupled with testis-specific transmembrane adherens junctions",
+          "Vimentin intermediate filaments bundled with desmoplakin-rich desmosomes",
+          "Keratin tonofilaments attached to hemidesmosomes along the basal lamina",
+          "Microtubules organized by a sub-plasmalemmal gamma-tubulin ring complex"
+        ],
+        "a": 0,
+        "x": "Basal ectoplasmic specializations (ES) between adjacent Sertoli cells are unique atypical adherens junctions characterized by an unusual hexagonal packing of actin microfilaments sandwiched between the Sertoli cell plasma membrane and cisternae of endoplasmic reticulum.",
+        "w": [
+          "While vimentin is present in Sertoli cells, the specialized junctions known as ectoplasmic specializations are defined by bundles of actin microfilaments rather than vimentin intermediate filaments.",
+          "Keratin tonofilaments and hemidesmosomes anchor cells to the extracellular matrix (basal lamina), whereas Sertoli-Sertoli basal ES are cell-cell junctions.",
+          "Microtubules provide tracks for intracellular transport and positioning, but are not the structural hallmark anchoring the actin-based ectoplasmic specializations."
+        ],
+        "id": "agent-hq-52051507485-1-3",
+        "s": "Anatomy",
+        "t": "Histology and genetics",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A geneticist evaluates a pedigree exhibiting an unusual pattern of X-linked inheritance where heterozygous females show a wide phenotypic spectrum due to non-random inactivation of one X chromosome. Molecular analysis reveals a balanced X-autosome translocation in the affected grandmother, which was subsequently inherited in an unbalanced state. Which specific chromatin modification is normally responsible for initiating the stable maintenance of the inactive X chromosome (Xi)?",
+        "o": [
+          "Hypermethylation of CpG islands in promoter regions coupled with macroH2A incorporation",
+          "Global histone hyperacetylation mediated by intrinsic histone acetyltransferase activity of Xist RNA",
+          "Extensive phosphorylation of serine residues on core histone H3 tail domains by Aurora kinases",
+          "Depletion of linker histone H1 leading to open chromatin configurations across the entire chromosome"
+        ],
+        "a": 0,
+        "x": "The inactive X chromosome is characterized by epigenetic marks including CpG island hypermethylation, hypoacetylation of histones, methylation of H3K27 and H3K9, and the incorporation of the variant histone macroH2A, which collectively maintain stable transcriptional silencing.",
+        "w": [
+          "Xist RNA recruits repressive complexes that lead to histone deacetylation and methylation, not histone hyperacetylation.",
+          "Histone phosphorylation is typically associated with mitosis, transcriptional activation, or DNA damage responses, not the stable maintenance of heterochromatin on the inactive X.",
+          "Depletion of linker histone H1 would result in open, transcriptionally active chromatin, whereas the inactive X requires dense compaction."
+        ],
+        "id": "agent-hq-52051507485-1-4",
+        "s": "Anatomy",
+        "t": "Histology and genetics",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "During embryological development of the mammalian metanephros, reciprocal induction occurs between the ureteric bud and the metanephric mesenchyme. Histological evaluation of the developing kidney cortex reveals condensing mesenchyme undergoing mesenchymal-to-epithelial transition (MET). Which key transcription factor cascade is intrinsically upregulated within the cap mesenchyme to execute this critical morphological transition into renal vesicles?",
+        "o": [
+          "Upregulation of WT1 and SIX2, followed by induction of PAX2 and WNT4 signaling",
+          "Persistent expression of SNAIL and SLUG driving extracellular matrix remodeling",
+          "Activation of SOX9 and RUNX2 pathways characteristic of chondrogenic differentiation",
+          "Upregulation of Twist and downstream epithelial-to-mesenchymal reprogramming"
+        ],
+        "a": 0,
+        "x": "During metanephric development, cap mesenchyme cells maintain progenitor identity via SIX2 and WT1. Upon induction by the ureteric bud, WNT4 signaling triggers a mesenchymal-to-epithelial transition (MET) mediated by PAX2 to form renal vesicles.",
+        "w": [
+          "SNAIL and SLUG are master regulators of the epithelial-to-mesenchymal transition (EMT), the exact opposite of the required process.",
+          "SOX9 and RUNX2 are critical regulators of chondrogenesis and osteogenesis, not renal metanephric MET.",
+          "Twist is a classic inducer of EMT and is downregulated during the MET events that form the renal tubular epithelium."
+        ],
+        "id": "agent-hq-52051507485-1-5",
+        "s": "Anatomy",
+        "t": "Histology and genetics",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A research group investigates the ultrastructural organization of the glomerular filtration barrier in a murine model. They focus on the specialized foot processes of visceral epithelial cells (podocytes) and identify a unique zipper-like slit diaphragm spanning the filtration slit. Cryo-electron tomography reveals that this structure is composed primarily of nephrin molecules interacting in a homophilic and heterophilic trans-configuration. Which intracellular scaffolding protein directly binds to the cytoplasmic tail of nephrin and links it to the actin cytoskeleton, thereby maintaining podocyte foot process architecture?",
+        "o": [
+          "Neph1",
+          "Podocin",
+          "CD2-associated protein (CD2AP)",
+          "Zonula occludens-1 (ZO-1)"
+        ],
+        "a": 1,
+        "x": "Podocin is a hairpin-like integral membrane protein of the stomatin family localized exclusively to the podocyte slit diaphragm. It directly interacts with the cytoplasmic tail of nephrin and anchors it to the actin cytoskeleton, modulating nephrin signaling and maintaining filtration barrier integrity; mutations in this gene cause congenital nephrotic syndrome of the Finnish type-like phenotypes.",
+        "w": [
+          "Neph1 is another transmembrane protein of the immunoglobulin superfamily found at the slit diaphragm that interacts with nephrin, but it is not the primary hairpin scaffolding protein that directly links nephrin to actin.",
+          "CD2AP is a cytoplasmic adaptor protein that binds to the C-terminus of nephrin and podocin, linking them to the actin cytoskeleton, but it is not the direct intramembrane hairpin partner that anchors nephrin.",
+          "ZO-1 is a tight junction scaffolding protein found in various epithelia, but at the podocyte slit diaphragm (which is a modified adherens/tight junction), it plays a downstream or minor localization role compared to the specialized podocin."
+        ],
+        "id": "agent-hq-52051507485-1-6",
+        "s": "Anatomy",
+        "t": "Histology and genetics",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A geneticist is studying a family affected by an inherited skeletal dysplasia characterized by severe short stature, metaphyseal irregularities, and premature closure of the growth plate. Cytogenetic and molecular analyses reveal a loss-of-function mutation in a gene encoding a specific nuclear envelope protein localized to the inner nuclear membrane. This protein normally binds directly to heterochromatin and A-type lamins, regulating gene expression and chromatin organization. Which specific structural component of the nuclear envelope is mutated in this disorder?",
+        "o": [
+          "Emerin",
+          "Lamin B receptor",
+          "SUN1",
+          "Nucleoporin 153"
+        ],
+        "a": 1,
+        "x": "The Lamin B receptor (LBR) is an inner nuclear membrane protein that binds B-type lamins and heterochromatin protein 1 (HP1), playing a critical role in anchoring peripheral heterochromatin. Mutations in the LBR gene disrupt chromatin organization and nuclear envelope architecture, leading to skeletal dysplasias such as Greenberg dysplasia.",
+        "w": [
+          "Emerin is an inner nuclear membrane protein mutated in X-linked Emery-Dreifuss muscular dystrophy, which primarily affects skeletal muscle and cardiac conduction systems rather than causing severe metaphyseal chondrodysplasia.",
+          "SUN1 is a linker of nucleoskeleton and cytoskeleton (LINC) complex protein that spans the inner nuclear membrane to interact with KASH domain proteins in the perinuclear space, functioning predominantly in nuclear positioning rather than direct heterochromatin tethering via LBR mechanisms.",
+          "Nucleoporin 153 is a component of the nuclear pore complex basket facing the nucleoplasm, involved in nucleocytoplasmic transport and transcriptional regulation, not an inner membrane chromatin anchor."
+        ],
+        "id": "agent-hq-52051507485-1-7",
+        "s": "Anatomy",
+        "t": "Histology and genetics",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "During a histological evaluation of the human exocrine pancreas, a pathologist observes the ultrastructure of the acinar cells. High-power electron microscopy reveals an abundance of polarized organelles, including basal rough endoplasmic reticulum and an apical accumulation of electron-dense storage granules. These zymogen granules undergo regulated exocytosis upon neurohormonal stimulation. Which specific small GTPase family is primarily responsible for the docking and tethering of these secretory vesicles to the apical plasma membrane prior to SNARE-mediated fusion?",
+        "o": [
+          "Rab family",
+          "Rho family",
+          "Ras family",
+          "Arf family"
+        ],
+        "a": 0,
+        "x": "The Rab family of small GTPases (part of the Ras superfamily) acts as master regulators of membrane trafficking, specifically controlling vesicle budding, uncoating, tethering, and docking to target membranes via effector proteins prior to SNARE complex assembly.",
+        "w": [
+          "The Rho family of small GTPases (such as RhoA, Rac1, Cdc42) primarily regulates actin cytoskeletal dynamics, cell motility, and polarity rather than vesicle tethering.",
+          "The Ras family is classically involved in signal transduction cascades regulating cell growth, proliferation, and differentiation through MAPK pathways, not direct secretory vesicle docking.",
+          "The Arf (ADP-ribosylation factor) family is mainly involved in the recruitment of coat proteins (like COPI and clathrin adaptors) during vesicle formation and budding rather than apical target membrane tethering."
+        ],
+        "id": "agent-hq-52051507485-1-8",
+        "s": "Anatomy",
+        "t": "Histology and genetics",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A cell biologist is investigating the mechanisms of intercellular communication within the stratum spinosum of the epidermis. Using freeze-fracture electron microscopy, the investigator identifies numerous intercellular junctions characterized by plaque-like structures on the cytoplasmic face of the plasma membrane. These plaques serve as insertion sites for bundles of intermediate filaments that span across the cytoplasm to mechanically couple adjacent cells. Which specific transmembrane glycoprotein family forms the adhesive extracellular core of these junctions?",
+        "o": [
+          "Cadherins",
+          "Connexins",
+          "Integrins",
+          "Selectins"
+        ],
+        "a": 0,
+        "x": "Desmosons (macula adherentes) are intercellular junctions that provide strong mechanical attachment between adjacent epithelial cells. Their extracellular core consists of calcium-dependent transmembrane glycoproteins belonging to the cadherin family (specifically desmogleins and desmocolins), which interact heterophilically or homophilically across the intercellular space.",
+        "w": [
+          "Connexins are the structural subunits that assemble into hexameric connexons to form gap junctions, which mediate metabolic and electrical coupling rather than mechanical adhesion via intermediate filaments.",
+          "Integrins are transmembrane heterodimers that mediate cell-to-extracellular matrix adhesion (such as in hemidesmosomes anchoring basal keratinocytes to the basement membrane), not cell-to-cell desmosomal adhesion.",
+          "Selectins are vascular cell adhesion molecules involved in leukocyte capture and rolling on endothelial surfaces during inflammation, entirely absent from intercellular junctions of the epidermis."
+        ],
+        "id": "agent-hq-52051507485-1-9",
+        "s": "Anatomy",
+        "t": "Histology and genetics",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A research team studies the molecular architecture of the mammalian inner ear sensory epithelium. They examine the stereocilia of hair cells, which deflect in response to fluid mechanical waves. The core of each stereocilium is densely packed with parallel, highly cross-linked actin filaments. Which specific actin-bundling protein forms tight, parallel arrays with a small interfilament spacing, defining the structural rigidity of the stereocilium core?",
+        "o": [
+          "Fimbrin",
+          "Alpha-actinin",
+          "Filamin",
+          "Spectrin"
+        ],
+        "a": 0,
+        "x": "Fimbrin (also known as plastin-1 in the intestine and stereocilia) is a monomeric actin-bundling protein that contains two actin-binding domains close together, promoting the formation of tight, parallel actin bundles with the same polarity, which is essential for the mechanical rigidity of microvilli and stereocilia.",
+        "w": [
+          "Alpha-actinin is an antiparallel dimmer that forms looser, wider-spaced actin networks typical of stress fibers and the contractile ring, allowing myosin II access.",
+          "Filamin is a large, flexible V-shaped dimer that cross-links actin filaments into orthogonal gel-like networks rather than tight parallel bundles.",
+          "Spectrin forms a flexible, two-dimensional lattice beneath the plasma membrane (especially in erythrocytes and hair cells) to maintain membrane elasticity rather than bundling core microfilaments."
+        ],
+        "id": "agent-hq-52051507485-1-10",
+        "s": "Anatomy",
+        "t": "Histology and genetics",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    ]
+  },
+  "original_report": {
+    "status": "complete",
+    "failure": null,
+    "generated": 10,
+    "screened": 5,
+    "flagged": 5,
+    "unreviewed": 0,
+    "requests": 6,
+    "medical_approval": false,
+    "external_reference_verification": false,
+    "registered_exact_stem_screen": true,
+    "reviews": [
+      {
+        "stage": "blind",
+        "model": "models/gemini-3.1-flash-lite",
+        "author": "models/gemini-3.5-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52051507485-1-1",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The defect described involves pre-assembly of dynein arms in the cytosol. This is the hallmark function of the DNAAF (dynein axonemal assembly factor) proteins, specifically DNAAF1/LRRC50, which form a cytoplasmic chaperone complex required for dynein arm assembly prior to transport into the cilia.",
+            "reference_hint": "Dynein axonemal assembly factors (DNAAFs) / Pre-assembly complex"
+          },
+          {
+            "id": "agent-hq-52051507485-1-2",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The paracortex (deep cortex) of the lymph node is characterized by the presence of high endothelial venules (HEVs) lined by cuboidal endothelium, which facilitate lymphocyte recirculation via L-selectin ligand interactions. The other options describe the cortex (follicles) or the medulla.",
+            "reference_hint": "Histology of lymph node paracortex / High endothelial venules"
+          },
+          {
+            "id": "agent-hq-52051507485-1-3",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Basal ectoplasmic specializations in Sertoli cells are unique actin-based anchoring junctions containing actin microfilaments bundled with specialized junctional proteins like nectins and cadherins, which provide structural stability to the blood-testis barrier.",
+            "reference_hint": "Sertoli cell ectoplasmic specializations / Actin microfilaments"
+          },
+          {
+            "id": "agent-hq-52051507485-1-4",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Inactivated X chromosome (Xi) maintenance involves widespread DNA methylation of CpG islands, silencing of transcription, and the incorporation of the histone variant macroH2A, which stabilizes the heterochromatic state.",
+            "reference_hint": "X-inactivation molecular mechanisms / CpG methylation and macroH2A"
+          },
+          {
+            "id": "agent-hq-52051507485-1-5",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The mesenchymal-to-epithelial transition (MET) in the metanephric mesenchyme is driven by WT1 and SIX2 maintaining the progenitor pool, followed by PAX2 and WNT4 signaling, which triggers the conversion of cap mesenchyme into renal vesicles.",
+            "reference_hint": "Metanephric kidney development / WT1, SIX2, WNT4"
+          }
+        ]
+      },
+      {
+        "stage": "critique",
+        "model": "models/gemini-3.1-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52051507485-1-1",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "DNAAF1 (also known as LRRC50) is a well-established cytoplasmic dynein axonemal assembly factor critical for the pre-assembly of dynein arms. The distractors accurately describe complexes with unrelated primary functions (COP9 in deneddylation, TRiC/CCT in folding structural cytoskeleton like actin/tubulin, and 26S in degradation).",
+            "reference_hint": "PCD genetics and DNAAF protein function."
+          },
+          {
+            "id": "agent-hq-52051507485-1-2",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "High endothelial venules (HEVs) are the defining histological feature of the paracortex. The distractors correctly identify features of the outer cortex (primary follicles/B cells) and the medulla (plasma cells/medullary cords), and accurately refute the reticulin fiber composition (type III vs type I collagen).",
+            "reference_hint": "Lymphoid organ histology."
+          },
+          {
+            "id": "agent-hq-52051507485-1-3",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The basal ectoplasmic specialization is a unique actin-based junction characteristic of Sertoli cells. The explanation accurately differentiates it from other junctional complexes.",
+            "reference_hint": "Testis histology and blood-testis barrier."
+          },
+          {
+            "id": "agent-hq-52051507485-1-4",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The inactive X chromosome (Xi) is hallmarked by heterochromatinization, which includes CpG hypermethylation, histone hypoacetylation, and macroH2A incorporation. The distractors correctly address the mechanism (deacetylation vs acetylation) and chromatin states.",
+            "reference_hint": "X-inactivation genetics/epigenetics."
+          },
+          {
+            "id": "agent-hq-52051507485-1-5",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The MET process in the metanephros is heavily regulated by WT1, SIX2, PAX2, and WNT4. The distractors correctly identify the roles of EMT markers (SNAIL, SLUG, Twist) as antagonistic to the required MET process.",
+            "reference_hint": "Renal development and MET."
+          }
+        ]
+      },
+      {
+        "stage": "blind",
+        "model": "models/gemini-3.1-flash-lite",
+        "author": "models/gemini-3.5-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52051507485-1-6",
+            "answer": 2,
+            "verdict": "pass",
+            "rationale": "CD2-associated protein (CD2AP) is an intracellular scaffolding protein that binds directly to the cytoplasmic tail of nephrin and links it to the actin cytoskeleton in podocytes, essential for the structural integrity of the slit diaphragm.",
+            "reference_hint": "Nephrin interaction with CD2AP and the actin cytoskeleton."
+          },
+          {
+            "id": "agent-hq-52051507485-1-7",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "The Lamin B receptor (LBR) is an inner nuclear membrane protein that binds heterochromatin and lamins. Mutations in LBR are associated with skeletal dysplasias such as Greenberg dysplasia and Pelger-Huët anomaly.",
+            "reference_hint": "Lamin B receptor (LBR) role in chromatin anchoring and skeletal pathology."
+          },
+          {
+            "id": "agent-hq-52051507485-1-8",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Rab GTPases are the primary regulators of vesicle trafficking, including docking and tethering of secretory vesicles (like zymogen granules) to the plasma membrane.",
+            "reference_hint": "Rab GTPase involvement in secretory vesicle docking."
+          },
+          {
+            "id": "agent-hq-52051507485-1-9",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Desmosomes are the junctions in the stratum spinosum that link intermediate filaments between cells; their adhesive extracellular component consists of desmosomal cadherins (desmoglein and desmocollin).",
+            "reference_hint": "Desmosomal adhesion molecules (Cadherin superfamily)."
+          },
+          {
+            "id": "agent-hq-52051507485-1-10",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Fimbrin (plastin) is the specific protein responsible for forming tight, parallel actin bundles with small interfilament spacing in stereocilia, providing mechanical rigidity.",
+            "reference_hint": "Stereocilia actin-bundling proteins."
+          }
+        ]
+      },
+      {
+        "stage": "critique",
+        "model": "models/gemini-3.1-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52051507485-1-6",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Podocin (a stomatin-like protein) forms a complex with nephrin at the slit diaphragm and is critical for linking the nephrin-CD2AP complex to the actin cytoskeleton. The explanation accurately distinguishes it from CD2AP, which serves as a linker protein, and Neph1.",
+            "reference_hint": "Junqueira's Basic Histology, Renal System chapter; Cell Biology of the Slit Diaphragm."
+          },
+          {
+            "id": "agent-hq-52051507485-1-7",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "LBR (Lamin B receptor) is a well-characterized inner nuclear membrane protein that anchors heterochromatin (via HP1) and B-type lamins. Mutations cause Pelger-Huet anomaly and, in more severe contexts, Greenberg skeletal dysplasia.",
+            "reference_hint": "Molecular Biology of the Cell (Alberts); Nuclear envelope structural components."
+          },
+          {
+            "id": "agent-hq-52051507485-1-8",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Rab GTPases are correctly identified as the key regulators of vesicular trafficking, specifically for vesicle docking and tethering, distinguishing them from Rho (cytoskeleton), Ras (signaling), and Arf (budding).",
+            "reference_hint": "Molecular Biology of the Cell (Alberts); Membrane trafficking/exocytosis sections."
+          },
+          {
+            "id": "agent-hq-52051507485-1-9",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Desmosomes are the junctional complexes that link intermediate filaments between adjacent epithelial cells. The adhesive component consists of desmosomal cadherins (desmoglein/desmocollin).",
+            "reference_hint": "Junqueira's Basic Histology, Epithelial Tissue chapter; Desmosome structure."
+          },
+          {
+            "id": "agent-hq-52051507485-1-10",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Fimbrin (plastin-1) is the classic tight-bundling protein in microvilli and stereocilia. The rationale correctly contrasts its tight bundling capability with the looser spacing provided by alpha-actinin.",
+            "reference_hint": "Molecular Biology of the Cell (Alberts); Actin-binding proteins and cytoskeletal organization."
+          }
+        ]
+      }
+    ],
+    "screening_decisions": {
+      "agent-hq-52051507485-1-1": [
+        "numeric_options_require_independent_calculation"
+      ],
+      "agent-hq-52051507485-1-2": [],
+      "agent-hq-52051507485-1-3": [],
+      "agent-hq-52051507485-1-4": [
+        "numeric_options_require_independent_calculation"
+      ],
+      "agent-hq-52051507485-1-5": [
+        "numeric_options_require_independent_calculation"
+      ],
+      "agent-hq-52051507485-1-6": [
+        "review_flag_or_key_disagreement",
+        "numeric_options_require_independent_calculation"
+      ],
+      "agent-hq-52051507485-1-7": [
+        "numeric_options_require_independent_calculation"
+      ],
+      "agent-hq-52051507485-1-8": [],
+      "agent-hq-52051507485-1-9": [],
+      "agent-hq-52051507485-1-10": []
+    },
+    "subject": "Anatomy",
+    "topic": "Histology and genetics",
+    "selection": {
+      "method": "provisional_exact_canonical_candidate_counts",
+      "canonical_headings": 177,
+      "selected_candidate_count": 0,
+      "unmapped_unique_items": 1438,
+      "verified_playable_count": null
+    }
+  },
+  "screening_decisions": {
+    "agent-hq-52051507485-1-1": [
+      "numeric_options_require_independent_calculation"
+    ],
+    "agent-hq-52051507485-1-2": [],
+    "agent-hq-52051507485-1-3": [],
+    "agent-hq-52051507485-1-4": [
+      "numeric_options_require_independent_calculation"
+    ],
+    "agent-hq-52051507485-1-5": [
+      "numeric_options_require_independent_calculation"
+    ],
+    "agent-hq-52051507485-1-6": [
+      "review_flag_or_key_disagreement",
+      "numeric_options_require_independent_calculation"
+    ],
+    "agent-hq-52051507485-1-7": [
+      "numeric_options_require_independent_calculation"
+    ],
+    "agent-hq-52051507485-1-8": [],
+    "agent-hq-52051507485-1-9": [],
+    "agent-hq-52051507485-1-10": []
+  },
+  "notes": "AI screening only; no independent reference review or duplicate clearance; do not register directly."
+}

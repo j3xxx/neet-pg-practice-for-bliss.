@@ -1,0 +1,556 @@
+{
+  "kind": "agent-hq-artifact-v1",
+  "run_id": 52000554538,
+  "attempt": 1,
+  "artifact_id": 17932482084,
+  "source_url": "https://github.com/j3xxx/neet-pg-practice-for-bliss./actions/runs/52000554538/artifacts/17932482084",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "drafts": {
+    "batch_id": "agent-hq-52000554538-1",
+    "subject": "Community Medicine",
+    "topic": "Epidemiology and study designs",
+    "status": "draft",
+    "rights_status": "pending",
+    "permission_verified": false,
+    "medical_review_status": "pending",
+    "questions": [
+      {
+        "q": "A research group plans to investigate the association between a rare, newly identified environmental toxin exposure and a specific neurodegenerative disease that has a latency period of over twenty years. Given that the outcome is rare and the latency is exceptionally long, which methodological approach minimizes both loss to follow-up bias and logistical inefficiency while maintaining high causal validity?",
+        "o": [
+          "A prospective cohort study utilizing biological banking at baseline",
+          "A nested case-control study within an established occupational cohort",
+          "A population-based cross-sectional survey with retrospective biomarker assays",
+          "An unblinded randomized controlled trial of environmental remediation"
+        ],
+        "a": 1,
+        "x": "A nested case-control study is ideal for rare diseases with long latency periods when an established cohort is available, as it dramatically reduces costs and loss to follow-up while avoiding the selection and recall biases inherent in traditional case-control studies.",
+        "w": [
+          "A prospective cohort study would suffer from excessive loss to follow-up and prohibitive costs over a twenty-year latency period for a rare disease.",
+          "A cross-sectional survey cannot establish temporal sequence and is highly susceptible to survival and prevalent case bias.",
+          "An unblinded randomized controlled trial is ethically impossible and practically infeasible for evaluating toxic environmental exposures."
+        ],
+        "id": "agent-hq-52000554538-1-1",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "In an upcoming clinical trial evaluating a surgical intervention versus medical management for chronic back pain, investigators are concerned that recruiting patients from tertiary care centers will introduce a sampling frame mismatch relative to the target population of primary care patients. Which methodological feature best addresses the resulting threat to external validity without compromising internal validity?",
+        "o": [
+          "Strict restriction of inclusion criteria to homogenous clinical profiles",
+          "Stratified random sampling of clinical sites prior to patient enrollment",
+          "Complete blinding of the operating surgeons and outcome assessors",
+          "Implementation of strict allocation concealment via central randomization"
+        ],
+        "a": 1,
+        "x": "Stratified random sampling of clinical sites ensures that the sampling frame adequately represents the heterogeneity of the target population, directly addressing external validity (generalizability).",
+        "w": [
+          "Strict restriction improves internal validity and homogeneity but actively harms external validity by narrowing the spectrum of patients.",
+          "Complete blinding protects against measurement and performance bias, which relates to internal validity, not external validity.",
+          "Allocation concealment prevents selection bias at the point of assignment, securing internal validity rather than external generalizability."
+        ],
+        "id": "agent-hq-52000554538-1-2",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "During the design phase of a matched case-control study investigating the role of dietary nitrosamines in gastric cancer, investigators decide to match cases and controls on age, sex, and socioeconomic status. What is the primary methodological consequence of matching on a variable that is an intermediate step in the causal pathway between exposure and disease?",
+        "o": [
+          "Elimination of confounding by all unmeasured variables",
+          "Overmatching, leading to underestimation of the true exposure effect",
+          "Introduction of Berkson's bias through hospital-based selection",
+          "Enhancement of statistical power beyond standard unmatched designs"
+        ],
+        "a": 1,
+        "x": "Matching on an intermediate variable (mediator) blocks part of the causal pathway being studied, leading to overmatching and biasing the odds ratio toward the null, thereby underestimating the true effect.",
+        "w": [
+          "Matching only controls for the specific variables matched on; it does not control for unmeasured confounders and can actually introduce confounding if improperly done.",
+          "Berkson's bias arises from differential hospital admission rates among cases and controls, not from matching on intermediate variables.",
+          "Matching generally decreases statistical power in case-control studies unless the matched variable is a strong confounder, and overmatching specifically destroys the ability to detect an effect."
+        ],
+        "id": "agent-hq-52000554538-1-3",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "Investigators are conducting a multi-center therapeutic trial for a novel biologic agent. To ensure that the investigators enrolling participants cannot foresee whether the next patient will receive the active drug or placebo, the trial utilizes an interactive web-based response system. Which specific methodological safeguard does this practice primarily enforce?",
+        "o": [
+          "Allocation concealment",
+          "Blinding (Masking)",
+          "Randomization",
+          "Stratification"
+        ],
+        "a": 0,
+        "x": "Allocation concealment refers to the technique used to prevent foreknowledge of treatment assignment up to the exact moment of allocation, which is precisely achieved using centralized interactive web systems.",
+        "w": [
+          "Blinding refers to keeping trial participants, care providers, and assessors unaware of the assigned treatment *after* allocation has occurred.",
+          "Randomization is the process of assigning participants to groups by chance, whereas allocation concealment is about protecting the *sequence* from being known prior to assignment.",
+          "Stratification involves grouping participants by baseline characteristics prior to randomization to ensure balance, not the prevention of foreknowledge."
+        ],
+        "id": "agent-hq-52000554538-1-4",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A public health researcher intends to evaluate the community-level impact of a new multi-faceted school education program on adolescent vaping rates. Because the intervention is delivered at the school level, individual-level randomization is not feasible due to immediate contamination between students within the same classrooms. Which study design represents the most methodologically sound choice for this evaluation?",
+        "o": [
+          "Individual-level randomized controlled trial with robust clustering adjustments",
+          "Non-equivalent control group pretest-posttest quasi-experimental design",
+          "Cluster randomized controlled trial with schools as the unit of assignment",
+          "Unmatched historical control study comparing current schools to past cohorts"
+        ],
+        "a": 2,
+        "x": "When interventions are naturally delivered at a group level and individual randomization risks high contamination, a cluster randomized controlled trial (where intact social units like schools are randomized) is the gold standard design.",
+        "w": [
+          "Individual-level randomization in this scenario would result in severe contamination bias as students in the same school share information.",
+          "A quasi-experimental design lacks randomization and is inherently more susceptible to confounding and selection threats than a cluster randomized trial.",
+          "An unmatched historical control study introduces massive temporal confounding due to secular trends in adolescent behavior over time."
+        ],
+        "id": "agent-hq-52000554538-1-5",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A research team evaluates a newly developed immunodiagnostic assay for an emerging viral pathogen. To ensure the evaluation mirrors real-world clinical application, the test is administered to a consecutive series of patients presenting to the emergency department with acute febrile illness, prior to establishing the definitive reference standard diagnosis. Which methodological feature of this evaluation design is most critical to prevent spectrum bias?",
+        "o": [
+          "Inclusion of healthy volunteers alongside patients with advanced disease",
+          "Masking the reference standard interpreters to the index test result",
+          "Enrollment of an unselected spectrum of patients matching the clinical presentation where the test will ultimately be used",
+          "Standardization of the specimen collection timing relative to symptom onset"
+        ],
+        "a": 2,
+        "x": "Spectrum bias occurs when a diagnostic test is evaluated in patients with far advanced or very mild disease compared to the target population, leading to inflated sensitivity or specificity. Enrolling an unselected consecutive series reflecting the true clinical spectrum at the point of care ensures unbiased validity.",
+        "w": [
+          "Including healthy volunteers alongside severe cases artificially widens the disease spectrum and exaggerates diagnostic accuracy, thereby introducing rather than preventing spectrum bias.",
+          "Masking the reference standard interpreter prevents workup bias or diagnostic review bias, not spectrum bias.",
+          "While timing standardization reduces misclassification, it does not correct for the structural mismatch caused by non-representative disease severity sampling."
+        ],
+        "id": "agent-hq-52000554538-1-6",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "Investigators studying the association between occupational benzene exposure and acute myeloid leukemia note that the magnitude of the relative risk differs substantially between smokers and non-smokers. When stratifying the analysis by smoking status, the stratum-specific risk ratios are identical to each other but different from the crude risk ratio. What fundamental epidemiological phenomenon does this scenario illustrate?",
+        "o": [
+          "Confounding",
+          "Effect modification",
+          "Information bias",
+          "Berkson's bias"
+        ],
+        "a": 1,
+        "x": "Effect modification occurs when the magnitude of the effect of an exposure on an outcome varies across levels of a third variable. Stratum-specific measures remain different from the crude average because the third variable biologically modifies the exposure effect, rather than merely distorting a non-causal association.",
+        "w": [
+          "Confounding is present when stratum-specific measures are homogeneous and differ markedly from the crude measure, which can then be pooled via adjustment.",
+          "Information bias arises from measurement error in variables, leading to misclassification rather than true biological variation in risk ratios across strata.",
+          "Berkson's bias is a selection bias artifact resulting from differential hospital admission rates of cases and controls exposed to specific factors."
+        ],
+        "id": "agent-hq-52000554538-1-7",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A national public health agency implements a syndromic surveillance system that tracks daily over-the-counter sales of antipyretic medications and school absenteeism rates to detect impending influenza outbreaks ahead of traditional laboratory confirmations. What is the primary operational advantage of utilizing syndromic surveillance over traditional indicator-based surveillance in this context?",
+        "o": [
+          "Higher etiological diagnostic specificity for targeted pathogens",
+          "Timely detection of anomalous health events prior to definitive laboratory diagnosis",
+          "Elimination of false-positive alarms caused by non-infectious seasonal anomalies",
+          "Lower administrative costs per confirmed case of infection"
+        ],
+        "a": 1,
+        "x": "Syndromic surveillance utilizes pre-diagnostic health indicators (such as symptoms, sales, or absenteeism) to achieve real-time or early detection of outbreaks before laboratory confirmations are processed, prioritizing sensitivity and speed over diagnostic specificity.",
+        "w": [
+          "Syndromic surveillance inherently trades away etiological specificity for speed and sensitivity.",
+          "The use of non-specific indicators actually increases the frequency of false-positive alarms triggered by other concurrent events (e.g., allergies or unrelated school holidays).",
+          "Due to high data volume and noise reduction requirements, syndromic systems are often computationally and resource-intensive, not necessarily cheaper per confirmed case."
+        ],
+        "id": "agent-hq-52000554538-1-8",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "In a screening program for a chronic metabolic disorder, public health authorities consider lowering the diagnostic threshold (cutoff value) of the continuous serum biomarker used for initial triage. What is the inevitable epidemiological consequence of shifting the screening cutoff downwards in this manner?",
+        "o": [
+          "An increase in both test sensitivity and positive predictive value",
+          "A decrease in test sensitivity accompanied by an increase in specificity",
+          "An increase in false-negative results and a decrease in false-positive results",
+          "An increase in test sensitivity accompanied by a decrease in positive predictive value"
+        ],
+        "a": 3,
+        "x": "Lowering a screening test cutoff captures more true positives (increasing sensitivity) but simultaneously admits more non-diseased individuals as test-positive (increasing false positives), which directly drives down the positive predictive value.",
+        "w": [
+          "While sensitivity increases, positive predictive value falls because the proportion of true positives among all screen-positives decreases as false positives rise.",
+          "Lowering the cutoff increases sensitivity and decreases specificity, which is the exact opposite.",
+          "A lower cutoff captures more diseased individuals (reducing false negatives) while misclassifying more healthy individuals (increasing false positives)."
+        ],
+        "id": "agent-hq-52000554538-1-9",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A clinical epidemiologist designs a diagnostic accuracy study to evaluate a novel salivary biomarker for detecting early-stage periodontal disease. To avoid operational verification bias, which of the following protocols must be strictly enforced during the execution of the study?",
+        "o": [
+          "All patients undergoing the index salivary test must receive the gold standard periodontal examination regardless of their index test result.",
+          "The pathologist evaluating the gold standard biopsy must be informed of the patient's symptom severity score.",
+          "Patients with negative index test results should be excluded from the gold standard assessment to conserve healthcare resources.",
+          "The index test threshold should be adjusted iteratively during the trial based on interim diagnostic yields."
+        ],
+        "a": 0,
+        "x": "Verification bias (or workup bias) occurs when the results of the index test influence whether patients undergo the definitive reference standard. To prevent this, every enrolled participant must receive the reference standard regardless of index test outcome.",
+        "w": [
+          "Informing the reference standard evaluator of clinical scores or index results introduces review or incorporation bias.",
+          "Excluding patients with negative index tests from receiving the reference standard is precisely what causes verification bias by missing false negatives.",
+          "Iteratively adjusting the threshold during the trial invalidates the pre-specified cutoff and introduces severe analytical bias."
+        ],
+        "id": "agent-hq-52000554538-1-10",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Park's Textbook of Preventive and Social Medicine; suggested reference, not independently verified",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    ]
+  },
+  "original_report": {
+    "status": "complete",
+    "failure": null,
+    "generated": 10,
+    "screened": 8,
+    "flagged": 2,
+    "unreviewed": 0,
+    "requests": 6,
+    "medical_approval": false,
+    "external_reference_verification": false,
+    "registered_exact_stem_screen": true,
+    "reviews": [
+      {
+        "stage": "blind",
+        "model": "models/gemini-3.1-flash-lite",
+        "author": "models/gemini-3.5-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52000554538-1-1",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "A nested case-control study is the most efficient design for rare outcomes and long latency periods. By drawing cases and controls from an already established cohort, it minimizes loss to follow-up and logistical costs associated with prospective tracking while maintaining the validity of a cohort-based sampling frame.",
+            "reference_hint": "Nested case-control study design for rare, long-latency outcomes"
+          },
+          {
+            "id": "agent-hq-52000554538-1-2",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Stratified random sampling of clinical sites (e.g., mixing primary and tertiary care centers) helps ensure the study sample is more representative of the target population, thereby improving external validity. Blinding and allocation concealment pertain to internal validity, not the sampling frame mismatch.",
+            "reference_hint": "Generalizability and sampling frame alignment"
+          },
+          {
+            "id": "agent-hq-52000554538-1-3",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Matching on a mediator (an intermediate step in the causal pathway) results in overmatching. This leads to the bias of the measured association toward the null, causing an underestimation of the true exposure effect.",
+            "reference_hint": "Consequences of matching on mediators"
+          },
+          {
+            "id": "agent-hq-52000554538-1-4",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Allocation concealment prevents the anticipation of group assignment by researchers during the enrollment phase. It is distinct from blinding, which occurs after the patient is assigned to a group.",
+            "reference_hint": "Distinction between allocation concealment and blinding"
+          },
+          {
+            "id": "agent-hq-52000554538-1-5",
+            "answer": 2,
+            "verdict": "pass",
+            "rationale": "A cluster randomized controlled trial (CRCT) is the standard method to address contamination when interventions are delivered to groups (schools) rather than individuals, ensuring independence of observations between groups.",
+            "reference_hint": "Cluster randomized design rationale"
+          }
+        ]
+      },
+      {
+        "stage": "critique",
+        "model": "models/gemini-3.1-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52000554538-1-1",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Nested case-control studies efficiently address rare diseases and long latency by using an existing cohort, which minimizes loss to follow-up and logistical costs compared to starting a new long-term prospective study.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine"
+          },
+          {
+            "id": "agent-hq-52000554538-1-2",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Stratifying enrollment by site types (tertiary vs. primary) balances the sampling frame to better reflect the target population's diversity, thereby enhancing external validity without interfering with the trial's internal randomization mechanism.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine"
+          },
+          {
+            "id": "agent-hq-52000554538-1-3",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Overmatching occurs when researchers match on a variable linked to the causal pathway (mediator). This removes variance in the exposure that is associated with the disease, thus biasing the odds ratio toward the null.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine"
+          },
+          {
+            "id": "agent-hq-52000554538-1-4",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Allocation concealment specifically prevents investigators from knowing or manipulating which treatment arm a participant will be assigned to before they are enrolled, distinguishing it from blinding, which occurs post-assignment.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine"
+          },
+          {
+            "id": "agent-hq-52000554538-1-5",
+            "answer": 2,
+            "verdict": "pass",
+            "rationale": "When randomization at the individual level is prone to high contamination (e.g., social influence in schools), cluster randomization maintains the experimental rigor by assigning the intervention at the group level.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine"
+          }
+        ]
+      },
+      {
+        "stage": "blind",
+        "model": "models/gemini-3.1-flash-lite",
+        "author": "models/gemini-3.5-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52000554538-1-6",
+            "answer": 2,
+            "verdict": "pass",
+            "rationale": "Spectrum bias occurs when the test is evaluated only on populations with extreme disease states rather than the intended clinical population. Enrolling an unselected spectrum of patients matching the clinical presentation directly addresses this by ensuring the assay is tested across the full range of disease severity found in real-world clinical practice.",
+            "reference_hint": "Spectrum bias in diagnostic accuracy studies"
+          },
+          {
+            "id": "agent-hq-52000554538-1-7",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The scenario describes a situation where the stratum-specific risk ratios are identical to each other but different from the crude estimate, which is the mathematical definition of confounding. Effect modification (interaction) would occur if the stratum-specific risk ratios differed from each other.",
+            "reference_hint": "Confounding vs effect modification"
+          },
+          {
+            "id": "agent-hq-52000554538-1-8",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Syndromic surveillance utilizes early health indicators (like medication sales) that precede clinical diagnosis and laboratory confirmation, providing a faster, albeit less specific, signal for public health action.",
+            "reference_hint": "Syndromic vs indicator-based surveillance"
+          },
+          {
+            "id": "agent-hq-52000554538-1-9",
+            "answer": 3,
+            "verdict": "pass",
+            "rationale": "Lowering a diagnostic threshold increases sensitivity (more true positives are captured) but also increases false positives. An increase in false positives relative to true positives results in a decrease in the positive predictive value.",
+            "reference_hint": "Diagnostic test threshold trade-offs"
+          },
+          {
+            "id": "agent-hq-52000554538-1-10",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Verification bias (or work-up bias) occurs when the gold standard is only applied to those who test positive on the index test. To avoid this, all patients in the study cohort must undergo the gold standard assessment, regardless of their index test result.",
+            "reference_hint": "Verification bias in diagnostic studies"
+          }
+        ]
+      },
+      {
+        "stage": "critique",
+        "model": "models/gemini-3.1-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52000554538-1-6",
+            "answer": 2,
+            "verdict": "pass",
+            "rationale": "Spectrum bias is best mitigated by ensuring the study population reflects the real-world clinical spectrum (consecutive patients) rather than selecting extreme disease states.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine"
+          },
+          {
+            "id": "agent-hq-52000554538-1-7",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Effect modification is characterized by stratum-specific risk ratios being similar/identical but differing from the crude measure because the effect of exposure truly varies across the strata.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine"
+          },
+          {
+            "id": "agent-hq-52000554538-1-8",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "The core utility of syndromic surveillance is its capacity to detect signals rapidly before laboratory confirmation, accepting lower specificity in exchange for early warning.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine"
+          },
+          {
+            "id": "agent-hq-52000554538-1-9",
+            "answer": 3,
+            "verdict": "pass",
+            "rationale": "Lowering the cutoff increases sensitivity (catching more true positives) at the expense of specificity (increasing false positives), which leads to a decrease in Positive Predictive Value (PPV).",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine"
+          },
+          {
+            "id": "agent-hq-52000554538-1-10",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Verification (workup) bias is specifically addressed by mandating that the reference standard be applied to all patients enrolled in the index test evaluation.",
+            "reference_hint": "Park's Textbook of Preventive and Social Medicine"
+          }
+        ]
+      }
+    ],
+    "screening_decisions": {
+      "agent-hq-52000554538-1-1": [],
+      "agent-hq-52000554538-1-2": [],
+      "agent-hq-52000554538-1-3": [
+        "causal_direction_requires_independent_premise_check"
+      ],
+      "agent-hq-52000554538-1-4": [],
+      "agent-hq-52000554538-1-5": [],
+      "agent-hq-52000554538-1-6": [],
+      "agent-hq-52000554538-1-7": [
+        "review_flag_or_key_disagreement"
+      ],
+      "agent-hq-52000554538-1-8": [],
+      "agent-hq-52000554538-1-9": [],
+      "agent-hq-52000554538-1-10": []
+    }
+  },
+  "screening_decisions": {
+    "agent-hq-52000554538-1-1": [],
+    "agent-hq-52000554538-1-2": [],
+    "agent-hq-52000554538-1-3": [
+      "causal_direction_requires_independent_premise_check"
+    ],
+    "agent-hq-52000554538-1-4": [],
+    "agent-hq-52000554538-1-5": [],
+    "agent-hq-52000554538-1-6": [],
+    "agent-hq-52000554538-1-7": [
+      "review_flag_or_key_disagreement"
+    ],
+    "agent-hq-52000554538-1-8": [],
+    "agent-hq-52000554538-1-9": [
+      "absolute_or_threshold_claim_requires_independent_check"
+    ],
+    "agent-hq-52000554538-1-10": []
+  },
+  "notes": "AI screening only. No independent reference review, semantic duplicate clearance, or publication authorization; do not register from this record directly."
+}
