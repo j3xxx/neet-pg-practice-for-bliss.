@@ -1,0 +1,74 @@
+{
+  "kind": "agent-hq-independent-audit-v1",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "source_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "stage": "independently_screened",
+  "medical_review_status": "pending",
+  "eligible_questions": [],
+  "findings": [
+    {
+      "id": "agent-hq-52001499745-1-6",
+      "decision": "quarantine",
+      "original_answer_index": 0,
+      "learning_objective": "Representative patient selection to reduce spectrum bias in diagnostic accuracy studies",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK98233/table/ch5.t2/",
+      "source_section": "Table 5-2, patient selection and index test domains",
+      "additional_sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC305345/",
+          "section": "Users' guide item 1"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6738935/",
+          "section": "Spectrum bias and partial verification bias"
+        },
+        {
+          "url": "https://www.sbu.se/contentassets/14570b8112c5464cbb2c256c11674025/appendix-4-checklist_assessing_quality_diagnostic_studies_quadas.pdf",
+          "section": "Checklist items 4, 6, 8"
+        }
+      ],
+      "evidence": "A remains best; B addresses review bias, not incorporation; C changes case mix; D causes partial verification and does not justify unconditional direction of bias. Corrected rationale only. A is visibly longest and only direct patient selection strategy without obvious methodological flaws; hard difficulty not met.",
+      "duplicate_scope": "Keyword screen of other nine original candidates in same run only; not exhaustive.",
+      "duplicate_findings": [],
+      "rights": "Original declared, independent provenance not established",
+      "unresolved_checks": [
+        "Other staged runs, registered and embedded bank not compared",
+        "Park and Indian official reference not verified",
+        "Hard-level stem/options redesign required",
+        "Repository validator not run"
+      ],
+      "corrected_candidate": {
+        "q": "A clinical investigator is designing a diagnostic accuracy study to evaluate a novel serum biomarker for an early-stage malignancy. To avoid spectrum bias, which of the following patient selection strategies must the investigator implement?",
+        "o": [
+          "Enroll consecutive patients presenting with signs and symptoms suspicious for the target condition rather than distinct groups of advanced cases and healthy volunteers",
+          "Ensure that the physicians interpreting the index biomarker are fully blinded to the final consensus reference standard diagnosis",
+          "Select an equal number of disease-positive and disease-negative individuals to artificially stabilize the predictive values",
+          "Perform the reference standard test only on patients who test positive on the novel biomarker to minimize verification bias"
+        ],
+        "a": 0,
+        "x": "Recruiting consecutive eligible patients with suspected disease in the intended clinical setting is the best listed strategy to reduce spectrum bias. Comparing advanced cases with healthy volunteers may exaggerate diagnostic performance because mild disease and clinically similar alternative diagnoses are underrepresented. Consecutive recruitment alone does not guarantee representativeness; eligibility and setting also matter.",
+        "w": [
+          "Masking index-test readers to reference results reduces review bias. Incorporation bias instead arises when the index test contributes to the reference diagnosis; masking alone does not remove that dependence.",
+          "Artificially fixing the case fraction changes observed predictive values and does not ensure that disease severity and alternative diagnoses represent the intended clinical population.",
+          "Verifying only index-positive patients introduces partial verification bias. Its magnitude and direction depend on the verification mechanism and analysis; with no verified negatives, ordinary sensitivity and specificity cannot be validly estimated."
+        ],
+        "id": "agent-hq-52001499745-1-6",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "AHRQ Methods Guide for Medical Test Reviews, QUADAS-2 Table 5-2, https://www.ncbi.nlm.nih.gov/books/NBK98233/table/ch5.t2/ ; QUADAS users guide, https://pmc.ncbi.nlm.nih.gov/articles/PMC305345/ ; patient selection and partial verification, https://pmc.ncbi.nlm.nih.gov/articles/PMC6738935/",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    }
+  ]
+}
