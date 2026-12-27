@@ -1,0 +1,82 @@
+{
+  "kind": "agent-hq-independent-audit-v1",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "source_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "stage": "independently_screened",
+  "medical_review_status": "pending",
+  "eligible_questions": [],
+  "findings": [
+    {
+      "id": "agent-hq-52001499745-1-10",
+      "decision": "quarantine",
+      "original_answer_index": 0,
+      "learning_objective": "Distinguish differential outcome classification from confounding and attrition in observational cohorts",
+      "source_url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-25",
+      "source_section": "25.2.3 Information bias",
+      "additional_sources": [
+        {
+          "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08",
+          "section": "8.6 Bias in measurement of the outcome"
+        }
+      ],
+      "evidence": "Original A best but masking reduces rather than guarantees elimination of detection bias; original explanation also invokes placebo without a stated placebo group. Revised vignette isolates differential interpretation with equal imaging schedules. Independently solved A; B and D target baseline confounding, C targets missing follow-up. Revised distractors are more homogeneous but difficulty not independently calibrated.",
+      "duplicate_scope": "Current source batch only, all ten stems inspected; no other batch read in this run.",
+      "duplicate_findings": [
+        {
+          "id": "agent-hq-52001499745-1-3",
+          "relationship": "Related masking concept; not established exact duplicate"
+        },
+        {
+          "id": "agent-hq-52001499745-1-5",
+          "relationship": "Related masking concept; not established exact duplicate"
+        },
+        {
+          "id": "agent-hq-52001499745-1-6",
+          "relationship": "Related masking concept; not established exact duplicate"
+        },
+        {
+          "id": "agent-hq-52001499745-1-8",
+          "relationship": "Related masking concept; not established exact duplicate"
+        }
+      ],
+      "rights": "Original declared; no third-party question copied; provenance not independently established.",
+      "unresolved_checks": [
+        "Other staged runs and registered/embedded semantic duplicate screening",
+        "Park and Indian official reference verification",
+        "Repository validator and difficulty calibration"
+      ],
+      "corrected_candidate": {
+        "q": "In a prospective cohort comparing two biologics, every participant receives identical scheduled imaging. A validation sample establishes equal true rates of inflammatory lung injury in both groups. Radiologists who know the drug exposure classify borderline scans as injury more often in one group. Which change most directly addresses the demonstrated error?",
+        "o": [
+          "Mask radiologists to drug exposure during standardized scan adjudication",
+          "Match participants on baseline pulmonary disease before cohort entry",
+          "Apply inverse probability weights for differential loss to follow-up",
+          "Stratify the analysis by baseline severity of inflammatory disease"
+        ],
+        "a": 0,
+        "x": "The validation findings identify exposure-dependent outcome classification despite equal imaging schedules. Masking readers and applying uniform criteria directly reduces this differential measurement error. It does not guarantee elimination of all detection bias or other biases.",
+        "w": [
+          "Matching addresses baseline differences in prognostic factors, not exposure-dependent interpretation of the same imaging findings.",
+          "Weighting for loss to follow-up addresses selection from missing follow-up under appropriate assumptions; it does not directly correct biased reading of available scans.",
+          "Stratification can address measured confounding or characterize effect modification, but does not directly prevent differential outcome classification."
+        ],
+        "id": "agent-hq-52001499745-1-10",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Cochrane Handbook chapter 25 section 25.2.3 Information bias https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-25 ; chapter 8 section 8.6 https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    }
+  ]
+}
