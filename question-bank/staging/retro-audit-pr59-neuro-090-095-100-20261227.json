@@ -1,0 +1,59 @@
+{
+  "stage": "partial_revision_audit",
+  "pr": 59,
+  "source_path": "question-bank/batches/draft-anatomy-neuroanatomy-pdf-021.json",
+  "source_blob_sha": "07a95d1a1a6fce61bf11df66a6f0c964807bd444",
+  "main_blob_sha": "4107ef02cc31adadb38db90fbd05dac5d505fcb9",
+  "reviewed_original_ids": [
+    "anat-neuro-pdf-090",
+    "anat-neuro-pdf-095",
+    "anat-neuro-pdf-100"
+  ],
+  "eligible_questions": [],
+  "medical_review_status": "pending",
+  "duplicate_scope": "Keyword screening of stems and keyed options across 832 main records: neuroanatomy 100, head-neck 100, owner revision 297, owner distinct pack 335; not exhaustive semantic screening.",
+  "findings": [
+    {
+      "id": "anat-neuro-pdf-090",
+      "answer_index": 2,
+      "decision": "withhold_pending_revision",
+      "evidence": [
+        "https://thea.pt/sites/default/files/documentos/oculopl_stica_2016_small.pdf#page=44 — orbital anatomy, V1 frontal and supraorbital branches"
+      ],
+      "finding": "Key, stem, chapter and provenance unchanged. Revised options mix divisions with terminal branches, giving away the only division; reject this distractor change as written. Retain original homogeneous trigeminal division options or rewrite all options as named branches with keyed supraorbital nerve at index 2, subject to coordinator approval of objective change. Current rationales too short and distractor territories not independently verified. Related anat-revision-cranial-nerves-20261209-55 asks parent frontal nerve rather than division; distinct hierarchical objective, not automatic duplicate."
+    },
+    {
+      "id": "anat-neuro-pdf-095",
+      "answer_index": 1,
+      "decision": "withhold_duplicate",
+      "evidence": [
+        "https://neurosocietyindia.com/wp-content/uploads/2024/05/NSI_Educational_course_study_material.pdf#page=122 — trigeminal nuclear lesions",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6420596/ — trigeminal nuclei anatomy"
+      ],
+      "finding": "Key and metadata unchanged; near-verbatim same objective and answer as owner-pack-anat-pdf-01-161. New solitary nucleus distractor is a different sensory modality but rationale too brief; existing mesencephalic and spinal rationales shortened substantially. Prefer a clinically localized pontine lesion with selective facial tactile deficit if a genuinely distinct objective is needed; do not count both current items as distinct. Direct modality-specific source verification remains incomplete."
+    },
+    {
+      "id": "anat-neuro-pdf-100",
+      "answer_index": 1,
+      "decision": "withhold_pending_revision_and_duplicate_adjudication",
+      "evidence": [
+        "https://eyewiki.aao.org/Cranial_Nerve_4_Palsy — anatomy and clinical presentation",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK406/ — ocular motor nuclei and muscles",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795710/ — ocular motor neuropathies"
+      ],
+      "finding": "Key and metadata unchanged. Clinical pattern supports IV palsy; options more plausible than optic nerve. Inferior division rationale overstates pupil involvement, which is not obligatory. Proposed wrong-option rationales in display order: ['Superior division weakness affects superior rectus and levator, producing impaired elevation and ptosis rather than isolated depression weakness in adduction.','Abducens palsy weakens lateral rectus, producing predominantly horizontal diplopia worse toward the affected side.','Inferior division weakness can affect medial rectus, inferior rectus and inferior oblique, with variable pupillary involvement; the characteristic downgaze and compensatory head tilt pattern favors superior oblique weakness.']. Strong semantic overlap with anat-revision-cranial-nerves-20261209-8 (stairs, adducted downgaze, trochlear palsy); retain original records pending adjudication."
+    }
+  ],
+  "rejected_or_withheld_ids": [
+    "anat-neuro-pdf-090",
+    "anat-neuro-pdf-095",
+    "anat-neuro-pdf-100"
+  ],
+  "unresolved_checks": [
+    "Independent provenance: source references user-provided PDF bank despite original rights metadata; no new clearance",
+    "Full-bank semantic comparison and rejection ledger reconciliation",
+    "Validator and loader checks",
+    "Direct distractor-specific reference verification"
+  ],
+  "next_checkpoint": "Head and neck batch: 002, 007, 009, 011, 024, subject to existing audit ledger."
+}
