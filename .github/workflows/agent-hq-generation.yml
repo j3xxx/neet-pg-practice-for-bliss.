@@ -1,8 +1,5 @@
 name: Agent HQ generation
 on:
-  push:
-    branches: ['agent-hq/coverage-handoff']
-    paths: ['.github/workflows/agent-hq-generation.yml']
   workflow_dispatch:
     inputs:
       confirm_free_project:
@@ -19,7 +16,6 @@ concurrency:
   cancel-in-progress: false
 jobs:
   draft:
-    if: github.event_name != 'push' || (github.event.head_commit.message == 'One-off coverage-aware free-tier validation' && github.run_attempt == 1)
     runs-on: ubuntu-latest
     timeout-minutes: 24
     steps:
@@ -29,9 +25,7 @@ jobs:
           MANUAL_CONFIRMED: ${{ inputs.confirm_free_project }}
           SCHEDULE_CONFIRMED: ${{ vars.AGENT_HQ_FREE_TIER_CONFIRMED }}
         run: |
-          if [ "$EVENT" = push ]; then
-            echo "One-off authorized free-tier branch test."
-          elif [ "$EVENT" = workflow_dispatch ] && [ "$MANUAL_CONFIRMED" = true ]; then
+          if [ "$EVENT" = workflow_dispatch ] && [ "$MANUAL_CONFIRMED" = true ]; then
             echo "Manual free-tier confirmation received."
           elif [ "$EVENT" = schedule ] && [ "$SCHEDULE_CONFIRMED" = yes ]; then
             echo "Scheduled free-tier confirmation received."
