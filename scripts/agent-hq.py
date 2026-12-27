@@ -11,6 +11,21 @@ TOPIC = "Epidemiology and study designs"
 OUT = pathlib.Path("agent-hq-output")
 class Blocked(Exception): pass
 
+EXPLANATION_STANDARD=json.loads((pathlib.Path(__file__).resolve().parents[1]/"question-bank/explanation-standard.json").read_text())
+def explanation_issues(x,w):
+    st=EXPLANATION_STANDARD
+    issues=[]
+    if not isinstance(x,str) or len(x.split())<st["min_correct_words"]: issues.append("correct rationale too brief")
+    lines=[l for l in x.strip().splitlines() if l.strip()] if isinstance(x,str) else []
+    labels=st["sections"]
+    if len(lines)!=len(labels) or any(not line.startswith(label+":") or len(line[len(label)+1:].split())<st["min_section_words"] for label,line in zip(labels,lines)):
+        issues.append("six ordered substantive sections required")
+    if not isinstance(w,list) or len(w)!=3 or any(not isinstance(v,str) or len(v.split())<st["min_distractor_words"] for v in w):
+        issues.append("three substantive distractor rationales required")
+    elif len({v.strip().lower() for v in w})!=3: issues.append("repeated distractor rationale")
+    return issues
+
+
 def save(name, obj):
     OUT.mkdir(exist_ok=True)
     target = OUT / name
@@ -79,6 +94,8 @@ def validate_rows(raw, count, existing, run_id, offset, subject=SUBJECT, topic=T
         if not isinstance(q["q"],str) or len(q["q"].strip())<20 or not isinstance(q["x"],str) or len(q["x"].strip())<30: raise Blocked("Incomplete stem/rationale")
         if not isinstance(q["o"],list) or len(q["o"])!=4 or any(not isinstance(v,str) or not v.strip() for v in q["o"]) or len({norm(v) for v in q["o"]})!=4: raise Blocked("Invalid options")
         if type(q["a"]) is not int or not 0<=q["a"]<=3 or not isinstance(q["w"],list) or len(q["w"])!=3 or any(not isinstance(v,str) or len(v.strip())<10 for v in q["w"]): raise Blocked("Invalid key/distractors")
+        issues=explanation_issues(q["x"],q["w"])
+        if issues: raise Blocked("Explanation quality: "+ "; ".join(issues))
         stem=norm(q["q"])
         if stem in existing: raise Blocked("Exact duplicate stem")
         existing.add(stem)
@@ -167,7 +184,7 @@ def pipeline(client, run_id, existing, subject=SUBJECT, topic=TOPIC, selection=N
         for chunk in range(2):
             prior=[q["q"] for q in drafts]
             focus=("five distinct core mechanisms and applied concepts" if chunk==0 else "five different clinical or mechanistic applications; no repeated learning objectives")
-            prompt=f"""Write exactly 5 original hard NEET PG/INI-CET MCQs on {subject}: {topic}. Focus on {focus}, with one distinct concept per question. Avoid predicting direction of causal bias or numeric answer choices in this pilot. Use stable subject-specific concepts; avoid current treatment recommendations, dosing, and rapidly changing guidelines unless independently verified; no copied or recalled exam content. Require hard PG-level multistep clinical or mechanistic reasoning, no easy or moderate questions. Four plausible similarly styled options with at least two strong distractors; do not force all four to be equally convincing. Avoid obvious elimination and length clues. Return JSON array of objects with exactly q (stem), o (4 distinct strings), a (zero-based index), x (correct rationale), w (3 wrong rationale strings in option order skipping a). Do not invent citations. Avoid duplicating these prior stems: {json.dumps(prior)}"""
+            prompt=f"""Write exactly 5 original hard NEET PG/INI-CET MCQs on {subject}: {topic}. Focus on {focus}, with one distinct concept per question. Avoid predicting direction of causal bias or numeric answer choices in this pilot. Use stable subject-specific concepts; avoid current treatment recommendations, dosing, and rapidly changing guidelines unless independently verified; no copied or recalled exam content. Require hard PG-level multistep clinical or mechanistic reasoning, no easy or moderate questions. Four plausible similarly styled options with at least two strong distractors; do not force all four to be equally convincing. Avoid obvious elimination and length clues. Return JSON array of objects with exactly q (stem), o (4 distinct strings), a (zero-based index), x (correct rationale), w (3 wrong rationale strings in option order skipping a). {EXPLANATION_STANDARD["instruction"]} Avoid duplicating these prior stems: {json.dumps(prior)}"""
             raw,author=client.call(prompt)
             rows=validate_rows(raw,5,existing,run_id,len(drafts),subject,topic)
             drafts.extend(rows); checkpoint()
@@ -176,7 +193,7 @@ def pipeline(client, run_id, existing, subject=SUBJECT, topic=TOPIC, selection=N
             raw,reviewer=client.call("Blindly solve each question, recalculate, check ambiguity and missing premises. "+format_hint+" "+json.dumps(blind),True)
             first=review_index(raw,rows)
             reports.append(dict(stage="blind",model=reviewer,author=author,items=raw)); checkpoint()
-            raw,critic=client.call("Critically audit each keyed answer and EVERY distractor rationale, calculations and difficulty; flag any factual error or weak distractors. "+format_hint+" "+json.dumps(rows),True)
+            raw,critic=client.call("Critically audit each keyed answer and EVERY distractor rationale, calculations and difficulty; flag any factual error, superficial or unsupported section, generic or inaccurate distractor rationale, padding, weak distractors, or missing exam distinction. Apply this explanation standard: "+EXPLANATION_STANDARD["instruction"]+" "+format_hint+" "+json.dumps(rows),True)
             second=review_index(raw,rows)
             reports.append(dict(stage="critique",model=critic,items=raw))
             for q in rows:
