@@ -1,0 +1,79 @@
+{
+  "kind": "agent-hq-independent-audit-v1",
+  "stage": "independently_screened",
+  "input_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-1",
+      "decision": "quarantine",
+      "original_answer_index": 1,
+      "findings": "Case-control is appropriate for rare outcomes, but the stem does not establish availability of a defined cohort or registry; nested case-control is also defensible. Rare exposure alone can favor an exposure-defined cohort. Nested designs are not limited to banked biological samples. Cross-sectional designs do not establish temporal ordering reliably. Corrected candidate below explicitly excludes a defined cohort and specifies incident cases and source-population controls. Independent solution: B, because outcome-based sampling avoids enumerating a huge cohort and the specified registry is unavailable.",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/cancer-environment/php/guidelines/phase-3.html",
+          "section": "Case-control study and cohort study"
+        },
+        {
+          "url": "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html",
+          "section": "Conclusion"
+        }
+      ],
+      "duplicate_scope": {
+        "checked": [
+          "52001499745-1",
+          "52000179940-1",
+          "52000554538-1",
+          "52051507485-1"
+        ],
+        "overlap": [
+          "agent-hq-52000554538-1-1: rare outcome/long latency study-design selection"
+        ],
+        "registered_embedded": "GitHub search for case-control rare disease returned no results; not sufficient to establish absence."
+      },
+      "unresolved": [
+        "Park edition/page and Indian official reference not verified",
+        "registered and embedded semantic comparison incomplete",
+        "validator not executed",
+        "hard-only difficulty and overlap adjudication"
+      ]
+    }
+  ],
+  "corrected_candidates": [
+    {
+      "q": "A regional cancer registry identifies 42 incident hepatic angiosarcoma cases over 15 years. Investigators suspect a historical occupational exposure, but no complete workforce roster or pre-existing cohort exists. Archived job histories can be retrieved for cases and a representative sample of the population that generated them. Which design is most feasible for estimating the exposure–disease association?",
+      "o": [
+        "Retrospective cohort assembled from exposed workers",
+        "Population-based case-control study",
+        "Nested case-control study within a defined cohort",
+        "Cross-sectional survey of surviving workers"
+      ],
+      "a": 1,
+      "x": "A population-based case-control study samples incident cases and controls from the same source population, then compares historical exposure odds. This is efficient for rare outcomes when a complete cohort cannot be enumerated. It estimates an odds ratio rather than directly measuring incidence.",
+      "w": [
+        "A retrospective cohort requires an identifiable population at risk and adequate historical follow-up, which are unavailable here.",
+        "A nested case-control study requires a defined parent cohort from which cases and controls can be sampled; none exists here.",
+        "A cross-sectional survey of survivors measures prevalent disease and exposure and may miss fatal cases or obscure temporal ordering."
+      ],
+      "id": "agent-hq-52001499745-1-1",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "CDC Field Epidemiology Manual, Designing and Conducting Analytic Studies in the Field, Conclusion: https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html; CDC Unusual Cancer Patterns, Phase 3, Case-control study: https://www.cdc.gov/cancer-environment/php/guidelines/phase-3.html; Park reference pending verification.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Agent HQ Gemini",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ],
+  "medical_review_status": "pending",
+  "publication_status": "draft"
+}
