@@ -1,0 +1,33 @@
+{
+  "kind": "agent-hq-release-disposition-v1",
+  "checked_main": "4c704d2e9a736b45acb97623517e2fedbbaff07a",
+  "input_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "audit_path": "question-bank/staging/audited-agent-hq-52001499745-1-q03.json",
+  "audit_blob_sha": "3a080df32ac634fc3715baac78a4c48b52d1c035",
+  "rejected_or_withheld_ids": [
+    "agent-hq-52001499745-1-3"
+  ],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-3",
+      "decision": "withhold_duplicate",
+      "original_answer_index": 0,
+      "canonical_subject": "Community Medicine",
+      "canonical_chapter": "Epidemiology and study designs",
+      "retained_active_id": "draft-0095",
+      "evidence": "Compared the exact staged draft and the registered representative. Both test preventing foreknowledge of upcoming assignments, the allocation-concealment objective. The independent audit also cites answer-length and overlapping distractor concerns. The production-matched loader fixture contains the retained representative and neither Agent HQ draft.",
+      "related_staged_id": "agent-hq-52000554538-1-4",
+      "related_staged_blob_sha": "560ac0413574c3b37d6709014cf111e82d9a1d7a",
+      "related_staged_status": "Pending its own disposition. Exclude from proposed additions until the independent ledger accounts for this overlap."
+    }
+  ],
+  "production_manifest_match": true,
+  "schedule_observation": {
+    "expected_utc": "2026-12-27T06:23:00Z",
+    "observed": "No matching schedule run returned for main, its recent heads or the repaired commit at the time checked. No cause inferred."
+  },
+  "eligible_questions": [],
+  "medical_review_status": "pending",
+  "publication_status": "draft"
+}
