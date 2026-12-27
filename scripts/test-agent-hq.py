@@ -57,6 +57,29 @@ class Tests(unittest.TestCase):
         v=dict(answer=0,verdict="pass",rationale="Reviewer agrees.")
         q=dict(q="What is the inevitable effect of lowering the cutoff?",o=["Increase PPV","Decrease PPV","No effect","Other"],a=0)
         self.assertEqual(hq.screening_reasons(q,v,v),["absolute_or_threshold_claim_requires_independent_check"])
+    def test_inventory_and_selection(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=pathlib.Path(d); (root/"batches").mkdir();(root/"staging").mkdir()
+            (root/"topic-map.json").write_text(json.dumps({"subjects":[{"subject":"Anatomy","topics":["Upper limb","General anatomy and embryology"]},{"subject":"Physiology","topics":["Nerve and muscle"]}]}))
+            (root/"manifest.json").write_text(json.dumps({"batches":[{"path":"question-bank/batches/example.json"}]}))
+            a=dict(id="a1",s="Anatomy",t="Upper limb",q="A unique registered question")
+            duplicate=dict(a,id="a2")
+            unmapped=dict(a,id="a3",t="Alias",q="A question with an unmapped alias")
+            (root/"batches/example.json").write_text(json.dumps({"questions":[a,duplicate,unmapped]}))
+            b=dict(id="b1",s="Physiology",t="Nerve and muscle",q="A staged screened candidate")
+            c=dict(id="b2",s="Anatomy",t="General anatomy and embryology",q="A staged flagged candidate")
+            (root/"staging/agent-hq-1-1.json").write_text(json.dumps({"kind":"agent-hq-artifact-v1","drafts":{"questions":[b,c]},"screening_decisions":{"b1":[],"b2":["flag"]}}))
+            stems,counts,unmapped=hq.inventory(root)
+            self.assertEqual(len(stems),4); self.assertEqual(unmapped,1)
+            self.assertEqual(counts[("Anatomy","Upper limb")],1)
+            self.assertEqual(counts[("Physiology","Nerve and muscle")],1)
+            self.assertEqual(hq.choose_topic(counts,"1-1"),("Anatomy","General anatomy and embryology"))
+    def test_non_psm_pipeline(self):
+        with tempfile.TemporaryDirectory() as d,patch.object(hq,"OUT",pathlib.Path(d)):
+            hq.pipeline(Fake(),"1-1",set(),"Physiology","Nerve and muscle",{"method":"test"})
+            batch=json.loads((pathlib.Path(d)/"drafts.json").read_text())
+            self.assertEqual((batch["subject"],batch["topic"]),("Physiology","Nerve and muscle"))
+            self.assertTrue(all(q["s"]=="Physiology" and q["t"]=="Nerve and muscle" and "Park" not in q["source_reference"] for q in batch["questions"]))
     def test_malformed_review(self):
         with self.assertRaises(hq.Blocked): hq.review_index([{"id":"fake"}],[{"id":"real"}])
 if __name__=="__main__": unittest.main()
