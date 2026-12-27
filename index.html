@@ -644,7 +644,7 @@ body[data-mood-theme] .hero,body[data-mood-theme] .today-focus,body[data-mood-th
 </section>
 <section id="cloudAdminReset" class="panel hidden" style="margin:14px 0 18px;padding:16px;border:1px solid var(--line);border-radius:16px"><div class="eyebrow">ADMIN TOOLS · AUTHORISED ACCOUNT</div><h3 style="margin:5px 0 4px">Reset a study account password 🔐</h3><p style="margin:0 0 10px;color:var(--muted);font-size:12px">Private admin access. This changes the account password directly and does not send an email.</p><div style="display:grid;gap:8px"><input id="adminResetEmail" type="email" autocomplete="off" placeholder="Ponnu's account email" style="background:#0d1520;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px;min-width:0"><input id="adminResetPassword" type="password" autocomplete="new-password" placeholder="New password (at least 8 characters)" style="background:#0d1520;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px;min-width:0"><button class="btn" id="adminResetSubmit" type="button">Set new password</button><p id="adminResetStatus" role="status" style="margin:0;color:var(--muted);font-size:12px"></p></div></section>
 <main class="app">
-<header class="top"><div class="brand"><div class="logo">✚</div><div><h1>PONNU'S NEET PG PRACTICE STUDIO</h1></div></div><div class="top-actions"><div class="pill">✦ YOUR DAILY EDGE</div><div class="profile-wrap" id="profileDetails"><button type="button" class="profile-trigger" id="profileToggle" aria-label="Open your profile" aria-controls="profileMenu" aria-expanded="false"><span class="profile-avatar" id="profileAvatar">👤</span><span class="profile-trigger-label">Profile</span><span class="profile-chevron">⌄</span></button><section class="profile-menu" id="profileMenu" aria-label="Your profile and quick access"><div class="profile-menu-head"><div class="profile-avatar large" id="profileMenuAvatar">P</div><div class="profile-identity"><strong id="profileMenuName">Ponnu</strong><span id="profileMenuEmail">Your study account</span><small id="profileMenuStatus">Cloud profile</small></div></div><div class="profile-mini-stats"><div><strong id="profileQuestions">0</strong><span>Attempted</span></div><div><strong id="profileAccuracy">0%</strong><span>Accuracy</span></div><div><strong id="profileBookmarks">0</strong><span>Saved</span></div></div><div class="profile-menu-label">QUICK ACCESS</div><div class="profile-links"><button type="button" data-profile-view="progress"><span>📊</span>Study progress</button><button type="button" data-profile-view="bookmarks"><span>⭐</span>Bookmarks</button><button type="button" data-profile-view="mistakes"><span>📝</span>Mistake notebook</button><button type="button" data-profile-view="planner"><span>📅</span>Study planner</button><button type="button" data-profile-view="flashlib"><span>🗂️</span>Flashcard library</button><button type="button" data-profile-view="review"><span>🔁</span>Revision due</button><button type="button" data-profile-view="mock"><span>⏱️</span>Mock exam</button><button type="button" data-profile-view="cases"><span>🩺</span>Clinical cases</button><button type="button" data-profile-view="coach"><span>🧠</span>Performance coach</button><button type="button" data-profile-view="challenge"><span>⚡</span>Daily 20</button></div><div class="profile-menu-footer"><span>☁️ Progress syncs to this account</span><button type="button" id="profileSignOut">Sign out</button></div></section></div></div></div></header>
+<header class="top"><div class="brand"><div class="logo">✚</div><div><h1>Ponnu’s NEET PG Practice Studio</h1></div></div><div class="top-actions"><div class="pill">✦ YOUR DAILY EDGE</div><div class="profile-wrap" id="profileDetails"><button type="button" class="profile-trigger" id="profileToggle" aria-label="Open your profile" aria-controls="profileMenu" aria-expanded="false"><span class="profile-avatar" id="profileAvatar">👤</span><span class="profile-trigger-label">Profile</span><span class="profile-chevron">⌄</span></button><section class="profile-menu" id="profileMenu" aria-label="Your profile and quick access"><div class="profile-menu-head"><div class="profile-avatar large" id="profileMenuAvatar">P</div><div class="profile-identity"><strong id="profileMenuName">Ponnu</strong><span id="profileMenuEmail">Your study account</span><small id="profileMenuStatus">Cloud profile</small></div></div><div class="profile-mini-stats"><div><strong id="profileQuestions">0</strong><span>Attempted</span></div><div><strong id="profileAccuracy">0%</strong><span>Accuracy</span></div><div><strong id="profileBookmarks">0</strong><span>Saved</span></div></div><div class="profile-menu-label">QUICK ACCESS</div><div class="profile-links"><button type="button" data-profile-view="progress"><span>📊</span>Study progress</button><button type="button" data-profile-view="bookmarks"><span>⭐</span>Bookmarks</button><button type="button" data-profile-view="mistakes"><span>📝</span>Mistake notebook</button><button type="button" data-profile-view="planner"><span>📅</span>Study planner</button><button type="button" data-profile-view="flashlib"><span>🗂️</span>Flashcard library</button><button type="button" data-profile-view="review"><span>🔁</span>Revision due</button><button type="button" data-profile-view="mock"><span>⏱️</span>Mock exam</button><button type="button" data-profile-view="cases"><span>🩺</span>Clinical cases</button><button type="button" data-profile-view="coach"><span>🧠</span>Performance coach</button><button type="button" data-profile-view="challenge"><span>⚡</span>Daily 20</button></div><div class="profile-menu-footer"><span>☁️ Progress syncs to this account</span><button type="button" id="profileSignOut">Sign out</button></div></section></div></div></div></header>
 
 <section class="welcome-strip"><h2 id="welcomeGreeting">Good morning, Ponnu ☀️</h2></section>
  <section class="home-reminders" aria-label="Daily encouragement and study reminders">
@@ -659,7 +659,7 @@ body[data-mood-theme] .hero,body[data-mood-theme] .today-focus,body[data-mood-th
   <div class="focus-side"><span class="focus-side-icon">🩺</span><b>Clinical Case Challenge</b><small>Reasoning · Diagnosis · Management</small><span class="focus-side-arrow">↗</span></div>
 </section>
 <section class="mood-home" id="moodHomeCard"><div><div class="eyebrow">A MOMENT FOR YOU</div><strong id="moodHomeTitle">How are you feeling today?</strong><p id="moodHomeText">Your study plan can wait a moment. Check in with yourself first.</p></div><button class="btn secondary" id="moodOpen" type="button">Daily check-in 💛</button></section>
-<section class="stats"><div class="stat"><strong id="attempted">0</strong><span>QUESTIONS ATTEMPTED</span></div><div class="stat"><strong id="accuracy">0%</strong><span>OVERALL ACCURACY</span></div><div class="stat"><strong id="bookmarks">0</strong><span>BOOKMARKED</span></div><div class="stat"><strong id="mistakes">0</strong><span>MISTAKE NOTEBOOK</span></div></section>
+<section class="stats"><div class="stat"><strong id="attempted">0</strong><span>Questions attempted</span></div><div class="stat"><strong id="accuracy">0%</strong><span>Overall accuracy</span></div><div class="stat"><strong id="bookmarks">0</strong><span>Bookmarked</span></div><div class="stat"><strong id="mistakes">0</strong><span>Mistake notebook</span></div></section>
 <nav class="tabs"><button class="tab active" data-view="practice">Practice</button><button class="tab" data-view="challenge">Daily 20</button><button class="tab" data-view="planner">Study planner 📅</button><button class="tab" data-view="roadmap">Smart roadmap 🧭</button><button class="tab" data-view="flashlib">Flashcard library 🃏 <span id="flashDueCount"></span></button><button class="tab" data-view="bookmarks">Bookmarks</button><button class="tab" data-view="mistakes">Mistake notebook</button><button class="tab" data-view="review">Review due <span id="reviewDueCount"></span></button><button class="tab" data-view="mock">Mock exam 📝</button><button class="tab" data-view="progress">Progress</button><button class="tab" data-view="coach">Performance coach 🧠</button><button class="tab" data-view="cases">Clinical cases 🩺</button><button class="tab" data-view="explore">Study tools ✨</button></nav>
 <div class="layout"><section class="panel" id="mainPanel">
 <div id="practiceView"><div class="filters"><select id="exam"><option value="all">All exams</option><option>NEET PG</option><option>INI-CET</option></select><select id="subjectFilter"><option value="all">All subjects</option></select><select id="topicFilter"><option value="all">All topics</option></select><select id="difficulty"><option value="all">All levels</option><option>Easy</option><option>Moderate</option><option>Hard</option></select><input class="search" id="search" placeholder="Search topic or keyword"></div><div id="topicOverview" class="study-note" aria-live="polite"></div>
@@ -704,7 +704,7 @@ body[data-mood-theme] .hero,body[data-mood-theme] .today-focus,body[data-mood-th
 </div><div id="homeStudyDetail" class="home-study-detail hidden"></div>
 </section>
 <div class="foot">Question labels are kept honest: original practice questions are not presented as official PYQs. Your progress is saved on this device and backed up to your account when cloud sync is connected.</div>
-</main><nav class="mobile-dock" aria-label="Quick navigation"><button type="button" data-dock-home><span class="dock-icon">⌂</span><span>Home</span></button><button type="button" data-dock-view="practice"><span class="dock-icon">✧</span><span>Practice</span></button><button type="button" data-dock-view="cases"><span class="dock-icon">🩺</span><span>Cases</span></button><button type="button" data-dock-view="roadmap"><span class="dock-icon">◷</span><span>Roadmap</span></button></nav><script>
+</main><nav class="mobile-dock" aria-label="Quick navigation"><button type="button" data-dock-home><span class="dock-icon">⌂</span><span>Home</span></button><button type="button" data-dock-view="practice"><span class="dock-icon">✧</span><span>Practice</span></button><button type="button" data-dock-view="cases"><span class="dock-icon">✚</span><span>Cases</span></button><button type="button" data-dock-view="roadmap"><span class="dock-icon">◷</span><span>Roadmap</span></button></nav><script>
 const subjects=["Anatomy","Physiology","Biochemistry","Pathology","Pharmacology","Microbiology","Forensic Medicine","Community Medicine","ENT","Ophthalmology","Medicine","Surgery","Obstetrics & Gynaecology","Paediatrics","Orthopaedics","Dermatology","Psychiatry","Anaesthesia","Radiology"];
 let bank=[
 { id:1,s:"Anatomy",t:"Neuroanatomy",d:"Moderate",e:["NEET PG","INI-CET"],q:"A patient has loss of vibration and proprioception on the right side below the level of a spinal cord lesion. Which tract is most likely affected?",o:["Right lateral spinothalamic tract","Right fasciculus gracilis/cuneatus","Left dorsal spinocerebellar tract","Left corticospinal tract"],a:1,x:"The dorsal column–medial lemniscus pathway carries vibration, fine touch and conscious proprioception. Fibres ascend ipsilaterally in the spinal cord and decussate in the caudal medulla. A right-sided cord lesion therefore causes ipsilateral loss below the lesion.",w:["The lateral spinothalamic tract carries pain and temperature and crosses within the spinal cord.","The dorsal spinocerebellar tract carries unconscious proprioception.","The corticospinal tract is primarily motor."]},
@@ -1366,6 +1366,7 @@ function next(){
 function setView(v,practiceSize=null,reviewQuestion=null){
  clearPracticeCountdown();view=v;
  const home=v==="home";
+  const homeDock=document.querySelector("[data-dock-home]");if(homeDock){homeDock.classList.toggle("active",home);if(home)homeDock.setAttribute("aria-current","page");else homeDock.removeAttribute("aria-current");}
  document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.view===v));
  const dashboard=document.getElementById("blissDashboard"),hero=document.querySelector(".hero"),welcome=document.querySelector(".welcome-strip"),welcomeShell=document.querySelector(".ponnu-welcome-glass"),tabs=document.querySelector(".tabs"),main=document.getElementById("mainPanel");
  if(dashboard)dashboard.classList.toggle("hidden",!home);
@@ -1384,7 +1385,7 @@ function setView(v,practiceSize=null,reviewQuestion=null){
    const bar=document.createElement("div");
    bar.className="workspace-pagebar";
    bar.id="workspaceBack";
-   bar.innerHTML='<button type="button" data-workspace-home>← Home</button><span>BLISS WORKSPACE</span>';
+   bar.innerHTML='<button type="button" data-workspace-home>← Home</button><span>Study workspace</span>';
    main.insertBefore(bar,main.firstChild);
    bar.querySelector("[data-workspace-home]").addEventListener("click",()=>setView("home"));
  }
@@ -2615,13 +2616,13 @@ body{background:#111113;color:#f6f5f8}
   dashboard.id="blissDashboard";
   dashboard.setAttribute("aria-label","Personal study dashboard");
   dashboard.innerHTML=
-    '<div class="bd-head"><div><div class="bd-kicker">YOUR STUDY SPACE</div><h2 id="bdGreeting">A little progress goes a long way ✨</h2><p id="bdSubline">Your learning, priorities and next steps in one place.</p></div><div class="bd-date" id="bdDate"></div></div>'+
+    '<div class="bd-head"><div><div class="bd-kicker">YOUR STUDY SPACE</div><h2 id="bdGreeting">A little progress goes a long way ✨</h2><p id="bdSubline">Your learning, priorities and next steps in one place.</p></div></div>'+
     '<div id="bdMoodSlot"></div>'+
     '<section class="bd-workspace" aria-labelledby="studyTodayTitle">'+
-      '<div class="bd-workspace-head"><h3 id="studyTodayTitle">Study today</h3></div>'+
+      '<div class="bd-workspace-head"><h3 id="studyTodayTitle">Your study plan</h3><span class="journal-date" id="bdDate"></span></div>'+
       '<div class="study-feature">'+
         '<button class="study-practice" type="button" data-bd-action="practice">'+
-          '<span class="study-practice-title">Practice<br>by chapter</span>'+
+          '<span class="study-practice-title">Practice by chapter</span><span class="journal-practice-desc">Choose your subject and chapter, then work through a focused set.</span>'+
           '<span class="study-deck" aria-hidden="true"><i></i><i></i><i></i></span>'+
           '<span class="study-practice-ticket"><span>Start practising</span><span aria-hidden="true">↗</span></span>'+
         '</button>'+
@@ -2647,7 +2648,7 @@ body{background:#111113;color:#f6f5f8}
   const stats=document.querySelector(".stats");
   const statsSlot=dashboard.querySelector("#bdStatsSlot");
   if(stats)statsSlot.appendChild(stats);
-  if(mood)statsSlot.after(mood);
+  if(mood)dashboard.querySelector(".bd-tools-grid").after(mood);
 
   const pad=n=>String(n).padStart(2,"0");
   const dateKey=()=>{const d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());};
@@ -3602,12 +3603,218 @@ body.auth-ready #blissAiLauncher{bottom:calc(82px + env(safe-area-inset-bottom))
 #blissDashboard .ponnu-buddy{display:flex;align-items:center;gap:14px;background:#faf3ee;color:#493c47;border-radius:22px;padding:20px;margin:14px 0;overflow:hidden}
 .ponnu-buddy-copy{flex:1;min-width:0}.ponnu-buddy-copy small{font-size:10px;letter-spacing:.12em;color:#a36e85}.ponnu-buddy-copy h3{font-size:clamp(19px,5vw,27px);line-height:1.2;margin:9px 0;font-weight:600;color:#493c47}.ponnu-buddy-copy p{font-size:13px;color:#897780;margin:0}.ponnu-buddy svg{width:112px;max-width:38%;overflow:visible;flex-shrink:0}.buddy-tail{transform-origin:105px 94px;animation:buddyWag 3s ease-in-out infinite}.buddy-eyes{transform-origin:60px 49px;animation:buddyBlink 6s infinite}.ponnu-buddy[data-state="happy"] svg{animation:buddyHop .6s ease-in-out 2}.ponnu-buddy[data-state="sleep"] .buddy-eyes{animation:none;transform:scaleY(.1)}@keyframes buddyWag{50%{transform:rotate(12deg)}}@keyframes buddyBlink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.1)}}@keyframes buddyHop{50%{transform:translateY(-8px)}}@media(prefers-reduced-motion:reduce){.ponnu-buddy *{animation:none!important}}
 </style><script>
-(()=>{function mount(){const d=document.getElementById("blissDashboard");if(!d||d.querySelector(".ponnu-buddy"))return;const card=document.createElement("section");card.className="ponnu-buddy";card.innerHTML='<div class="ponnu-buddy-copy"><small>YOUR LITTLE STUDY BUDDY</small><h3>Ready when you are, Ponnu.</h3><p>One chapter at a time. ♡</p></div><svg viewBox="0 0 132 132" role="img" aria-label="Black cat reading a pink book"><ellipse cx="66" cy="119" rx="53" ry="6" fill="#e8d9dc"/><path class="buddy-tail" d="M96 96 Q127 94 119 65" stroke="#38333e" stroke-width="12" fill="none" stroke-linecap="round"/><ellipse cx="65" cy="87" rx="33" ry="28" fill="#38333e"/><path d="M29 42 L25 10 Q45 15 51 30 L81 30 Q94 14 108 10 L104 43 Z" fill="#38333e"/><path d="M33 22 L35 37 L46 30 M99 22 L96 37 L86 30" fill="#d4a1b6"/><ellipse cx="66" cy="51" rx="39" ry="33" fill="#38333e"/><g class="buddy-eyes" fill="#e9d18c"><ellipse cx="51" cy="48" rx="7" ry="10"/><ellipse cx="82" cy="48" rx="7" ry="10"/><ellipse cx="51" cy="48" rx="2" ry="8" fill="#38333e"/><ellipse cx="82" cy="48" rx="2" ry="8" fill="#38333e"/></g><path d="M62 60 Q66 56 70 60 L66 64Z" fill="#d4a1b6"/><path d="M56 67 Q61 73 66 64 Q71 73 76 67" stroke="#d4a1b6" stroke-width="1.8" fill="none"/><path d="M16 89 Q42 85 66 100 Q91 85 116 89 L109 118 Q86 113 66 124 Q43 113 23 118Z" fill="#d99ab6" stroke="#a56e89" stroke-width="2"/><path d="M66 100V124 M29 97L55 106 M29 104L55 113 M77 106L103 97 M77 113L103 104" stroke="#f8e5ee" stroke-width="2" fill="none"/></svg>';const head=d.querySelector(".bd-head");if(head)head.after(card);else d.prepend(card);let last=null;function update(){const n=Number(document.getElementById("attempted")?.textContent?.replace(/[^0-9]/g,"")||0);const h=new Date().getHours();const state=last!==null&&n>last?"happy":h>=23||h<5?"sleep":"study";last=n;card.dataset.state=state;card.querySelector("h3").textContent=state==="happy"?"Look at you go, Ponnu!":state==="sleep"?"Rest is important too.":"Ready when you are, Ponnu."; }update();setInterval(update,5000);}mount();const observer=new MutationObserver(()=>{mount();if(document.querySelector(".ponnu-buddy"))observer.disconnect()});if(!document.querySelector(".ponnu-buddy"))observer.observe(document.body,{childList:true,subtree:true});})();
+(()=>{function mount(){const d=document.getElementById("blissDashboard");if(!d||d.querySelector(".ponnu-buddy"))return;const card=document.createElement("section");card.className="ponnu-buddy";card.innerHTML='<div class="ponnu-buddy-copy"><small>YOUR LITTLE STUDY BUDDY</small><h3>Ready when you are, Ponnu.</h3><p>One chapter at a time. ♡</p></div><svg viewBox="0 0 132 132" role="img" aria-label="Black cat reading a pink book"><ellipse cx="66" cy="119" rx="53" ry="6" fill="#e8d9dc"/><path class="buddy-tail" d="M96 96 Q127 94 119 65" stroke="#38333e" stroke-width="12" fill="none" stroke-linecap="round"/><ellipse cx="65" cy="87" rx="33" ry="28" fill="#38333e"/><path d="M29 42 L25 10 Q45 15 51 30 L81 30 Q94 14 108 10 L104 43 Z" fill="#38333e"/><path d="M33 22 L35 37 L46 30 M99 22 L96 37 L86 30" fill="#d4a1b6"/><ellipse cx="66" cy="51" rx="39" ry="33" fill="#38333e"/><g class="buddy-eyes" fill="#e9d18c"><ellipse cx="51" cy="48" rx="7" ry="10"/><ellipse cx="82" cy="48" rx="7" ry="10"/><ellipse cx="51" cy="48" rx="2" ry="8" fill="#38333e"/><ellipse cx="82" cy="48" rx="2" ry="8" fill="#38333e"/></g><path d="M62 60 Q66 56 70 60 L66 64Z" fill="#d4a1b6"/><path d="M56 67 Q61 73 66 64 Q71 73 76 67" stroke="#d4a1b6" stroke-width="1.8" fill="none"/><path d="M16 89 Q42 85 66 100 Q91 85 116 89 L109 118 Q86 113 66 124 Q43 113 23 118Z" fill="#d99ab6" stroke="#a56e89" stroke-width="2"/><path d="M66 100V124 M29 97L55 106 M29 104L55 113 M77 106L103 97 M77 113L103 104" stroke="#f8e5ee" stroke-width="2" fill="none"/></svg>';const tools=d.querySelector(".bd-tools-grid");if(tools)tools.after(card);else d.append(card);let last=null;function update(){const n=Number(document.getElementById("attempted")?.textContent?.replace(/[^0-9]/g,"")||0);const h=new Date().getHours();const state=last!==null&&n>last?"happy":h>=23||h<5?"sleep":"study";last=n;card.dataset.state=state;card.querySelector("h3").textContent=state==="happy"?"Look at you go, Ponnu!":state==="sleep"?"Rest is important too.":"Ready when you are, Ponnu."; }update();setInterval(update,5000);}mount();const observer=new MutationObserver(()=>{mount();if(document.querySelector(".ponnu-buddy"))observer.disconnect()});if(!document.querySelector(".ponnu-buddy"))observer.observe(document.body,{childList:true,subtree:true});})();
 </script>
 <style>
 #blissDashboard .ponnu-goals{background:#f8eaf0;color:#503d48;border-radius:22px;padding:20px;margin:14px 0} .ponnu-goals header{display:flex;justify-content:space-between;align-items:center;gap:12px}.ponnu-goals small{color:#956d80;letter-spacing:.1em;font-size:10px}.ponnu-goals h3{color:#503d48;font-size:24px;margin:5px 0 12px}.ponnu-goals-ring{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;flex:none;background:conic-gradient(#b27b98 var(--done),#e6d1dc 0)}.ponnu-goals-ring b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#f8eaf0;font-size:13px}.ponnu-goals label{display:flex;gap:10px;align-items:center;padding:9px 0;font-size:14px;cursor:pointer}.ponnu-goals input{accent-color:#96647e;width:20px;height:20px;flex:none}.ponnu-goals input:checked+span{text-decoration:line-through;opacity:.6}.ponnu-goals footer{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px;color:#956d80;font-size:12px}.ponnu-goals button{border:0;background:transparent;color:#754b64;font-weight:600;padding:8px}
 </style><script>
-(()=>{function mount(){const d=document.getElementById("blissDashboard");if(!d||d.querySelector(".ponnu-goals"))return;const card=document.createElement("section");card.className="ponnu-goals";card.innerHTML='<header><div><small>TODAY’S LITTLE GOALS</small><h3>Make today count.</h3></div><div class="ponnu-goals-ring"><b></b></div></header><div class="ponnu-goals-list"></div><footer><span>Progress, not perfection. ♡</span><button type="button">Edit plan ↗</button></footer>';const buddy=d.querySelector(".ponnu-buddy");if(buddy)buddy.after(card);else d.prepend(card);card.querySelector("button").onclick=()=>setView("planner");let last="";function refresh(){const day=plannerDay(),tasks=day.tasks||[],signature=JSON.stringify(tasks);if(signature===last)return;last=signature;const done=tasks.filter(t=>t.done).length;card.querySelector(".ponnu-goals-ring").style.setProperty("--done",(tasks.length?done/tasks.length*100:0)+"%");card.querySelector(".ponnu-goals-ring b").textContent=done+"/"+tasks.length;const list=card.querySelector(".ponnu-goals-list");list.replaceChildren();tasks.forEach(t=>{const label=document.createElement("label"),input=document.createElement("input"),span=document.createElement("span");input.type="checkbox";input.checked=!!t.done;span.textContent=t.text;input.onchange=()=>{t.done=input.checked;persist();refresh()};label.append(input,span);list.append(label)})}refresh();setInterval(refresh,1500)}mount();if(!document.querySelector(".ponnu-goals")){const o=new MutationObserver(()=>{mount();if(document.querySelector(".ponnu-goals"))o.disconnect()});o.observe(document.body,{childList:true,subtree:true})}})();
+(()=>{function mount(){const d=document.getElementById("blissDashboard");if(!d||d.querySelector(".ponnu-goals"))return;const card=document.createElement("section");card.className="ponnu-goals";card.innerHTML='<header><div><small>TODAY’S LITTLE GOALS</small><h3>Make today count.</h3></div><div class="ponnu-goals-ring"><b></b></div></header><div class="ponnu-goals-list"></div><footer><span>Progress, not perfection. ♡</span><button type="button">Edit plan ↗</button></footer>';const stats=d.querySelector("#bdStatsSlot");if(stats)stats.after(card);else d.append(card);card.querySelector("button").onclick=()=>setView("planner");let last="";function refresh(){const day=plannerDay(),tasks=day.tasks||[],signature=JSON.stringify(tasks);if(signature===last)return;last=signature;const done=tasks.filter(t=>t.done).length;card.querySelector(".ponnu-goals-ring").style.setProperty("--done",(tasks.length?done/tasks.length*100:0)+"%");card.querySelector(".ponnu-goals-ring b").textContent=done+"/"+tasks.length;const list=card.querySelector(".ponnu-goals-list");list.replaceChildren();tasks.forEach(t=>{const label=document.createElement("label"),input=document.createElement("input"),span=document.createElement("span");input.type="checkbox";input.checked=!!t.done;span.textContent=t.text;input.onchange=()=>{t.done=input.checked;persist();refresh()};label.append(input,span);list.append(label)})}refresh();setInterval(refresh,1500)}mount();if(!document.querySelector(".ponnu-goals")){const o=new MutationObserver(()=>{mount();if(document.querySelector(".ponnu-goals"))o.disconnect()});o.observe(document.body,{childList:true,subtree:true})}})();
 </script>
+<style id="ponnu-study-journal-v1">
+
+/* PONNU STUDY JOURNAL — authenticated shell and chapter practice.
+   Legacy dark tools and dialogs retain their original colors and functionality.
+   The mood palette is retained as a small accent on the journal spine. */
+body.auth-ready{
+ --journal-paper:#faf6f0;--journal-sheet:#fffdf9;--journal-ink:#30232c;--journal-muted:#746370;
+ --journal-rule:#e1d4d2;--journal-berry:#71394f;--journal-rose:#f4e1e6;--journal-sage:#e4eee6;
+ background:var(--journal-paper)!important;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+body.auth-ready .app{max-width:1120px!important;padding:0 clamp(18px,4vw,36px) 112px!important}
+body.auth-ready .app .top{position:sticky!important;top:0!important;z-index:var(--layer-header)!important;min-height:66px;margin:0 0 20px!important;padding:10px 0!important;background:var(--journal-paper)!important;border-bottom:1px solid var(--journal-rule)!important;isolation:isolate}
+body.auth-ready .app .top .brand{min-width:0;gap:10px}
+body.auth-ready .app .top .logo{width:39px!important;height:39px!important;flex:none;border-radius:12px!important;background:var(--journal-berry)!important;color:#fff!important;font-size:22px!important}
+body.auth-ready .app .top .brand h1{color:var(--journal-ink)!important;font-size:13px!important;line-height:1.25;font-weight:780!important;letter-spacing:.015em!important;max-width:25ch}
+body.auth-ready .app .top .pill{display:none!important}
+body.auth-ready .app .profile-trigger{color:var(--journal-berry)!important;padding:4px!important;min-height:44px!important}
+body.auth-ready .app .top .profile-trigger .profile-avatar{background:var(--journal-rose)!important;color:var(--journal-berry)!important}
+body.auth-ready .app .top .profile-menu{color:#f6f3f6}
+body.auth-ready .app .profile-trigger-label{color:var(--journal-ink)!important}
+body.auth-ready .app .profile-chevron{color:var(--journal-berry)!important}
+body.auth-ready .welcome-strip h2{color:var(--journal-ink)!important;font-family:Georgia,"Times New Roman",serif!important;font-size:clamp(29px,5.2vw,46px)!important;font-weight:400!important;letter-spacing:-.035em!important;line-height:1.08!important}
+body.auth-ready .welcome-strip{margin:0 0 8px!important;padding:7px 0 8px!important}
+body.auth-ready:not(:has(#blissDashboard:not(.hidden))) .welcome-strip{display:none!important}
+body.auth-ready .app:has(#blissDashboard:not(.hidden)) #moodHomeCard{max-width:none}
+body.auth-ready:not(:has(#blissDashboard:not(.hidden))) #moodHomeCard{display:none!important}
+/* Journal dashboard: first action, study metrics, tools, then personal reflection. */
+body.auth-ready #blissDashboard{color:var(--journal-ink);margin:8px 0 28px!important;display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.52fr);gap:24px 32px}
+body.auth-ready #blissDashboard.hidden{display:none!important}
+body.auth-ready #blissDashboard .bd-head,body.auth-ready #bdMoodSlot{display:none!important}
+body.auth-ready #blissDashboard .bd-workspace{display:contents!important}
+body.auth-ready #blissDashboard .bd-workspace-head{grid-column:1/-1;grid-row:1;margin:0!important;border-bottom:1px solid var(--journal-rule);padding:0 0 10px;align-items:baseline;display:flex!important}
+body.auth-ready #blissDashboard .bd-workspace-head h3{color:var(--journal-muted)!important;font-size:13px!important;font-weight:700!important;letter-spacing:.04em!important;line-height:1.4!important}
+body.auth-ready #blissDashboard .journal-date{color:var(--journal-muted);font-size:12px}
+body.auth-ready #blissDashboard .study-feature{grid-column:1;grid-row:2;display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:10px!important;min-width:0}
+body.auth-ready #blissDashboard .study-practice{display:flex!important;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:18px!important;min-height:205px!important;padding:26px!important;border:0!important;border-radius:8px 22px 22px 8px!important;background:var(--journal-berry)!important;color:#fff9f5!important;box-shadow:9px 9px 0 #e6d3d4!important;border-left:7px solid var(--mood-accent,#dfb6c7)!important;transform:none!important;text-align:left}
+body.auth-ready #blissDashboard .study-practice-title{font:400 clamp(33px,5vw,47px)/1.04 Georgia,"Times New Roman",serif!important;letter-spacing:-.035em!important;color:#fff9f5!important}
+body.auth-ready #blissDashboard .study-practice-title br{display:none}
+body.auth-ready #blissDashboard .journal-practice-desc{display:block;font-size:14px;line-height:1.45;color:#f7e8eb;max-width:40ch}
+body.auth-ready #blissDashboard .study-practice-ticket{min-height:44px!important;align-self:flex-end;width:auto!important;background:#fff9f5!important;color:var(--journal-berry)!important;border-radius:100px!important;padding:6px 10px 6px 16px!important;font-size:14px!important;gap:18px!important;box-shadow:none!important}
+body.auth-ready #blissDashboard .study-practice-ticket>span:last-child{background:var(--journal-berry)!important;color:#fff!important;width:30px;height:30px}
+body.auth-ready #blissDashboard .study-feature-links{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:auto!important;gap:10px!important;margin-top:9px!important}
+body.auth-ready #blissDashboard .study-feature-link{min-height:88px!important;border:1px solid var(--journal-rule)!important;border-radius:13px!important;padding:13px!important;background:var(--journal-rose)!important;color:var(--journal-ink)!important;align-items:center!important;box-shadow:none!important;transform:none!important}
+body.auth-ready #blissDashboard .study-feature-link.study-feature-mock{background:var(--journal-sage)!important}
+body.auth-ready #blissDashboard .study-feature-link b{color:var(--journal-ink)!important;font-size:17px!important;line-height:1.25!important;letter-spacing:-.025em}
+body.auth-ready #blissDashboard .study-feature-link small{color:var(--journal-muted)!important;font-size:12px!important;line-height:1.35!important}
+body.auth-ready #blissDashboard .study-feature-link>span:last-child{background:transparent!important;color:var(--journal-berry)!important;flex:none}
+body.auth-ready #blissDashboard .ponnu-goals{grid-column:2;grid-row:2;align-self:stretch;margin:0!important;border:1px solid var(--journal-rule);border-radius:16px;background:var(--journal-sheet)!important;color:var(--journal-ink)!important;padding:20px!important;box-shadow:none}
+body.auth-ready #blissDashboard .ponnu-goals h3{font:400 26px/1.1 Georgia,serif!important;color:var(--journal-ink)!important}
+body.auth-ready #blissDashboard .ponnu-goals small,body.auth-ready #blissDashboard .ponnu-goals footer{color:var(--journal-muted)!important;letter-spacing:0}
+body.auth-ready #blissDashboard .ponnu-goals-ring b{background:var(--journal-sheet);color:var(--journal-ink)}
+body.auth-ready #blissDashboard .ponnu-goals button{color:var(--journal-berry)!important;min-height:44px;font-size:14px}
+body.auth-ready #blissDashboard .ponnu-goals label{min-height:44px}
+body.auth-ready #blissDashboard #bdStatsSlot{grid-column:1/-1;grid-row:3}
+body.auth-ready #blissDashboard #bdStatsSlot .stats{grid-template-columns:repeat(4,minmax(0,1fr))!important;border-block:1px solid var(--journal-rule)!important;margin:0!important;gap:0!important}
+body.auth-ready #blissDashboard #bdStatsSlot .stat{display:flex!important;flex-direction:column;justify-content:center;gap:4px;min-width:0;border:0!important;padding:16px 12px!important;background:transparent!important;text-align:left}
+body.auth-ready #blissDashboard #bdStatsSlot .stat+.stat{border-inline-start:1px solid var(--journal-rule)!important}
+body.auth-ready #blissDashboard #bdStatsSlot .stat strong{color:var(--journal-berry)!important;font:400 32px/1 Georgia,serif!important;letter-spacing:-.035em!important}
+body.auth-ready #blissDashboard #bdStatsSlot .stat span{color:var(--journal-muted)!important;font-size:11px!important;line-height:1.4;letter-spacing:0!important;text-transform:none!important}
+body.auth-ready #blissDashboard .bd-tools-title{grid-column:1/-1;grid-row:4;color:var(--journal-ink)!important;font:400 29px/1.15 Georgia,serif!important;margin:4px 0 -12px!important}
+body.auth-ready #blissDashboard .bd-tools-grid{grid-column:1/-1;grid-row:5;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:0 24px!important}
+body.auth-ready #blissDashboard .bd-tools-grid .bd-module{min-height:76px!important;padding:11px 22px 11px 0!important;border-color:var(--journal-rule)!important;grid-template-columns:34px minmax(0,1fr)!important;color:var(--journal-ink)!important}
+body.auth-ready #blissDashboard .bd-tools-grid .bd-module>span{width:34px!important;height:34px!important;border-radius:10px!important;background:var(--journal-rose)!important;color:var(--journal-berry)!important}
+body.auth-ready #blissDashboard .bd-tools-grid .bd-module svg{width:19px;height:19px}
+body.auth-ready #blissDashboard .bd-tools-grid .bd-module b{color:var(--journal-ink)!important;font-size:15px!important;line-height:1.35!important;font-weight:700!important}
+body.auth-ready #blissDashboard .bd-tools-grid .bd-module small{color:var(--journal-muted)!important;font-size:12px!important;line-height:1.4!important}
+body.auth-ready #blissDashboard .bd-tools-grid .bd-module::after{color:var(--journal-berry)!important}
+body.auth-ready #blissDashboard .ponnu-buddy{grid-column:1;grid-row:6;align-self:start;margin:0!important;background:var(--journal-rose)!important;border-radius:16px;padding:16px!important}
+body.auth-ready #blissDashboard .ponnu-buddy h3{font:400 24px/1.1 Georgia,serif!important}
+body.auth-ready #blissDashboard .ponnu-buddy-copy small{color:var(--journal-muted)!important;font-size:11px!important;letter-spacing:0!important}
+body.auth-ready #blissDashboard .ponnu-buddy-copy p{color:var(--journal-muted)!important}
+body.auth-ready #blissDashboard #moodHomeCard{grid-column:2;grid-row:6;margin:0!important;color:var(--journal-ink)!important;align-self:start}
+body.auth-ready #blissDashboard #moodHomeCard :is(.mh-when,.mh-entry p,.mh-date,.mh-entry small,.mh-streak small,.mh-day){color:var(--journal-muted)!important}
+body.auth-ready #blissDashboard #moodHomeCard :is(.mh-pill,.mh-scripture>span,.mh-scripture b,.mh-day i){color:var(--journal-berry)!important}
+body.auth-ready #blissDashboard #moodHomeCard .mh-scripture p{color:var(--journal-ink)!important}
+body.auth-ready #blissDashboard .bd-footnote{grid-column:1/-1;grid-row:7;color:var(--journal-muted)!important;font-size:12px!important;margin:0!important}
+body.auth-ready .app .foot{color:var(--journal-muted)!important}
+body.auth-ready .app :is(.tabs,#mainPanel,.side){min-width:0}
+body.auth-ready .app .tabs:not(.hidden){display:flex!important;overflow-x:auto;gap:7px;padding:5px 0 12px!important;margin:0!important;scrollbar-width:thin}
+body.auth-ready .app .tab{min-height:44px!important;padding:8px 12px!important;background:var(--journal-sheet)!important;color:var(--journal-muted)!important;border:1px solid var(--journal-rule)!important;border-radius:8px!important;box-shadow:none!important;transform:none!important}
+body.auth-ready .app .tab.active{background:var(--journal-berry)!important;border-color:var(--journal-berry)!important;color:#fff!important}
+body.auth-ready .app .workspace-pagebar{border-bottom:1px solid var(--journal-rule);color:var(--journal-ink)}
+body.auth-ready .app .workspace-pagebar button{color:var(--journal-berry);border:1px solid var(--journal-rule);background:var(--journal-sheet);min-height:44px;border-radius:8px}
+body.auth-ready .app .workspace-pagebar span{color:var(--journal-muted);font-size:11px;letter-spacing:0}
+/* Focused chapter-reading surface. Keep correctness colors and touch hit testing. */
+body.auth-ready #mainPanel:has(#practiceView:not(.hidden)){color:var(--journal-ink)!important;--text:#30232c;--muted:#746370;--mint:#71394f;--blue:#71394f;--line:#e1d4d2;--mood-line:#e1d4d2;--mood-surface:#fffdf9;--mood-accent:#71394f;--mood-accent-soft:#f4e1e6;background:var(--journal-sheet)!important;border:1px solid var(--journal-rule)!important;border-radius:16px!important;box-shadow:none!important;backdrop-filter:none!important;padding:clamp(16px,4vw,32px)!important}
+body.auth-ready #mainPanel #practiceView .question{color:var(--journal-ink)!important;font-size:clamp(17px,2vw,21px)!important;line-height:1.65!important;overflow-wrap:anywhere;font-weight:550!important}
+body.auth-ready #mainPanel #practiceView .filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px!important}
+body.auth-ready #mainPanel #practiceView .filters .search{grid-column:1/-1}
+body.auth-ready #mainPanel #practiceView :is(select,input.search,.topic-browser-search){min-height:44px!important;font-size:16px!important;width:100%;background:var(--journal-paper)!important;color:var(--journal-ink)!important;border:1px solid var(--journal-rule)!important;border-radius:8px!important}
+body.auth-ready #mainPanel #practiceView .topic-browser{background:var(--journal-sheet)!important;color:var(--journal-ink)!important;border-color:var(--journal-rule)!important}
+body.auth-ready #mainPanel #practiceView .topic-browser :is(summary,small,.topic-browser-hint,.topic-search-label){color:var(--journal-muted)!important}
+body.auth-ready #mainPanel #practiceView .practice-masthead{background:var(--journal-rose)!important;border:0!important;border-left:4px solid var(--journal-berry)!important;border-radius:0 12px 12px 0!important;padding:14px 16px!important}
+body.auth-ready #mainPanel #practiceView #practiceChapterTitle{font:400 24px/1.2 Georgia,serif!important;overflow-wrap:anywhere}
+body.auth-ready #mainPanel #practiceView #practiceChapterSubject,body.auth-ready #mainPanel #practiceView .practice-position{color:var(--journal-berry)!important}
+body.auth-ready #mainPanel #practiceView .tag{background:var(--journal-rose)!important;color:var(--journal-berry)!important;border:0!important;font-size:11px!important}
+body.auth-ready #mainPanel #practiceView #options button.option:not(.correct):not(.wrong){color:var(--journal-ink)!important;background:var(--journal-sheet)!important;border:1px solid #d7c8c9!important;border-radius:10px!important;box-shadow:none!important;min-height:56px!important;font-size:16px!important;line-height:1.48!important;transform:none!important}
+body.auth-ready #mainPanel #practiceView #options button.option:not(.correct):not(.wrong) .letter{background:var(--journal-rose)!important;color:var(--journal-berry)!important;border-radius:6px!important;width:32px!important;height:32px!important;font-size:13px!important}
+body.auth-ready #mainPanel #practiceView #options button.option:is(.wrong,.correct){border-radius:10px!important;box-shadow:none!important;font-size:16px!important;line-height:1.48!important}
+body.auth-ready #mainPanel #practiceView #options button.option>span:last-child{min-width:0;overflow-wrap:anywhere}
+body.auth-ready #mainPanel #practiceView .practice-feedback{background:var(--journal-paper)!important;color:var(--journal-ink)!important;border:1px solid var(--journal-rule)!important;border-radius:12px!important}
+body.auth-ready #mainPanel #practiceView .practice-answer-result.is-correct,body.auth-ready #mainPanel #practiceView .practice-reaction.reaction-correct{color:#21664b!important}
+body.auth-ready #mainPanel #practiceView .practice-answer-result.is-incorrect,body.auth-ready #mainPanel #practiceView .practice-reaction.reaction-incorrect{color:#a52e42!important}
+body.auth-ready #mainPanel #practiceView .practice-feedback strong{color:var(--journal-ink)!important}
+body.auth-ready #mainPanel #practiceView .actions .btn{min-height:44px;background:var(--journal-berry)!important;color:#fff!important;border-radius:8px!important;box-shadow:none!important}
+body.auth-ready #mainPanel #practiceView .actions .btn.secondary{background:var(--journal-sheet)!important;color:var(--journal-berry)!important;border:1px solid var(--journal-rule)!important}
+body.auth-ready #mainPanel #practiceView .study-inline-reaction{color:var(--journal-ink)!important}
+body.auth-ready #mainPanel #practiceView .study-inline-streak{color:#21664b!important}
+body.auth-ready .app .side .panel{background:#342a32!important;color:#fff8f7!important;box-shadow:none!important}
+body.auth-ready .app #mainPanel:not(:has(#practiceView:not(.hidden))){background:#302730!important;color:#f9f2f5!important;box-shadow:none!important;border-color:#463a44!important}
+body.auth-ready .mobile-dock{background:var(--journal-sheet)!important;border:1px solid var(--journal-rule)!important;box-shadow:0 4px 20px #30232c18!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body.auth-ready .mobile-dock button{min-height:48px!important;color:var(--journal-muted)!important}
+body.auth-ready .mobile-dock button.active,body.auth-ready .mobile-dock button[aria-current="page"]{color:var(--journal-berry)!important;background:var(--journal-rose)!important;border-radius:10px!important}
+body.auth-ready :is(.app,.mobile-dock) :is(button,select,input,summary):focus-visible{outline:3px solid #b46b90!important;outline-offset:3px!important}
+@media(max-width:760px){
+ body.auth-ready .app{padding-inline:16px!important;padding-bottom:calc(100px + env(safe-area-inset-bottom))!important}
+ body.auth-ready .app .top{margin-bottom:12px!important;min-height:60px;padding-top:max(7px,env(safe-area-inset-top))!important}
+ body.auth-ready .app .top .brand h1{font-size:12px!important}
+ body.auth-ready .app .profile-trigger-label{display:none!important}
+ body.auth-ready #blissDashboard{grid-template-columns:minmax(0,1fr)!important;gap:20px!important}
+ body.auth-ready #blissDashboard .bd-workspace-head{grid-column:1;grid-row:1}
+ body.auth-ready #blissDashboard .study-feature{grid-column:1;grid-row:2}
+ body.auth-ready #blissDashboard .study-practice{min-height:184px!important;padding:19px!important;gap:12px!important}
+ body.auth-ready #blissDashboard .study-practice-title{font-size:35px!important}
+ body.auth-ready #blissDashboard .study-feature-link{min-height:83px!important;padding:11px!important;gap:5px!important}
+ body.auth-ready #blissDashboard .study-feature-link b{font-size:15px!important}
+ body.auth-ready #blissDashboard #bdStatsSlot{grid-column:1;grid-row:3}
+ body.auth-ready #blissDashboard #bdStatsSlot .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ body.auth-ready #blissDashboard #bdStatsSlot .stat{padding:12px 6px!important}
+ body.auth-ready #blissDashboard #bdStatsSlot .stat:nth-child(odd){border-inline-start:0!important}
+ body.auth-ready #blissDashboard #bdStatsSlot .stat:nth-child(n+3){border-top:1px solid var(--journal-rule)!important}
+ body.auth-ready #blissDashboard #bdStatsSlot .stat strong{font-size:27px!important}
+ body.auth-ready #blissDashboard .ponnu-goals{grid-column:1;grid-row:4}
+ body.auth-ready #blissDashboard .bd-tools-title{grid-column:1;grid-row:5}
+ body.auth-ready #blissDashboard .bd-tools-grid{grid-column:1;grid-row:6;grid-template-columns:minmax(0,1fr)!important;gap:0!important}
+ body.auth-ready #blissDashboard .ponnu-buddy{grid-column:1;grid-row:7}
+ body.auth-ready #blissDashboard #moodHomeCard{grid-column:1;grid-row:8}
+ body.auth-ready #blissDashboard .bd-footnote{grid-column:1;grid-row:9}
+ body.auth-ready .mobile-dock{border:0!important;border-top:1px solid var(--journal-rule)!important;padding:6px 10px calc(7px + env(safe-area-inset-bottom))!important;gap:5px!important}
+ body.auth-ready .mobile-dock button span:last-child{font-size:11px!important}
+ body.auth-ready #mainPanel #practiceView .question{font-size:18px!important}
+}
+@media(max-width:350px){
+ body.auth-ready .app{padding-inline:12px!important}
+ body.auth-ready #blissDashboard .study-practice-title{font-size:30px!important}
+ body.auth-ready #blissDashboard .study-feature-link>span:last-child{display:none!important}
+}
+@media(prefers-reduced-motion:reduce){
+ body.auth-ready,body.auth-ready .app *,body.auth-ready .mobile-dock *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+/* Match sign-in to the journal without modifying authentication. */
+body:not(.auth-ready){color-scheme:light;background:#faf6f0!important}
+#cloudAccount{--auth-ink:#30232c;--auth-muted:#746370;--auth-line:#d9c9cb;--auth-accent:#71394f}
+#cloudAccount .auth-intro{background:#71394f!important;color:#fffaf6!important;border-radius:12px 24px 24px 12px!important}
+#cloudAccount .auth-intro h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.035em}
+#cloudAccount .auth-brand-mark{color:#71394f;background:#fffaf6}
+#cloudAccount .auth-art-book{background:#f4e1e6;border-color:#30232c}
+#cloudAccount .auth-main{background:#fffdf9!important;border:1px solid #e1d4d2!important;box-shadow:none!important}
+#cloudAccount input{background:#faf6f0!important;color:#30232c!important}
+#cloudAccount .auth-primary{color:#fff!important;background:#71394f!important}
+#cloudAccount .auth-link{color:#71394f!important}
+#cloudAccount .auth-primary:hover{background:#5c2e40!important}
+#cloudAccount #cloudStatus{color:#746370!important}
+@media(max-width:700px){#cloudAccount .auth-intro h1{font-size:30px!important;line-height:1.1!important}}
+
+/* Remove obsolete dashboard duplicates; the replacement retains every action. */
+body.auth-ready .app:has(#blissDashboard:not(.hidden)) :is(.layout,.today-focus){display:none!important}
+body.auth-ready #mainPanel #practiceView .topic-browser>summary b{color:var(--journal-ink)!important}
+body.auth-ready #mainPanel #practiceView .topic-subject{background:var(--journal-paper)!important;border-color:var(--journal-rule)!important}
+body.auth-ready #mainPanel #practiceView .topic-subject>summary{min-height:44px;color:var(--journal-ink)!important}
+body.auth-ready #mainPanel #practiceView .topic-chip{min-height:48px;background:var(--journal-sheet)!important;border-color:var(--journal-rule)!important;color:var(--journal-ink)!important}
+body.auth-ready #mainPanel #practiceView .topic-chip small,body.auth-ready #mainPanel #practiceView .topic-empty{color:var(--journal-muted)!important}
+body.auth-ready #blissDashboard .bd-tools-grid .bd-module::before{display:none!important}
+body.auth-ready #blissDashboard .bd-tools-grid .bd-module>span{filter:none!important}
+body.auth-ready .app .profile-links button{min-height:44px}
+body.auth-ready #blissDashboard .ponnu-goals footer>span{display:none}
+body.auth-ready #blissDashboard .ponnu-goals footer{justify-content:flex-end}
+
+/* Preserve the actual visual revision library and its interactive detail area. */
+body.auth-ready .app:has(#blissDashboard:not(.hidden)) #studyHub{display:block!important}
+body.auth-ready .app .today-focus{display:none!important}
+body.auth-ready .app:not(:has(#blissDashboard:not(.hidden))):not(:has(#exploreView:not(.hidden))) #studyHub:not(:has(#homeStudyDetail:not(.hidden))){display:none!important}
+body.auth-ready .app #studyHub{margin:24px 0!important;padding:18px 0!important;border:0!important;border-top:1px solid var(--journal-rule)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:var(--journal-ink)!important}
+body.auth-ready .app #studyHub :is(.hub-heading,.library-head) h3{font:400 27px/1.2 Georgia,serif!important;color:var(--journal-ink)!important}
+body.auth-ready .app #studyHub :is(.hub-heading,.library-head) p{color:var(--journal-muted)!important;font-size:13px!important}
+body.auth-ready .app #studyHub .eyebrow{color:var(--journal-berry)!important;font-size:11px!important;letter-spacing:.02em!important}
+body.auth-ready .app #studyHub .hub-sticker{display:none!important}
+body.auth-ready .app #studyHub .hub-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px!important}
+body.auth-ready .app #studyHub .hub-card{background:var(--journal-sheet)!important;border:1px solid var(--journal-rule)!important;border-radius:12px!important;box-shadow:none!important;min-height:0!important;text-align:left!important;transform:none!important}
+body.auth-ready .app #studyHub .hub-card[data-home-action="cases"],body.auth-ready .app #studyHub .hub-card[data-home-action="flashlib"]{display:none!important}
+body.auth-ready .app #studyHub .hub-icon{background:var(--journal-rose)!important;border-radius:10px!important;width:36px!important;height:36px!important;font-size:19px!important}
+body.auth-ready .app #studyHub .hub-title{color:var(--journal-ink)!important;font-size:15px!important}
+body.auth-ready .app #studyHub .hub-desc{color:var(--journal-muted)!important;font-size:12px!important;min-height:0!important}
+body.auth-ready .app #studyHub .hub-link{color:var(--journal-berry)!important;font-size:12px!important}
+body.auth-ready .app #studyHub .library-head{border-top:1px solid var(--journal-rule)!important}
+body.auth-ready .app #studyHub .library-count{color:var(--journal-muted)!important}
+body.auth-ready .app #studyHub .library-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+body.auth-ready .app #studyHub .library-card{background:var(--journal-sheet)!important;border:1px solid var(--journal-rule)!important;border-radius:12px!important;color:var(--journal-ink)!important;box-shadow:none!important;min-height:85px;transform:none!important}
+body.auth-ready .app #studyHub .library-card b{font-size:14px!important}
+body.auth-ready .app #studyHub .library-card small{color:var(--journal-muted)!important;font-size:12px!important}
+body.auth-ready .app #studyHub #homeStudyDetail{background:#302730!important;color:#f9f2f5!important;box-shadow:none!important}
+body.auth-ready .app #studyHub #homeStudyDetail .eyebrow{color:#f1c3d7!important}
+@media(max-width:760px){body.auth-ready .app #studyHub :is(.hub-grid,.library-grid){grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:345px){body.auth-ready .app #studyHub :is(.hub-grid,.library-grid){grid-template-columns:minmax(0,1fr)!important}}
+
+</style>
 </body>
 </html>
