@@ -1366,6 +1366,7 @@ function next(){
 function setView(v,practiceSize=null,reviewQuestion=null){
  clearPracticeCountdown();view=v;
  const home=v==="home";
+  const homeDock=document.querySelector("[data-dock-home]");if(homeDock){homeDock.classList.toggle("active",home);if(home)homeDock.setAttribute("aria-current","page");else homeDock.removeAttribute("aria-current");}
  document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.view===v));
  const dashboard=document.getElementById("blissDashboard"),hero=document.querySelector(".hero"),welcome=document.querySelector(".welcome-strip"),welcomeShell=document.querySelector(".ponnu-welcome-glass"),tabs=document.querySelector(".tabs"),main=document.getElementById("mainPanel");
  if(dashboard)dashboard.classList.toggle("hidden",!home);
@@ -3775,7 +3776,7 @@ body:not(.auth-ready){color-scheme:light;background:#faf6f0!important}
 @media(max-width:700px){#cloudAccount .auth-intro h1{font-size:30px!important;line-height:1.1!important}}
 
 /* Remove obsolete dashboard duplicates; the replacement retains every action. */
-body.auth-ready .app:has(#blissDashboard:not(.hidden)) :is(.layout,#studyHub,.today-focus){display:none!important}
+body.auth-ready .app:has(#blissDashboard:not(.hidden)) :is(.layout,.today-focus){display:none!important}
 body.auth-ready #mainPanel #practiceView .topic-browser>summary b{color:var(--journal-ink)!important}
 body.auth-ready #mainPanel #practiceView .topic-subject{background:var(--journal-paper)!important;border-color:var(--journal-rule)!important}
 body.auth-ready #mainPanel #practiceView .topic-subject>summary{min-height:44px;color:var(--journal-ink)!important}
@@ -3786,6 +3787,33 @@ body.auth-ready #blissDashboard .bd-tools-grid .bd-module>span{filter:none!impor
 body.auth-ready .app .profile-links button{min-height:44px}
 body.auth-ready #blissDashboard .ponnu-goals footer>span{display:none}
 body.auth-ready #blissDashboard .ponnu-goals footer{justify-content:flex-end}
+
+/* Preserve the actual visual revision library and its interactive detail area. */
+body.auth-ready .app:has(#blissDashboard:not(.hidden)) #studyHub{display:block!important}
+body.auth-ready .app .today-focus{display:none!important}
+body.auth-ready .app:not(:has(#blissDashboard:not(.hidden))):not(:has(#exploreView:not(.hidden))) #studyHub:not(:has(#homeStudyDetail:not(.hidden))){display:none!important}
+body.auth-ready .app #studyHub{margin:24px 0!important;padding:18px 0!important;border:0!important;border-top:1px solid var(--journal-rule)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:var(--journal-ink)!important}
+body.auth-ready .app #studyHub :is(.hub-heading,.library-head) h3{font:400 27px/1.2 Georgia,serif!important;color:var(--journal-ink)!important}
+body.auth-ready .app #studyHub :is(.hub-heading,.library-head) p{color:var(--journal-muted)!important;font-size:13px!important}
+body.auth-ready .app #studyHub .eyebrow{color:var(--journal-berry)!important;font-size:11px!important;letter-spacing:.02em!important}
+body.auth-ready .app #studyHub .hub-sticker{display:none!important}
+body.auth-ready .app #studyHub .hub-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px!important}
+body.auth-ready .app #studyHub .hub-card{background:var(--journal-sheet)!important;border:1px solid var(--journal-rule)!important;border-radius:12px!important;box-shadow:none!important;min-height:0!important;text-align:left!important;transform:none!important}
+body.auth-ready .app #studyHub .hub-card[data-home-action="cases"],body.auth-ready .app #studyHub .hub-card[data-home-action="flashlib"]{display:none!important}
+body.auth-ready .app #studyHub .hub-icon{background:var(--journal-rose)!important;border-radius:10px!important;width:36px!important;height:36px!important;font-size:19px!important}
+body.auth-ready .app #studyHub .hub-title{color:var(--journal-ink)!important;font-size:15px!important}
+body.auth-ready .app #studyHub .hub-desc{color:var(--journal-muted)!important;font-size:12px!important;min-height:0!important}
+body.auth-ready .app #studyHub .hub-link{color:var(--journal-berry)!important;font-size:12px!important}
+body.auth-ready .app #studyHub .library-head{border-top:1px solid var(--journal-rule)!important}
+body.auth-ready .app #studyHub .library-count{color:var(--journal-muted)!important}
+body.auth-ready .app #studyHub .library-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+body.auth-ready .app #studyHub .library-card{background:var(--journal-sheet)!important;border:1px solid var(--journal-rule)!important;border-radius:12px!important;color:var(--journal-ink)!important;box-shadow:none!important;min-height:85px;transform:none!important}
+body.auth-ready .app #studyHub .library-card b{font-size:14px!important}
+body.auth-ready .app #studyHub .library-card small{color:var(--journal-muted)!important;font-size:12px!important}
+body.auth-ready .app #studyHub #homeStudyDetail{background:#302730!important;color:#f9f2f5!important;box-shadow:none!important}
+body.auth-ready .app #studyHub #homeStudyDetail .eyebrow{color:#f1c3d7!important}
+@media(max-width:760px){body.auth-ready .app #studyHub :is(.hub-grid,.library-grid){grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:345px){body.auth-ready .app #studyHub :is(.hub-grid,.library-grid){grid-template-columns:minmax(0,1fr)!important}}
 
 </style>
 </body>
