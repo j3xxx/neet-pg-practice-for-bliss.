@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 const source = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-const start = source.indexOf('function topicKey(');
+const start = source.indexOf('const TOPIC_BLUEPRINT=');
 const end = source.indexOf('function availablePracticeTopics(', start);
 assert.ok(start >= 0 && end > start, 'practice topic matcher is present');
 const ctx = vm.createContext({});
@@ -34,18 +34,24 @@ console.log('PASS: canonical topic aliases, legacy filters, exclusion of thermor
 // or enrolling unrelated questions from the broad original topic.
 const anatomyPrefix='owner-pack-anat-pdf-03-';
 const histology=['029','030','031','032','075','076','077','078','079','080','081','082','083','084','085'].map(n=>anatomyPrefix+n);
-const embryo=['006','007','022','023','027','028','049','050','051','055','056','068','069','074','087','089','090','096'].map(n=>anatomyPrefix+n);
+const embryo=['006','022','023','027','028','044','049','050','055','056','068','069','074','087','089','090','096'].map(n=>anatomyPrefix+n);
 const imaging=['anat-cv-embryology-pdf-053','anat-abdomen-pdf-060','anat-thorax-pdf-071','anat-thorax-pdf-077','anat-neuro-pdf-076','anat-neuro-pdf-092','anat-gi-bulk-20261211-009'];
 const groups=[['Histology and genetics',histology],['Embryology',embryo],['Cross-sectional and applied anatomy',imaging]];
 for(const [topic,ids] of groups){
  for(const id of ids){
   const q={s:'Anatomy',t:'General anatomy',id};
   assert.equal(match(q,topic),true,`${id} must appear under ${topic}`);
-  assert.equal(match(q,'General anatomy'),true);
+  // Canonical chapter normalization intentionally isolates reassigned histology/embryology from General anatomy. Cross-sectional tagging remains additive.
+  assert.equal(match(q,'General anatomy'),topic==='Cross-sectional and applied anatomy');
   assert.equal(match({...q,s:'Physiology'},topic),false);
  }
  for(const [other,excluded] of groups.filter(([other])=>other!==topic)){
   for(const id of excluded)assert.equal(match({s:'Anatomy',t:'General anatomy',id},topic),false,`${id}: unrelated ${other}`);
  }
 }
-console.log('PASS: 40 item-specific Anatomy aliases and negative matches');
+// Adult anatomy questions previously grouped with embryology now have their actual chapter.
+assert.equal(match({s:'Anatomy',t:'General anatomy',id:anatomyPrefix+'007'},'Thorax'),true);
+assert.equal(match({s:'Anatomy',t:'General anatomy',id:anatomyPrefix+'051'},'Abdomen and pelvis'),true);
+assert.equal(match({s:'Anatomy',t:'General anatomy',id:anatomyPrefix+'007'},'Embryology'),false);
+assert.equal(match({s:'Anatomy',t:'General anatomy',id:anatomyPrefix+'051'},'Embryology'),false);
+console.log('PASS: item-specific Anatomy aliases, corrected adult anatomy allocation, and negative matches');

@@ -98,12 +98,13 @@
       "maximum": 3
     },
     "x": {
+      "description": "Correct rationale; new AI items and explanation upgrades follow explanation-standard.json (six labeled concept-first sections). Legacy minimum remains compatible.",
       "type": "string",
       "minLength": 30
     },
     "w": {
       "type": "array",
-      "description": "One explanation for each incorrect option in o, in display order, skipping the option at index a.",
+      "description": "One specific explanation for each incorrect option in o, in display order, skipping the option at index a. New AI items and upgrades must meet explanation-standard.json.",
       "minItems": 3,
       "maxItems": 3,
       "items": {

@@ -21,3 +21,6 @@ Before assigning work, record the base SHA, owner, files, expected behavior, and
 ## Corrections
 
 - 2026-12-07. The mobile profile header and AI launcher could sit above the study setup dialog. Check stack order and test which element the browser actually hits, including after scrolling.
+
+## Explanation quality gate
+For new AI batches, run `node scripts/audit-explanations.mjs --strict <batch-path>` in addition to the normal validator. For existing-bank explanation revisions, check the edited records against the same standard and compare before/after records excluding x and w; no unrelated field or question count may change. The non-strict audit is a backlog inventory, not proof of correctness. Verify every section and each distractor against reliable references and independently screen before integrating. Record a source/ID ledger and distinguish structural passes from qualified medical review.

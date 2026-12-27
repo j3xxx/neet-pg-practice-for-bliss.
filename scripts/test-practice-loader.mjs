@@ -227,10 +227,12 @@ check('cross-filter-missing-preferred-keeps-alternate',await makeHarness(current
 });
 const crossCtx=vm.createContext({bank:[alternative,preferred],duplicatePracticeIds:new Set(),isVerifiedMockQuestion:()=>false,
  matchesPracticeTopic:(x,t)=>t==='all'||x.t.toLowerCase()===t,saved:{practiceSeen:{old:['owner-pack-anat-pdf-01-153'],other:[]}}});
+const chapterStart=current.indexOf('const TOPIC_BLUEPRINT='),chapterEnd=current.indexOf('function renderTopicBrowser',chapterStart);
+assert.ok(chapterStart>=0&&chapterEnd>chapterStart);
 const crossStart=current.indexOf('const reviewedPracticeDuplicatePairs='),crossEnd=current.indexOf('function maskReviewedPracticeDuplicates(',crossStart);
 const filterStart=current.indexOf('function filterPracticeRows('),filterEnd=current.indexOf('function matchingPracticeQuestions(',filterStart);
 assert.ok(crossStart>=0&&crossEnd>crossStart&&filterStart>=0&&filterEnd>filterStart);
-vm.runInContext(current.slice(crossStart,crossEnd)+current.slice(filterStart,filterEnd)+current.slice(rotationStart,rotationEnd),crossCtx);
+vm.runInContext(current.slice(chapterStart,chapterEnd)+current.slice(crossStart,crossEnd)+current.slice(filterStart,filterEnd)+current.slice(rotationStart,rotationEnd),crossCtx);
 const f={subject:'Community Medicine',exam:'NEET PG',difficulty:'all',topic:'all',search:''};
 const ids=spec=>JSON.parse(vm.runInContext(`JSON.stringify(filterPracticeQuestions(${JSON.stringify({...f,...spec})}).map(q=>q.id))`,crossCtx));
 assert.deepEqual(ids({}),[preferred.id]);

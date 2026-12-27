@@ -3,16 +3,23 @@ from unittest.mock import patch
 from urllib.error import HTTPError
 spec=importlib.util.spec_from_file_location("hq",pathlib.Path(__file__).with_name("agent-hq.py"))
 hq=importlib.util.module_from_spec(spec); spec.loader.exec_module(hq)
+X="\n".join(label+": "+" ".join(["synthetic"]*16) for label in hq.EXPLANATION_STANDARD["sections"])
+W=[("Fixture rationale "+str(i)+" makes a distinct test string without asserting any actual medical concept or fact.") for i in range(3)]
 class Fake:
     calls=0
     def discover(self): pass
     def call(self,prompt,prefer_reverse=False):
         self.calls+=1
         if self.calls in (1,4):
-            return [dict(q=f"Example synthetic question number {self.calls}-{i}?",o=["one","two","three","four"],a=i%4,x="A sufficiently long synthetic explanation.",w=["Wrong because one","Wrong because two","Wrong because three"]) for i in range(5)],"mock"
+            return [dict(q=f"Example synthetic question number {self.calls}-{i}?",o=["one","two","three","four"],a=i%4,x=X,w=W) for i in range(5)],"mock"
         rows=json.loads(prompt[prompt.index("[{"):])
         return [dict(id=q["id"],answer=((int(q["id"].split("-")[-1])-1)%5)%4,verdict="flag" if q["id"].endswith("-2") else "pass",rationale="Synthetic review",reference_hint="not verified") for q in rows],"mock"
 class Tests(unittest.TestCase):
+    def test_explanation_gate(self):
+        self.assertEqual(hq.explanation_issues(X,W),[])
+        self.assertTrue(hq.explanation_issues("Too brief",W))
+        self.assertTrue(hq.explanation_issues(X,["short"]*3))
+        self.assertTrue(hq.explanation_issues(X,[W[0]]*3))
     def test_pipeline(self):
         with tempfile.TemporaryDirectory() as d,patch.object(hq,"OUT",pathlib.Path(d)):
             hq.pipeline(Fake(),"1-1",set())

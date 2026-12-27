@@ -1,0 +1,68 @@
+{
+  "path": "question-bank/batches/draft-physiology-renal-hard-20261226.json",
+  "medical_review_status": "pending",
+  "note": "Explanation-only changes. Preserve all other question fields and batch fields. Draft AI-authored educational explanations, not qualified medical approval. Reference URLs are supplemental verification references for evidence record, not changes to original source_reference metadata.",
+  "patches": [
+    {
+      "id": "renal-hard-20261226-001",
+      "refs": [
+        "https://journals.physiology.org/doi/full/10.1152/ajpregu.00657.2002",
+        "https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs",
+        "https://openstax.org/books/anatomy-and-physiology/pages/25-4-microscopic-anatomy-of-the-kidney"
+      ]
+    },
+    {
+      "id": "renal-hard-20261226-002",
+      "refs": [
+        "https://clinicalpub.com/glomerular-filtration-and-renal-blood-flow/",
+        "https://openstax.org/books/anatomy-and-physiology/pages/25-4-microscopic-anatomy-of-the-kidney"
+      ]
+    },
+    {
+      "id": "renal-hard-20261226-003",
+      "refs": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK57113/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK470410/"
+      ]
+    },
+    {
+      "id": "renal-hard-20261226-004",
+      "refs": [
+        "https://link.springer.com/article/10.1007/s00424-024-02908-1",
+        "https://pubmed.ncbi.nlm.nih.gov/9892157/"
+      ]
+    },
+    {
+      "id": "renal-hard-20261226-005",
+      "refs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5732093/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5487476/",
+        "https://journals.physiology.org/doi/full/10.1152/ajprenal.00261.2019"
+      ]
+    },
+    {
+      "id": "renal-hard-20261226-006",
+      "refs": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK549766/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK482385/",
+        "https://openstax.org/books/anatomy-and-physiology/pages/25-4-microscopic-anatomy-of-the-kidney"
+      ]
+    },
+    {
+      "id": "renal-hard-20261226-007",
+      "refs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732776/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9453297/"
+      ]
+    },
+    {
+      "id": "renal-hard-20261226-008",
+      "refs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10356123/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8729834/"
+      ]
+    }
+  ],
+  "independent_screen": "All 8 reviewed by separate AI auditor against original options and relevant indexed sources; item 001 vascular vs tubular path corrected based on auditor feedback. No qualified medical approval.",
+  "scope": "Only x and w changed for the eight exact IDs. All other metadata, original difficulty, options, answer indices and counts preserved."
+}
