@@ -1,0 +1,3315 @@
+{
+  "batch_id": "draft-physiology-priority-hard-20261227-membrane",
+  "subject": "Physiology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "question_count": 100,
+  "topic": "Multiple canonical Physiology headings",
+  "source_register_id": "PROJECT-ORIGINAL-PRIORITY-HARD-20261227-MEMBRANE",
+  "reference_alignment": "Original educational questions aligned to user-supplied lecture headings: Membrane physiology, resting membrane potential, depolarization, hyperpolarization, ionic gradients, passive properties and excitability. No private teaching material or verified PYQs reproduced. Medical review pending.",
+  "difficulty_note": "All questions use the existing Hard difficulty enum; author-targeted 70 Hard and 30 Very hard, uncalibrated by learner performance.",
+  "questions": [
+    {
+      "id": "mp-hard-20261227-001",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An isolated axon at 37°C has intracellular K+ 140 mmol/L and extracellular K+ 3.5 mmol/L. Extracellular K+ is raised to 7 mmol/L while intracellular concentration remains constant. What is the change in the K+ equilibrium potential?",
+      "o": [
+        "+61.5 mV",
+        "Approximately +18.5 mV",
+        "−18.5 mV",
+        "+30.8 mV"
+      ],
+      "a": 1,
+      "x": "E_K = 61.5 log10([K+]out/[K+]in) at 37°C. Doubling extracellular K+ adds 61.5 log10(2), or +18.5 mV, making E_K less negative.",
+      "w": [
+        "A tenfold ratio increase is required for this shift.",
+        "The log ratio increases, not decreases, when outside K+ doubles.",
+        "A +30.8 mV change would require a 3.16-fold concentration ratio increase."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., The Forces that Create Membrane Potentials. Neuroscience, 2nd ed. https://www.ncbi.nlm.nih.gov/books/NBK11102/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-002",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A neuron at 37°C has intracellular and extracellular Cl− concentrations of 12 and 120 mmol/L. The membrane voltage is clamped at −45 mV. What happens when a purely chloride-selective channel opens?",
+      "o": [
+        "No current occurs because chloride is a passive ion",
+        "Cl− enters and causes an outward conventional current",
+        "Cl− leaves and causes an inward conventional current",
+        "Cl− enters and causes an inward conventional current"
+      ],
+      "a": 1,
+      "x": "E_Cl = −61.5 log10(120/12) = −61.5 mV. Vm is 16.5 mV more positive than E_Cl. Chloride enters; inward negative charge is outward conventional current.",
+      "w": [
+        "Passive permeation occurs whenever a driving force and open channels coexist.",
+        "This would occur at voltages more negative than E_Cl.",
+        "The sign of current follows positive charge movement, not ion movement; inward anion flux is outward current."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., The Forces that Create Membrane Potentials. Neuroscience, 2nd ed. https://www.ncbi.nlm.nih.gov/books/NBK11102/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-003",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a freshly isolated cell, free cytosolic Ca2+ is 0.1 micromol/L and extracellular free Ca2+ is 1 mmol/L. At 37°C, what is the approximate Ca2+ equilibrium potential?",
+      "o": [
+        "Positive 123 mV",
+        "Negative 123 mV",
+        "Positive 246 mV",
+        "Positive 61.5 mV"
+      ],
+      "a": 0,
+      "x": "A concentration ratio of 10,000 contributes four base-ten log units. For the divalent ion E_Ca = (61.5/2) × 4 = +123 mV.",
+      "w": [
+        "The higher external concentration creates a positive equilibrium voltage for a cation.",
+        "This uses the monovalent coefficient instead of dividing by valence.",
+        "This corresponds to only a 100-fold ratio for a divalent cation."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., The Forces that Create Membrane Potentials. Neuroscience, 2nd ed. https://www.ncbi.nlm.nih.gov/books/NBK11102/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-004",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cell at 37°C is permeable only to Na+ and K+. Outside/inside concentrations are K+ 5/145 and Na+ 145/15 mmol/L; P_Na/P_K is 0.04. Neglect pumps and use the constant-field approximation. What is its Vm?",
+      "o": [
+        "−58 mV",
+        "+60 mV",
+        "Approximately −69.5 mV",
+        "−90 mV"
+      ],
+      "a": 2,
+      "x": "GHK gives 61.5 log10[(5+0.04×145)/(145+0.04×15)] = 61.5 log10(10.8/145.6) ≈ −69.5 mV.",
+      "w": [
+        "This does not follow from the specified permeability-weighted ratio.",
+        "This is near an exclusively sodium-permeable membrane's equilibrium potential.",
+        "This is approximately E_K if sodium permeability were absent."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Resting Potential. https://www.ncbi.nlm.nih.gov/books/NBK538338/ ; Biophysical Mechanistic Modeling, Chapter 2. https://www.ncbi.nlm.nih.gov/books/NBK544602/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-005",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cell at 37°C has K+ out/in 4/140, Na+ 145/10 and Cl− 120/10 mmol/L. Its relative permeabilities P_K:P_Na:P_Cl are 1:0.03:0.2. Ignoring pumps, calculate Vm using GHK.",
+      "o": [
+        "Approximately −74 mV",
+        "+74 mV",
+        "−95 mV",
+        "−43 mV"
+      ],
+      "a": 0,
+      "x": "For GHK, Cl− concentrations appear reversed relative to cations. The ratio is (4+4.35+2)/(140+0.3+24) = 10.35/164.3; the voltage is 61.5 log10(ratio) ≈ −74 mV.",
+      "w": [
+        "Reversing the ratio changes the sign and predicts the wrong intracellular polarity.",
+        "This approximates potassium equilibrium alone and neglects Na+ and Cl− permeability.",
+        "This is close to the result of incorrectly using chloride outside in the numerator."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Resting Potential. https://www.ncbi.nlm.nih.gov/books/NBK538338/ ; Biophysical Mechanistic Modeling, Chapter 2. https://www.ncbi.nlm.nih.gov/books/NBK544602/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-006",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two compartments contain K+ 150 mmol/L internally and 15 mmol/L externally. A membrane selective for K+ separates them. The temperature is decreased from 37°C to 27°C without concentration changes. What is the expected shift in equilibrium voltage?",
+      "o": [
+        "About 20 mV toward zero",
+        "About 2 mV toward zero",
+        "About 2 mV more negative",
+        "No shift"
+      ],
+      "a": 1,
+      "x": "The Nernst coefficient is proportional to absolute temperature. The original −61.5 mV becomes approximately −59.5 mV at 300 K, a +2 mV shift.",
+      "w": [
+        "Temperature changed by only approximately 3.2% on the Kelvin scale.",
+        "A lower absolute temperature reduces the magnitude of the negative equilibrium voltage.",
+        "Concentration is unchanged but the coefficient RT/F is temperature dependent."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., The Forces that Create Membrane Potentials. Neuroscience, 2nd ed. https://www.ncbi.nlm.nih.gov/books/NBK11102/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-007",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A membrane potential of −85 mV is recorded in a cell with E_K = −90 mV. At constant voltage, a K+-selective channel is opened. Which statement correctly distinguishes the two forces on K+?",
+      "o": [
+        "The inward electrical force exceeds the outward chemical force",
+        "The two forces are equal but K+ still exits",
+        "The outward chemical force exceeds the inward electrical force",
+        "Both forces point out of the cell"
+      ],
+      "a": 2,
+      "x": "The K+ driving force Vm−E_K is +5 mV. Net K+ moves outward even though the negative interior attracts the cation inward.",
+      "w": [
+        "This would yield inward K+ flux at Vm more negative than E_K.",
+        "Equal and opposing electrochemical forces produce zero net flux, not net efflux.",
+        "The negative intracellular potential attracts positive charge inward."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., The Forces that Create Membrane Potentials. Neuroscience, 2nd ed. https://www.ncbi.nlm.nih.gov/books/NBK11102/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-008",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "For a simplified neuron, K+ out/in = 4/140 and Na+ out/in = 140/10 mmol/L at 37°C. Its measured Vm is −61.5 mV and only Na+ and K+ are permeant. What is P_Na/P_K approximately?",
+      "o": [
+        "0.10",
+        "0.072",
+        "0.0072",
+        "0.93"
+      ],
+      "a": 1,
+      "x": "Vm = −61.5 implies the GHK concentration ratio is 0.1. Thus (4+140r)/(140+10r) = 0.1, or 139r = 10; r ≈ 0.072.",
+      "w": [
+        "This is the ratio inside the logarithm, not the calculated permeability ratio.",
+        "This is tenfold too small and would yield a potential much nearer E_K.",
+        "Nearly equal K+ and Na+ permeabilities would produce a far less negative voltage."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Resting Potential. https://www.ncbi.nlm.nih.gov/books/NBK538338/ ; Biophysical Mechanistic Modeling, Chapter 2. https://www.ncbi.nlm.nih.gov/books/NBK544602/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-009",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A Ca2+-permeable channel allows calcium to enter a cell. A second cell has identical Ca2+ concentrations across its membrane but is 40 mV more negative than the first. At equal open-channel conductance, which property differs?",
+      "o": [
+        "E_Ca is 40 mV more negative in the second cell",
+        "Inward Ca2+ driving force is greater in the second cell",
+        "Inward Ca2+ driving force is identical",
+        "Outward Ca2+ driving force is greater in the second cell"
+      ],
+      "a": 1,
+      "x": "E_Ca is the same in both examples because concentrations and temperature are unchanged. A more negative Vm increases the magnitude of the inward driving force when E_Ca is positive.",
+      "w": [
+        "Equilibrium potential is set by the concentration ratio and temperature, not the actual membrane voltage.",
+        "The concentration gradients are identical but electrical driving forces differ.",
+        "A more negative interior favors inward movement of positive charge."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., The Forces that Create Membrane Potentials. Neuroscience, 2nd ed. https://www.ncbi.nlm.nih.gov/books/NBK11102/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-010",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An excitable cell has g_K = 6 nS, g_Na = 1 nS and g_Cl = 3 nS. Their equilibrium potentials are −90, +60 and −60 mV, respectively. Assume linear independent currents and no other conductances or pumps. What voltage gives zero sum of ionic currents?",
+      "o": [
+        "−54 mV",
+        "−30 mV",
+        "−90 mV",
+        "−66 mV"
+      ],
+      "a": 3,
+      "x": "At steady state, Vm = sum(g_i E_i)/sum(g_i) = (−540+60−180)/10 = −66 mV.",
+      "w": [
+        "This excludes the contributions of sodium and chloride to the numerator.",
+        "The three equilibrium potentials cannot receive equal weighting when the conductances differ.",
+        "With Na+ and chloride conductances present, Vm is not simply E_K."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Alberts et al., Ion Channels and the Electrical Properties of Membranes. https://www.ncbi.nlm.nih.gov/books/NBK26910/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-011",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A membrane held at −40 mV has an open channel with E_rev = +20 mV and conductance 0.5 nS. Under a linear channel model, what is the channel current?",
+      "o": [
+        "Negative 60 pA",
+        "Negative 10 pA",
+        "Positive 30 pA",
+        "Negative 30 pA"
+      ],
+      "a": 3,
+      "x": "I = g(Vm−E_rev) = 0.5 nS × (−60 mV) = −30 pA, an inward conventional current.",
+      "w": [
+        "This omits the given conductance of 0.5 nS.",
+        "This would calculate current from the reversal voltage alone rather than the driving force.",
+        "This applies the driving force in the reverse direction."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Alberts et al., Ion Channels and the Electrical Properties of Membranes. https://www.ncbi.nlm.nih.gov/books/NBK26910/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-012",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A nonselective cation channel carries inward Na+ and outward K+ at its measured zero-current potential. Which interpretation of this observation is correct?",
+      "o": [
+        "The channel must be closed at its zero-current voltage",
+        "Opposing Na+ and K+ currents cancel",
+        "Each ion is at its individual electrochemical equilibrium",
+        "The Na+/K+-ATPase carries both observed currents"
+      ],
+      "a": 1,
+      "x": "The reversal voltage of a mixed-ion channel is a zero net current condition. Unlike the equilibrium voltage of a single selective ion, individual ionic fluxes may remain nonzero.",
+      "w": [
+        "An open channel can carry balanced opposing currents even when its total current is zero.",
+        "E_Na and E_K are different, so a single voltage cannot generally equal both.",
+        "These currents were measured through the nonselective channel, not the ATPase."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Alberts et al., Ion Channels and the Electrical Properties of Membranes. https://www.ncbi.nlm.nih.gov/books/NBK26910/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-013",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient's muscle membrane has E_Na +58 mV. During an experiment, extracellular Na+ is replaced with a large impermeant cation while intracellular Na+ remains 12 mmol/L and K+ is unchanged. Which action-potential characteristic is most directly limited by the lowered E_Na?",
+      "o": [
+        "The positive overshoot of a Na+-dependent spike",
+        "The absolute refractory period vanishes",
+        "The resting potential becoming equal to +58 mV",
+        "The K+ equilibrium voltage"
+      ],
+      "a": 0,
+      "x": "The decrease in external Na+ lowers E_Na, reducing the inward electrochemical driving force at depolarized voltages and limiting the spike's positive peak.",
+      "w": [
+        "Na+ inactivation is not abolished simply by reducing the Na+ driving force.",
+        "Lowering E_Na cannot drive a K+-dominated resting cell to the original positive E_Na.",
+        "The K+ gradient and temperature are unchanged."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Purves et al., The Forces that Create Membrane Potentials. Neuroscience, 2nd ed. https://www.ncbi.nlm.nih.gov/books/NBK11102/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-014",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An investigator lowers intracellular Cl− without changing extracellular Cl− in a mature neuron. Before and after manipulation, a chloride-selective channel is studied at the same resting membrane voltage. Which change is expected?",
+      "o": [
+        "E_Cl becomes less negative but the driving force increases",
+        "E_Cl becomes more positive with increased chloride efflux",
+        "E_Cl is unchanged because extracellular Cl− is fixed",
+        "E_Cl becomes more negative and inward chloride driving force increases"
+      ],
+      "a": 3,
+      "x": "Because chloride is an anion, E_Cl = −61.5 log10(Cl_out/Cl_in). Lower Cl_in increases the ratio and makes E_Cl more negative.",
+      "w": [
+        "With Vm fixed, the more negative E_Cl gives increased force toward chloride entry, not a less negative E_Cl.",
+        "This reverses the sign of the Nernst relation for anions.",
+        "Both intracellular and extracellular concentrations determine E_Cl."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., The Forces that Create Membrane Potentials. Neuroscience, 2nd ed. https://www.ncbi.nlm.nih.gov/books/NBK11102/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-015",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a voltage clamp, two K+-selective channel types have indistinguishable current reversal potentials but one produces a larger slope on an approximately linear current-voltage plot. The number of channels is not known. What can be inferred?",
+      "o": [
+        "The second channel uses a different K+ concentration gradient",
+        "Each second-channel pore necessarily has greater single-channel conductance",
+        "The second channel population has greater macroscopic conductance",
+        "The second channel population has a lower equilibrium voltage"
+      ],
+      "a": 2,
+      "x": "For linear currents, slope dI/dV is conductance. Identical reversal voltages indicate the same ionic equilibrium under the test conditions.",
+      "w": [
+        "An altered K+ gradient would shift E_K, contrary to the equal reversals.",
+        "Macroscopic slope also depends on open probability and channel number, so a pore property cannot be inferred alone.",
+        "Reversal potentials are stated to be the same."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Alberts et al., Ion Channels and the Electrical Properties of Membranes. https://www.ncbi.nlm.nih.gov/books/NBK26910/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-016",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A neuron with E_K −95 mV and E_Na +60 mV rests at −72 mV. A selective blocker reduces the resting Na+ permeability while the K+ permeability and ion concentrations remain initially fixed. What is the immediate direction of the resting-potential change?",
+      "o": [
+        "Toward −95 mV",
+        "Toward +60 mV",
+        "Past −95 mV to a more negative resting value",
+        "No change as long as intracellular K+ remains fixed"
+      ],
+      "a": 0,
+      "x": "Removing a depolarizing Na+ leak makes the resting voltage more heavily determined by the K+ gradient.",
+      "w": [
+        "This would occur if sodium permeability increased relative to potassium.",
+        "Reducing a leak toward E_Na alone cannot move the steady voltage beyond the potassium equilibrium in this simplified model.",
+        "Changing relative permeability alters Vm without a change in concentrations."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Resting Potential. https://www.ncbi.nlm.nih.gov/books/NBK538338/ ; Biophysical Mechanistic Modeling, Chapter 2. https://www.ncbi.nlm.nih.gov/books/NBK544602/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-017",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A resting axon is electrically stationary, with ongoing small Na+ influx and K+ efflux. An electrode measures zero net membrane current. What distinguishes this resting state from true thermodynamic equilibrium?",
+      "o": [
+        "Net electrical current at rest must be inward",
+        "All ionic species are at their individual equilibrium potentials",
+        "All open channels have zero permeability at rest",
+        "ATP-dependent transport preserves non-equilibrium ion gradients"
+      ],
+      "a": 3,
+      "x": "An electrically steady membrane can maintain zero summed current while individual species exchange across the membrane. ATP-dependent pumping counteracts dissipation of the gradients over time.",
+      "w": [
+        "The measured total current is zero despite nonzero fluxes of individual species.",
+        "The measured resting voltage generally differs from E_Na and E_K.",
+        "Leak channels conduct continuously and contribute to resting voltage."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Alberts et al., Ion Channels and the Electrical Properties of Membranes. https://www.ncbi.nlm.nih.gov/books/NBK26910/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-018",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patch containing one channel is clamped at a fixed voltage. Its single-channel current is 2 pA and its open probability is 0.25. A second otherwise identical patch contains eight independent copies of the same channel. What average current is expected?",
+      "o": [
+        "4 pA",
+        "2 pA",
+        "0.5 pA",
+        "16 pA"
+      ],
+      "a": 0,
+      "x": "Mean current = number of channels × open probability × open-channel current = 8×0.25×2 = 4 pA.",
+      "w": [
+        "This is the current of one open pore and omits the number and open probability of all pores.",
+        "This is the average from a single channel, not eight.",
+        "This requires all eight channels to remain open throughout the recording."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Alberts et al., Ion Channels and the Electrical Properties of Membranes. https://www.ncbi.nlm.nih.gov/books/NBK26910/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-019",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cell's ion concentrations are initially clamped using experimental reservoirs. A selective Na+/K+-ATPase inhibitor is rapidly applied before concentrations can change appreciably. What immediate voltage effect is expected from loss of the pump current alone?",
+      "o": [
+        "A small depolarization",
+        "No voltage effect under any circumstances",
+        "Immediate full collapse to zero mV",
+        "A hyperpolarization from cessation of K+ entry"
+      ],
+      "a": 0,
+      "x": "The pump exports three Na+ for every two K+ imported, carrying one net positive charge outward per cycle. Removing this outward electrogenic contribution makes Vm less negative.",
+      "w": [
+        "Although the pump acts mainly by sustaining gradients, its stoichiometry makes it directly electrogenic.",
+        "Collapse of ionic gradients requires time; gradients are held initially constant.",
+        "K+ entry is coupled to greater Na+ exit, giving a net outward pump current."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Alberts et al., Ion Channels and the Electrical Properties of Membranes. https://www.ncbi.nlm.nih.gov/books/NBK26910/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-020",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A membrane is voltage-clamped with extracellular and intracellular ion concentrations fixed. A pump population hydrolyzes 10^7 ATP molecules each second, exchanging 3 Na+ out for 2 K+ in per cycle. Taking e = 1.6×10^-19 C, what current does it generate?",
+      "o": [
+        "0 pA",
+        "−1.6 pA inward",
+        "+4.8 pA outward",
+        "+1.6 pA outward"
+      ],
+      "a": 3,
+      "x": "Each ATP-driven cycle translocates one net positive elementary charge outward. I = 10^7 × 1.6×10^-19 A = 1.6 pA outward.",
+      "w": [
+        "The pump is electrogenic, not electrically neutral.",
+        "This reverses the net direction of positive charge transfer.",
+        "This counts the three outgoing sodium ions but ignores two inward potassium ions."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Alberts et al., Ion Channels and the Electrical Properties of Membranes. https://www.ncbi.nlm.nih.gov/books/NBK26910/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-021",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a current-clamp experiment, a steady 80 pA hyperpolarizing current changes the cell voltage from −65 to −81 mV. Assuming passive behavior, what is the input resistance?",
+      "o": [
+        "200 MΩ",
+        "1.0 GΩ",
+        "0.2 MΩ",
+        "20 MΩ"
+      ],
+      "a": 0,
+      "x": "The voltage displacement is −16 mV with −80 pA injected. R = ΔV/I = 0.2 GΩ = 200 MΩ.",
+      "w": [
+        "The 80 pA step would produce an 80 mV displacement at this resistance.",
+        "This underestimates resistance by a factor of 1000 after converting pA to A.",
+        "A 20 MΩ input resistance under 80 pA changes voltage by only 1.6 mV."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-022",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An approximately isopotential cell has 100 MΩ input resistance and 100 pF membrane capacitance. A 100 pA depolarizing current step starts at −70 mV. What membrane voltage is reached after 10 ms, prior to any voltage-gated activation?",
+      "o": [
+        "−60 mV",
+        "−69 mV",
+        "−66.3 mV",
+        "−63.7 mV"
+      ],
+      "a": 3,
+      "x": "The steady voltage change is 10 mV and τ = RC = 10 ms. At one τ, 1−e^−1 ≈ 0.632 of the steady change occurs: −70 + 6.32 = −63.7 mV.",
+      "w": [
+        "This is the asymptotic voltage, not the response after one time constant.",
+        "This would be reached much earlier than one time constant under the stated conditions.",
+        "This adds 37% instead of 63% of the final displacement."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-023",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cell's membrane area doubles while specific leak conductance and specific capacitance per unit area remain unchanged. Compared with the original cell, how do whole-cell input resistance and membrane time constant change?",
+      "o": [
+        "Resistance halves; time constant is unchanged",
+        "Resistance halves; time constant halves",
+        "Resistance stays constant; time constant doubles",
+        "Resistance doubles; time constant doubles"
+      ],
+      "a": 0,
+      "x": "Twice the area doubles total conductance and capacitance. Resistance falls by half, so the product RC remains constant.",
+      "w": [
+        "This ignores the doubling of capacitance.",
+        "Total input resistance changes with area when channel density stays constant.",
+        "More parallel membrane channels decrease resistance, not increase it."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-024",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A neuron is initially at rest. A steady depolarizing current step would asymptotically increase Vm by 20 mV. After two membrane time constants, how large is the displacement?",
+      "o": [
+        "Approximately 17.3 mV",
+        "2.7 mV",
+        "20 mV",
+        "12.6 mV"
+      ],
+      "a": 0,
+      "x": "Charging of a passive membrane follows ΔV(t) = ΔV∞(1−e^−t/τ). After two τ, the voltage has achieved 86.5% of its final value.",
+      "w": [
+        "This is the remaining difference from the final voltage rather than the displacement from rest.",
+        "The exact asymptote is approached but not fully reached at two time constants.",
+        "This is approximately 63% of the final displacement after one time constant."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-025",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A neuron's input resistance is 250 MΩ and membrane time constant is 15 ms. A drug adds 4 nS of resting leak conductance with no change in capacitance. What is its new membrane time constant?",
+      "o": [
+        "3.75 ms",
+        "30 ms",
+        "7.5 ms",
+        "15 ms"
+      ],
+      "a": 2,
+      "x": "Original conductance is 1/250 MΩ = 4 nS. Adding 4 nS doubles conductance and halves resistance; capacitance is fixed, so τ halves from 15 to 7.5 ms.",
+      "w": [
+        "The total conductance doubles, not quadruples.",
+        "This would require resistance to double rather than halve.",
+        "The unchanged capacitance does not compensate for the new decrease in resistance."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-026",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During a whole-cell current clamp, two passive cells have identical input resistance but cell A has twice the capacitance of cell B. They receive identical sustained current steps. Which observation differentiates cell A?",
+      "o": [
+        "Larger final displacement and identical rise time",
+        "Faster rise because capacitance is higher",
+        "Smaller final displacement even after a long step",
+        "Slower rise with the same final voltage displacement"
+      ],
+      "a": 3,
+      "x": "The steady step displacement is determined by IR. Increasing capacitance increases τ = RC, slowing the approach without changing the final amplitude.",
+      "w": [
+        "The final amplitude is identical because input resistances and currents match.",
+        "Additional capacitance requires more charge for a given voltage excursion.",
+        "Capacitance changes kinetics but not steady passive displacement."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-027",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patch-clamp amplifier delivers a step from −80 to −40 mV while all ionic channels are blocked. An initial transient current rapidly decays to zero. Which membrane property is principally responsible for the transient?",
+      "o": [
+        "Active Na+/K+ exchange reversing direction",
+        "Membrane capacitance",
+        "Persistent voltage-gated Na+ current",
+        "K+ equilibrium potential shifting with the command voltage"
+      ],
+      "a": 1,
+      "x": "Voltage change requires redistribution of charge across the lipid bilayer. Capacitive current is present during the change in voltage, disappearing once the membrane is charged.",
+      "w": [
+        "The electrogenic pump does not explain a transient synchronized with charging the membrane.",
+        "Na+ channels are blocked; a persistent current would not decay solely because the requested voltage stabilizes.",
+        "The command voltage changes Vm but not the K+ equilibrium potential when concentrations are unchanged."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-028",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 50 pF cell is depolarized by 20 mV over 0.2 ms. Assuming constant dV/dt and ignoring ionic currents, how much capacitive current must the clamp supply?",
+      "o": [
+        "1 nA",
+        "0.5 nA",
+        "5 nA",
+        "50 nA"
+      ],
+      "a": 2,
+      "x": "I = C dV/dt = 50×10^-12 F × 0.02 V /0.0002 s = 5×10^-9 A.",
+      "w": [
+        "This underestimates C dV/dt by a factor of five.",
+        "This would require a 2 ms ramp rather than 0.2 ms at the stated capacitance.",
+        "This would require a ramp ten times steeper or ten times the capacitance."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-029",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "The capacitance transient of an electrically compact cell integrates to 3 pC of added charge during a 30 mV step. Its steady input resistance is 200 MΩ. What membrane time constant is predicted?",
+      "o": [
+        "2 ms",
+        "6 ms",
+        "20 ms",
+        "60 ms"
+      ],
+      "a": 2,
+      "x": "Capacitance = Q/ΔV = 3 pC/30 mV = 100 pF. Then τ = 200 MΩ × 100 pF = 0.020 s.",
+      "w": [
+        "This would correspond to 10 pF at the stated resistance.",
+        "This incorrectly treats the charge measurement as a capacitance without dividing by voltage.",
+        "The inferred capacitance is 100 pF, not 300 pF."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-030",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A membrane patch is modeled as a capacitor and a leak resistance in parallel. A sustained voltage step is applied. At steady state, through which component does a nonzero passive transmembrane current flow?",
+      "o": [
+        "Capacitance only",
+        "Neither because the voltage is fixed",
+        "Both with equal currents",
+        "Leak resistance only"
+      ],
+      "a": 3,
+      "x": "Once voltage is constant, capacitive current C dV/dt is zero. Current continues through open leak conductances if their electrochemical driving force is nonzero.",
+      "w": [
+        "The capacitor carries displacement current during voltage changes, not a constant DC current.",
+        "A fixed voltage does not prevent current through open ion channels.",
+        "Equal currents are not generally true even during transients, and the capacitor carries none at steady voltage."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-031",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two neurons have the same resting potential and spike threshold, separated by 15 mV. Their passive input resistances are 50 and 150 MΩ. For long subthreshold current steps, what are the approximate currents required to reach threshold passively?",
+      "o": [
+        "100 pA and 300 pA",
+        "300 pA in both",
+        "300 pA and 100 pA",
+        "15 pA and 45 pA"
+      ],
+      "a": 2,
+      "x": "From ΔV = IR, current required equals 15 mV divided by each input resistance. The higher-resistance neuron needs a smaller current to reach the same voltage excursion.",
+      "w": [
+        "Higher resistance produces a greater voltage displacement per unit current, so the ordering is reversed.",
+        "Identical voltage thresholds do not imply identical current thresholds.",
+        "These amounts produce smaller displacements than 15 mV."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-032",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A passive cell has τ = 20 ms and input resistance 100 MΩ. It receives two brief equal current impulses producing instantaneous +8 mV changes, with 20 ms between them. Ignoring active channels, what is the summed voltage displacement immediately after the second pulse?",
+      "o": [
+        "+8 mV",
+        "+5.1 mV",
+        "+16 mV",
+        "Approximately +10.9 mV"
+      ],
+      "a": 3,
+      "x": "The first displacement decays to 8e^-1 = 2.94 mV over one τ. The second adds 8 mV, yielding about 10.94 mV.",
+      "w": [
+        "The first response has not fully decayed, so it still contributes.",
+        "This is the approximate part of the first displacement that has dissipated, not the summed voltage.",
+        "This assumes no decay between the two pulses."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-033",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two channels open transiently in the same passive cell and provide identical inward charge. One delivers it over 0.1 ms and the other over 50 ms. The membrane time constant is 10 ms. Which produces the larger peak voltage displacement?",
+      "o": [
+        "The 0.1 ms current pulse",
+        "Both exactly equal because total charge is equal",
+        "Both yield no voltage change because they do not change resistance",
+        "The 50 ms pulse because it lets the capacitor charge completely"
+      ],
+      "a": 0,
+      "x": "The fast pulse transfers much of its charge before significant leakage. During the prolonged input, a portion of the supplied charge continuously escapes through leak conductances.",
+      "w": [
+        "Equal charge only ensures equal peak displacement if leakage is negligible during both pulses.",
+        "Injected current changes voltage by charging the membrane capacitance, even without resistance changes.",
+        "For equal total charge, prolonged delivery means smaller current and greater concurrent leakage."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-034",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two voltage-clamped cells have identical resting membrane voltages. Cell A's leak conductance is 5 nS, while cell B's is 10 nS; their leak reversal voltages are also identical. Both are held 10 mV above that reversal. How do their steady leak currents compare?",
+      "o": [
+        "Cell B carries twice the outward current",
+        "Cell A carries twice the outward current",
+        "Both carry the same current because resting voltage is identical",
+        "Cell B carries twice the inward current"
+      ],
+      "a": 0,
+      "x": "At equal driving force, an ohmic leak current is proportional to conductance. A more positive voltage than E_rev produces an outward conventional current.",
+      "w": [
+        "The lower conductance gives the smaller current when voltage is held constant.",
+        "Current depends on the leak conductance and clamped driving force, not resting voltage alone.",
+        "The positive driving force leads to outward conventional current rather than inward."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-035",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cell's membrane charge changes by −6 pC after a brief hyperpolarizing current pulse. Its capacitance is 300 pF, and leak during the pulse is negligible. What is the change in Vm?",
+      "o": [
+        "Negative 20 mV",
+        "Negative 200 mV",
+        "Positive 20 mV",
+        "Negative 2 mV"
+      ],
+      "a": 0,
+      "x": "ΔV = Q/C = −6 pC/300 pF = −0.02 V. The negative added charge hyperpolarizes the membrane.",
+      "w": [
+        "This would require a capacitance of 30 pF rather than 300 pF.",
+        "The sign should be negative for a hyperpolarizing charge displacement.",
+        "This would require a capacitance of 3000 pF."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-036",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An investigator wishes to measure Na+ current during identical membrane voltage transitions in untreated and drug-exposed neurons without allowing each cell's regenerative spike to alter the command waveform. Which recording mode best meets this objective?",
+      "o": [
+        "Electromyography",
+        "Extracellular single-unit recording",
+        "Current clamp",
+        "Voltage clamp"
+      ],
+      "a": 3,
+      "x": "Voltage clamp imposes the desired membrane potential and measures current flowing under the imposed command, allowing comparison despite differences in excitability.",
+      "w": [
+        "EMG cannot isolate ionic membrane currents at a prescribed transmembrane voltage.",
+        "This records extracellular activity but does not control membrane voltage directly.",
+        "Current clamp controls injected current while membrane voltage remains a dependent variable."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Ionic Currents Across Nerve Cell Membranes. https://www.ncbi.nlm.nih.gov/books/NBK10879/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-037",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In an intact cell, a bath-applied agonist changes intracellular signaling and thereby modulates membrane channels. A researcher must preserve that signaling while measuring unitary channel currents. Which configuration is most appropriate without rupturing the patch?",
+      "o": [
+        "Cell-attached patch clamp",
+        "Outside-out patch",
+        "Whole-cell voltage clamp",
+        "Inside-out patch"
+      ],
+      "a": 0,
+      "x": "A sealed cell-attached patch retains the intact cytoplasm and records unitary events from the patch. It is preferable here to configurations requiring membrane excision or cell dialysis.",
+      "w": [
+        "The patch is excised from the cell, disrupting native intracellular signaling support.",
+        "Rupturing the patch establishes access to the cytoplasm and can dialyze soluble signaling components.",
+        "This exposes the cytoplasmic surface to artificial solution rather than preserving its original intracellular environment."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Ionic Currents Across Nerve Cell Membranes. https://www.ncbi.nlm.nih.gov/books/NBK10879/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-038",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A channel opens only when a cytosolic ligand binds. It is recorded from an excised patch, and the researcher wants rapid direct changes in the solution contacting the channel's intracellular surface. Which configuration permits this?",
+      "o": [
+        "Inside-out patch",
+        "Outside-out patch",
+        "Extracellular field recording",
+        "Cell-attached patch"
+      ],
+      "a": 0,
+      "x": "Excision of a cell-attached patch in inside-out orientation exposes its intracellular surface to the bath. Ligand concentration at that surface can be manipulated directly.",
+      "w": [
+        "The extracellular rather than cytosolic face is exposed to the bath.",
+        "This does not expose or resolve currents through individual membrane channels.",
+        "The cytosolic side remains within the cell and is not directly accessible to the bathing solution."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Ionic Currents Across Nerve Cell Membranes. https://www.ncbi.nlm.nih.gov/books/NBK10879/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-039",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A drug changes a ligand-gated channel's open probability without affecting unitary current magnitude, reversal voltage, or channel number. Which patch-clamp observation is expected?",
+      "o": [
+        "Changed cumulative open time during a recording",
+        "No measurable change in current",
+        "Altered step height alone with identical open time",
+        "A new ionic reversal potential"
+      ],
+      "a": 0,
+      "x": "Open probability is reflected by the fraction of time the channel spends open. The unchanged unitary current amplitude and reversal distinguish gating from a permeation change.",
+      "w": [
+        "Maximal unitary amplitude may remain unchanged, but average current changes with open probability.",
+        "This implies changed unitary conductance or driving force, which are excluded.",
+        "Selectivity and ion gradients, rather than occupancy of the open state alone, determine reversal voltage."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Ionic Currents Across Nerve Cell Membranes. https://www.ncbi.nlm.nih.gov/books/NBK10879/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-040",
+      "s": "Physiology",
+      "t": "General and cellular physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In an experiment, a single cell's steady membrane resistance suddenly falls without a change in resting potential. Which result is expected for brief small injected current steps when capacitance is unchanged?",
+      "o": [
+        "Smaller voltage responses that decay more rapidly",
+        "Larger voltage responses that decay more slowly",
+        "Smaller responses with a longer time constant",
+        "No change in responses unless resting voltage changes"
+      ],
+      "a": 0,
+      "x": "A reduction in R reduces steady displacement IR and decreases τ = RC. Brief responses therefore dissipate more rapidly.",
+      "w": [
+        "Both consequences would result from increased input resistance, not reduced resistance.",
+        "A longer time constant would require a capacitance increase large enough to offset the resistance decrease, excluded here.",
+        "Input resistance and time constant govern responses independently of the resting voltage."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf#page=34",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-041",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A squid giant axon is voltage-clamped from −80 to 0 mV. The early transient inward current is abolished by tetrodotoxin, but the delayed outward current remains. Which conductance explains the remaining current?",
+      "o": [
+        "Electrogenic Na+/K+-ATPase alone",
+        "Leak Na+ conductance",
+        "Voltage-gated Ca2+ influx",
+        "Voltage-gated K+ conductance"
+      ],
+      "a": 3,
+      "x": "Tetrodotoxin blocks conventional voltage-gated sodium currents. Delayed activation of potassium channels remains and generates outward K+ current at the depolarized holding voltage.",
+      "w": [
+        "The pump is outward electrogenic but does not produce the characteristic delayed voltage-gated current.",
+        "A sodium leak would generally be inward at 0 mV and would not explain the delayed activation.",
+        "Ca2+ influx would create inward rather than outward conventional current."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Ionic Currents Across Nerve Cell Membranes. https://www.ncbi.nlm.nih.gov/books/NBK10879/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-042",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A depolarizing voltage step evokes a transient inward current followed by a delayed outward current. A selective delayed-rectifier K+ blocker is applied. How should the isolated current trace change if Na+ channel kinetics are unaffected?",
+      "o": [
+        "The early inward transient becomes an outward transient",
+        "The sustained outward component decreases, while the early inward component persists",
+        "The delayed outward current increases due to compensatory repolarization",
+        "Both components disappear"
+      ],
+      "a": 1,
+      "x": "Blocking delayed rectifier channels removes a major source of delayed outward current. Voltage clamp maintains the command voltage, so sodium channel activation and inactivation can be compared at the same waveform.",
+      "w": [
+        "The blocker does not reverse the sodium equilibrium potential or driving force.",
+        "Membrane voltage is imposed by the clamp, and potassium conductance is reduced.",
+        "The early sodium current is not selectively blocked by the potassium antagonist."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Ionic Currents Across Nerve Cell Membranes. https://www.ncbi.nlm.nih.gov/books/NBK10879/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-043",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two identical depolarizing voltage steps to −10 mV are delivered to a nerve membrane. In protocol A, each follows a prolonged −100 mV pre-pulse; in protocol B, each follows a prolonged −50 mV pre-pulse. Which response is expected from fast Na+ channels?",
+      "o": [
+        "Lower peak Na+ current in protocol A because its sodium equilibrium potential is less positive",
+        "Identical peak Na+ currents because the test voltage is identical",
+        "Larger peak Na+ current in protocol B because the prepulse is closer to threshold",
+        "Larger peak Na+ current in protocol A"
+      ],
+      "a": 3,
+      "x": "A hyperpolarizing prepulse relieves steady-state Na+ channel inactivation. At −50 mV, many fast channels remain inactivated despite the identical test potential and driving force.",
+      "w": [
+        "The prepulse affects gating availability, not substantially E_Na.",
+        "Channel availability depends on preceding voltage and time, not only the final voltage.",
+        "Prolonged subthreshold depolarization can reduce channel availability through inactivation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Catterall, Voltage-Gated Na+ Channels. https://www.ncbi.nlm.nih.gov/books/NBK98195/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-044",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At the peak of a voltage-clamped isolated Na+ current, the measured current is −480 pA at −20 mV with E_Na +60 mV. Assuming an ohmic current, what is the peak sodium conductance?",
+      "o": [
+        "24 nS",
+        "8 nS",
+        "6 nS",
+        "4.8 nS"
+      ],
+      "a": 2,
+      "x": "Using I = g(Vm−E_Na), g = −480 pA/(−80 mV) = 6 nS.",
+      "w": [
+        "This incorrectly divides current by the magnitude of the membrane voltage rather than the driving force.",
+        "This divides current by E_Na alone and omits the test voltage.",
+        "This would require a 100 mV driving-force magnitude rather than the stated 80 mV."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Ionic Currents Across Nerve Cell Membranes. https://www.ncbi.nlm.nih.gov/books/NBK10879/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-045",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An engineered Na+ channel displays normal activation and selectivity but recovery from inactivation is substantially slowed. After a single action potential, what function of the neuron is most directly compromised?",
+      "o": [
+        "Axial resistance of the nerve fiber",
+        "Maximum sustained firing frequency",
+        "The amplitude of a first action potential after unlimited rest must increase",
+        "The sodium equilibrium potential at rest"
+      ],
+      "a": 1,
+      "x": "Slow recovery means fewer available Na+ channels during a subsequent stimulus. The refractory interval is prolonged, restricting the firing rate during repeated excitation.",
+      "w": [
+        "Axial resistance depends on geometry and cytoplasmic resistivity, not channel recovery kinetics.",
+        "Sufficient recovery at long rest can preserve first-spike activation; the change chiefly affects recovery for later spikes.",
+        "Channel recovery kinetics do not change the sodium concentration ratio."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Catterall, Voltage-Gated Na+ Channels. https://www.ncbi.nlm.nih.gov/books/NBK98195/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-046",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A Na+ channel mutant activates at more negative voltages but its steady-state inactivation curve is unchanged. In a sufficiently recovered neuron, which parameter most directly shifts?",
+      "o": [
+        "Spike initiation threshold becomes more negative",
+        "The membrane capacitance necessarily falls",
+        "Delayed K+ activation shifts to more positive voltage",
+        "E_Na becomes less positive"
+      ],
+      "a": 0,
+      "x": "Earlier recruitment of the regenerative inward sodium conductance promotes activation at a more negative voltage, assuming other currents remain unchanged.",
+      "w": [
+        "Voltage dependence of gating does not determine membrane geometric capacitance.",
+        "The mutation is confined to Na+ channels.",
+        "The activation curve is a gating property; E_Na depends on concentrations."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Catterall, Voltage-Gated Na+ Channels. https://www.ncbi.nlm.nih.gov/books/NBK98195/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-047",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During an action potential, extracellular Na+ and intracellular Na+ concentrations remain effectively constant. At its descending portion, fast inward Na+ current has nearly disappeared despite Vm remaining below E_Na. What is the principal explanation?",
+      "o": [
+        "The concentration gradient has reversed",
+        "Na+/K+-ATPase prevents Na+ from entering open channels",
+        "Fast Na+ channel inactivation",
+        "There is no inward driving force once Vm drops below zero"
+      ],
+      "a": 2,
+      "x": "A depolarized membrane favors sodium entry energetically, but rapid inactivation prevents permeability. Loss of inward current is therefore possible before the voltage reaches sodium equilibrium.",
+      "w": [
+        "The concentrations are explicitly unchanged; reversal of the gradient is not required.",
+        "The pump does not cancel the inward current of each open channel on the spike timescale.",
+        "Vm below E_Na still provides inward sodium driving force."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Catterall, Voltage-Gated Na+ Channels. https://www.ncbi.nlm.nih.gov/books/NBK98195/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-048",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Immediately following the absolute refractory period, a suprathreshold stimulus must be stronger than usual to produce a spike. Which mechanism best explains this phase?",
+      "o": [
+        "Complete Na+ channel inactivation with no available channels",
+        "A total loss of voltage-gated K+ conductance",
+        "Incomplete Na+ channel availability with persistent elevated K+ conductance",
+        "A reversal of the transmembrane K+ gradient"
+      ],
+      "a": 2,
+      "x": "Some fast channels have recovered, but continued potassium permeability and partial sodium channel inactivation oppose renewed depolarization. Stronger stimulation can overcome this relative refractoriness.",
+      "w": [
+        "Complete unavailability explains absolute refractoriness; a strong stimulus could not successfully evoke the described spike.",
+        "Persistent rather than absent potassium conductance helps oppose a second depolarization.",
+        "Normal action potentials move very little total K+ and do not reverse its gradient."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., The Refractory Period. https://www.ncbi.nlm.nih.gov/books/NBK11146/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-049",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A simplified axon has an absolute refractory interval of 2.5 ms after spike initiation. What is the theoretical upper firing rate based solely on this interval?",
+      "o": [
+        "2500 Hz",
+        "250 Hz",
+        "400 Hz",
+        "40 Hz"
+      ],
+      "a": 2,
+      "x": "At minimum, successive spike initiations must be separated by 2.5 ms = 0.0025 s. The reciprocal is 400 events per second; physiological rates can be lower.",
+      "w": [
+        "This is not the reciprocal of 0.0025 s.",
+        "This confuses the given 2.5 ms with a 4 ms minimal interval.",
+        "This corresponds to a 25 ms interval."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., The Refractory Period. https://www.ncbi.nlm.nih.gov/books/NBK11146/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-050",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A slowly increasing depolarizing current fails to fire an axon, although a rapid step reaching the same current magnitude triggers an action potential. Which property best accounts for the difference?",
+      "o": [
+        "All-or-none behavior of passive subthreshold voltage responses",
+        "Progressive Na+ inactivation and activation of opposing outward currents during the slow ramp",
+        "The axon membrane no longer has capacitance during the rapid step",
+        "Concentration-dependent reversal of E_Na during the ramp"
+      ],
+      "a": 1,
+      "x": "Slow depolarization can permit accommodation: inward channel availability falls and outward conductances increase before regenerative sodium activation is sufficient.",
+      "w": [
+        "Passive responses are graded; the pattern indicates time-dependent active channel gating.",
+        "Membrane capacitance remains; it does not vanish during rapidly changing input.",
+        "A slow stimulus need not reverse the transmembrane sodium concentration gradient."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Catterall, Voltage-Gated Na+ Channels. https://www.ncbi.nlm.nih.gov/books/NBK98195/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-051",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An axon's delayed K+ channels close more slowly after a normal spike, while peak Na+ conductance and fast inactivation are unchanged. What feature of the post-spike trace is most directly altered?",
+      "o": [
+        "A higher sodium overshoot during the upstroke",
+        "An absent absolute refractory period",
+        "More negative E_K despite fixed concentrations",
+        "A prolonged afterhyperpolarization"
+      ],
+      "a": 3,
+      "x": "Persistent K+ conductance drives the membrane toward E_K after the spike, thereby extending the negative afterpotential.",
+      "w": [
+        "The early Na+ upstroke is not the direct target of delayed potassium channel closure.",
+        "Absolute refractoriness still occurs through fast sodium channel inactivation.",
+        "The conductance change alters approach toward E_K but not the concentration-defined equilibrium voltage itself."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., The Refractory Period. https://www.ncbi.nlm.nih.gov/books/NBK11146/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-052",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A selective pore mutation preserves sodium channel activation kinetics but reduces the number of Na+ ions passing through each open channel per unit driving force. Which property is altered?",
+      "o": [
+        "Steady-state inactivation midpoint",
+        "Refractory interval solely through slower recovery",
+        "Single-channel conductance",
+        "Na+ gradient across the entire membrane"
+      ],
+      "a": 2,
+      "x": "At a fixed driving force, ion flux through a single open pore determines unitary current and thus conductance. The gating kinetics are stipulated to remain intact.",
+      "w": [
+        "This is a voltage dependence of availability, not the amount of current through an open pore.",
+        "Slower recovery is not implied by a reduction in unitary conductance.",
+        "Altered pore conductance does not by itself establish a new concentration gradient."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Catterall, Voltage-Gated Na+ Channels. https://www.ncbi.nlm.nih.gov/books/NBK98195/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-053",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After a depolarizing conditioning pulse, the initial tail current of an uncharacterized channel reverses at −85 mV. Extracellular Na+ is then selectively increased while K+ concentrations, pH, voltage and channel availability are controlled. The tail-current reversal becomes −60 mV. Which inference is best supported in a preparation where Na+ and K+ are the only permeant ions, E_K remains −90 mV, and E_Na is positive throughout?",
+      "o": [
+        "The potassium equilibrium potential shifted because only extracellular Na+ increased",
+        "The open channels carry both Na+ and K+ rather than being exclusively potassium selective",
+        "The current is exclusively K+-selective but has higher open probability",
+        "The channels have become purely Na+-selective"
+      ],
+      "a": 1,
+      "x": "A purely K+-selective current reverses at E_K regardless of the sodium gradient. A positive reversal shift when external sodium increases indicates a contribution from sodium permeability. Reversal substantially below E_Na also implies potassium contribution.",
+      "w": [
+        "E_K depends on potassium concentrations and temperature, both fixed.",
+        "Changing open probability changes current amplitude, not the zero-current voltage of a single selective ion when its gradient is fixed.",
+        "A purely sodium-selective current would reverse at E_Na, not at a strongly negative mixed-current voltage under typical sodium gradients; the observation supports sodium contribution without proving exclusive selectivity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Ionic Currents Across Nerve Cell Membranes. https://www.ncbi.nlm.nih.gov/books/NBK10879/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-054",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A nerve fiber is depolarized with a stimulus just sufficient to trigger its first spike, then stimulated with much larger current after full recovery. How does the response of a single site on the same axon normally differ?",
+      "o": [
+        "The stronger stimulus can alter latency, but the regenerated spike amplitude is approximately unchanged",
+        "Spike amplitude is directly proportional to stimulus current",
+        "The second spike no longer needs K+ current to repolarize",
+        "The larger stimulus converts sodium channels into nonselective channels"
+      ],
+      "a": 0,
+      "x": "Once threshold is exceeded, regenerative voltage-gated activity produces an approximately all-or-none action potential. Stronger input may shorten time to threshold.",
+      "w": [
+        "Stimulus amplitude changes graded pre-threshold responses, not normally the amplitude of an individual fully regenerated spike.",
+        "Repolarizing conductance remains involved in recovering Vm.",
+        "Channel selectivity does not change merely because stimulus intensity increases."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Action Potential. https://www.ncbi.nlm.nih.gov/books/NBK538143/ ; Basic Neurochemistry, Electrically Excitable Cells. https://www.ncbi.nlm.nih.gov/books/NBK28091/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-055",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a voltage-clamp experiment, an inward current activates rapidly and then decays when voltage is maintained continuously at −10 mV. A subsequent strong hyperpolarizing prepulse restores the transient on repetition. What is the most likely gating mechanism?",
+      "o": [
+        "Decreased capacitance during the maintained step",
+        "Constant-field reversal caused by membrane repolarization",
+        "Voltage-dependent inactivation followed by recovery",
+        "Permanent channel internalization"
+      ],
+      "a": 2,
+      "x": "The current declines despite maintained activating voltage because channels enter an unavailable state. Hyperpolarization promotes restoration of channel availability.",
+      "w": [
+        "Capacitive effects dominate brief voltage changes and do not explain restored transient ionic gating.",
+        "The membrane voltage is continuously held at −10 mV, so repolarization is not the explanation.",
+        "A brief hyperpolarizing interval can reverse inactivation but does not rapidly replace permanently removed channels."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Ionic Currents Across Nerve Cell Membranes. https://www.ncbi.nlm.nih.gov/books/NBK10879/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-056",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An isolated K+ current measures 200 pA at −40 mV and 600 pA at 0 mV with approximately linear instantaneous behavior. Estimate its reversal voltage assuming those channels are open to the same extent at both voltages.",
+      "o": [
+        "Negative 60 mV",
+        "Positive 60 mV",
+        "Negative 80 mV",
+        "Negative 20 mV"
+      ],
+      "a": 0,
+      "x": "The slope is (600−200)/(0+40) = 10 nS. Zero current occurs 20 mV below −40 because 200 pA/10 nS = 20 mV: E_rev = −60 mV.",
+      "w": [
+        "This would create inward current at both test voltages for a positive conductance.",
+        "The inferred driving force at −40 mV is 20 mV, not 40 mV.",
+        "This adds the 20 mV correction even though current is outward at −40 mV."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Ionic Currents Across Nerve Cell Membranes. https://www.ncbi.nlm.nih.gov/books/NBK10879/ ; The Axon Guide, Current Clamp and Voltage Clamp. https://ala-laurila.biosci.helsinki.fi/content/refs/axon_guide_3rd_edition.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-057",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A toxin stabilizes a voltage-gated sodium channel in its resting closed state and slows activation, without changing its inactivation kinetics. Which spike parameter is most directly reduced during initial depolarization?",
+      "o": [
+        "The optical size of the membrane capacitance",
+        "E_Na independently of concentration",
+        "The speed of afterhyperpolarization solely through K+ channels",
+        "Maximum rising-phase slope"
+      ],
+      "a": 3,
+      "x": "The rapid recruitment of inward Na+ conductance generates the upstroke. Delayed activation weakens the rapid depolarizing current and lowers the maximum dV/dt.",
+      "w": [
+        "Channel activation kinetics are distinct from geometric membrane capacitance.",
+        "The toxin changes gating rather than the equilibrium voltage.",
+        "The toxin acts on sodium activation, not the potassium currents chiefly responsible for the afterpotential."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Catterall, Voltage-Gated Na+ Channels. https://www.ncbi.nlm.nih.gov/books/NBK98195/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-058",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cell's spike lasts approximately 150 ms and remains depolarized long after fast Na+ current has inactivated. During voltage clamp, a prolonged inward current is abolished by removing extracellular Ca2+. What is the most likely source of the sustained depolarizing current?",
+      "o": [
+        "Delayed rectifier K+ channels",
+        "Na+/K+-ATPase reversal as the normal spike mechanism",
+        "Voltage-gated Ca2+ channels",
+        "Chloride leak directed toward E_Cl"
+      ],
+      "a": 2,
+      "x": "Persistence after fast sodium inactivation plus dependence on extracellular calcium indicates inward current through calcium channels, potentially supporting a plateau.",
+      "w": [
+        "At positive spike voltages, outward potassium current ordinarily opposes the plateau.",
+        "The pump is not ordinarily responsible for a voltage-gated sustained depolarizing calcium current.",
+        "This cannot account for dependence on extracellular calcium and a prolonged inward cation current."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Action Potential. https://www.ncbi.nlm.nih.gov/books/NBK538143/ ; Basic Neurochemistry, Electrically Excitable Cells. https://www.ncbi.nlm.nih.gov/books/NBK28091/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-059",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An investigator decreases only the delayed outward conductance of a neuron, leaving Na+ current and all concentrations unchanged. Which alteration would most likely be seen in a current-clamp action potential?",
+      "o": [
+        "Faster repolarization caused by less K+ efflux",
+        "Loss of the sodium electrochemical gradient",
+        "Broader action potential from slower repolarization",
+        "A smaller initial subthreshold membrane capacitance"
+      ],
+      "a": 2,
+      "x": "The outward potassium current normally counteracts inward current and returns Vm toward E_K. Lower outward conductance slows repolarization and widens the spike.",
+      "w": [
+        "Reduced K+ efflux generally removes a repolarizing influence rather than accelerating it.",
+        "Ion gradients were not changed by the intervention.",
+        "The membrane capacitance is not directly changed by blocking a delayed conductance."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Action Potential. https://www.ncbi.nlm.nih.gov/books/NBK538143/ ; Basic Neurochemistry, Electrically Excitable Cells. https://www.ncbi.nlm.nih.gov/books/NBK28091/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-060",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An artificial membrane contains a K+-selective channel whose inward current is large at Vm below E_K but whose outward current is very small at Vm above E_K. Which statement best describes this behavior?",
+      "o": [
+        "Electrogenic pumping of K+ against its electrochemical gradient",
+        "Ohmic conduction with constant voltage-independent conductance",
+        "A reversal of K+ selectivity at positive voltages",
+        "Inward rectification"
+      ],
+      "a": 3,
+      "x": "The conductance depends asymmetrically on voltage: the ion is conducted more effectively inward than outward, though the current still reverses at E_K.",
+      "w": [
+        "The observed currents follow their driving force; a rectifying channel need not use ATP.",
+        "A linear ohmic channel with constant conductance would produce a symmetric current-voltage slope around E_K.",
+        "Rectification alters asymmetry of current, not necessarily the species passing through."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Alberts et al., Ion Channels and the Electrical Properties of Membranes. https://www.ncbi.nlm.nih.gov/books/NBK26910/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-061",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two unmyelinated axons have identical membrane resistivity and intracellular resistivity. One has a larger diameter. Which physical change promotes faster propagation in the larger fiber?",
+      "o": [
+        "Voltage-gated channels opening without membrane depolarization",
+        "Lower axial resistance per unit length",
+        "A smaller intracellular conducting area",
+        "An increase in axial resistance causing slower leakage"
+      ],
+      "a": 1,
+      "x": "Increasing diameter increases the cross-sectional area available to axial current. Axial resistance per unit length falls, helping depolarization spread farther along the fiber.",
+      "w": [
+        "Diameter does not by itself remove voltage dependence of gating.",
+        "Larger diameter increases, not decreases, conducting area.",
+        "Current spread is promoted because axial resistance decreases, not because axial resistance increases."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The node of Ranvier in CNS pathology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4102831/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-062",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Along a passive axon, a 20 mV subthreshold displacement at the stimulation point decreases exponentially with distance. Its length constant is 2 mm. What displacement is measured 4 mm away?",
+      "o": [
+        "Approximately 17.3 mV",
+        "10 mV",
+        "Approximately 2.7 mV",
+        "Approximately 7.4 mV"
+      ],
+      "a": 2,
+      "x": "The decay is ΔV(x) = 20e^(−4/2) mV. At two length constants, approximately 13.5% of the initial response remains.",
+      "w": [
+        "This is the amount lost rather than the voltage that remains at 4 mm.",
+        "Voltage does not decay linearly with distance and the half-distance is λ ln2.",
+        "This is the response after one length constant rather than two."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The node of Ranvier in CNS pathology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4102831/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-063",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A passive axon has a length constant of 1 mm. Membrane resistance per unit length increases fourfold while intracellular and extracellular longitudinal resistance per unit length are unchanged. At 2 mm from stimulation, how does the residual voltage compare with baseline, for identical local voltage displacement?",
+      "o": [
+        "Increases fourfold",
+        "Remains unchanged because axial resistance is unchanged",
+        "Decreases to about 37% of baseline",
+        "Increases approximately 2.7-fold"
+      ],
+      "a": 3,
+      "x": "λ is proportional to √R_m when longitudinal resistance is fixed, so it doubles to 2 mm. The residual changes from e^−2 to e^−1; their ratio is e ≈ 2.72.",
+      "w": [
+        "The length constant scales with the square root of membrane resistance, not directly with it.",
+        "The length constant also depends on membrane resistance and is therefore altered.",
+        "The higher resistance reduces leak and increases the residual voltage at a given distance."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The node of Ranvier in CNS pathology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4102831/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-064",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A focal defect causes an increase in the resting leak conductance of an axon segment without affecting voltage-gated Na+ channels or axial resistance. What effect on the spread of passive depolarization through the segment is expected?",
+      "o": [
+        "The passive voltage spreads without attenuation",
+        "The local length constant falls",
+        "The local length constant increases",
+        "Axial resistivity must increase"
+      ],
+      "a": 1,
+      "x": "More leak decreases membrane resistance, reducing the distance over which an imposed depolarization spreads before dissipation.",
+      "w": [
+        "Action potential regeneration, not passive leakage, supports nondecrementing propagation.",
+        "Increased leakage shortens rather than extends passive spread.",
+        "The defect acts on the membrane leak, not the stated unchanged longitudinal resistance."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The node of Ranvier in CNS pathology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4102831/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-065",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At a small segment of an otherwise intact axon, voltage-gated Na+ channels are eliminated while passive membrane properties remain. If the segment is sufficiently short, an impulse can still reach the next excitable region. What accounts for transmission across the gap?",
+      "o": [
+        "Diffusion of a neurotransmitter down the axonal cytoplasm",
+        "A newly generated local Na+ spike within the defective segment",
+        "Passive current becomes nondecremental when Na+ channels disappear",
+        "Passive spread of depolarizing axial current"
+      ],
+      "a": 3,
+      "x": "The upstream active spike provides local circuit current that passes through the short inactive segment and may bring the downstream intact membrane to threshold.",
+      "w": [
+        "Propagation between contiguous axonal segments is electrical, not mediated by chemical synapses.",
+        "There are no functional voltage-gated Na+ channels in that segment to regenerate a conventional neuronal spike.",
+        "Passive spread remains decremental; success depends on distance and available safety factor."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The node of Ranvier in CNS pathology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4102831/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-066",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A node of Ranvier produces a local depolarization of 60 mV. A simplified adjacent internode has a length constant of 2 mm, and the next node requires a 15 mV increase to reach threshold. Ignoring temporal effects and regeneration within the internode, what is the greatest internodal length that could still meet this threshold?",
+      "o": [
+        "Approximately 2.77 mm",
+        "4.0 mm",
+        "8.0 mm",
+        "1.39 mm"
+      ],
+      "a": 0,
+      "x": "Threshold requires 60e^(−x/2) ≥15, so x ≤ 2ln(4) ≈ 2.77 mm. This simplified passive estimate shows why nodal spacing cannot increase indefinitely.",
+      "w": [
+        "After 4 mm, only 60e^−2 ≈ 8.1 mV remains, below threshold.",
+        "This uses an invalid linear distance relation and would leave a much smaller passive potential.",
+        "This assumes a required surviving fraction of one half rather than one quarter."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Purves et al., Long-Distance Signaling by Means of Action Potentials. https://www.ncbi.nlm.nih.gov/books/NBK11107/ ; The node of Ranvier in CNS pathology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4102831/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-067",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An internodal axon segment acquires additional compact myelin layers without changing axonal diameter. Which combination of effective electrical property changes helps it conduct impulses rapidly?",
+      "o": [
+        "Lower transverse resistance and higher capacitance",
+        "Higher transverse resistance and lower capacitance",
+        "Lower transverse resistance and lower capacitance",
+        "Higher transverse resistance and higher capacitance"
+      ],
+      "a": 1,
+      "x": "Insulating layers reduce transverse loss of local axial current and increase effective dielectric thickness, reducing capacitance. Less charge is required to change internodal voltage.",
+      "w": [
+        "Both changes favor leak and sluggish charging, the opposite of efficient internodal conduction.",
+        "Lower transverse resistance would increase current leakage and diminish distance of spread.",
+        "A high capacitance would increase the charge needed for voltage changes; compact myelin lowers effective capacitance."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "The node of Ranvier in CNS pathology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4102831/ ; Increased Conduction Velocity as a Result of Myelination. https://www.ncbi.nlm.nih.gov/books/NBK10921/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-068",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A simplified axon segment has membrane capacitance 40 pF before myelination and 10 pF afterward. The voltage excursion is 30 mV. Neglecting leak and current changes, how much less charge is needed to charge the myelinated segment?",
+      "o": [
+        "0.3 pC less",
+        "30 pC less",
+        "0.9 pC less",
+        "1.2 pC less"
+      ],
+      "a": 2,
+      "x": "The difference in required charge is ΔCΔV = (40−10) pF × 30 mV = 900 fC = 0.9 pC. Lower capacitance reduces capacitive charging demand.",
+      "w": [
+        "This is the total charge needed by the myelinated segment, not the reduction.",
+        "The capacitance difference cannot be converted directly to charge without multiplying by voltage.",
+        "This is the demand before myelination, not the difference."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "The node of Ranvier in CNS pathology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4102831/ ; Increased Conduction Velocity as a Result of Myelination. https://www.ncbi.nlm.nih.gov/books/NBK10921/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-069",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a demyelinated nerve, axonal continuity and nodal channel density are initially intact. Why may an impulse reach the lesion but fail to excite the next node?",
+      "o": [
+        "The axoplasm becomes an ideal electrical resistor that carries no current",
+        "All distal voltage-gated sodium channels must be destroyed immediately",
+        "Demyelination necessarily reverses the transmembrane sodium concentration ratio",
+        "Increased leak and exposed membrane charging reduce propagation safety factor"
+      ],
+      "a": 3,
+      "x": "Loss of insulation allows more axial current to escape and increases effective capacitive load. As a result insufficient depolarization may reach the next node.",
+      "w": [
+        "The axon remains conductive; more local current is lost across membrane rather than appropriately reaching the next node.",
+        "The question states preserved nodal channels; propagation failure can occur through altered passive properties alone.",
+        "Demyelination compromises cable function without requiring reversal of the sodium gradient."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "The node of Ranvier in CNS pathology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4102831/ ; Increased Conduction Velocity as a Result of Myelination. https://www.ncbi.nlm.nih.gov/books/NBK10921/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-070",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A myelinated axon has intact internodal insulation and an unchanged length constant, but a genetic alteration reduces the number of functional sodium channels specifically at each node. Conduction becomes unreliable during stimulation. Which functional change best explains the defect?",
+      "o": [
+        "The internode becomes a site of obligatory continuous spike generation",
+        "An increase in nodal resting sodium equilibrium potential",
+        "Reduced regenerative current available to charge the next node",
+        "The length constant decreases because myelin is missing"
+      ],
+      "a": 2,
+      "x": "Nodal sodium channels provide inward current for spike regeneration and axial current delivery to the following node. A smaller source current reduces safety factor even when internodal cable properties remain normal.",
+      "w": [
+        "An isolated reduction in nodal channel density does not establish active regenerative conductance throughout normally myelinated internodes.",
+        "A lower density of functional channels does not directly alter the equilibrium voltage.",
+        "The internodal insulation and length constant are explicitly preserved."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "The node of Ranvier in CNS pathology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4102831/ ; Increased Conduction Velocity as a Result of Myelination. https://www.ncbi.nlm.nih.gov/books/NBK10921/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-071",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with a demyelinating lesion now has surviving axons whose membrane expresses more distributed voltage-gated sodium channels in the formerly internodal region. Conduction returns slowly through the lesion. What explains this recovery?",
+      "o": [
+        "Reduced Na+ channel conductance creates a new potassium equilibrium potential",
+        "The extra channels prevent all sodium influx between nodes",
+        "Regenerative active current supplements impaired passive current spread",
+        "New Na+ channels directly restore compact myelin insulation"
+      ],
+      "a": 2,
+      "x": "New channels support active depolarization along exposed segments that could no longer convey adequate passive current after demyelination. Recovery may be slower than efficient saltatory propagation.",
+      "w": [
+        "Restored propagation depends on regenerative sodium conductance, not a change in potassium concentration ratio.",
+        "Increased sodium conductance supports inward regenerative current, not prevention of it.",
+        "Redistributed channels improve excitability but do not recreate multilayer insulation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "The node of Ranvier in CNS pathology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4102831/ ; Increased Conduction Velocity as a Result of Myelination. https://www.ncbi.nlm.nih.gov/books/NBK10921/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-072",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A healthy isolated axon is stimulated electrically near its midpoint after complete recovery. Two recording electrodes are placed equal distances proximal and distal to the stimulus. What propagation pattern is expected?",
+      "o": [
+        "Only propagation away from the soma",
+        "Neither direction because the current cannot activate both sides",
+        "Only propagation toward the central nervous system",
+        "Action potentials propagate in both directions"
+      ],
+      "a": 3,
+      "x": "Rested excitable membrane exists on both sides of the artificial initiation site. Refractoriness normally prevents immediate retrograde spread behind an advancing front, but neither side is initially refractory here.",
+      "w": [
+        "Normal physiological direction of initiation does not prevent antidromic conduction after midpoint stimulation.",
+        "Local circuit current can excite adjacent rested membrane on both sides.",
+        "Axonal conduction is not constrained by anatomy to this direction when initiated artificially in the middle."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., The Refractory Period. https://www.ncbi.nlm.nih.gov/books/NBK11146/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-073",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two action potentials are generated simultaneously at opposite ends of a uniform isolated axon and travel toward each other. What usually happens when they meet?",
+      "o": [
+        "Both fronts terminate because each encounters refractory membrane",
+        "They combine into a double-amplitude propagating action potential",
+        "They convert to a permanent resting membrane depolarization",
+        "The fronts pass through each other unchanged"
+      ],
+      "a": 0,
+      "x": "The recently activated membrane behind either advancing front is inexcitable for a brief interval. The fronts meet and cannot regenerate into the opposing refractory regions.",
+      "w": [
+        "Single-fiber regenerative spikes do not generally add linearly into a spike of doubled amplitude.",
+        "Transient refractoriness terminates the fronts but the membrane can recover.",
+        "Action potentials are regenerative events in membrane, not independent waves that freely cross refractory tissue."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Purves et al., The Refractory Period. https://www.ncbi.nlm.nih.gov/books/NBK11146/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-074",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During motor nerve conduction testing, proximal and distal stimulation sites are separated by 24 cm. CMAP onset latencies are 8.5 and 3.5 ms, respectively. What is the motor conduction velocity across this nerve segment?",
+      "o": [
+        "28 m/s",
+        "4.8 m/s",
+        "48 m/s",
+        "69 m/s"
+      ],
+      "a": 2,
+      "x": "Subtracting the distal latency removes shared distal conduction, junctional and muscle activation delays. Segment velocity = 0.24 m/(0.005 s) = 48 m/s.",
+      "w": [
+        "This divides distance by the total proximal onset latency instead of the difference.",
+        "This is a tenfold unit-conversion error.",
+        "This divides distance by the distal latency, which includes other shared delays."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Revisiting the compound muscle action potential (CMAP). https://pmc.ncbi.nlm.nih.gov/articles/PMC11131082/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-075",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A nerve study shows markedly lower distal CMAP amplitude in one limb but preserved segmental conduction velocity among the remaining axons and no proximal conduction block. What physiological explanation best fits this pattern?",
+      "o": [
+        "Diffuse demyelination of all surviving fibers with no axonal loss",
+        "Increased nerve fiber diameter throughout the limb",
+        "A reduced number of functioning motor axons",
+        "Prolonged absolute refractory period in every myocyte during single stimulation"
+      ],
+      "a": 2,
+      "x": "Compound amplitude reflects the summation of individual muscle fiber responses activated by motor axons. Axonal loss may reduce amplitude while velocities of surviving fibers remain relatively preserved.",
+      "w": [
+        "Diffuse demyelination tends to slow conduction; it is less consistent with the stated preserved segment velocity and absent block.",
+        "Larger diameter generally facilitates conduction and does not imply reduced motor unit recruitment capacity.",
+        "After adequate rest, a prolonged refractory interval alone does not explain loss of amplitude from a first stimulus."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Revisiting the compound muscle action potential (CMAP). https://pmc.ncbi.nlm.nih.gov/articles/PMC11131082/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-076",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two recordings have identical CMAP negative-phase area after distal stimulation. With more proximal stimulation one develops a much broader negative phase and lower peak amplitude, but area remains nearly preserved. Assuming technical factors are excluded, what is the best physiological interpretation?",
+      "o": [
+        "A narrower distribution of axonal conduction velocities",
+        "Temporal dispersion of arriving motor unit responses",
+        "Increased motor axon recruitment by proximal stimulation",
+        "Complete proximal conduction block of most axons"
+      ],
+      "a": 1,
+      "x": "Different velocities spread motor unit responses in time, decreasing peak summation while broadening the waveform. Relative area preservation is more compatible with temporal dispersion than loss of many propagating axons.",
+      "w": [
+        "More uniform arrival times would tend to increase synchrony rather than broaden the waveform.",
+        "Greater recruitment does not explain a reduced peak and broadened waveform with comparable area.",
+        "Major conduction block tends to remove contributions and reduce response area, not only broaden the waveform."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Revisiting the compound muscle action potential (CMAP). https://pmc.ncbi.nlm.nih.gov/articles/PMC11131082/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-077",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After peripheral nerve injury, a skeletal muscle does not respond to stimulation of the motor nerve distal to the lesion. Direct suprathreshold stimulation of the muscle elicits a propagated sarcolemmal spike and contraction. Which inference is best supported?",
+      "o": [
+        "All voltage-gated sodium channels in the muscle are irreversibly inactivated",
+        "A normal neuromuscular junction has been proven",
+        "The primary loss of force necessarily reflects a defect in contractile proteins",
+        "The muscle remains excitable despite failure of activation through its motor nerve"
+      ],
+      "a": 3,
+      "x": "Successful direct excitation demonstrates functioning muscle membrane excitability and contractile machinery. Failure along the neural route implies impaired delivery of effective neural activation, but cannot alone localize the exact pre- or junctional defect.",
+      "w": [
+        "A propagated muscle action potential demonstrates available regenerative channels.",
+        "Direct muscle activation bypasses the motor nerve and junction; it does not establish that the junction is normal.",
+        "Directly evoked contraction argues against obligatory failure of the contractile apparatus."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Revisiting the compound muscle action potential (CMAP). https://pmc.ncbi.nlm.nih.gov/articles/PMC11131082/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-078",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A model excitable fiber follows I = b(1+c/d), where b is rheobase, c is chronaxie, and d is pulse duration. Threshold is 3 mA at 0.2 ms and 1.5 mA at 0.8 ms. What are its rheobase and chronaxie?",
+      "o": [
+        "0.5 mA and 1.0 ms",
+        "1 mA and 0.4 ms",
+        "1.5 mA and 0.2 ms",
+        "1 mA and 0.2 ms"
+      ],
+      "a": 1,
+      "x": "The relations are 3 = b + 5bc and 1.5 = b + 1.25bc with d in ms. Subtracting gives bc = 0.4 mA·ms, then b = 1 mA and c = 0.4 ms.",
+      "w": [
+        "These give threshold 3 mA at 0.2 ms but only 1.125 mA at 0.8 ms.",
+        "Using the given model yields threshold 3 mA at 0.2 ms but 1.875 mA at 0.8 ms, not 1.5 mA.",
+        "This combination predicts 2 mA rather than 3 mA at 0.2 ms."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Geddes, Accuracy limitations of chronaxie values. https://pubmed.ncbi.nlm.nih.gov/14723507/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-079",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Preparation A has rheobase 0.6 mA and chronaxie 0.8 ms, while preparation B has rheobase 1.2 mA and chronaxie 0.1 ms. Assuming I = b(1+c/d), which tissue has the lower threshold current for 0.1 ms rectangular pulses?",
+      "o": [
+        "Preparation A: 1.2 mA versus 2.4 mA for B",
+        "Preparation B: 2.4 mA versus 5.4 mA for A",
+        "The thresholds are equal at 2.4 mA",
+        "Preparation A: 0.6 mA versus 1.2 mA for B"
+      ],
+      "a": 1,
+      "x": "A has threshold 0.6(1+0.8/0.1)=5.4 mA and B has 1.2(1+0.1/0.1)=2.4 mA. Lower rheobase does not guarantee lower threshold for very short pulses.",
+      "w": [
+        "The Preparation A pulse duration is not its chronaxie, so doubling its rheobase is incorrect.",
+        "The chronaxies and rheobases differ and yield unequal thresholds at 0.1 ms.",
+        "These are long-duration limits, not the respective short-duration thresholds."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Geddes, Accuracy limitations of chronaxie values. https://pubmed.ncbi.nlm.nih.gov/14723507/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-080",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "As the intensity of extracellular stimulation of a mixed nerve is gradually increased, compound action potential amplitude rises in several steps. Simultaneous recording from one already recruited individual axon shows unchanged spike amplitude. What explains the compound response?",
+      "o": [
+        "Recruitment of additional axons with different stimulation thresholds",
+        "A linear increase in voltage amplitude of every contributing spike",
+        "The nerve becomes progressively more myelinated during stimulation",
+        "An increasing duration of each axon's absolute refractory period"
+      ],
+      "a": 0,
+      "x": "A compound response sums spikes from multiple fibers. Increasing stimulation recruits additional axons while each triggered individual spike remains approximately all-or-none.",
+      "w": [
+        "Individual fully regenerated spikes are not simply proportional to stimulus intensity.",
+        "The immediate stepwise recruitment is unrelated to structural myelin change.",
+        "This would constrain repeated excitation, not explain progressive recruitment in isolated stimuli."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Revisiting the compound muscle action potential (CMAP). https://pmc.ncbi.nlm.nih.gov/articles/PMC11131082/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-081",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A neuron rests at −70 mV with 5 nS leak conductance reversing at −70 mV. An excitatory synapse adds 2 nS reversing at 0 mV; an inhibitory synapse simultaneously adds 5 nS reversing at −70 mV. Assuming linear conductances, what is the steady voltage with both synapses active?",
+      "o": [
+        "−46.7 mV",
+        "Approximately −58.3 mV",
+        "−50 mV",
+        "−70 mV"
+      ],
+      "a": 1,
+      "x": "Weighted steady-state voltage is [5(−70)+2(0)+5(−70)]/(5+2+5) = −700/12 ≈ −58.3 mV. The inhibitory conductance shunts the excitatory input despite reversing at rest.",
+      "w": [
+        "This incorrectly sums conductances or omits one resting-potential term in the numerator.",
+        "The excitatory synapse alone would yield −350/7 = −50 mV; this neglects inhibitory conductance.",
+        "Inhibition reduces but does not fully eliminate the nonzero excitatory conductance's effect."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Membrane resistance and shunting inhibition: where biophysics meets state-dependent human neurophysiology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4865581/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-082",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A GABA_A synapse opens at a dendrite whose Vm is exactly equal to the synapse's reversal potential. By itself, the event creates no appreciable postsynaptic voltage change. Why can concurrent glutamatergic input be inhibited?",
+      "o": [
+        "GABA must substantially increase the neuronal membrane capacitance",
+        "GABA_A causes sodium channel inactivation by a large depolarization",
+        "The added conductance lowers local input resistance and shunts excitatory current",
+        "GABA_A must have failed to open because Vm did not change"
+      ],
+      "a": 2,
+      "x": "The inhibitory channels can alter membrane conductance even when their initial driving force is zero. During excitation, this extra ionic pathway limits voltage displacement.",
+      "w": [
+        "Shunting is principally a conductance change, not a change in capacitance.",
+        "The inhibitory event by itself produces no appreciable voltage displacement under the stated conditions.",
+        "Channels can be open without carrying net current at their reversal voltage."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Membrane resistance and shunting inhibition: where biophysics meets state-dependent human neurophysiology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4865581/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-083",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An immature neuron has resting voltage −75 mV, GABA_A reversal −60 mV and spike threshold −50 mV. When a large GABA_A synaptic conductance is activated during an excitatory input, the combined response stays below threshold, although GABA_A alone depolarizes the cell. How is this possible?",
+      "o": [
+        "GABA must shift E_Na from positive to negative during stimulation",
+        "A depolarizing GABA response is necessarily excitatory and cannot suppress a spike",
+        "GABA_A opens sodium-selective pores during excitation only",
+        "The GABA response depolarizes toward −60 mV but clamps concurrent excitation below threshold"
+      ],
+      "a": 3,
+      "x": "A depolarizing reversal potential below spike threshold can mediate inhibition through shunting. Synaptic classification depends on probability of firing rather than the direction of the isolated voltage response.",
+      "w": [
+        "The observation is accounted for by added synaptic conductance without altering sodium equilibrium.",
+        "The sign of voltage change alone does not establish its effect on firing.",
+        "GABA_A is primarily an anion-permeable receptor; inhibition need not involve a change of receptor ion selectivity."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Membrane resistance and shunting inhibition: where biophysics meets state-dependent human neurophysiology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4865581/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-084",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During neuronal maturation, expression of an electroneutral transporter that exports both K+ and Cl− increases. Which change supports the developmental shift toward hyperpolarizing GABA_A responses?",
+      "o": [
+        "NKCC1 lowers intracellular chloride by importing Na+, K+ and Cl−",
+        "KCC2 lowers intracellular chloride and shifts E_Cl negatively",
+        "Na+/K+-ATPase directly exports Cl− in a 3:2 cycle",
+        "KCC2 raises intracellular chloride because it is a chloride uptake transporter"
+      ],
+      "a": 1,
+      "x": "KCC2 uses the outward K+ gradient to assist chloride extrusion. The resulting lower intracellular chloride makes the chloride equilibrium voltage more negative.",
+      "w": [
+        "NKCC1 commonly accumulates intracellular chloride rather than extruding it.",
+        "The pump exchanges sodium and potassium, not chloride.",
+        "Neuronal KCC2 usually extrudes chloride along with potassium under normal gradients."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Development and regulation of chloride homeostasis in the central nervous system. https://pmc.ncbi.nlm.nih.gov/articles/PMC4585146/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-085",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A mature neuron has intracellular K+ 140 mmol/L and Cl− 5 mmol/L; extracellular concentrations are K+ 4 mmol/L and Cl− 120 mmol/L. During intense network activity extracellular K+ rises to 10 mmol/L with other concentrations initially fixed. Which result is predicted for electroneutral KCC2 transport at the new concentrations?",
+      "o": [
+        "KCC2 reverses only if Vm is depolarized above 0 mV",
+        "KCC2 stops at the stated concentrations because E_Cl must equal E_K",
+        "KCC2 favors inward KCl transport, tending to accumulate intracellular chloride",
+        "KCC2 promotes more chloride extrusion because extracellular K+ is increased"
+      ],
+      "a": 2,
+      "x": "Net KCl movement is driven by the concentration product because opposite ionic charges cancel the electrical terms. Outside product becomes 1200, exceeding the inside product of 700 (mmol/L squared); inward transport is favored and can weaken chloride-dependent inhibition.",
+      "w": [
+        "Because transport is electroneutral, direction at fixed gradients is not determined directly by the voltage.",
+        "The concentration products are unequal; zero net transport requires equality.",
+        "The rising outside K+ concentration weakens and here reverses the outward KCl driving force."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Cation-chloride cotransporters in neuronal development, plasticity and disease. https://pmc.ncbi.nlm.nih.gov/articles/PMC4294553/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-086",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An excitatory receptor has a reversal voltage of 0 mV. At Vm −60 mV its current is −180 pA. A nearby inhibitory conductance of 6 nS reverses at −75 mV. At the same clamp voltage, what is the sum of excitatory and inhibitory receptor currents?",
+      "o": [
+        "0 pA",
+        "Negative 90 pA",
+        "Positive 90 pA",
+        "Negative 270 pA"
+      ],
+      "a": 1,
+      "x": "The inhibitory current is 6 nS×[−60−(−75)] mV = +90 pA. Adding it to the inward −180 pA gives −90 pA net inward current.",
+      "w": [
+        "The outward inhibitory current is half rather than all of the excitatory current.",
+        "This is the inhibitory current alone, not the algebraic sum.",
+        "This assumes the chloride-mediated outward conventional current has the same sign as excitation."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Membrane resistance and shunting inhibition: where biophysics meets state-dependent human neurophysiology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4865581/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-087",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two individually subthreshold excitatory inputs occur simultaneously. One is on a distal dendrite and the other close to the axon initial segment. Only the proximal input reliably triggers a spike when paired with a fixed second stimulus. Assuming equal local voltage responses, what principle best explains the difference?",
+      "o": [
+        "Distal excitatory synapses necessarily reverse at E_K",
+        "The proximal synaptic potential must have a different local amplitude",
+        "Only the proximal dendrite has a membrane capacitance",
+        "Passively transmitted distal voltage decays before reaching the spike initiation zone"
+      ],
+      "a": 3,
+      "x": "A local dendritic voltage may attenuate as it spreads toward the initial segment. Smaller effective depolarization there may fail to sum sufficiently to trigger a spike.",
+      "w": [
+        "An excitatory input can have a cationic reversal regardless of its dendritic position.",
+        "Local amplitudes are stated to be equal; spatial attenuation explains different impact.",
+        "Dendrites throughout the cell possess capacitance."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Membrane resistance and shunting inhibition: where biophysics meets state-dependent human neurophysiology. https://pmc.ncbi.nlm.nih.gov/articles/PMC4865581/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-088",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A hyperpolarizing current pulse in a thalamic neuron initially makes Vm rapidly negative, followed by a gradual partial return toward rest before the pulse ends. Which current activation best accounts for this membrane sag?",
+      "o": [
+        "Rapid activation of conventional voltage-gated Na+ channels by hyperpolarization",
+        "Hyperpolarization-activated mixed Na+/K+ inward current through HCN channels",
+        "Activation of a delayed-rectifier outward K+ current",
+        "Opening of chloride channels with a reversal much more negative than Vm"
+      ],
+      "a": 1,
+      "x": "HCN channels open during hyperpolarization and carry a net inward cation current at these voltages, opposing the initial voltage displacement over time.",
+      "w": [
+        "Conventional fast sodium channels activate with depolarization, though hyperpolarization relieves their inactivation.",
+        "Outward potassium current would enhance, not partially reverse, a hyperpolarizing response.",
+        "This would pull Vm toward a more negative chloride reversal, not generate progressive depolarizing sag."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "The enigmatic HCN channels: A cellular neurophysiology perspective. https://pmc.ncbi.nlm.nih.gov/articles/PMC7616572/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-089",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two neurons display identical passive membrane resistance and capacitance at rest. Only one expresses a slowly deactivating hyperpolarization-activated inward conductance. After a sufficiently long inhibitory input ends, that neuron transiently overshoots its original resting voltage. What explains the rebound?",
+      "o": [
+        "The passive RC circuit stores a negative voltage that must overshoot positively on discharge",
+        "The neuron loses all voltage-gated conductances at stimulus offset",
+        "A potassium equilibrium voltage instantly reverses when the pulse stops",
+        "The inward conductance remains active briefly after inhibitory current has ceased"
+      ],
+      "a": 3,
+      "x": "The inhibitory stimulus recruited HCN conductance. Its slow closure leaves an inward depolarizing contribution after hyperpolarization ends, allowing a rebound voltage transient.",
+      "w": [
+        "A simple passive RC return to rest after negative stimulation is exponential and does not independently overshoot.",
+        "The rebound specifically involves persistence of an active voltage-dependent conductance.",
+        "Ending the current does not immediately reverse the transmembrane potassium gradient."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "The enigmatic HCN channels: A cellular neurophysiology perspective. https://pmc.ncbi.nlm.nih.gov/articles/PMC7616572/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-090",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A Ca2+-activated K+ channel is expressed in a neuron that fires several spikes during a sustained current injection. Intracellular buffering is increased so cytoplasmic Ca2+ rises less during the spike train. What response is most likely if other channel kinetics are unaffected?",
+      "o": [
+        "Reduced afterhyperpolarization and reduced spike-frequency adaptation",
+        "Complete abolition of the rapid Na+-dependent action potential upstroke",
+        "Reduced potassium equilibrium potential from calcium buffering alone",
+        "Larger Ca2+-activated K+ current and stronger adaptation"
+      ],
+      "a": 0,
+      "x": "Calcium accumulation normally activates outward K+ conductance after spikes. Stronger calcium buffering reduces this negative feedback and can preserve firing during prolonged stimulation.",
+      "w": [
+        "The principal effect in this scenario is on calcium-dependent potassium feedback, not direct loss of fast sodium activation.",
+        "Calcium buffering does not directly change the specified transmembrane potassium concentration gradient.",
+        "Less intracellular calcium provides less activation of calcium-dependent potassium channels."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Action Potential. https://www.ncbi.nlm.nih.gov/books/NBK538143/ ; Basic Neurochemistry, Electrically Excitable Cells. https://www.ncbi.nlm.nih.gov/books/NBK28091/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-091",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After altering presynaptic terminal calcium, spontaneous miniature endplate potentials occur less frequently but each has the same amplitude and time course. Which variable has most directly changed in these recordings?",
+      "o": [
+        "Acetylcholinesterase activity has fallen substantially",
+        "The rate of spontaneous single-vesicle transmitter release",
+        "The number of functional receptors activated by each quantum is necessarily reduced",
+        "The amount of transmitter in each released vesicle is halved"
+      ],
+      "a": 1,
+      "x": "Miniature events reflect individual spontaneously released quanta. Reduced event frequency with preserved shape suggests less frequent release, not a smaller postsynaptic response per quantum.",
+      "w": [
+        "Reduced transmitter breakdown typically prolongs the postsynaptic response, but recorded duration remains the same.",
+        "This would generally reduce miniature amplitude; the observed single-event size is preserved.",
+        "A smaller amount per quantum would tend to decrease miniature current and voltage magnitude rather than only event frequency."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Basic Neurochemistry, Synaptic Transmission. https://www.ncbi.nlm.nih.gov/books/NBK27911/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-092",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During low-release neuromuscular testing under conditions permitting linear summation, evoked EPP amplitude averages 4 mV and mean miniature EPP amplitude is 0.5 mV. A manipulation reduces the evoked EPP to 2 mV while the miniature remains 0.5 mV. What change in mean quantal content is suggested?",
+      "o": [
+        "Unchanged at eight quanta",
+        "From eight quanta to two",
+        "From eight quanta to four",
+        "From four quanta to two"
+      ],
+      "a": 2,
+      "x": "Under the stipulated linear conditions, mean quantal content is evoked EPP divided by average miniature EPP. The change is 4/0.5 = 8 to 2/0.5 = 4.",
+      "w": [
+        "The evoked amplitude halves while each quantum's effect is unchanged.",
+        "The second mean quantal content is 2/0.5 = 4, not two.",
+        "This reads evoked voltage magnitude as the quantum count, ignoring miniature amplitude of 0.5 mV."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Basic Neurochemistry, Synaptic Transmission. https://www.ncbi.nlm.nih.gov/books/NBK27911/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-093",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An experimental synapse is studied at very low transmitter release where the number of released vesicles is Poisson distributed. In 100 nerve stimulations, there are 37 failures with no postsynaptic potential. What is the estimated mean quantal content?",
+      "o": [
+        "0.63",
+        "Approximately 1.0",
+        "0.37",
+        "2.7"
+      ],
+      "a": 1,
+      "x": "For Poisson release, the probability of zero quanta is e^−m. Thus m = −ln(0.37) ≈ 0.994. Failure analysis can estimate mean release independently of quantal amplitude.",
+      "w": [
+        "This is the fraction with any response, not the mean number released.",
+        "This is the observed failure probability, not the average count.",
+        "This is approximately the reciprocal of failure probability, not minus its natural logarithm."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Basic Neurochemistry, Synaptic Transmission. https://www.ncbi.nlm.nih.gov/books/NBK27911/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-094",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with proximal weakness and autonomic symptoms has a small initial evoked muscle response that increases substantially during rapid repetitive nerve stimulation. Which presynaptic event best explains the temporary facilitation?",
+      "o": [
+        "Repeated stimulation progressively inactivates every presynaptic Na+ channel",
+        "Residual terminal calcium enhances subsequent acetylcholine release",
+        "Extracellular K+ depletion in the junction directly increases quantal size",
+        "Rapid stimulation increases the number of postsynaptic receptors within milliseconds"
+      ],
+      "a": 1,
+      "x": "With impaired initial voltage-gated calcium entry, transmitter release can be low. Rapid stimulation accumulates residual intracellular calcium and raises vesicle release probability in a Lambert-Eaton-type defect.",
+      "w": [
+        "Loss of axonal sodium channel availability would reduce rather than facilitate transmitter release.",
+        "The characteristic facilitation is better explained by use-dependent residual presynaptic calcium.",
+        "Rapid facilitation does not require synthesis or insertion of new postsynaptic receptors."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Defects in Neuromuscular Transmission Can Interrupt Normal Muscle Function. https://www.ncbi.nlm.nih.gov/books/NBK27930/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-095",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has fatigable skeletal weakness with preserved motor nerve action potentials. Miniature endplate amplitude is reduced while the number of acetylcholine quanta released on each impulse is initially preserved. Which mechanism best explains transmission failure?",
+      "o": [
+        "Reduced motor axon conduction velocity causing loss of quanta",
+        "Increased presynaptic quantal content causing a lower endplate potential",
+        "A primary increase in excitatory receptor density",
+        "Reduced postsynaptic depolarization and diminished endplate safety factor"
+      ],
+      "a": 3,
+      "x": "A smaller depolarization per quantum lowers the endplate potential despite preserved quantal content. Some stimuli no longer bring muscle membrane to spike threshold, consistent with a postsynaptic receptor deficit.",
+      "w": [
+        "Preserved nerve spikes and initial quantal content argue against this presynaptic explanation.",
+        "Higher content at equal quantal size would tend to increase the endplate response.",
+        "More functional receptors would generally increase quantal response magnitude."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Myasthenia Gravis: Epidemiology, Pathophysiology and Clinical Manifestations. https://pmc.ncbi.nlm.nih.gov/articles/PMC8196750/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-096",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During local anesthetic exposure, a peripheral axon conducts isolated stimuli intermittently but consistently fails during a high-frequency stimulus train. Which voltage-gated Na+ channel property best explains this pattern?",
+      "o": [
+        "A reduction in E_Na that occurs only when channels open once",
+        "Use-dependent blockade that accumulates during repeated channel activation",
+        "Direct shortening of axonal length constant by reducing the diameter",
+        "Greater Na+ channel availability at high stimulation rates"
+      ],
+      "a": 1,
+      "x": "Local anesthetics preferentially bind or stabilize particular activated/inactivated states, and repeated opening can accumulate block faster than drug unbinding during short recovery intervals.",
+      "w": [
+        "The rate-dependent block primarily reflects channel-drug state interactions, not rapid reversal of global sodium gradients.",
+        "An acute sodium channel blocking drug does not need to change axon geometry to produce frequency-dependent failure.",
+        "Increasing availability would facilitate rather than impair conduction during stimulus trains."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls, Topical, Local, and Regional Anesthesia and Anesthetics. https://www.ncbi.nlm.nih.gov/books/NBK430894/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-097",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has delayed opening of the hand after a forceful grip. Muscle studies show diminished resting chloride conductance due to a skeletal muscle channelopathy. Which membrane consequence promotes repetitive firing?",
+      "o": [
+        "Complete elimination of muscle fast sodium current",
+        "A negative reversal of the sodium equilibrium potential",
+        "Reduced stabilizing membrane conductance allows depolarizing disturbances to trigger afterdischarges",
+        "A stronger chloride shunt prevents sarcolemmal excitation"
+      ],
+      "a": 2,
+      "x": "Skeletal muscle chloride channels contribute importantly to resting conductance. Their loss means voltage disturbances such as those associated with K+ accumulation are less effectively opposed, promoting myotonic discharges.",
+      "w": [
+        "Loss of sodium current would tend to prevent muscle action potentials, not cause repetitive discharges.",
+        "Chloride conductance deficiency does not directly reverse the sodium gradient.",
+        "Conductance is reduced, so the stabilizing shunt is weaker rather than stronger."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Guidelines on clinical presentation and management of nondystrophic myotonias. https://pmc.ncbi.nlm.nih.gov/articles/PMC8117169/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-098",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has exercise-related episodic weakness. Muscle studies demonstrate a small late Na+ current due to channels that incompletely inactivate during sustained depolarization. Why can an inward current with this effect eventually cause paralysis rather than persistent contraction?",
+      "o": [
+        "Sustained depolarization renders most fast sodium channels unavailable",
+        "All muscle fibers become permanently hyperpolarized by the inward current",
+        "Late inward current directly blocks contraction by reducing synaptic acetylcholine release",
+        "Persistent current increases K+ equilibrium voltage until it equals E_Na"
+      ],
+      "a": 0,
+      "x": "A persistent inward current can hold the sarcolemma depolarized enough to inactivate the normal channel population. Regenerative muscle action potentials then cannot be initiated reliably.",
+      "w": [
+        "Net inward cation current ordinarily depolarizes the membrane, not hyperpolarizes it.",
+        "The described abnormal conductance is in the muscle membrane; the failure reflects muscle excitability rather than a primary presynaptic release deficit.",
+        "The mechanism concerns availability of fast Na+ channels; there need not be equilibration of K+ and Na+ potentials."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Skeletal Muscle Channelopathies. https://pmc.ncbi.nlm.nih.gov/articles/PMC6277285/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-099",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During an attack of familial hypokalemic periodic paralysis, extracellular K+ falls but muscle fiber Vm paradoxically becomes less negative. Genetic testing suggests an anomalous inward leak through a mutated voltage sensor. Which mechanism explains why the resting voltage deviates from the simple K+ Nernst prediction?",
+      "o": [
+        "Inward leak combined with insufficient outward K+ conductance drives depolarization and Na+ channel unavailability",
+        "The sodium channels generate more regenerative spikes because sustained depolarization restores availability",
+        "The K+ Nernst equation predicts depolarization whenever extracellular K+ falls",
+        "Low extracellular K+ makes muscle membranes impermeable to all inorganic ions"
+      ],
+      "a": 0,
+      "x": "In susceptible muscle, an abnormal gating-pore leak can outweigh the outward potassium current at low extracellular K+. Vm is determined by all currents, not E_K alone, and persistent depolarization inactivates conventional sodium channels.",
+      "w": [
+        "Sustained depolarization tends to inactivate available fast sodium channels instead of restoring them.",
+        "A decrease in outside potassium makes E_K more negative if intracellular concentrations stay fixed.",
+        "The disorder results from altered current balance and channel availability, not nonspecific complete impermeability."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Mechanism of Thyrotoxic Periodic Paralysis. https://pmc.ncbi.nlm.nih.gov/articles/PMC3358768/ ; Skeletal Muscle Channelopathies. https://pmc.ncbi.nlm.nih.gov/articles/PMC6277285/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "mp-hard-20261227-100",
+      "s": "Physiology",
+      "t": "Nerve and muscle",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A muscle channelopathy shifts steady-state fast Na+ inactivation toward more negative voltages while leaving activation kinetics normal. Resting membrane voltage itself is initially unchanged. What functional finding is expected?",
+      "o": [
+        "E_Na necessarily becomes more positive",
+        "More channels remain available at rest because inactivation occurs at more negative voltages",
+        "The Na+/K+-ATPase exchanges one Na+ for three K+",
+        "Reduced proportion of available Na+ channels at the resting voltage"
+      ],
+      "a": 3,
+      "x": "A leftward shift of steady-state inactivation means a greater fraction of fast channels are inactivated at any given resting voltage, potentially reducing excitability.",
+      "w": [
+        "Gating voltage dependence and sodium equilibrium voltage are different properties.",
+        "Earlier inactivation during depolarization lowers, rather than raises, channel availability at a fixed resting voltage.",
+        "A change in voltage-gated channel inactivation does not alter ATPase stoichiometry."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Skeletal Muscle Channelopathies. https://pmc.ncbi.nlm.nih.gov/articles/PMC6277285/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    }
+  ]
+}

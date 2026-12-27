@@ -1,0 +1,3315 @@
+{
+  "batch_id": "draft-physiology-priority-hard-20261227-adrenal-repro",
+  "subject": "Physiology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "question_count": 100,
+  "topic": "Multiple canonical Physiology headings",
+  "source_register_id": "PROJECT-ORIGINAL-PRIORITY-HARD-20261227-ADRENAL-REPRO",
+  "reference_alignment": "Original educational questions aligned to user-supplied lecture headings: Adrenal medulla, adrenal cortex and steroid biosynthesis, adrenal/gonadal steroid pathways, estrogen, progesterone and menstrual cycle regulation, male reproduction, sperm structure and fertilization. No private teaching material or verified PYQs reproduced. Medical review pending.",
+  "difficulty_note": "All questions use the existing Hard difficulty enum; author-targeted 70 Hard and 30 Very hard, uncalibrated by learner performance.",
+  "questions": [
+    {
+      "id": "ar-hard-20261227-001",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Adrenal venous sampling during a brief sympathetic burst reveals increased catecholamine output within seconds, without a measurable change in catecholamine synthesis. Which cellular event best accounts for this increase?",
+      "o": [
+        "Calcium-dependent fusion of chromaffin granules with the cell membrane",
+        "Inhibition of mitochondrial monoamine oxidase",
+        "Cortisol-dependent transcription of PNMT",
+        "Passive diffusion of epinephrine across the plasma membrane"
+      ],
+      "a": 0,
+      "x": "Nicotinic activation depolarizes chromaffin cells, raises intracellular calcium and triggers exocytosis of stored catecholamines; synthesis need not increase for an immediate response.",
+      "w": [
+        "Reduced degradation does not explain the immediate synchronized granule release.",
+        "Transcription and translation alter synthetic capacity over a longer time scale.",
+        "Catecholamines are polar and secretion from storage vesicles is regulated."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Adrenal Gland: https://www.ncbi.nlm.nih.gov/books/NBK537260/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-002",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two isolated chromaffin cell preparations are stimulated at identical membrane potentials. One has defective vesicular monoamine transport, while catecholamine synthetic enzymes remain intact. Which response is most likely in that preparation?",
+      "o": [
+        "Selective failure of acetylcholine synthesis",
+        "Reduced readily releasable catecholamine stores despite preserved cytosolic synthesis",
+        "Enhanced sustained secretion caused by increased vesicular uptake",
+        "Normal stimulus-induced release because PNMT remains functional"
+      ],
+      "a": 1,
+      "x": "Vesicular monoamine transport accumulates amines in secretory granules. Failure of storage leaves less transmitter available for calcium-triggered exocytosis even when synthesis is intact.",
+      "w": [
+        "These cells store catecholamines; acetylcholine is supplied mainly by the preganglionic input.",
+        "Defective uptake cannot increase the granule content.",
+        "Amine synthesis alone cannot compensate immediately for absence of storage."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Chromaffin Cells of the Adrenal Medulla: Physiology, Pharmacology, and Disease, Physiological Reviews: https://pmc.ncbi.nlm.nih.gov/articles/PMC13070227/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-003",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During graded bicycle exercise, a volunteer shows increased epinephrine and norepinephrine, despite plasma glucose remaining stable. Which action of epinephrine directly helps sustain glucose availability for exercising skeletal muscle?",
+      "o": [
+        "Increased hepatic glycogen breakdown and glucose export",
+        "Suppression of glucagon release as exercise progresses",
+        "Increased export of free glucose from skeletal muscle glycogen",
+        "Increased glucose-dependent insulin secretion during the sympathetic burst"
+      ],
+      "a": 0,
+      "x": "Hepatic adrenergic signaling mobilizes liver glycogen and supports glucose output. Muscle uses its own glycogen locally, lacking significant glucose-6-phosphatase activity.",
+      "w": [
+        "Catecholamines generally support counterregulatory glucagon signaling rather than suppress it.",
+        "Skeletal muscle cannot efficiently convert glucose-6-phosphate into free glucose for release.",
+        "Alpha-2 stimulation of pancreatic beta cells tends to inhibit secretion."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Adrenal Gland: https://www.ncbi.nlm.nih.gov/books/NBK537260/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-004",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a perfused adrenal gland, a brief acetylcholine pulse causes a large cytosolic calcium transient and catecholamine release. Voltage-gated calcium channels are then blocked. Nicotinic channels remain functional. Which paired observation most strongly supports voltage-gated calcium entry as the major link between excitation and secretion?",
+      "o": [
+        "Increased secretion in the absence of calcium transients",
+        "Loss of catecholamine synthesis and preserved secretion",
+        "Loss of initial depolarization with unchanged secretion",
+        "Preserved initial depolarization with marked reduction of secretion"
+      ],
+      "a": 3,
+      "x": "Nicotinic receptor-mediated cation entry depolarizes the cell, but full secretory coupling relies substantially on voltage-sensitive calcium influx.",
+      "w": [
+        "Exocytosis normally requires an increase in intracellular calcium.",
+        "Channel block primarily interrupts stimulus-secretion coupling rather than biosynthesis.",
+        "The intact nicotinic channel can still depolarize the cell; secretion is calcium dependent."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Chromaffin Cells of the Adrenal Medulla: Physiology, Pharmacology, and Disease, Physiological Reviews: https://pmc.ncbi.nlm.nih.gov/articles/PMC13070227/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-005",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a controlled hypoglycemic clamp, a patient with selective adrenal medullary dysfunction still has intact sympathetic nerve terminals and glucagon secretion. Which component of counterregulation is most directly attenuated?",
+      "o": [
+        "Glucagon release from alpha cells",
+        "ACTH release from corticotrophs",
+        "Norepinephrine release at peripheral sympathetic synapses",
+        "The circulating epinephrine response"
+      ],
+      "a": 3,
+      "x": "The adrenal medulla is the major endocrine source of plasma epinephrine; nerve terminals can still release norepinephrine and the pancreas can release glucagon.",
+      "w": [
+        "The stem stipulates that pancreatic glucagon secretion is intact.",
+        "The anterior pituitary is not part of the adrenal medulla.",
+        "The postganglionic nerve terminals have been explicitly preserved."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Adrenal Gland: https://www.ncbi.nlm.nih.gov/books/NBK537260/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-006",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two groups of isolated arterioles receive the same epinephrine concentration. Group A has both alpha-1 and beta-2 receptors; group B has predominantly alpha-1 receptors. At this concentration A relaxes while B contracts. Which receptor intervention would reverse relaxation in group A into contraction without abolishing the response in B?",
+      "o": [
+        "Selective beta-1 blockade",
+        "Selective beta-2 blockade",
+        "Combined alpha-1 and beta-2 blockade",
+        "Selective alpha-1 blockade"
+      ],
+      "a": 1,
+      "x": "Group A shows competing alpha-mediated contraction and beta-2-mediated relaxation. Removing beta-2 activity unmasks alpha-1 constriction, and group B depends principally on alpha-1 signaling.",
+      "w": [
+        "Beta-1 receptors chiefly mediate cardiac and renin effects and are not the receptor distinguishing the specified vessels.",
+        "This would abolish both major adrenergic effects rather than preserve B's contraction.",
+        "This would remove the contractile component in A and attenuate contraction in B, not reverse A to contraction."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Adrenal Gland: https://www.ncbi.nlm.nih.gov/books/NBK537260/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-007",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A chromaffin-cell culture is depolarized briefly in the presence of a calcium-channel blocker. Extracellular catecholamines and ATP both fail to rise. Direct activation of the granule exocytotic machinery downstream of calcium then increases both. Which interpretation is most strongly supported?",
+      "o": [
+        "ATP and catecholamines can be co-released from regulated chromaffin granules",
+        "ATP is released only from mitochondria undergoing necrosis",
+        "Calcium channels directly transport both ATP and catecholamines",
+        "Catecholamine diffusion through the membrane is unrelated to ATP release"
+      ],
+      "a": 0,
+      "x": "Chromaffin granules contain catecholamines with ATP and other components. Coordinated release in response to fusion explains the paired response and the upstream blockade.",
+      "w": [
+        "The reversible stimulus-secretion manipulation argues against release requiring cell death.",
+        "These channels conduct calcium. The transmitter and ATP release occurs by granule exocytosis.",
+        "Synchronized responses to the granule-fusion intervention support shared regulated secretion rather than independent passive diffusion."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Chromaffin Cells of the Adrenal Medulla: Physiology, Pharmacology, and Disease, Physiological Reviews: https://pmc.ncbi.nlm.nih.gov/articles/PMC13070227/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-008",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A researcher adds a dopamine precursor to isolated chromaffin cells. A defect in dopamine beta-hydroxylase is suspected, and vesicular uptake is normal. Which compartment and reaction should be examined first?",
+      "o": [
+        "Conversion of dopamine to norepinephrine within secretory granules",
+        "Conversion of norepinephrine to epinephrine inside mitochondria",
+        "Conversion of tyrosine to L-DOPA in mitochondria",
+        "Conversion of epinephrine to metanephrine within the nucleus"
+      ],
+      "a": 0,
+      "x": "Dopamine beta-hydroxylase resides in catecholamine storage vesicles, where it hydroxylates dopamine to norepinephrine; this differs from cytosolic catecholamine synthetic reactions.",
+      "w": [
+        "PNMT-mediated methylation occurs in the cytosol, not mitochondria.",
+        "Tyrosine hydroxylase acts predominantly in the cytosolic synthetic pathway.",
+        "Metanephrine formation is a metabolic reaction and is not the missing dopamine hydroxylation."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Chromaffin Cells of the Adrenal Medulla: Physiology, Pharmacology, and Disease, Physiological Reviews: https://pmc.ncbi.nlm.nih.gov/articles/PMC13070227/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-009",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adrenal preparation is supplied with radiolabeled cholesterol. Label appears in pregnenolone even before entry into the smooth endoplasmic reticulum. Which enzyme and intracellular location account for this newly labeled steroid?",
+      "o": [
+        "CYP21A2 in the smooth endoplasmic reticulum",
+        "CYP11B2 in the cytosol",
+        "CYP19A1 in the mitochondrion",
+        "CYP11A1 on the inner mitochondrial membrane"
+      ],
+      "a": 3,
+      "x": "The cholesterol side-chain cleavage enzyme catalyzes conversion to pregnenolone on the inner mitochondrial membrane, an early common step of steroid hormone synthesis.",
+      "w": [
+        "21-hydroxylase acts later on progesterone derivatives.",
+        "Aldosterone synthase is mitochondrial and acts downstream in aldosterone synthesis.",
+        "Aromatase is microsomal and converts androgen precursors into estrogens."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Adrenal Cortex: Embryonic Development, Anatomy, Histology and Physiology: https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-010",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "ACTH is increased in an isolated zona fasciculata culture. After stimulation stops, extracellular cortisol concentration declines rapidly, despite abundant intracellular cholesterol ester droplets. Which property of adrenal steroid secretion explains this finding?",
+      "o": [
+        "Cortisol enters plasma through voltage-gated sodium channels",
+        "Cortisol is a peptide stored within the rough endoplasmic reticulum",
+        "ACTH causes release of cortisol from chromaffin granules",
+        "New synthesis and membrane diffusion largely determine secretion rather than stored hormone exocytosis"
+      ],
+      "a": 3,
+      "x": "Steroids are lipophilic and generally synthesized when required, then leave cells without a large stockpile of preformed secretory granules. Cholesterol esters are a precursor reservoir.",
+      "w": [
+        "Steroid diffusion across membranes does not require ion channels.",
+        "Cortisol is a cholesterol-derived steroid.",
+        "Chromaffin granules store catecholamines, not cortical glucocorticoids."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Endotext, Adrenal Cortex: Embryonic Development, Anatomy, Histology and Physiology: https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-011",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An experimental cortical culture consumes 10 nmol of cholesterol per minute, all of which becomes pregnenolone. Of this pregnenolone, 40% proceeds to cortisol and 25% to adrenal androgens; the remainder enters mineralocorticoid pathways. Blocking androgen production causes half of its original flux to enter the mineralocorticoid pathway and half the cortisol pathway. What is the new predicted cortisol synthesis rate if total flux is unchanged?",
+      "o": [
+        "3.5 nmol/min",
+        "5.25 nmol/min",
+        "4.0 nmol/min",
+        "6.5 nmol/min"
+      ],
+      "a": 1,
+      "x": "Baseline cortisol flux is 4 nmol/min. Androgen flux is 2.5 nmol/min, of which 1.25 nmol/min is diverted to cortisol, giving 5.25 nmol/min under these stipulated conditions.",
+      "w": [
+        "This is the original mineralocorticoid flux.",
+        "This is the original cortisol flux before diversion.",
+        "This incorrectly assigns all the androgen flux to cortisol."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Endotext, Adrenal Cortex: Embryonic Development, Anatomy, Histology and Physiology: https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-012",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A steroidogenic cell line has normal mitochondrial electron transfer but selective failure of microsomal cytochrome P450 electron transfer. StAR and CYP11A1 are intact. Which result can be predicted most directly?",
+      "o": [
+        "CYP17A1 activity increases because it is mitochondrial",
+        "All steroidogenesis stops before pregnenolone formation",
+        "Only aldosterone receptor signaling is impaired",
+        "Initial pregnenolone generation persists, but CYP17A1-dependent downstream reactions are impaired"
+      ],
+      "a": 3,
+      "x": "Mitochondrial CYP11A1 receives electrons by a mitochondrial ferredoxin system; microsomal CYP17A1 depends on P450 oxidoreductase in the endoplasmic reticulum.",
+      "w": [
+        "CYP17A1 is a microsomal steroidogenic enzyme.",
+        "CYP11A1 receives electrons from distinct mitochondrial partners that remain intact here.",
+        "The described failure concerns synthesis, not mineralocorticoid receptor function."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Adrenal Cortex: Embryonic Development, Anatomy, Histology and Physiology: https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-013",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has elevated circulating total cortisol with unchanged biologically active free cortisol after a sustained increase in cortisol-binding globulin. Which feedback response explains maintenance of the free cortisol concentration after the system reaches a new steady state?",
+      "o": [
+        "Aldosterone directly replaces bound cortisol in the circulation",
+        "ACTH remains chronically suppressed solely because total cortisol rises",
+        "Transiently reduced free cortisol stimulates ACTH until free cortisol is restored",
+        "Persistent elevation of free cortisol caused by greater binding"
+      ],
+      "a": 2,
+      "x": "A rise in binding capacity initially reduces free hormone. HPA feedback adjusts secretion to restore the regulated free fraction while total concentration becomes higher.",
+      "w": [
+        "Aldosterone does not compensate for free glucocorticoid concentration.",
+        "Feedback reflects biologically available glucocorticoid exposure, not total concentration alone.",
+        "Greater binding initially reduces, rather than increases, free hormone at fixed total concentration."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Endotext, Adrenal Cortex: Embryonic Development, Anatomy, Histology and Physiology: https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-014",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two equal-sized adrenal cortical cultures are exposed to ACTH. The first lacks its melanocortin-2 receptor accessory protein, while the second expresses it normally. What difference in second-messenger response is expected?",
+      "o": [
+        "Greater intracellular calcium rise caused specifically by aldosterone binding",
+        "Excessive cAMP in the deficient culture due to constitutive ACTH receptor activation",
+        "Loss of angiotensin-II-mediated PLC activation in both cultures",
+        "Failure of the usual ACTH-induced cAMP rise in the deficient culture"
+      ],
+      "a": 3,
+      "x": "The accessory protein is required for functional expression and activity of the MC2 receptor, which signals mainly through Gs and adenylyl cyclase.",
+      "w": [
+        "Aldosterone acts via steroid receptors; this is not the usual ACTH signaling mechanism.",
+        "Loss of functional receptor support impairs rather than enhances ACTH signaling.",
+        "Angiotensin signaling is mediated by a distinct receptor and pathway."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Adrenal Cortex: Embryonic Development, Anatomy, Histology and Physiology: https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-015",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a patient with acute hyperglycemia during prolonged glucocorticoid excess, plasma insulin is elevated rather than reduced. Which physiological adaptation best explains the paired findings?",
+      "o": [
+        "Enhanced insulin sensitivity of skeletal muscle",
+        "Failure of beta cells to produce proinsulin",
+        "Suppression of hepatic gluconeogenesis",
+        "Compensatory insulin secretion in the presence of glucocorticoid-induced insulin resistance"
+      ],
+      "a": 3,
+      "x": "Excess glucocorticoids increase hepatic glucose production and reduce peripheral insulin sensitivity. Functional beta cells may compensate by increasing insulin secretion, but glucose can remain elevated.",
+      "w": [
+        "Enhanced sensitivity would tend to lower glucose for a given insulin concentration.",
+        "Insulin is elevated, so total beta-cell secretion failure is inconsistent.",
+        "Glucocorticoid-induced glucose production generally increases."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, Adrenal Cortex: Embryonic Development, Anatomy, Histology and Physiology: https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-016",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Cortical tissue from a fetus produces abundant sulfated C19 steroid precursors, but relatively little cortisol compared with adult adrenal fasciculata. Which change at the level of steroid synthesis most directly favors this fetal pattern?",
+      "o": [
+        "Elimination of CYP17A1 activity",
+        "Loss of cholesterol uptake with normal steroidogenesis",
+        "Overexpression of CYP11B2 in all fetal cortical cells",
+        "Relatively low 3-beta-hydroxysteroid dehydrogenase activity in the fetal zone"
+      ],
+      "a": 3,
+      "x": "Low HSD3B2 activity favors persistence of delta-5 intermediates such as DHEA, with sulfation; conversion toward delta-4 steroids required for cortisol synthesis is reduced.",
+      "w": [
+        "CYP17A1 activity is necessary to make DHEA from hydroxypregnenolone.",
+        "Loss of substrate supply would reduce steroid output in multiple branches.",
+        "Aldosterone synthase does not produce C19 adrenal androgen precursors."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Adrenal Cortex: Embryonic Development, Anatomy, Histology and Physiology: https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-017",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A laboratory measures response to an acute ACTH pulse versus several days of ACTH exposure in adrenal cortical cells. Which finding specifically represents chronic trophic action rather than immediate regulation of synthesis?",
+      "o": [
+        "Brief activation of adenylyl cyclase",
+        "Immediate mobilization of cholesterol from lipid droplets",
+        "Prompt phosphorylation of existing intracellular proteins",
+        "Increased steroidogenic enzyme expression and cortical cell mass"
+      ],
+      "a": 3,
+      "x": "ACTH stimulates short-term steroidogenic flux and has longer-term trophic effects on cortical growth and enzyme abundance. Increased cell mass requires longer exposure.",
+      "w": [
+        "cAMP formation is an early signaling event.",
+        "Substrate mobilization can occur rapidly.",
+        "Protein phosphorylation is a rapid signaling mechanism, not evidence of increased tissue mass."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Endotext, Adrenal Cortex: Embryonic Development, Anatomy, Histology and Physiology: https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-018",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A steroidogenic enzyme assay shows normal conversion of 17-hydroxypregnenolone to DHEA, and normal hydroxylation of pregnenolone. However DHEA and pregnenolone accumulate when the cell attempts to form androstenedione and progesterone. Which common reaction is impaired?",
+      "o": [
+        "Aromatization of androstenedione",
+        "5-alpha reduction of testosterone",
+        "17,20-lyase activity of CYP17A1",
+        "3-beta-hydroxysteroid dehydrogenase/isomerase conversion of delta-5 to delta-4 steroids"
+      ],
+      "a": 3,
+      "x": "HSD3B catalyzes oxidation and double-bond isomerization of pregnenolone to progesterone and DHEA to androstenedione. The normal CYP17 reactions localize the defect downstream of these steps.",
+      "w": [
+        "Aromatase acts downstream on androstenedione, which is not being formed efficiently.",
+        "This converts testosterone to DHT, not the two indicated precursor conversions.",
+        "The production of DHEA is stated to be normal."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Adrenal Cortex: Embryonic Development, Anatomy, Histology and Physiology: https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-019",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient receives a glucocorticoid receptor agonist that has negligible mineralocorticoid activity. Several weeks later cortisol production is suppressed. Which endogenous hormone-producing region is most likely to retain normal stimulation from circulating potassium?",
+      "o": [
+        "Chromaffin cells",
+        "Zona fasciculata",
+        "Zona glomerulosa",
+        "Zona reticularis"
+      ],
+      "a": 2,
+      "x": "Reduced ACTH suppresses cortisol synthesis, while glomerulosa aldosterone production remains predominantly regulated by angiotensin II and plasma potassium.",
+      "w": [
+        "Chromaffin secretion is neurally regulated and does not make aldosterone.",
+        "Fasciculata cortisol synthesis depends strongly on ACTH.",
+        "Adrenal androgen production is also ACTH responsive."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, Adrenal Cortex: Embryonic Development, Anatomy, Histology and Physiology: https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-020",
+      "s": "Physiology",
+      "t": "Endocrine physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An isolated zona fasciculata cell is supplied directly with pregnenolone after its cholesterol transport step is blocked. Substrate enters the downstream synthetic pathway. Which observation would identify a second defect at conversion of 11-deoxycortisol to cortisol rather than at initial cholesterol transport?",
+      "o": [
+        "Accumulation of 11-deoxycortisol with low cortisol despite pregnenolone provision",
+        "Isolated increase in circulating DHT",
+        "Normal cortisol generation from 11-deoxycortisol",
+        "Complete absence of all pregnenolone-derived intermediates"
+      ],
+      "a": 0,
+      "x": "Providing pregnenolone bypasses early cholesterol delivery, but an 11-beta-hydroxylase defect blocks the last step from 11-deoxycortisol to cortisol.",
+      "w": [
+        "DHT synthesis involves a distinct androgen pathway and is not a marker of this final reaction.",
+        "That demonstrates the final conversion remains functional.",
+        "Downstream intermediates should still form if the only remaining defect is the final cortisol reaction."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Adrenal Cortex: Embryonic Development, Anatomy, Histology and Physiology: https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-021",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A small dose of FSH stimulates estradiol production in a mixed ovarian follicular culture. When theca cells are removed, FSH no longer increases estradiol, despite preserved granulosa survival and aromatase activity. Which addition would restore the response most directly?",
+      "o": [
+        "Dihydrotestosterone",
+        "LH without steroid substrate",
+        "Androstenedione",
+        "Pregnenolone"
+      ],
+      "a": 2,
+      "x": "Granulosa cells require androgen substrate normally supplied by CYP17A1-expressing theca cells. Added androstenedione can be converted via estrone to estradiol in the FSH-stimulated granulosa compartment.",
+      "w": [
+        "DHT is not efficiently aromatized into estrogen, unlike androstenedione or testosterone.",
+        "Early granulosa cells cannot replace the missing thecal androgen supply in response to LH alone.",
+        "Granulosa cells have limited CYP17A1 activity to generate androgen directly from pregnenolone."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Morphology and Physiology of the Ovary: https://www.ncbi.nlm.nih.gov/books/NBK278951/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-022",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two male tissue preparations receive labeled testosterone. Preparation A produces labeled estradiol, whereas B produces labeled DHT without measurable estradiol. Which pair of enzyme perturbations would selectively abolish their respective products?",
+      "o": [
+        "CYP17A1 inhibition in A and CYP11B1 inhibition in B",
+        "CYP21A2 inhibition in both tissues",
+        "5-alpha-reductase inhibition in A and aromatase inhibition in B",
+        "Aromatase inhibition in A and 5-alpha-reductase inhibition in B"
+      ],
+      "a": 3,
+      "x": "Aromatase generates estradiol from testosterone; 5-alpha-reductase saturates the steroid A ring to form DHT. These are alternative fates of the same precursor.",
+      "w": [
+        "These enzymes catalyze reactions upstream or in adrenal corticosteroid synthesis.",
+        "21-hydroxylase acts on C21 corticosteroid precursors.",
+        "This reverses the two metabolic assignments."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Androgen Physiology, Pharmacology, Use, and Misuse: https://www.ncbi.nlm.nih.gov/books/NBK279000/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-023",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An androgen action assay finds that a steroid binds the androgen receptor strongly but cannot be converted into an estrogen by aromatase. Which naturally occurring candidate has this combination?",
+      "o": [
+        "Dihydrotestosterone",
+        "Testosterone",
+        "Dehydroepiandrosterone",
+        "Androstenedione"
+      ],
+      "a": 0,
+      "x": "DHT is a potent androgen formed by 5-alpha reduction of testosterone. This saturated product is not a substrate for aromatase-mediated estrogen formation.",
+      "w": [
+        "Testosterone can be aromatized into estradiol.",
+        "DHEA is a weak precursor that can be metabolized towards aromatizable androgens.",
+        "Androstenedione is a precursor for estrone via aromatase."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Endotext, Androgen Physiology, Pharmacology, Use, and Misuse: https://www.ncbi.nlm.nih.gov/books/NBK279000/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-024",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 46,XY adolescent has undervirilized external genitalia at birth and develops sparse facial hair at puberty, but imaging shows Wolffian structures. Serum testosterone is in the usual male range and the testosterone-to-DHT ratio is elevated after gonadotropin stimulation. Which developmental distinction best explains the findings?",
+      "o": [
+        "Testosterone maintains external genitalia only; DHT supports Wolffian differentiation",
+        "Testosterone supports Wolffian ducts; DHT is particularly important for external genital masculinization",
+        "Both structures require only adrenal DHEA",
+        "DHT maintains Müllerian ducts and testosterone forms the ovarian follicles"
+      ],
+      "a": 1,
+      "x": "Conversion of testosterone by 5-alpha-reductase amplifies androgen action in external genital and prostate tissue, whereas testosterone itself maintains the internal Wolffian structures.",
+      "w": [
+        "This reverses their major fetal developmental roles.",
+        "Testicular androgens and their local conversion are critical for these differentiation events.",
+        "Müllerian regression requires AMH; ovarian follicles do not form via testosterone signaling."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, Androgen Physiology, Pharmacology, Use, and Misuse: https://www.ncbi.nlm.nih.gov/books/NBK279000/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-025",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 46,XY adolescent with testes, absent uterus, a female external phenotype and breast development at puberty has normal-to-high circulating testosterone. Which endocrine response best explains absent uterine development despite poor peripheral androgen action due to confirmed androgen receptor resistance?",
+      "o": [
+        "Preserved anti-Müllerian hormone secretion from Sertoli cells",
+        "Excess DHT acting through uterine progesterone receptors",
+        "Loss of fetal Leydig cell testosterone production",
+        "Increased estradiol-induced regression of the Müllerian structures"
+      ],
+      "a": 0,
+      "x": "AMH-dependent Müllerian regression is separable from androgen receptor-dependent masculinization. Retained testes can secrete AMH even when androgen signaling is ineffective.",
+      "w": [
+        "DHT signals primarily through androgen receptors, not progesterone receptors.",
+        "This does not explain measurable testosterone with preserved Müllerian regression.",
+        "Estradiol does not mediate their fetal regression."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, Androgen Physiology, Pharmacology, Use, and Misuse: https://www.ncbi.nlm.nih.gov/books/NBK279000/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-026",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After menopause, ovaries produce much less estradiol. A sample of peripheral adipose tissue converts labeled androstenedione to the major estrogen generated from that C19 precursor. Which product is detected directly?",
+      "o": [
+        "Estrone",
+        "Estradiol",
+        "Estriol",
+        "Progesterone"
+      ],
+      "a": 0,
+      "x": "Aromatase converts androstenedione to estrone; peripheral conversion becomes an important source of estrogens following loss of ovarian cyclic estradiol production.",
+      "w": [
+        "Estradiol can follow additional reduction of estrone or aromatization of testosterone; it is not the direct product of androstenedione aromatization.",
+        "Estriol synthesis requires additional hydroxylation steps.",
+        "Progesterone is a C21 precursor, not the direct aromatase product."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Endotext, Estrogens, Male Reproduction and Beyond: https://www.ncbi.nlm.nih.gov/books/NBK278933/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-027",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a cell-free steroidogenesis experiment, labeled estrone is converted to a product with greater estrogen receptor potency, but the aromatic A ring and carbon number remain unchanged. Which chemical conversion best explains this result?",
+      "o": [
+        "CYP17A1-mediated hydroxylation to progesterone",
+        "17-beta-hydroxysteroid dehydrogenase reduction to estradiol",
+        "5-alpha-reductase conversion to DHT",
+        "Aromatase cleavage of the 19-methyl carbon"
+      ],
+      "a": 1,
+      "x": "Estrone has a 17-keto group; its reduction forms estradiol, a more potent endogenous estrogen, without changing carbon number or the aromatic A ring.",
+      "w": [
+        "Progesterone is a C21 steroid and cannot be regenerated via this conversion.",
+        "DHT formation is an androgen pathway and does not preserve an estrogen ring.",
+        "Estrone is already a C18 aromatized steroid."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Androgen Physiology, Pharmacology, Use, and Misuse: https://www.ncbi.nlm.nih.gov/books/NBK279000/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-028",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In an enzyme assay, conversion of pregnenolone to 17-hydroxypregnenolone is normal, but DHEA output markedly increases only when an accessory redox protein is added. Which protein preferentially enhances the 17,20-lyase activity of CYP17A1?",
+      "o": [
+        "Aromatase",
+        "StAR protein",
+        "Aldosterone synthase",
+        "Cytochrome b5"
+      ],
+      "a": 3,
+      "x": "Cytochrome b5 promotes the 17,20-lyase reaction, increasing DHEA production from 17-hydroxypregnenolone; it does not simply serve the same function as all steroidogenic electron-transfer proteins.",
+      "w": [
+        "Aromatase converts androgen substrates into estrogens downstream of DHEA synthesis.",
+        "StAR facilitates cholesterol movement into mitochondria upstream of pregnenolone formation.",
+        "CYP11B2 acts in the mineralocorticoid pathway, not the CYP17A1-dependent androgen reaction."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "The diverse chemistry of cytochrome P450 17A1: https://pmc.ncbi.nlm.nih.gov/articles/PMC4456341/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-029",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Isolated Leydig cells are maintained with LH and cholesterol. Adding an aromatase inhibitor decreases estradiol in the culture but only slightly changes testosterone output. Which interpretation best fits this experiment?",
+      "o": [
+        "Aromatase catalyzes pregnenolone formation in Leydig cells",
+        "LH-dependent androgen synthesis requires conversion of cholesterol into estradiol first",
+        "Aromatase inhibition selectively eliminates LH receptors",
+        "Aromatization is downstream of testosterone synthesis, not essential for the initial steroidogenic reactions"
+      ],
+      "a": 3,
+      "x": "Leydig cells synthesize testosterone through several upstream enzymes; aromatase converts some androgen substrate to estrogen and is not required to manufacture testosterone.",
+      "w": [
+        "That step is CYP11A1 dependent.",
+        "Estradiol is a downstream steroid product, not an obligatory precursor of testosterone.",
+        "The enzyme converts steroids; its inhibition does not inherently remove LH receptor expression."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-030",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A pregnant woman develops marked new virilization in late pregnancy; her 46,XX newborn also shows genital virilization. Placental tissue converts DHEA-S to androgen intermediates, but estrogen production from supplied testosterone is severely reduced. Which defect explains both maternal and fetal signs?",
+      "o": [
+        "Placental and fetal aromatase deficiency",
+        "Placental steroid sulfatase deficiency",
+        "Fetal 17,20-lyase deficiency",
+        "Fetal 5-alpha-reductase deficiency"
+      ],
+      "a": 0,
+      "x": "Placental aromatase normally converts fetal androgen precursors to estrogens and limits maternal androgen exposure. A deficiency can allow androgen accumulation affecting both a 46,XX fetus and the pregnant mother.",
+      "w": [
+        "This impairs conversion of sulfated precursors to free steroids; the observed formation of androgen intermediates and inability to aromatize testosterone localize the defect downstream.",
+        "This diminishes generation of C19 androgen precursors, contrasting with androgen accumulation.",
+        "This limits DHT formation rather than blocking aromatization, and would not explain androgen excess in mother and a 46,XX fetus."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, Ambiguous Genitalia in the Newborn: https://www.ncbi.nlm.nih.gov/books/NBK279168/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-031",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An ovarian steroid sample contains a metabolite of DHEA generated by addition of a highly polar sulfate group. What is the principal functional consequence of this modification for direct activation of androgen receptors?",
+      "o": [
+        "It creates a more potent direct androgen than DHT",
+        "It creates a largely inactive circulating reservoir that can be desulfated in tissues",
+        "It converts DHEA into estriol by aromatization",
+        "It converts DHEA into aldosterone"
+      ],
+      "a": 1,
+      "x": "DHEA-S is abundant and relatively long-lived; sulfate removal can regenerate precursor DHEA for local conversion to active androgens or estrogens.",
+      "w": [
+        "DHEA-S is not a strong direct androgen receptor agonist.",
+        "Sulfation adds sulfate without performing aromatization or estrogen synthesis.",
+        "DHEA is a C19 steroid and cannot be converted to the C21 aldosterone pathway simply by sulfation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Endotext, Androgen Physiology, Pharmacology, Use, and Misuse: https://www.ncbi.nlm.nih.gov/books/NBK279000/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-032",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A tissue expresses abundant 17-beta-hydroxysteroid dehydrogenase capable of converting androstenedione to an active androgen. Its aromatase and 5-alpha-reductase are inhibited. Which product increases most directly when androstenedione is supplied?",
+      "o": [
+        "Pregnenolone",
+        "Estrone",
+        "Testosterone",
+        "DHT"
+      ],
+      "a": 2,
+      "x": "Reduction of the 17-keto group of androstenedione forms testosterone. Blocked aromatization and 5-alpha reduction reduce its conversion to estradiol and DHT.",
+      "w": [
+        "Pregnenolone is a C21 upstream precursor, not a reduction product of androstenedione.",
+        "Estrone is generated by the inhibited aromatase pathway.",
+        "DHT formation requires the inhibited 5-alpha-reductase reaction."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Androgen Physiology, Pharmacology, Use, and Misuse: https://www.ncbi.nlm.nih.gov/books/NBK279000/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-033",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a reporter assay, estradiol increases transcription only when a particular DNA response element is present upstream of the reporter gene. Which step best explains this specificity?",
+      "o": [
+        "Direct estradiol binding to the DNA promoter without a receptor",
+        "Binding of estradiol to ribosomal RNA to increase translation",
+        "Estrogen receptor binding to a regulatory DNA element after ligand-dependent activation",
+        "Activation of the insulin receptor intrinsic tyrosine kinase"
+      ],
+      "a": 2,
+      "x": "Classical estrogen signaling involves ligand-activated ERs that regulate gene expression at estrogen-responsive sites through DNA interactions and co-regulators.",
+      "w": [
+        "Estradiol normally acts through receptor proteins, not direct sequence-specific DNA binding.",
+        "The reporter changes at transcription and requires a DNA response element.",
+        "Insulin receptor signaling is a distinct peptide-hormone pathway."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Endotext, Estrogens, Male Reproduction and Beyond: https://www.ncbi.nlm.nih.gov/books/NBK278933/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-034",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A researcher studies two competitive estrogen receptor ligands. The first provokes estrogen-dependent hepatic protein synthesis but produces little proliferation in another tissue. Which property explains these different responses to receptor occupancy?",
+      "o": [
+        "All estrogen receptors generate exactly the same transcriptional outcome",
+        "Tissue-dependent receptor conformation and coregulator recruitment",
+        "Hepatic synthesis of sex hormone-binding globulin is entirely independent of estrogen receptor action",
+        "The drug must be completely destroyed in every nonhepatic tissue"
+      ],
+      "a": 1,
+      "x": "Selective estrogen receptor modulation reflects ligand-dependent receptor conformations and tissue differences in coactivators or corepressors, so occupancy need not produce the same gene response everywhere.",
+      "w": [
+        "Tissue selectivity is specifically the phenomenon that contradicts this statement.",
+        "Estrogen can regulate hepatic synthesis of several binding proteins.",
+        "Differential responses can occur despite receptor binding and drug exposure in both tissues."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Estrogens, Male Reproduction and Beyond: https://www.ncbi.nlm.nih.gov/books/NBK278933/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-035",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two otherwise matched groups receive biologically comparable systemic estradiol exposure by oral and transdermal administration. The oral group shows a greater rise in hepatic binding protein production. Which physiological explanation is most consistent with these findings?",
+      "o": [
+        "Greater portal and first-pass hepatic exposure after oral absorption",
+        "Only transdermal delivery exposes liver cells to estradiol",
+        "Oral estradiol bypasses the liver until renal excretion",
+        "Transdermal estradiol is structurally incapable of estrogen receptor binding"
+      ],
+      "a": 0,
+      "x": "Orally absorbed estradiol enters the portal circulation before reaching the systemic circulation, producing relatively stronger hepatic protein effects than transdermal administration even with comparable systemic estrogen exposure.",
+      "w": [
+        "Both routes ultimately reach systemic circulation and the liver.",
+        "Oral absorption into portal blood gives the liver early exposure.",
+        "The route does not inherently destroy the molecule's receptor activity."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "StatPearls, Hormone Replacement Therapy: https://www.ncbi.nlm.nih.gov/books/NBK493191/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-036",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Before an intervention increasing SHBG, total testosterone is 24 nmol/L with 2% unbound. At a new steady state, total testosterone is 36 nmol/L with 1% unbound. How has measured free testosterone changed relative to baseline?",
+      "o": [
+        "It was unchanged",
+        "It fell by 25%",
+        "It fell by 50%",
+        "It increased by 50%"
+      ],
+      "a": 1,
+      "x": "Initial free testosterone was 24 x 0.02 = 0.48 nmol/L and final free testosterone is 36 x 0.01 = 0.36 nmol/L. The decline is 0.12/0.48 = 25%, despite the higher total value.",
+      "w": [
+        "The final 0.36 nmol/L differs from the initial 0.48 nmol/L.",
+        "The unbound percentage fell by 50%, but total concentration increased and partly offset that fall.",
+        "Total concentration rose by 50%; the free fraction fell, so free concentration did not increase proportionally."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Endotext, Estrogens, Male Reproduction and Beyond: https://www.ncbi.nlm.nih.gov/books/NBK278933/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-037",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Cervical mucus sampled serially in one cycle changes from scant and viscous to copious, clear and highly stretchable just before ovulation. Which change in the endocrine environment chiefly accounts for the latter appearance?",
+      "o": [
+        "High estradiol in the follicular phase",
+        "Peak prolactin secretion in response to nipple stimulation",
+        "Loss of estrogen at the luteal-follicular transition",
+        "Rising progesterone from the mature corpus luteum"
+      ],
+      "a": 0,
+      "x": "Estrogen promotes watery, stretchy cervical mucus suitable for sperm passage. Progesterone after ovulation makes mucus thicker and less favorable for penetration.",
+      "w": [
+        "Prolactin is not the principal regulator of normal periovulatory cervical mucus.",
+        "Low estrogen does not produce the marked periovulatory mucus pattern.",
+        "This produces thicker mucus, the opposite of the observation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, The Normal Menstrual Cycle and the Control of Ovulation: https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-038",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two endometrial explants are exposed to physiological progesterone concentrations. One has previously been exposed to estradiol; the other has received no estrogen stimulation. Only the first shows a robust organized secretory response. Which mechanism best accounts for the difference?",
+      "o": [
+        "Estrogen prevents progesterone from reaching its intracellular receptor",
+        "Estrogen priming promotes endometrial proliferation and progesterone receptor expression",
+        "Estradiol irreversibly activates membrane voltage-gated calcium channels",
+        "Progesterone is synthesized solely by previously estrogen-exposed endometrium"
+      ],
+      "a": 1,
+      "x": "Estrogen builds proliferative endometrium and induces progesterone responsiveness. Subsequent progesterone acts on this prepared tissue to produce secretory differentiation.",
+      "w": [
+        "Priming increases, rather than blocks, tissue progesterone responsiveness.",
+        "This does not explain sustained gene-dependent secretory endometrial maturation.",
+        "The experiment provides the hormone externally; local progesterone synthesis is not required."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, The Normal Menstrual Cycle and the Control of Ovulation: https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-039",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has markedly reduced estrogen signaling. An osteoblast culture derived from this patient increases the differentiation of cocultured osteoclast precursors. Addition of a soluble decoy receptor restores near-normal precursor differentiation. Which target is most consistent with the observed decoy effect?",
+      "o": [
+        "Aldosterone binding to osteoclast mineralocorticoid receptors",
+        "Parathyroid hormone binding to renal PTH receptors",
+        "Calcitonin-mediated development of osteoblasts",
+        "RANKL-mediated osteoclast differentiation"
+      ],
+      "a": 3,
+      "x": "Osteoprotegerin acts as a decoy for RANKL, which otherwise activates RANK on osteoclast precursors. Estrogen deficiency favors bone resorption through altered regulation of this pathway and other inflammatory signals.",
+      "w": [
+        "Mineralocorticoid receptor blockade does not account for an OPG-like RANKL decoy response.",
+        "The culture measures osteoclast differentiation and RANKL signaling, not a renal response.",
+        "Calcitonin principally inhibits osteoclast activity, not osteoblast production via this decoy mechanism."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Estrogens, Male Reproduction and Beyond: https://www.ncbi.nlm.nih.gov/books/NBK278933/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-040",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with a functioning ovarian cycle reports breast fullness during the later part of the cycle. Which pattern of tissue actions correctly distinguishes the principal roles of estrogen and progesterone in normal mammary development?",
+      "o": [
+        "Estrogen causes milk ejection; progesterone stimulates myoepithelial contraction",
+        "Progesterone exclusively promotes ductal elongation while estrogen selectively inhibits growth",
+        "Estrogen and progesterone are sufficient for full milk synthesis without prolactin",
+        "Estrogen promotes ductal growth; progesterone supports lobuloalveolar development in estrogen-primed tissue"
+      ],
+      "a": 3,
+      "x": "Both ovarian hormones act synergistically in mammary growth. Ductal expansion is especially estrogen dependent, while progesterone contributes to lobuloalveolar development with other hormones.",
+      "w": [
+        "Oxytocin chiefly mediates milk ejection via myoepithelial contraction.",
+        "This misassigns the characteristic actions and their synergy.",
+        "Prolactin is necessary for lactogenesis; ovarian steroids alone do not establish milk secretion."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls, Histology, Mammary Glands: https://www.ncbi.nlm.nih.gov/books/NBK547732/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-041",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A postmenopausal patient's vaginal epithelium is markedly thinned and its usual glycogen-rich superficial cells are reduced. Which altered local environment is most consistent with reduced estrogen signaling?",
+      "o": [
+        "Suppressed epithelial shedding with an increasingly thick cornified layer",
+        "Decreased substrate for lactobacilli and a tendency toward a higher vaginal pH",
+        "Greater lactate production from increased epithelial glycogen",
+        "Markedly increased progesterone-induced cervical gland secretion"
+      ],
+      "a": 1,
+      "x": "Estrogen supports epithelial maturation and glycogen availability. Lactobacilli-associated metabolism helps maintain an acidic vaginal environment, which commonly becomes less acidic when estrogen is low.",
+      "w": [
+        "The stated epithelium is thin and lacks normal superficial maturation.",
+        "This would fit enhanced rather than reduced estrogenic epithelial maturation.",
+        "Progesterone changes cervical mucus but does not explain vaginal epithelial atrophy."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Roles of the Microbiota of the Female Reproductive Tract in Gynecological and Reproductive Health: https://pmc.ncbi.nlm.nih.gov/articles/PMC9769908/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-042",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A normal ovarian follicle produces a gradually rising estradiol concentration. In a laboratory model, pituitary tissue receives low estradiol for several days and then a sustained high level. GnRH remains available. Which reversal in pituitary responsiveness is relevant to the transition into ovulation?",
+      "o": [
+        "Estradiol continues to suppress LH equally at every concentration",
+        "High estradiol completely eliminates pituitary GnRH receptors",
+        "FSH becomes the principal direct trigger of luteal progesterone withdrawal",
+        "Estradiol changes from predominantly inhibitory feedback to facilitation of a large LH response"
+      ],
+      "a": 3,
+      "x": "Low or moderate estradiol generally restrains gonadotropin output. Sustained high preovulatory estradiol has positive feedback effects on the hypothalamic-pituitary axis, including increased gonadotroph responsiveness to GnRH.",
+      "w": [
+        "Preovulatory estradiol switches feedback under appropriate sustained exposure.",
+        "The preovulatory response requires functional pituitary responsiveness.",
+        "The LH surge drives ovulation and luteinization, not withdrawal of progesterone from an already mature corpus luteum."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, The Normal Menstrual Cycle and the Control of Ovulation: https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-043",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In an experimental study, estradiol elicits vasodilation within minutes even when new RNA synthesis is blocked; prolonged exposure still induces endothelial transcriptional changes. Which mechanism best reconciles the observations?",
+      "o": [
+        "Both responses must be independent of receptors",
+        "Rapid non-genomic receptor signaling plus slower nuclear transcriptional responses",
+        "All estrogen effects require new protein synthesis",
+        "Estradiol acts exclusively by directly opening vascular potassium channels without receptors"
+      ],
+      "a": 1,
+      "x": "Estrogen can activate membrane-associated signaling pathways, including endothelial nitric oxide signaling, on short time scales. Classical nuclear receptor regulation accounts for slower gene-expression effects.",
+      "w": [
+        "Differing kinetics do not imply lack of receptor mediation.",
+        "This cannot explain the preserved immediate response with RNA synthesis blocked.",
+        "Estrogen has multiple receptor-dependent genomic and non-genomic mechanisms."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, Estrogens, Male Reproduction and Beyond: https://www.ncbi.nlm.nih.gov/books/NBK278933/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-044",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Following oral estrogen exposure a patient has increased concentrations of several liver-derived proteins. Which additional observation is most consistent with estrogenic hepatic effects, rather than a change caused solely by enhanced thyroid hormone synthesis?",
+      "o": [
+        "A proportional rise in TSH and all free thyroid hormone concentrations",
+        "Increased synthesis of selected coagulation factors and binding globulins",
+        "A selective decrease in thyroxine-binding globulin as other globulins rise",
+        "A simultaneous fall in every hepatic coagulation protein"
+      ],
+      "a": 1,
+      "x": "Estrogen affects multiple hepatic genes, including transport globulins and hemostatic proteins. This supports a broad liver response, rather than a selective change in thyroid hormone production.",
+      "w": [
+        "Binding protein induction does not require increased free hormone, and elevated free thyroid hormone typically suppresses TSH.",
+        "Estrogen commonly raises TBG production or circulating concentration.",
+        "Estrogen's hepatic hemostatic effects are variable and may favor procoagulant shifts; all factors do not uniformly decrease."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls, Hormone Replacement Therapy: https://www.ncbi.nlm.nih.gov/books/NBK493191/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-045",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A granulosa cell preparation from a small developing follicle is exposed to estradiol alongside FSH. Cell proliferation increases and aromatase competence improves. Which aspect of follicular physiology does this experiment best illustrate?",
+      "o": [
+        "Estradiol is a peptide co-secreted with FSH by the pituitary",
+        "Granulosa cells become completely gonadotropin independent during follicular growth",
+        "Local steroid action can support gonadotropin responsiveness in the developing follicle",
+        "Estrogen's pituitary negative feedback prohibits all local ovarian actions"
+      ],
+      "a": 2,
+      "x": "Estradiol acts within the follicle as well as systemically. It can synergize with FSH during granulosa development, even while circulating estrogen participates in endocrine feedback.",
+      "w": [
+        "Estradiol is a steroid produced mainly by ovarian follicles during this phase.",
+        "Gonadotropins remain important for normal antral follicular maturation.",
+        "A systemic feedback effect does not eliminate local follicular responses."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Morphology and Physiology of the Ovary: https://www.ncbi.nlm.nih.gov/books/NBK278951/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-046",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Three consecutive cycles lasted 27, 31 and 36 days, with measured luteal durations of 13, 14 and 13 days respectively. Which interpretation of the source of cycle-length variability follows from these observations?",
+      "o": [
+        "Longer cycles imply proportionately longer follicular and luteal phases",
+        "Follicular durations were approximately 14, 17 and 23 days, so most variability preceded ovulation",
+        "Ovulation occurred around cycle day 13, 14 and 13 respectively",
+        "Follicular duration remained about 14 days and luteal duration generated most variation"
+      ],
+      "a": 1,
+      "x": "Subtracting luteal duration from each cycle gives approximate follicular durations of 14, 17 and 23 days; luteal duration varied by only one day. The longer cycles mainly reflected later ovulation.",
+      "w": [
+        "The calculated follicular phase explains nearly all observed variation.",
+        "These values describe measured durations after ovulation, not the ovulation days.",
+        "The documented luteal durations are relatively stable, inconsistent with this interpretation."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Endotext, The Normal Menstrual Cycle and the Control of Ovulation: https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-047",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A longitudinal hormone study starts late in the luteal phase. Progesterone and inhibin A decline, and FSH begins rising before menstrual bleeding has completed. Which causal sequence best explains recruitment of the next follicular cohort?",
+      "o": [
+        "FSH secretion ceases until the next dominant follicle is selected",
+        "Inhibin A stimulates pituitary FSH after rising further",
+        "Reduced ovarian feedback permits increased FSH, supporting growth of antral follicles",
+        "Progesterone withdrawal causes an immediate new LH surge independent of FSH"
+      ],
+      "a": 2,
+      "x": "Corpus luteum regression reduces progesterone, estradiol and inhibin A feedback. Increased FSH drives the next cohort, making recruitment partly overlap the luteal-to-follicular transition.",
+      "w": [
+        "Follicle recruitment depends on the early FSH rise.",
+        "Inhibin A preferentially restrains FSH and is declining in the stem.",
+        "The ovulatory LH surge normally occurs after follicular development and sustained high estradiol."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, The Normal Menstrual Cycle and the Control of Ovulation: https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-048",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During the mid-follicular phase, plasma FSH begins to decline even though the leading follicle continues growing. Why can this follicle maintain development while several neighboring follicles undergo atresia?",
+      "o": [
+        "The dominant follicle lacks FSH receptors and uses only prolactin",
+        "Lower estradiol production makes the dominant follicle uniquely insensitive to feedback",
+        "Greater sensitivity to FSH and enhanced intrafollicular support permit growth as FSH falls",
+        "All smaller follicles switch to autonomous progesterone secretion"
+      ],
+      "a": 2,
+      "x": "The selected dominant follicle develops a competitive advantage, including FSH responsiveness and later LH responsiveness, allowing persistence under a falling FSH environment.",
+      "w": [
+        "Normal dominant follicular growth depends on gonadotropin responsiveness.",
+        "The dominant follicle typically produces substantial estradiol and contributes to FSH feedback.",
+        "This is not the usual mechanism of subordinate follicular atresia."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Morphology and Physiology of the Ovary: https://www.ncbi.nlm.nih.gov/books/NBK278951/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-049",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a controlled GnRH pulse experiment, ovarian steroid feedback is kept constant. Increasing pulse frequency biases the gonadotroph response toward LH. Slower pulse frequency favors relatively more FSH. What principle does this demonstrate?",
+      "o": [
+        "Gonadotropin synthesis and secretion depend on the temporal pattern of hypothalamic signaling",
+        "GnRH reaches the gonads directly and bypasses the pituitary",
+        "LH and FSH share identical beta subunits and differ only in secretion site",
+        "A constant dose of any GnRH pattern always gives identical responses"
+      ],
+      "a": 0,
+      "x": "Gonadotrophs decode GnRH pulse frequency and amplitude; faster frequencies generally favor LH relative to FSH, while slower pulses favor FSH production. Steroid feedback modifies these responses in vivo.",
+      "w": [
+        "GnRH primarily acts on anterior pituitary gonadotrophs.",
+        "They share an alpha subunit but have distinct beta subunits and are secreted by gonadotrophs.",
+        "Pulse timing is biologically important beyond the total delivered quantity."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, The Normal Menstrual Cycle and the Control of Ovulation: https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-050",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An athlete develops absent menses after a prolonged fall in energy availability. Estradiol is low; LH and FSH are low-normal rather than markedly high. Which physiological disturbance best matches the laboratory pattern?",
+      "o": [
+        "Autonomous granulosa estradiol secretion",
+        "Sustained preovulatory estradiol-positive feedback",
+        "Reduced hypothalamic pulsatile GnRH output with secondary reduction in ovarian stimulation",
+        "Primary loss of all ovarian follicles causes compensatory low FSH"
+      ],
+      "a": 2,
+      "x": "Reduced reproductive-axis drive can accompany low energy availability, producing hypogonadotropic hypoestrogenism. Primary follicular failure instead releases ovarian negative feedback and raises gonadotropins.",
+      "w": [
+        "Autonomous secretion would tend to increase rather than reduce measured estrogen.",
+        "Estradiol is low and no ovulatory cycling is occurring.",
+        "Primary ovarian dysfunction generally produces high FSH owing to loss of negative feedback."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, The Normal Menstrual Cycle and the Control of Ovulation: https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-051",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An ovarian sample from each phase of a normal cycle is analyzed. During the follicular phase, inhibin B predominates; in the mid-luteal phase, inhibin A becomes more prominent. What is the major shared pituitary effect of these peptides?",
+      "o": [
+        "Selective suppression of oxytocin secretion",
+        "Direct suppression of cortisol production by blocking ACTH receptors",
+        "Preferential suppression of FSH secretion",
+        "Stimulation of LH surges independent of estradiol"
+      ],
+      "a": 2,
+      "x": "Both inhibins contribute to regulation of gonadotroph FSH synthesis and secretion. Their phase-dependent profiles help shape the cyclical gonadotropin response.",
+      "w": [
+        "Oxytocin is released from the posterior pituitary and is not their major feedback target.",
+        "The inhibin feedback target here is reproductive gonadotroph function.",
+        "Inhibins mainly restrain FSH rather than trigger the LH surge."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, The Normal Menstrual Cycle and the Control of Ovulation: https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-052",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Suppose FSH stimulation of granulosa cells is preserved but late follicular acquisition of LH receptors is selectively prevented. Which response is most likely impaired after an otherwise normal midcycle LH surge?",
+      "o": [
+        "The initial recruitment of antral follicles due solely to FSH receptor loss",
+        "ACTH release from pituitary corticotrophs",
+        "Normal luteinization of the mature follicle and subsequent progesterone production",
+        "Initial formation of follicular androgen only through FSH receptors"
+      ],
+      "a": 2,
+      "x": "Mature granulosa cells acquire responsiveness to LH, which supports periovulatory differentiation and luteal steroidogenesis. FSH-driven growth and some estradiol synthesis can occur beforehand.",
+      "w": [
+        "FSH receptor signaling remains intact, so initial recruitment is not the direct defect.",
+        "Gonadotropin receptors in the follicle do not regulate the primary adrenal axis.",
+        "Androgen precursors primarily derive from LH-responsive theca cells, which are not the specified defect."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Morphology and Physiology of the Ovary: https://www.ncbi.nlm.nih.gov/books/NBK278951/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-053",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a mammalian preovulatory follicle model, high granulosa-derived cGMP maintains high oocyte cAMP through inhibition of PDE3A. An LH pulse lowers oocyte cGMP. What downstream change permits resumption of meiosis?",
+      "o": [
+        "Disinhibition of PDE3A lowers oocyte cAMP and PKA activity",
+        "Persistent high cGMP activates PKA through increased cAMP breakdown",
+        "Inhibition of PDE3A raises intra-oocyte cAMP",
+        "Activation of adenylyl cyclase directly inhibits PDE3A"
+      ],
+      "a": 0,
+      "x": "Reduced cGMP relieves inhibition of oocyte PDE3A, allowing cAMP hydrolysis and loss of the PKA-dependent arrest-maintaining signal. Meiotic maturation can then proceed.",
+      "w": [
+        "The premise states that cGMP inhibits PDE3A-mediated cAMP breakdown, not activates it.",
+        "High cAMP maintains rather than relieves meiotic arrest in this model.",
+        "A further cAMP increase would support the arrest state."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Cyclic GMP from the surrounding somatic cells regulates cyclic AMP and meiosis in the mouse oocyte: https://pmc.ncbi.nlm.nih.gov/articles/PMC2680110/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-054",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has documented ovulation with a sustained luteal progesterone rise. An endometrial explant exposed to progesterone nevertheless retains proliferative morphology because its transcriptional response to progesterone is experimentally blocked. Which histological feature most directly fails to develop?",
+      "o": [
+        "Mitoses and pseudostratification in proliferative glands",
+        "Tortuous glands with secretory differentiation and stromal maturation",
+        "Endometrial regeneration from basal glands during the earlier follicular phase",
+        "Development of ovarian theca interna from the follicular stroma"
+      ],
+      "a": 1,
+      "x": "Luteal progesterone normally acts via intracellular receptors on estrogen-primed endometrium, shifting proliferative tissue toward secretory gland and stromal differentiation. Ovulation alone cannot compensate for absent endometrial progesterone action.",
+      "w": [
+        "These characteristics can persist because estrogen-driven proliferation has not switched to the progesterone-dependent state.",
+        "Basal repair and proliferative remodeling primarily involve earlier estrogen exposure.",
+        "This is an ovarian rather than endometrial histologic change."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, The Normal Menstrual Cycle and the Control of Ovulation: https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-055",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An endometrial organ culture has first been estrogen primed. Progesterone is added for several days, then withdrawn while estradiol is held constant at a physiologically relevant concentration. Which subsequent tissue response is most directly attributable to progesterone withdrawal?",
+      "o": [
+        "Activation of local inflammatory and matrix-remodeling processes associated with tissue breakdown",
+        "Conversion of functional endometrial cells into fetal trophoblast",
+        "Immediate ovulation in the isolated endometrial culture",
+        "Maintenance of the secretory state indefinitely despite withdrawal"
+      ],
+      "a": 0,
+      "x": "Withdrawal of luteal progesterone initiates molecular events leading to menstruation, including inflammatory signaling and matrix metalloproteinase activity. The functional layer is selectively destabilized.",
+      "w": [
+        "Progesterone withdrawal does not generate embryonic cell lineages.",
+        "Ovulation is an ovarian event requiring follicular and endocrine mechanisms.",
+        "Sustained progesterone action is needed to maintain luteal endometrial differentiation."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Physiology of the Endometrium and Regulation of Menstruation, Physiological Reviews: https://doi.org/10.1152/physrev.00031.2019",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-056",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Over two observed cycles, a participant's isolated high urinary LH test is followed in cycle A by a sustained basal temperature rise and increased progesterone. In cycle B, temperature remains monophasic and serial progesterone stays low. Which interpretation best fits the physiology?",
+      "o": [
+        "Cycle A has evidence of luteal progesterone action, whereas an LH signal alone in cycle B does not establish completed ovulation",
+        "The temperature rise in cycle A indicates persistent high FSH rather than progesterone activity",
+        "Cycle B definitely ovulated earlier because progesterone was low",
+        "Both cycles necessarily had comparable corpus luteum function because LH was detected"
+      ],
+      "a": 0,
+      "x": "Progesterone is thermogenic; paired progesterone elevation and a sustained temperature shift support luteal activity. An LH signal can occur without successful ovulation or a sustained luteal phase, so it alone is not definitive.",
+      "w": [
+        "Postovulatory temperature elevation principally reflects progesterone's thermogenic effect.",
+        "Low progesterone alone does not prove timing or completion of ovulation.",
+        "Luteal progesterone profiles differ despite LH detection."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, The Normal Menstrual Cycle and the Control of Ovulation: https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-057",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a luteal cell preparation, both LH and hCG activate cAMP production and progesterone synthesis, but hCG produces a more prolonged stimulus when extracellular hormone clearance is permitted. Which principle explains their shared direct ovarian effect?",
+      "o": [
+        "hCG converts directly to progesterone in luteal cells",
+        "LH and hCG bind only the FSH receptor in the corpus luteum",
+        "Both ligands activate the LH/chorionic gonadotropin receptor",
+        "hCG directly activates the progesterone receptor in the nucleus"
+      ],
+      "a": 2,
+      "x": "LH and hCG are structurally related glycoproteins sharing the LHCGR. hCG-mediated luteal rescue in early pregnancy uses this receptor, though its pharmacokinetics and signaling dynamics differ from LH.",
+      "w": [
+        "hCG is a gonadotropin that stimulates steroidogenesis rather than a steroid precursor.",
+        "Their principal shared luteal target is the LH receptor, not FSHR.",
+        "hCG is a peptide hormone acting through a cell-surface receptor, not a steroid receptor."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Progesterone and the Luteal Phase: A Requisite to Reproduction: https://pmc.ncbi.nlm.nih.gov/articles/PMC4436586/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-058",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two individuals are assessed on the same calendar cycle day. Individual A has ovulated six days earlier; B has not yet ovulated. A has secretory endometrium despite lower serum estradiol than B. Which inference is best supported?",
+      "o": [
+        "Higher estradiol necessarily means more advanced secretory maturation",
+        "Both samples must represent identical histology because their cycle day matches",
+        "Endometrial glands can only become secretory after embryo implantation",
+        "Endometrial developmental stage reflects sequential steroid exposure more than calendar day or one estradiol value"
+      ],
+      "a": 3,
+      "x": "The ovary and endometrium are coordinated but their appearance depends on relative timing and progesterone after estrogen priming. Calendar-day assumptions are less informative when ovulation timing differs.",
+      "w": [
+        "Estradiol promotes proliferation; progesterone chiefly drives secretory transformation.",
+        "Different ovulation timing produces different steroid histories.",
+        "Normal secretory maturation occurs in the luteal phase without pregnancy."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Progesterone and the Luteal Phase: A Requisite to Reproduction: https://pmc.ncbi.nlm.nih.gov/articles/PMC4436586/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-059",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A normal midcycle follicle ruptures after the LH surge. Which local ovarian response contributes to follicular-wall weakening rather than simply reflecting systemic hormone feedback?",
+      "o": [
+        "Activation of renal renin secretion",
+        "Suppression of all ovarian matrix remodeling",
+        "Activation of local proteolytic enzymes and prostaglandin signaling",
+        "Complete absence of follicular fluid pressure and local cellular changes"
+      ],
+      "a": 2,
+      "x": "The ovulatory cascade involves inflammatory-like local changes, proteases and prostaglandins that facilitate follicular rupture and oocyte release. Systemic feedback initiates endocrine events but is not the immediate wall-remodeling mechanism.",
+      "w": [
+        "Renin regulation does not rupture ovarian follicles.",
+        "Rupture requires coordinated extracellular matrix changes.",
+        "Ovulation involves active local responses and expansion, not merely a static follicle."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, The Normal Menstrual Cycle and the Control of Ovulation: https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-060",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cohort of primordial follicles is studied before substantial formation of antral follicles. Which distinction between early and later follicular development is most accurate?",
+      "o": [
+        "Initial primordial activation is largely governed by local ovarian factors; antral growth depends strongly on gonadotropins",
+        "All follicular growth from the primordial stage is driven exclusively by circulating LH",
+        "Antral follicles remain completely insensitive to FSH",
+        "Primordial follicles require the midcycle LH surge to begin growth"
+      ],
+      "a": 0,
+      "x": "Early follicular activation and growth can progress before major gonadotropin dependence. Later antral selection and maturation are strongly regulated by FSH and LH.",
+      "w": [
+        "Early development is substantially controlled by intraovarian signals; FSH is also important in later stages.",
+        "FSH is crucial for growth and survival of developing antral follicles.",
+        "The LH surge acts much later on the preovulatory follicle."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Endotext, Morphology and Physiology of the Ovary: https://www.ncbi.nlm.nih.gov/books/NBK278951/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-061",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman undergoes serial hormone measurements. Profile A: low progesterone, rising estradiol, modest FSH. Profile B: high progesterone, moderate estradiol and relatively suppressed LH pulses. Profile C: progesterone and estradiol falling with recovery of FSH. Which temporal ordering fits a normal ovulatory cycle?",
+      "o": [
+        "C then B then A",
+        "B then A then C",
+        "A then B then C",
+        "A then C then B"
+      ],
+      "a": 2,
+      "x": "A corresponds to follicular development, B to postovulatory luteal function, and C to luteal regression and preparation for the next follicular phase.",
+      "w": [
+        "This makes luteal function precede follicular maturation after luteal regression.",
+        "This puts follicular development between luteal function and luteal regression in the same cycle.",
+        "Steroid withdrawal and FSH recovery would not normally occur before establishment of the corpus luteum."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, The Normal Menstrual Cycle and the Control of Ovulation: https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-062",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman has persistent anovulation; estradiol remains sufficient to stimulate endometrial growth, but repeated samples show no sustained luteal progesterone rise. Which endometrial pattern follows most directly from this imbalance?",
+      "o": [
+        "Prolonged estrogen-driven proliferation without normal cyclic secretory maturation",
+        "Loss of proliferative capacity because FSH is a direct endometrial mitogen",
+        "An obligatory normal biphasic temperature pattern",
+        "Repeated normal secretory maturation despite absent progesterone"
+      ],
+      "a": 0,
+      "x": "Anovulation prevents normal corpus luteum formation and progesterone secretion. Persistent estrogen can drive ongoing proliferation without orderly luteal differentiation.",
+      "w": [
+        "Estradiol rather than FSH is the major systemic driver of endometrial proliferation.",
+        "Without a sustained luteal progesterone rise, the characteristic postovulatory thermal shift may be absent.",
+        "Secretory transformation ordinarily requires progesterone acting after estrogen priming."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, The Normal Menstrual Cycle and the Control of Ovulation: https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-063",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A single serum progesterone sample during the luteal phase is lower than the preceding sample drawn two hours earlier. Both were collected in an ovulatory cycle with a functioning corpus luteum. Which physiological property most limits interpretation of a single concentration as a measure of total luteal progesterone production?",
+      "o": [
+        "Luteal progesterone secretion fluctuates with pulsatile LH stimulation",
+        "Progesterone is secreted only once immediately at ovulation",
+        "All measured progesterone is irreversibly bound to sex hormone-binding globulin",
+        "Only endometrial cells synthesize progesterone late in the cycle"
+      ],
+      "a": 0,
+      "x": "Progesterone output is dynamic and can vary substantially over short intervals. A solitary serum value is therefore an imperfect estimate of cumulative luteal progesterone secretion.",
+      "w": [
+        "The corpus luteum secretes progesterone during much of the luteal phase.",
+        "Progesterone binding is reversible, and binding does not eliminate secretory fluctuations.",
+        "The ovarian corpus luteum is the dominant luteal source."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Progesterone and the Luteal Phase: A Requisite to Reproduction: https://pmc.ncbi.nlm.nih.gov/articles/PMC4436586/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-064",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After injury to the deeper endometrial layer, a patient has an unusually scant bleed and poor endometrial regrowth during later cycles despite normal ovarian estradiol production and evidence of ovulation. Which tissue-level explanation is most consistent?",
+      "o": [
+        "Normal loss of the functional layer alone permanently abolishes repair",
+        "Inability of the corpus luteum to synthesize progesterone",
+        "Damage to basal glandular and stromal regenerative elements impairs rebuilding of the functional layer",
+        "Excessively long follicular phase necessarily destroys basal endometrial glands"
+      ],
+      "a": 2,
+      "x": "Normal menstruation spares much of the basalis, which provides the regenerative framework. Destruction of that layer and scarring can prevent normal renewal despite an intact ovarian hormone cycle.",
+      "w": [
+        "Physiological functional-layer shedding is ordinarily followed by regeneration from preserved basal tissue.",
+        "Evidence of ovulation and normal hormonal cycling does not directly explain deficient local glandular regeneration after deep injury.",
+        "Duration of estrogen exposure alone does not explain structural depletion after the described injury."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Physiology of the Endometrium and Regulation of Menstruation, Physiological Reviews: https://doi.org/10.1152/physrev.00031.2019",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-065",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a model of early pregnancy, the corpus luteum is initially the major progesterone source. Later the placenta assumes the main production role. Which placental physiological property makes this transition possible?",
+      "o": [
+        "Direct conversion of estradiol back into progesterone by reversal of aromatase",
+        "Acquisition of complete ovarian folliculogenesis within the placenta",
+        "Hypothalamic release of progesterone through the maternal portal system",
+        "Capacity to synthesize progesterone from maternal cholesterol"
+      ],
+      "a": 3,
+      "x": "The developing placenta obtains cholesterol and converts it through pregnenolone to progesterone. This allows progressive independence from corpus luteum progesterone secretion.",
+      "w": [
+        "Aromatization is not reversed to reconstruct C21 progesterone from a C18 estrogen.",
+        "Placental tissue does not need ovarian follicles to synthesize progesterone.",
+        "The hypothalamus releases regulatory neurohormones, not the major progesterone supply."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Progesterone and the Luteal Phase: A Requisite to Reproduction: https://pmc.ncbi.nlm.nih.gov/articles/PMC4436586/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-066",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A testicular biopsy shows that round spermatids are present, but the seminiferous epithelium has very few elongated spermatids despite preserved serum testosterone. Which stage is selectively impaired?",
+      "o": [
+        "First meiotic division of primary spermatocytes",
+        "Spermiation alone",
+        "Spermiogenesis",
+        "Mitotic proliferation of spermatogonia"
+      ],
+      "a": 2,
+      "x": "The conversion of haploid round spermatids into morphologically differentiated sperm involves nuclear condensation, acrosome formation and flagellum development without additional cell division.",
+      "w": [
+        "Round haploid spermatids would generally not form if meiosis I were completely blocked.",
+        "Spermiation releases already elongated spermatids into the lumen; it does not explain failure to generate elongated cells.",
+        "A preceding failure at this stage would limit production of all downstream germ cells, including round spermatids."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-067",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A biopsy contains two cell populations, each with 23 chromosomes per nucleus. Population A has 2C DNA, population B has 1C DNA. No DNA replication occurs between them. Which developmental assignment best explains the paired findings?",
+      "o": [
+        "A: secondary spermatocytes; B: round spermatids",
+        "A: diploid spermatogonia; B: secondary spermatocytes",
+        "A: primary spermatocytes; B: secondary spermatocytes",
+        "A: round spermatids; B: primary spermatocytes"
+      ],
+      "a": 0,
+      "x": "Meiosis I creates haploid secondary spermatocytes with replicated sister chromatids (23 chromosomes, 2C). Meiosis II separates chromatids to produce haploid spermatids (23 chromosomes, 1C).",
+      "w": [
+        "Spermatogonia have 46 chromosomes; secondary spermatocytes retain 2C DNA.",
+        "Replicated primary spermatocytes remain diploid with 46 chromosomes and 4C DNA.",
+        "Round spermatids are 1C; primary spermatocytes after replication are 4C and diploid."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-068",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A tracer normally cannot enter the adluminal compartment of a seminiferous tubule. After acute disruption of junctional proteins between supporting cells, tracer reaches meiotic cells before measurable changes in systemic testosterone. Which immediate physiological consequence best explains the altered permeability?",
+      "o": [
+        "Loss of Leydig-cell steroid synthesis",
+        "Breakdown of the selective junctional barrier between adjacent Sertoli cells",
+        "Occlusion of the rete testis outflow",
+        "Disruption of the tunica albuginea alone"
+      ],
+      "a": 1,
+      "x": "Sertoli tight junctions partition basal spermatogonia from the more adluminal spermatocytes and spermatids. Their acute disruption changes local permeability independently of Leydig androgen secretion.",
+      "w": [
+        "Reduced androgen production can injure spermatogenesis but does not account for the immediate junctional permeability change with hormones still stable.",
+        "This alters tubular drainage but is not direct loss of the inter-Sertoli junctional barrier.",
+        "External capsule disruption does not specifically remove the blood-testis barrier within seminiferous epithelium."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-069",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A man has infertility, severe reduction in sperm concentration and raised FSH, while serum LH and testosterone are within their respective reference ranges. Which physiological feedback defect accounts for this disproportionately elevated FSH?",
+      "o": [
+        "Loss of cortisol suppression of ACTH",
+        "Reduced Sertoli cell-derived inhibin B feedback from impaired seminiferous function",
+        "Defective hypothalamic GnRH secretion causing all gonadotropins to rise",
+        "Autonomous Leydig testosterone secretion with increased negative feedback"
+      ],
+      "a": 1,
+      "x": "Damage to spermatogenic/Sertoli compartments often lowers inhibin B, increasing FSH. Preserved Leydig androgen production can leave LH and testosterone relatively normal.",
+      "w": [
+        "This is a different endocrine axis and does not explain selective FSH elevation.",
+        "Reduced GnRH drive generally lowers or inappropriately normalizes both gonadotropins.",
+        "Additional androgen feedback would tend to suppress gonadotropins rather than selectively raise FSH."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-070",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a testis culture, FSH stimulates synthesis of supporting-cell products but not germ-cell androgen production. A second hormone restores high local testosterone only when the interstitial compartment is intact. Which pairing correctly identifies the two direct target populations?",
+      "o": [
+        "FSH: Sertoli cells; LH: mature spermatozoa",
+        "FSH: Sertoli cells; LH: Leydig cells",
+        "FSH: primary spermatocytes; LH: Leydig cells",
+        "FSH: Leydig cells; LH: Sertoli cells"
+      ],
+      "a": 1,
+      "x": "Both gonadotropins are needed for optimal spermatogenesis but work via distinct somatic targets. Sertoli cells support germ-cell development and Leydig cells provide abundant local testosterone.",
+      "w": [
+        "FSH targets Sertoli cells; local steroidogenic response to LH occurs in Leydig cells.",
+        "LH targets Leydig cells, but FSH acts principally through Sertoli cells rather than directly on primary spermatocytes.",
+        "This reverses the principal gonadotropin targets in the adult testis."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-071",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A man has normal testicular sperm production but bilateral obstruction of the vas deferens. After complete clearance of sperm already downstream of the obstruction, what combination is expected?",
+      "o": [
+        "Marked increase in LH caused by complete androgen production failure",
+        "Complete absence of ejaculate due to cessation of prostate secretion",
+        "Azoospermia in ejaculate with largely preserved accessory gland fluid and testosterone secretion",
+        "Persistent normal ejaculated sperm concentration with absent fructose secretion"
+      ],
+      "a": 2,
+      "x": "Vas obstruction prevents delivery of sperm but does not directly interrupt Leydig endocrine secretion or secretion of the seminal vesicles and prostate, which provide most semen volume.",
+      "w": [
+        "Obstruction does not directly destroy Leydig cell endocrine function.",
+        "Accessory glands can still deliver fluid despite upstream sperm obstruction.",
+        "The obstruction prevents sperm passage and does not directly block seminal vesicle secretion."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-072",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A lesion selectively destroys Leydig cells in an adult male testis while Sertoli cells and pituitary gonadotrophs remain initially intact. Which serum hormonal change is expected after feedback adaptation?",
+      "o": [
+        "High testosterone with low LH",
+        "Low testosterone with elevated LH",
+        "Normal testosterone because FSH completely replaces LH-driven steroidogenesis",
+        "Low testosterone with low LH due to excess androgen feedback"
+      ],
+      "a": 1,
+      "x": "Loss of LH-responsive androgen-producing Leydig cells reduces testosterone; diminished negative feedback permits a compensatory increase in LH secretion.",
+      "w": [
+        "This pattern suggests autonomous androgen production rather than Leydig cell destruction.",
+        "FSH acts chiefly on Sertoli support functions and cannot replace eliminated Leydig cells.",
+        "Falling testosterone reduces feedback and should not itself suppress LH."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-073",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An experimental testis has normal serum testosterone, but a local defect lowers intratesticular androgen concentration below that required for full spermatogenesis. Which finding illustrates why serum measurement alone is insufficient to infer fertility?",
+      "o": [
+        "Intratesticular testosterone is normally much lower than serum concentration",
+        "Seminiferous germ-cell maturation can fail even when circulating testosterone is normal",
+        "FSH directly supplies testosterone to individual germ cells",
+        "Normal circulating testosterone guarantees quantitatively normal spermatogenesis"
+      ],
+      "a": 1,
+      "x": "Spermatogenesis depends on a locally androgen-rich seminiferous environment and Sertoli androgen receptor activity. Peripheral testosterone concentration is not a direct measure of this tissue exposure.",
+      "w": [
+        "The testis maintains local concentrations much higher than peripheral circulation.",
+        "FSH is a glycoprotein regulator of Sertoli function, not an androgen source.",
+        "Local androgen availability and multiple other testicular factors can limit sperm production."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-074",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A man has congenital bilateral testes retained in the abdomen. Testosterone-dependent secondary sexual characteristics have developed, but sperm production is markedly reduced. Which feature of normal testicular physiology best explains this dissociation?",
+      "o": [
+        "Leydig cells require intense heat whereas sperm require body-core temperature",
+        "The pathology reflects only an ejaculatory duct obstruction",
+        "Germ-cell development is especially vulnerable to sustained elevation of testicular temperature",
+        "Testicular androgen production entirely ceases in every undescended testis"
+      ],
+      "a": 2,
+      "x": "Scrotal location, heat exchange and thermoregulatory mechanisms support a cooler environment for spermatogenesis. Leydig steroid production can persist despite severe germ-cell impairment.",
+      "w": [
+        "Spermatogenesis generally requires a testis cooler than core temperature.",
+        "The described retained testes specifically jeopardize germ-cell production through their temperature environment and other developmental factors.",
+        "Androgen production may be preserved, even though fertility is compromised."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-075",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A scrotal thermoregulation study shows that venous blood departing the testis is warmed while incoming arterial blood is cooled. Which anatomical arrangement accounts for this passive exchange?",
+      "o": [
+        "Active transport of heat by arterial smooth muscle",
+        "Countercurrent heat exchange in the pampiniform plexus surrounding the testicular artery",
+        "Diffusion from the iliac artery into the epididymal lumen",
+        "Concurrent flow in a single vessel carrying blood toward the testis"
+      ],
+      "a": 1,
+      "x": "Heat moves from warmer descending arterial blood toward cooler ascending venous blood in the plexus, helping cool testicular inflow.",
+      "w": [
+        "Heat transfer is largely passive rather than an ATP-dependent vascular pump.",
+        "This is not the vascular mechanism responsible.",
+        "The exchange requires separate arterial and venous streams in proximity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-076",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult has an inactivating mutation that selectively reduces androgen receptor signaling in Sertoli cells. LH-responsive Leydig steroid production remains functional and circulating testosterone is preserved. Which specific testicular change would most likely underlie reduced fertility?",
+      "o": [
+        "Increased fertility owing to unopposed FSH effects",
+        "Complete cessation of testosterone synthesis because FSH is absent",
+        "Impaired completion of meiotic and postmeiotic germ-cell maturation",
+        "Obligatory absence of all fetal Müllerian regression"
+      ],
+      "a": 2,
+      "x": "Androgen receptor signaling in Sertoli cells supports critical stages of spermatogenesis. A local defect can compromise germ cells despite preserved circulating hormone and androgen effects elsewhere.",
+      "w": [
+        "FSH support cannot fully replace Sertoli androgen receptor signaling.",
+        "Leydig LH responsiveness is preserved, and the lesion is in Sertoli cells.",
+        "Müllerian regression is primarily mediated by AMH, not Sertoli androgen receptor signaling alone."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-077",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At the end of spermiogenesis, retained Sertoli cells contain abundant cytoplasmic material shed from differentiating sperm. What is the likely fate of this material under normal physiological conditions?",
+      "o": [
+        "Fusion with developing sperm nuclei to restore diploidy",
+        "Transformation into a second flagellum",
+        "Release as the major fructose-rich component of semen",
+        "Phagocytosis and degradation of residual cytoplasmic bodies by Sertoli cells"
+      ],
+      "a": 3,
+      "x": "Sertoli cells remove excess cytoplasm and other germ-cell debris during spermiation, supporting the streamlined mature sperm phenotype.",
+      "w": [
+        "Discarded cytoplasm does not contain a second haploid genome needed for fertilization.",
+        "Residual bodies are discarded material rather than flagellar precursors.",
+        "Seminal vesicles are the main fructose source in semen."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-078",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A sample collected from the testicular lumen contains sperm that have completed morphological differentiation but show poor progressive motility. The same man's ejaculated sperm move progressively. Which physiological process accounts for this difference?",
+      "o": [
+        "De novo formation of sperm flagella in prostate ducts",
+        "Functional maturation during epididymal transit",
+        "Completion of meiosis II in the seminal vesicle",
+        "Cortical granule release by sperm in the vas deferens"
+      ],
+      "a": 1,
+      "x": "Sperm acquire progressive motility capacity and other maturation changes while moving through the epididymis, distinct from later capacitation in the female tract.",
+      "w": [
+        "The flagellum develops during spermiogenesis in the testis.",
+        "Meiosis is completed earlier within the seminiferous epithelium.",
+        "Cortical granule reactions are features of the oocyte after activation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-079",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After surgery, a man develops infertility characterized by normal erection and orgasm but very little antegrade ejaculate. Postorgasm urine contains abundant sperm. Which autonomic event failed most directly?",
+      "o": [
+        "FSH binding to testicular Sertoli cells",
+        "Sympathetic closure of the bladder neck during emission",
+        "Activation of the bulbocavernosus reflex by gonadal steroids alone",
+        "Parasympathetic relaxation of smooth muscle in erectile tissue"
+      ],
+      "a": 1,
+      "x": "The bladder outlet normally closes during ejaculation, preventing semen from entering the bladder. Failure of this closure allows retrograde passage despite preserved sperm generation and orgasm.",
+      "w": [
+        "Defective spermatogenesis could reduce sperm output but would not explain sperm in postorgasm urine.",
+        "The expulsion phase has a somatic motor component, but retrograde flow points particularly to bladder-neck closure.",
+        "Erection is preserved and retrograde sperm specifically suggests outlet closure failure."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Male Reproductive System: https://www.ncbi.nlm.nih.gov/books/NBK538429/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-080",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A selective phosphodiesterase type 5 inhibitor is added to isolated corpus cavernosum tissue in which nitric oxide synthesis has been activated. Which immediate signaling change accounts for enhanced smooth muscle relaxation?",
+      "o": [
+        "Enhanced breakdown of cGMP to GMP",
+        "Direct blockade of androgen receptor transcription",
+        "Prolonged intracellular cGMP elevation from reduced hydrolysis",
+        "Inhibition of guanylyl cyclase"
+      ],
+      "a": 2,
+      "x": "NO activates soluble guanylyl cyclase to form cGMP; PDE5 hydrolyzes that messenger. Its inhibition extends the relaxant cGMP signal and promotes smooth muscle relaxation.",
+      "w": [
+        "This is the normal PDE5 action, suppressed by the inhibitor.",
+        "Androgen transcriptional signaling is not the acute smooth muscle pathway involved.",
+        "This would reduce the formation of cGMP and oppose relaxation."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Male Reproductive System: https://www.ncbi.nlm.nih.gov/books/NBK538429/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-081",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A spinal lesion preserves parasympathetic initiation of erection but selectively interrupts somatic motor output through the pudendal nerve to the bulbospongiosus muscle. Which part of ejaculation is most directly impaired?",
+      "o": [
+        "Parasympathetic cavernosal vasodilation",
+        "Rhythmic expulsive contractions of perineal skeletal muscles",
+        "LH-mediated testosterone production",
+        "Secretion of fructose by seminal vesicles"
+      ],
+      "a": 1,
+      "x": "Emission into the posterior urethra is predominantly sympathetic. Expulsion involves rhythmic contraction of bulbospongiosus and related striated perineal muscles through somatic pudendal output.",
+      "w": [
+        "The stem specifies that erection initiation is preserved.",
+        "Pituitary gonadal regulation remains mechanistically separate from perineal somatic motor supply.",
+        "Secretion is not directly controlled by the interrupted somatic motor axons."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Male Reproductive System: https://www.ncbi.nlm.nih.gov/books/NBK538429/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-082",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A man with complete bilateral ejaculatory duct obstruction has low-volume azoospermia. Which additional semen finding most specifically indicates loss of seminal vesicle contribution rather than isolated failure of testicular spermatogenesis?",
+      "o": [
+        "Selective loss of LH from seminal fluid",
+        "Low or absent fructose with relatively acidic semen",
+        "Markedly elevated semen volume due to excessive sperm production",
+        "High fructose despite very low sperm count"
+      ],
+      "a": 1,
+      "x": "The seminal vesicles supply fructose-rich, relatively alkaline fluid. Failure of their secretions to reach the urethra lowers volume and fructose and can leave more acidic prostatic secretion predominant.",
+      "w": [
+        "Seminal LH concentration does not identify the route of accessory gland drainage.",
+        "Sperm form only a small fraction of normal ejaculate volume.",
+        "This can occur when accessory gland fluid remains present in nonobstructive spermatogenic failure."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Male Reproductive System: https://www.ncbi.nlm.nih.gov/books/NBK538429/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-083",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Immediately after ejaculation, semen normally transiently forms a gel and then liquefies. A selective loss of prostate-derived proteolytic enzyme activity delays the latter phase. Which molecule most directly participates in physiological liquefaction?",
+      "o": [
+        "Sperm acrosin as the chief prostate-derived protease",
+        "Seminal vesicle fructose",
+        "Prostate-specific antigen (a serine protease)",
+        "Inhibin B"
+      ],
+      "a": 2,
+      "x": "PSA, a prostate-derived kallikrein, cleaves seminal gel proteins including semenogelins and facilitates liquefaction. This differs from sperm acrosomal proteases involved in fertilization.",
+      "w": [
+        "Acrosin originates in the sperm acrosome, not the prostate.",
+        "Fructose supplies metabolic substrate rather than digesting the seminal coagulum.",
+        "Inhibin B regulates pituitary FSH and is not a seminal gel protease."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Male Reproductive System: https://www.ncbi.nlm.nih.gov/books/NBK538429/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-084",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A researcher examines erection-related changes in venous outflow from the penis as cavernous arterial inflow increases. Which event explains maintenance of rigidity despite the initially augmented blood inflow?",
+      "o": [
+        "Contraction of cavernous arterial smooth muscle blocks inflow",
+        "Expansion of corporal sinusoids compresses subtunical draining veins",
+        "Relaxation of the tunica albuginea eliminates venous compression",
+        "Sympathetic stimulation causes uninterrupted venous dilation"
+      ],
+      "a": 1,
+      "x": "Cavernosal smooth muscle relaxation increases arterial inflow; filling expands sinusoids against the tunica albuginea and restricts venous drainage, enabling intracavernosal pressure to rise.",
+      "w": [
+        "Arterial constriction counteracts erection initiation and maintenance.",
+        "Reduced outflow is important for rigidity, rather than unrestricted draining veins.",
+        "Sympathetic signaling commonly contributes to detumescence."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "StatPearls, Physiology, Male Reproductive System: https://www.ncbi.nlm.nih.gov/books/NBK538429/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-085",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A germ-cell toxic exposure occurs for one week, with no effect on accessory gland secretion or epididymal storage. Sperm concentration initially remains near baseline but declines weeks later. Which physiological fact best explains the delay?",
+      "o": [
+        "Seminal vesicle secretion determines the chromosome number of sperm",
+        "Leydig cells store sperm in intracellular secretory granules",
+        "Sperm are generated within seconds just before ejaculation",
+        "The prolonged process of spermatogenesis and subsequent epididymal transit separates testicular injury from ejaculate findings"
+      ],
+      "a": 3,
+      "x": "Ejaculated sperm were generated earlier. Injury to immature germ cells may become apparent only after their normal development and transit times, while existing mature sperm initially remain available.",
+      "w": [
+        "Accessory gland secretion affects seminal fluid, not germ-cell genetic development.",
+        "Leydig cells are steroidogenic supporting cells, not sperm storage sites.",
+        "Sperm development and maturation take many weeks, not seconds."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-086",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Electron microscopy of nonmotile sperm reveals preservation of axonemal organization but loss of the helical organelle sheath surrounding the proximal tail. Which missing structure most directly affects mitochondrial ATP-generating capacity in that region?",
+      "o": [
+        "Protamine-condensed nucleus",
+        "Fibrous sheath of the principal piece",
+        "Acrosomal cap",
+        "Mitochondrial sheath of the midpiece"
+      ],
+      "a": 3,
+      "x": "The sperm midpiece contains helically arranged mitochondria supporting oxidative energy metabolism. The flagellum also uses glycolytic ATP, especially in more distal regions.",
+      "w": [
+        "The nucleus stores paternal genomic DNA, not the principal mitochondrial organelles.",
+        "The fibrous sheath supports distal tail architecture and glycolytic organization but is not the mitochondrial sheath.",
+        "The acrosome is located over the anterior head and participates in fertilization, not midpiece oxidative metabolism."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-087",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has severely reduced sperm motility, chronic respiratory infections and an axonemal ultrastructural defect. Which shared molecular abnormality most directly explains impaired sliding between adjacent microtubule doublets?",
+      "o": [
+        "Loss of acrosomal hydrolases",
+        "Reduced sperm nuclear protamines",
+        "Failure of zona pellucida hardening",
+        "Absent or defective axonemal dynein arms"
+      ],
+      "a": 3,
+      "x": "Dynein motor proteins generate ATP-dependent interdoublet sliding, converted to bending in both motile cilia and sperm flagella. A defect therefore disrupts respiratory clearance and sperm movement.",
+      "w": [
+        "This impairs fertilization-related penetration but does not explain ciliary motility failure.",
+        "This affects chromatin packaging and has no direct role in respiratory ciliary beating.",
+        "This is an oocyte process after activation, unrelated to axonemal movement."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Primary Ciliary Dyskinesia (PCD): A genetic disorder of motile cilia: https://pmc.ncbi.nlm.nih.gov/articles/PMC6768089/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-088",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A testicular germ cell remodels its nucleus during spermiogenesis, becoming much smaller despite retaining a complete haploid paternal genome. What molecular change most directly permits this compaction?",
+      "o": [
+        "Elimination of autosomal DNA during tail development",
+        "Further DNA replication immediately before spermiation",
+        "Replacement of much of the histone-based chromatin packaging by protamines",
+        "Conversion of the nucleus into the acrosomal vesicle"
+      ],
+      "a": 2,
+      "x": "During spermiogenesis, most histones are replaced by protamines, condensing paternal DNA into a highly compact nucleus. A subset of histones remains.",
+      "w": [
+        "Normal sperm retain the entire haploid autosomal set plus a sex chromosome.",
+        "Replication would increase DNA content, not account for haploid nuclear compaction.",
+        "The acrosome derives from Golgi-related vesicles and remains distinct from the nucleus."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Endotext, Endocrinology of the Testis and Spermatogenesis: https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-089",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Sperm recovered from the distal epididymis have acquired progressive motility, but their membrane has not yet undergone the final changes needed for fertilization. In vitro, a subsequent bicarbonate- and albumin-containing incubation induces those changes. Which sequence distinguishes the two processes?",
+      "o": [
+        "Epididymal maturation followed by capacitation after ejaculation or in a capacitating medium",
+        "Capacitation within the testis followed by meiosis in the epididymis",
+        "Spermiation following capacitation in the ampulla",
+        "Acrosomal exocytosis during epididymal maturation followed by spermiogenesis in the female tract"
+      ],
+      "a": 0,
+      "x": "Epididymal maturation establishes progressive motility potential and modifies sperm surface components. Capacitation is a later functional remodeling process in the female tract or appropriate laboratory medium.",
+      "w": [
+        "Meiosis occurs in seminiferous epithelium; capacitation is later.",
+        "Spermiation is release from Sertoli support into the testicular lumen long before capacitation.",
+        "Spermiogenesis preceded epididymal transit, and acrosome reaction is later."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Molecular Basis of Human Sperm Capacitation: https://pmc.ncbi.nlm.nih.gov/articles/PMC6078053/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-090",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Human sperm are placed in two media with equal bicarbonate, calcium and pH. Only one contains a functional cholesterol acceptor. The acceptor-free sample retains more membrane cholesterol and shows reduced fertilization competence. Which interpretation is most consistent with this experiment?",
+      "o": [
+        "Cholesterol efflux promotes membrane remodeling needed for capacitation",
+        "Cholesterol loss completes sperm meiosis II",
+        "The acceptor directly replaces flagellar dynein",
+        "Membrane cholesterol retention is required to drive normal acrosomal exocytosis"
+      ],
+      "a": 0,
+      "x": "Cholesterol acceptors such as albumin support removal of membrane cholesterol. This permits changes in membrane organization and signaling that facilitate acquisition of fertilization competence.",
+      "w": [
+        "Human ejaculated sperm are postmeiotic and do not undergo an additional meiotic division.",
+        "Albumin participates in lipid exchange; it does not reconstitute axonemal motor proteins.",
+        "Retention opposes important physiological membrane remodeling during capacitation."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Molecular Basis of Human Sperm Capacitation: https://pmc.ncbi.nlm.nih.gov/articles/PMC6078053/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-091",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A human sperm preparation has normal basic flagellar movement but fails to develop the vigorous asymmetric waveform normally associated with fertilization competence after appropriate stimulation. Which ion-channel family is most directly linked to the required calcium signal?",
+      "o": [
+        "CatSper channels",
+        "Voltage-gated sodium channels mediating neuronal action potentials",
+        "ENaC sodium channels in renal principal cells",
+        "Aquaporin-2 water channels"
+      ],
+      "a": 0,
+      "x": "CatSper channels on sperm flagella enable calcium entry crucial for hyperactivated motility, which assists movement in the reproductive tract and traversal of oocyte investments.",
+      "w": [
+        "These regulate excitable-cell depolarization but do not explain the characteristic CatSper-dependent waveform.",
+        "ENaC is a major epithelial sodium pathway; it is not the specialized sperm flagellar calcium channel.",
+        "Aquaporin-2 regulates renal water permeability rather than sperm hyperactivation."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Genetic abnormalities leading to qualitative defects of sperm morphology or function: https://doi.org/10.1111/cge.12905",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-092",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Sperm acquire a fertilization-associated motility pattern characterized by large-amplitude, asymmetric flagellar bends. Which advantage of this change is most relevant near the oocyte?",
+      "o": [
+        "Generation of propulsive force to help negotiate viscous cumulus and zona environments",
+        "Conversion of sperm to immotile cells for long-term female tract storage",
+        "Secretion of ovarian estradiol from the sperm tail",
+        "Formation of additional sperm chromosomes before fusion"
+      ],
+      "a": 0,
+      "x": "Hyperactivated beating differs from straight-line progressive movement; it can help sperm escape reservoirs and traverse the viscous barriers surrounding the oocyte.",
+      "w": [
+        "Hyperactivation increases forceful movement; it is not a mechanism of immotile storage.",
+        "Estradiol production by ovarian cells is unrelated to the flagellar waveform.",
+        "Flagellar movement does not alter genomic ploidy."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Molecular Basis of Human Sperm Capacitation: https://pmc.ncbi.nlm.nih.gov/articles/PMC6078053/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-093",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A laboratory applies bicarbonate to capacitating human sperm while intracellular calcium is held at a permissive level. Inhibition of soluble adenylyl cyclase markedly attenuates the increase in sperm protein phosphorylation. Which pathway normally connects bicarbonate to this response?",
+      "o": [
+        "Bicarbonate blocks cAMP generation and activates lysosomal proteolysis instead",
+        "Bicarbonate directly activates sperm nuclear androgen receptors",
+        "Bicarbonate acts through a pituitary FSH surge in the culture",
+        "Soluble adenylyl cyclase activation increases cAMP and PKA-dependent signaling"
+      ],
+      "a": 3,
+      "x": "Bicarbonate stimulates sperm soluble adenylyl cyclase. cAMP activates PKA, supporting downstream phosphorylation and functional changes during capacitation.",
+      "w": [
+        "The observed pathway depends on enhanced rather than suppressed adenylyl cyclase activity.",
+        "Mature sperm capacitation primarily uses rapid post-translational mechanisms, not this nuclear transcription pathway.",
+        "No pituitary endocrine component is needed for the local response."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Molecular Basis of Human Sperm Capacitation: https://pmc.ncbi.nlm.nih.gov/articles/PMC6078053/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-094",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A sperm has completed capacitation and undergoes fusion of its acrosomal and adjacent plasma membranes before fertilization. What is the immediate functional result of this process?",
+      "o": [
+        "Exposure or release of acrosomal contents and remodeling of the sperm head surface",
+        "Complete destruction of the sperm flagellar axoneme",
+        "Synthesis of a new zona pellucida around the sperm",
+        "Expulsion of half of the paternal chromosome complement"
+      ],
+      "a": 0,
+      "x": "Acrosomal exocytosis changes the sperm head, releases acrosomal contents and prepares the surface for subsequent oocyte interactions. It is distinct from capacitation and from oocyte cortical granule exocytosis.",
+      "w": [
+        "The acrosome is a head organelle; the flagellum can remain functional.",
+        "The zona pellucida is an extracellular matrix surrounding the oocyte, not the sperm.",
+        "Nuclear ploidy remains haploid and is not altered by acrosomal exocytosis."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Fertilization: a sperm's journey to and interaction with the oocyte: https://pmc.ncbi.nlm.nih.gov/articles/PMC2846064/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-095",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A sperm preparation can negotiate the zona pellucida but is deficient in a molecule that binds the oocyte membrane receptor JUNO. Which sperm protein is specifically implicated in this failed final recognition step?",
+      "o": [
+        "Sperm-specific protamine 1",
+        "Seminal PSA",
+        "IZUMO1",
+        "Albumin"
+      ],
+      "a": 2,
+      "x": "After acrosomal remodeling, sperm IZUMO1 interacts with the egg receptor JUNO and facilitates the essential sperm-oocyte recognition process preceding membrane fusion.",
+      "w": [
+        "Protamines compact nuclear DNA and do not bind JUNO to mediate membrane recognition.",
+        "PSA is a prostate-derived liquefaction enzyme, not the JUNO ligand.",
+        "Albumin assists membrane lipid remodeling during capacitation, not sperm-egg receptor recognition."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Molecular architecture of the human sperm IZUMO1 and egg JUNO fertilization complex: https://www.nature.com/articles/nature18595",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-096",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A sperm is introduced into a metaphase-II oocyte cytoplasm, bypassing zona penetration and cell membrane fusion. Despite a technically successful introduction, the oocyte displays no repetitive calcium transients and remains arrested. Which missing sperm activity best links these observations?",
+      "o": [
+        "CatSper-dependent flagellar hyperactivation",
+        "PSA-mediated hydrolysis of semenogelins",
+        "Acrosomal hyaluronidase-mediated dispersal of cumulus cells",
+        "PLC-zeta-dependent generation of IP3 to mobilize intracellular calcium"
+      ],
+      "a": 3,
+      "x": "Sperm-delivered PLC-zeta promotes IP3-mediated calcium release from oocyte endoplasmic reticulum. Calcium oscillations trigger egg activation and exit from metaphase-II arrest; bypassing physical membrane barriers cannot replace this activation signal.",
+      "w": [
+        "Motility is no longer required for penetration after cytoplasmic introduction.",
+        "Semen liquefaction occurs before gamete interaction and does not activate the egg.",
+        "The procedure bypassed the external investments, so cumulus penetration cannot explain failure within the oocyte."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Essential Role of Sperm-Specific PLC-Zeta in Egg Activation and Male Factor Infertility: An Update: https://pmc.ncbi.nlm.nih.gov/articles/PMC7000359/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-097",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After one sperm fuses with an oocyte, calcium rises and secretory granules below the oocyte membrane fuse with it. What reproductive function does this oocyte response chiefly serve?",
+      "o": [
+        "Initiation of primordial follicle recruitment in the ovary",
+        "Reappearance of the first meiotic arrest stage in the fertilized oocyte",
+        "Modification of the zona pellucida and reduction of subsequent sperm entry",
+        "Activation of sperm tail dynein to enhance swimming of additional sperm"
+      ],
+      "a": 2,
+      "x": "Cortical granule exocytosis alters the zona matrix and contributes to the block to polyspermy. It is an egg response downstream of activation, not the sperm acrosome reaction.",
+      "w": [
+        "The cortical reaction occurs in the activated oocyte, not in ovarian recruitment.",
+        "Calcium signaling promotes resumption and completion of meiosis II.",
+        "The response aims to limit further fertilization, not recruit more sperm."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Essential Role of Sperm-Specific PLC-Zeta in Egg Activation and Male Factor Infertility: An Update: https://pmc.ncbi.nlm.nih.gov/articles/PMC7000359/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-098",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A normally fertilized one-cell embryo contains separate male and female pronuclei, each having completed DNA replication but not yet entered the first mitosis. Ignoring polar bodies, what is the combined chromosome and chromatid count within the two pronuclei?",
+      "o": [
+        "46 chromosomes and 92 chromatids",
+        "46 chromosomes and 46 chromatids",
+        "23 chromosomes and 46 chromatids",
+        "92 chromosomes and 92 chromatids"
+      ],
+      "a": 0,
+      "x": "Each pronucleus contains a haploid set of 23 chromosomes, replicated to 46 chromatids during S phase. Summing both gives 46 chromosomes and 92 chromatids before sister chromatid segregation.",
+      "w": [
+        "This is the combined count before DNA synthesis, not after both pronuclei have replicated.",
+        "This describes one replicated haploid pronucleus and omits the other.",
+        "Replicated sister chromatids remain associated and do not count as separate chromosomes until segregation."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "StatPearls, Embryology, Week 1: https://www.ncbi.nlm.nih.gov/books/NBK554562/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-099",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A tripronuclear zygote develops in a laboratory. At multiple informative loci, genomic analysis finds two distinct paternal haplotypes and one maternal haplotype. Imaging documented two sperm heads entering the oocyte cytoplasm. What mechanism best accounts for this pattern?",
+      "o": [
+        "Tetraploidy due to complete failure of first embryonic cytokinesis",
+        "Digynic triploidy due to retained second polar body",
+        "Paternal uniparental diploidy",
+        "Diandric triploidy from dispermy due to failure of the polyspermy block"
+      ],
+      "a": 3,
+      "x": "Two independently entering sperm supply two paternal chromosome sets plus the single maternal set, creating diandric triploidy. Distinct paternal haplotypes and direct imaging identify dispermy.",
+      "w": [
+        "That could double a normal diploid genome, but the observed three haploid contributions and two sperm entries indicate triploidy.",
+        "This would add a maternal rather than a paternal set.",
+        "This contains two paternal sets without the demonstrated maternal set."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Digynic triploidy: utility and challenges of noninvasive prenatal testing: https://pmc.ncbi.nlm.nih.gov/articles/PMC4498852/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "ar-hard-20261227-100",
+      "s": "Physiology",
+      "t": "Reproductive physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A human oocyte receives a sperm whose nuclear decondensation and PLC-zeta activity are normal. The oocyte completes meiosis II, forms two pronuclei, and undergoes DNA synthesis, but pronuclear organization and the first mitotic spindle are abnormal. Which paternal cellular contribution is most relevant to this defect?",
+      "o": [
+        "The protamine-condensed paternal genome alone as the source of all centrioles",
+        "The paternal acrosome as the primary source of the first mitotic spindle",
+        "Sperm-derived centriolar components supplied by the connecting piece",
+        "Sperm mitochondrial inheritance as the main organizer of the first mitotic spindle"
+      ],
+      "a": 2,
+      "x": "In humans, sperm centriolar components organize centrosomes contributing to sperm aster formation and first cleavage spindle organization together with maternal material. Normal calcium activation and DNA replication do not ensure normal centrosomal function.",
+      "w": [
+        "The paternal nuclear genome supplies chromosomes, but functional centriole components are structurally contributed by sperm.",
+        "The acrosome facilitates sperm-oocyte interaction and is not the centriole-based spindle-organizing structure.",
+        "Mitochondria support bioenergetics and are not the principal centrosomal organizers; human mitochondrial inheritance is mainly maternal."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "The Role of Sperm Centrioles in Human Reproduction: The Known and the Unknown: https://pmc.ncbi.nlm.nih.gov/articles/PMC6781795/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    }
+  ]
+}
