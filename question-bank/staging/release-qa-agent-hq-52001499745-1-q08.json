@@ -1,0 +1,31 @@
+{
+  "kind": "agent-hq-release-qa-v1",
+  "checked_main": "acb656fd122265fd9873eff910b91bf9e845de81",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "source_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "audit_path": "question-bank/staging/audited-agent-hq-52001499745-1-q08.json",
+  "audit_blob_sha": "89417e8af38807edac22c00218363f373c5df3a3",
+  "id": "agent-hq-52001499745-1-8",
+  "answer_index": 0,
+  "decision": "withhold_pending_revision",
+  "qa": {
+    "structure": "Exact corrected candidate passed the repository validator in an isolated practice-only test envelope (5,095 stems, 119 batches). Fast Engine, practice loader and topic alias tests passed.",
+    "duplicate_scope": "Keyword scan of registered and embedded stems plus all four raw Agent HQ envelopes. Staged neighbors test incidence density with person-time and early syndromic detection, respectively, rather than reporting sensitivity. Exhaustive semantic clearance remains pending.",
+    "finding": "The stem establishes equal estimated incident case counts. Equal incidence rates require an unchanged population at risk or matched person-time. The key and two distractors use undefined incidence wording. The current options also let a reader eliminate two choices by reading the explicit equal counts before interpreting the surveillance metrics.",
+    "sources": [
+      {
+        "url": "https://stacks.cdc.gov/view/cdc/248461/cdc_248461_DS1.pdf#page=25",
+        "supports": "External case-frequency estimate needed to evaluate surveillance sensitivity."
+      },
+      {
+        "url": "https://www.ncdc.mohfw.gov.in/includes/About/CentresAndDivision/IDSP.php",
+        "supports": "Indian reporting context and separate reporting-unit participation metrics. It does not establish the case capture calculation."
+      }
+    ],
+    "remaining": "Verify a specific Park reference, complete semantic comparison, then independently screen the revised distractors and terminology."
+  },
+  "requested_action": "Preserve ID and key index 0. Ask about estimated incident case counts, or supply fixed population at risk and equal follow-up if asking about rates. Use closer denominator-based distractors with rationale for every incorrect option.",
+  "eligible_questions": [],
+  "medical_review_status": "pending",
+  "publication_status": "draft"
+}
