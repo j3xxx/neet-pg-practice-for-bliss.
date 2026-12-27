@@ -1,0 +1,61 @@
+{
+  "kind": "agent-hq-independent-audit-v1",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "source_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "stage": "independently_screened",
+  "medical_review_status": "pending",
+  "eligible_questions": [],
+  "corrected_candidates": [
+    {
+      "q": "A district records 400 confirmed cases in year 1 and 800 in year 2 after a clinician reporting campaign. Independent population-based ascertainment using an unchanged case definition estimates 1,000 incident cases in each year. All notified cases are verified true cases. Which interpretation best fits these findings?",
+      "o": [
+        "Reporting sensitivity increased from 40% to 80%; estimated incidence was unchanged.",
+        "Reporting sensitivity remained at 40%; estimated incidence doubled.",
+        "Positive predictive value increased from 40% to 80%; estimated incidence was unchanged.",
+        "Reporting sensitivity increased from 40% to 80%; estimated incidence doubled."
+      ],
+      "a": 0,
+      "x": "Reporting sensitivity is the proportion of true incident cases captured: 400/1000 = 40% and 800/1000 = 80%. The independently estimated incident case count is unchanged; the increased notifications reflect improved capture under the stated assumptions. Stable severe-case counts alone would not establish stable incidence.",
+      "w": [
+        "The independent denominator remains 1,000; capture increased rather than remaining at 40%.",
+        "All notifications are verified true cases, so positive predictive value is 100% in both years.",
+        "The sensitivity calculation is correct, but the independent incident case count did not double."
+      ],
+      "id": "agent-hq-52001499745-1-8",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "CDC Updated Guidelines for Evaluating Public Health Surveillance Systems, D.2.e Sensitivity and D.2.f Predictive Value Positive, https://www.cdc.gov/mmwR/preview/mmwrhtml/rr5013a1.htm",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Agent HQ Gemini",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ],
+  "findings": [
+    {
+      "id": "agent-hq-52001499745-1-8",
+      "decision": "correct_and_withhold",
+      "original_answer_index": 0,
+      "learning_objective": "Distinguish surveillance sensitivity from incidence and predictive value",
+      "source_url": "https://www.cdc.gov/mmwR/preview/mmwrhtml/rr5013a1.htm",
+      "source_section": "D.2.e Sensitivity",
+      "evidence": "CDC defines sensitivity as fraction of true cases captured and requires external data to estimate true frequency. Original stable severe outcomes do not prove stable total incidence; an outbreak need not proportionally increase severe outcomes. Original A is conspicuously long. Revised calculation independently solved: 400/1000 and 800/1000, PPV 100% by premise. A uniquely correct; B confuses notifications and incidence, C confuses sensitivity and PPV, D combines correct sensitivity with wrong incidence. Difficulty not established.",
+      "duplicate_scope": "Only source run inspected; other staged runs, registered and embedded records not compared in this run. No duplicate clearance.",
+      "rights": "Original declared; provenance not independently verified.",
+      "unresolved_checks": [
+        "Park and Indian official references",
+        "all other staged runs, registered and embedded semantic duplicate comparison",
+        "validator execution",
+        "hard difficulty review"
+      ]
+    }
+  ]
+}
