@@ -1,0 +1,69 @@
+{
+  "kind": "practice-release-qa-v1",
+  "commit": "ef7b966d3153d7eb93afdfc4673954a2d1c2a29a",
+  "baseline": "Production-matched 5,221-question loader snapshot immediately before the 300-question release",
+  "production": {
+    "alias": "https://neet-pg-practice-for-bliss.vercel.app/",
+    "deployment_id": "dpl_GhPcmDLdarRxDbMPAVg37Mc9rpbM",
+    "manifest_and_new_batch_blobs_match": true,
+    "index_matches_browser_fixture": true
+  },
+  "counts": {
+    "before": 5221,
+    "after": 5521,
+    "added_ids": 300,
+    "removed_ids": 0,
+    "verified_mock_additions": 0,
+    "chapters_below_100": 163
+  },
+  "physiology": {
+    "General and cellular physiology": [
+      361,
+      401
+    ],
+    "Nerve and muscle": [
+      1,
+      61
+    ],
+    "Renal physiology and acid-base": [
+      113,
+      213
+    ],
+    "Endocrine physiology": [
+      552,
+      572
+    ],
+    "Reproductive physiology": [
+      5,
+      85
+    ]
+  },
+  "checks": {
+    "validator_unique_stems": 5394,
+    "validator_batches": 121,
+    "existing_review_warnings": 22,
+    "regression_suites_passed": 3,
+    "webkit_fixture": [
+      "820x1024: 21/21 checks passed",
+      "390x844: 21/21 checks passed"
+    ],
+    "fixture_update": "Updated stale hard-coded All Topics count in the local test fixture from 5,122 to the independently verified 5,521. No app edit.",
+    "signed_in_production_tested": false,
+    "physical_ipad_safari_tested": false
+  },
+  "pdf": {
+    "workflow_run_id": 52078871761,
+    "artifact_id": 17963658007,
+    "archive_sha256": "151e055fe267f792a579d416742ec1981f6b54dcf80c2e0feac60e5573b084df",
+    "reexported_pdfs": 14,
+    "new_pdfs": 0,
+    "comparison": "All 14 PDF filenames and extracted text match the previous verified archive."
+  },
+  "agent_hq": {
+    "newly_staged": 0,
+    "independently_cleared": 0,
+    "registered": 0,
+    "live_additions": 0,
+    "observation": "No newly completed Agent HQ run surfaced on queried main heads and the repaired commit."
+  }
+}
