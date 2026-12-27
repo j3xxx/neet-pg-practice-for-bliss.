@@ -1,0 +1,45 @@
+{
+  "kind": "agent-hq-independent-audit-v1",
+  "stage": "independently_screened",
+  "input_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-4",
+      "decision": "quarantine",
+      "original_answer_index": 0,
+      "findings": "A is best among the supplied choices for a single individual-level frame, but the absolute wording obscures valid multistage and multiple-frame designs. Complete coverage alone is insufficient: duplicate and ineligible entries also matter. B concerns measurement, C confuses frame coverage with equal selection probabilities, D is not required for frame validity (ordering can matter for systematic sampling). These are weak distractors and the item tests basic recall rather than hard PG reasoning. Original rights declaration present; no independent provenance verification. Withhold rather than add another elementary sampling item.",
+      "sources": [
+        {
+          "url": "https://www.who.int/docs/default-source/ncds/ncd-surveillance/steps/part2.pdf#page=46",
+          "section": "Part 2 section 2, Identifying the Sampling Frame, p 2-2-10, updated 12 July 2023"
+        },
+        {
+          "url": "https://www.who.int/docs/default-source/ncds/ncd-surveillance/steps/part2.pdf#page=47",
+          "section": "Features of a good sampling frame, p 2-2-11"
+        }
+      ],
+      "duplicate_scope": {
+        "checked": [
+          "52001499745-1",
+          "52000179940-1",
+          "52000554538-1",
+          "52051507485-1"
+        ],
+        "overlap": [
+          "agent-hq-52000554538-1-2: related sampling-frame mismatch and target-population coverage, different application (trial external validity); not established as exact semantic duplicate."
+        ],
+        "registered_embedded": "Not checked; no clearance."
+      },
+      "unresolved": [
+        "Park and Indian official reference verification",
+        "registered and embedded semantic duplicate comparison",
+        "repository validator not executed"
+      ]
+    }
+  ],
+  "corrected_candidates": [],
+  "medical_review_status": "pending",
+  "publication_status": "draft"
+}
