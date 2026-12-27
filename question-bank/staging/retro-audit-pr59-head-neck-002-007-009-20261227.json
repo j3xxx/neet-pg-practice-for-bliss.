@@ -1,0 +1,58 @@
+{
+  "stage": "partial_revision_audit",
+  "pr": 59,
+  "source_path": "question-bank/batches/draft-anatomy-head-neck-pdf-024.json",
+  "source_blob_sha": "de5e7d0df1d0b532533375a95f34a0bbf7119f06",
+  "main_blob_sha": "21d500c94709a6fb4326475958ef668717c4607d",
+  "reviewed_original_ids": [
+    "anat-head-neck-pdf-002",
+    "anat-head-neck-pdf-007",
+    "anat-head-neck-pdf-009"
+  ],
+  "eligible_questions": [],
+  "medical_review_status": "pending",
+  "duplicate_scope": "Keyword screening of stems and keyed options across 832 main records: owner revision 297, owner distinct 335, neuroanatomy 100, head and neck 100. Not exhaustive semantic screening.",
+  "findings": [
+    {
+      "id": "anat-head-neck-pdf-002",
+      "answer_index": 1,
+      "decision": "withhold_duplicate",
+      "evidence": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK27946/ — sensory afferents within three cranial nerves"
+      ],
+      "finding": "Same stem objective and key as anat-revision-cranial-nerves-20261209-81. Revised options improve relevance but mix branches and parent nerves; lingual nerve also transports chorda tympani taste fibers after union. Preserve original ID and index; do not count both as distinct."
+    },
+    {
+      "id": "anat-head-neck-pdf-007",
+      "answer_index": 3,
+      "decision": "withhold_pending_revision",
+      "evidence": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK27946/ — sensory afferents",
+        "https://www.ncbi.nlm.nih.gov/books/NBK545236/ — Structure and Function"
+      ],
+      "finding": "Stem removes explicit answer cue, correct key unchanged. Explanation omits taste despite revised stem. Proposed explanation: The vagus carries gustatory afferents from epiglottic taste buds via the superior laryngeal nerve and sensory input from the supraglottic region via its internal branch. Gustatory afferents project to the solitary nucleus. No matching stem found by targeted search; not proof of uniqueness. Distractors distinguish VII anterior tongue taste, IX posterior tongue taste and V3 anterior tongue general sensation; clarify that lingual nerve can carry VII fibers after joining chorda tympani."
+    },
+    {
+      "id": "anat-head-neck-pdf-009",
+      "answer_index": 0,
+      "decision": "withhold_pending_revision",
+      "evidence": [
+        "https://teachmeanatomy.info/head/cranial-nerves/glossopharyngeal-nerve/ — Parasympathetic Functions",
+        "https://www.ncbi.nlm.nih.gov/books/NBK539877/ — Structure and Function"
+      ],
+      "finding": "Key and pathway confirmed: inferior salivatory nucleus, IX, tympanic branch, lesser petrosal nerve, otic ganglion, auriculotemporal carrier. Revised options include both facial nerve and its chorda tympani branch, reducing homogeneity. Replace chorda tympani at index 1 with greater petrosal nerve or preferably use four comparable parent nerves and rewrite rationales; retain key index 0. Related items anat-revision-cranial-nerves-20261209-32 and -64 and owner-pack-anat-pdf-01-184 test different pathway stations, not confirmed duplicates. Further distractor evidence required."
+    }
+  ],
+  "rejected_or_withheld_ids": [
+    "anat-head-neck-pdf-002",
+    "anat-head-neck-pdf-007",
+    "anat-head-neck-pdf-009"
+  ],
+  "unresolved_checks": [
+    "Independent provenance: user-provided chapter bank reference does not independently establish originality or authorization; retain metadata without new clearance",
+    "Full-bank semantic screening and rejection ledger reconciliation",
+    "Validator and loader checks",
+    "Distractor-specific source verification"
+  ],
+  "next_checkpoint": "Head and neck 011, 024, 026, 027, 033 subject to ledger reconciliation."
+}
