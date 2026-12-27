@@ -1,0 +1,54 @@
+{
+  "kind": "agent-hq-release-disposition-v1",
+  "checked_main": "a3031508623354c4a6ec9b7fb507e5120e2b2124",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "source_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "rejected_or_withheld_ids": [
+    "agent-hq-52001499745-1-2",
+    "agent-hq-52001499745-1-6",
+    "agent-hq-52001499745-1-9",
+    "agent-hq-52001499745-1-10"
+  ],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-2",
+      "audit_path": "question-bank/staging/audited-agent-hq-52001499745-1-q02.json",
+      "audit_blob_sha": "7292fa417c1825284d9f782a6c95d49a903abacd",
+      "decision": "withhold",
+      "original_answer_index": 0,
+      "next_check": "Recheck the exactly matched revision and interaction rationale against the cited sources, with Park and Indian references still pending."
+    },
+    {
+      "id": "agent-hq-52001499745-1-6",
+      "audit_path": "question-bank/staging/audited-agent-hq-52001499745-1-q06.json",
+      "audit_blob_sha": "2c437540a690ba517dd3b01b8180561e6efeb0a0",
+      "decision": "withhold",
+      "original_answer_index": 0,
+      "next_check": "Rewrite all choices as comparable patient-selection designs. The rationale revision leaves a conspicuously long key and easy elimination by option category."
+    },
+    {
+      "id": "agent-hq-52001499745-1-9",
+      "audit_path": "question-bank/staging/audited-agent-hq-52001499745-1-q09.json",
+      "audit_blob_sha": "8ad966bcb498c03bbf182480d0ead5e3c3d08700",
+      "decision": "withhold",
+      "original_answer_index": 0,
+      "next_check": "Do not recycle as another definition item. Comparison draft agent-hq-52000554538-1-7 (blob 560ac0413574c3b37d6709014cf111e82d9a1d7a) targets the same distinction but asserts both different and identical stratum-specific risk ratios. Keep it out of any proposed subset."
+    },
+    {
+      "id": "agent-hq-52001499745-1-10",
+      "audit_path": "question-bank/staging/audited-agent-hq-52001499745-1-q10.json",
+      "audit_blob_sha": "51017ac119f614bd7b3ef90158e3bfb47a74587a",
+      "decision": "withhold",
+      "original_answer_index": 0,
+      "next_check": "Recheck the revised choices. Two distractors address baseline confounding and can be eliminated together. Keep answer index 0 and complete semantic duplicate screening."
+    }
+  ],
+  "eligible_questions": [],
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "schedule_observation": {
+    "expected_utc": "2026-12-27T12:23:00Z",
+    "observed": "No schedule run returned for the seven recent main commits and repaired commit checked. Cause unknown."
+  },
+  "production_manifest_match": true
+}
