@@ -1,0 +1,84 @@
+{
+  "kind": "agent-hq-independent-audit-v1",
+  "stage": "independently_screened",
+  "input_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-7",
+      "decision": "quarantine",
+      "original_answer_index": 0,
+      "findings": "Original keyed option falsely states sensitivity is independent of threshold-driven false negatives and omits sensitivity from PPV determinants. No original option is fully correct. Corrected calculation independently solved: 180/(180+200)=47.368%; 120/(120+40)=75%; FN change 80-20=60. Options B-D represent denominator/count or metric confusion. Retains answer index 0 and original ID; difficulty remains subject to adjudication.",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK98249/",
+          "section": "Sensitivity and Specificity"
+        },
+        {
+          "url": "https://www.nvhcp.mohfw.gov.in/common_libs/national-laboratory-guidelines.pdf#page=63",
+          "section": "Annexure 2, p.63, diagnostic metrics formulas"
+        }
+      ],
+      "duplicate_scope": {
+        "checked": [
+          "52001499745-1",
+          "52000179940-1",
+          "52000554538-1",
+          "52051507485-1",
+          "16 manifest Community Medicine batches (216 records)"
+        ],
+        "overlap": [
+          "agent-hq-52000554538-1-9: threshold tradeoff",
+          "agent-hq-52000179940-1-4 and -9: PPV calculation",
+          "psm-health-infect-pdf-37: threshold tradeoff",
+          "psm-health-infect-pdf-16: PPV calculation",
+          "draft-0094: prevalence and PPV"
+        ],
+        "registered_embedded": "All 16 Community Medicine manifest batches searched by threshold/cutoff/predictive value/specificity stem terms; embedded and other subject banks not inspected. No claim of exhaustive semantic clearance."
+      },
+      "unresolved": [
+        "Park direct reference not verified",
+        "embedded and cross-subject duplicate scope incomplete",
+        "overlap adjudication and hard difficulty review",
+        "repository validator not executed"
+      ]
+    }
+  ],
+  "corrected_candidates": [
+    {
+      "q": "In a referral clinic, 200 of 1,000 patients have a target neurological disorder. At the original biomarker threshold, sensitivity is 90% and specificity 75%. At a higher threshold, sensitivity is 60% and specificity 95%. Assuming all patients undergo the same reference standard, which pair gives the change in positive predictive value and the number of additional false negatives?",
+      "o": [
+        "47.4% to 75.0%; 60 additional false negatives",
+        "47.4% to 75.0%; 120 additional false negatives",
+        "90.0% to 60.0%; 60 additional false negatives",
+        "75.0% to 95.0%; 120 additional false negatives"
+      ],
+      "a": 0,
+      "x": "At the original threshold TP=180, FP=200, FN=20; PPV=180/380=47.4%. At the higher threshold TP=120, FP=40, FN=80; PPV=120/160=75.0%. False negatives increase by 60. PPV depends on sensitivity, specificity and prevalence; increasing a threshold does not guarantee increased PPV in every dataset.",
+      "w": [
+        "The PPV values are correct, but 120 is the new true-positive count, not the increase in false negatives.",
+        "These percentages are sensitivities, not predictive values; the false-negative increase is correct.",
+        "These percentages are specificities, not predictive values; the increase in false negatives is 60, not 120."
+      ],
+      "id": "agent-hq-52001499745-1-7",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "AHRQ Methods Guide for Medical Test Reviews, Appendix: Test Performance Metrics, Sensitivity and Specificity: https://www.ncbi.nlm.nih.gov/books/NBK98249/; MoHFW National Laboratory Guidelines for Testing of Viral Hepatitis, Annexure 2 p.63: https://www.nvhcp.mohfw.gov.in/common_libs/national-laboratory-guidelines.pdf#page=63; Park reference pending verification.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Agent HQ Gemini",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ],
+  "medical_review_status": "pending",
+  "publication_status": "draft"
+}
