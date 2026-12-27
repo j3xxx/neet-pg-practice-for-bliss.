@@ -8,7 +8,7 @@ on:
         required: true
         default: false
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '23 */6 * * *'
 permissions:
   contents: read
 concurrency:
@@ -16,10 +16,24 @@ concurrency:
   cancel-in-progress: false
 jobs:
   draft:
-    if: (github.event_name == 'workflow_dispatch' && inputs.confirm_free_project == true) || (github.event_name == 'schedule' && vars.AGENT_HQ_FREE_TIER_CONFIRMED == 'yes')
     runs-on: ubuntu-latest
     timeout-minutes: 24
     steps:
+      - name: Check free-tier confirmation
+        env:
+          EVENT: ${{ github.event_name }}
+          MANUAL_CONFIRMED: ${{ inputs.confirm_free_project }}
+          SCHEDULE_CONFIRMED: ${{ vars.AGENT_HQ_FREE_TIER_CONFIRMED }}
+        run: |
+          if [ "$EVENT" = workflow_dispatch ] && [ "$MANUAL_CONFIRMED" = true ]; then
+            echo "Manual free-tier confirmation received."
+          elif [ "$EVENT" = schedule ] && [ "$SCHEDULE_CONFIRMED" = yes ]; then
+            echo "Scheduled free-tier confirmation received."
+          else
+            echo "::error::Free-tier confirmation missing. No Gemini calls made."
+            echo "Free-tier confirmation missing; no generation attempted." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
@@ -34,6 +48,10 @@ jobs:
         if: always() && hashFiles('agent-hq-output/drafts.json') != ''
         run: |
           node --input-type=module -e 'import fs from "node:fs"; import {spawnSync} from "node:child_process"; const m=JSON.parse(fs.readFileSync("question-bank/manifest.json","utf8")); const r=spawnSync(process.execPath,["scripts/validate-question-bank.mjs",...m.batches.map(b=>b.path),"agent-hq-output/drafts.json"],{stdio:"inherit"}); process.exit(r.status ?? 1)'
+      - name: Summarize actual output
+        if: always() && hashFiles('agent-hq-output/report.json') != ''
+        run: |
+          python3 -c 'import json,os; r=json.load(open("agent-hq-output/report.json")); f=open(os.environ["GITHUB_STEP_SUMMARY"],"a"); f.write("## Agent HQ output\n\n"+"\n".join(f"- {k}: {r.get(k)}" for k in ("subject","topic","status","generated","screened","flagged","unreviewed","requests"))+"\n\nAll questions are drafts; independent reference review and registration pending.\n")'
       - name: Preserve results and partial checkpoints
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
