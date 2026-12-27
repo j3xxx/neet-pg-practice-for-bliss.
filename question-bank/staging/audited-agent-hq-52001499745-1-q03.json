@@ -1,0 +1,41 @@
+{
+  "kind": "agent-hq-independent-audit-v1",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "source_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "stage": "independently_screened",
+  "medical_review_status": "pending",
+  "eligible_questions": [],
+  "findings": [
+    {
+      "id": "agent-hq-52001499745-1-3",
+      "decision": "quarantine",
+      "original_answer_index": 0,
+      "learning_objective": "Distinguish allocation concealment from sequence generation and post-allocation masking.",
+      "source_url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08",
+      "source_section": "8.3 and 8.3.2",
+      "additional_source": {
+        "url": "https://www.consort-spirit.org/item18-allocationconcealment",
+        "section": "Item 18 explanation"
+      },
+      "evidence": "A is best if the central service is independent and releases assignment only after irreversible enrolment. B and D describe sequence generation or custody without specifying access controls; C addresses post-assignment masking, and masking treating surgeons is generally impractical in surgery versus medication. Original rationale overstates guarantee: fixed known blocks can permit prediction even with central allocation. The stem is a direct recognition question, not hard; A is conspicuously detailed and B/D overlap.",
+      "duplicate_findings": [
+        {
+          "id": "agent-hq-52000554538-1-4",
+          "finding": "Same central web response mechanism and same distinction from randomization and masking."
+        },
+        {
+          "id": "draft-0095",
+          "path": "question-bank/batches/draft-community-epidemiology-005.json",
+          "finding": "Same core learning objective: foreknowledge of upcoming allocation despite random sequence; also found in embedded index.html. Count once, not twice."
+        }
+      ],
+      "duplicate_scope": "Compared stems/options of all four raw Agent HQ runs (40 items); searched stems/options in 16 registered Community Medicine batches (222 records), and allocation/randomization terms in index.html (blob deec1a05185ededb274c9b0e2cc034225f3b488e). No claim of exhaustive cross-subject semantic clearance.",
+      "rights": "Original declared by source; no independent provenance clearance.",
+      "unresolved_checks": [
+        "Park direct reference and Indian official source not checked",
+        "full cross-subject semantic review and validator not run"
+      ],
+      "recommendation": "Retain original staged artifact; do not register this redundant low-difficulty candidate. No rewrite necessary for duplicate."
+    }
+  ]
+}
