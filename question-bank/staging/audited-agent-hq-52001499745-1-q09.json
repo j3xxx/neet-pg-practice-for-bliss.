@@ -1,0 +1,46 @@
+{
+  "kind": "agent-hq-independent-audit-v1",
+  "stage": "independently_screened",
+  "input_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-9",
+      "decision": "quarantine",
+      "original_answer_index": 0,
+      "findings": "Key A is defensible on the relative-risk scale. The stem gives away the distinction by excluding confounding and mediation; publication bias and information bias are weak distractors. The random-misclassification rationale incorrectly implies uniform attenuation across strata; that is not guaranteed. Effect measure modification is scale-specific and does not itself establish biological interaction. Withhold rather than create another overlapping definition question.",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+          "section": "Effect Modification, Dose Response, and Matching — Effect Modification"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3324457/",
+          "section": "Effect modification — additive and multiplicative scales"
+        }
+      ],
+      "duplicate_scope": {
+        "checked": [
+          "52001499745-1",
+          "52000179940-1",
+          "52000554538-1",
+          "52051507485-1"
+        ],
+        "overlap": [
+          "agent-hq-52000554538-1-7: overlapping discrimination of confounding versus effect modification; internally contradictory stem, not a cleared replacement"
+        ],
+        "registered_embedded": "Not checked this run; absence of duplicates not established."
+      },
+      "unresolved": [
+        "Park and Indian official reference verification",
+        "registered and embedded semantic duplicate comparison",
+        "misclassification-specific reference verification",
+        "repository validator not executed"
+      ]
+    }
+  ],
+  "corrected_candidates": [],
+  "medical_review_status": "pending",
+  "publication_status": "draft"
+}
