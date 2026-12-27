@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 5094,
+  "draft_candidates": 5394,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -1312,6 +1312,36 @@
       "medical_review_status": "pending",
       "question_count": 100,
       "path": "question-bank/batches/draft-physiology-hormonal-signaling-owner-20261223.json"
+    },
+    {
+      "batch_id": "draft-physiology-priority-hard-20261227-adrenal-repro",
+      "subject": "Physiology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 100,
+      "path": "question-bank/batches/draft-physiology-priority-hard-20261227-adrenal-repro.json"
+    },
+    {
+      "batch_id": "draft-physiology-priority-hard-20261227-renal-tubular",
+      "subject": "Physiology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 100,
+      "path": "question-bank/batches/draft-physiology-priority-hard-20261227-renal-tubular.json"
+    },
+    {
+      "batch_id": "draft-physiology-priority-hard-20261227-membrane",
+      "subject": "Physiology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 100,
+      "path": "question-bank/batches/draft-physiology-priority-hard-20261227-membrane.json"
     }
   ],
   "policy": {
@@ -1330,7 +1360,7 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 5221,
+  "unique_practice_questions": 5521,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",

@@ -1,0 +1,3315 @@
+{
+  "batch_id": "draft-physiology-priority-hard-20261227-renal-tubular",
+  "subject": "Physiology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "question_count": 100,
+  "topic": "Renal physiology and acid-base",
+  "source_register_id": "PROJECT-ORIGINAL-PRIORITY-HARD-20261227-RENAL-TUBULAR",
+  "reference_alignment": "Original educational questions aligned to user-supplied lecture headings: Ascending loop of Henle, distal tubule, collecting duct, aldosterone, urine concentration, juxtaglomerular apparatus and renal transport of important substances. No private teaching material or verified PYQs reproduced. Medical review pending.",
+  "difficulty_note": "All questions use the existing Hard difficulty enum; author-targeted 70 Hard and 30 Very hard, uncalibrated by learner performance.",
+  "questions": [
+    {
+      "id": "rt-hard-20261227-001",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An isolated thick ascending limb is studied with intracellular Na+, K+ and Cl− activities of 15, 120 and 20 mmol/L. Luminal Na+ and Cl− activities are held at 100 and 110 mmol/L. Assume ideal activities and a reversible electroneutral 1Na+:1K+:2Cl− carrier. Near which luminal K+ activity would its net thermodynamic driving force become zero?",
+      "o": [
+        "3.27 mmol/L",
+        "1.80 mmol/L",
+        "6.00 mmol/L",
+        "0.60 mmol/L"
+      ],
+      "a": 3,
+      "x": "For electroneutral inward cotransport, the equilibrium condition is Na_in × K_in × Cl_in² = Na_out × K_out × Cl_out². Hence K_out = (15 × 120 × 20²)/(100 × 110²) ≈ 0.595 mmol/L. The electrical terms cancel because the cycle carries no net charge.",
+      "w": [
+        "This approximates the result of using a single chloride ion rather than the two chloride ions carried by NKCC2.",
+        "This does not include the correct squared chloride concentration ratio.",
+        "This is about ten times the value obtained using the specified activity product."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Molecular regulation of NKCC2 in the thick ascending limb. https://doi.org/10.1152/ajprenal.00396.2011",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-002",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An infant born prematurely after severe polyhydramnios has salt wasting and congenital sensorineural deafness. A transporter complex that is expressed in both the renal thick ascending limb and inner ear is implicated. Which accessory protein is most relevant?",
+      "o": [
+        "Barttin",
+        "Aquaporin-2",
+        "Nephrin",
+        "WNK4"
+      ],
+      "a": 0,
+      "x": "Barttin is a subunit required for functional ClC-K chloride channels in kidney and inner ear; biallelic BSND defects can cause this phenotype.",
+      "w": [
+        "AQP2 defects cause renal water loss but not the combined chloride-channel and auditory phenotype.",
+        "Nephrin is part of the glomerular slit diaphragm, not the epithelial chloride channel complex.",
+        "WNK4 regulates NCC and is primarily linked to disturbances of distal salt and potassium balance."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Learning Physiology from Inherited Kidney Disorders: https://journals.physiology.org/doi/10.1152/physrev.00008.2018",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-003",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A perfused TAL transports 24 pmol/min of Na+ into its cells through NKCC2. Assume this is the only apical transcellular Na+ entry pathway, and 75% of the K+ entering by NKCC2 is recycled into the lumen. What is the net apical transcellular K+ uptake through these two pathways?",
+      "o": [
+        "24 pmol/min",
+        "18 pmol/min",
+        "12 pmol/min",
+        "6 pmol/min"
+      ],
+      "a": 3,
+      "x": "NKCC2 imports one K+ per Na+. Potassium input is 24 and recycling returns 18 pmol/min, leaving net uptake of 6 pmol/min.",
+      "w": [
+        "That is gross K+ entry; it ignores recycling.",
+        "This is the luminal recycling flux, not net uptake.",
+        "This assumes a 50% recycle fraction rather than the stated 75%."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Thick Ascending Limb of the Loop of Henle: https://pmc.ncbi.nlm.nih.gov/articles/PMC4220766/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-004",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A loop segment is electrically isolated from the rest of the nephron. A researcher records chloride entry at an apical 1Na:1K:2Cl symporter and no current directly attributable to that symporter. Why is this result expected?",
+      "o": [
+        "The transport cycle carries zero net charge",
+        "Na+ passes through a separate ATP-gated pore",
+        "Water flow carries an equal and opposite electrogenic current",
+        "Chloride entry opposes potassium entry in direction"
+      ],
+      "a": 0,
+      "x": "NKCC2 imports two monovalent cations and two monovalent anions per cycle; its stoichiometry is electroneutral even though other transport processes establish transepithelial voltage.",
+      "w": [
+        "NKCC2 couples Na+ transport directly to movement of K+ and chloride.",
+        "Neutral water molecules do not cancel ionic electrical current.",
+        "All four ions are moved in the same direction by the symporter."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Thick Ascending Limb of the Loop of Henle: https://pmc.ncbi.nlm.nih.gov/articles/PMC4220766/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-005",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A simplified model treats a tight junction as a cation-selective pathway. The luminal potential is +12 mV relative to interstitium, and the Ca2+ activities are equal on both sides. What is the approximate electrical energy change per mole of Ca2+ moving from lumen to interstitium? Use F = 96.5 kJ/(V mol).",
+      "o": [
+        "Positive 2.32 kJ/mol",
+        "Zero",
+        "Negative 1.16 kJ/mol",
+        "Negative 2.32 kJ/mol"
+      ],
+      "a": 3,
+      "x": "For movement from lumen to interstitium, ΔV = −0.012 V. ΔG = zFΔV = 2 × 96.5 × −0.012 = −2.32 kJ/mol; the negative value favors outward calcium movement.",
+      "w": [
+        "The sign is reversed: a positive ion moves downhill in electrical potential.",
+        "Equal chemical activities remove the chemical component, but an electrical gradient remains.",
+        "That result applies to a monovalent cation under the same voltage gradient."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Günzel and Yu, Claudins and the Kidney: https://pmc.ncbi.nlm.nih.gov/articles/PMC3759403/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-006",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient carries loss-of-function variants of CLDN16 and has progressive nephrocalcinosis. NKCC2 protein abundance is normal. Which paired laboratory tendency most directly fits the epithelial defect?",
+      "o": [
+        "Hypomagnesemia with high urinary calcium",
+        "Hypomagnesemia with low urinary calcium",
+        "Hypermagnesemia with hypocalciuria",
+        "Hyperkalemia with low urinary sodium"
+      ],
+      "a": 0,
+      "x": "Claudin-16 related defects in the TAL impair paracellular magnesium and calcium conservation, favoring renal magnesium wasting and hypercalciuria.",
+      "w": [
+        "This pairing is more typical of NCC-related salt wasting and is not the characteristic claudin phenotype.",
+        "Reduced divalent reabsorption produces urinary wasting, not preferential retention.",
+        "Distal potassium secretion and sodium retention do not explain the principal divalent cation defect."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Günzel and Yu, Claudins and the Kidney: https://pmc.ncbi.nlm.nih.gov/articles/PMC3759403/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-007",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has a gain-of-function mutation of the extracellular calcium-sensing receptor and develops renal calcium loss with salt wasting even when serum calcium is low. Which nephron site best links the two renal findings?",
+      "o": [
+        "Thick ascending limb",
+        "Early proximal tubule",
+        "Thin descending limb",
+        "Cortical collecting duct principal cell"
+      ],
+      "a": 0,
+      "x": "Activation of CaSR in the TAL suppresses transport processes that support NaCl uptake and the voltage-dependent reclamation of calcium and magnesium.",
+      "w": [
+        "This segment is important for bulk calcium uptake but is not the characteristic CaSR-regulated salt-wasting site.",
+        "The thin descending limb primarily participates in passive water movement in appropriate segments.",
+        "Principal cells specialize in regulated Na+, K+ and water transport."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Learning Physiology from Inherited Kidney Disorders: https://journals.physiology.org/doi/10.1152/physrev.00008.2018",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-008",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient receives a loop diuretic. At the early stage after drug exposure, a renal biopsy study shows basolateral ClC-Kb current and Na+/K+-ATPase activity remain normal. Which apical molecular interaction is responsible for the reduced NaCl transport?",
+      "o": [
+        "Blockade of the ENaC sodium pore",
+        "Blockade of TRPV5 from the lumen",
+        "Inhibition of NKCC2 from the tubular lumen",
+        "Inhibition of Na+/H+ exchange from the interstitium"
+      ],
+      "a": 2,
+      "x": "Loop diuretics inhibit the apical Na-K-2Cl cotransporter, reducing salt uptake in the TAL despite initially preserved basolateral transport pathways.",
+      "w": [
+        "ENaC inhibition is the action of amiloride-like diuretics in the aldosterone-sensitive distal nephron.",
+        "TRPV5 mediates calcium entry in the distal nephron, not TAL bulk salt uptake.",
+        "NHE3 is important in proximal transport but is not the characteristic loop-diuretic target."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Thick Ascending Limb of the Loop of Henle: https://pmc.ncbi.nlm.nih.gov/articles/PMC4220766/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-009",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient is given a loop diuretic and a selective blocker of proximal organic anion secretion during a research experiment. The blood concentration of loop diuretic is higher, but the natriuretic response is blunted. Which interpretation is most consistent with the normal site of loop-diuretic action?",
+      "o": [
+        "Reduced delivery of drug to the tubular lumen limits access to NKCC2",
+        "Blocking organic anion secretion directly activates NCC in the TAL",
+        "The higher plasma concentration directly activates NKCC2",
+        "Plasma protein-bound loop diuretic is freely filtered at the glomerulus"
+      ],
+      "a": 0,
+      "x": "Loop diuretics reach their luminal TAL target largely through proximal secretion. Higher total plasma concentration need not mean greater luminal exposure.",
+      "w": [
+        "NCC is a distal convoluted tubule transporter rather than the TAL target.",
+        "The diuretic inhibits NKCC2 and cannot be inferred to activate it simply because plasma concentration rises.",
+        "Highly protein-bound drug has restricted filtration, increasing the importance of tubular secretion."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Handling of Drugs, Metabolites, and Uremic Toxins by Kidney Proximal Tubule Drug Transporters: https://pmc.ncbi.nlm.nih.gov/articles/PMC4633783/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-010",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Microelectrodes across an intact TAL show the lumen increasingly positive as a low-NaCl luminal perfusion is maintained. What additional epithelial property can amplify the voltage after initial transport-generated lumen positivity?",
+      "o": [
+        "A selective constitutive apical water channel",
+        "Preferential paracellular permeability to Na+ relative to chloride",
+        "Electrogenic chloride uptake through NKCC2",
+        "Apical Ca2+ pump moving calcium to the lumen"
+      ],
+      "a": 1,
+      "x": "When luminal NaCl is low, greater paracellular Na+ permeability allows cation diffusion down its gradient from interstitium toward lumen, adding a lumen-positive diffusion potential.",
+      "w": [
+        "Water permeability does not create the cation-selective diffusion potential and TAL water permeability is low.",
+        "NKCC2 itself is electroneutral.",
+        "This is not the established mechanism of the TAL diffusion potential."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Günzel and Yu, Claudins and the Kidney: https://pmc.ncbi.nlm.nih.gov/articles/PMC3759403/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-011",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An idealized TAL is perfused at 15 nL/min. Luminal sodium concentration falls from 120 to 72 mmol/L and luminal chloride from 122 to 42 mmol/L. There is no net water transfer. What is the net chloride-to-sodium reabsorptive flux ratio across the whole epithelium?",
+      "o": [
+        "5:3",
+        "2:1",
+        "3:5",
+        "1:1"
+      ],
+      "a": 0,
+      "x": "Net transfer is proportional to concentration decrease at fixed flow. The chloride-to-sodium ratio is (122−42)/(120−72) = 80/48 = 5/3; whole-epithelium fluxes need not equal NKCC2 stoichiometry.",
+      "w": [
+        "The apical NKCC2 stoichiometric ratio is not necessarily the net transepithelial flux ratio.",
+        "This inverts the measured ratio.",
+        "Equal sodium and chloride decreases would be required for this answer."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Thick Ascending Limb of the Loop of Henle: https://pmc.ncbi.nlm.nih.gov/articles/PMC4220766/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-012",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "As tubular chloride concentration falls along the thick ascending limb, a mutation replaces the cortical high-affinity NKCC2-B splice form with the lower-affinity medullary NKCC2-F form while keeping surface abundance unchanged. Which transport property is most directly compromised?",
+      "o": [
+        "Salt uptake when luminal chloride is already low",
+        "Sodium chloride uptake only at saturating luminal chloride concentrations",
+        "The electroneutral stoichiometry of NKCC2",
+        "The requirement of NKCC2 for potassium transport"
+      ],
+      "a": 0,
+      "x": "The cortical B isoform normally has relatively high chloride affinity. Replacing it with lower-affinity F makes transport less effective at low chloride concentration, even with equal surface expression.",
+      "w": [
+        "At high substrate concentrations the affinity difference is less important; maximal velocity may vary but is not specified.",
+        "Changing isoform affinity does not imply a change in its fundamental transport stoichiometry.",
+        "Both isoforms retain coupled sodium, potassium and chloride transport."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Molecular regulation of NKCC2 in the thick ascending limb: https://journals.physiology.org/doi/full/10.1152/ajprenal.00396.2011",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-013",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient treated chronically with a thiazide shows reduced urinary calcium excretion despite increased urinary sodium early in treatment. What process can explain part of the calcium effect after extracellular volume contracts?",
+      "o": [
+        "Increased chloride uptake through the blocked NCC",
+        "Increased proximal sodium and water reclamation with passive calcium reabsorption",
+        "Reduced proximal calcium conservation because of decreased volume",
+        "Loss of the TAL lumen-positive voltage"
+      ],
+      "a": 1,
+      "x": "Chronic volume contraction increases proximal reabsorption, including passive calcium transport. DCT calcium handling may also contribute to thiazide-associated hypocalciuria.",
+      "w": [
+        "The treatment suppresses NCC rather than stimulating it.",
+        "Volume contraction generally increases, not decreases, proximal solute and calcium reclamation.",
+        "That tends to increase calcium excretion as occurs with loop diuretics."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "McCormick and Ellison, Distal Convoluted Tubule: https://pmc.ncbi.nlm.nih.gov/articles/PMC4255408/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-014",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A DCT cell is exposed to a low extracellular K+ solution while basolateral potassium conductance and chloride exit remain intact. Which intracellular sequence best explains increased NCC phosphorylation?",
+      "o": [
+        "NCC activation through direct potassium entry on NCC",
+        "Hyperpolarization, lower intracellular chloride, WNK activation",
+        "Hyperpolarization, chloride accumulation, WNK inhibition",
+        "Depolarization, chloride accumulation, WNK activation"
+      ],
+      "a": 1,
+      "x": "Low extracellular potassium favors membrane hyperpolarization and chloride efflux; reduced intracellular chloride relieves inhibition of WNK kinase, enhancing NCC phosphorylation.",
+      "w": [
+        "NCC cotransports sodium and chloride, not potassium.",
+        "The chloride gradient favors chloride loss in this setting, leading to kinase activation.",
+        "Low K+ tends to hyperpolarize these cells, and intracellular chloride inhibits WNK."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Regulation of distal nephron transport by intracellular chloride and potassium: https://pmc.ncbi.nlm.nih.gov/articles/PMC9935751/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-015",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a DCT cell, a mutation prevents SPAK kinase activation downstream of WNK signaling. A low-potassium diet produces a normal fall in intracellular chloride. Which expected adaptive response is selectively blunted?",
+      "o": [
+        "Increase in chloride exit from the basolateral membrane",
+        "Activation of proximal SGLT2 by filtered glucose",
+        "Insertion of AQP2 induced by vasopressin",
+        "Increase in phosphorylation of NCC"
+      ],
+      "a": 3,
+      "x": "SPAK is a downstream kinase in the WNK pathway regulating NCC. Loss of SPAK activation disrupts coupling between low chloride signaling and NCC phosphorylation.",
+      "w": [
+        "The mutation is downstream of the chloride signal and need not directly prevent the observed fall in intracellular chloride.",
+        "This concerns glucose reabsorption in a different nephron segment.",
+        "AQP2 regulation in collecting duct primarily uses the V2-cAMP pathway."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Regulation of distal nephron transport by intracellular chloride and potassium: https://pmc.ncbi.nlm.nih.gov/articles/PMC9935751/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-016",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with severe renal magnesium loss carries a loss-of-function mutation of the basolateral Na+/K+-ATPase regulatory subunit FXYD2. Which transport consequence is most relevant to distal tubular magnesium uptake?",
+      "o": [
+        "Increased calcium-sensing receptor activation in the parathyroid",
+        "Impaired maintenance of membrane energetics favoring apical magnesium entry",
+        "Obligatory Mg2+ cotransport through NCC",
+        "Failure of Mg2+ filtration through the glomerular basement membrane"
+      ],
+      "a": 1,
+      "x": "Normal pump function helps maintain gradients and electrical properties supporting distal transcellular Mg2+ reclamation; FXYD2 defects can produce renal magnesium wasting.",
+      "w": [
+        "FXYD2 acts on the Na+/K+-ATPase; primary parathyroid CaSR activation does not explain the identified pump defect.",
+        "NCC transports NaCl, not magnesium directly.",
+        "The defect concerns tubular reabsorption rather than filtration of magnesium."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Magnesium Homeostasis: Lessons from Human Genetics: https://pmc.ncbi.nlm.nih.gov/articles/PMC10356123/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-017",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with loss of basolateral Kir4.1 function has epilepsy, ataxia and a distal salt-wasting tubulopathy. Which nephron mechanism most directly accounts for the Gitelman-like renal phenotype?",
+      "o": [
+        "Constitutive ENaC activation in collecting duct principal cells",
+        "Defective AQP2 recycling in the inner medulla",
+        "Loss of apical NKCC2 transport in the TAL",
+        "Disordered basolateral K+ conductance and impaired NCC activity in the DCT"
+      ],
+      "a": 3,
+      "x": "Kir4.1 participates in the basolateral potential and chloride sensing of DCT cells; loss impairs NCC-mediated salt conservation.",
+      "w": [
+        "This would favor salt retention and hypertension rather than wasting.",
+        "This would primarily impair regulated water reabsorption.",
+        "TAL transport defects cause Bartter physiology, but the specified Kir4.1 defect primarily affects DCT function."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Learning Physiology from Inherited Kidney Disorders: https://journals.physiology.org/doi/10.1152/physrev.00008.2018",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-018",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a late DCT preparation a selective inhibitor blocks basolateral NCX1 without affecting apical TRPV5, calbindin, or PMCA activity initially. Which interpretation of the resulting fall in calcium flux is most accurate?",
+      "o": [
+        "The inhibitor prevents calcium from entering through TRPV5 itself",
+        "All renal calcium reabsorption stops",
+        "Basolateral calcium export is limited even though the apical entry pathway remains open",
+        "Paracellular calcium movement becomes ATP-driven"
+      ],
+      "a": 2,
+      "x": "Transcellular calcium transport requires extrusion after TRPV5 entry. Blocking NCX1 removes one basolateral exit route; PMCA can still contribute.",
+      "w": [
+        "The experiment preserves the entry channel; the primary target is the basolateral step.",
+        "Most renal calcium is reclaimed elsewhere, and PMCA remains functional in these cells.",
+        "NCX1 is involved in transcellular calcium handling; this does not convert a paracellular pathway into an ATP pump."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "McCormick and Ellison, Distal Convoluted Tubule: https://pmc.ncbi.nlm.nih.gov/articles/PMC4255408/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-019",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A membrane vesicle derived from the early DCT exhibits saturable apical NaCl uptake abolished by thiazide but insensitive to the absence of potassium in the perfusate. Which transport arrangement best fits the data?",
+      "o": [
+        "Electroneutral 1Na+:1K+:2Cl− cotransport",
+        "Electroneutral 1Na+:1Cl− cotransport",
+        "Cl−/HCO3− exchange",
+        "Electrogenic Na+ entry through ENaC"
+      ],
+      "a": 1,
+      "x": "NCC moves sodium and chloride together in equal numbers; there is no obligatory K+ requirement as with NKCC2.",
+      "w": [
+        "NKCC2 requires luminal potassium and is loop-diuretic sensitive.",
+        "The measured process requires coupled sodium and chloride uptake rather than anion exchange.",
+        "ENaC does not obligatorily cotransport chloride and is amiloride sensitive."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "McCormick and Ellison, Distal Convoluted Tubule: https://pmc.ncbi.nlm.nih.gov/articles/PMC4255408/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-020",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A substance is freely filtered at 120 mL/min with plasma concentration 2 mmol/L. At the entry of the DCT, 8% of the filtered load remains. A distal transport defect reduces the fraction of that delivered load reabsorbed from 75% to 25%; upstream transport and any subsequent transport remain unchanged. By how much does final excretion increase?",
+      "o": [
+        "14.4 µmol/min",
+        "120 µmol/min",
+        "4.8 µmol/min",
+        "9.6 µmol/min"
+      ],
+      "a": 3,
+      "x": "Filtered load is 240 µmol/min; DCT delivery is 19.2 µmol/min. A 50-point decrease in its reabsorbed fraction increases excretion by 9.6 µmol/min.",
+      "w": [
+        "This is the excretion after the defect, not the difference.",
+        "This applies the fractional change to filtered rather than distal delivered load.",
+        "This is the original excretion at 75% distal reabsorption, not its increase."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "McCormick and Ellison, Distal Convoluted Tubule: https://pmc.ncbi.nlm.nih.gov/articles/PMC4255408/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-021",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Following a high potassium meal, healthy renal DCT cells reduce sodium chloride reabsorption. How does that adjustment facilitate disposal of the potassium load downstream?",
+      "o": [
+        "It directly increases potassium cotransport into DCT cells",
+        "It converts principal cells to alpha intercalated cells",
+        "It increases sodium delivery to the ENaC-expressing distal segment",
+        "It reduces distal sodium delivery and prevents lumen negativity"
+      ],
+      "a": 2,
+      "x": "Reduced NCC activity leaves more sodium for electrogenic absorption, favoring potassium secretion when the relevant distal secretory pathways are active.",
+      "w": [
+        "NCC has no direct potassium transport stoichiometry.",
+        "A rapid potassium load regulates transport rather than inducing this cell conversion.",
+        "That is the opposite effect of decreased upstream sodium reabsorption."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Regulation of distal nephron transport by intracellular chloride and potassium: https://pmc.ncbi.nlm.nih.gov/articles/PMC9935751/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-022",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with isolated DCT calcium transport impairment has normal urinary phosphate handling and no evidence of proximal tubular dysfunction. Which intracellular protein normally buffers and shuttles entering calcium across a late DCT cell?",
+      "o": [
+        "Claudin-16",
+        "NaPi-IIa",
+        "Calmodulin-dependent kinase II",
+        "Calbindin-D28K"
+      ],
+      "a": 3,
+      "x": "Calbindin facilitates transcellular movement of calcium from TRPV5 toward basolateral extrusion pathways, limiting the rise in free cytosolic calcium.",
+      "w": [
+        "Claudin-16 supports a paracellular pathway in the TAL.",
+        "NaPi-IIa is an apical proximal phosphate transporter.",
+        "This is a signaling kinase rather than the characteristic calcium shuttle protein of DCT cells."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "McCormick and Ellison, Distal Convoluted Tubule: https://pmc.ncbi.nlm.nih.gov/articles/PMC4255408/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-023",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A renal epithelial cell has both an apical thiazide-sensitive electroneutral cotransporter and amiloride-sensitive sodium current. Which location most plausibly accounts for coexistence of these two entry pathways?",
+      "o": [
+        "Early proximal convoluted tubule",
+        "Late distal convoluted tubule",
+        "Macula densa",
+        "Initial thin descending limb"
+      ],
+      "a": 1,
+      "x": "DCT2 expresses NCC and may express ENaC; the transition to the aldosterone-sensitive distal nephron supports both uptake mechanisms.",
+      "w": [
+        "Proximal sodium entry is dominated by coupled solute transport and Na+/H+ exchange.",
+        "Macula densa sensing involves NKCC2 rather than the combination of NCC and ENaC.",
+        "This passive transport segment does not express the stated active distal salt uptake machinery."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "McCormick and Ellison, Distal Convoluted Tubule: https://pmc.ncbi.nlm.nih.gov/articles/PMC4255408/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-024",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a patient with chronic NCC inhibition, the remaining late distal nephron is structurally normal. Which disturbance is most likely to become apparent when dietary magnesium is also marginal?",
+      "o": [
+        "Renal magnesium retention with progressive hypermagnesemia",
+        "Obligatory phosphate retention due to loss of distal sodium transport",
+        "Renal magnesium wasting aggravated by reduced magnesium intake",
+        "Increased urinary calcium due solely to loss of the TAL voltage"
+      ],
+      "a": 2,
+      "x": "DCT integrity and NCC function influence TRPM6-mediated magnesium conservation. Chronic thiazide exposure can lower magnesium availability further when intake is limited.",
+      "w": [
+        "The typical disturbance from chronic NCC inhibition is magnesium loss.",
+        "Most regulated phosphate handling is proximal rather than DCT dependent.",
+        "NCC blockade is not equivalent to NKCC2 blockade and generally favors reduced urinary calcium."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Magnesium Homeostasis: Lessons from Human Genetics: https://pmc.ncbi.nlm.nih.gov/articles/PMC10356123/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-025",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cell in the DCT has an apical Kv1.1 channel defect. TRPM6 remains present in normal abundance but magnesium uptake falls. Which membrane property best explains the discrepancy?",
+      "o": [
+        "Loss of favorable electrical driving force for Mg2+ entry",
+        "Failure to bind magnesium at the NCC transport site",
+        "Loss of Na+/glucose cotransport in the DCT",
+        "Activation of a luminal ATP-dependent magnesium secretory pump"
+      ],
+      "a": 0,
+      "x": "Potassium conductance helps establish a negative apical membrane potential favoring inward movement of divalent cations through TRPM6.",
+      "w": [
+        "NCC does not function as a magnesium uptake transporter.",
+        "SGLT-dependent transport is not the basis of this DCT magnesium defect.",
+        "The specified potassium channel defect changes membrane driving force and does not establish such a secretory pump."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Magnesium Homeostasis: Lessons from Human Genetics: https://pmc.ncbi.nlm.nih.gov/articles/PMC10356123/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-026",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A WNK kinase variant is constitutively active despite an increase in intracellular chloride. During administration of a potassium-rich meal, which adaptive renal response is most impaired?",
+      "o": [
+        "Magnesium filtration at the glomerular capillary",
+        "Increase in filtered potassium concentration",
+        "Direct adrenal potassium sensing",
+        "Inhibition of NCC to enhance downstream sodium delivery"
+      ],
+      "a": 3,
+      "x": "Normally increased extracellular K+ restrains WNK-NCC activity, promoting sodium delivery to distal potassium secretory segments. Constitutive kinase activity blunts that adaptation.",
+      "w": [
+        "WNK-mediated NCC regulation concerns distal tubular transport rather than magnesium sieving.",
+        "A DCT kinase does not directly prevent the plasma potassium change from being reflected in the filtered load.",
+        "The mutation is specified in the renal DCT; adrenal glomerulosa sensing remains independent."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Regulation of distal nephron transport by intracellular chloride and potassium: https://pmc.ncbi.nlm.nih.gov/articles/PMC9935751/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-027",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An isolated principal cell shows a net inward sodium current with chloride movement occurring separately in the epithelial preparation. Which apical pathway is most likely responsible for this current?",
+      "o": [
+        "NKCC2",
+        "Na+/H+ exchange",
+        "NCC",
+        "ENaC"
+      ],
+      "a": 3,
+      "x": "ENaC conducts sodium electrogenically down its electrochemical gradient; accompanying chloride transport may occur paracellularly or via neighboring epithelia.",
+      "w": [
+        "Its 1Na:1K:2Cl transport cycle is electroneutral.",
+        "Exchange of one monovalent cation for another is ordinarily electroneutral.",
+        "The 1:1 NaCl cotransporter has no net charge flow per cycle."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Collecting Duct Principal Cell Transport Processes and Their Regulation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-028",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a simplified cortical collecting duct, the apical membrane potential is −35 mV inside relative to lumen. The potassium equilibrium potential for the same membrane is −80 mV. Which net direction and magnitude of net electrochemical driving force expressed as voltage for K+ apply if potassium channels open?",
+      "o": [
+        "Lumen-to-cell; 45 mV",
+        "Cell-to-lumen; 45 mV",
+        "No net current despite open channels",
+        "Cell-to-lumen; 115 mV"
+      ],
+      "a": 1,
+      "x": "The electrochemical driving force for a monovalent ion is Vm−EK = −35−(−80) = +45 mV, favoring outward potassium current.",
+      "w": [
+        "The positive driving force favors outward current for K+ rather than inward entry.",
+        "Net K+ flux is zero only at Vm = EK.",
+        "The driving force is the difference between the potentials, not the sum of their absolute values."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Collecting Duct Principal Cell Transport Processes and Their Regulation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-029",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cortical collecting duct is exposed to a sudden increase in tubular fluid flow without changing bath potassium, aldosterone, or luminal sodium concentration. Which channel contributes most specifically to flow-stimulated potassium secretion?",
+      "o": [
+        "Aquaporin-3",
+        "NCC",
+        "Large-conductance calcium-activated potassium channel (BK)",
+        "TRPV5"
+      ],
+      "a": 2,
+      "x": "Increased flow and mechanical signaling recruit BK channels, increasing K+ secretion even without a change in circulating aldosterone.",
+      "w": [
+        "AQP3 is chiefly a basolateral passive water/glycerol channel.",
+        "NCC mediates electroneutral NaCl uptake in DCT, not acute flow-induced potassium secretion.",
+        "TRPV5 mediates calcium entry rather than flow-stimulated potassium efflux."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Intercalated Cells of the Kidney Collecting Duct in Kidney Physiology: https://pmc.ncbi.nlm.nih.gov/articles/PMC6629462/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-030",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with prolonged potassium depletion has markedly reduced urinary potassium. In addition to decreasing distal potassium secretion, which transport process can actively reclaim potassium from the collecting duct lumen?",
+      "o": [
+        "ROMK-mediated apical secretion from principal cells",
+        "Basolateral ENaC-mediated K+ movement",
+        "Apical NCC in medullary collecting ducts",
+        "Apical H+/K+-ATPase in intercalated cells"
+      ],
+      "a": 3,
+      "x": "This pump exchanges luminal K+ uptake for cellular H+ secretion, supporting potassium conservation during depletion.",
+      "w": [
+        "The usual direction of this pathway favors potassium loss rather than active reclamation.",
+        "ENaC is an apical sodium channel and is not a K+ pump.",
+        "NCC is a transporter of sodium and chloride in DCT."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Collecting Duct Intercalated Cell Function and Regulation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4317747/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-031",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An inherited ATP6V1B1 defect leads to normal-anion-gap metabolic acidosis and sensorineural hearing impairment. Which acid-base transport process is most directly reduced in the kidney?",
+      "o": [
+        "Active apical H+ secretion by intercalated cells",
+        "Basolateral bicarbonate exchange by NCC",
+        "Ammonia synthesis by hepatic glutamine dehydrogenase",
+        "Proximal bicarbonate entry through SGLT2"
+      ],
+      "a": 0,
+      "x": "The V-type H+-ATPase B1 subunit contributes to proton secretion in the distal nephron and is also expressed in the inner ear.",
+      "w": [
+        "NCC is apical and exchanges neither bicarbonate nor chloride alone.",
+        "The renal defect is distal proton transport, not liver ammoniagenesis.",
+        "SGLT2 mediates glucose and sodium uptake, not proton pumping."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Collecting Duct Intercalated Cell Function and Regulation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4317747/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-032",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with an SLC4A1-related distal acidification defect has a history of nephrolithiasis. The mutated protein is expressed in red blood cells as well as renal intercalated cells. What is its normal renal role?",
+      "o": [
+        "Apical coupled Na+-Cl− uptake in DCT",
+        "Basolateral sodium-bicarbonate cotransport in proximal cells",
+        "Basolateral chloride/bicarbonate exchange in acid-secreting cells",
+        "Apical Cl−/HCO3− exchange in bicarbonate-secreting cells"
+      ],
+      "a": 2,
+      "x": "Kidney AE1 removes newly generated bicarbonate from acid-secreting intercalated cells while importing chloride, facilitating sustained urinary proton secretion.",
+      "w": [
+        "That is NCC, encoded by SLC12A3.",
+        "This primarily uses NBCe1 rather than AE1.",
+        "That is principally pendrin, not AE1."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Collecting Duct Intercalated Cell Function and Regulation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4317747/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-033",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient develops hyperchloremic acidosis during severe hyperkalemia. Despite urine pH 5.1, direct measurement shows very low ammonium excretion. Which explanation reconciles low urine pH with insufficient net acid removal?",
+      "o": [
+        "Reduced renal ammonia availability limits the main urinary buffering pathway",
+        "An acidic urine necessarily proves normal total acid excretion",
+        "Excess filtered bicarbonate makes urine persistently alkaline",
+        "Excess ammonium excretion causes systemic bicarbonate loss"
+      ],
+      "a": 0,
+      "x": "Hyperkalemia can suppress renal ammonium production and transport. The lumen can become acidic with little buffered acid excretion, showing why urine pH alone is insufficient.",
+      "w": [
+        "Urine pH measures free hydrogen activity, not total buffered H+ removal.",
+        "The measured pH is acidic, and the key finding is insufficient ammonium.",
+        "Urinary ammonium excretion normally contributes to bicarbonate addition to blood."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Weiner and Verlander, Renal Ammonia Metabolism and Transport: https://pmc.ncbi.nlm.nih.gov/articles/PMC4319187/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-034",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An individual with distal renal tubular acidosis has recurrent calcium phosphate stones despite a normal initial GFR. Along with high urinary pH, which metabolic alteration favors this stone formation?",
+      "o": [
+        "Increased urinary glucose due to defective SGLT2",
+        "Persistent low urinary phosphate excretion as the sole cause",
+        "Hypocitraturia",
+        "Marked hypercitraturia"
+      ],
+      "a": 2,
+      "x": "Acidosis promotes proximal citrate reabsorption and metabolism. Less citrate remains to complex urinary calcium, while alkaline urine favors calcium phosphate precipitation.",
+      "w": [
+        "Isolated renal glucosuria does not explain this distal acidification phenotype.",
+        "Reduced phosphate delivery alone does not explain the calcium phosphate stone tendency.",
+        "Citrate generally reduces free calcium availability and is protective against calcium stones."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Renal tubular disorders: https://pmc.ncbi.nlm.nih.gov/articles/PMC4953774/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-035",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient excretes 2 L of urine with pH 5.0 in 24 hours. Direct measurements show urinary ammonium of 45 mmol/day and negligible bicarbonate. Approximately how much free unbuffered H+ is present in the entire daily urine compared with the ammonium excreted?",
+      "o": [
+        "45 mmol H+, equal to ammonium",
+        "0.02 mmol of free H+, far below the ammonium amount",
+        "20 mmol H+, about half the ammonium",
+        "2 mmol H+, similar in order to ammonium"
+      ],
+      "a": 1,
+      "x": "At pH 5, free H+ concentration is 10⁻⁵ mol/L or 0.01 mmol/L. Two liters contain 0.02 mmol free H+, demonstrating that urinary buffers account for nearly all acid removal.",
+      "w": [
+        "Ammonium represents buffered proton excretion rather than free hydrogen ion concentration.",
+        "This gives an excessively large free proton amount for the stated pH.",
+        "This is a hundredfold overestimate of free H+ at pH 5."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Weiner and Verlander, Renal Ammonia Metabolism and Transport: https://pmc.ncbi.nlm.nih.gov/articles/PMC4319187/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-036",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Urinary acid excretion increases after an acid load, while the quantity of phosphate available for titration changes little. Which adaptive process can account for the largest sustained increase in net acid excretion?",
+      "o": [
+        "Increased ammonium synthesis and urinary excretion",
+        "A sustained increase in urinary bicarbonate loss",
+        "Increased free hydrogen ion excretion alone",
+        "Complete withdrawal of proximal bicarbonate reabsorption"
+      ],
+      "a": 0,
+      "x": "Renal ammonia metabolism is adaptable and provides a major route for increased acid excretion without depending on filtered phosphate alone.",
+      "w": [
+        "Bicarbonate loss lowers rather than increases net acid excretion.",
+        "Even markedly acidic urine contains little free H+ compared with buffered acid.",
+        "That would waste existing bicarbonate and aggravate acidosis."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Weiner and Verlander, Renal Ammonia Metabolism and Transport: https://pmc.ncbi.nlm.nih.gov/articles/PMC4319187/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-037",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A collecting duct-specific deletion of RhCG lowers total urinary ammonia excretion while proximal glutamine metabolism remains inducible. Which step of acid excretion has been compromised?",
+      "o": [
+        "Glomerular filtration of most circulating ammonium",
+        "Ammonia transport into the collecting duct lumen",
+        "Hepatic conversion of ammonia into urea",
+        "Direct NaCl cotransport in the early DCT"
+      ],
+      "a": 1,
+      "x": "RhCG facilitates ammonia movement into urine, allowing luminal protonation and ammonium trapping. Impaired delivery limits this buffered acid excretion route.",
+      "w": [
+        "Glomerular filtration contributes relatively little to total renal ammonia excretion.",
+        "The mutation is localized to collecting duct rather than liver.",
+        "NCC does not provide collecting duct ammonia transport."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Weiner and Verlander, Renal Ammonia Metabolism and Transport: https://pmc.ncbi.nlm.nih.gov/articles/PMC4319187/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-038",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During systemic acidosis, NH4+ entering TAL cells can substitute for one of the physiological substrates of NKCC2. Which ion does it most readily replace in this context?",
+      "o": [
+        "K+",
+        "HCO3−",
+        "Na+",
+        "Cl−"
+      ],
+      "a": 0,
+      "x": "Ammonium can use the K+ binding site on NKCC2, supporting medullary ammonia accumulation and later collecting duct secretion.",
+      "w": [
+        "Bicarbonate is not a transported substrate of NKCC2.",
+        "The sodium site has its own substrate selectivity; ammonium is handled primarily as a potassium analogue here.",
+        "Ammonium is a cation and does not substitute for a chloride anion."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Weiner and Verlander, Renal Ammonia Metabolism and Transport: https://pmc.ncbi.nlm.nih.gov/articles/PMC4319187/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-039",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Renal ammonia production from glutamine yields both ammonium and bicarbonate. In an experiment, ammoniagenesis increases but the additional ammonia exits via the renal vein instead of urine and is converted to urea by the liver. What is the approximate net acid-base benefit of this additional pathway?",
+      "o": [
+        "Little or none because hepatic urea synthesis consumes bicarbonate",
+        "Equivalent benefit to excreting the additional ammonium in urine",
+        "Two moles of bicarbonate lost from urine for every mole of ammonium synthesized",
+        "Greater benefit than urinary ammonium excretion because urea is alkaline"
+      ],
+      "a": 0,
+      "x": "Ammonium returned to the circulation is metabolized in a bicarbonate-consuming process. Net bicarbonate addition requires preferential disposal of the ammonia in urine.",
+      "w": [
+        "Hepatic metabolism negates the new bicarbonate benefit of renal ammonium production returned to blood.",
+        "The experiment redirects ammonia to blood and does not imply urinary bicarbonate loss.",
+        "Urea synthesis consumes bicarbonate and urea is not a source of added systemic base."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Weiner and Verlander, Renal Ammonia Metabolism and Transport: https://pmc.ncbi.nlm.nih.gov/articles/PMC4319187/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-040",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A water-permeable collecting duct is perfused with luminal fluid at 400 mOsm/kg while the surrounding bath is also 400 mOsm/kg. Vasopressin inserts additional AQP2 channels, and effective osmotic solute compositions are identical on both sides and remain constant with no transepithelial hydrostatic pressure difference. What happens to net water transport?",
+      "o": [
+        "It remains approximately zero",
+        "Water secretion increases because vasopressin reduces ionic permeability",
+        "Water reabsorption increases because AQP2 pumps water",
+        "Water reabsorption increases independently of the bath osmolality"
+      ],
+      "a": 0,
+      "x": "AQP2 raises permeability but cannot produce net passive water movement when effective osmotic and hydrostatic gradients are absent.",
+      "w": [
+        "The stated intervention changes water permeability without establishing a driving force.",
+        "Aquaporins facilitate passive movement rather than pumping against a gradient.",
+        "Permeability and the osmotic gradient are separate determinants of passive flux."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Renal water transport in health and disease: https://pmc.ncbi.nlm.nih.gov/articles/PMC9338902/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-041",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After abrupt withdrawal of vasopressin from isolated collecting duct cells, total AQP2 protein changes little, but the apical water permeability falls over minutes. Which cell process best explains this early response?",
+      "o": [
+        "Proteolytic degradation of all AQP2 protein",
+        "Endocytic removal of AQP2 from the cell surface",
+        "Reversal of the direction of an AQP2 ATPase cycle",
+        "Rapid shutdown of AQP2 transcription alone"
+      ],
+      "a": 1,
+      "x": "Acute regulation of apical AQP2 involves recycling between intracellular vesicles and the membrane; withdrawal favors channel internalization before total protein abundance changes substantially.",
+      "w": [
+        "Total AQP2 is initially preserved, arguing against wholesale degradation as the immediate mechanism.",
+        "AQP2 is a passive water channel, not an ATPase.",
+        "A change in transcription cannot account for rapid redistribution with unchanged total channel protein."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Renal water transport in health and disease: https://pmc.ncbi.nlm.nih.gov/articles/PMC9338902/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-042",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Principal cells express a functional V2 receptor and have a normal rise in cAMP after vasopressin. An engineered defect prevents cAMP-dependent phosphorylation required for insertion of AQP2, while existing basolateral water channels are intact. Which result best localizes the defect?",
+      "o": [
+        "Normal increase in apical permeability but blocked basolateral exit",
+        "Normal second-messenger generation but absent increase in apical water permeability",
+        "Normal hormone-induced water transport because the medullary gradient is intact",
+        "Absent cAMP generation and absent water permeability response"
+      ],
+      "a": 1,
+      "x": "The defect is downstream of receptor-mediated cAMP production at the regulated channel trafficking step, not at the hormonal receptor.",
+      "w": [
+        "The basolateral channels are intact; the specified failure is apical AQP2 insertion.",
+        "A gradient cannot sustain regulated transcellular water movement without adequate apical permeability.",
+        "cAMP generation is experimentally normal, localizing the failure downstream."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Renal water transport in health and disease: https://pmc.ncbi.nlm.nih.gov/articles/PMC9338902/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-043",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with chronic lithium exposure develops renal resistance to vasopressin. Which transporter provides a major route for lithium to enter collecting duct principal cells from the tubular lumen?",
+      "o": [
+        "ROMK",
+        "NCC",
+        "ENaC",
+        "AQP2"
+      ],
+      "a": 2,
+      "x": "Lithium can enter through the epithelial sodium channel, helping explain its selective toxicity to principal cells and the subsequent concentrating defect.",
+      "w": [
+        "ROMK is a potassium channel chiefly involved in apical K+ movement.",
+        "NCC is expressed mainly in DCT and normally transports sodium and chloride together.",
+        "AQP2 is a water channel and does not mediate significant lithium ion entry."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Renal water transport in health and disease: https://pmc.ncbi.nlm.nih.gov/articles/PMC9338902/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-044",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An isolated cortical collecting duct has a negative lumen relative to the bath. During selective ENaC blockade, sodium concentration in the bath and circulating aldosterone do not change. Why can electrical support for chloride reabsorption decrease?",
+      "o": [
+        "Reduced lumen-negative transepithelial voltage",
+        "Cl− is transported into cells through ENaC",
+        "NCC in the collecting duct directly stops chloride entry",
+        "Aldosterone immediately falls to zero"
+      ],
+      "a": 0,
+      "x": "Electrogenic sodium entry creates a lumen-negative potential that can favor paracellular chloride absorption. Blockade removes part of that driving force.",
+      "w": [
+        "ENaC conducts predominantly sodium, not chloride.",
+        "NCC is mainly an upstream DCT transporter rather than the primary explanation of the voltage change.",
+        "The experiment stipulates no change in circulating aldosterone."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Collecting Duct Principal Cell Transport Processes and Their Regulation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-045",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A principal cell preparation is supplied with a poorly reabsorbed anion and normal sodium. Compared with an equivalent sodium chloride perfusate, chloride pathways cannot dissipate the electrogenic effect to the same extent. Which tendency best explains increased potassium secretion if ENaC is active?",
+      "o": [
+        "Reduced lumen negativity favors potassium secretion",
+        "The poorly reabsorbed anion must be metabolized to aldosterone",
+        "The poorly reabsorbed anion directly enters ROMK with potassium",
+        "Greater lumen negativity favors potassium exit into the lumen"
+      ],
+      "a": 3,
+      "x": "Electrogenic sodium uptake with retention of luminal anion increases the electrical stimulus for potassium to leave cells through apical K+ pathways.",
+      "w": [
+        "A more negative lumen attracts cations and favors K+ secretion under comparable chemical gradients.",
+        "This electrical effect does not require conversion of an anion into a steroid.",
+        "ROMK is an ion channel selective mainly for potassium rather than a cation-anion cotransporter."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Collecting Duct Principal Cell Transport Processes and Their Regulation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-046",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An isolated collecting duct produces less bicarbonate in the lumen during systemic alkalosis after chloride is removed from the tubular perfusate. Which transport principle explains the finding?",
+      "o": [
+        "Bicarbonate is secreted through ENaC only when chloride is present",
+        "Chloride is required for glomerular bicarbonate filtration",
+        "Apical bicarbonate secretion is coupled to chloride uptake",
+        "Metabolic alkalosis switches all intercalated cells to proton secretion"
+      ],
+      "a": 2,
+      "x": "Pendrin uses luminal chloride in exchange for intracellular bicarbonate; loss of external chloride restricts exchange despite the alkalotic stimulus.",
+      "w": [
+        "ENaC transports sodium rather than bicarbonate.",
+        "This is an isolated duct experiment and does not involve changes in filtration.",
+        "Bicarbonate secretion helps correct alkalosis rather than being universally replaced by acid secretion."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "The Renal Physiology of Pendrin-Positive Intercalated Cells: https://pmc.ncbi.nlm.nih.gov/articles/PMC7474261/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-047",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a principal-cell preparation, aldosterone increases apical ENaC abundance normally, but specific extracellular cleavage sites in its alpha and gamma subunits have been mutated. Single-channel conductance is preserved, yet sodium current is lower than expected. Which explanation is most likely?",
+      "o": [
+        "Failure of aldosterone to bind the mineralocorticoid receptor",
+        "Increased ubiquitylation necessarily removes all channels from the membrane",
+        "A fall in sodium equilibrium potential from altered luminal sodium",
+        "Reduced ENaC open probability because inhibitory peptide segments remain uncleaved"
+      ],
+      "a": 3,
+      "x": "Proteolytic processing normally removes inhibitory segments of the alpha and gamma subunits, increasing channel open probability. Surface abundance alone cannot determine total sodium current.",
+      "w": [
+        "The normal surface-abundance response argues that upstream receptor signaling remains intact.",
+        "Membrane abundance is experimentally preserved, localizing the problem to activity rather than surface retention.",
+        "The channel processing defect does not imply altered ionic concentrations or driving force."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "The Epithelial Sodium Channel γ-Subunit Is Processed Proteolytically in Human Kidney: https://pmc.ncbi.nlm.nih.gov/articles/PMC4279735/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-048",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A renal principal-cell culture has normal MR expression, but its 11β-HSD2 gene is silenced. Both physiological cortisol and aldosterone concentrations are maintained. Which change is most consistent with sustained cortisol occupancy of MR despite unchanged aldosterone?",
+      "o": [
+        "Loss of all glucocorticoid receptor signaling",
+        "Selective inhibition of luminal Na+-K+-2Cl transport",
+        "Increased mineralocorticoid-responsive sodium transport",
+        "Inactivation of ENaC because cortisol cannot bind MR"
+      ],
+      "a": 2,
+      "x": "Loss of cortisol inactivation enables cortisol to activate MR, increasing sodium-conserving transport even without elevated aldosterone.",
+      "w": [
+        "11β-HSD2 silencing does not eliminate the glucocorticoid receptor.",
+        "Mineralocorticoid-responsive principal-cell transport differs from apical TAL NKCC2.",
+        "MR binds cortisol, and the enzyme normally protects against this action."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Collecting Duct Principal Cell Transport Processes and Their Regulation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-049",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After an MR antagonist is introduced in a patient with otherwise intact kidneys, potassium excretion falls despite increased circulating aldosterone. Which finding is the most direct explanation?",
+      "o": [
+        "Rapid suppression of aldosterone synthase despite the measured elevated hormone",
+        "Reduced aldosterone-dependent sodium transport and lumen-negative potential in the distal nephron",
+        "Increased activation of ENaC by the antagonist",
+        "Direct inhibition of H+/K+-ATPase that increases K+ uptake"
+      ],
+      "a": 1,
+      "x": "MR blockade prevents the receptor-mediated regulation of ENaC and other transport proteins, reducing the electrogenic sodium gradient that supports potassium secretion despite continued hormone synthesis; it is not simply direct ENaC pore inhibition.",
+      "w": [
+        "The intervention blocks renal receptor action, not necessarily hormone synthesis.",
+        "An MR antagonist blunts aldosterone-responsive ENaC regulation rather than enhancing it.",
+        "MR receptor antagonists do not directly stimulate potassium conservation through this exchanger."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Collecting Duct Principal Cell Transport Processes and Their Regulation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-050",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two individuals have similarly elevated aldosterone. Patient X is sodium depleted with elevated angiotensin II; patient Y has an isolated potassium load with preserved effective volume. Which distal adaptation more strongly favors potassium elimination in Y?",
+      "o": [
+        "More proximal Na+ retention under angiotensin II",
+        "Lower NCC activity, allowing greater sodium delivery to potassium-secretory segments",
+        "Less apical Na+ entry through principal-cell ENaC",
+        "Greater NCC activity selectively enhances potassium secretion"
+      ],
+      "a": 1,
+      "x": "High potassium suppresses NCC activity, while volume depletion promotes proximal and NCC-mediated sodium conservation. This context helps explain differing effects of similar aldosterone concentrations.",
+      "w": [
+        "That occurs more prominently during volume depletion in X rather than isolated potassium loading in Y.",
+        "ENaC-dependent sodium absorption normally supports lumen-negative voltage favoring potassium secretion.",
+        "Increased NCC upstream reduces sodium delivery to ENaC-dependent secretory segments."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Regulation of the Renal NaCl Cotransporter and Its Role in Potassium Homeostasis: https://doi.org/10.1152/physrev.00044.2018",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-051",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cell line expressing wild-type renal ENaC exhibits a short channel half-life at the apical membrane. A mutation selectively removes cytoplasmic PY motifs while leaving channel conductance intact. Which cell process has most likely been disrupted?",
+      "o": [
+        "Nedd4-2-dependent ubiquitylation and channel retrieval",
+        "AQP2 exocytosis following V2 activation",
+        "NCC phosphorylation by SPAK",
+        "ENaC sodium binding in the extracellular pore"
+      ],
+      "a": 0,
+      "x": "ENaC PY motifs participate in interactions with Nedd4-2; losing them permits excessive surface retention even without altered single-channel conductance.",
+      "w": [
+        "AQP2 uses distinct vasopressin-regulated trafficking mechanisms.",
+        "This is an upstream DCT regulatory mechanism, not direct control of ENaC surface lifetime.",
+        "The mutation is in cytoplasmic regulatory motifs rather than the conducting pore."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Collecting Duct Principal Cell Transport Processes and Their Regulation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-052",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two patients with renal potassium wasting have high distal sodium delivery. During a supervised experimental comparison, one receives an ENaC blocker while the other receives an NKCC2 blocker. Which result is characteristic of ENaC blockade?",
+      "o": [
+        "Greater lumen negativity from increased principal-cell sodium current",
+        "Reduced distal electrogenic Na+ absorption and less favorable conditions for K+ secretion",
+        "Direct reduction of active TAL NaCl uptake",
+        "Direct reduction of filtered potassium load by blocking its glomerular filtration"
+      ],
+      "a": 1,
+      "x": "Direct pore blockade acutely suppresses the apical sodium current even with aldosterone signaling intact, limiting lumen negativity and potassium secretion. Loop blockade instead tends to raise downstream salt and flow delivery.",
+      "w": [
+        "ENaC blockade diminishes the inward sodium current rather than augmenting it.",
+        "That is the effect of NKCC2 blockade, rather than ENaC inhibition.",
+        "The drugs act chiefly on tubular electrolyte transport, not potassium filtration."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Collecting Duct Principal Cell Transport Processes and Their Regulation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-053",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a simplified sodium-balance model, intake is 150 mmol/day. An isolated sustained increase in renal mineralocorticoid action initially reduces sodium excretion to 90 mmol/day. After 72 hours, excretion is 150 mmol/day again. If excretion was 90 mmol/day for the first two full days and 150 during the third, what cumulative positive sodium balance has developed?",
+      "o": [
+        "0 mmol",
+        "180 mmol",
+        "60 mmol",
+        "120 mmol"
+      ],
+      "a": 3,
+      "x": "Retention is 150−90 = 60 mmol each of the first two days, then zero on day three. Returning to balance does not eliminate prior accumulation.",
+      "w": [
+        "This confuses current neutral balance with the cumulative balance over the three days.",
+        "This assumes persistence of 60 mmol retention for all three days despite the final return to balance.",
+        "This counts only one day of positive sodium balance."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Pressure natriuresis and the renal control of arterial blood pressure: https://pmc.ncbi.nlm.nih.gov/articles/PMC4198007/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-054",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An experimental mineralocorticoid-responsive increase in ENaC expression is prevented by a transcription inhibitor. Direct addition of sodium to the tubular lumen still evokes the preexisting ENaC current. What does this result demonstrate?",
+      "o": [
+        "Aldosterone itself must be an extracellular substrate of ENaC",
+        "The classical sustained aldosterone response depends partly on gene regulation rather than obligatory direct channel gating",
+        "All existing sodium channels disappear immediately when transcription is inhibited",
+        "The MR is a membrane sodium channel that is destroyed by transcription blockade"
+      ],
+      "a": 1,
+      "x": "Aldosterone regulates transport proteins and their modulators via MR-mediated gene expression; existing channels can continue to conduct without that genomic response.",
+      "w": [
+        "ENaC conducts sodium and does not need to transport aldosterone.",
+        "Protein already present may remain functional despite suppressed synthesis.",
+        "The MR is a nuclear receptor, not the sodium pore."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Collecting Duct Principal Cell Transport Processes and Their Regulation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-055",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A distal nephron has intact ENaC and ROMK but very low luminal sodium delivery during severe volume contraction. Circulating aldosterone is high. Which conclusion about distal potassium secretion is physiologically sound?",
+      "o": [
+        "High aldosterone alone cannot guarantee large potassium secretion when sodium delivery is very low",
+        "ROMK directly cotransports potassium with aldosterone",
+        "Potassium secretion must be maximal regardless of luminal substrate",
+        "Aldosterone causes potassium secretion only in proximal tubules"
+      ],
+      "a": 0,
+      "x": "The electrogenic sodium absorption that drives potassium secretion depends on available luminal sodium; the volume state also affects distal flow and transporter regulation.",
+      "w": [
+        "A steroid signal regulates transport but is not a ROMK substrate.",
+        "Aldosterone is important but substrate availability and flow also determine secretion.",
+        "Final regulated potassium secretion occurs in distal segments."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Regulation of the Renal NaCl Cotransporter and Its Role in Potassium Homeostasis: https://doi.org/10.1152/physrev.00044.2018",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-056",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a renal preparation, angiotensin II is increased while aldosterone, perfusion pressure, and renal nerve activity are experimentally clamped. Which proximal tubular change contributes directly to sodium retention?",
+      "o": [
+        "Suppression of proximal sodium reabsorption independent of other conditions",
+        "Activation of apical V2 receptors",
+        "Direct obligatory RAAS activation of pendrin in the proximal tubule",
+        "Activation of sodium-hydrogen exchange"
+      ],
+      "a": 3,
+      "x": "Angiotensin II stimulates proximal NHE3-mediated sodium reclamation independently of aldosterone-dependent ENaC regulation downstream.",
+      "w": [
+        "Physiological angiotensin II generally favors proximal sodium conservation.",
+        "V2 receptors respond to vasopressin and regulate chiefly collecting duct water permeability.",
+        "Pendrin is predominantly a distal intercalated-cell exchanger, not the proximal sodium uptake pathway."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Physiology and Pathophysiology of the Intrarenal Renin-Angiotensin System: An Update: https://pmc.ncbi.nlm.nih.gov/articles/PMC5373463/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-057",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient receiving a selective renin inhibitor has decreased plasma renin activity measured by angiotensin I generation, but increased immunoreactive renin concentration. Which physiological principle explains this discrepancy?",
+      "o": [
+        "The increase in measured renin is caused by conversion of angiotensin II into renin",
+        "Feedback increases renin release while catalytic inhibition limits its enzymatic activity",
+        "Increased angiotensin I production occurs because immunoreactive renin has risen",
+        "Angiotensin II rises through enhanced renin activity"
+      ],
+      "a": 1,
+      "x": "Blocking renin reduces downstream Ang II feedback, increasing renin abundance; inhibited enzyme nevertheless generates less angiotensin I.",
+      "w": [
+        "Renin is a protease synthesized in granular cells, not a peptide product of angiotensin II degradation.",
+        "Concentration is not equivalent to activity when the catalytic site is inhibited.",
+        "Direct renin inhibition reduces angiotensin I generation in this comparison."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Physiology of Kidney Renin: https://doi.org/10.1152/physrev.00011.2009",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-058",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After sustained loop diuretic exposure in a controlled model, acute NKCC2 inhibition remains equally effective but the rise in urinary sodium excretion becomes smaller than initially. Micropuncture detects comparable excess distal NaCl delivery on both occasions. Which mechanism can best explain the acquired reduction in natriuresis?",
+      "o": [
+        "Adaptive increase in downstream tubular sodium reabsorption",
+        "Increased sodium secretion by principal cells",
+        "Loss of drug binding to NKCC2 at unchanged luminal sodium delivery",
+        "A fall in glomerular sodium filtration as the sole explanation"
+      ],
+      "a": 0,
+      "x": "Repeated excess delivery can promote distal nephron remodeling and transporter activity, reclaiming a larger share of the sodium that escapes the TAL despite persistent target inhibition.",
+      "w": [
+        "Principal cells normally reabsorb sodium through ENaC, so increased secretion would not explain diminished natriuresis.",
+        "The comparable target inhibition and distal delivery argue against pharmacologic failure at NKCC2.",
+        "The increased distal delivery is unchanged; the discrepancy specifically lies between distal delivery and final excretion."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Diuretic Therapy for Patients With Heart Failure: JACC State-of-the-Art Review: https://doi.org/10.1016/j.jacc.2019.12.059",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-059",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In an experimental animal, erythrocytes and vascular endothelium lose UT-B-mediated urea transport in the medullary circulation while collecting duct urea channels remain intact. Which physiological disturbance is most likely during antidiuresis?",
+      "o": [
+        "Complete failure of proximal glucose reabsorption",
+        "Increased maximal urine osmolality because all urea is trapped in blood",
+        "Inefficient medullary urea trapping and impaired maximal urinary concentration",
+        "Failure of vasopressin synthesis in hypothalamic nuclei"
+      ],
+      "a": 2,
+      "x": "UT-B contributes to vascular and erythrocyte urea exchange. Its loss disrupts countercurrent solute handling, reducing the ability to sustain the medullary osmotic gradient.",
+      "w": [
+        "UT-B is not a sodium-glucose cotransporter.",
+        "Disrupted vascular exchange favors ineffective medullary urea retention rather than improving conservation.",
+        "The specified defect is peripheral urea transport, not hormonal production."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Urea and Ammonia Metabolism and the Control of Renal Nitrogen Excretion: https://pmc.ncbi.nlm.nih.gov/articles/PMC4527031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-060",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A person has low dietary protein intake over a prolonged period. Kidney filtration and vasopressin responsiveness remain intact, but maximum urine concentrating ability falls. Which physiological change contributes directly to the defect?",
+      "o": [
+        "Increased active salt transport by thin ascending limbs",
+        "Loss of cortical AQP2 due solely to low serum vasopressin",
+        "Reduced availability of urea for the inner medullary osmotic gradient",
+        "Increased filtration of albumin from dietary protein restriction"
+      ],
+      "a": 2,
+      "x": "Protein intake supplies nitrogen for urea synthesis. Less urea delivery limits the urea component of inner medullary hypertonicity even with intact water permeability.",
+      "w": [
+        "These thin segments do not supply the principal active NKCC2-mediated gradient.",
+        "Responsiveness to vasopressin is intact, and dietary protein deficiency affects medullary solute availability.",
+        "The scenario stipulates preserved kidney function and this is not the main mechanism of reduced concentrating ability."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Urea and Ammonia Metabolism and the Control of Renal Nitrogen Excretion: https://pmc.ncbi.nlm.nih.gov/articles/PMC4527031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-061",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a chronic water-loading experiment with a fixed vasopressin infusion, collecting duct cells initially have 100 arbitrary units of total AQP2, of which 60% is apical. Several days later they have only 40 units, of which 75% is apical. Assuming unchanged water permeability per channel and a fixed osmotic gradient, how does apical AQP2-dependent permeability change?",
+      "o": [
+        "Rises by 25%",
+        "Falls by 60%",
+        "Falls by approximately 50%",
+        "Remains unchanged"
+      ],
+      "a": 2,
+      "x": "Initially the apical pool is 100 × 0.60 = 60 units. Later it is 40 × 0.75 = 30 units. Absolute apical abundance, not the proportion of channels at the surface, determines the stipulated AQP2-dependent permeability. Downregulation of AQP2 can contribute to escape from sustained antidiuresis.",
+      "w": [
+        "This compares percentages at the surface and neglects the reduced total channel pool.",
+        "This uses the reduction of total AQP2 without accounting for the increased apical fraction.",
+        "The absolute number of apical channels falls despite the increased proportion at the surface."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Knepper, Long-term regulation of urinary concentrating capacity. https://doi.org/10.1152/ajprenal.1998.275.3.F332",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-062",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with renal medullary damage has urine osmolality near that of plasma despite a strong endogenous vasopressin stimulus. In isolated collecting duct cells, the normal water permeability response to vasopressin is preserved. Which conclusion best explains the whole-kidney defect?",
+      "o": [
+        "The V2 receptor cannot signal to AQP2 under any condition",
+        "An insufficient medullary osmotic gradient prevents effective water reabsorption",
+        "Absence of vasopressin release",
+        "Failure to filter sodium prevents water entry into proximal tubules"
+      ],
+      "a": 1,
+      "x": "Intact water channels allow passive movement only if an appropriate driving gradient exists. Medullary disruption can impair concentration despite responsive ducts.",
+      "w": [
+        "Normal isolated-cell water response argues against intrinsic V2 signaling failure.",
+        "The scenario states a strong endogenous hormone stimulus.",
+        "Filtration and proximal sodium entry do not explain intact duct permeability with poor medullary concentration."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Mammalian urine concentration: a review of renal medullary architecture and membrane transporters: https://pmc.ncbi.nlm.nih.gov/articles/PMC6186196/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-063",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a long juxtamedullary loop, a freely filtered solute is actively reclaimed in the thick ascending limb and is accumulated in the outer medullary interstitium. Which action of ascending vasa recta helps retrieve the water added to the interstitium without excessive axial solute loss?",
+      "o": [
+        "Active NKCC2-mediated transport in the capillary endothelium generates the whole gradient",
+        "Net uptake of water while exchanging solutes with descending vascular limbs",
+        "A broadly impermeable capillary wall isolates the medulla from blood",
+        "Equal water and solute transfer in both directions so no net medullary water leaves"
+      ],
+      "a": 1,
+      "x": "Ascending vasa recta return reabsorbed water toward cortex while diffusional exchange limits removal of medullary solute. The hairpin arrangement preserves, rather than creates, the gradient.",
+      "w": [
+        "The main active NaCl transport occurs in TAL epithelia, not through a vascular multiplier pump.",
+        "Exchange of water and solutes through vasa recta is central to their physiological role.",
+        "Water reabsorbed from tubules must be carried out by the circulation."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Mammalian urine concentration: a review of renal medullary architecture and membrane transporters: https://pmc.ncbi.nlm.nih.gov/articles/PMC6186196/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-064",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A subject excretes 900 mOsm during a day of water deprivation. During the first 12 hours urine osmolality is 600 mOsm/kg and volume is 0.6 L. During the second 12 hours urine osmolality averages 1200 mOsm/kg. Assume each volume equals the mass of urine water in kg. What was the total 24-hour urine volume?",
+      "o": [
+        "0.90 L",
+        "1.05 L",
+        "1.5 L",
+        "0.75 L"
+      ],
+      "a": 1,
+      "x": "First-period osmoles = 600×0.6 = 360 mOsm. The remaining 540 mOsm at 1200 mOsm/kg require 0.45 L; total urine volume is 1.05 L.",
+      "w": [
+        "This incorrectly averages the two periods without accounting for the measured first-period volume and its osmole excretion.",
+        "This assumes all osmoles were excreted at the lower first-period osmolality.",
+        "This incorrectly places all 900 mOsm at the second-period osmolality."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Mammalian urine concentration: a review of renal medullary architecture and membrane transporters: https://pmc.ncbi.nlm.nih.gov/articles/PMC6186196/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-065",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a monitored patient receiving an aquaretic V2 antagonist, urine volume rises, but the 24-hour excretion of sodium and potassium changes minimally. Which change distinguishes this response from an osmotic diuresis caused by massive glucosuria?",
+      "o": [
+        "A substantially greater filtered glucose load without a change in water handling",
+        "Active reversal of water flux through AQP2",
+        "Direct inhibition of NCC and large natriuresis",
+        "Increased electrolyte-free water excretion without a large increase in urinary solute load"
+      ],
+      "a": 3,
+      "x": "V2 antagonism reduces collecting duct water permeability and permits water excretion without requiring additional urinary osmoles. Glucosuria raises urinary solute load.",
+      "w": [
+        "This characterizes hyperglycemic osmotic diuresis instead.",
+        "Aquaporins mediate passive flow, not active water secretion.",
+        "A V2 antagonist does not primarily act as a thiazide-type salt transporter blocker."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Renal water transport in health and disease: https://pmc.ncbi.nlm.nih.gov/articles/PMC9338902/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-066",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with near-static renal function has 4 L/day of intake and 1 L/day of nonrenal pure-water loss. Daily urinary solute excretion is 720 mOsm and urine osmolality is 240 mOsm/kg. If intake abruptly falls to 2.5 L/day while nonrenal loss and osmole excretion remain fixed, which urine concentration would be required for neutral daily water balance? Ignore metabolic water and density differences.",
+      "o": [
+        "240 mOsm/kg",
+        "720 mOsm/kg",
+        "288 mOsm/kg",
+        "480 mOsm/kg"
+      ],
+      "a": 3,
+      "x": "Renal water available for neutral balance becomes 2.5−1=1.5 L/day. Excreting 720 mOsm in that volume requires 480 mOsm/kg, twice the previous urine concentration.",
+      "w": [
+        "This preserves the old urinary volume of 3 L/day and would cause negative water balance.",
+        "This assumes 1 L urine volume but the allowed renal loss is 1.5 L/day.",
+        "This divides the solute load by total intake, neglecting nonrenal water loss."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Mammalian urine concentration: a review of renal medullary architecture and membrane transporters: https://pmc.ncbi.nlm.nih.gov/articles/PMC6186196/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-067",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Tubular fluid leaving the cortex of an antidiuretic kidney is nearly iso-osmotic to plasma. A collecting duct passes deep into a progressively hypertonic medulla. Why can this fluid continue to lose water below the cortex?",
+      "o": [
+        "Cortical fluid becomes progressively diluted because medullary interstitium is hypotonic",
+        "Successive equilibration with higher interstitial osmolalities maintains a local gradient",
+        "Collecting duct cells actively pump water into the interstitium at depth",
+        "High medullary hydrostatic pressure is the sole force expelling water from the lumen"
+      ],
+      "a": 1,
+      "x": "The axial gradient allows repeated osmotic extraction as duct fluid passes deeper, provided water permeability is adequate.",
+      "w": [
+        "Medullary interstitium becomes hypertonic toward the papilla during antidiuresis.",
+        "Water transport is passive; no active water pump is necessary.",
+        "The main driving force is the corticomedullary effective osmotic gradient."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Mammalian urine concentration: a review of renal medullary architecture and membrane transporters: https://pmc.ncbi.nlm.nih.gov/articles/PMC6186196/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-068",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A model of the inner medulla has bath fluid and collecting duct luminal fluid of equal total measured osmolality, but bath osmoles are dominated by a freely permeable solute and luminal osmoles by a nonpermeating solute. The membrane is permeable to water, and hydrostatic pressure is equal. Initially, what happens to water movement?",
+      "o": [
+        "Water movement requires ATP hydrolysis in the membrane",
+        "Water tends to enter the lumen because the effective luminal osmotic force is higher",
+        "Water cannot move because both measured osmolalities are equal",
+        "Water leaves the lumen solely because the bath has the same total osmolality"
+      ],
+      "a": 1,
+      "x": "Equal total osmolality does not guarantee equal tonicity. The nonpermeating luminal solute exerts a greater sustained osmotic effect than the freely permeating bath solute.",
+      "w": [
+        "Water follows passive chemical-potential gradients in this model.",
+        "Effective osmotic gradients depend on solute permeability and reflection coefficients, not just total osmolality.",
+        "Identical total osmolality cannot by itself establish outward water flux."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Mammalian urine concentration: a review of renal medullary architecture and membrane transporters: https://pmc.ncbi.nlm.nih.gov/articles/PMC6186196/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-069",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In an experiment with isolated inner medullary collecting ducts, exposure to hypertonicity for several days increases intracellular organic osmolytes. Why is this adaptation useful?",
+      "o": [
+        "It restores cellular water balance while minimizing damage caused by excessive intracellular inorganic ion concentration",
+        "It eliminates the corticomedullary extracellular osmotic gradient",
+        "It prevents inward diffusion of all water by irreversibly closing aquaporins",
+        "It expands the glomerular filtration surface"
+      ],
+      "a": 0,
+      "x": "Medullary cells adapt to sustained extracellular hypertonicity by accumulating compatible organic osmolytes, supporting cell volume and macromolecular function.",
+      "w": [
+        "The intracellular adaptation does not require destruction of the extracellular gradient.",
+        "Organic osmolytes help maintain water balance rather than permanently abolishing water permeability.",
+        "The adaptation occurs in medullary epithelial cells and does not directly increase glomerular area."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Garcia-Perez and Burg, Renal medullary organic osmolytes: https://pubmed.ncbi.nlm.nih.gov/1924548/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-070",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A microperfusion study compares cortical and terminal inner medullary collecting duct segments at the same urea gradient in an antidiuretic kidney. Which difference in epithelial transport is expected?",
+      "o": [
+        "Identical regulated urea permeability in every collecting duct segment",
+        "Higher regulated urea permeability in the terminal inner medullary duct",
+        "Higher urea permeability in cortical collecting ducts because AQP2 transports urea",
+        "Obligatory active secretion of urea in the terminal IMCD through NKCC2"
+      ],
+      "a": 1,
+      "x": "The terminal IMCD expresses urea transport pathways such as UT-A1 and UT-A3 which support medullary urea recycling. Cortical segments have much lower urea permeability.",
+      "w": [
+        "Permeability is strongly segment dependent.",
+        "AQP2 mainly conducts water; the cortical duct lacks the same regulated urea transport capacity.",
+        "NKCC2 is a TAL transporter and urea recycling is not mediated by its stoichiometry."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Urea and Ammonia Metabolism and the Control of Renal Nitrogen Excretion: https://pmc.ncbi.nlm.nih.gov/articles/PMC4527031/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-071",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a study of native granular cells, a brief secretory stimulus rapidly increases active renin in the perfusate but has little immediate effect on prorenin release. What distinction best explains this temporal pattern?",
+      "o": [
+        "Prorenin has no association with renal renin synthesis",
+        "Active renin arises entirely from extracellular conversion of released prorenin during the acute response",
+        "Prorenin is stored for acute release whereas mature renin is only synthesized after stimulation",
+        "Active renin is stored for regulated exocytosis, whereas much prorenin follows a constitutive pathway"
+      ],
+      "a": 3,
+      "x": "Granular cells process renin in secretory vesicles and release active enzyme in response to acute stimuli. Constitutively released prorenin reflects biosynthesis rather than acute granule exocytosis.",
+      "w": [
+        "Prorenin is the precursor from which active renin is produced.",
+        "Native granular cells already store processed active renin, accounting for immediate stimulated release.",
+        "This reverses the usual regulated and constitutive secretion pathways."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Prorenin anno 2008: https://pmc.ncbi.nlm.nih.gov/articles/PMC2374880/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-072",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A microperfused juxtaglomerular apparatus is exposed to a marked increase in macula densa luminal NaCl. The afferent arteriole is treated with a selective adenosine A1 receptor antagonist, with the sensor preserved. Which response is most likely attenuated?",
+      "o": [
+        "Afferent arteriolar constriction and the associated fall in single-nephron GFR",
+        "Release of vasopressin from the posterior pituitary",
+        "Direct sodium uptake by NCC downstream in the early DCT",
+        "Myogenic contraction triggered by direct stretch of the vessel wall"
+      ],
+      "a": 0,
+      "x": "Macula densa NaCl signaling includes ATP-derived adenosine activating A1 receptors to increase afferent resistance. Blocking A1 blunts that feedback response.",
+      "w": [
+        "An isolated JGA preparation does not involve central antidiuretic hormone release.",
+        "The specified receptor blockade is vascular and does not target epithelial NCC directly.",
+        "This response uses direct vascular mechanosensing and is distinct from the macula densa A1-dependent signal."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Adenosine and Kidney Function: https://doi.org/10.1152/physrev.00031.2005",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-073",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During low NaCl delivery to the macula densa, local cyclooxygenase activity is selectively inhibited. Arterial stretch and adrenergic stimulation of granular cells are maintained. Which response is directly blunted?",
+      "o": [
+        "AQP2 trafficking through V2 receptors",
+        "A1 receptor-mediated afferent constriction driven by high NaCl",
+        "Direct β1 stimulation from intact sympathetic fibers",
+        "Prostaglandin-mediated renin release"
+      ],
+      "a": 3,
+      "x": "Low macula densa salt can stimulate COX-2-dependent PGE2 generation, activating renin release through prostaglandin receptors and cAMP.",
+      "w": [
+        "These are collecting duct water transport pathways rather than local renin signaling.",
+        "This is a distinct high-NaCl feedback pathway and is not the specified low-salt renin signal.",
+        "The experimental intervention primarily targets local eicosanoid synthesis, not adrenergic receptors."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Physiology and Pathophysiology of the Intrarenal Renin-Angiotensin System: An Update: https://pmc.ncbi.nlm.nih.gov/articles/PMC5373463/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-074",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Granular cells isolated from a kidney are exposed to a calcium ionophore. Their intracellular calcium rises without a change in macula densa delivery, perfusion pressure or adrenergic stimulation. Which response is characteristic of renin secretory physiology?",
+      "o": [
+        "Renin release decreases through inhibition of cAMP-dependent signaling",
+        "Aldosterone synthase is directly activated in the granular cell",
+        "Renin exocytosis rises simply because cytosolic calcium rises",
+        "Renin release is unrelated to cytosolic calcium at any concentration"
+      ],
+      "a": 0,
+      "x": "Renin cells show the calcium paradox: increased intracellular calcium suppresses cAMP-dependent renin release, including through calcium-sensitive adenylyl cyclase regulation.",
+      "w": [
+        "Aldosterone is synthesized in adrenal glomerulosa cells, not renal granular cells.",
+        "Many secretory cells behave this way, but granular cells show a distinctive inhibitory calcium response.",
+        "Calcium is an important modulator of renin release."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Physiology of Kidney Renin: https://doi.org/10.1152/physrev.00011.2009",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-075",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Macula densa cells are perfused with normal luminal NaCl, while a selective luminal inhibitor blocks their NKCC2. Renal blood pressure and sympathetic tone are clamped. How is the macula densa signal likely to change?",
+      "o": [
+        "It abolishes direct arterial stretch sensing by neighboring granular cells",
+        "It activates NCC-mediated high-salt sensing in macula densa cells",
+        "It resembles increased NaCl uptake because ionic concentrations remain high",
+        "It resembles reduced salt delivery despite preserved luminal salt concentration"
+      ],
+      "a": 3,
+      "x": "Chemical sensing requires apical NKCC2-mediated entry. Inhibition reduces the intracellular signal associated with salt delivery and may favor renin release.",
+      "w": [
+        "Arterial pressure sensing is a separate renin control mechanism.",
+        "NKCC2 is the primary macula densa apical sensor, not NCC.",
+        "Sensor uptake is inhibited, so luminal concentration alone does not ensure a normal intracellular signal."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Thick Ascending Limb of the Loop of Henle: https://pmc.ncbi.nlm.nih.gov/articles/PMC4220766/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-076",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A researcher increases endothelial and macula densa nitric oxide production during a controlled tubuloglomerular feedback experiment. Other local mediators remain present and pressure is held stable. Which effect on the constrictor feedback response is expected?",
+      "o": [
+        "Amplification of constriction by direct NO activation of smooth muscle contraction",
+        "Complete loss of the NaCl sensor via irreversible NKCC2 blockade",
+        "Increased renin release due solely to lower systemic pressure",
+        "Attenuation of afferent arteriolar constriction to increased macula densa NaCl"
+      ],
+      "a": 3,
+      "x": "NO ordinarily modulates and restrains the vasoconstrictor component of tubuloglomerular feedback, allowing adjustment of feedback sensitivity.",
+      "w": [
+        "Nitric oxide usually facilitates vascular relaxation rather than augmenting contraction.",
+        "NO modulation does not imply permanent destruction of macula densa transport.",
+        "Systemic pressure is clamped in this local model; the change being tested is feedback sensitivity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Nitric oxide modulates and adenosine mediates the tubuloglomerular feedback mechanism: https://pubmed.ncbi.nlm.nih.gov/12354167/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-077",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a micropuncture experiment, increased tubular flow at the macula densa initially reduces single-nephron GFR. After prolonged exposure to the high flow, a stepwise flow-response curve retains its negative slope but its midpoint occurs at a higher flow rate. Which physiological interpretation best fits the new curve?",
+      "o": [
+        "Loss of all tubuloglomerular feedback signaling",
+        "Increased sensitivity at an unchanged tubular-flow set point",
+        "Reversal of tubuloglomerular feedback into positive feedback",
+        "Tubuloglomerular feedback has reset around a higher distal delivery"
+      ],
+      "a": 3,
+      "x": "Prolonged increases in distal tubular load can reset the feedback relation toward higher flow; short-term negative feedback around the new operating point persists. Macula densa nitric oxide contributes to this adaptation.",
+      "w": [
+        "Complete loss of feedback would flatten the response curve instead of preserving its negative slope.",
+        "A sensitivity change alone modifies the slope or response magnitude, not necessarily the measured shift of the midpoint.",
+        "The negative relation remains, so increased flow still tends to suppress filtration relative to the reset point."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Mechanisms of renal blood flow autoregulation: dynamics and contributions. https://doi.org/10.1152/ajpregu.00332.2006",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-078",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A renal arteriole is microperfused with a constant luminal pressure. Macula densa NaCl and nerve stimulation are unchanged, and a selective phosphodiesterase inhibitor increases cAMP within granular cells. Which secretory response is anticipated?",
+      "o": [
+        "Increased conversion of renin to angiotensin I inside the granule",
+        "Decreased renin release because cAMP inhibits granule fusion",
+        "Increased renin release",
+        "Increased aldosterone release from granular cells"
+      ],
+      "a": 2,
+      "x": "Intracellular cAMP is a principal positive regulator of renin secretion. Reduced cAMP degradation favors release even when the other major control inputs are fixed.",
+      "w": [
+        "Renin cleaves extracellular angiotensinogen; renin is not a substrate converted into angiotensin I.",
+        "In juxtaglomerular cells cAMP normally promotes rather than suppresses renin release.",
+        "Aldosterone is produced in adrenal zona glomerulosa."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Physiology of Kidney Renin: https://doi.org/10.1152/physrev.00011.2009",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-079",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A perfusion experiment raises medullary blood flow and renal interstitial hydrostatic pressure while holding GFR and measured circulating hormone concentrations stable. Sodium excretion increases. Which proximal response is a recognized contributor to this pressure natriuresis?",
+      "o": [
+        "Reduced proximal reabsorption mediated partly by altered interstitial forces and transporter regulation",
+        "Increased filtration of sodium at the glomerulus as the sole contributor",
+        "Increased aldosterone-driven ENaC abundance as the main natriuretic action",
+        "Increased proximal uptake driven by a fall in interstitial hydrostatic pressure"
+      ],
+      "a": 0,
+      "x": "Higher interstitial pressure and local mediators can reduce proximal sodium and water reclamation, including changes in NHE3 localization, allowing natriuresis at stable GFR.",
+      "w": [
+        "GFR is fixed, so higher excretion must reflect a change in tubular handling if plasma sodium is stable.",
+        "Stimulation of distal ENaC favors sodium reabsorption and opposes natriuresis.",
+        "The measured pressure rises, rather than falls; the net proximal response in pressure natriuresis favors decreased reabsorption."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Pressure natriuresis and the renal control of arterial blood pressure: https://pmc.ncbi.nlm.nih.gov/articles/PMC4198007/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-080",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A kidney has a GFR of 100 mL/min and plasma sodium of 140 mmol/L. It excretes 0.14 mmol/min of sodium. After a pressure intervention with unchanged filtration, sodium excretion doubles. What is the change in fraction of filtered sodium reabsorbed?",
+      "o": [
+        "From 99% to 97%",
+        "From 99% to 98%",
+        "From 98% to 96%",
+        "It remains 99% because filtration is unchanged"
+      ],
+      "a": 1,
+      "x": "Filtered load is 14 mmol/min. The initial excreted fraction is 1%; doubling it gives 2%, so the reabsorbed fraction falls by one percentage point.",
+      "w": [
+        "A fall to 97% would imply a threefold increase in excreted fraction.",
+        "The starting excreted fraction is 1%, not 2%.",
+        "A higher excretion at constant filtered load requires less fractional reabsorption."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Pressure natriuresis and the renal control of arterial blood pressure: https://pmc.ncbi.nlm.nih.gov/articles/PMC4198007/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-081",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Equal amounts of catalytically active renin are added to two reaction tubes initially free of angiotensin peptides. Tube X contains angiotensinogen and a functioning ACE enzyme. Tube Y contains the same substrates plus an ACE inhibitor. Which product pattern should distinguish Y from X when incubations are stopped early?",
+      "o": [
+        "More angiotensin II is formed in tube Y because ACE activity is inhibited",
+        "Angiotensinogen is converted directly into aldosterone in tube Y",
+        "Angiotensin I accumulates relative to angiotensin II in tube Y",
+        "Both angiotensin I and angiotensin II are absent in tube Y"
+      ],
+      "a": 2,
+      "x": "Renin liberates the decapeptide angiotensin I from angiotensinogen. Blocking downstream ACE restrains conversion of angiotensin I to angiotensin II without directly preventing renin catalysis.",
+      "w": [
+        "ACE inhibition diminishes the principal conversion of angiotensin I to II.",
+        "Steroid synthesis occurs in adrenal cells through separate enzymatic pathways, absent from this reaction.",
+        "Direct renin catalysis remains intact, allowing angiotensin I generation."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Physiology of Kidney Renin: https://doi.org/10.1152/physrev.00011.2009",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-082",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A severe unilateral renal artery narrowing reduces perfusion pressure specifically distal to the lesion. Systemic arterial pressure subsequently rises. The unaffected kidney receives this higher pressure while the stenosed kidney remains underperfused. Which renal response most directly supports sodium removal from the unaffected kidney?",
+      "o": [
+        "Increased renin release through reduced perfusion of the unaffected kidney",
+        "Blockade of all macula densa feedback by angiotensin II",
+        "Pressure natriuresis from reduced tubular sodium reclamation",
+        "GFR must fall to zero before natriuresis begins"
+      ],
+      "a": 2,
+      "x": "The contralateral kidney experiences higher perfusion pressure and responds by increasing sodium excretion, helping offset sodium retention driven by the underperfused kidney.",
+      "w": [
+        "The unaffected kidney receives higher pressure and is not the ischemic source of renin.",
+        "Angiotensin signaling does not necessarily abolish feedback in the contralateral kidney.",
+        "Natriuresis can occur with preserved filtration and reduced tubular reabsorption."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Pressure natriuresis and the renal control of arterial blood pressure: https://pmc.ncbi.nlm.nih.gov/articles/PMC4198007/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-083",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has reduced effective arterial circulating volume. An experimental renal vasodilator restores the stretch stimulus at the preglomerular granular cell without changing NaCl delivery or sympathetic input. Which immediate direct signal to renin release is reduced?",
+      "o": [
+        "All aldosterone release independently of potassium",
+        "β1-adrenergic activation in granular cells",
+        "Intrarenal vascular baroreceptor stimulus due to low afferent pressure",
+        "Macula densa chloride-dependent stimulation"
+      ],
+      "a": 2,
+      "x": "Restoring the pressure/stretch signal suppresses the contribution of afferent arteriolar underfilling to renin release; other independent stimuli remain.",
+      "w": [
+        "The direct manipulated sensor affects renal renin; adrenal potassium sensing remains separate.",
+        "Sympathetic input is clamped in this experiment.",
+        "Distal NaCl delivery is explicitly unchanged."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Physiology of Kidney Renin: https://doi.org/10.1152/physrev.00011.2009",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-084",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A preparation shows increased macula densa chloride uptake together with decreased granular-cell renin output. The researcher adds a selective inhibitor of extracellular ATP breakdown to adenosine while leaving chloride sensing intact. Which finding would support a purinergic contribution to this response?",
+      "o": [
+        "Complete loss of chloride uptake despite an intact NKCC2 pathway",
+        "Selective blockade of V2-mediated water permeability with no effect on renin",
+        "Less A1-dependent inhibition of granular-cell renin despite maintained chloride uptake",
+        "Increased clearance of renin from the perfusate by glomerular filtration"
+      ],
+      "a": 2,
+      "x": "Extracellular conversion of ATP to adenosine participates in the high-salt signal. Less adenosine can attenuate its A1-mediated inhibitory influence on renin.",
+      "w": [
+        "The manipulated extracellular enzyme acts downstream of chloride entry.",
+        "V2 signaling is unrelated to the described ATP-adenosine transformation.",
+        "This is an isolated signaling experiment, not whole-kidney renin clearance."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Adenosine and Kidney Function: https://doi.org/10.1152/physrev.00031.2005",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-085",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In an apical proximal tubular membrane-vesicle experiment, intracellular lactate is raised while luminal urate concentration and URAT1 abundance remain fixed. What immediate effect is most consistent with URAT1 exchange physiology?",
+      "o": [
+        "Increased uptake of luminal urate driven by outward lactate exchange",
+        "Increased urate uptake through direct ATP consumption at URAT1",
+        "No change because URAT1 transports urate but never other anions",
+        "Decreased urate uptake because URAT1 cotransports lactate inward with urate"
+      ],
+      "a": 0,
+      "x": "URAT1 functions as a urate–anion exchanger. Increasing an appropriate intracellular counter-ion such as lactate can trans-stimulate urate uptake across the apical membrane.",
+      "w": [
+        "Urate exchange derives its driving force from counter-ion gradients rather than ATP hydrolysis by the carrier.",
+        "The exchanger accepts appropriate counter-ions, allowing trans-stimulation.",
+        "The transport mechanism is exchange rather than inward cotransport of both anions."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Urate Transport in Health and Disease: https://pmc.ncbi.nlm.nih.gov/articles/PMC8678298/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-086",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two patients have loss of distinct proximal urate carriers: patient A lacks an apical urate uptake exchanger and patient B lacks the principal basolateral urate exporter into blood. Which net effect is common to both mutations?",
+      "o": [
+        "Identical intracellular urate accumulation in both defects",
+        "Increased urate synthesis by proximal Na+/K+-ATPase",
+        "Increased fractional urate excretion because transcellular reabsorption is interrupted",
+        "Decreased fractional urate excretion because secretion is interrupted"
+      ],
+      "a": 2,
+      "x": "Both luminal entry and basolateral exit are required for reabsorption into blood. Loss of either reduces net urate reclamation despite the differing membrane targets.",
+      "w": [
+        "Apical entry loss and basolateral exit loss can have opposite effects on intracellular urate.",
+        "Urate synthesis is metabolic and not performed by the sodium pump.",
+        "The specified carriers mediate reabsorption, not the principal secretory direction."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Urate Transporters in the Kidney: What Clinicians Need to Know: https://pmc.ncbi.nlm.nih.gov/articles/PMC8267069/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-087",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A competitive inhibitor of proximal basolateral organic anion uptake is given with a drug that is normally filtered and actively secreted by the kidney. The freely filterable fraction and GFR do not change. Which pharmacokinetic effect is likely?",
+      "o": [
+        "Increased clearance because the luminal secretion gradient rises",
+        "Increased clearance because all secreted drug becomes protein bound",
+        "Decreased renal clearance of the drug toward its filtration clearance",
+        "A near-zero clearance because glomerular filtration is inhibited"
+      ],
+      "a": 2,
+      "x": "Blocking basolateral uptake reduces secretion while filtration continues, reducing total renal clearance.",
+      "w": [
+        "Reduced uptake into epithelial cells generally reduces available substrate for luminal secretion.",
+        "Increased protein binding would reduce free filtration and is not a stated effect.",
+        "The scenario explicitly preserves filtration and free fraction."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Handling of Drugs, Metabolites, and Uremic Toxins by Kidney Proximal Tubule Drug Transporters: https://pmc.ncbi.nlm.nih.gov/articles/PMC4633783/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-088",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A proximal tubular cell expresses an apical MATE transporter and a basolateral organic cation uptake carrier. Which intervention most directly reduces secretion of a substrate that depends on apical H+/organic cation exchange, if other gradients remain fixed?",
+      "o": [
+        "Increasing passive glomerular filtration of creatinine",
+        "Increasing distal collecting duct AQP2 abundance",
+        "Alkalinizing the lumen enough to decrease the inward proton electrochemical gradient",
+        "Acidifying the lumen while all other driving forces are unchanged"
+      ],
+      "a": 2,
+      "x": "MATE-mediated cation exit is coupled to inward H+ transport. Reduced availability of the inward proton driving force can decrease apical drug secretion.",
+      "w": [
+        "This does not directly alter the proton-coupled transport gradient.",
+        "The target is proximal cation secretion, not distal water permeability.",
+        "That increases the inward proton gradient and can support rather than blunt cation export."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Handling of Drugs, Metabolites, and Uremic Toxins by Kidney Proximal Tubule Drug Transporters: https://pmc.ncbi.nlm.nih.gov/articles/PMC4633783/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-089",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An inherited transporter defect causes selective neutral aminoaciduria without substantial dibasic aminoaciduria, glucose loss or bicarbonaturia. Which mechanism best localizes this pattern?",
+      "o": [
+        "Loss of all proximal Na+/K+-ATPase activity",
+        "Isolated loss of rBAT-associated cystine and dibasic amino acid transport",
+        "Selective impairment of neutral amino acid reabsorption in the proximal tubule",
+        "Defective chloride exchange through collecting duct pendrin"
+      ],
+      "a": 2,
+      "x": "Distinct amino acid carriers reclaim different substrate classes. Isolated neutral aminoaciduria suggests a transporter-specific lesion, as in Hartnup physiology, rather than general proximal injury.",
+      "w": [
+        "Broad pump failure would affect many sodium-dependent solute reabsorptive pathways.",
+        "That selectively affects a different amino acid group.",
+        "Pendrin controls distal chloride and bicarbonate transport, not amino acid uptake."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "The Genetics of Heteromeric Amino Acid Transporters: https://doi.org/10.1152/physiol.00051.2004",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-090",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has total plasma magnesium of 0.5 mmol/L; 70% is ultrafilterable. GFR is 100 mL/min and urinary magnesium excretion is 4.2 µmol/min. What fraction of the ultrafilterable magnesium load is being excreted?",
+      "o": [
+        "8.4%",
+        "30%",
+        "1.2%",
+        "12%"
+      ],
+      "a": 3,
+      "x": "The filtered concentration is 0.35 mmol/L; the filtered load is 35 µmol/min. Fractional excretion is 4.2/35 = 0.12, an inappropriately large fraction in marked hypomagnesemia.",
+      "w": [
+        "This uses total magnesium rather than its stated filterable fraction.",
+        "This is the fraction of plasma magnesium that is not ultrafilterable.",
+        "The ratio of 4.2 to 35 is 0.12 rather than 0.012."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Renal Control of Calcium, Phosphate, and Magnesium Homeostasis: https://pmc.ncbi.nlm.nih.gov/articles/PMC4491294/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-091",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A moderate fall in extracellular magnesium stimulates conservation along the nephron. Which segment is most important for final regulated transcellular magnesium recovery, even though an upstream segment reabsorbs a larger absolute fraction?",
+      "o": [
+        "Glomerular podocytes",
+        "Thin ascending limb",
+        "Collecting duct principal cells",
+        "Distal convoluted tubule"
+      ],
+      "a": 3,
+      "x": "The TAL reabsorbs much magnesium paracellularly, but the DCT adjusts final transcellular uptake and little is recovered beyond it.",
+      "w": [
+        "The glomerulus filters rather than performing the final tubular reabsorptive adjustment.",
+        "This segment is not the major final regulated Mg2+ conservation site.",
+        "These cells primarily regulate final Na+, K+ and water handling."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Renal Control of Calcium, Phosphate, and Magnesium Homeostasis: https://pmc.ncbi.nlm.nih.gov/articles/PMC4491294/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-092",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A freely filtered substance has plasma concentration 0.4 mg/mL and GFR 90 mL/min. Its urinary excretion is 18 mg/min. Tracer measurements show simultaneous secretion of 12 mg/min. What is its gross tubular reabsorptive flux?",
+      "o": [
+        "30 mg/min",
+        "48 mg/min",
+        "12 mg/min",
+        "18 mg/min"
+      ],
+      "a": 0,
+      "x": "Filtered load is 36 mg/min. Excretion = filtered + secreted − reabsorbed, so reabsorbed = 36+12−18 = 30 mg/min.",
+      "w": [
+        "This is total delivery from filtration plus secretion before net removal.",
+        "This is the measured secretory flux, not reabsorption.",
+        "That is the net difference between filtered load and excretion; it ignores secretion."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Renal tubular disorders: https://pmc.ncbi.nlm.nih.gov/articles/PMC4953774/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-093",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A tracer study finds that proximal cells take up glucose normally through their apical sodium-dependent carrier but fail to export it efficiently into peritubular fluid. Which molecular defect fits this pattern?",
+      "o": [
+        "Defective apical amino acid uptake",
+        "Impaired basolateral facilitative glucose transport",
+        "Selective activation of collecting duct ENaC",
+        "Loss of glucose filtration at the glomerulus"
+      ],
+      "a": 1,
+      "x": "Proximal glucose reclamation requires entry through SGLT and basolateral exit through GLUT proteins. A defective exit step limits net transcellular recovery despite preserved entry.",
+      "w": [
+        "That would cause aminoaciduria rather than directly explaining the selective glucose export defect.",
+        "Distal sodium conductance is not the proximal basolateral glucose exit route.",
+        "Glucose has reached the tubule and enters proximal cells normally."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Proximal tubule function and response to acidosis: https://pubmed.ncbi.nlm.nih.gov/23908456/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-094",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with proximal tubular disease loses filtered phosphate despite normal PTH levels. A biopsy shows reduced apical sodium-phosphate cotransporter abundance. Which additional driving mechanism would usually support uptake by the remaining transporters?",
+      "o": [
+        "Direct ATP hydrolysis by each sodium-phosphate cotransporter",
+        "Outward sodium diffusion through ENaC",
+        "The inward sodium gradient maintained by basolateral Na+/K+-ATPase",
+        "The lumen-positive TAL diffusion potential as the sole driving force"
+      ],
+      "a": 2,
+      "x": "Apical Na+-phosphate cotransport is secondary active transport, with energy provided by the sodium gradient ultimately generated by the ATPase.",
+      "w": [
+        "These cotransporters use an ion gradient rather than being primary ATPases.",
+        "The relevant sodium driving gradient is inward at the proximal apical membrane; ENaC is primarily distal.",
+        "Proximal transcellular phosphate uptake is not directly dependent on the TAL voltage."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Regulation and Function of the FGF23/Klotho Endocrine Pathways: https://doi.org/10.1152/physrev.00002.2011",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-095",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with an isolated FGF23-mediated reduction of proximal phosphate transporter expression has preserved GFR and a normal sodium pump. Which change in phosphate transport measurements is most likely?",
+      "o": [
+        "Increased tubular maximum because filtered load is normal",
+        "Complete cessation of phosphate filtration despite intact glomeruli",
+        "Reduced tubular maximum for phosphate reabsorption relative to GFR",
+        "Increased fractional phosphate reabsorption at every plasma concentration"
+      ],
+      "a": 2,
+      "x": "FGF23 downregulates proximal phosphate cotransporters and reduces the kidney's phosphate reabsorptive capacity, allowing inappropriate urinary phosphate loss.",
+      "w": [
+        "Transport capacity depends on transporter abundance, even with preserved filtration.",
+        "FGF23 affects tubular uptake, not directly the filtration of phosphate.",
+        "Loss of transporters lowers rather than raises reabsorptive capacity."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Regulation and Function of the FGF23/Klotho Endocrine Pathways: https://doi.org/10.1152/physrev.00002.2011",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-096",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A freely filtered substance is present in plasma at 4 mmol/L and GFR is 100 mL/min. Isotope studies demonstrate epithelial metabolism of 30 µmol/min from the filtered substance; all other reclaimed substance returns to blood intact. Urinary excretion is 50 µmol/min and no tubular secretion occurs. What amount of intact filtered substance returns to blood each minute?",
+      "o": [
+        "320 µmol/min",
+        "370 µmol/min",
+        "350 µmol/min",
+        "400 µmol/min"
+      ],
+      "a": 0,
+      "x": "Filtered delivery is 400 µmol/min; 50 is excreted and 30 metabolized. The remaining 320 µmol/min returns to blood intact.",
+      "w": [
+        "That subtracts metabolism but omits urinary excretion.",
+        "That subtracts urinary excretion but omits intracellular metabolism.",
+        "This is the gross filtered load, not intact reabsorption to blood."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Renal tubular disorders: https://pmc.ncbi.nlm.nih.gov/articles/PMC4953774/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-097",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with proximal tubular acidification abnormalities has persistent alkaline urine while plasma bicarbonate is experimentally restored to normal. After the infusion stops, plasma bicarbonate falls below the reduced reabsorptive threshold and urine becomes acidic. Which finding best distinguishes this mechanism from a fixed distal hydrogen secretory defect?",
+      "o": [
+        "Persistent urine alkalinity despite a low filtered bicarbonate load",
+        "Urinary acidification remains possible once filtered bicarbonate load falls sufficiently",
+        "Increased proximal bicarbonate recovery above the normal threshold",
+        "Obligatory absence of all filtered bicarbonate at normal plasma concentrations"
+      ],
+      "a": 1,
+      "x": "In proximal RTA, bicarbonate wasting predominates at higher plasma bicarbonate, but intact distal proton secretion can acidify urine at lower levels. Classic distal acidification defects cannot compensate in the same way.",
+      "w": [
+        "That would suggest ongoing distal acidification failure rather than an isolated proximal threshold defect.",
+        "A reduced bicarbonate threshold causes more, not less, bicarbonate loss at restored plasma levels.",
+        "Bicarbonate is freely filtered; the defect is reduced reabsorptive capacity."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Renal tubular disorders: https://pmc.ncbi.nlm.nih.gov/articles/PMC4953774/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-098",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A kidney receives a weak organic acid that is not reabsorbed when ionized but crosses tubular epithelia readily in its protonated form. Filtration is unchanged and secretion is negligible. A research intervention increases urine pH. Which change in urinary handling is expected?",
+      "o": [
+        "Decreased excretion because weak acids become predominantly uncharged in alkaline urine",
+        "Unchanged passive reabsorption because glomerular filtration is unchanged",
+        "Enhanced active secretion through NKCC2",
+        "Increased renal excretion due to reduced passive reabsorption of ionized acid"
+      ],
+      "a": 3,
+      "x": "Alkalinization shifts a weak acid toward the deprotonated ionic form, reducing lipid diffusion and favoring urinary excretion of the solute.",
+      "w": [
+        "Weak acids tend to lose a proton at higher pH and become more ionized.",
+        "Filtration and passive tubular reabsorption are independent processes.",
+        "NKCC2 moves specific inorganic ions rather than this organic weak acid."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Renal tubular disorders: https://pmc.ncbi.nlm.nih.gov/articles/PMC4953774/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-099",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An experimental intervention lowers intracellular alpha-ketoglutarate in proximal tubular cells while maintaining extracellular organic anion concentration, OAT1 abundance, and apical exit pathways. What direct effect on active organic-anion secretion is expected?",
+      "o": [
+        "Loss of glomerular filtration of organic anions",
+        "Increased organic-anion uptake because intracellular alpha-ketoglutarate competitively blocks the external OAT1 site",
+        "Increased apical proton-coupled organic cation export as the direct OAT1 response",
+        "Decreased basolateral organic-anion entry because its exchange gradient is reduced"
+      ],
+      "a": 3,
+      "x": "OAT1 exchanges intracellular dicarboxylate for extracellular organic anions. Alpha-ketoglutarate accumulation is linked to a sodium-dependent dicarboxylate carrier; reducing its availability impairs tertiary active anion uptake.",
+      "w": [
+        "The experimental manipulation affects proximal transporter driving forces, not filtration.",
+        "Intracellular counter-ion availability supports exchange rather than simply inhibiting luminal uptake.",
+        "That describes MATE-type cation secretion, not OAT1-dependent anion exchange."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Emerging Roles of the Human Solute Carrier 22 Family: https://pmc.ncbi.nlm.nih.gov/articles/PMC9488978/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    },
+    {
+      "id": "rt-hard-20261227-100",
+      "s": "Physiology",
+      "t": "Renal physiology and acid-base",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In an experimental proximal tubule, basolateral OCT2-mediated uptake of an organic cation is driven by the negative intracellular potential. An intervention depolarizes that membrane while leaving cation concentrations and the apical MATE gradient unchanged. What is the expected immediate direct effect?",
+      "o": [
+        "Increased glomerular filtration of the cation because of depolarization",
+        "Increased basolateral entry due to the smaller electrical attraction",
+        "Reduced basolateral entry of the organic cation",
+        "Selective loss of apical MATE activity despite unchanged proton driving force"
+      ],
+      "a": 2,
+      "x": "A less negative cell potential reduces the electrical driving force for inward movement of a positively charged substrate through OCT2, limiting the first step in secretion.",
+      "w": [
+        "Tubular membrane potential does not determine the glomerular filtration pressure.",
+        "Depolarization weakens rather than strengthens inward electrical attraction of cations.",
+        "The specified membrane change acts primarily on substrate entry via OCT2, not directly on the apical exchanger."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Handling of Drugs, Metabolites, and Uremic Toxins by Kidney Proximal Tubule Drug Transporters: https://pmc.ncbi.nlm.nih.gov/articles/PMC4633783/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "ChatGPT, original educational draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-27"
+    }
+  ]
+}
