@@ -920,61 +920,135 @@ function syncSubjectPicker(){const selected=String($("subjectFilter").value||"al
 function fillSubjects(){const filter=$("subjectFilter");filter.innerHTML='<option value="all">All subjects</option>';subjects.forEach(s=>{let o=document.createElement("option");o.value=s;o.textContent=s;filter.append(o)})}
 function chooseSubject(s){const selected=String(s||"all").trim();const filter=$("subjectFilter");filter.value=selected;if(filter.value!==selected)filter.value="all";$("topicFilter").value="all";$("exam").value="NEET PG";$("difficulty").value="all";$("search").value="";saved.practicePrefs={...(saved.practicePrefs||{}),subject:filter.value,topic:"all",difficulty:"all"};persist();setView("practice");$("topicBrowser").open=false;$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"})}
 const TOPIC_BLUEPRINT=[{"subject":"Anatomy","topics":["General anatomy and embryology","Upper limb","Lower limb","Thorax","Abdomen and pelvis","Head and neck","Neuroanatomy","Histology and genetics","Cross-sectional and applied anatomy"]},{"subject":"Physiology","topics":["General and cellular physiology","Blood and body fluids","Nerve and muscle","Cardiovascular physiology","Respiratory physiology","Renal physiology and acid-base","Gastrointestinal physiology","Endocrine physiology","Reproductive physiology","Central nervous system and special senses"]},{"subject":"Biochemistry","topics":["Biomolecules and enzymes","Carbohydrate metabolism","Lipid metabolism","Amino acids and protein metabolism","Molecular biology and genetics","Vitamins and minerals","Nutrition","Clinical biochemistry and laboratory interpretation","Heme metabolism and porphyrias"]},{"subject":"Pathology","topics":["Cell injury and adaptation","Inflammation and repair","Hemodynamic disorders","Immunopathology","Neoplasia","Hematology and transfusion medicine","Systemic pathology","Infectious pathology","Molecular pathology and laboratory methods"]},{"subject":"Pharmacology","topics":["General pharmacology and pharmacokinetics","Autonomic nervous system drugs","Cardiovascular and renal drugs","CNS and psychiatric drugs","Antimicrobials","Endocrine and reproductive drugs","Chemotherapy and immunomodulators","Autacoids and inflammation","Toxicology and adverse drug reactions"]},{"subject":"Microbiology","topics":["General microbiology and immunology","Bacteriology","Virology","Mycology","Parasitology","Clinical microbiology and specimen diagnosis","Sterilisation and infection control","Vaccines and immunoprophylaxis"]},{"subject":"Forensic Medicine","topics":["Legal procedures and medical ethics","Identification and forensic anthropology","Injuries and wound interpretation","Violence and sexual offences","Death, postmortem and time since death","Forensic toxicology","Medicolegal aspects of clinical practice"]},{"subject":"Community Medicine","topics":["Epidemiology and study designs","Biostatistics and screening","Communicable diseases","Non-communicable diseases","National health programmes","Maternal and child health","Nutrition and environmental health","Occupational health","Health systems and demography","Immunisation and cold chain"]},{"subject":"ENT","topics":["Ear anatomy and physiology","Hearing loss and audiology","Otitis and ear complications","Vestibular disorders","Nose and paranasal sinuses","Pharynx and tonsils","Larynx and voice","Head and neck disorders","ENT emergencies and instruments"]},{"subject":"Ophthalmology","topics":["Basic optics and refraction","Conjunctiva and cornea","Lens and cataract","Glaucoma","Uvea","Retina and vitreous","Neuro-ophthalmology","Ocular trauma","Paediatric ophthalmology and squint"]},{"subject":"Medicine","topics":["Cardiology","Respiratory medicine","Gastroenterology and hepatology","Nephrology and electrolyte disorders","Endocrinology and metabolism","Neurology","Infectious diseases","Rheumatology and immunology","Hematology and oncology","Emergency and critical care","Dermatologic and multisystem medicine"]},{"subject":"Surgery","topics":["General principles and perioperative care","Wound healing and surgical infections","Trauma and shock","Gastrointestinal surgery","Hepatobiliary and pancreatic surgery","Breast and endocrine surgery","Vascular surgery","Urology","Neurosurgery and thoracic surgery","Transplantation and surgical oncology"]},{"subject":"Obstetrics & Gynaecology","topics":["Maternal physiology and antenatal care","Normal labour and mechanism of delivery","Obstetric complications and emergencies","Hypertensive disorders and medical disorders in pregnancy","Postpartum care and haemorrhage","Contraception and family planning","Menstrual disorders and infertility","Benign gynaecology","Gynaecological malignancy","Reproductive endocrinology and early pregnancy"]},{"subject":"Paediatrics","topics":["Growth and development","Neonatology","Nutrition and deficiency disorders","Immunisation","Paediatric infections","Respiratory and cardiovascular disorders","Gastrointestinal and renal disorders","Neurology and developmental disorders","Haematology and oncology","Paediatric emergencies and genetics"]},{"subject":"Orthopaedics","topics":["Basic science and bone healing","Fractures and dislocations","Upper limb injuries","Lower limb injuries","Spine and spinal disorders","Bone and soft-tissue tumours","Infections and metabolic bone disease","Arthritis and joint replacement","Paediatric orthopaedics","Nerve injuries and rehabilitation"]},{"subject":"Dermatology","topics":["Basic dermatology and lesion morphology","Papulosquamous disorders","Eczema and drug eruptions","Autoimmune blistering and connective tissue disease","Bacterial, viral and fungal infections","Leprosy and tropical dermatoses","Pigmentary and hair disorders","Sexually transmitted infections","Cutaneous malignancy"]},{"subject":"Psychiatry","topics":["Foundations, assessment and classification","Schizophrenia and psychotic disorders","Mood disorders","Anxiety, OCD and trauma-related disorders","Somatic symptom and dissociative disorders","Substance use disorders","Personality and neurodevelopmental disorders","Child and geriatric psychiatry","Psychopharmacology","Psychotherapies and emergencies"]},{"subject":"Anaesthesia","topics":["Pre-anaesthetic assessment and monitoring","Airway management","General anaesthesia","Regional and local anaesthesia","Fluids, blood and transfusion","Pain medicine","Critical care and resuscitation","Anaesthesia for special populations","Complications and patient safety"]},{"subject":"Radiology","topics":["Imaging physics and radiation safety","Chest imaging","Abdominal and gastrointestinal imaging","Neuroradiology","Musculoskeletal imaging","Genitourinary and obstetric imaging","Breast and thyroid imaging","Paediatric imaging","Interventional radiology and contrast reactions"]}];
-// Practice chapter aliases are scoped to their subject; question IDs remain unchanged.
+// Subject-scoped chapter normalization. Raw questions/IDs are never mutated.
 function topicKey(value){return String(value||"").trim().toLowerCase().replace(/[-–_]/g," ").replace(/\s+/g," ");}
-const anatomyTopicGroups={
- "Upper limb":["upper limb","brachial plexus","cubital fossa","shoulder muscles","rotator cuff","shoulder and axilla","axilla","arm muscles","forearm muscles","hand anatomy","carpal tunnel"],
- "Abdomen and pelvis":["abdomen and pelvis","abdominal anatomy","abdomen","pelvis and perineum","pelvis","perineum"],
- "Embryology":["embryology","general embryology","cardiovascular embryology","gastrointestinal embryology"],
- "General anatomy":["general anatomy","general anatomy and embryology"]
+const chapterAliases={
+ "Anatomy":{"Upper limb":["brachial plexus","cubital fossa","shoulder muscles","rotator cuff","shoulder and axilla","axilla","arm muscles","forearm muscles","hand anatomy","carpal tunnel","anterior forearm muscles","posterior forearm muscles","intrinsic hand muscles","pectoral and scapular muscles"],"Abdomen and pelvis":["abdominal anatomy","abdomen","pelvis and perineum","pelvis","perineum"],"Head and neck":["neck triangles","neck muscles","scalene and neck triangle muscles","cranial nerves"]},
+ "Physiology":{"Renal physiology and acid-base":["renal physiology","acid-base physiology"],"Central nervous system and special senses":["neurophysiology","special senses"],"Blood and body fluids":["blood & haemostasis"]},
+ "Biochemistry":{"Vitamins and minerals":["vitamins"],"Amino acids and protein metabolism":["urea cycle"],"Molecular biology and genetics":["molecular biology"]},
+ "Pathology":{"Cell injury and adaptation":["cell injury","cellular adaptation"],"Hematology and transfusion medicine":["haematopathology"],"Systemic pathology":["renal pathology","amyloidosis"]},
+ "Pharmacology":{"Autonomic nervous system drugs":["autonomic pharmacology","autonomic drugs"],"Cardiovascular and renal drugs":["cardiovascular drugs","antihypertensive drugs"]},
+ "Microbiology":{"General microbiology and immunology":["immunology"]},
+ "Forensic Medicine":{"Forensic toxicology":["toxicology"],"Death, postmortem and time since death":["thanatology","postmortem changes"]},
+ "Community Medicine":{"Epidemiology and study designs":["epidemiology"],"Biostatistics and screening":["screening","screening tests"]},
+ "ENT":{"Hearing loss and audiology":["otology"],"Larynx and voice":["larynx","laryngology"]},
+ "Ophthalmology":{"Basic optics and refraction":["optics and refraction"],"Conjunctiva and cornea":["conjunctiva","cornea"],"Uvea":["uvea and uveitis"],"Retina and vitreous":["retina"]},
+ "Medicine":{"Nephrology and electrolyte disorders":["acid-base disorders"],"Endocrinology and metabolism":["endocrinology"],"Emergency and critical care":["emergency medicine"]},
+ "Surgery":{"Breast and endocrine surgery":["thyroid","thyroid surgery","endocrine surgery","breast surgery"],"Trauma and shock":["trauma"],"Hepatobiliary and pancreatic surgery":["hepatobiliary surgery"],"Gastrointestinal surgery":["acute abdomen"]},
+ "Obstetrics & Gynaecology":{"Hypertensive disorders and medical disorders in pregnancy":["hypertensive disorders","hypertensive disorders of pregnancy"],"Gynaecological malignancy":["gynaecologic oncology"],"Reproductive endocrinology and early pregnancy":["early pregnancy"],"Obstetric complications and emergencies":["obstetric emergencies"]},
+ "Paediatrics":{"Respiratory and cardiovascular disorders":["paediatric cardiology","paediatric respiratory medicine"]},
+ "Orthopaedics":{"Fractures and dislocations":["fractures","fracture complications"],"Nerve injuries and rehabilitation":["peripheral nerve injuries"],"Bone and soft-tissue tumours":["bone tumours"],"Upper limb injuries":["wrist injuries"]},
+ "Dermatology":{"Autoimmune blistering and connective tissue disease":["blistering disorders","autoimmune blistering disorders","immunodermatology","vesiculobullous disorders"],"Bacterial, viral and fungal infections":["fungal infections"]},
+ "Psychiatry":{"Anxiety, OCD and trauma-related disorders":["obsessive-compulsive disorder","anxiety disorders"]},
+ "Anaesthesia":{"Regional and local anaesthesia":["local anaesthetics"],"Complications and patient safety":["anaesthetic complications"],"General anaesthesia":["neuromuscular blockers"]},
+ "Radiology":{"Imaging physics and radiation safety":["imaging principles"]}
 };
-// Legacy body-fluid and thermoregulation items share one raw heading. Map only
-// the two actual fluid-compartment items, not the unrelated temperature items.
-const bodyFluidQuestionIds=new Set(["phys-owner100-20261209-0174","phys-owner100-20261209-0175"]);
-// Additive, item-specific chapter access for conservatively classified Anatomy
-// learning objectives. Keep original topic labels and all question IDs intact.
-const anatomyObjectiveAliases=new Map([
- ["histology and genetics",new Set([
-  "owner-pack-anat-pdf-03-029","owner-pack-anat-pdf-03-030","owner-pack-anat-pdf-03-031",
-  "owner-pack-anat-pdf-03-032","owner-pack-anat-pdf-03-075","owner-pack-anat-pdf-03-076",
-  "owner-pack-anat-pdf-03-077","owner-pack-anat-pdf-03-078","owner-pack-anat-pdf-03-079",
-  "owner-pack-anat-pdf-03-080","owner-pack-anat-pdf-03-081","owner-pack-anat-pdf-03-082",
-  "owner-pack-anat-pdf-03-083","owner-pack-anat-pdf-03-084","owner-pack-anat-pdf-03-085"
- ])],
- [topicKey("Cross-sectional and applied anatomy"),new Set([
-  "anat-cv-embryology-pdf-053","anat-abdomen-pdf-060","anat-thorax-pdf-071",
-  "anat-thorax-pdf-077","anat-neuro-pdf-076","anat-neuro-pdf-092",
-  "anat-gi-bulk-20261211-009"
- ])],
- ["embryology",new Set([
-  "owner-pack-anat-pdf-03-006","owner-pack-anat-pdf-03-007","owner-pack-anat-pdf-03-022",
-  "owner-pack-anat-pdf-03-023","owner-pack-anat-pdf-03-027","owner-pack-anat-pdf-03-028",
-  "owner-pack-anat-pdf-03-049","owner-pack-anat-pdf-03-050","owner-pack-anat-pdf-03-051",
-  "owner-pack-anat-pdf-03-055","owner-pack-anat-pdf-03-056","owner-pack-anat-pdf-03-068",
-  "owner-pack-anat-pdf-03-069","owner-pack-anat-pdf-03-074","owner-pack-anat-pdf-03-087",
-  "owner-pack-anat-pdf-03-089","owner-pack-anat-pdf-03-090","owner-pack-anat-pdf-03-096"
- ])],
-]);
-function matchesPracticeTopic(question,topic){
- const target=topicKey(topic),actual=topicKey(question.t),subject=topicKey(question.s);
- if(target==="all"||target===actual)return true;
- // Parent headings are additive: keep raw labels, saved filters and IDs intact.
- if(subject==="physiology"&&target==="blood and body fluids"){
-  return actual==="blood & haemostasis"||(actual==="body fluids & thermoregulation"&&bodyFluidQuestionIds.has(String(question.id)));
+const chapterById=new Map();
+function assignChapter(subject,chapter,ids){for(const id of ids)chapterById.set(topicKey(subject)+"|"+String(id),chapter);}
+assignChapter("Biochemistry","Carbohydrate metabolism",[3,42]);
+assignChapter("ENT","Head and neck disorders",[13]);
+assignChapter("ENT","Hearing loss and audiology",["draft-0047"]);
+assignChapter("Anaesthesia","General anaesthesia",[17,38]);
+assignChapter("Anatomy","Head and neck",[51,"owner-pack-anat-pdf-01-153"]);
+assignChapter("Anatomy","Neuroanatomy",["owner-pack-anat-pdf-01-161","owner-pack-anat-pdf-01-184"]);
+assignChapter("Pharmacology","CNS and psychiatric drugs",[59]);
+assignChapter("Obstetrics & Gynaecology","Menstrual disorders and infertility",[75]);
+assignChapter("Obstetrics & Gynaecology","Postpartum care and haemorrhage",[10,74]);
+assignChapter("Dermatology","Leprosy and tropical dermatoses",[80]);
+assignChapter("Psychiatry","Anxiety, OCD and trauma-related disorders",[49,83]);
+assignChapter("Radiology","Abdominal and gastrointestinal imaging",["draft-0019"]);
+assignChapter("Radiology","Neuroradiology",["draft-0038"]);
+assignChapter("Ophthalmology","Neuro-ophthalmology",[14,68]);
+const physId=n=>"phys-owner100-20261209-"+String(n).padStart(4,"0");
+assignChapter("Physiology","Nerve and muscle",[78,79,80,81,83].map(physId));
+assignChapter("Physiology","Cardiovascular physiology",[84].map(physId));
+assignChapter("Physiology","General and cellular physiology",[172].map(physId));
+assignChapter("Physiology","Central nervous system and special senses",[173].map(physId));
+assignChapter("Physiology","Blood and body fluids",[174,175].map(physId));
+const mixedAnatomyGroups={
+ "Neuroanatomy":[1,2,34,36,37,38,39,40,91,95],
+ "Head and neck":[3,4,5,33,35,67,92,93,94],
+ "Thorax":[7,8,9,10,24,41,42,43,97,98,99],
+ "Upper limb":[11,12,13,14,57,58,59,60,61,62,63],
+ "Lower limb":[15,16,17,18,64,65,66,100],
+ "Abdomen and pelvis":[19,20,21,25,26,45,46,47,48,51,52,53,54,70,71,72,73,86,88],
+ "Embryology":[6,22,23,27,28,44,49,50,55,56,68,69,74,87,89,90,96],
+ "Histology and genetics":[29,30,31,32,75,76,77,78,79,80,81,82,83,84,85]
+};
+for(const [chapter,ids] of Object.entries(mixedAnatomyGroups))assignChapter("Anatomy",chapter,ids.map(n=>"owner-pack-anat-pdf-03-"+String(n).padStart(3,"0")));
+const healthIndicatorGroups={
+ "Health systems and demography":[1,2,3,4,5,6,23,24,25,26,29,33,34,39,40],
+ "Maternal and child health":[7,8,9,10,35,36],
+ "Epidemiology and study designs":[11,12,13,14,15,27,28,41,42,45,48,49],
+ "Biostatistics and screening":[16,17,18,19,20,21,22,30,31,32,37,38,46,47],
+ "Nutrition and environmental health":[43,44],
+ "Immunisation and cold chain":[50]
+};
+for(const [chapter,ids] of Object.entries(healthIndicatorGroups))assignChapter("Community Medicine",chapter,ids.map(n=>"psm-health-infect-pdf-"+n));
+const canonicalChapterLookup=new Map();
+for(const group of TOPIC_BLUEPRINT){
+ const entries=new Map(group.topics.map(t=>[topicKey(t),t]));
+ for(const [chapter,aliases] of Object.entries(chapterAliases[group.subject]||{}))for(const alias of aliases)entries.set(topicKey(alias),chapter);
+ canonicalChapterLookup.set(topicKey(group.subject),entries);
+}
+function canonicalChapter(subject,topic){
+ return canonicalChapterLookup.get(topicKey(subject))?.get(topicKey(topic))||String(topic||"").trim();
+}
+const primaryChapterCache=new WeakMap();
+function practiceChapter(q){
+ const cached=primaryChapterCache.get(q);
+ if(cached&&cached.raw===q.t&&cached.subject===q.s)return cached.chapter;
+ const chapter=classifyPracticeChapter(q);
+ primaryChapterCache.set(q,{raw:q.t,subject:q.s,chapter});
+ return chapter;
+}
+function classifyPracticeChapter(q){
+ const subject=topicKey(q.s),raw=topicKey(q.t),id=String(q.id);
+ const override=chapterById.get(subject+"|"+id);
+ if(override)return override;
+ if(subject==="anatomy"){
+  if(raw==="general anatomy and embryology"){
+   if(/^(an-gi-012-|an-cv-015-|anat-general-embryology-pdf-|anat-revision-embryology-)/.test(id))return "Embryology";
+   return "General anatomy";
+  }
+  if(raw.includes("embryology"))return "Embryology";
  }
- if(subject==="obstetrics & gynaecology"&&target==="reproductive endocrinology and early pregnancy")return actual==="early pregnancy";
- if(subject==="anatomy"&&target==="embryology"&&actual.includes("embryology"))return true;
- if(subject!=="anatomy")return false;
- if(anatomyObjectiveAliases.get(target)?.has(String(question.id)))return true;
- return Object.entries(anatomyTopicGroups).some(([parent,children])=>topicKey(parent)===target&&children.includes(actual));
+ return canonicalChapter(q.s,q.t);
+}
+const crossSectionalAnatomyIds=new Set(["anat-cv-embryology-pdf-053","anat-abdomen-pdf-060","anat-thorax-pdf-071","anat-thorax-pdf-077","anat-neuro-pdf-076","anat-neuro-pdf-092","anat-gi-bulk-20261211-009"]);
+function matchesPracticeTopic(question,topic){
+ const target=topicKey(topic),primary=topicKey(practiceChapter(question)),subject=topicKey(question.s);
+ if(target==="all"||target===primary)return true;
+ if(subject==="anatomy"&&target==="cross sectional and applied anatomy"&&crossSectionalAnatomyIds.has(String(question.id)))return true;
+ if(subject==="anatomy"&&target==="general anatomy and embryology")return primary==="general anatomy"||primary==="embryology";
+ if(subject==="anatomy"&&(target==="general anatomy"||target==="embryology"))return false;
+ // Keep old saved selections usable, including genuinely mixed legacy bundles.
+ const canonical=topicKey(canonicalChapter(question.s,topic));
+ return target!==canonical?primary===canonical:target===topicKey(question.t) && !TOPIC_BLUEPRINT.some(g=>topicKey(g.subject)===subject&&g.topics.some(t=>topicKey(t)===target));
 }
 function availablePracticeTopics(questions,subject){
  const topics=new Map();
- const add=t=>{let name=String(t||"").trim();if(topicKey(subject)==="anatomy"){if(topicKey(name).includes("embryology")&&topicKey(name)!=="general anatomy and embryology")name="Embryology";if(topicKey(name)==="general anatomy and embryology")name="General anatomy";}if(name&&!topics.has(topicKey(name)))topics.set(topicKey(name),name)};
- const groups=TOPIC_BLUEPRINT.filter(g=>subject==="all"||topicKey(g.subject)===topicKey(subject));
- groups.forEach(g=>g.topics.forEach(t=>{if(questions.some(q=>topicKey(q.s)===topicKey(g.subject)&&matchesPracticeTopic(q,t)))add(t)}));
- questions.forEach(q=>add(q.t));
+ for(const q of questions){
+  if(topicKey(subject)!=="all"&&topicKey(q.s)!==topicKey(subject))continue;
+  const name=practiceChapter(q);
+  if(name&&!topics.has(topicKey(name)))topics.set(topicKey(name),name);
+  if(topicKey(q.s)==="anatomy"&&crossSectionalAnatomyIds.has(String(q.id)))topics.set("cross sectional and applied anatomy","Cross-sectional and applied anatomy");
+ }
  return [...topics.values()].sort((a,b)=>a.localeCompare(b));
+}
+function restoredPracticeTopic(questions,subject,previous,ordered){
+ if(!previous||topicKey(previous)==="all")return "all";
+ const key=topicKey(previous);
+ if(key==="general anatomy and embryology"&&(topicKey(subject)==="anatomy"||topicKey(subject)==="all"))return "General anatomy and embryology";
+ const existing=ordered.find(t=>topicKey(t)===key);
+ if(existing)return existing;
+ const normalized=canonicalChapter(subject,previous);
+ if(topicKey(normalized)!==key)return normalized;
+ const scoped=questions.filter(q=>topicKey(subject)==="all"||topicKey(q.s)===topicKey(subject));
+ const candidates=availablePracticeTopics(scoped.filter(q=>matchesPracticeTopic(q,previous)),subject);
+ if(candidates.length===1&&ordered.includes(candidates[0]))return candidates[0];
+ // Preserve explicit old mixed selections, and the Anatomy blueprint union.
+ return previous;
 }
 function renderTopicBrowser(query=""){
  const host=$("topicBrowserContent");if(!host)return;
@@ -995,20 +1069,22 @@ function renderTopicBrowser(query=""){
 function chooseBlueprintTopic(subject,topic){
  $("subjectFilter").value=subject;
  updateTopicOptions();
- $("topicFilter").value=[...$("topicFilter").options].some(o=>o.value===topic)?topic:"all";
+ updateTopicOptions(topic);
  $("exam").value="NEET PG";$("difficulty").value="all";$("search").value="";
  saved.practicePrefs={...(saved.practicePrefs||{}),subject,topic:$("topicFilter").value,difficulty:"all"};persist();
  $("topicBrowser").open=false;
  setView("practice");
  $("mainPanel").scrollIntoView({behavior:"smooth",block:"start"});
 }
-function updateTopicOptions(){
+function updateTopicOptions(rememberedTopic){
  const subject=String($("subjectFilter").value||"all").trim().toLowerCase();
- const selected=$("topicFilter").value||"all";
+ const selected=rememberedTopic||$("topicFilter").value||"all";
  const eligible=bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&(subject==="all"||topicKey(q.s)===subject));
  const topics=availablePracticeTopics(eligible,subject);
+ const restored=restoredPracticeTopic(eligible,subject,selected,topics);
+ if(restored!=="all"&&!topics.includes(restored))topics.push(restored);
  $("topicFilter").innerHTML='<option value="all">All topics ('+topics.length+')</option>'+topics.map(t=>'<option value="'+esc(t)+'">'+esc(t)+'</option>').join("");
- $("topicFilter").value=topics.find(t=>topicKey(t)===topicKey(selected))||"all";
+ $("topicFilter").value=restored;
 }
 function renderTopicOverview(){
  const subject=String($("subjectFilter").value||"all").trim().toLowerCase();
@@ -1016,7 +1092,7 @@ function renderTopicOverview(){
  const rows=bank.filter(q=>!duplicatePracticeIds.has(String(q.id))&&(subject==="all"||String(q.s||"").trim().toLowerCase()===subject)&&matchesPracticeTopic(q,topic));
  const groupMembers=new Map();
  const subset=collapseReviewedPracticeSelection(rows,groupMembers);
- const topics=[...new Set(rows.map(q=>String(q.t||"").trim()).filter(Boolean))];
+ const topics=availablePracticeTopics(rows,subject);
  // Count a selected objective once even when its historical attempt used a different matching variant.
  const members=q=>groupMembers.get(String(q.id))||[q];
  const attempted=subset.filter(q=>members(q).some(member=>saved.attempts[member.id]!==undefined)).length;
@@ -1039,8 +1115,9 @@ function filterPracticeRows({subject,exam,difficulty,topic,search}){
     const exams=(Array.isArray(x.e)?x.e:[x.e]).map(v=>String(v||"").trim().toLowerCase());
     const examMatch=e==="all"||exams.includes(e);
     const difficultyMatch=d==="all"||String(x.d||"").trim().toLowerCase()===d;
+    if(!subjectMatch||!examMatch||!difficultyMatch)return false;
     const topicMatch=matchesPracticeTopic(x,t);
-    const searchMatch=!q||(String(x.q||"")+" "+String(x.t||"")+" "+String(x.s||"")).toLowerCase().includes(q);
+    const searchMatch=!q||(String(x.q||"")+" "+String(x.t||"")+" "+practiceChapter(x)+" "+String(x.s||"")).toLowerCase().includes(q);
     return subjectMatch&&examMatch&&difficultyMatch&&topicMatch&&searchMatch;
   });
 }
@@ -1074,7 +1151,7 @@ function renderQuestion(){
   return;
  }
  $("practiceChapterSubject").textContent=x.s;
- $("practiceChapterTitle").textContent=x.t;
+ $("practiceChapterTitle").textContent=practiceChapter(x);
  $("practicePosition").textContent=`Question ${index+1} of ${pool.length}`;
  const positionRail=$("practicePositionRail");
  positionRail.max=pool.length;
@@ -1208,6 +1285,19 @@ function practiceRotationKey({subject,exam,difficulty,topic,search}=readPractice
 function unseenPracticeQuestions(matching,key){
  const previous=saved.practiceSeen[key];
  const seen=new Set(Array.isArray(previous)?previous.map(String):[]);
+ const [subject,exam,difficulty,topic,...searchParts]=key.split("|");
+ if(topic!=="all"){
+  const selectedById=new Map(matching.map(q=>[String(q.id),q]));
+  for(const [oldKey,oldSeen] of Object.entries(saved.practiceSeen)){
+   if(oldKey===key||!Array.isArray(oldSeen))continue;
+   const [oldSubject,oldExam,oldDifficulty,oldTopic,...oldSearch]=oldKey.split("|");
+   if(oldSubject!==subject||oldExam!==exam||oldDifficulty!==difficulty||oldSearch.join("|")!==searchParts.join("|")||oldTopic==="all")continue;
+   for(const id of oldSeen){
+    const q=selectedById.get(String(id));
+    if(q&&(matchesPracticeTopic(q,oldTopic)||topicKey(q.t)===topicKey(oldTopic)))seen.add(String(id));
+   }
+  }
+ }
  // Respect prior encounters of either reviewed equivalent within this exact
  // rotation key, without rewriting saved history or marking other keys seen.
  for(const [duplicate,retained] of reviewedPracticeDuplicatePairs){
@@ -1657,7 +1747,7 @@ function buildStudyProgressSummary(progress,questions,now=new Date()){
   const id=String(q.id);
   if(matched.has(id)||!attempted.has(id))continue;
   matched.add(id);
-  const subject=String(q.s||"Other"),chapter=String(q.t||"Unclassified chapter"),result=attempted.get(id);
+  const subject=String(q.s||"Other"),chapter=practiceChapter(q)||"Unclassified chapter",result=attempted.get(id);
   add(bySubject,subject,subject,"",result);
   add(byChapter,JSON.stringify([subject,chapter]),subject,chapter,result);
  }
@@ -2022,12 +2112,12 @@ function updatePracticeTopicChoices(rememberedTopic){
  const filters={...readPracticeSetupFilters(),topic:"all",difficulty:"all"};
  const select=$("startTopic");
  const previous=rememberedTopic||select.value;
- const ordered=availablePracticeTopics(filterPracticeRows(filters),filters.subject);
- // A previously selected topic may have no loaded questions during startup or a partial load.
- // Keep it selected rather than silently widening the practice scope to every topic.
- if(practiceBankLoadState!=="ready"&&rememberedTopic&&rememberedTopic!=="all"&&!ordered.some(t=>topicKey(t)===topicKey(rememberedTopic)))ordered.push(rememberedTopic);
+ const eligible=filterPracticeRows(filters);
+ const ordered=availablePracticeTopics(eligible,filters.subject);
+ const restored=restoredPracticeTopic(eligible,filters.subject,previous,ordered);
+ if(restored!=="all"&&!ordered.includes(restored))ordered.push(restored);
  select.innerHTML='<option value="all">All chapters / topics</option>'+ordered.map(t=>'<option value="'+esc(t)+'">'+esc(t)+'</option>').join("");
- select.value=ordered.find(t=>topicKey(t)===topicKey(previous))||"all";
+ select.value=restored;
 }
 function updatePracticeSetupAvailability(){
  const filters=readPracticeSetupFilters();
@@ -2065,9 +2155,9 @@ function openPracticeSetup(){
  openStudyDialog(overlay);
 }
 function closePracticeSetup(){closeStudyDialog($("practiceStartOverlay"));}
-function beginSelectedPractice(){if(!updatePracticeSetupAvailability())return;const subject=$("startSubject").value,topic=$("startTopic").value,difficulty=$("startDifficulty").value,batchSize=PRACTICE_SET_SIZE;$("subjectFilter").value=subject;updateTopicOptions();$("topicFilter").value=topic||"all";$("difficulty").value=difficulty;$("exam").value="NEET PG";$("search").value="";saved.practicePrefs={subject,topic,difficulty,batchSize,timerSeconds:Number($("practiceTimerMode").value)||0};persist();closeStudyDialog($("practiceStartOverlay"),false);setView("practice");$("qText").focus({preventScroll:true});$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"});}
+function beginSelectedPractice(){if(!updatePracticeSetupAvailability())return;const subject=$("startSubject").value,topic=$("startTopic").value,difficulty=$("startDifficulty").value,batchSize=PRACTICE_SET_SIZE;$("subjectFilter").value=subject;updateTopicOptions(topic);$("difficulty").value=difficulty;$("exam").value="NEET PG";$("search").value="";saved.practicePrefs={subject,topic,difficulty,batchSize,timerSeconds:Number($("practiceTimerMode").value)||0};persist();closeStudyDialog($("practiceStartOverlay"),false);setView("practice");$("qText").focus({preventScroll:true});$("mainPanel").scrollIntoView({behavior:"smooth",block:"start"});}
 $("startSubject").addEventListener("change",()=>{
- updatePracticeTopicChoices();
+ updatePracticeTopicChoices("all");
  updatePracticeSetupAvailability();
 });
 for(const id of ["startTopic","startDifficulty"]){
