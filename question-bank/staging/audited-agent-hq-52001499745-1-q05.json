@@ -1,0 +1,56 @@
+{
+  "kind": "agent-hq-independent-audit-v1",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "source_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "stage": "corrected_pending_duplicate_and_second_review",
+  "medical_review_status": "pending",
+  "eligible_questions": [],
+  "findings": [
+    {
+      "id": "agent-hq-52001499745-1-5",
+      "decision": "corrected_pending",
+      "original_issue": "Original stem implied realized exact prognostic balance; explanation overclaimed that randomization guarantees balance. The guard also flagged a numerical option token.",
+      "source_url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08",
+      "source_section": "8.3 and 8.3.2",
+      "evidence": "Valid random sequence and concealment avoid systematic prognosis-based allocation; a chance-compatible imbalance alone is not evidence of bias. Masking addresses bias after assignment.",
+      "corrected_candidate": {
+        "q": "A double-blind randomized trial of a new oral glucose-lowering drug uses independently generated random assignments and an inaccessible central allocation service. Despite consecutive recruitment, the intervention arm has more participants with long-standing diabetes at baseline. The imbalance is compatible with chance. Which interpretation of the randomization process is most defensible?",
+        "o": [
+          "Randomization failed because the realized distribution of a prognostic variable differs between arms.",
+          "Randomization prevents systematic allocation by prognosis; chance baseline imbalance can occur even with valid concealment.",
+          "Baseline prognostic imbalance demonstrates selection bias, even when allocation was concealed and recruitment consecutive.",
+          "Double blinding neutralizes any baseline prognostic imbalance, so randomization is no longer relevant to validity."
+        ],
+        "a": 1,
+        "x": "A sound random assignment procedure makes treatment allocation independent of baseline prognosis in expectation, but finite samples can have chance imbalances. A documented chance-compatible imbalance alone does not establish a failure of randomization or concealment.",
+        "w": [
+          "A finite trial can have chance imbalances; this observation alone does not establish faulty random assignment.",
+          "Selection bias from allocation requires evidence of selective recruitment or predictable assignments, not a chance-compatible difference alone.",
+          "Masking reduces bias after allocation; it does not guarantee comparable baseline groups or replace random assignment."
+        ],
+        "id": "agent-hq-52001499745-1-5",
+        "s": "Community Medicine",
+        "t": "Epidemiology and study designs",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Cochrane Handbook, Chapter 8, sections 8.3 and 8.3.2: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      "duplicate_scope": "Not cleared against full registered, embedded and staging bank; related topics across runs require learning-objective comparison.",
+      "unresolved_checks": [
+        "second independent item review",
+        "semantic duplicate clearance across registered, embedded and staged candidates",
+        "full validator and practice loader integration QA"
+      ]
+    }
+  ]
+}
