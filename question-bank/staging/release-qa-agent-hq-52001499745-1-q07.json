@@ -1,0 +1,21 @@
+{
+  "kind": "agent-hq-release-qa-v1",
+  "checked_main": "c5129b78a280bf7fff69ef3871aae1b2936ffd4e",
+  "input_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "audit_path": "question-bank/staging/audited-agent-hq-52001499745-1-q07.json",
+  "audit_blob_sha": "3cd6434ac89cfd61e2d6a9e6bcdc67c5782719fb",
+  "id": "agent-hq-52001499745-1-7",
+  "answer_index": 0,
+  "canonical_chapter": "Epidemiology and study designs",
+  "qa": {
+    "repository_validator": "Passed with the exact corrected candidate in a temporary practice-only envelope: 5,095 stems, 119 batches and no additional possible-paraphrase warnings.",
+    "regressions": "Fast Engine, practice loader and topic aliases passed in the temporary checkout.",
+    "duplicate_scope": "Targeted whole-registered-bank stem keyword scan plus extracted embedded stems and audit-identified neighbors. No matching two-cutoff calculation surfaced in that search. Previously identified Community Medicine items exercise individual components such as computing PPV once, prevalence effects, or the direction of a cutoff tradeoff. Exhaustive semantic clearance remains open.",
+    "quality_blocker": "Options C and D copy the input sensitivity or specificity values verbatim. This lets a learner narrow down to two choices before computing PPV. Inspecting this revision also confirms that its stable ID and answer index match the staged original."
+  },
+  "requested_action": "Retain the withheld original. For the next candidate, generate competing percentage pairs from plausible denominator or contingency-table mistakes rather than transcribing both percentages provided in the stem. Keep answer index 0 and recheck the three rationales in order. Independently review objective overlap, Park and the cited official source before marking a revision eligible.",
+  "eligible_questions": [],
+  "medical_review_status": "pending",
+  "publication_status": "draft"
+}
