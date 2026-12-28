@@ -40,11 +40,11 @@
         "Renal blood flow"
       ],
       "a": 1,
-      "x": "With no tubular handling, excretion equals filtered load; clearance therefore equals GFR.",
+      "x": "Core concept: Renal clearance is the virtual volume of plasma from which a solute is removed into urine per unit time. It is calculated as urinary concentration times urine flow divided by plasma concentration.\nMechanism: For a freely filtered substance with no secretion or reabsorption, filtered solute load equals GFR multiplied by plasma concentration. With all filtered solute excreted, urinary excretion equals that filtered load.\nWhy correct: Substituting urinary excretion into clearance and cancelling plasma concentration gives GFR directly; the substance therefore measures glomerular filtration rather than total renal perfusion.\nHigh-yield: Inulin is the reference filtration marker. Creatinine clearance approximates GFR but can overestimate it because of tubular secretion.\nExam trap: Filtration fraction expresses the fraction of renal plasma flow filtered, not the clearance of a filtration-only substance.\nRevision takeaway: Freely filtered and not reabsorbed or secreted implies that solute clearance equals glomerular filtration rate.",
       "w": [
-        "PAH clearance estimates renal plasma flow.",
-        "Filtration fraction is GFR divided by renal plasma flow.",
-        "Renal blood flow includes plasma and cells."
+        "Effective renal plasma flow is estimated using a substance such as PAH with extensive renal extraction including tubular secretion, unlike this marker.",
+        "Filtration fraction is the ratio of GFR to renal plasma flow and is dimensionless, unlike clearance measured in volume per time.",
+        "Renal blood flow includes both cellular and plasma components and requires knowledge of renal plasma flow and hematocrit to estimate it."
       ],
       "question_type": "conceptual",
       "source_type": "original",

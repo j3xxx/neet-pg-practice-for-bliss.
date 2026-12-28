@@ -61,11 +61,11 @@
         "Cl− enters and causes an inward conventional current"
       ],
       "a": 1,
-      "x": "E_Cl = −61.5 log10(120/12) = −61.5 mV. Vm is 16.5 mV more positive than E_Cl. Chloride enters; inward negative charge is outward conventional current.",
+      "x": "Core concept: An ion's equilibrium potential is the membrane voltage that balances electrical and chemical forces on that ion. An open ion channel carries net current if its driving force is nonzero.\nMechanism: The Nernst equation is E = (61.5/z) log10(Cout/Cin) mV at 37°C, with valence z. For chloride, z = −1. Substitution gives ECl = −61.5 log10(120/12) = −61.5 mV.\nWhy correct: Vm − ECl = −45 − (−61.5) = +16.5 mV. For the selective channel, ICl = gCl(Vm − ECl) is positive. Positive conventional current corresponds to outward positive charge or inward negative charge, so chloride enters.\nHigh-yield: An anion's direction of particle movement is opposite to the corresponding conventional current direction. The chloride Nernst equation must include its negative valence.\nExam trap: Do not equate an inward chloride flux with inward conventional current; inward movement of negative charge produces outward conventional current.\nRevision takeaway: Calculate ECl first, compare Vm, then translate conventional current sign into the actual chloride movement.",
       "w": [
-        "Passive permeation occurs whenever a driving force and open channels coexist.",
-        "This would occur at voltages more negative than E_Cl.",
-        "The sign of current follows positive charge movement, not ion movement; inward anion flux is outward current."
+        "Passive transport does not imply zero current. Once a selective channel opens, a difference between Vm and the ion equilibrium potential drives net flux.",
+        "Chloride would leave and produce negative conventional current if Vm were below ECl. Here the voltage is more positive than ECl.",
+        "Inward chloride represents negative charge entering; conventional current is defined by positive charge movement and is therefore directed outward, not inward."
       ],
       "question_type": "calculation",
       "source_type": "original",
@@ -127,11 +127,11 @@
         "−90 mV"
       ],
       "a": 2,
-      "x": "GHK gives 61.5 log10[(5+0.04×145)/(145+0.04×15)] = 61.5 log10(10.8/145.6) ≈ −69.5 mV.",
+      "x": "Core concept: The Nernst equation describes the equilibrium potential of a single ion. For a membrane permeable to several ions, the Goldman–Hodgkin–Katz (GHK) voltage equation accounts for their relative permeabilities under constant-field assumptions.\nMechanism: At 37°C and with only monovalent cations present, Vm = 61.5 log10[(PK[K]out + PNa[Na]out)/(PK[K]in + PNa[Na]in)] mV. Divide numerator and denominator by PK and substitute PNa/PK = 0.04.\nWhy correct: The numerator is 5 + 0.04×145 = 10.8 and the denominator is 145 + 0.04×15 = 145.6. Thus Vm = 61.5 log10(10.8/145.6) ≈ −69.5 mV.\nHigh-yield: The much larger potassium permeability keeps Vm negative, but the sodium contribution moves it away from the potassium-only equilibrium potential.\nExam trap: Do not average equilibrium potentials or concentrations directly. GHK uses a logarithm of permeability-weighted concentrations in the correct compartments.\nRevision takeaway: With multiple permeant ions, weight concentrations by permeability before taking the logarithm; small sodium permeability can depolarize a potassium-dominant membrane.",
       "w": [
-        "This does not follow from the specified permeability-weighted ratio.",
-        "This is near an exclusively sodium-permeable membrane's equilibrium potential.",
-        "This is approximately E_K if sodium permeability were absent."
+        "A value of −58 mV would require a different permeability-weighted ratio. The actual numerator over denominator is 10.8/145.6, which gives −69.5 mV.",
+        "A positive voltage near +60 mV would suggest a sodium-dominated membrane; the supplied potassium permeability is twenty-five times the sodium permeability.",
+        "The potassium-only Nernst value is approximately −90 mV, but the specified nonzero sodium permeability shifts Vm toward the sodium equilibrium potential."
       ],
       "question_type": "calculation",
       "source_type": "original",
@@ -193,11 +193,11 @@
         "No shift"
       ],
       "a": 1,
-      "x": "The Nernst coefficient is proportional to absolute temperature. The original −61.5 mV becomes approximately −59.5 mV at 300 K, a +2 mV shift.",
+      "x": "Core concept: The equilibrium voltage of a selectively permeant ion depends on its concentration ratio, charge and absolute temperature. The temperature dependence follows directly from the RT/zF factor of the Nernst equation.\nMechanism: For K+ with z = +1, EK = (2.303RT/F)log10(Kout/Kin). Here the ratio is 15/150 = 0.1, so its logarithm is −1. The coefficient at 310 K is approximately 61.5 mV.\nWhy correct: Lowering the temperature to 300 K scales the coefficient by 300/310. EK becomes −61.5×300/310 ≈ −59.5 mV, a positive change of about 2 mV.\nHigh-yield: A fixed concentration ratio maintains the same dimensionless logarithm; temperature changes only the proportional coefficient in this situation.\nExam trap: Temperature must be expressed in Kelvin rather than Celsius. A decrease of ten Celsius degrees is only about a three-percent absolute-temperature change.\nRevision takeaway: At unchanged gradients, reducing absolute temperature reduces the magnitude of the Nernst potential, moving negative EK toward zero.",
       "w": [
-        "Temperature changed by only approximately 3.2% on the Kelvin scale.",
-        "A lower absolute temperature reduces the magnitude of the negative equilibrium voltage.",
-        "Concentration is unchanged but the coefficient RT/F is temperature dependent."
+        "A 20 mV shift would be far larger than the approximately 3.2% change in absolute temperature permits for the given −61.5 mV voltage.",
+        "The potential becomes less negative because RT/F decreases; the logarithm remains negative and constant rather than increasing in magnitude.",
+        "Even if the ion concentration ratio remains fixed, absolute temperature appears directly in the Nernst equation and changes the calculated equilibrium potential."
       ],
       "question_type": "calculation",
       "source_type": "original",
@@ -259,11 +259,11 @@
         "0.93"
       ],
       "a": 1,
-      "x": "Vm = −61.5 implies the GHK concentration ratio is 0.1. Thus (4+140r)/(140+10r) = 0.1, or 139r = 10; r ≈ 0.072.",
+      "x": "Core concept: For a membrane permeable to potassium and sodium, the GHK equation links the resting voltage to concentrations and the ratio of the two ionic permeabilities under constant-field conditions.\nMechanism: Define r = PNa/PK. At 37°C, Vm = 61.5 log10[(4+140r)/(140+10r)]. A voltage of −61.5 mV makes the logarithm equal to −1, so the fraction equals 0.1.\nWhy correct: Cross-multiplying gives 4 + 140r = 14 + r. Therefore 139r = 10 and r = 10/139 ≈ 0.0719, or 0.072.\nHigh-yield: The measured voltage alone cannot establish an individual permeability, but with concentration values and a two-ion model, it can determine the relative permeability.\nExam trap: The antilogarithm of the voltage ratio is the weighted concentration fraction, not automatically the permeability ratio. The latter must be solved algebraically.\nRevision takeaway: Convert Vm to the GHK ratio first, rearrange for the unknown permeability, and check that the result gives the observed voltage.",
       "w": [
-        "This is the ratio inside the logarithm, not the calculated permeability ratio.",
-        "This is tenfold too small and would yield a potential much nearer E_K.",
-        "Nearly equal K+ and Na+ permeabilities would produce a far less negative voltage."
+        "The value 0.10 represents the weighted concentration ratio inside the logarithm; it is not the independently solved sodium-to-potassium permeability ratio.",
+        "A ratio of 0.0072 is tenfold smaller than the algebraic solution and gives a more negative potential, closer to the potassium-only value.",
+        "A ratio of 0.93 would make sodium permeability nearly equal to potassium permeability, producing a much less negative membrane potential for these gradients."
       ],
       "question_type": "calculation",
       "source_type": "original",
@@ -325,11 +325,11 @@
         "−66 mV"
       ],
       "a": 3,
-      "x": "At steady state, Vm = sum(g_i E_i)/sum(g_i) = (−540+60−180)/10 = −66 mV.",
+      "x": "Core concept: In a linear conductance model, each ionic current is calculated as Ii = gi(Vm − Ei), where gi is that ion's conductance and Ei is its equilibrium potential.\nMechanism: Zero total ionic current requires Σgi(Vm − Ei) = 0. Rearrangement gives Vm = Σ(giEi)/Σgi. Each equilibrium potential is therefore weighted by its corresponding conductance rather than treated equally.\nWhy correct: The numerator is 6×(−90) + 1×60 + 3×(−60) = −660 nS·mV. Total conductance is 6+1+3 = 10 nS. The resulting voltage is −66 mV; substituting it into each ionic current confirms that their sum is zero.\nHigh-yield: Zero net current does not require every ion to be at equilibrium. Individual ionic currents can remain nonzero while opposing currents cancel.\nExam trap: This is a conductance-weighted electrical model, not the GHK constant-field permeability equation. Use the stated assumptions and units.\nRevision takeaway: Under the linear model, multiply each conductance by its equilibrium voltage, sum, and divide by total conductance.",
       "w": [
-        "This excludes the contributions of sodium and chloride to the numerator.",
-        "The three equilibrium potentials cannot receive equal weighting when the conductances differ.",
-        "With Na+ and chloride conductances present, Vm is not simply E_K."
+        "The −54 mV result follows from retaining only the potassium term −540 while dividing by total conductance; it neglects sodium and chloride contributions.",
+        "The −30 mV value is the unweighted mean of −90, +60 and −60. Equal weighting is invalid because the conductances are different.",
+        "The potassium equilibrium potential alone represents zero potassium current, but the sodium and chloride currents would still contribute to the summed current."
       ],
       "question_type": "calculation",
       "source_type": "original",
@@ -391,11 +391,11 @@
         "The Na+/K+-ATPase carries both observed currents"
       ],
       "a": 1,
-      "x": "The reversal voltage of a mixed-ion channel is a zero net current condition. Unlike the equilibrium voltage of a single selective ion, individual ionic fluxes may remain nonzero.",
+      "x": "Core concept: A channel's reversal potential is the voltage where the total conventional current through it is zero. For a channel allowing multiple ion species, this need not coincide with any one individual ion's equilibrium potential.\nMechanism: At the reversal potential of a mixed cation channel, sodium can enter down its electrochemical gradient while potassium leaves down its own gradient. Their conventional currents have opposite signs because both ions carry positive charge.\nWhy correct: The stem directly reports inward Na+ and outward K+ at zero total current. The two current components cancel algebraically; the channel can remain conducting and both ions can still move.\nHigh-yield: A purely selective channel reverses at its ion's equilibrium potential, whereas a mixed-ion channel's reversal voltage depends on its permeant ions and relative permeabilities.\nExam trap: Zero net current is not the same as zero conductance or zero flux of every ion.\nRevision takeaway: At mixed-channel reversal, opposing ionic currents can cancel while individual ions continue moving.",
       "w": [
-        "An open channel can carry balanced opposing currents even when its total current is zero.",
-        "E_Na and E_K are different, so a single voltage cannot generally equal both.",
-        "These currents were measured through the nonselective channel, not the ATPase."
+        "A channel need not close at its reversal potential; inward and outward current components through an open pore can sum to zero.",
+        "The observed separate sodium and potassium fluxes demonstrate that neither need be individually at electrochemical equilibrium at the same membrane voltage.",
+        "The Na+/K+-ATPase is a separate ATP-dependent transporter. The described currents arise through the nonselective cation channel, not the pump."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -457,11 +457,11 @@
         "E_Cl becomes more negative and inward chloride driving force increases"
       ],
       "a": 3,
-      "x": "Because chloride is an anion, E_Cl = −61.5 log10(Cl_out/Cl_in). Lower Cl_in increases the ratio and makes E_Cl more negative.",
+      "x": "Core concept: Chloride equilibrium voltage is determined by the chloride concentration gradient and its negative ionic charge. Its equilibrium potential changes when either side's chloride concentration changes.\nMechanism: ECl = −61.5 log10(Clout/Clin) mV at 37°C. Reducing intracellular chloride increases the ratio inside the logarithm, and the negative coefficient makes ECl more negative.\nWhy correct: At fixed Vm, the signed conventional driving voltage Vm − ECl becomes more positive. This shifts chloride's electrochemical driving force in the inward direction: if chloride was already entering, entry is favored more strongly; if it was leaving, that outward tendency is reduced.\nHigh-yield: Chloride's equilibrium potential is not determined by external concentration alone. Transport systems that regulate intracellular chloride can change the effect of opening chloride channels.\nExam trap: Without the initial Vm and ECl values, one cannot guarantee actual net entry both before and after the manipulation. The directional change in driving force is what follows.\nRevision takeaway: Lower intracellular chloride makes ECl more negative and shifts the chloride driving force toward inward ion movement.",
       "w": [
-        "With Vm fixed, the more negative E_Cl gives increased force toward chloride entry, not a less negative E_Cl.",
-        "This reverses the sign of the Nernst relation for anions.",
-        "Both intracellular and extracellular concentrations determine E_Cl."
+        "Lowering intracellular chloride raises the external-to-internal concentration ratio; because chloride has valence −1, it makes the equilibrium voltage more negative, not less negative.",
+        "A more positive ECl would require a smaller external-to-internal chloride ratio. The specified manipulation produces the opposite direction of equilibrium-potential change.",
+        "Both sides enter the Nernst equation as a ratio; fixing extracellular concentration does not prevent a shift when intracellular chloride changes."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -523,11 +523,11 @@
         "No change as long as intracellular K+ remains fixed"
       ],
       "a": 0,
-      "x": "Removing a depolarizing Na+ leak makes the resting voltage more heavily determined by the K+ gradient.",
+      "x": "Core concept: Resting membrane voltage reflects the relative permeability of the membrane to multiple ions. Potassium generally dominates resting permeability, but sodium leak can shift the voltage positively from EK.\nMechanism: At Vm = −72 mV and ENa = +60 mV, sodium has an inward electrochemical driving force. Blocking part of the resting sodium permeability reduces this inward positive-charge flux while the potassium gradient is initially unchanged.\nWhy correct: Removing a depolarizing sodium leak shifts the immediate voltage response in the hyperpolarizing direction, toward the potassium equilibrium value of −95 mV in the usual potassium-dominated model.\nHigh-yield: Ion concentration gradients set equilibrium potentials, whereas the relative opening of channels determines which gradients dominate the membrane voltage at a given time.\nExam trap: A permeability change can alter Vm rapidly even before ion concentrations change appreciably. The stem does not justify a prediction that voltage moves beyond EK.\nRevision takeaway: Reduce the inward sodium leak and the resting potential shifts negatively toward the potassium equilibrium potential.",
       "w": [
-        "This would occur if sodium permeability increased relative to potassium.",
-        "Reducing a leak toward E_Na alone cannot move the steady voltage beyond the potassium equilibrium in this simplified model.",
-        "Changing relative permeability alters Vm without a change in concentrations."
+        "A movement toward +60 mV would be expected if the depolarizing contribution of sodium increased relative to potassium, not if sodium leak were reduced.",
+        "The stated sodium block removes a depolarizing leak but does not establish a hyperpolarizing conductance with an equilibrium potential below potassium's equilibrium voltage.",
+        "Stable intracellular potassium does not guarantee stable Vm, because changing relative ionic permeabilities changes the contribution of each gradient to resting voltage."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -589,11 +589,11 @@
         "16 pA"
       ],
       "a": 0,
-      "x": "Mean current = number of channels × open probability × open-channel current = 8×0.25×2 = 4 pA.",
+      "x": "Core concept: Macroscopic channel current is the combined current from channels that are open at a given moment. Average current depends on the number of channels, their individual open probability and the open-channel current amplitude.\nMechanism: For N identical independent channels with fixed open-channel current i and open probability Po, the mean number open is N×Po. Thus the average current is Imean = N×Po×i, rather than the maximum possible current.\nWhy correct: Eight channels each have open probability 0.25. On average, two channels are open; each contributes 2 pA, for a mean current of 4 pA.\nHigh-yield: Open probability describes channel gating and is distinct from single-channel conductance or current amplitude. A change in channel number or gating can alter macroscopic current without changing unitary current.\nExam trap: The instantaneous current fluctuates as individual channels open or close. The expected mean is not the current when every channel is open.\nRevision takeaway: Multiply channel number, open probability and single-channel current to obtain the expected average current.",
       "w": [
-        "This is the current of one open pore and omits the number and open probability of all pores.",
-        "This is the average from a single channel, not eight.",
-        "This requires all eight channels to remain open throughout the recording."
+        "The 2 pA value is the amplitude through one open channel, not the expected sum of eight independently gating channels.",
+        "The 0.5 pA value is the time-averaged current of one channel because 0.25×2 = 0.5; eight copies multiply that mean by eight.",
+        "A current of 16 pA corresponds to eight open channels simultaneously. The stem asks for average current at open probability 0.25."
       ],
       "question_type": "calculation",
       "source_type": "original",

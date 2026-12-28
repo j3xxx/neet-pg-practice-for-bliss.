@@ -43,11 +43,11 @@
         "Residual volume"
       ],
       "a": 0,
-      "x": "The ventilated alveoli receive no blood flow, so their ventilation is wasted for gas exchange. This is alveolar dead space.",
+      "x": "Core concept: Effective pulmonary gas exchange requires ventilation of an alveolus and perfusion of its surrounding capillaries. Physiological dead space represents ventilation that fails to contribute to exchange with blood.\nMechanism: Obstruction of a pulmonary arterial branch eliminates downstream perfusion while air can continue entering affected alveoli. The ventilation-perfusion ratio approaches infinity when perfusion is zero despite persistent ventilation.\nWhy correct: The newly ventilated but unperfused alveoli become alveolar dead space, because oxygen cannot be delivered to blood flowing through an absent capillary circulation.\nHigh-yield: Physiological dead space comprises anatomical dead space plus alveolar dead space and is increased by pulmonary vascular obstruction.\nExam trap: A shunt is the opposite extreme of ventilation-perfusion mismatch: perfusion without effective ventilation.\nRevision takeaway: Ventilation without perfusion produces alveolar dead space; perfusion without ventilation produces a shunt-like unit.",
       "w": [
-        "Anatomical dead space refers to the conducting airways and is not defined by loss of alveolar perfusion.",
-        "Inspiratory reserve volume is the additional volume inhaled after a normal inspiration, not wasted alveolar ventilation.",
-        "Residual volume is the gas remaining after maximal expiration."
+        "Anatomical dead space is the volume of conducting airways, such as the trachea and bronchi, rather than unperfused ventilated alveoli.",
+        "Inspiratory reserve volume describes the extra volume inhaled beyond a normal inspiration, not the fraction of ventilation wasted by vascular obstruction.",
+        "Residual volume is the lung gas left after maximal expiration and is not defined by the absence of alveolar blood flow."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -171,11 +171,11 @@
         "Alveolar oxygen partial pressure solely due to the anemia"
       ],
       "a": 0,
-      "x": "Most blood oxygen is bound to hemoglobin. A lower hemoglobin concentration therefore lowers the quantity of oxygen per unit blood volume even if saturation and dissolved oxygen tension are unchanged.",
+      "x": "Core concept: Oxygen partial pressure indicates dissolved oxygen tension, hemoglobin saturation measures the fraction of occupied binding sites, and oxygen content is the actual amount of oxygen carried per unit blood volume.\nMechanism: Arterial oxygen content is approximately 1.34 × hemoglobin concentration in g/dL × fractional arterial saturation plus 0.003 × PaO2 in mmHg. The hemoglobin-bound term usually greatly exceeds the dissolved component.\nWhy correct: Reduced hemoglobin concentration lowers the number of available binding sites per volume, even when unchanged arterial saturation means an identical fraction is occupied and PaO2 remains constant.\nHigh-yield: Anemia can compromise oxygen delivery despite normal arterial oxygen tension and saturation; delivery also depends on cardiac output.\nExam trap: Normal saturation cannot establish normal oxygen content when hemoglobin concentration is abnormal.\nRevision takeaway: Oxygen content depends strongly on hemoglobin concentration; normal PaO2 and saturation cannot compensate for reduced oxygen carrying capacity.",
       "w": [
-        "Arterial oxygen partial pressure is explicitly unchanged; it reflects dissolved oxygen rather than total oxygen stores.",
-        "The stem specifies unchanged saturation, so this proportion is not reduced.",
-        "Anemia alone does not necessarily lower alveolar oxygen tension; it primarily affects blood oxygen capacity."
+        "Arterial oxygen partial pressure measures oxygen dissolved in plasma and is explicitly unchanged here; fewer hemoglobin molecules reduce capacity instead.",
+        "The fraction of available hemoglobin sites occupied is different from their absolute number, and the question specifically holds that fraction unchanged.",
+        "Alveolar oxygen tension depends primarily on inspired oxygen, ventilation and gas exchange; anemia alone does not necessarily lower this tension."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -203,11 +203,11 @@
         "Oxygenation prevents carbon dioxide diffusion across the respiratory membrane"
       ],
       "a": 1,
-      "x": "The Haldane effect describes how oxygenation decreases hemoglobin's capacity to carry carbon dioxide, facilitating unloading in the lungs.",
+      "x": "Core concept: The Haldane effect describes how hemoglobin oxygenation changes the capacity of blood to carry carbon dioxide at a given carbon dioxide partial pressure.\nMechanism: Deoxygenated hemoglobin more readily binds carbon dioxide as carbamino compounds and buffers hydrogen ions. As hemoglobin binds oxygen in the pulmonary capillaries, those capacities decrease, facilitating release of bound carbon dioxide and conversion of bicarbonate back toward carbon dioxide.\nWhy correct: Oxygen uptake makes blood able to carry less carbon dioxide at a given PCO2, which promotes its movement into alveolar gas for exhalation.\nHigh-yield: Peripheral oxygen unloading increases the ability of hemoglobin to transport tissue-generated carbon dioxide in the reverse direction.\nExam trap: The Bohr effect describes changes in oxygen affinity due to carbon dioxide and pH; the Haldane effect concerns carbon dioxide carrying capacity due to oxygenation.\nRevision takeaway: Oxygenation decreases carbon dioxide carriage by hemoglobin, supporting carbon dioxide elimination in the lungs.",
       "w": [
-        "Oxygenation decreases rather than increases the capacity of hemoglobin to carry carbon dioxide.",
-        "Oxygen and carbon dioxide remain separate chemical species during gas exchange.",
-        "Oxygenation does not block diffusion; carbon dioxide continues to move down its partial-pressure gradient."
+        "Oxygenation lowers the ability of hemoglobin to carry carbon dioxide; increasing its affinity would oppose the unloading required during lung exchange.",
+        "Gas exchange involves transport and chemical interconversion of carbon dioxide with bicarbonate, not transformation of carbon dioxide into molecular oxygen.",
+        "Carbon dioxide continues to diffuse across the respiratory membrane following its partial-pressure gradient; oxygenation facilitates its release rather than preventing diffusion."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -267,11 +267,11 @@
         "It increases their oxygen affinity, impairing unloading"
       ],
       "a": 3,
-      "x": "Carbon monoxide stabilizes a high-affinity state of hemoglobin, shifts the oxygen dissociation curve leftward and impairs tissue oxygen unloading.",
+      "x": "Core concept: Carbon monoxide reduces blood oxygen-carrying capacity by occupying hemoglobin oxygen-binding sites and also alters the binding characteristics of sites that remain available for oxygen.\nMechanism: Carbon monoxide has a much greater affinity for hemoglobin than oxygen. Its binding favors the high-affinity conformation, shifting the oxygen-hemoglobin dissociation curve leftward so oxygen bound to remaining sites is released less readily.\nWhy correct: Normal PaO2 reflects dissolved oxygen tension rather than oxygen bound to hemoglobin; tissue delivery is impaired both by occupied heme sites and by impaired unloading from other sites.\nHigh-yield: A left shift means a lower P50 and increased affinity, which impedes oxygen unloading at a given tissue oxygen tension.\nExam trap: A normal PaO2 does not exclude carbon monoxide-associated impairment of total oxygen content or tissue oxygen availability.\nRevision takeaway: Carbon monoxide decreases available hemoglobin capacity and increases remaining oxygen-binding affinity, thereby impairing oxygen delivery.",
       "w": [
-        "Carbon monoxide binding increases oxygen affinity at the remaining sites; a decrease would tend to facilitate oxygen release.",
-        "Unoccupied sites can still bind oxygen, but its release is impaired by altered affinity.",
-        "Bicarbonate is principally derived from carbon dioxide metabolism, not oxygen conversion."
+        "Reduced oxygen affinity would shift the dissociation curve rightward and promote unloading; carbon monoxide instead stabilizes the higher-affinity state.",
+        "Unoccupied oxygen-binding sites may still bind oxygen; the key additional defect is impaired release due to increased affinity rather than absolute inability to bind.",
+        "Bicarbonate is mainly produced from carbon dioxide hydration and dissociation, not conversion of oxygen molecules by carbon monoxide at heme sites."
       ],
       "question_type": "conceptual",
       "source_type": "original",

@@ -115,11 +115,11 @@
         "Loss of proximal tubular glucose transport alone"
       ],
       "a": 2,
-      "x": "Disruption of the selective barrier between podocyte foot processes allows abnormal protein passage into the ultrafiltrate, producing proteinuria.",
+      "x": "Core concept: The glomerular filtration barrier comprises fenestrated endothelium, glomerular basement membrane and podocyte foot processes linked by slit diaphragms. Together these components restrict passage of circulating macromolecules.\nMechanism: Nephrin and other slit-associated proteins contribute to junctional architecture and the functional integrity of podocyte foot processes. Genetic disruption of these proteins can compromise filtration selectivity, allowing excessive protein passage into tubular ultrafiltrate.\nWhy correct: The question specifically localizes a hereditary defect to the epithelial slit diaphragm, making abnormal urinary protein excretion the most direct expected consequence.\nHigh-yield: Pathogenic variants in NPHS1, encoding nephrin, can cause congenital nephrotic syndrome with severe urinary protein loss.\nExam trap: A selective glomerular barrier defect differs from isolated proximal tubular transporter dysfunction and from postrenal urinary problems.\nRevision takeaway: Podocyte slit diaphragm disruption impairs macromolecule restriction and produces proteinuria, rather than a primary tubular transport disorder.",
       "w": [
-        "Bladder contraction is controlled by neural pathways and detrusor smooth muscle, not the glomerular slit diaphragm.",
-        "Adrenal aldosterone production is not directly mediated by podocyte slit proteins.",
-        "Glucose reabsorption depends on tubular transporters, which are separate from the glomerular epithelial barrier."
+        "Detrusor contraction depends on bladder smooth muscle and its neural regulation; those structures do not form the glomerular epithelial filter.",
+        "Aldosterone secretion occurs in the adrenal cortex and responds chiefly to angiotensin II and extracellular potassium; it is not directly controlled by slit proteins.",
+        "Proximal tubular glucose reabsorption depends on epithelial sodium-glucose cotransporters, not on the integrity of junctions linking adjacent podocyte foot processes."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -147,11 +147,11 @@
         "Initial proximal tubular glucose uptake"
       ],
       "a": 0,
-      "x": "Urea normally accumulates in the inner medullary interstitium through recycling. Reduced recycling weakens the osmotic gradient used to conserve water.",
+      "x": "Core concept: Maximum urinary concentration requires a hyperosmotic renal medullary interstitium. Sodium chloride and urea both contribute to this gradient, especially the important urea contribution in the inner medulla.\nMechanism: During water deprivation, vasopressin increases collecting duct water permeability via AQP2. Removing water concentrates luminal urea; facilitated urea transport across the terminal inner medullary collecting duct through UT-A1 and UT-A3 adds urea to the surrounding interstitium. Recycling helps retain urea within the medulla.\nWhy correct: The selective defect reduces urea delivery to the inner medullary interstitium, diminishing the osmotic force withdrawing water from the collecting duct. Even with vasopressin present, maximal concentration is impaired.\nHigh-yield: Water permeability and the interstitial osmotic gradient are distinct requirements for producing concentrated urine. A defect in either can impair conservation.\nExam trap: The question concerns the inner medullary collecting duct, not the glomerular filtration barrier or proximal tubule.\nRevision takeaway: Terminal collecting duct urea recycling supports medullary hypertonicity and therefore the maximum concentrating ability.",
       "w": [
-        "Small ions are filtered at the renal corpuscle; the specified collecting duct defect does not directly block their filtration.",
-        "Bladder emptying uses autonomic and somatic pathways, not medullary urea transport.",
-        "Glucose uptake occurs upstream through proximal sodium-glucose transporters."
+        "Sodium is freely filtered at the renal corpuscle; reduced collecting duct urea permeability does not directly prevent glomerular filtration of sodium.",
+        "Parasympathetic activation during micturition acts on bladder smooth muscle through neural pathways, independently of renal medullary urea transport.",
+        "Proximal glucose reclamation involves sodium-glucose cotransporters and glucose exit across the basolateral membrane, upstream from the terminal inner medullary collecting duct."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -243,11 +243,11 @@
         "Urinary proton secretion with bicarbonate delivery to blood"
       ],
       "a": 3,
-      "x": "The arrangement describes an alpha intercalated cell, which secretes acid into urine while moving bicarbonate across the basolateral membrane.",
+      "x": "Core concept: Collecting duct intercalated cells regulate acid-base balance by arranging acid or bicarbonate transporters on different membranes. The alpha intercalated cell is specialized for acid secretion.\nMechanism: Intracellular carbonic anhydrase generates hydrogen ions and bicarbonate from carbon dioxide and water. An apical proton ATPase moves hydrogen ions into tubular fluid, whereas basolateral AE1 exchanges intracellular bicarbonate for chloride, providing bicarbonate to blood.\nWhy correct: The given apical proton pump plus basolateral chloride-bicarbonate exchange identifies the alpha configuration and supports urinary acid secretion with blood bicarbonate delivery.\nHigh-yield: Luminal buffering by phosphate and ammonia permits continued proton secretion and contributes to renal net acid excretion.\nExam trap: Beta intercalated cells have apical pendrin and basolateral proton transport, and instead specialize in bicarbonate secretion.\nRevision takeaway: Alpha intercalated cells place the proton pump apically and bicarbonate exchanger basolaterally, promoting acid excretion.",
       "w": [
-        "Apical bicarbonate secretion is characteristic of bicarbonate-secreting intercalated cells with a different transporter arrangement.",
-        "ENaC-mediated sodium absorption is a major principal-cell function, not the defining role of this acid-secreting cell.",
-        "Ultrafiltration takes place across the glomerular barrier, not collecting duct epithelium."
+        "Beta intercalated cells secrete bicarbonate through apical pendrin; that requires the bicarbonate exchanger to face the luminal side instead.",
+        "Apical ENaC supports electrogenic sodium absorption in principal cells; the stated proton and bicarbonate transport arrangement identifies another cell type.",
+        "Glomerular ultrafiltration occurs across specialized capillary endothelium, basement membrane and podocytes, not across the downstream collecting duct cell membrane."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -275,11 +275,11 @@
         "SGLT2"
       ],
       "a": 0,
-      "x": "Pendrin mediates apical chloride-bicarbonate exchange in bicarbonate-secreting intercalated cells, contributing to renal base excretion.",
+      "x": "Core concept: Beta intercalated cells of the collecting duct help regulate systemic acid-base status through luminal bicarbonate secretion and chloride reabsorption. Cellular polarity determines the net direction of transport.\nMechanism: Pendrin, encoded by SLC26A4, is an apical chloride-bicarbonate exchanger in these cells. It exchanges luminal chloride for intracellular bicarbonate, allowing bicarbonate to enter tubular fluid and chloride to enter the cell.\nWhy correct: The described exchanger is located in the correct cell type and on the luminal membrane, so it matches pendrin rather than a water channel or salt-glucose cotransporter.\nHigh-yield: Alpha intercalated cells have basolateral chloride-bicarbonate exchange through AE1 coupled to apical proton secretion, illustrating a different transport arrangement.\nExam trap: Do not confuse apical pendrin in beta cells with basolateral AE1 in alpha cells.\nRevision takeaway: Beta intercalated cell apical pendrin exchanges chloride for bicarbonate and participates in renal base excretion.",
       "w": [
-        "Aquaporin-2 is a water channel involved in vasopressin-sensitive water reabsorption in principal cells.",
-        "NKCC2 cotransports sodium, potassium and chloride in the thick ascending limb.",
-        "SGLT2 couples sodium movement to glucose uptake in the early proximal tubule."
+        "Aquaporin-2 is the regulated apical water channel of collecting duct principal cells; it mediates water movement rather than anion exchange.",
+        "NKCC2 couples sodium, potassium and chloride uptake in the thick ascending limb; it does not exchange luminal chloride for intracellular bicarbonate.",
+        "SGLT2 couples sodium reabsorption to glucose uptake in the early proximal tubule, a different nephron segment and a different transport process."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -307,11 +307,11 @@
         "60 mEq/day"
       ],
       "a": 1,
-      "x": "Net acid excretion equals ammonium plus titratable acid minus bicarbonate: 42 + 18 - 5 = 55 mEq per day.",
+      "x": "Core concept: Renal net acid excretion quantifies urinary removal of acid equivalents after accounting for base lost in urine. It reflects the balance of ammonium, titratable acid and urinary bicarbonate.\nMechanism: Secreted hydrogen ions are excreted in buffered forms, especially ammonium and titratable acids such as phosphate. Bicarbonate in urine represents base loss, so it is subtracted from the positive acid components.\nWhy correct: Ammonium contributes 42 mEq and titratable acid adds 18 mEq, giving 60 mEq of acid. Subtracting the 5 mEq bicarbonate loss yields 55 mEq/day.\nHigh-yield: Excretion of buffered acid is associated with addition of new bicarbonate to the circulation, distinct from simply reclaiming previously filtered bicarbonate.\nExam trap: Do not add urinary bicarbonate or confuse total buffered acid excretion before subtraction with net acid excretion.\nRevision takeaway: Net acid excretion equals ammonium plus titratable acid minus urinary bicarbonate, or 55 mEq/day here.",
       "w": [
-        "This value incorrectly adds bicarbonate excretion to the urinary acid components.",
-        "This omits the titratable acid contribution to urinary acid removal.",
-        "Sixty is the sum of the acid components before correcting for urinary base loss."
+        "Adding all three values gives 65 mEq/day but incorrectly treats excreted bicarbonate as an acid contribution rather than a loss of base.",
+        "Subtracting bicarbonate from ammonium alone gives 37 mEq/day; this omits the additional 18 mEq of titratable acid excreted in urine.",
+        "Adding ammonium and titratable acid gives 60 mEq/day; it remains necessary to subtract the 5 mEq/day of urinary bicarbonate."
       ],
       "question_type": "calculation",
       "source_type": "original",
@@ -371,11 +371,11 @@
         "Water leaves the lumen and tubular fluid becomes more concentrated"
       ],
       "a": 3,
-      "x": "Osmotic water withdrawal concentrates the remaining luminal solutes as the fluid travels into the medulla.",
+      "x": "Core concept: The countercurrent arrangement in the loop of Henle contributes to a renal medullary osmotic gradient that permits concentrating or diluting the urine. Thin descending segments that are water-permeable respond to the surrounding gradient.\nMechanism: Medullary interstitial osmolality rises with depth relative to the incoming tubular fluid. Water moves by osmosis out of a water-permeable descending segment, concentrating the solutes remaining in tubular fluid.\nWhy correct: The stem explicitly specifies both descending limb water permeability and a progressively hyperosmotic medulla, defining the direction of net osmotic water movement.\nHigh-yield: Active sodium chloride reabsorption without proportional water reabsorption in the thick ascending limb contributes to the medullary concentration gradient and dilutes tubular fluid.\nExam trap: Descending and ascending limbs have different transport properties; water does not follow salt through water-impermeable ascending segments.\nRevision takeaway: In a water-permeable descending limb, increasing medullary osmolality drives water outward and concentrates tubular fluid.",
       "w": [
-        "The hyperosmotic surrounding interstitium favors water movement out of the tubular lumen.",
-        "The prominent active salt transport segment is the thick ascending limb, not the water-permeable descending segment.",
-        "The changing medullary gradient permits the tubular fluid to become more concentrated than plasma."
+        "The surrounding hyperosmotic interstitium favors osmotic movement of water out of the lumen rather than water entry into and dilution of the tubule.",
+        "NKCC2-mediated secondary-active sodium-potassium-chloride uptake in the thick ascending limb is driven indirectly by basolateral Na+/K+-ATPase; it is not the defining function of the water-permeable descending limb.",
+        "A rising interstitial gradient can produce tubular fluid that becomes hyperosmotic to plasma; isotonicity with plasma is not maintained at every depth."
       ],
       "question_type": "conceptual",
       "source_type": "original",
