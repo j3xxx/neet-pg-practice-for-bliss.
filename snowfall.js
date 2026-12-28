@@ -12,7 +12,7 @@
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
   canvas.setAttribute('aria-hidden', 'true');
-  canvas.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5;display:none';
+  canvas.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:151;display:none';
   document.body.append(canvas);
   const button = document.createElement('button');
   button.type = 'button';
@@ -22,7 +22,7 @@
   header.insertBefore(button, header.querySelector('#profileDetails'));
   const loginButton = button.cloneNode(true);
   loginButton.id = 'loginSnowToggle';
-  loginButton.style.cssText += ';position:fixed;top:calc(env(safe-area-inset-top, 0px) + 12px);right:12px;z-index:6';
+  loginButton.style.cssText += ';position:fixed;top:calc(env(safe-area-inset-top, 0px) + 12px);right:12px;z-index:152';
   login.append(loginButton);
   const buttons = [button, loginButton];
   let w=0,h=0,flakes=[],frame=0,last=0;
@@ -34,7 +34,7 @@
     flakes=Array.from({length:w<700?25:40},()=>({x:Math.random()*w,y:Math.random()*h,r:.7+Math.random()*1.5,v:9+Math.random()*19,a:.18+Math.random()*.42,p:Math.random()*6.28}));
   }
   function allowed() {
-    return enabled && !motion.matches && !document.hidden && (login.getClientRects().length>0 || (dashboard.getClientRects().length>0 && !dashboard.classList.contains('hidden') && !(typeof mockStarted !== 'undefined' && mockStarted && !mockSubmitted)));
+    return enabled && !motion.matches && !document.hidden;
   }
   function stop() {
     cancelAnimationFrame(frame); frame=0; canvas.style.display='none';
