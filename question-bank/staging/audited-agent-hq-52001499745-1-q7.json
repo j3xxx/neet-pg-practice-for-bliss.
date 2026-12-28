@@ -1,0 +1,41 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-7",
+      "decision": "quarantine",
+      "answer_index": 0,
+      "factual_findings": "No fully correct option. A incorrectly describes sensitivity as independent of threshold-driven false negatives and omits sensitivity as a determinant of PPV. Sensitivity = TP/(TP+FN); PPV = TP/(TP+FP). At fixed prevalence, PPV depends on both sensitivity and specificity. Raising the threshold can decrease sensitivity and increase specificity; PPV rises only if the positive likelihood ratio increases. B reverses the false-positive direction; C incorrectly includes false negatives in PPV denominator; D asserts automatic simultaneous increases. Replace A and redesign distractors before release; preserve ID and index. Existing explanation also wrongly implies PPV must rise with threshold and that sensitivity/specificity cannot vary with clinical spectrum.",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK98249/",
+          "section": "Appendix: Test Performance Metrics, Sensitivity and Specificity"
+        },
+        {
+          "url": "https://www.nvhcp.mohfw.gov.in/common_libs/national-laboratory-guidelines.pdf#page=63",
+          "section": "Annexure 2, page 63, formulas"
+        },
+        {
+          "url": "https://www.indianpediatrics.net/epub042021/RM-00317.pdf#page=5",
+          "section": "Sensitivity and Specificity; Predictive Values"
+        }
+      ],
+      "duplicate_scope": "Not cleared; other runs and registered/embedded bank not compared.",
+      "unresolved_checks": [
+        "Alternative ledger naming variants",
+        "Park edition and section verification",
+        "Cross-bank semantic duplicate review",
+        "Corrected option set and concept-first explanation"
+      ]
+    }
+  ],
+  "rejected_ids": [
+    "agent-hq-52001499745-1-7"
+  ]
+}
