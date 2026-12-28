@@ -1,0 +1,54 @@
+{
+  "kind": "explanation-revision-proposal-v1",
+  "source_pr": 58,
+  "source_head": "cd232087eb47bab7be0bbaea420bf3dcf093985f",
+  "source_path": "question-bank/batches/draft-anatomy-brainstem-columns-20261226.json",
+  "source_blob_sha": "ab29eb804555676e996d54ba8f867cdd6a245a61",
+  "checked_main": "b7a30d63f4d5da01ec57d15486c5ca251680aab3",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "patches": [
+    {
+      "id": "ANAT-BSC-261226-002",
+      "x": "Core concept: Special visceral efferent neurons provide branchial motor output to skeletal muscles derived from the pharyngeal arches. The facial motor nucleus supplies muscles of facial expression.\nMechanism: As the hindbrain develops, motor neurons arise on the basal side. Branchial motor cell bodies shift laterally into the tegmentum, so their adult position is displaced from their site of origin.\nWhy correct: The stem describes the displacement of a branchial motor column away from the ventricular floor. The special visceral efferent column fits that developmental pattern.\nHigh-yield: In the caudal pons, facial motor axons loop around the abducens nucleus before heading outward. Their internal genu contributes to the facial colliculus.\nExam trap: A nucleus can sit laterally in an adult brainstem section and still have motor function. Final location alone cannot establish alar origin.\nRevision takeaway: Identify branchial motor neurons by their pharyngeal arch muscle targets, then distinguish the position of their cell bodies from the course of their axons.",
+      "w": [
+        "The special somatic afferent column receives sensory information for hearing and balance. These alar sensory nuclei do not match the developing motor column in this stem.",
+        "The general visceral efferent column contains preganglionic autonomic neurons supplying glands and visceral targets. The stem describes displacement characteristic of branchial motor neurons instead.",
+        "General somatic efferent neurons supply muscles such as those of the tongue. Their paramedian arrangement contrasts with the laterally displaced branchial motor group described here."
+      ],
+      "references": [
+        {
+          "url": "https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/dvdy.10444",
+          "section": "Introduction; tangential migration of branchiomotor neurons. Animal-specific rostrocaudal paths are not asserted in the revision."
+        },
+        {
+          "url": "https://api.pageplace.de/preview/DT0400.9781626237827_A43504874/preview-9781626237827_A43504874.pdf",
+          "section": "Figure 2.16, arrangement of brainstem nuclear columns during embryonic development"
+        },
+        {
+          "url": "https://ncbi.nlm.nih.gov/books/NBK554569/",
+          "section": "Facial nerve anatomy, pontine course"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "source_batch": {
+      "items": 67,
+      "structural_pass": 0
+    },
+    "applied_patch_in_fixture": {
+      "items": 1,
+      "structural_pass": 1,
+      "changed_fields": [
+        "x",
+        "w"
+      ]
+    }
+  },
+  "remaining_checks": [
+    "Independent anatomy review of the replacement explanations, the keyed migration wording and source coverage",
+    "Full semantic duplicate screening and release validation"
+  ]
+}
