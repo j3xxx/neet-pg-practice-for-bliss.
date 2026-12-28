@@ -1,0 +1,68 @@
+{
+  "kind": "agent-hq-release-qa-v1",
+  "checked_main": "3e507e617e6af23b2a2aa95474d48be922eab28a",
+  "manifest_blob": "cd443a4a05fd01b7d8ea2b111020f459a0a3c5",
+  "eligible_questions": [],
+  "handoff": {
+    "path": "question-bank/staging/audited-agent-hq-52001499745-1-q9.json",
+    "blob": "1338b4cef9bc9d638f7819cabf6fd867a4e1527a",
+    "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+    "source_blob": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+    "id": "agent-hq-52001499745-1-9",
+    "disposition": "Existing quarantine confirmed. Preserve original and keep out of practice.",
+    "next_action": "If the reviewer requests a revision, preserve ID and keyed concept. Replace the overlapping measurement-error options with plausible analytic alternatives and require interpretation of different stratum-specific risk ratios on the stated scale. Supply the revised blob, concept-first rationales, a verified Park edition and section, an applicable official Indian reference, and independent content and duplicate review."
+  },
+  "duplicate_followup": {
+    "scope": "Targeted effect-modification term scan of registered batch records and embedded bank text, plus draft stems, keys and rationales in four documented Agent HQ artifacts. Other pending handoffs and alternative rejection ledgers are outside this scan.",
+    "registered_near_match": {
+      "id": "draft-0091",
+      "path": "question-bank/batches/draft-community-epidemiology-005.json",
+      "blob": "7ecadaf63bc5b108c541fd132326c2c187c7669d",
+      "finding": "Effect modification appears as a distractor. This item tests uncontrolled confounding and provides no comparison of stratum-specific risk ratios."
+    },
+    "staged_near_match": {
+      "id": "agent-hq-52000554538-1-7",
+      "path": "question-bank/staging/agent-hq-52000554538-1.json",
+      "blob": "560ac0413574c3b37d6709014cf111e82d9a1d7a",
+      "finding": "Already flagged for review or key disagreement. The stem both asserts heterogeneity and specifies identical stratum-specific risk ratios that differ from the crude ratio. The specified ratio pattern supports confounding, which appears as a distractor, so this record cannot serve as a cleared representative. Keep the existing hold. Any separate revision must resolve the contradiction and be checked for overlap with draft-0091 and the Q9 revision."
+    },
+    "no_duplicate_clearance": true
+  },
+  "references": [
+    {
+      "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+      "section": "Effect Modification; Controlling for Confounding"
+    },
+    {
+      "url": "https://encepp.europa.eu/encepp-toolkit/methodological-guide/chapter-7-effect-modification-and-interaction_en",
+      "section": "Chapter 7, choice of effect scale"
+    }
+  ],
+  "actions": {
+    "cron_utc": "23 */6 * * *",
+    "last_due_ist": "2026-12-28T17:53:00+05:30",
+    "next_due_ist": "2026-12-28T23:53:00+05:30",
+    "observed": "No run for the 17:53 IST slot was returned for the checked recent main heads, repaired head or latest known successful scheduled head. Cause unverified.",
+    "already_staged_run": 52244253975,
+    "artifact_id": 18028313345,
+    "guard_and_generation_job": "success"
+  },
+  "checks": {
+    "question_bank": "pass, 5491 unique stems across 127 registered batches",
+    "fast_engine": "pass",
+    "inventory": "pass",
+    "practice_loader": "21 passed",
+    "topic_aliases": "pass",
+    "production": "No release in this run. Previous production-matched browser fixture had 48 playable items in Epidemiology and study designs."
+  },
+  "counts": {
+    "authored": 0,
+    "fixed": 0,
+    "newly_staged": 0,
+    "independently_cleared": 0,
+    "newly_registered": 0,
+    "new_live_additions_from_this_run": 0
+  },
+  "medical_review_status": "pending",
+  "publication_status": "draft"
+}
