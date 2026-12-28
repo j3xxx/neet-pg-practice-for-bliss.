@@ -1,0 +1,37 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-8",
+      "decision": "quarantine",
+      "answer_index": 0,
+      "factual_findings": "A is the most plausible explanation but asserts unchanged true incidence without sufficient evidence. Stable severe cases and admissions cannot exclude an increase in mild infections. B rationale falsely requires proportional increases in severe outcomes during an outbreak. C and D are weak distractors; distinguish reporting completeness, case-definition changes, true incidence and false-positive reporting. Preserve ID and answer index; qualify A as a hypothesis requiring independent ascertainment, not proof. CDC D.2.e explicitly recommends external data to estimate true frequency and identifies heightened awareness as a cause of sensitivity changes.",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/mmwR/preview/mmwrhtml/rr5013a1.htm",
+          "section": "D.2.e Sensitivity, methods and discussion"
+        },
+        {
+          "url": "https://www.cdc.gov/nndss/notifiable-infectious-disease-tables/about-data.html",
+          "section": "Completeness and surveillance system characteristics"
+        }
+      ],
+      "duplicate_scope": "Not cleared; registered, embedded and other staged runs not compared.",
+      "unresolved_checks": [
+        "Alternative ledger naming variants",
+        "Park and Indian official source verification",
+        "Cross-bank semantic duplicates",
+        "Distractor redesign and concept-first explanation"
+      ]
+    }
+  ],
+  "rejected_ids": [
+    "agent-hq-52001499745-1-8"
+  ]
+}
