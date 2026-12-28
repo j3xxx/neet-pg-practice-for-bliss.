@@ -28,7 +28,7 @@
     flakes=Array.from({length:w<700?25:40},()=>({x:Math.random()*w,y:Math.random()*h,r:.7+Math.random()*1.5,v:9+Math.random()*19,a:.18+Math.random()*.42,p:Math.random()*6.28}));
   }
   function allowed() {
-    return enabled && !motion.matches && !document.hidden && dashboard.getClientRects().length>0 && !dashboard.classList.contains('hidden') && !(typeof mockRunning !== 'undefined' && mockRunning);
+    return enabled && !motion.matches && !document.hidden && dashboard.getClientRects().length>0 && !dashboard.classList.contains('hidden') && !(typeof mockStarted !== 'undefined' && mockStarted && !mockSubmitted);
   }
   function stop() {
     cancelAnimationFrame(frame); frame=0; canvas.style.display='none';
