@@ -1,0 +1,27 @@
+{
+  "kind": "agent-hq-release-disposition-v1",
+  "checked_main": "3a7dfd9a06e70f85101e0304e51cf616eb7a45d8",
+  "source_path": "question-bank/staging/agent-hq-52181563125-1.json",
+  "source_blob_sha": "c2412775451fd5d5efbe5622bdc8437704b1871e",
+  "audit_path": "question-bank/staging/audited-agent-hq-52181563125-1-q10.json",
+  "audit_blob_sha": "651e98542981464b0b32ed9bd026f688bdc0ec91",
+  "rejected_or_withheld_ids": [
+    "agent-hq-52181563125-1-10"
+  ],
+  "decisions": [
+    {
+      "id": "agent-hq-52181563125-1-10",
+      "decision": "withhold_incorrect_key",
+      "original_answer_index": 0,
+      "independent_answer_index": 2,
+      "reason": "Verified that the unflagged source keys the adductor canal. The independent audit localizes the combined deficit to the proximal femoral nerve and identifies muscular lacuna as the best existing option. A source cross-check confirms the saphenous branch enters the adductor canal after separating from the parent nerve.",
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11671740/"
+      ],
+      "next_check": "Preserve the original. Submit a separate revision with clearer proximal localization, a corrected option arrangement, and freshly reviewed concept-first rationales in display order. Verify full cross-bank duplicate scope before release."
+    }
+  ],
+  "eligible_questions": [],
+  "medical_review_status": "pending",
+  "publication_status": "draft"
+}
