@@ -1,0 +1,40 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52181563125-1.json",
+  "input_blob_sha": "c2412775451fd5d5efbe5622bdc8437704b1871e",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52181563125-1-4",
+      "decision": "quarantine",
+      "answer_index": 0,
+      "factual_findings": "A is best: left gonadal drainage into left renal vein permits upstream congestion from renal tumor obstruction. Angle is not the necessary causal feature; references disagree on angle terminology. B is false for usual left anatomy; its rationale incorrectly asserts protection of the right testis even with elevated central venous pressure. C describes direct gonadal compression, which is not the demonstrated tumor mechanism; classic nutcracker syndrome involves left renal vein compression. D concerns the opposite side and does not explain the case. Distractors B and D are readily eliminated, and the vignette directly supplies renal vein invasion; hard-only threshold not met. Recommend removing absolute protection and angle-dependent causal claims, and redesigning distractors before independent re-review. No corrected candidate released.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9767781/",
+          "section": "Anatomy"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538298/?report=reader",
+          "section": "Renal veins; clinical significance"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK448113/",
+          "section": "Introduction; Etiology"
+        }
+      ],
+      "duplicate_scope": "Compared stems of all 30 candidates in runs 52001499745, 52000179940, 52000554538: epidemiology objectives, no overlapping gonadal drainage objective. Registered and embedded bank not checked; no uniqueness clearance.",
+      "unresolved_checks": [
+        "Registered and embedded semantic duplicates",
+        "Alternative ledger naming variants",
+        "Hard-level distractor redesign and independent review"
+      ]
+    }
+  ],
+  "rejected_ids": [
+    "agent-hq-52181563125-1-4"
+  ]
+}
