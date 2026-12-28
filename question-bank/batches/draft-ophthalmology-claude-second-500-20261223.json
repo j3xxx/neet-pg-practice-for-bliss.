@@ -728,15 +728,15 @@
         "Hexose monophosphate shunt"
       ],
       "a": 1,
-      "x": "The avascular lens lives in a low-oxygen environment, so most of its energy comes from anaerobic glycolysis; mitochondria are confined largely to the epithelium and superficial fibres. Clinical pearl: excess glucose is shunted to the sorbitol pathway, contributing to diabetic cataract.",
+      "x": "Core concept: The crystalline lens is avascular, and mature central fiber cells have lost their mitochondria and other organelles.\nMechanism: Glucose from aqueous humor enters lens cells and is predominantly metabolized through glycolysis, which produces ATP without requiring mitochondrial respiration.\nWhy correct: The question asks for the major ATP-producing route across the whole lens, rather than the most efficient ATP-producing pathway per glucose molecule.\nHigh-yield: The anterior epithelial layer retains mitochondria, so oxidative phosphorylation can contribute to energy production locally. ATP supports ionic balance and transparency.\nExam trap: The pentose phosphate pathway is important for NADPH and antioxidant defense, not the principal source of ATP. The polyol pathway consumes reducing equivalents.\nRevision takeaway: Think avascular lens and organelle-free mature fibers: glycolysis supplies energy, while NADPH protects lens proteins.",
       "w": [
-        "It occurs only in the epithelium and outer fibres because deeper fibres lack mitochondria.",
-        "It converts glucose to sorbitol and fructose and is not the main energy source.",
-        "This mainly supplies NADPH and pentoses rather than the bulk of ATP."
+        "Oxidative phosphorylation generates ATP efficiently in mitochondria, but mature lens fibers lack those organelles; it contributes mainly in metabolically active peripheral cells.",
+        "The polyol pathway converts glucose into sorbitol and is relevant in hyperglycemia; it does not directly generate the ATP needed for lens homeostasis.",
+        "The hexose monophosphate shunt primarily produces NADPH for maintenance of reduced glutathione and ribose for biosynthesis, rather than ATP."
       ],
       "question_type": "conceptual",
       "source_type": "original",
-      "source_reference": "Khurana's Comprehensive Ophthalmology - lens metabolism",
+      "source_reference": "Khurana's Comprehensive Ophthalmology - lens metabolism; explanation review 2026-12-28: https://pmc.ncbi.nlm.nih.gov/articles/PMC5538311/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -11992,15 +11992,15 @@
         "Neuroectoderm"
       ],
       "a": 2,
-      "x": "The optic vesicle induces the overlying surface ectoderm to thicken into the lens placode, which invaginates and separates as the lens vesicle. Clinical pearl: the lens capsule is the basement membrane of this epithelium and encloses lens proteins away from the immune system from early fetal life.",
+      "x": "Core concept: The crystalline lens develops from a specialized patch of surface ectoderm immediately adjacent to the developing optic vesicle.\nMechanism: Signals exchanged between the optic vesicle and overlying ectoderm induce thickening into a lens placode, then invagination into a lens pit and separation of a lens vesicle.\nWhy correct: The question asks for the actual tissue of origin, rather than the tissue that provides inductive signals during development.\nHigh-yield: The posterior vesicle cells form primary lens fibers while the anterior cells persist as an epithelium that generates secondary fibers at the equator.\nExam trap: The optic vesicle originates from neuroectoderm and induces lens formation, but the resulting lens itself is not derived from that tissue.\nRevision takeaway: Surface ectoderm gives rise to the lens; optic vesicle neuroectoderm provides important inductive signals.",
       "w": [
-        "It forms corneal stroma and endothelium, trabecular meshwork and most sclera, but no lens tissue.",
-        "Mesoderm contributes to extraocular muscle and vascular endothelium, not to lens cells.",
-        "It forms the retina, retinal pigment epithelium, optic nerve and the epithelium of iris and ciliary body, not the lens."
+        "Neural crest cells contribute to several anterior segment mesenchymal tissues, but they do not form the crystalline lens epithelium or fibers.",
+        "Paraxial mesoderm contributes to muscles and other supporting structures around the orbit, whereas the lens originates in a specialized ectodermal placode.",
+        "Neuroectoderm gives rise to the retinal layers and optic vesicle, which helps induce lens formation without constituting the lens itself."
       ],
       "question_type": "one_liner",
       "source_type": "original",
-      "source_reference": "AAO BCSC Lens and Cataract - Development of the lens",
+      "source_reference": "AAO BCSC Lens and Cataract - Development of the lens; explanation review 2026-12-28: https://pmc.ncbi.nlm.nih.gov/articles/PMC10032449/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -12018,21 +12018,21 @@
       ],
       "q": "Which event during lens development gives rise to the embryonic nucleus?",
       "o": [
-        "Condensation of the tunica vasculosa lentis into fibres",
-        "Migration of equatorial cells to form secondary fibres",
+        "Differentiation of anterior vesicle cells into lens epithelium",
+        "Proliferation and elongation of equatorial cells into secondary fibres",
         "Elongation of posterior vesicle cells into primary fibres",
-        "Elongation of anterior vesicle cells into primary fibres"
+        "Migration of periocular mesenchyme around the vesicle"
       ],
       "a": 2,
-      "x": "Cells of the posterior wall of the lens vesicle elongate anteriorly and obliterate its cavity, forming the primary lens fibres of the embryonic nucleus. All later secondary fibres arise from the equatorial epithelium and are laid around it. Clinical pearl: because primary fibres come from the posterior cells, the adult lens has no posterior epithelium.",
+      "x": "Core concept: The embryonic nucleus consists of the first generation of lens fibers formed after the lens vesicle separates from the surface ectoderm.\nMechanism: Cells lining the posterior vesicle elongate toward the anterior wall, fill its lumen, and differentiate into primary lens fibers.\nWhy correct: The question specifies the embryonic nucleus, which is established by primary rather than the subsequently deposited secondary fibers.\nHigh-yield: Anterior vesicle cells persist as the anterior lens epithelium. Equatorial epithelial cells subsequently divide and differentiate, depositing new secondary fiber layers around older ones.\nExam trap: Do not confuse the lens capsule or transient fetal vascular structures with the lens fibers themselves. They are anatomically distinct.\nRevision takeaway: Primary posterior vesicle fibers form the embryonic nucleus; later equatorial fibers add successive layers throughout life.",
       "w": [
-        "This is a transient vascular net that nourishes the fetal lens and then regresses.",
-        "Secondary fibres form the fetal nucleus and later layers surrounding the embryonic nucleus.",
-        "Anterior cells remain as a single layer of lens epithelium and do not form primary fibres."
+        "Anterior vesicle cells form the epithelial layer of the lens, not the elongated primary fibers that constitute the embryonic nucleus.",
+        "Equatorial epithelial cells generate secondary lens fibers, which surround the primary fibers later rather than establish the central embryonic nucleus.",
+        "Periocular mesenchyme contributes surrounding ocular structures; it does not differentiate into the primary fibers of the surface-ectoderm-derived lens vesicle."
       ],
       "question_type": "conceptual",
       "source_type": "original",
-      "source_reference": "AAO BCSC Lens and Cataract - Development of the lens",
+      "source_reference": "AAO BCSC Lens and Cataract - Development of the lens; explanation review 2026-12-28: https://pmc.ncbi.nlm.nih.gov/articles/PMC10032449/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -12088,15 +12088,15 @@
         "Coronary cataract"
       ],
       "a": 2,
-      "x": "Lamellar cataract affects a specific layer of fibres formed at the time of a transient insult, leaving clear lens inside and outside, and riders are characteristic. Clinical pearl: it is often associated with hypocalcaemia or vitamin D deficiency and may show enamel hypoplasia of teeth.",
+      "x": "Core concept: Lamellar cataract is a developmental lens opacity confined predominantly to a particular concentric layer of lens fibers.\nMechanism: Lens fibers are added in successive shells, so an interruption in their development can leave a cloudy layer bordered by more transparent fibers.\nWhy correct: A disk-like opaque zone surrounding a relatively clear nucleus, with radial peripheral extensions known as riders, is characteristic of a lamellar cataract.\nHigh-yield: The layer can be bilateral; visual impairment depends on the opacity's density and position relative to the visual axis.\nExam trap: Sutural opacities follow the Y-shaped junctions rather than forming a complete concentric shell. Dot cataracts produce discrete punctate lesions.\nRevision takeaway: A cloudy ring or shell surrounding clearer central fibers, especially with riders, indicates lamellar or zonular cataract.",
       "w": [
-        "This opacity follows the Y sutures and does not form a disc around the nucleus.",
-        "These are multiple small bluish punctate opacities that rarely reduce vision.",
-        "This is a ring of club-shaped opacities in the peripheral cortex appearing around puberty, without a central disc or riders."
+        "Sutural cataract tracks the anterior or posterior lens sutures, producing characteristic branching opacities instead of a concentric discoid layer with riders.",
+        "Cerulean cataract produces numerous blue-white punctate lens opacities, rather than a single affected lamella between clearer internal and external layers.",
+        "Coronary cataract is a more peripheral arrangement of radial or club-shaped opacities, not the central discoid lamellar pattern described here."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "Khurana Comprehensive Ophthalmology - Congenital and developmental cataract",
+      "source_reference": "Khurana Comprehensive Ophthalmology - Congenital and developmental cataract; explanation review 2026-12-28: https://www.ncbi.nlm.nih.gov/books/NBK572080/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -12114,21 +12114,21 @@
       ],
       "q": "A 3-week-old full-term infant has a dense central cataract in the right eye only; the left eye is normal. What is the most appropriate timing of surgery?",
       "o": [
-        "At about 2 years of age with primary IOL",
-        "Only after strabismus or nystagmus appears",
-        "Between 4 and 6 weeks of age",
-        "Between 6 and 9 months of age"
+        "During the first 2–3 weeks of life",
+        "At approximately 10–12 weeks of age",
+        "Between approximately 4 and 8 weeks of age",
+        "At approximately 3–4 months of age"
       ],
       "a": 2,
-      "x": "A dense unilateral congenital cataract causes severe deprivation amblyopia, so surgery is advised at about 4-6 weeks, followed promptly by optical correction and occlusion therapy. Operating earlier raises the risk of aphakic glaucoma, while delay compromises vision. Clinical pearl: for dense bilateral cataracts the usual window extends to about 6-8 weeks.",
+      "x": "Core concept: Dense unilateral congenital cataract blocks patterned visual input during a sensitive phase of infant visual development.\nMechanism: The affected eye competes with the normal fellow eye for cortical representation. Prolonged blur or absent stimulation leads to deprivation amblyopia.\nWhy correct: For a healthy full-term infant already aged three weeks, expedited surgery during approximately four to eight weeks is the best listed timing; published recommendations vary within that window.\nHigh-yield: Surgery is only one part of visual rehabilitation: rapid optical correction and appropriate amblyopia therapy are critical, with long-term glaucoma monitoring.\nExam trap: Do not simply extrapolate the same timing to every partial or bilateral cataract. Timing balances visual deprivation against surgical and anesthesia risks.\nRevision takeaway: Dense unilateral infant cataract needs expedited treatment and visual rehabilitation; an individualized plan is arranged through pediatric ophthalmology.",
       "w": [
-        "Waiting for easier IOL implantation sacrifices the critical period of visual development.",
-        "These signs indicate that severe amblyopia is already established.",
-        "By this age dense unilateral deprivation has usually caused profound, poorly reversible amblyopia."
+        "Surgery in the earliest neonatal weeks can increase later glaucoma risk; the first three weeks have also passed in this case.",
+        "Waiting until ten to twelve weeks may increase unilateral deprivation amblyopia risk; both earlier conventional examination guidance and recent reviews favor earlier surgery.",
+        "Waiting until three or four months prolongs asymmetric deprivation during visual maturation and is inappropriate when a dense unilateral cataract can be treated earlier."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "Kanski's Clinical Ophthalmology - Management of congenital cataract",
+      "source_reference": "Kanski's Clinical Ophthalmology - Management of congenital cataract; explanation review 2026-12-28: https://www.ncbi.nlm.nih.gov/books/NBK572080/; https://pmc.ncbi.nlm.nih.gov/articles/PMC12399275/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -12147,20 +12147,20 @@
       "q": "A 2-month-old undergoes surgery for bilateral dense cataracts. Which surgical plan best reduces the chance of early visual axis reopacification?",
       "o": [
         "Lens aspiration with posterior capsulorhexis and anterior vitrectomy",
-        "Intracapsular extraction with anterior chamber IOL",
+        "Lens aspiration with posterior capsulorhexis but preservation of anterior hyaloid",
         "Lens aspiration with intact and polished posterior capsule",
-        "Phacoemulsification with a primary multifocal IOL implant"
+        "Lens aspiration with anterior capsulorhexis enlargement alone"
       ],
       "a": 0,
-      "x": "In infants the posterior capsule opacifies rapidly and the anterior hyaloid acts as a scaffold for proliferating lens cells. Removing the central posterior capsule and anterior vitreous keeps the visual axis clear. Clinical pearl: the eye is then usually rehabilitated with contact lenses or glasses, with secondary IOL implantation later.",
+      "x": "Core concept: Infant eyes have a pronounced tendency to develop postoperative visual-axis opacification following removal of cataractous lens material.\nMechanism: Residual lens epithelial cells can proliferate and migrate onto the posterior capsule; the anterior vitreous surface may also support subsequent membrane formation.\nWhy correct: In a two-month-old, opening the central posterior capsule and removing the anterior vitreous reduces substrates for recurrent central obstruction.\nHigh-yield: A clear visual axis is particularly important during visual development because even a technically successful operation can be followed by deprivation amblyopia.\nExam trap: Polishing a retained posterior capsule is not usually adequate prevention in infants. Older cooperative children may allow other approaches to subsequent opacification.\nRevision takeaway: In the very young infant, posterior capsulotomy or capsulorhexis plus anterior vitrectomy helps preserve the visual axis.",
       "w": [
-        "Intracapsular removal is contraindicated in children because of the strong hyaloidocapsular attachment.",
-        "An intact capsule in an infant opacifies very quickly even after polishing.",
-        "The soft infant lens needs no ultrasound, and multifocal IOLs are unsuitable for a rapidly growing eye."
+        "Posterior capsulorhexis opens the capsule but leaving the anterior hyaloid intact may allow recurrent visual-axis membranes in a very young infant.",
+        "Polishing the posterior capsule does not reliably prevent rapidly proliferating residual lens epithelial cells from returning to the central visual axis.",
+        "Enlarging the anterior capsulorhexis affects anterior access but does not address the posterior capsule and anterior vitreous substrates for opacification."
       ],
       "question_type": "integrated",
       "source_type": "original",
-      "source_reference": "Kanski's Clinical Ophthalmology - Management of congenital cataract",
+      "source_reference": "Kanski's Clinical Ophthalmology - Management of congenital cataract; explanation review 2026-12-28: https://pmc.ncbi.nlm.nih.gov/articles/PMC12399275/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -12184,15 +12184,15 @@
         "Implant less than +26 D, leaving planned hypermetropia"
       ],
       "a": 3,
-      "x": "The child's axial length will continue to increase, producing a myopic shift. Deliberate undercorrection (roughly 20% under 2 years of age) allows the eye to grow toward a more acceptable refraction, with residual error corrected by glasses. Clinical pearl: the younger the child, the greater the planned undercorrection.",
+      "x": "Core concept: Selecting intraocular lens power in a growing child differs from calculating the implant intended for a stable adult eye.\nMechanism: Continued axial elongation generally shifts a pseudophakic child's refraction toward myopia over time because the artificial implant has fixed power.\nWhy correct: A deliberately lower IOL power than the calculated emmetropic value leaves initial hyperopia, allowing room for expected subsequent myopic shift.\nHigh-yield: The exact target should be individualized using age, ocular dimensions, contralateral refraction, rehabilitation requirements and expected growth rather than a universal percentage.\nExam trap: Do not assume an unchanging adult emmetropic target or intentionally induce early myopia solely because the child is young.\nRevision takeaway: Plan for the growing eye: consider modest undercorrection and treat the residual refractive error promptly to support visual development.",
       "w": [
-        "Initial myopia would be compounded by the later myopic shift of growth.",
-        "A fixed adult value ignores the child's own biometry and gives an unpredictable refraction.",
-        "Immediate emmetropia would turn into significant myopia as the eye elongates."
+        "A stronger implant would generally create initial myopia and could compound the anticipated later myopic shift rather than accommodate it.",
+        "A fixed average adult implant power ignores the child's measured axial length and corneal power, potentially creating a substantial refractive error.",
+        "Immediate emmetropia can be appropriate in some older children, but at age two significant future axial growth usually warrants individualized undercorrection."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "AAO BCSC Lens and Cataract - IOL power selection in children",
+      "source_reference": "AAO BCSC Lens and Cataract - IOL power selection in children; explanation review 2026-12-28: https://pmc.ncbi.nlm.nih.gov/articles/PMC4293928/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -12216,15 +12216,15 @@
         "Homocystinuria"
       ],
       "a": 1,
-      "x": "In classic galactosaemia (GALT deficiency), galactitol accumulates in the lens and draws in water, producing the oil droplet cataract. Clinical pearl: early withdrawal of milk (galactose) can reverse the lens change.",
+      "x": "Core concept: Classic galactosemia is an inherited defect of galactose metabolism commonly associated with systemic illness after dietary milk exposure.\nMechanism: Excess galactose can be reduced by aldose reductase to galactitol, a poorly metabolized polyol that increases osmotic stress within the lens.\nWhy correct: The neonatal combination of vomiting, jaundice, hepatomegaly and a central oil-droplet cataract strongly suggests a disorder of galactose metabolism.\nHigh-yield: Galactokinase deficiency can also produce galactitol-related lens opacity, but the severe systemic neonatal illness favors classic galactosemia in this vignette.\nExam trap: Do not confuse this opacity with the oil-droplet retroillumination reflex of anterior lenticonus, where an abnormal lens shape produces the optical finding.\nRevision takeaway: Neonatal liver dysfunction plus cataract following milk exposure suggests galactosemia; galactitol accumulation explains the characteristic lens change.",
       "w": [
-        "It causes a sunflower cataract and Kayser-Fleischer ring, usually presenting in older children or adults.",
-        "It causes dense congenital cataract and microphakia with hypotonia and renal tubular dysfunction.",
-        "Its main ocular feature is lens subluxation rather than an oil droplet cataract."
+        "Wilson disease can produce copper deposition and a sunflower cataract, but it does not characteristically present with this milk-associated neonatal metabolic syndrome.",
+        "Lowe syndrome combines congenital cataracts, hypotonia and renal proximal tubular dysfunction; the prominent hepatic illness and oil-droplet appearance favor galactosemia instead.",
+        "Homocystinuria classically produces ectopia lentis with systemic thrombotic risk, rather than this neonatal liver disease with a galactitol-related lens opacity."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "Parsons' Diseases of the Eye - Metabolic cataract",
+      "source_reference": "Parsons' Diseases of the Eye - Metabolic cataract; explanation review 2026-12-28: https://www.ncbi.nlm.nih.gov/books/NBK572080/; https://pmc.ncbi.nlm.nih.gov/articles/PMC5538311/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -12344,15 +12344,15 @@
         "Early nuclear sclerotic cataract"
       ],
       "a": 0,
-      "x": "A posterior subcapsular opacity lies near the nodal point, so it degrades vision disproportionately when the pupil constricts in bright light or during near work. Clinical pearl: glare testing reveals disability that dim-room Snellen acuity underestimates.",
+      "x": "Core concept: Posterior subcapsular cataract is an opacity in the superficial posterior lens near the central optical axis, just anterior to the capsule.\nMechanism: Bright illumination and near fixation constrict the pupil, concentrating transmitted light through a smaller central region affected by the opacity.\nWhy correct: Severe glare and disproportionate difficulty reading despite reasonably preserved dim-room distance acuity therefore strongly favor posterior subcapsular cataract.\nHigh-yield: The lesion is best identified by slit-lamp examination and retroillumination. Symptomatic impairment may exceed that suggested by a conventional acuity chart.\nExam trap: Cortical cataract also causes glare, so glare alone is nonspecific; the combination with disproportionate near impairment supports the central posterior opacity.\nRevision takeaway: Near vision worse than expected, glare in bright light, and acceptable dim-room acuity point toward posterior subcapsular cataract.",
       "w": [
-        "Peripheral spokes are hidden behind the iris when the pupil is small and spare reading early on.",
-        "These scattered punctate opacities are usually visually insignificant.",
-        "It mainly blurs distance vision and often improves near vision through index myopia."
+        "Peripheral cortical spokes may cause glare as they advance, but the described near-task disability despite relatively preserved dim-room acuity favors posterior subcapsular opacity.",
+        "Cerulean or blue dot opacities are often developmental and relatively asymptomatic; this newly troublesome pattern of glare is less characteristic.",
+        "Early nuclear sclerosis commonly produces an index myopic shift, potentially improving unaided near vision rather than causing this characteristic disproportionate near difficulty."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "Kanski's Clinical Ophthalmology - Acquired cataract",
+      "source_reference": "Kanski's Clinical Ophthalmology - Acquired cataract; explanation review 2026-12-28: https://www.ncbi.nlm.nih.gov/books/NBK539699/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -12376,15 +12376,15 @@
         "Brunescent cataract"
       ],
       "a": 2,
-      "x": "Complete liquefaction of the cortex lets the dense nucleus gravitate inferiorly, where it moves with head position. Clinical pearl: protein may leak through the intact but permeable capsule and cause phacolytic glaucoma.",
+      "x": "Core concept: Morgagnian cataract is a subtype of hypermature cataract, defined by advanced breakdown and liquefaction of the lens cortex.\nMechanism: The dense remaining nucleus is no longer firmly supported within the fragmented cortex and can settle inferiorly under gravity.\nWhy correct: The stem describes both liquefied milky cortex and a dependent brown nucleus, which distinguishes the Morgagnian appearance from other cataract stages.\nHigh-yield: A hypermature lens may develop complications such as leakage of lens proteins and secondary open-angle phacolytic glaucoma, even without overt capsule rupture.\nExam trap: Intumescent lenses swell with hydration; hypermature lenses with cortical liquefaction may instead have an irregular or wrinkled capsular appearance.\nRevision takeaway: A mobile or sunken dense nucleus suspended in liquefied cortex is the classic clue to Morgagnian cataract.",
       "w": [
-        "This is a swollen lens that has imbibed water and shallows the anterior chamber; the nucleus has not sunk.",
-        "Here water is lost and the lens shrinks, with a wrinkled capsule and calcific deposits, not milky cortex.",
-        "This is a dense brown nuclear cataract with no cortical liquefaction."
+        "An intumescent cataract has increased lens volume from hydration; it does not specifically require liquefied cortex with a dependent nucleus.",
+        "A shrunken sclerotic hypermature lens has advanced degenerative change, but an inferior nucleus suspended in liquefied cortex specifically indicates the Morgagnian subtype.",
+        "Brunescent cataract describes marked brown nuclear discoloration and hardness; the color alone does not establish that the surrounding cortex has liquefied."
       ],
       "question_type": "one_liner",
       "source_type": "original",
-      "source_reference": "Khurana Comprehensive Ophthalmology - Senile cataract",
+      "source_reference": "Khurana Comprehensive Ophthalmology - Senile cataract; explanation review 2026-12-28: https://www.ncbi.nlm.nih.gov/books/NBK539699/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -12440,15 +12440,15 @@
         "Trabeculectomy with mitomycin C"
       ],
       "a": 0,
-      "x": "This is phacomorphic angle closure from an intumescent lens. Once IOP and inflammation are controlled, removing the lens removes the cause. Clinical pearl: a markedly asymmetrical chamber depth compared with the fellow eye points to a lens-related mechanism.",
+      "x": "Core concept: Phacomorphic glaucoma is secondary angle closure attributable to enlargement of a swollen cataractous crystalline lens.\nMechanism: The expanded lens crowds the anterior segment and can promote pupillary block, narrowing or closing the iridocorneal angle and obstructing outflow.\nWhy correct: Acute pain, marked pressure elevation, shallow anterior chamber and swollen white cataract identify a mechanical lens-related obstruction in this vignette.\nHigh-yield: Initial pressure and inflammation control improves the conditions for definitive lens removal. An implant is selected when intraocular support and operative circumstances permit.\nExam trap: Laser iridotomy may address a pupillary-block component, but it does not remove the enlarged lens or fully correct lens crowding.\nRevision takeaway: A swollen lens plus shallow chamber suggests phacomorphic glaucoma; definitive treatment addresses the lens rather than only lowering pressure.",
       "w": [
-        "Miotics relax the zonules and allow forward lens movement, which can worsen the closure.",
-        "Iridotomy may relieve some pupillary block but leaves the swollen lens crowding the angle.",
-        "Filtering surgery does not address the cause and is hazardous in a very shallow chamber."
+        "Long-term pilocarpine does not remove the swollen lens and can increase anterior segment crowding in some lens-related mechanisms of angle closure.",
+        "Laser iridotomy can relieve a pupillary-block component, but the enlarged cataract remains and may continue causing anatomical angle compromise.",
+        "Trabeculectomy creates an alternative drainage pathway but is not first-line definitive treatment when the primary obstruction is the intumescent crystalline lens itself."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "Khurana Comprehensive Ophthalmology - Complications of cataract",
+      "source_reference": "Khurana Comprehensive Ophthalmology - Complications of cataract; explanation review 2026-12-28: https://pmc.ncbi.nlm.nih.gov/articles/PMC5583685/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -12466,21 +12466,21 @@
       ],
       "q": "Ten days after extracapsular surgery with much retained cortex, a patient has mutton-fat keratic precipitates, a hypopyon and moderate pain. Aqueous cultures are sterile and histology of aspirated material shows zonal granulomatous inflammation around lens fibres. What is the diagnosis?",
       "o": [
-        "Sympathetic ophthalmia",
+        "Acute postoperative bacterial endophthalmitis",
         "Phacolytic reaction",
         "Phacoanaphylactic (phacoantigenic) uveitis",
         "Toxic anterior segment syndrome"
       ],
       "a": 2,
-      "x": "Exposure of sequestered lens proteins can provoke a zonal granulomatous reaction after a latent period. Management is intensive corticosteroids and surgical removal of the retained lens material. Clinical pearl: it must be distinguished from infective endophthalmitis, which needs urgent intravitreal antibiotics.",
+      "x": "Core concept: Phacoantigenic uveitis is lens-associated inflammation after disruption of the lens capsule and exposure of lens proteins to intraocular tissues.\nMechanism: A granulomatous inflammatory response may develop around retained or exposed lens material, with macrophages and other inflammatory cells surrounding lens fibers.\nWhy correct: Retained cortex, delayed granulomatous anterior inflammation and the characteristic histologic pattern favor lens-induced uveitis over a purely toxic or infectious process.\nHigh-yield: An apparently sterile inflammatory episode can resemble postoperative infection. A negative culture alone cannot safely rule out endophthalmitis in clinical practice.\nExam trap: Phacolytic glaucoma more typically results from leakage through the capsule of a longstanding hypermature lens rather than focal granulomatous inflammation around exposed fibers.\nRevision takeaway: After capsule disruption, characteristic lens-centered granulomatous inflammation supports phacoantigenic uveitis; infection requires urgent clinical consideration.",
       "w": [
-        "This is a bilateral diffuse granulomatous panuveitis after penetrating uveal trauma or surgery, not centred on lens fibres.",
-        "This involves leakage from a hypermature intact lens, with macrophages engorged with protein clogging the angle.",
-        "TASS starts within 12-48 hours and causes diffuse corneal oedema, not a delayed zonal granuloma."
+        "Bacterial endophthalmitis can cause postoperative hypopyon and pain, but the lens-centered zonal granulomatous histology favors phacoantigenic inflammation; negative cultures alone are insufficient.",
+        "Phacolytic inflammation occurs with leakage of soluble proteins from an advanced cataract, often causing elevated pressure through open-angle trabecular obstruction.",
+        "Toxic anterior segment syndrome generally causes early sterile inflammation after surgery, usually without the specific lens-centered granulomatous histology described here."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "AAO BCSC Lens and Cataract - Lens-induced uveitis",
+      "source_reference": "AAO BCSC Lens and Cataract - Lens-induced uveitis; explanation review 2026-12-28: https://pmc.ncbi.nlm.nih.gov/articles/PMC7223998/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -12504,15 +12504,15 @@
         "Sunflower subcapsular opacity"
       ],
       "a": 1,
-      "x": "True diabetic cataract shows numerous white punctate and flake-like opacities in the anterior and posterior cortex and may progress rapidly. Clinical pearl: early changes can regress with good glycaemic control.",
+      "x": "Core concept: Rapidly developing snowflake cataract is a classic but uncommon lens manifestation of uncontrolled diabetes, particularly in younger people.\nMechanism: Elevated glucose within the lens can activate the polyol pathway, producing sorbitol and contributing to osmotic and oxidative disturbance of lens fibers.\nWhy correct: The patient's young age, poorly controlled diabetes and rapidly developing bilateral lens opacities favor the characteristic snowflake cortical pattern.\nHigh-yield: Most cataracts in adults with diabetes are not necessarily snowflake cataracts; common age-related nuclear and cortical patterns can also occur more frequently.\nExam trap: The question asks for a classical morphology, not a finding present in every patient with diabetes or proof of a single mechanism.\nRevision takeaway: Rapid bilateral snowflake-shaped cortical lens opacities in a poorly controlled young diabetic are a classic examination association.",
       "w": [
-        "Polychromatic needle-like deposits are typical of myotonic dystrophy or ageing.",
-        "A shield-shaped plaque is associated with atopic dermatitis.",
-        "This is due to copper deposition in Wilson disease or chalcosis."
+        "Christmas tree cataract consists of polychromatic, needle-like lens deposits and has an association with myotonic dystrophy rather than this typical diabetic presentation.",
+        "Anterior subcapsular shield-like opacity is associated with atopic disease and related lens changes, not the classic rapidly developing juvenile diabetic snowflake cataract.",
+        "Sunflower opacity is associated with copper deposition, for example Wilson disease or intraocular copper exposure, rather than hyperglycemia-related cortical lens change."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "Kanski's Clinical Ophthalmology - Diabetic cataract",
+      "source_reference": "Kanski's Clinical Ophthalmology - Diabetic cataract; explanation review 2026-12-28: https://www.ncbi.nlm.nih.gov/books/NBK572080/; https://pmc.ncbi.nlm.nih.gov/articles/PMC10724013/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -12530,21 +12530,21 @@
       ],
       "q": "Which enzyme initiates the osmotic mechanism of cataract formation in hyperglycaemia?",
       "o": [
-        "Galactose-1-phosphate uridyltransferase",
+        "Glucose-6-phosphate dehydrogenase",
         "Hexokinase",
         "Sorbitol dehydrogenase",
         "Aldose reductase"
       ],
       "a": 3,
-      "x": "Excess glucose is reduced to sorbitol by aldose reductase. Sorbitol crosses membranes poorly and is cleared slowly, so it draws water into the lens fibres. Clinical pearl: the same enzyme converts galactose to galactitol in galactosaemic cataract.",
+      "x": "Core concept: The polyol pathway is an alternative pathway of glucose metabolism that becomes particularly relevant inside the lens during sustained hyperglycemia.\nMechanism: Aldose reductase uses NADPH to reduce glucose to sorbitol. Intracellular polyol accumulation can disturb osmotic equilibrium and promote oxidative stress.\nWhy correct: The stem asks for the initiating enzyme responsible for the osmotic mechanism, so the glucose-to-sorbitol step rather than downstream metabolism is decisive.\nHigh-yield: In galactose metabolism the same enzyme produces galactitol, which is poorly metabolized. Accumulation can contribute to lens fiber hydration and damage.\nExam trap: Sorbitol dehydrogenase converts sorbitol onward to fructose; it does not carry out the initial reduction of glucose. Cataract pathogenesis is multifactorial.\nRevision takeaway: Glucose becomes sorbitol through aldose reductase; high polyol levels can disturb lens homeostasis and contribute to cataract formation.",
       "w": [
-        "Its deficiency causes classic galactosaemia and is not involved in diabetic cataract.",
-        "It handles glucose through glycolysis and becomes saturated at high glucose levels, diverting glucose elsewhere.",
-        "It converts sorbitol onward to fructose, and its relative slowness only allows sorbitol to accumulate."
+        "Glucose-6-phosphate dehydrogenase initiates the oxidative pentose phosphate pathway to generate NADPH, but it does not directly convert glucose into sorbitol.",
+        "Hexokinase phosphorylates glucose for entry into glycolysis and related pathways. It does not catalyze the polyol pathway's initial reduction reaction.",
+        "Sorbitol dehydrogenase acts downstream by oxidizing sorbitol to fructose, making it the next enzyme rather than the initiating aldose reductase step."
       ],
       "question_type": "conceptual",
       "source_type": "original",
-      "source_reference": "AAO BCSC Lens and Cataract - Diabetes and the lens",
+      "source_reference": "AAO BCSC Lens and Cataract - Diabetes and the lens; explanation review 2026-12-28: https://pmc.ncbi.nlm.nih.gov/articles/PMC5538311/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -12920,15 +12920,15 @@
         "18.4 D"
       ],
       "a": 1,
-      "x": "SRK: P = A - 2.5L - 0.9K = 118.0 - 57.5 - 39.6 = 20.9 D. Clinical pearl: SRK is a regression formula of mainly historical and teaching value, and modern practice uses newer-generation formulae.",
+      "x": "Core concept: The original Sanders-Retzlaff-Kraff regression equation estimates emmetropic intraocular lens power using an empirical lens constant, axial length and mean corneal power.\nMechanism: In this teaching formula, subtract 2.5 times axial length and 0.9 times keratometry from the selected A-constant.\nWhy correct: Substitute the given values: 2.5 × 23.0 equals 57.5 and 0.9 × 44.0 equals 39.6; 118.0 minus both gives 20.9 D.\nHigh-yield: The A-constant is specific to the implant and calculation context. Modern clinical biometry usually employs more contemporary formulae rather than this original regression.\nExam trap: Do not reverse the coefficients or add corneal power. Both axial length and keratometry enter this historical equation with negative coefficients.\nRevision takeaway: For an original SRK calculation, write P = A − 2.5L − 0.9K before substituting the numerical measurements.",
       "w": [
-        "This is what an axial length of 22 mm would give, not 23 mm.",
-        "This omits part of the keratometry term by using 0.8 D less than required for each 9 D, and does not follow the formula.",
-        "This results from an arithmetic slip that subtracts an extra 2.5 D, equivalent to using a 24 mm axial length."
+        "23.4 D is 2.5 D higher than the correct result, equivalent to subtracting one millimeter less axial-length contribution in this formula.",
+        "25.3 D is too high because it underestimates the total deduction from the A-constant; both measured axial length and keratometry must contribute.",
+        "18.4 D is 2.5 D lower than the correct result, equivalent to applying an extra millimeter of axial-length deduction not supplied by the stem."
       ],
       "question_type": "calculation",
       "source_type": "original",
-      "source_reference": "AAO BCSC Lens and Cataract - IOL power calculation",
+      "source_reference": "AAO BCSC Lens and Cataract - IOL power calculation; explanation review 2026-12-28: Original SRK regression formula stated in stem; arithmetic checked; https://pmc.ncbi.nlm.nih.gov/articles/PMC4293928/ (biometry context)",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -13556,19 +13556,19 @@
       "o": [
         "Three-piece IOL in the sulcus with optic capture",
         "Single-piece acrylic IOL placed in the sulcus",
-        "Single-piece acrylic IOL with haptics across the tear",
+        "Scleral-fixated posterior chamber IOL",
         "Angle-supported rigid IOL as the first choice"
       ],
       "a": 0,
-      "x": "A three-piece lens with thin angulated haptics can sit in the ciliary sulcus, and capturing the optic through an intact rhexis gives stable centration. The power is usually reduced for the more anterior position, though little change is needed with full optic capture. Clinical pearl: single-piece acrylic IOLs should not be placed in the sulcus.",
+      "x": "Core concept: When posterior capsular support becomes inadequate during cataract surgery, implant fixation must depend on the remaining anterior capsule and sulcus anatomy.\nMechanism: A three-piece posterior chamber IOL has haptics suitable for ciliary sulcus placement. Capturing the optic behind an appropriately sized intact anterior capsulorhexis improves stability.\nWhy correct: The vignette specifies an intact anterior capsulorhexis despite inadequate bag support, so sulcus placement with optic capture is the most appropriate listed approach.\nHigh-yield: A single-piece acrylic bag-designed lens can cause iris chafing in the sulcus. If adequate anterior support is absent, alternative fixation may be needed.\nExam trap: Do not choose a sulcus lens solely because the posterior capsule is torn; confirm remaining capsular and zonular support and suitability of the rhexis.\nRevision takeaway: An intact supporting anterior rhexis permits three-piece sulcus fixation with optic capture when in-the-bag implantation is unsafe.",
       "w": [
-        "Its thick square-edged haptics rub the iris, causing pigment dispersion, uveitis, glaucoma and hyphaema.",
-        "Haptics through a large tear give no stable support and risk dislocation into vitreous.",
-        "It is unnecessary when good sulcus support exists and carries corneal endothelial and angle risks."
+        "Single-piece acrylic IOL haptics are generally unsuitable for sulcus fixation because iris contact can cause pigment dispersion, inflammation, pressure elevation or hyphema.",
+        "Scleral fixation is useful when capsular and sulcus support are insufficient, but adds unnecessary complexity when suitable anterior support remains available.",
+        "An anterior chamber angle-supported IOL is an alternative in selected eyes without posterior support, not the preferred first option when sulcus fixation is feasible."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "AAO BCSC Lens and Cataract - IOL placement with capsular compromise",
+      "source_reference": "AAO BCSC Lens and Cataract - IOL placement with capsular compromise; explanation review 2026-12-28: https://pmc.ncbi.nlm.nih.gov/articles/PMC8439552/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -13621,18 +13621,18 @@
         "Aqueous misdirection",
         "Posterior capsular rupture",
         "Suprachoroidal haemorrhage",
-        "Descemet membrane detachment"
+        "Acute zonular dialysis"
       ],
       "a": 1,
-      "x": "These are classical early signs of a posterior capsular tear, with vitreous possibly occluding the port. Do not withdraw abruptly: lower the parameters, inject viscoelastic to stabilise the chamber and then remove the probe. Clinical pearl: early recognition limits vitreous loss and dropped nucleus.",
+      "x": "Core concept: Posterior capsular rupture is a breach of the thin posterior lens capsule during extraction, potentially allowing vitreous to move anteriorly.\nMechanism: Loss of the usual posterior barrier can abruptly alter anterior chamber fluidics and compromise the normal behavior of nuclear fragments under aspiration.\nWhy correct: The combination of sudden anterior chamber deepening, pupil change and loss of nuclear followability is particularly concerning for posterior capsule rupture.\nHigh-yield: Early recognition matters because continued aspiration or abrupt instrument withdrawal can increase vitreous traction and the likelihood of posteriorly displaced lens material.\nExam trap: Suprachoroidal hemorrhage generally produces a firm eye and anterior chamber shallowing, rather than these characteristic sudden deepening and aspiration changes.\nRevision takeaway: When fragments stop following the phaco tip and the chamber unexpectedly deepens, suspect a posterior capsular tear.",
       "w": [
-        "This produces a shallow chamber with a firm eye rather than sudden deepening.",
-        "This causes a shallowing chamber, rising pressure, pain and a darkening red reflex.",
-        "This appears as a membrane at the wound and does not stop fragments following the tip."
+        "Aqueous misdirection generally produces uniform shallowing of the anterior chamber due to displacement of the iris-lens diaphragm, contrary to the deepening described.",
+        "Suprachoroidal hemorrhage may produce sudden loss of the red reflex, a hard eye and chamber shallowing instead of this characteristic cluster.",
+        "Acute zonular dialysis destabilizes the capsular bag and can produce asymmetric lens movement, but the combined pupil and fluidics changes favor posterior rupture."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "Kanski's Clinical Ophthalmology - Posterior capsular rupture",
+      "source_reference": "Kanski's Clinical Ophthalmology - Posterior capsular rupture; explanation review 2026-12-28: https://www.aao.org/eyenet/article/posterior-capsular-rupture-during-cataract-surgery",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -13843,20 +13843,20 @@
       "q": "Which IOL design feature is most effective in reducing posterior capsular opacification?",
       "o": [
         "Larger overall haptic diameter",
-        "Rounded anterior optic edge",
-        "Blue-light filtering chromophore",
+        "Rounded posterior optic edge",
+        "Increased posterior haptic angulation",
         "Square posterior optic edge"
       ],
       "a": 3,
-      "x": "A sharp square posterior edge creates a capsular bend that blocks migration of residual lens epithelial cells behind the optic. Clinical pearl: thorough cortical clean-up and a rhexis overlapping the optic also reduce PCO.",
+      "x": "Core concept: Posterior capsular opacification is a delayed complication caused by proliferation, migration and transformation of residual lens epithelial cells after cataract extraction.\nMechanism: A sharp posterior optic edge induces a bend in the apposed capsule that acts as a physical obstacle to epithelial cell migration toward the central visual axis.\nWhy correct: The question asks which design feature reduces opacification; clinical studies comparing optic edge geometry favor a square or sharp posterior edge.\nHigh-yield: PCO may present as fibrosis or pearl-like changes and can reduce vision despite a clear intraocular lens implant.\nExam trap: A rounded posterior edge does not create the same abrupt barrier. An IOL's optical filtering and haptic geometry are separate design considerations.\nRevision takeaway: A sharp square posterior optic edge reduces posterior capsule opacification by interrupting migration of residual epithelial cells.",
       "w": [
-        "Overall length aids centration but does not form the barrier.",
-        "Rounding the anterior edge affects glare rather than cell migration.",
-        "It alters light transmission and has no effect on epithelial migration."
+        "Haptic diameter influences how the implant sits in the capsular bag, but is not the best-supported design feature preventing centrally migrating epithelial cells.",
+        "A rounded posterior optic edge offers a less abrupt capsular bend than a sharp edge and is generally less effective at limiting cell migration.",
+        "Posterior haptic angulation can influence implant positioning and contact, but square posterior optic edge geometry is the established feature highlighted in comparative evidence."
       ],
       "question_type": "conceptual",
       "source_type": "original",
-      "source_reference": "AAO BCSC Lens and Cataract - Posterior capsular opacification",
+      "source_reference": "AAO BCSC Lens and Cataract - Posterior capsular opacification; explanation review 2026-12-28: https://pmc.ncbi.nlm.nih.gov/articles/PMC8406949/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",
@@ -15096,15 +15096,15 @@
         "Lens particle glaucoma"
       ],
       "a": 0,
-      "x": "Soluble high-molecular-weight proteins leak through the intact capsule of a hypermature lens and, with protein-laden macrophages, obstruct an open meshwork. Treatment is IOP control followed by lens extraction. Clinical pearl: chamber depth separates this from phacomorphic glaucoma.",
+      "x": "Core concept: Phacolytic glaucoma is secondary open-angle glaucoma arising from leakage of altered lens proteins from a mature or hypermature cataract.\nMechanism: Soluble lens proteins, associated inflammatory cells and debris accumulate in trabecular outflow pathways, raising intraocular pressure despite an anatomically open angle.\nWhy correct: The longstanding white cataract, intense flare, high pressure and deep open anterior chamber together strongly support phacolytic rather than phacomorphic glaucoma.\nHigh-yield: Lens-particle glaucoma is more typically linked to actual capsule disruption after trauma or surgery with identifiable liberated lens material.\nExam trap: Do not diagnose all painful glaucomas in advanced cataracts as angle closure: chamber depth, gonioscopy and capsule history distinguish mechanisms.\nRevision takeaway: Deep chamber and open angle in a patient with longstanding hypermature cataract and inflammatory debris suggest phacolytic glaucoma.",
       "w": [
-        "It results from lens displacement, which is not described.",
-        "An intumescent lens causes a shallow chamber and closed angle.",
-        "It follows capsular disruption by surgery or trauma, leaving cortical fragments."
+        "Phacotopic glaucoma stems from displacement of the lens, often producing pupillary block or mechanical crowding; the stem does not describe abnormal lens position.",
+        "Phacomorphic glaucoma follows intumescent lens enlargement and angle closure, usually with a shallow anterior chamber rather than an open deep angle.",
+        "Lens-particle glaucoma follows release of lens fragments through a disrupted capsule after trauma or surgery; the longstanding apparently intact cataract favors phacolytic glaucoma."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
-      "source_reference": "Kanski's Clinical Ophthalmology - Secondary glaucoma",
+      "source_reference": "Kanski's Clinical Ophthalmology - Secondary glaucoma; explanation review 2026-12-28: https://pmc.ncbi.nlm.nih.gov/articles/PMC7223998/",
       "rights_status": "original",
       "permission_verified": true,
       "author": "Claude",

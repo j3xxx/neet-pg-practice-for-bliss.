@@ -1,0 +1,671 @@
+{
+  "batch_id": "draft-ophthalmology-revision-surgery-20261228",
+  "subject": "Ophthalmology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "question_count": 20,
+  "questions": [
+    {
+      "id": "oph-revision-20261228-surg-001",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient underwent an old cataract operation and now has aphakia with no retained capsular bag. The operative record states that a cryoprobe was attached to the lens before delivery through a large limbal incision. Which anatomical distinction best explains why routine in-the-bag IOL placement was impossible?",
+      "o": [
+        "Nucleus removed with posterior capsule preserved",
+        "Anterior capsule opened with cortex retained",
+        "Crystalline lens removed together with its capsule",
+        "Nucleus emulsified with zonular support preserved"
+      ],
+      "a": 2,
+      "x": "Core concept: ICCE differs from extracapsular techniques by removing the entire crystalline lens with its capsule.\nMechanism: Cryoadhesion allows removal of the lens as a unit after its zonular attachments are released.\nWhy correct: Absence of the capsular bag rules out conventional in-the-bag placement even though other IOL fixation strategies may be feasible.\nHigh-yield: ECCE, manual small incision surgery and phacoemulsification ordinarily preserve posterior capsule and peripheral bag support for a posterior chamber lens.\nExam trap: Do not mistake a large surgical incision for proof of intracapsular extraction; conventional ECCE also requires a relatively large incision.\nRevision takeaway: The decisive feature distinguishing the procedures is whether usable capsular tissue remains, not whether a laser was used.",
+      "w": [
+        "This describes an extracapsular technique, in which the retained capsule may offer support for an in-the-bag implant.",
+        "Opening the anterior capsule creates access to the nucleus, without intentionally removing all capsular tissue or zonular supports.",
+        "Emulsification fragments and aspirates the lens contents while typically retaining the posterior and peripheral capsular structures."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://dmtool.aecp.am/wp-content/uploads/2023/06/AECP%20-%20Essentials%20Ophthalmology-Eng.pdf#page=82",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-002",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During manual small incision cataract surgery, the nucleus has been prolapsed into the anterior chamber. The surgeon selects a loop-shaped device that delivers the nucleus while providing balanced salt solution irrigation. Which instrument fulfils both requirements?",
+      "o": [
+        "Irrigating vectis",
+        "Cystotome",
+        "Capsulorhexis forceps",
+        "Phaco chopping hook"
+      ],
+      "a": 0,
+      "x": "Core concept: Manual small incision surgery permits nucleus extraction without relying on ultrasonic fragmentation of every nuclear fragment.\nMechanism: An irrigating vectis combines mechanical support beneath the nucleus with fluid delivery to assist its passage through the tunnel.\nWhy correct: The nucleus is already free in the anterior chamber, so the required task is controlled extraction rather than opening or fragmenting it.\nHigh-yield: The endothelial layer should be protected with appropriate viscoelastic, and a sufficiently wide tunnel avoids excessive instrument and lens pressure.\nExam trap: A cystotome and rhexis forceps are primarily anterior capsule instruments, although both appear during the same operation.\nRevision takeaway: Associate the irrigating vectis with assisted delivery of a mobilized crystalline lens nucleus.",
+      "w": [
+        "A cystotome initiates or propagates an anterior capsular opening and is not designed to cradle or irrigate an entire nucleus.",
+        "These forceps grasp an anterior capsule flap for controlled tearing; they are not used as an irrigating nucleus delivery loop.",
+        "A chopping hook mechanically splits nuclear material in phacoemulsification and does not provide an irrigating cradle for manual delivery."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC13148583/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-003",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Before making the initial anterior capsular puncture in a white mature cataract, the surgeon notices that the capsule margin is almost indistinguishable from the underlying opaque lens. Which intervention most directly improves visualization of the intended tissue?",
+      "o": [
+        "Use an ophthalmic viscoelastic device without a capsular dye",
+        "Use intracameral lidocaine to outline the capsule",
+        "Increase illumination and pupil size without staining",
+        "Stain the anterior capsule with trypan blue"
+      ],
+      "a": 3,
+      "x": "Core concept: A clear red reflex ordinarily provides contrast for distinguishing the transparent anterior lens capsule from deeper material.\nMechanism: Dense lenticular opacity blocks the reflected fundus light, so a selectively visible dye helps delineate the capsule edge.\nWhy correct: Trypan blue creates contrast at the capsule before rhexis formation, directly addressing the visibility problem described.\nHigh-yield: Capsular visibility is especially important in white or very dense cataracts because an unnoticed radial tear can compromise bag stability.\nExam trap: Pharmacologic pupil dilation improves the operative view but cannot restore the blocked red reflex across an opaque lens.\nRevision takeaway: Use trypan blue to identify the anterior capsule when the usual red reflex guided contrast is poor.",
+      "w": [
+        "Viscoelastic can maintain chamber depth and help stabilize the capsule, but does not directly increase capsule contrast against an opaque lens.",
+        "Intracameral lidocaine provides local anesthesia and may assist pupil dilation, but it does not directly stain or delineate the anterior capsule.",
+        "Better illumination and dilation can improve exposure, yet the lost red reflex in a white cataract can leave the capsule poorly contrasted."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.org/Capsulorhexis_Technique",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-004",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A blue-stained anterior capsule splits rapidly toward two opposite equatorial points as soon as it is punctured in an intumescent cataract. Which preventative principle addresses the primary mechanism of this complication?",
+      "o": [
+        "Inject additional fluid behind the swollen nucleus",
+        "Controlled decompression of liquefied lens contents before enlarging the rhexis",
+        "Increase aspiration vacuum to seize the free capsule edge",
+        "Use a larger limbal wound without lowering lens pressure"
+      ],
+      "a": 1,
+      "x": "Core concept: The Argentinian flag appearance reflects two uncontrolled radial capsule tears exposing the white cataract between blue-stained capsule edges.\nMechanism: An intumescent lens contains elevated intralenticular pressure, which can force a puncture to propagate suddenly toward the periphery.\nWhy correct: Careful evacuation of liquefied cortical material reduces the driving pressure before the surgeon enlarges a controlled initial opening.\nHigh-yield: Radial extension may destabilize the bag and compromise posterior capsule integrity if the tear tracks around the lens equator.\nExam trap: Better staining helps the surgeon see the tear but cannot itself eliminate internal lens pressure.\nRevision takeaway: Recognize a swollen white cataract as a pressure-management problem as well as a visualization problem.",
+      "w": [
+        "Introducing fluid posterior to the lens may further raise pressure within a confined bag rather than relieving the original intralenticular pressure.",
+        "High vacuum at a free capsular flap does not correct the pressure gradient and can create additional traction on fragile tissue.",
+        "An enlarged limbal wound improves instrument access but leaves the pressurized lens responsible for rapid radial tear extension."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.org/Intumescent_Cataract",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-005",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A surgeon is planning in-the-bag implantation of a 6-mm optic in an uncomplicated cataract. Which anterior capsular opening most directly supports symmetric overlap of the optic edge and stable centration?",
+      "o": [
+        "Centered continuous circular opening approximately 5.0–5.2 mm wide",
+        "Decentered continuous opening approximately 6.5 mm wide",
+        "Centered opening approximately 7 mm wide with radial cuts",
+        "Irregular anterior capsulotomy extending beyond the optic in one quadrant"
+      ],
+      "a": 0,
+      "x": "Core concept: A continuous curvilinear capsulorhexis creates a strong circular rim that retains useful anterior capsular support around an implant.\nMechanism: When a centered opening is modestly smaller than the optic, the anterior capsule can overlap the optic circumference symmetrically.\nWhy correct: A diameter near five millimeters is appropriate for this six millimeter optic under the uncomplicated conditions described.\nHigh-yield: Exact rhexis sizing remains individualized according to implant design, cataract technique, and unusual operative anatomy or capsule behavior.\nExam trap: An oversized opening may seem convenient for nuclear access, but it does not provide the symmetric edge overlap being tested.\nRevision takeaway: Relate rhexis sizing to the intended optic diameter rather than memorizing a single value for all implants.",
+      "w": [
+        "This opening is wider than the optic and is decentered, both of which undermine the desired uniform anterior capsule overlap.",
+        "A large opening with radial extensions interrupts continuous capsular integrity and cannot provide circumferential overlap of the selected optic.",
+        "An uneven opening beyond the optic in one sector can create asymmetric support rather than the intended centered rim."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.org/Capsulorhexis_Technique",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-006",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Immediately after a brisk hydrodissection injection under the anterior capsule, the nucleus moves forward and the rhexis edge appears tightly apposed to it. The surgeon then detects a fresh posterior capsular tear. What is the most likely mechanism?",
+      "o": [
+        "Direct ultrasound heat injury to the posterior capsule",
+        "Sudden rupture of the anterior capsule from low intralenticular pressure",
+        "Traction by a phaco tip that is already occluded by cortex",
+        "Fluid trapped behind the nucleus raises pressure inside the capsular bag"
+      ],
+      "a": 3,
+      "x": "Core concept: Hydrodissection separates cortex from capsule so the lens can be mobilized and removed with less mechanical traction.\nMechanism: A tight capsulorhexis may be sealed by the forward-moving nucleus, preventing injected fluid from escaping the capsular bag.\nWhy correct: In this sequence, trapped balanced salt solution acutely increases bag pressure enough to rupture the weaker posterior capsule.\nHigh-yield: Slow incremental injection with controlled fluid egress and nucleus decompression minimizes this particular cause of posterior capsule rupture.\nExam trap: Posterior capsular tears during nucleus emulsification often involve instruments or vacuum, but the timing here precedes that phase.\nRevision takeaway: Recognize capsular block when vigorous hydrodissection causes abrupt nucleus displacement and fluid pressure accumulation.",
+      "w": [
+        "Ultrasound can cause heat injury during active emulsification, but no ultrasound energy is needed to produce hydraulic capsular block.",
+        "Anterior capsule opening in a pressurized intumescent lens can radialize, but that is a different mechanism occurring before hydrodissection.",
+        "An occluded phaco tip can generate aspiration instability, yet the tear here occurs directly after fluid injection before phaco."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://www.escrs.org/eurotimes/safe-phacoemulsification",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-007",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After cortical cleavage hydrodissection, balanced salt solution is injected deeper into the lens substance. A circumferential golden ring becomes visible. Which tissue plane has most likely separated?",
+      "o": [
+        "Outer cortex from anterior capsule",
+        "Posterior capsule from anterior hyaloid",
+        "Endonucleus from epinucleus",
+        "Lens equator from zonular attachments"
+      ],
+      "a": 2,
+      "x": "Core concept: Hydrodelineation is a distinct fluid maneuver that separates harder central nuclear material from surrounding softer lens tissue.\nMechanism: The fluid advances within the lens at the junction between the endonucleus and epinucleus, creating an identifiable ring.\nWhy correct: The golden ring following injection into lens substance therefore supports successful delineation rather than cortical capsule cleavage.\nHigh-yield: Retained epinuclear material may act as a protective cushion while central nuclear fragments are manipulated and emulsified.\nExam trap: Hydrodissection and hydrodelineation are often performed in the same surgery but target different tissue planes and serve complementary purposes.\nRevision takeaway: Remember cortical cleavage is external to the lens mass, whereas delineation creates an internal nuclear boundary.",
+      "w": [
+        "That is the cortical cleavage hydrodissection plane adjacent to the capsule rather than the internal plane highlighted by the ring.",
+        "The posterior capsule and anterior hyaloid are anatomically distinct, but their separation is not the intended hydrodelineation maneuver.",
+        "Disrupting the zonules would destabilize the capsular bag and is not an intended hydroprocedure or cause of a golden ring."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.org/Hydro_Manoeuvres_in_Cataract_Surgery",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-008",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Compared with a technique requiring deep ultrasound grooves before cracking the nucleus, which feature of a phaco-chop strategy can reduce the ultrasound energy needed for fragmentation?",
+      "o": [
+        "A larger diameter anterior capsular opening for every case",
+        "Mechanical splitting of the nucleus against a securely engaged phaco tip",
+        "Aspiration of the intact adult nucleus without fragmentation",
+        "Removal of the entire capsular bag before emulsification"
+      ],
+      "a": 1,
+      "x": "Core concept: Phacoemulsification combines ultrasonic energy, aspiration and mechanical maneuvers to reduce the nucleus into removable pieces.\nMechanism: Traditional trenching uses ultrasound to sculpt grooves before the nucleus is cracked, while chop techniques exploit mechanical cleavage.\nWhy correct: By engaging and stabilizing the nucleus, the surgeon can split it with a chopping instrument while reducing sculpting requirements.\nHigh-yield: The energy benefit depends on nuclear density, instrument technique and surgeon skill, rather than a guarantee of better outcomes in every case.\nExam trap: Phaco chop still uses ultrasound to remove fragments; mechanical separation does not replace the aspiration and emulsification system entirely.\nRevision takeaway: The differentiating principle is direct mechanical nuclear division with less ultrasound groove creation.",
+      "w": [
+        "A larger rhexis may facilitate certain maneuvers but does not by itself explain energy savings from mechanical division versus sculpting.",
+        "A hard intact nucleus cannot ordinarily be removed through a small phaco incision by simple aspiration without reducing its size.",
+        "Routine phacoemulsification aims to preserve capsule support for the implant, so deliberate whole-bag removal is not the chop mechanism."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.org/Nucleofractis_techniques",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-009",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During ultrasonic emulsification, aspiration becomes obstructed while the tip and sleeve are compressed tightly in the incision. The wound edges suddenly whiten and contract. Which immediate physical mechanism explains this finding?",
+      "o": [
+        "Rapid evaporation of aqueous from the anterior chamber",
+        "A pressure-induced separation of Descemet membrane",
+        "Exposure of wound collagen to excessive dye concentration",
+        "Accumulation of heat because cooling fluid flow is insufficient"
+      ],
+      "a": 3,
+      "x": "Core concept: Corneal incision contracture is a thermal complication of phacoemulsification rather than an ordinary postoperative wound healing change.\nMechanism: Ultrasonic movement generates heat, and fluid flowing around and through the tip normally removes enough energy to protect adjacent tissue.\nWhy correct: Obstructed aspiration and excessive sleeve compression can reduce cooling while ultrasound delivery continues, producing focal damage at the incision.\nHigh-yield: Wound burn can distort incision architecture, cause leakage and lead to marked induced astigmatism despite successful lens extraction.\nExam trap: Do not confuse the sudden whitening and contraction of a hot incision with stromal edema from endothelial injury elsewhere.\nRevision takeaway: A phaco tip needs adequate fluid circulation to prevent local thermal injury during ultrasonic activity.",
+      "w": [
+        "Aqueous loss can alter chamber depth but does not directly account for focal tissue whitening and contraction during tip obstruction.",
+        "Descemet membrane separation may cause significant corneal edema, yet it is not the direct mechanism of this acute thermal wound change.",
+        "Capsular dye improves tissue contrast; the compression and obstruction during active ultrasound specifically implicate failed thermal dissipation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.org/Corneal_Wound_Burn_During_Phacoemulsification",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-010",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During femtosecond laser assisted cataract surgery, a surgeon observes tiny bubbles where the focused beam has created a plane through the nucleus. Which physical mechanism is responsible for this tissue separation?",
+      "o": [
+        "Thermal coagulation from continuous-wave infrared exposure",
+        "Photoablation by ultraviolet excimer radiation",
+        "Photodisruption with plasma formation and microcavitation",
+        "Photochemical crosslinking of stromal collagen"
+      ],
+      "a": 2,
+      "x": "Core concept: Femtosecond laser pulses can create precise incisions and segmentation patterns inside transparent or semi-transparent ocular tissues.\nMechanism: Highly focused ultrashort pulses induce optical breakdown at the focal spot, forming plasma and rapidly expanding microscopic cavitation bubbles.\nWhy correct: The resulting localized mechanical disruption creates a tissue cleavage plane and explains the small bubbles observed during nuclear fragmentation.\nHigh-yield: The laser assists selected operative steps, but lens material still needs to be aspirated and an appropriate implant inserted.\nExam trap: Excimer ablation is associated with corneal refractive reshaping, while photocoagulative mechanisms are different from this precise intralenticular disruption.\nRevision takeaway: Remember FLACS uses focal photodisruption to prepare tissue before conventional intraocular lens extraction steps.",
+      "w": [
+        "Thermal coagulation relies on heating tissue and is not the principal cutting mechanism of focused ultrashort femtosecond pulses.",
+        "Excimer ultraviolet photoablation is used in corneal refractive procedures and does not explain the observed laser-generated intralenticular cavitation bubbles.",
+        "Collagen crosslinking uses a photochemical reaction to strengthen tissue, rather than producing a mechanical cleavage plane through the lens."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.org/Nucleofractis_techniques",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-011",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In the original SRK equation, two patients receive planning with the same A-constant. Relative to patient X, patient Y has a cornea 2 D steeper and an axial length 0.8 mm shorter. What is the predicted difference in emmetropic IOL power for Y?",
+      "o": [
+        "3.8 D lower",
+        "0.2 D higher",
+        "0.2 D lower",
+        "3.8 D higher"
+      ],
+      "a": 1,
+      "x": "Core concept: The historical SRK linear regression equation is P equals A minus 0.9 times corneal power minus 2.5 times axial length.\nMechanism: Greater corneal power reduces required IOL power, whereas a shorter eye increases required IOL power for equal refractive target.\nWhy correct: The change is minus 0.9 multiplied by 2 plus 2.5 multiplied by 0.8, giving positive 0.2 diopters.\nHigh-yield: The two biometric effects almost cancel because they act in opposite directions under the stated equation and constants.\nExam trap: This calculation tests direction and algebra, not recommendation of the original SRK as the preferred modern clinical formula.\nRevision takeaway: Keep track of each signed change independently before adding their contributions to the final predicted power.",
+      "w": [
+        "This assumes both changes decrease IOL power; the reduction in axial length instead raises the required power by two diopters.",
+        "This reverses the net direction: the positive two diopter axial length contribution slightly exceeds the negative corneal contribution.",
+        "This adds both magnitudes as increases, although the steeper cornea supplies additional focusing power and reduces the implant requirement."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.org/Biometry_for_Intra-Ocular_Lens_%28IOL%29_Power_Calculation",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-012",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has recurrent painful blurred vision, elevated IOP, pigment dispersion and microscopic blood in the anterior chamber several months after IOL implantation. Ultrasound biomicroscopy shows one haptic rubbing the posterior iris. Which diagnosis unifies these findings?",
+      "o": [
+        "Uveitis–glaucoma–hyphema syndrome",
+        "Chronic postoperative endophthalmitis",
+        "Toxic anterior segment syndrome",
+        "Pseudophakic pupillary block"
+      ],
+      "a": 0,
+      "x": "Core concept: Uveitis–glaucoma–hyphema syndrome is a mechanical complication of an intraocular implant interacting abnormally with intraocular structures.\nMechanism: Repeated haptic contact with vascularized iris tissue causes inflammation, pigment or blood release, and secondary impairment of aqueous drainage.\nWhy correct: The recurrent symptoms and direct imaging evidence of iris chafing explain the combined inflammation, pressure rise and microscopic hemorrhage.\nHigh-yield: An implant can cause this syndrome even after surgery initially appeared satisfactory if malposition or abnormal contact subsequently occurs.\nExam trap: Microhyphema and demonstration of haptic contact are stronger clues here than inflammation alone, which occurs in several postoperative disorders.\nRevision takeaway: When recurrent uveitis accompanies hyphema and high IOP, assess the implant position as part of the explanation.",
+      "w": [
+        "Chronic infection may produce recurrent inflammation after surgery but direct haptic trauma better explains pigment dispersion and repeated microhyphema here.",
+        "TASS characteristically occurs early following intraocular surgery as sterile inflammation, rather than recurrent lens haptic contact months after surgery.",
+        "Pupillary block causes impaired aqueous passage and secondary angle closure, but it does not explain recurrent mechanical iris bleeding."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://www.aaojournal.org/article/S0161-6420%2821%2900750-8/fulltext",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-013",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A surgeon must plan secondary IOL implantation in an aphakic eye without adequate capsular support. Specular microscopy demonstrates severe endothelial cell loss from prior surgery. Which feature most strongly weighs against placing an anterior chamber IOL?",
+      "o": [
+        "Absence of the original natural crystalline lens",
+        "Inadequate posterior capsule support for standard bag fixation",
+        "Poor corneal endothelial reserve",
+        "Presence of a previous limbal cataract incision"
+      ],
+      "a": 2,
+      "x": "Core concept: Anterior chamber intraocular lenses provide an alternative for selected aphakic eyes lacking adequate posterior capsular support.\nMechanism: Because an anterior chamber implant lies closer to the corneal endothelium and angle, its position can aggravate damage in vulnerable tissues.\nWhy correct: Severe endothelial attrition therefore weighs against this location because the remaining cells have limited ability to maintain corneal clarity.\nHigh-yield: Other fixation options may be considered based on individual iris, scleral, retinal and surgical findings, rather than one universal replacement technique.\nExam trap: Absence of posterior capsule support is a reason to consider alternative fixation methods, not by itself a reason to exclude anterior placement.\nRevision takeaway: Endothelial reserve and anterior segment anatomy must be assessed before choosing an implant in an aphakic eye.",
+      "w": [
+        "Aphakia represents absence of natural lens power and is the reason replacement optics are being considered, not this specific contraindication.",
+        "Without capsular support an anterior chamber lens becomes one possible alternative, provided other safety criteria such as endothelial status are acceptable.",
+        "A prior limbal incision may affect surgical planning but does not directly create the endothelial vulnerability established by specular microscopy."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.org/Anterior_Chamber_Intraocular_Lenses",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-014",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Years after extracapsular cataract extraction, a peripheral circumferential mass of regenerated cortical material is seen behind the iris while the central visual axis remains clear. Which finding is most likely?",
+      "o": [
+        "Fibrotic posterior capsular membrane",
+        "Central cluster of Elschnig pearls",
+        "Residual nucleus within the anterior chamber",
+        "Soemmering ring"
+      ],
+      "a": 3,
+      "x": "Core concept: Soemmering ring is a regenerative form of after-cataract involving residual epithelial lens cells in the capsular periphery.\nMechanism: Those cells proliferate and form concentric cortical lens fibers in the retained peripheral capsular structures behind the iris.\nWhy correct: The circumferential location and clear visual axis support a peripheral ring rather than central posterior capsule opacity.\nHigh-yield: A peripheral ring often causes little initial visual disturbance, although extension or displacement can eventually interfere with vision.\nExam trap: Residual nuclear fragments are pre-existing lens material, whereas Soemmering ring is a later proliferative phenomenon in retained capsule tissue.\nRevision takeaway: Remember after-cataract may be peripheral and initially asymptomatic; visual effects depend on its location and behavior.",
+      "w": [
+        "Fibrotic PCO is associated with a membrane and capsule wrinkling rather than a circumferential equatorial accumulation of regenerated cortical fibers.",
+        "Elschnig pearls are proliferating lens epithelial cell clusters often appreciable near the central capsule; the ring morphology distinguishes this finding.",
+        "A retained nucleus fragment represents lens tissue left at extraction and would not characteristically form a slowly regenerated circumferential ring."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.aao.org/Soemmering_Ring",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-015",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Several months after an initially uncomplicated cataract operation, a patient develops glare and reduced reading vision. Retroillumination demonstrates multiple rounded translucent clusters on the posterior capsule, rather than a continuous contracted membrane. Which cellular process best explains them?",
+      "o": [
+        "Fibrovascular invasion from the iris into the vitreous",
+        "Proliferation and abnormal differentiation of residual lens epithelial cells",
+        "New protein deposits from degeneration of the implanted optic",
+        "Corneal endothelial migration across the anterior chamber"
+      ],
+      "a": 1,
+      "x": "Core concept: Posterior capsule opacification results from biological activity of lens epithelial cells that remain after removal of the natural lens contents.\nMechanism: Residual epithelial cells may migrate proliferate and undergo altered differentiation, producing distinct regenerative and fibrotic patterns of opacity.\nWhy correct: Rounded translucent clusters are the pearl-type manifestation, often known as Elschnig pearls, rather than an uninterrupted fibrotic sheet.\nHigh-yield: Symptoms occur when the opacity covers the visual axis or reduces optical quality, and evaluation should exclude other causes of visual decline.\nExam trap: The original crystalline lens has already been extracted, so postoperative capsule opacification is not recurrence of its original nucleus cataract.\nRevision takeaway: Differentiate pearl-type from fibrotic PCO by appearance while recognizing their shared origin in retained epithelial cells.",
+      "w": [
+        "Iris fibrovascular tissue can occur in inflammatory or ischemic disease but does not produce the characteristic regenerative capsule-associated pearls.",
+        "Some implant materials can opacify, but the stem localizes distinct rounded structures to the posterior capsule rather than within the optic.",
+        "Endothelial cell dysfunction contributes to corneal edema, not proliferative clusters of lens-derived cells behind the implanted lens."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.org/Posterior_capsule_opacification",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-016",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "On the first postoperative day following cataract surgery, one area of the cornea is markedly edematous. Anterior segment OCT shows a thin membrane separated from the posterior stroma by an optically clear space. Which surgical complication is demonstrated?",
+      "o": [
+        "Descemet membrane detachment",
+        "Toxic anterior segment syndrome",
+        "Pseudophakic cystoid macular edema",
+        "Posterior capsular rupture with vitreous loss"
+      ],
+      "a": 0,
+      "x": "Core concept: Descemet membrane supports the corneal endothelium and forms the posterior boundary of the corneal stroma under normal conditions.\nMechanism: Surgical injury may open a plane permitting aqueous to separate the membrane and endothelial layer from the overlying tissue.\nWhy correct: A discrete posterior corneal membrane with a fluid-filled separation on anterior segment OCT identifies detachment as the reason for focal edema.\nHigh-yield: Small detachments may resolve, whereas persistent or extensive detachments require assessment for reattachment procedures to preserve corneal transparency.\nExam trap: Diffuse postoperative corneal edema is nonspecific, but this localized anatomical separation on OCT directly distinguishes the structural complication.\nRevision takeaway: Look for a fluid cleft between Descemet membrane and stroma when corneal edema follows intraocular surgery.",
+      "w": [
+        "TASS may cause severe postoperative inflammation and widespread edema, but does not define the visible separation of a posterior corneal layer.",
+        "Macular edema occurs in retinal tissue and is evaluated by posterior segment imaging rather than by a corneal OCT fluid cleft.",
+        "Posterior capsule rupture may cause vitreous to enter the chamber, but does not identify the separated corneal membrane shown here."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.aao.org/Descemet_Membrane_Detachment",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-017",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 2-month-old infant has a visually significant unilateral congenital cataract requiring surgery. The parents ask about primary IOL implantation versus aphakia corrected with a contact lens, assuming both treatment strategies receive appropriate amblyopia therapy. Which inference is best supported by the Infant Aphakia Treatment Study?",
+      "o": [
+        "Primary IOL improved long-term acuity but required more intraocular procedures",
+        "Aphakic contact lenses improved acuity but required more intraocular procedures",
+        "Primary IOL showed similar acuity but required more intraocular procedures",
+        "Both strategies produced similar acuity and similar reoperation rates"
+      ],
+      "a": 2,
+      "x": "Core concept: The Infant Aphakia Treatment Study compared primary intraocular lens implantation with contact lens correction in infants undergoing unilateral cataract surgery.\nMechanism: Young eyes grow rapidly, optical power changes during development, and implantation introduces possible capsule and visual axis complications requiring further interventions.\nWhy correct: The trial found comparable long-term visual results with the two optical strategies but a greater early additional surgery burden in the implant group.\nHigh-yield: These findings apply particularly to very young infants with unilateral cataract and must not be generalized mechanically to every age or bilateral case.\nExam trap: Successful anatomical extraction does not replace optical rehabilitation, amblyopia care or long-term assessment for ocular complications.\nRevision takeaway: In unilateral infant cataract, timing, continuing correction and follow-up remain essential regardless of primary implant strategy.",
+      "w": [
+        "The randomized IATS follow-up did not demonstrate a long-term acuity advantage from primary implantation despite increased additional intraocular interventions in that group.",
+        "Aphakic contact lens treatment did not show a significant long-term acuity advantage; the primary implant group experienced more additional intraocular procedures.",
+        "Visual outcomes were broadly similar, but additional intraocular surgery was more frequent in infants allocated to primary IOL implantation, so reoperation rates differed."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://www.aao.org/education/topic-detail/pediatric-cataract-asia-pacific-2",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-018",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child had unilateral cataract removal during infancy, has no IOL, and maintained normal IOP throughout the first postoperative year. What follow-up principle best reflects longer-term findings after infant cataract surgery?",
+      "o": [
+        "Transition to annual refraction checks without recurring pressure assessment",
+        "Continue regular long-term glaucoma surveillance despite early normal pressure",
+        "Reserve pressure monitoring for new photophobia or reduced visual acuity",
+        "Discontinue glaucoma monitoring once the eye receives a secondary IOL"
+      ],
+      "a": 1,
+      "x": "Core concept: Secondary glaucoma is a major potentially delayed complication of cataract removal performed during infancy, including in aphakic eyes.\nMechanism: Alterations of aqueous drainage after surgery may manifest as elevated pressure and glaucomatous changes well beyond the early postoperative period.\nWhy correct: Because cumulative glaucoma risk increased with longer follow-up in the infant aphakia trial, a normal first-year measurement cannot exclude later disease.\nHigh-yield: Appropriate follow-up evaluates pressure alongside optic nerve status, ocular growth and other features relevant to pediatric glaucoma assessment.\nExam trap: The presence of an implant is not a reliable binary rule for predicting which young children need glaucoma surveillance.\nRevision takeaway: Remember childhood cataract surgery creates a continuing follow-up obligation, even when early visual and pressure outcomes seem reassuring.",
+      "w": [
+        "Refraction checks help monitor visual rehabilitation, but they do not detect asymptomatic pressure elevation or progressive optic nerve changes after infantile cataract surgery.",
+        "Waiting for symptoms may miss slowly developing postoperative glaucoma, which can be asymptomatic and requires planned assessment of pressure and ocular structures.",
+        "Secondary IOL implantation does not eliminate the increased long-term glaucoma risk associated with infantile cataract surgery, so surveillance should continue."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://www.aao.org/eyenet/article/glaucoma-after-treatment-for-infant-aphakia",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-019",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 4-year-old has bilateral tiny peripheral lens opacities, normal age-appropriate corrected visual acuity and a clear visual axis. There is no strabismus or associated ocular abnormality. Which management principle is most appropriate?",
+      "o": [
+        "Observe with periodic visual assessment and treat refractive or amblyopic risk if it emerges",
+        "Schedule bilateral lens extraction now to prevent possible future visual-axis obstruction",
+        "Begin a trial of monocular patching of the better eye before observation",
+        "Plan staged cataract extraction once refraction stabilizes despite current normal acuity"
+      ],
+      "a": 0,
+      "x": "Core concept: Pediatric cataracts vary widely in optical significance, and not every visible lens opacity requires immediate extraction.\nMechanism: Amblyopia risk is determined by interference with useful visual input, its timing, and associated unequal or uncorrected refractive error.\nWhy correct: These bilateral peripheral opacities spare the visual axis and corrected vision, so observation with appropriate monitoring avoids an unnecessary operation.\nHigh-yield: A cataract becomes more concerning if central opacity limits acuity or normal visual development, particularly in early childhood.\nExam trap: A dense unilateral infant cataract is an urgent developmental situation, whereas tiny non-obstructing bilateral opacities are not equivalent.\nRevision takeaway: Assess functional visual impact rather than basing a pediatric surgical decision on the presence of opacity alone.",
+      "w": [
+        "Immediate extraction is not indicated for tiny peripheral opacities with a clear visual axis and normal function; surgery carries its own risks.",
+        "Patching is appropriate for documented amblyopia or significant asymmetry; it is not needed when corrected acuity is age appropriate and symmetric.",
+        "Potential progression warrants regular observation rather than planned extraction based solely on refraction stabilization when the cataracts have no current functional effect."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.org/Cataracts_in_Children%2C_Congenital_and_Acquired",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-surg-020",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 5-year-old regained clear optical media after unilateral cataract surgery, receives accurate refractive correction, yet persistently favors the fellow eye. Examination reveals no structural cause for the remaining unilateral poor acuity. Which next concept is most relevant to visual rehabilitation?",
+      "o": [
+        "Increase the operated eye spectacle correction beyond the measured prescription",
+        "Occlude the operated eye to strengthen central fixation in the fellow eye",
+        "Reassess the posterior capsule for surgical opening despite clear visual axis",
+        "Treat residual amblyopia by supervised use of the weaker eye"
+      ],
+      "a": 3,
+      "x": "Core concept: Amblyopia is impaired visual development caused by abnormal experience during the susceptible period, rather than an obligatory persistent lens opacity.\nMechanism: A unilateral cataract deprives one retina of clear patterned input, promoting cortical preference for the fellow eye even after optical correction.\nWhy correct: Persistent unilateral reduced acuity with a clear axis and no other structural explanation is compatible with residual deprivation amblyopia.\nHigh-yield: Age and severity guide specialist-supervised therapy, which may include prescribed partial occlusion of the better seeing eye and optical correction.\nExam trap: A technically successful cataract operation is necessary for restoring a clear image when obstructed, but not sufficient for cortical recovery.\nRevision takeaway: Separate anatomical success from functional rehabilitation and evaluate amblyopia throughout postoperative visual development.",
+      "w": [
+        "The child already has accurate refractive correction; deliberately inaccurate overcorrection is not the treatment for persistent deprivation or suppression-related amblyopia.",
+        "Occluding the operated weaker eye reinforces reliance on the fellow eye and is the opposite of the usual approach to unilateral amblyopia.",
+        "A repeat capsulotomy would address genuine visual-axis obstruction, but the case explicitly describes clear optical media and no structural cause for poor vision."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://eyewiki.org/Cataracts_in_Children%2C_Congenital_and_Acquired",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    }
+  ]
+}

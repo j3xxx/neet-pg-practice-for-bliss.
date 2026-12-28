@@ -1,0 +1,671 @@
+{
+  "batch_id": "draft-ophthalmology-lens-revision-20261228",
+  "subject": "Ophthalmology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "oph-revision-20261228-lens-001",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Lens extracts from a cataract pedigree show normal concentrations of beta and gamma crystallins, but these proteins precipitate rapidly after mild thermal stress. The affected protein normally binds partially unfolded substrates without ATP-dependent refolding. Which defect explains this finding?",
+      "o": [
+        "Defective beta-crystallin dimer exchange",
+        "Reduced alpha-crystallin holdase activity",
+        "Reduced gamma-crystallin surface hydration",
+        "Defective AQP0 membrane water transport"
+      ],
+      "a": 1,
+      "x": "Core concept: The lens contains concentrated crystallins whose sustained solubility and close packing provide the optical properties necessary for vision.\nMechanism: Alpha crystallins act as small heat shock proteins and bind exposed surfaces of destabilized proteins before irreversible aggregation occurs.\nWhy correct: This pedigree demonstrates a loss of protective chaperone activity, rather than inadequate production of the structural beta or gamma crystallins.\nHigh-yield: Alpha A and alpha B crystallins form dynamic oligomers, with alpha B also expressed outside the crystalline lens.\nExam trap: Do not equate a protein chaperone with an ATP driven folding enzyme; alpha crystallin acts mainly as a holdase.\nRevision takeaway: Damage to the lens protective chaperone system promotes light scattering even when total crystallin concentration appears preserved.",
+      "w": [
+        "Beta crystallins contribute to high protein density and refractive properties, but their dimer exchange does not explain the specified ATP independent chaperone function.",
+        "Gamma crystallin stability contributes to transparent packing, but the described protein acts on other destabilized crystallins instead of being the primary substrate.",
+        "AQP0 participates in water balance and fiber adhesion; disruption can cause cataracts, but it does not provide the stated soluble holdase function."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "α-Crystallins in the vertebrate eye lens: Complex oligomers and molecular chaperones; https://pmc.ncbi.nlm.nih.gov/articles/PMC8062273/; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-002",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A perfused lens preparation is selectively exposed to a Na+/K+-ATPase inhibitor. The epithelial cells remain viable initially. Which early physiological change is most directly expected to compromise fiber transparency?",
+      "o": [
+        "Reduced sodium entry and reduced intracellular osmotic load",
+        "Increased sodium extrusion and fiber dehydration",
+        "Increased intracellular sodium and tendency toward abnormal hydration",
+        "Increased chloride pumping by the organelle-free central fibers"
+      ],
+      "a": 2,
+      "x": "Core concept: The living lens must preserve ion concentrations and carefully regulated cellular hydration despite lacking a direct vascular supply.\nMechanism: Na+/K+-ATPase uses ATP to export sodium and import potassium, establishing gradients that support ion movement and coupled transport.\nWhy correct: Pump blockade reduces sodium extrusion, so sodium accumulates and water distribution becomes abnormal, compromising orderly fiber architecture and light transmission.\nHigh-yield: Surface epithelial cells and peripheral regions participate strongly in ion transport that sustains homeostasis of deeper lens fibers.\nExam trap: The lens and cornea both rely on hydration control, but their anatomical organization and specific physiological compartments differ.\nRevision takeaway: Loss of active sodium extrusion can produce lens opacification through osmotic imbalance without directly changing crystallin synthesis rates.",
+      "w": [
+        "Reduced sodium entry would lessen the ion load, whereas inhibiting a sodium extruding pump directly compromises sodium removal instead.",
+        "Increased sodium extrusion requires an active pump; the inhibitor in this experiment should produce the opposite direction of effect.",
+        "Central mature fibers lack many organelles, and increased chloride pumping is not the direct consequence of inhibiting sodium potassium ATPase."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Giannone et al., Physiological Mechanisms Regulating Lens Transport, Front Physiol 2021; https://pubmed.ncbi.nlm.nih.gov/35002784/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9638808/; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-003",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a cultured lens with intact glucose uptake, glutathione becomes predominantly oxidized after selective inhibition of glucose-6-phosphate dehydrogenase. Which metabolic defect best accounts for the increased vulnerability of crystallins to oxidative damage?",
+      "o": [
+        "Reduced NADPH-dependent regeneration of glutathione",
+        "Reduced mitochondrial NADH oxidation in mature fibers",
+        "Reduced ATP formation by phosphoglycerate kinase",
+        "Reduced ATP-dependent synthesis of fructose-1,6-bisphosphate"
+      ],
+      "a": 0,
+      "x": "Core concept: Reduced glutathione is a critical antioxidant that helps protect long lived lens proteins from oxidation and aggregation during aging.\nMechanism: Glucose six phosphate dehydrogenase initiates the oxidative pentose phosphate pathway, generating NADPH required by glutathione reductase for antioxidant recycling.\nWhy correct: Inhibition of this pathway decreases the reducing equivalents available for regeneration of glutathione, explaining accumulation of its oxidized form.\nHigh-yield: Lens metabolism must balance glycolytic ATP production with antioxidant protection, particularly because mature fibers have eliminated mitochondrial organelles.\nExam trap: Do not confuse NADPH dependent antioxidant reactions with NADH formed during glycolysis or respiratory energy generation in mitochondria.\nRevision takeaway: The pentose phosphate pathway supplies reducing power that helps lens proteins remain soluble and transparent in an oxidizing environment.",
+      "w": [
+        "Mitochondrial NADH oxidation is part of respiratory metabolism, but mature lens fibers lack mitochondria and glutathione reductase requires NADPH.",
+        "Phosphoglycerate kinase produces ATP during glycolysis, not the NADPH supply needed for the specific glutathione regeneration defect described.",
+        "Phosphofructokinase consumes ATP in glycolysis; blocking that reaction would affect glycolytic flux rather than directly abolish oxidative pentose phosphate activity."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Insights into the biochemical and biophysical mechanisms mediating the longevity of the transparent optics of the eye lens, 2022; https://pmc.ncbi.nlm.nih.gov/articles/PMC9638808/; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-004",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child with a pathogenic MIP variant develops bilateral cataracts. Histology shows disordered apposition of lens fibers while epithelial ion pumps remain functional. Which normal protein function best explains the phenotype?",
+      "o": [
+        "Rapid epithelial water transport through AQP1",
+        "Intercellular electrical coupling through connexin 43",
+        "Binding of denatured crystallins by alpha A crystallin",
+        "Fiber water permeability and membrane adhesion mediated by AQP0"
+      ],
+      "a": 3,
+      "x": "Core concept: MIP is the major intrinsic membrane protein of lens fibers and is also called aquaporin zero in current nomenclature.\nMechanism: AQP0 provides regulated water permeability and participates in close apposition of adjacent lens fiber membranes through specialized membrane junctions.\nWhy correct: A pathogenic MIP variant can interfere with these structural and water handling functions even when epithelial ion transport remains intact.\nHigh-yield: Mature lens fibers rely on precise packing and spatial control of water content to minimize refractive index fluctuations and scatter.\nExam trap: Not all proteins that support transparency are crystallins, and aquaporin zero is distinct from epithelial aquaporin one.\nRevision takeaway: Remember the two major roles associated with lens fiber AQP0: water handling and maintenance of close membrane organization.",
+      "w": [
+        "AQP1 is important in anterior epithelial water permeability, but the specified MIP mutation directly implicates aquaporin zero in lens fibers.",
+        "Connexins provide routes for intercellular ion and metabolite exchange, whereas MIP specifically encodes the membrane protein aquaporin zero instead.",
+        "Alpha A crystallin has protective protein chaperone activity, but neither its genetic identity nor its location matches the given MIP variant."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Functions of aquaporins in the eye; https://pmc.ncbi.nlm.nih.gov/articles/PMC3319433/; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-005",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A lens with preserved anterior epithelial ATP production develops impaired transfer of small metabolites and ions from superficial cells into central fibers. Which defect most directly interrupts this intracellular communication pathway?",
+      "o": [
+        "Disruption of connexin-based gap junction channels",
+        "Increased rigidity of collagen IV in the capsule",
+        "Loss of the epithelial tight junction barrier alone",
+        "Reduced binding of alpha crystallin to unfolded proteins"
+      ],
+      "a": 0,
+      "x": "Core concept: The lens has no blood vessels and maintains deep fiber homeostasis through communication among its tightly arranged cells.\nMechanism: Gap junction channels connect adjacent cytoplasms, permitting passage of ions and small solutes along gradients across the fiber cell mass.\nWhy correct: Disrupted intercellular coupling can prevent effective movement between superficial and central fibers even when ATP production at the surface is preserved.\nHigh-yield: Lens fiber connexins such as connexin forty six and fifty contribute to ion movement and coordinated internal microcirculation.\nExam trap: Gap junctions differ from aquaporin water channels, which do not create a direct communicating channel between neighboring cytoplasms.\nRevision takeaway: The lens is functionally connected by intercellular channels; adequate metabolism at its surface is insufficient when coupling fails.",
+      "w": [
+        "Capsular collagen forms the extracellular basement membrane surrounding the lens; changes in mechanical stiffness do not directly sever cytoplasmic communication channels.",
+        "Epithelial barrier defects may alter surface permeability, but interruption of transfer between fiber cytoplasms specifically suggests damaged gap junctions.",
+        "Alpha crystallin preserves protein solubility under stress but does not form the membrane channels used for intercellular ion transfer."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Giannone et al., Physiological Mechanisms Regulating Lens Transport, Front Physiol 2021; https://pubmed.ncbi.nlm.nih.gov/35002784/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9638808/; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-006",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A pathologist examining an anterior capsular fragment from cataract surgery identifies an acellular PAS-positive sheet rich in a network-forming, nonfibrillar collagen. Which component most directly provides the structural scaffold of this tissue?",
+      "o": [
+        "Type I collagen arranged in thick parallel fibrils",
+        "Type II collagen forming thin vitreous fibrils",
+        "Type IV collagen associated with laminin and nidogen",
+        "Type III collagen forming a loose reticular network"
+      ],
+      "a": 2,
+      "x": "Core concept: The lens capsule is a specialized extracellular basement membrane that encloses the epithelium and fiber mass of the lens.\nMechanism: Type IV collagen forms an interconnected scaffold with basement membrane components including laminin, nidogen and heparan sulfate proteoglycans.\nWhy correct: An acellular periodic acid Schiff positive capsular fragment rich in network forming collagen therefore identifies the basement membrane rather than stromal tissue.\nHigh-yield: This elastic capsule transmits mechanical forces from the zonules and provides the extracellular environment surrounding the lens cells.\nExam trap: The type of collagen in a basement membrane must not be confused with collagen in sclera or vitreous.\nRevision takeaway: The lens capsule contains type IV collagen; a basement membrane network differs structurally from the fibrils of connective tissue.",
+      "w": [
+        "Type I collagen predominates in dense connective tissues such as sclera but does not define the specialized capsular basement membrane scaffold.",
+        "Type II collagen forms an important component of vitreous fibrils, not the network forming collagen of the crystalline lens capsule.",
+        "Type III collagen contributes to reticular fibers in connective tissues, whereas the lens capsule has a basement membrane architecture."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Dynamics of the Lens Basement Membrane Capsule and its Interaction with Connective Tissue-like Extracapsular Matrix Proteins; https://pmc.ncbi.nlm.nih.gov/articles/PMC7902460/; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-007",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A labeling experiment marks newly divided epithelial cells in the adult crystalline lens. Several weeks later the labeled cells are elongating beneath the surface rather than remaining in the original monolayer. Where were the cells initially most likely labeled?",
+      "o": [
+        "Anterior epithelium immediately adjacent to the anterior pole",
+        "Germinative epithelium just anterior to the equator",
+        "Residual posterior epithelium beneath the posterior capsule",
+        "Mature fiber cells in the embryonic nucleus"
+      ],
+      "a": 1,
+      "x": "Core concept: The lens adds new fiber layers throughout life by differentiation of epithelial progenitors near the peripheral part of its anterior epithelium.\nMechanism: Mitotic activity is concentrated in the germinative zone near the equator, after which daughter cells migrate and elongate into secondary fibers.\nWhy correct: Newly labeled proliferating cells later appearing as peripheral elongated fibers therefore originate in the equatorial germinative epithelial compartment.\nHigh-yield: Older fibers remain in deeper layers, while newly formed secondary fibers are added outside them and become part of the cortex.\nExam trap: The normal adult lens does not contain a matching posterior epithelial monolayer, and mature central fibers cannot divide.\nRevision takeaway: Lens growth is an appositional process driven by peripheral epithelium rather than regeneration of the embryonic nuclear fibers.",
+      "w": [
+        "Central anterior epithelium is relatively less proliferative; the main germinative zone for continuous fiber production lies toward the equator.",
+        "Normal adult lens lacks a persistent posterior epithelial monolayer; posterior vesicle cells differentiated into primary fibers during embryogenesis instead.",
+        "Embryonic nuclear fiber cells are old and have lost nuclei, so they cannot undergo the mitotic labeling described here."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Biological glass: structural determinants of eye lens transparency; https://pmc.ncbi.nlm.nih.gov/articles/PMC3061108/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4026180/; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-008",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A lens-specific knockout mouse retains intact nuclear DNA in abnormally opaque central fiber cells despite production of crystallins. Which physiological differentiation process is most directly impaired by loss of DNase II beta?",
+      "o": [
+        "Mitosis of the peripheral lens epithelium",
+        "Formation of the collagen IV capsular network",
+        "Lysosomal uptake of extracellular aqueous proteins",
+        "Degradation of nuclear chromatin in terminally differentiating fibers"
+      ],
+      "a": 3,
+      "x": "Core concept: Central lens fiber cells normally eliminate nuclei and other organelles as they mature, leaving a specialized organelle free region.\nMechanism: DNase II beta has an important role in nuclear DNA breakdown during fiber differentiation, demonstrated by genetic knockout studies in mice.\nWhy correct: Persistent chromatin despite crystallin synthesis indicates failure of normal nuclear elimination, which introduces structures capable of scattering incident light.\nHigh-yield: The findings link microscopic cell differentiation to transparency independently of total lens protein concentration or capsular integrity.\nExam trap: Loss of organelles is a controlled developmental specialization of lens fibers, not evidence that the entire lens normally undergoes necrosis.\nRevision takeaway: Proper fiber maturation requires both crystallin accumulation and elimination of intracellular structures that would otherwise impair optical transmission.",
+      "w": [
+        "Peripheral epithelial mitosis supplies new fiber precursors, but the stem describes persistent nuclei after cells have already undergone fiber differentiation.",
+        "Capsule formation depends on extracellular basement membrane proteins and is not the process directly mediated by an intracellular DNA degrading enzyme.",
+        "Lysosomal pathways participate in cellular degradation, but the specified phenotype directly implicates failure to degrade fiber nuclei rather than aqueous protein uptake."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "DNases in Health and Disease; https://pmc.ncbi.nlm.nih.gov/articles/PMC11492367/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4990417/; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-009",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During embryonic lens development, a mutation selectively prevents anterior lens vesicle cells from maintaining epithelial identity. Which mature structure would be expected to lack its normal cellular layer?",
+      "o": [
+        "Anterior surface immediately beneath the capsule",
+        "Posterior surface immediately beneath the capsule",
+        "Central embryonic nucleus containing primary fibers",
+        "Lens cortex consisting only of early fetal fibers"
+      ],
+      "a": 0,
+      "x": "Core concept: The lens establishes anterior posterior polarity early in development, with different cell fates on opposite sides of the embryonic vesicle.\nMechanism: Anterior vesicle cells normally form the lens epithelium, while posterior vesicle cells elongate into primary fibers toward the anterior surface.\nWhy correct: A defect restricted to maintenance of anterior identity therefore directly affects the epithelial monolayer beneath the anterior part of the capsule.\nHigh-yield: Peripheral cells of this epithelium later provide secondary fibers and continue contributing to lens growth after birth.\nExam trap: Distinguish the acellular capsule surrounding both sides from the normal lens epithelial layer, which does not cover the posterior surface.\nRevision takeaway: The anterior vesicle provides epithelium, whereas the posterior vesicle generates the primary fibers of the developing lens.",
+      "w": [
+        "The normal posterior lens surface lacks an epithelial monolayer because the posterior vesicle cells differentiate into elongated primary lens fibers.",
+        "Primary fibers originate from posterior vesicle cells; the stem instead selectively alters the fate of anterior epithelial precursor cells.",
+        "The cortex contains recently generated secondary fibers, not exclusively fetal fibers; the direct missing cellular layer would be anterior epithelium."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Biological glass: structural determinants of eye lens transparency; https://pmc.ncbi.nlm.nih.gov/articles/PMC3061108/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4026180/; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-010",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cataract research model demonstrates preserved total soluble crystallin concentration but marked local fluctuations of refractive index after lens fiber swelling. What most directly explains increased scattering in this situation?",
+      "o": [
+        "Reduced overall corneal refractive power",
+        "Loss of retinal photoreceptor adaptation",
+        "Disrupted microscopic ordering and hydration of concentrated lens proteins",
+        "Increased absorption of all visible wavelengths equally by the pupil"
+      ],
+      "a": 2,
+      "x": "Core concept: Lens transparency is not simply a consequence of high crystallin concentration but also requires a highly organized and hydrated protein environment.\nMechanism: Balanced cell volume and regular microscopic arrangements minimize abrupt refractive index fluctuations across fibers and within their cytoplasm.\nWhy correct: Swelling disturbs this spatial uniformity, creating interfaces that scatter light even though total measured soluble protein remains initially unchanged.\nHigh-yield: The avascular lens relies on coordinated ion and water transport to maintain physiologically appropriate hydration of its highly concentrated proteins.\nExam trap: Light scattering can occur without visible pigment deposition, protein depletion or a primary alteration of retinal sensitivity to light.\nRevision takeaway: Normal lens clarity depends on protein organization and controlled hydration; preservation of total protein alone does not guarantee transparency.",
+      "w": [
+        "Corneal refractive power affects focusing, but the experimental variable directly concerns hydration and refractive index fluctuations within the lens itself.",
+        "Photoreceptor adaptation changes retinal responses to illumination but cannot account for physical light scattering in an isolated lens preparation.",
+        "Pupillary size alters the amount of light entering the eye; it does not explain the microscopic fluctuations measured within swollen fibers."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Insights into the biochemical and biophysical mechanisms mediating the longevity of the transparent optics of the eye lens, 2022; https://pmc.ncbi.nlm.nih.gov/articles/PMC9638808/; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-011",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A computational eye model treats the crystalline lens as having a single homogeneous refractive index. Which physiological property is omitted by this assumption, even when the external curvature is reproduced accurately?",
+      "o": [
+        "A decrease in lens fiber thickness at the equator",
+        "A uniform gradient of pigment increasing toward the capsule",
+        "A direct vascular supply to the embryonic nucleus in adulthood",
+        "A gradient of increasing protein concentration from cortex toward nucleus"
+      ],
+      "a": 3,
+      "x": "Core concept: The normal crystalline lens is a gradient index optical element rather than a homogeneous transparent material with one refractive index.\nMechanism: The central lens contains more concentrated crystallins than the peripheral cortex, generating a spatial variation in refractive index.\nWhy correct: An optical model with a single lens refractive index misses this internal gradient even if its external geometry is accurate.\nHigh-yield: Both the shape of the lens surfaces and the distribution of refractive index influence focusing and optical aberrations.\nExam trap: Do not confuse the normal internal refractive index gradient with pathological nuclear browning or pigment deposition during cataract development.\nRevision takeaway: The lens derives optical power from curvature and an internal protein concentration gradient that contributes to its refractive behavior.",
+      "w": [
+        "Fiber geometry may influence the mechanical behavior of the lens, but assuming a single refractive index specifically neglects internal optical variation.",
+        "The physiological refractive index gradient reflects crystallin concentration and hydration, rather than the distribution of deposited lens pigments alone.",
+        "The adult crystalline lens is avascular; embryonic hyaloid circulation regresses and does not normally provide a direct adult nuclear blood supply."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Roadmap on advances in visual and physiological optics; https://pmc.ncbi.nlm.nih.gov/articles/PMC12673259/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6524585/; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-012",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 52-year-old emmetrope has gradually declining near focus while distance vision and lens clarity remain preserved. Optical testing confirms reduced amplitude of lens shape change with ciliary muscle stimulation. Which alteration best fits the findings?",
+      "o": [
+        "Failure of accommodation secondary to optic nerve demyelination",
+        "Reduced lenticular deformability with age despite ciliary muscle activation",
+        "Progressive increase in corneal curvature only during near effort",
+        "Increased transparency of lens crystallins during near fixation"
+      ],
+      "a": 1,
+      "x": "Core concept: Accommodation adjusts the optical power of the crystalline lens to maintain focus when an object moves nearer to the eye.\nMechanism: Increased lens stiffness with aging limits the change in shape produced by accommodation, even when neural stimulation remains available.\nWhy correct: The patient has isolated loss of near focusing with preserved distance vision and clear media, favoring age related loss of accommodative amplitude.\nHigh-yield: Presbyopia and cataract can coexist but represent different functional changes, with presbyopia not requiring a visually significant lens opacity.\nExam trap: Do not interpret every age related complaint affecting near vision as cataract; a clear lens can still lose deformability.\nRevision takeaway: Accommodation depends on the lens changing shape, and age related stiffening limits that mechanical response during near work.",
+      "w": [
+        "Optic nerve demyelination can impair acuity and color vision but does not directly explain reduced accommodative lens deformation with preserved distance vision.",
+        "Changes in corneal curvature are not the primary physiological mechanism by which the human eye increases focusing power during accommodation.",
+        "Lens transparency affects light transmission but does not directly generate the curvature change necessary for focusing on a near target."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Roadmap on advances in visual and physiological optics; https://pmc.ncbi.nlm.nih.gov/articles/PMC12673259/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6524585/; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-013",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Slit-lamp examination of a patient with early age-related lens changes reveals subtle clear fluid clefts separating fibers, with small peripheral vacuoles and no confluent nuclear opacity. Which process is most likely beginning?",
+      "o": [
+        "Early cortical cataract caused by disturbed fiber hydration",
+        "Initial nuclear cataract caused by central protein pigmentation",
+        "Posterior subcapsular cataract with a central cellular plaque",
+        "Hypermature cataract with generalized cortical liquefaction"
+      ],
+      "a": 0,
+      "x": "Core concept: Age related cortical cataract begins in the lens fibers that surround the more centrally located compact nuclear fiber mass.\nMechanism: Disturbed fiber membrane integrity and osmotic balance permit abnormal accumulation of fluid between or within cortical fibers, producing clefts and vacuoles.\nWhy correct: The peripheral location and incomplete early fluid changes support a developing cortical cataract rather than advanced lens degeneration.\nHigh-yield: Progressive cortical fiber opacity may become radial or wedge shaped and eventually extend across the visual axis, impairing vision.\nExam trap: Vacuoles in the peripheral cortex should not automatically be interpreted as posterior subcapsular disease, which has a different location.\nRevision takeaway: Early cortical cataract reflects hydration related fiber changes that can precede broad visible opacification of the crystalline lens.",
+      "w": [
+        "Nuclear sclerosis primarily produces progressive central hardening and yellow to brown coloration rather than early peripheral cortical water clefts.",
+        "Posterior subcapsular cataract commonly has a central posterior granular opacity, not the isolated peripheral fluid clefts described on examination.",
+        "Hypermature cataract refers to advanced deterioration of an extensively opacified lens; the small early vacuoles here indicate a much earlier stage."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO Lens/Cataracts Overview, cortical cataract stages; https://www.aao.org/Assets/c266387f-6ad0-4682-b199-cbb536b357e8/638149302737730000/lens-cataract-pdf?inline=1#page=161; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-014",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "On oblique illumination of a gray lens opacity, the examiner sees an iris shadow falling on the cloudy lens. A clear portion of the anterior cortex is still visible. Which interpretation is most defensible?",
+      "o": [
+        "A mature cortical cataract with no residual transparent cortex",
+        "A hypermature cataract with liquefied cortex alone",
+        "An immature cataract with residual transparent lens tissue",
+        "An opacity located wholly in the corneal endothelium"
+      ],
+      "a": 2,
+      "x": "Core concept: The maturity of cortical cataract is assessed by the extent of lens opacification and remaining areas of transparent cortical substance.\nMechanism: Oblique illumination can cast an iris shadow onto deeper lens opacity when transparent anterior lens tissue remains between iris and opacity.\nWhy correct: The observed shadow together with visibly clear residual cortex supports incomplete opacification, consistent with an immature rather than fully mature cataract.\nHigh-yield: With complete cortical opacification the characteristic iris shadow is generally absent, and visualization of the fundus is usually markedly compromised.\nExam trap: An isolated external appearance should not be interpreted without identifying the anatomical plane of opacity and residual transparent cortex.\nRevision takeaway: In the traditional examination of cortical maturity, a positive iris shadow points to remaining transparent lens tissue.",
+      "w": [
+        "In a mature cortical cataract the cortex is completely opaque; the explicitly identified clear anterior cortex argues against that classification.",
+        "Hypermaturity involves advanced cortical degeneration or volume loss and cannot be diagnosed simply by a shadow in partially clear cortex.",
+        "Corneal endothelial disease can reduce transparency but would create corneal findings rather than the observed shadow on a deeper lens opacity."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Odessa National Medical University, Ophthalmology lecture, cortical cataract stages; https://resource.odmu.edu.ua/chair/download/188529/_NLyUXpgpGfi-nqCRceYnw/Lectures%20stom%20fac_.pdf#page=51 ; AAO Lens/Cataracts Overview https://www.aao.org/Assets/c266387f-6ad0-4682-b199-cbb536b357e8/638149302737730000/lens-cataract-pdf?inline=1#page=161; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-015",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An older patient has a diffusely gray-white lens; slit-lamp examination finds that the cortical substance is opaque throughout, without prominent swelling or a dependent freely mobile nucleus. The iris shadow is absent. Which stage best fits?",
+      "o": [
+        "Incipient cortical cataract",
+        "Mature cortical cataract",
+        "Intumescent cataract with marked fluid accumulation",
+        "Morgagnian hypermature cataract"
+      ],
+      "a": 1,
+      "x": "Core concept: Cortical cataract maturity describes extension of opacity throughout the cortex, rather than simply the severity of an associated visual complaint.\nMechanism: As initially localized cortical changes progress, confluent opacification eliminates remaining transparent cortex and prevents effective transmission of the fundus reflex.\nWhy correct: The entire cortex is opaque and the iris shadow is absent, with no described signs of swelling or liquefaction.\nHigh-yield: Advanced cortical cataracts may subsequently show abnormal hydration, capsular changes or degeneration, so maturity must be distinguished from those complications.\nExam trap: A white pupil does not distinguish mature, intumescent and hypermature cataracts by itself; their structural changes provide the distinction.\nRevision takeaway: Complete cortical opacity without a defining swelling or liquefaction pattern is most consistent with a mature cortical cataract.",
+      "w": [
+        "Incipient disease has limited cortical changes and substantial residual clear lens substance, contrary to the complete opacity described here.",
+        "Intumescent cataract involves lens swelling and often a tense capsule or shallower anterior chamber, findings not present in this stem.",
+        "Morgagnian hypermature cataract involves liquefied cortex and a heavy nucleus that may sink, unlike the specifically described stationary lens contents."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO Lens/Cataracts Overview, cortical cataract stages; https://www.aao.org/Assets/c266387f-6ad0-4682-b199-cbb536b357e8/638149302737730000/lens-cataract-pdf?inline=1#page=161; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-016",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient reports abrupt marked worsening of a previously slowly progressive cortical cataract. Slit-lamp examination reveals a pearly white lens, tense anterior capsule and conspicuous sectoral markings, with reduced anterior chamber depth. Which mechanism best explains the change?",
+      "o": [
+        "Loss of fluid from a degenerating cortical cataract",
+        "Progressive compaction of the nucleus without cortical change",
+        "Migration of epithelial cells only onto the posterior capsule",
+        "Fluid accumulation and swelling within the cortical lens"
+      ],
+      "a": 3,
+      "x": "Core concept: An intumescent cataract is an enlarged hydrated lens with substantial internal pressure that can develop during progression of cortical opacity.\nMechanism: Abnormal fluid accumulation expands the lens substance, stretches its capsule and may displace the anterior lens surface toward the iris.\nWhy correct: The abrupt progression, sectoral pearly appearance, taut capsule and shallower anterior chamber are jointly consistent with lens intumescence.\nHigh-yield: Such a swollen lens requires particular attention during capsule opening because sudden release of internal pressure can extend a tear.\nExam trap: Do not classify all white cataracts as hypermature, since the stage of lens swelling differs from late fluid loss or degeneration.\nRevision takeaway: Intumescent means swollen: abnormal hydration accounts for the enlarged lens and its pressure related anatomical and surgical consequences.",
+      "w": [
+        "Fluid loss is associated with certain hypermature changes and reduced lens volume, opposite to the increased volume and taut capsule observed.",
+        "Nuclear compaction can cause slow nuclear sclerosis with refractive change, but it does not explain this abrupt swollen cortical morphology.",
+        "Posterior epithelial migration contributes to posterior subcapsular cataract, which usually forms a localized opacity rather than this enlarged white lens."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "University of Iowa EyeRounds, Intumescent cataract; https://webeye.ophth.uiowa.edu/eyeforum/atlas/pages/intumescent-cataract.html ; https://eyewiki.aao.org/Surgical_Management_of_Intumescent_Cataracts; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-017",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A long-standing completely opaque lens becomes less bulky over several months. Its capsule appears wrinkled, the anterior chamber is deeper than previously, and there is no evidence of acute zonular dislocation. Which change best explains these findings?",
+      "o": [
+        "Progressive cortical degeneration with loss of lens fluid and volume",
+        "Early cortical vacuole formation with persistent capsule tension",
+        "Rapid sodium-driven lens hydration and enlargement",
+        "Isolated central hardening without advanced cortical degeneration"
+      ],
+      "a": 0,
+      "x": "Core concept: Hypermature cataract refers to advanced deterioration of lens contents after extensive opacification, sometimes associated with a decrease in lens volume.\nMechanism: Degeneration of cortical material can permit fluid loss and lead to reduced capsular distension, producing folds in the surrounding elastic capsule.\nWhy correct: The prior complete opacity followed by shrinkage and relative anterior chamber deepening fits late degenerative volume loss rather than early swelling.\nHigh-yield: The morphology of an advanced cataract depends on whether cortex liquefies, loses volume or undergoes other changes in consistency.\nExam trap: Hypermaturity does not always present with a currently enlarged lens; a shrunken lens can represent late progression of the same disease.\nRevision takeaway: Late cortical degeneration may leave a reduced lens volume and wrinkled capsule, unlike the tense capsule of intumescence.",
+      "w": [
+        "Early cortical vacuolation precedes generalized opacity and does not sufficiently explain shrinkage of a previously fully opacified lens structure.",
+        "Abnormal sodium associated water accumulation should favor swelling and capsular stretch, whereas the patient has experienced a reduction in lens bulk.",
+        "Isolated nuclear sclerosis causes central hardening and optical changes, but the preceding generalized cortical opacity and shrinkage indicate further cortical deterioration."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO Lens/Cataracts Overview, cortical cataract stages; https://www.aao.org/Assets/c266387f-6ad0-4682-b199-cbb536b357e8/638149302737730000/lens-cataract-pdf?inline=1#page=161; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-018",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An elderly emmetropic patient no longer needs the reading addition that was previously prescribed but develops progressively poorer uncorrected distance vision. The axial length and keratometry remain unchanged. Which change in the crystalline lens best explains the new refraction?",
+      "o": [
+        "Loss of nuclear refractive power from increased hydration",
+        "Increasing nuclear refractive power from nuclear sclerosis",
+        "Peripheral cortical opacity causing only irregular astigmatism",
+        "Anterior displacement of the entire lens due to zonular rupture"
+      ],
+      "a": 1,
+      "x": "Core concept: Nuclear sclerosis is an age related central lens change that may alter its refractive power in addition to decreasing optical transparency.\nMechanism: Progressive change in the nuclear optical properties often increases effective lens power, shifting the eye from emmetropia toward myopia.\nWhy correct: Unchanged axial length and corneal curvature support a lenticular refractive change, explaining improved uncorrected near vision alongside worsening distance vision.\nHigh-yield: The temporary improvement in unaided near focus is called second sight and does not mean the lens has regained physiological accommodation.\nExam trap: Second sight should be distinguished from a true increase in accommodative amplitude, which is generally lost progressively with age.\nRevision takeaway: An older patient with new myopic refraction and improved unaided near focus may have increasing nuclear lens sclerosis.",
+      "w": [
+        "Reduced refractive power would usually shift an emmetropic eye toward hyperopia, making uncorrected near focusing more difficult rather than less difficult.",
+        "Peripheral cortical opacity frequently increases glare and can alter optical quality, but is not the typical source of second sight.",
+        "Anterior lens displacement may also cause refractive changes, but the gradual age related symptoms without instability are typical of nuclear sclerosis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "American Academy of Ophthalmology, Cataract, EyeWiki; https://eyewiki.org/Cataract; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-019",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Histopathology from a relatively young patient with glare reveals abnormal nucleated bladder-like cells accumulating in the posterior pupillary zone of the lens. Which cellular disturbance most closely correlates with this appearance?",
+      "o": [
+        "Proliferation of posterior retinal pigment epithelium",
+        "Excess deposition of cortical collagen by ciliary epithelium",
+        "Aberrant migration and differentiation of equatorial lens epithelial cells",
+        "Destruction of posterior corneal endothelial cells during lens development"
+      ],
+      "a": 2,
+      "x": "Core concept: Posterior subcapsular cataract lies immediately beneath the posterior capsule, often involving a strategically important central portion of the visual axis.\nMechanism: Abnormal migration and differentiation of lens epithelial cells may produce swollen cellular structures historically described as bladder or Wedl cells.\nWhy correct: The posterior subcapsular accumulation of abnormal nucleated lens cells identifies this developmental and degenerative cellular pathway rather than a corneal lesion.\nHigh-yield: Even a comparatively small central posterior opacity can substantially impair vision and cause glare due to its optical position.\nExam trap: The posterior surface of the normal adult lens lacks an epithelial monolayer; these abnormal cells do not represent normal posterior epithelium.\nRevision takeaway: Posterior subcapsular cataract can involve aberrantly migrated lens epithelial cells that accumulate beneath the posterior capsule and scatter light.",
+      "w": [
+        "Retinal pigment epithelium is posterior to the neural retina and does not form the abnormal cells beneath the lens capsule.",
+        "Ciliary epithelium participates in aqueous physiology and zonular organization but is not the source of these posterior subcapsular bladder cells.",
+        "Corneal endothelial cells maintain corneal hydration and are anatomically separated from the posterior lens capsule, where the lesion is located."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "American Academy of Ophthalmology, Cataract, EyeWiki; https://eyewiki.org/Cataract; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-lens-020",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has radial wedge-shaped opacities extending inward from the peripheral lens cortex. Central nuclear color and the posterior subcapsular region are relatively preserved. Which additional finding best follows from the location of these opacities?",
+      "o": [
+        "Uniform blue-yellow dyschromatopsia solely from central nuclear browning",
+        "Loss of the pupillary light reflex due to efferent pathway damage",
+        "Central granular opacity visible immediately anterior to the posterior capsule",
+        "Glare that varies with the extent to which the cortical spokes enter the visual axis"
+      ],
+      "a": 3,
+      "x": "Core concept: Cortical cataract affects peripheral or radial lens fibers surrounding the nucleus, often producing a distinctive spoke or wedge shaped pattern.\nMechanism: As opacified regions extend inward, more incident light crosses irregular lens interfaces, leading to scattering and variable impairment of contrast.\nWhy correct: The radial cortical distribution predicts glare related to how much of the available optical aperture includes the opaque spokes.\nHigh-yield: Symptoms depend on location, severity and illumination conditions; not all patients with peripheral cortical changes have identical visual complaints.\nExam trap: Central nuclear sclerosis and posterior subcapsular cataract are distinct anatomical patterns, although multiple types may coexist in one eye.\nRevision takeaway: Radial cortical spokes scatter light and become increasingly significant when they extend into the functional optical zone.",
+      "w": [
+        "Nuclear browning may alter color perception, but the nucleus is relatively preserved and does not account for the radial cortical opacities.",
+        "A pupillary light reflex defect suggests an abnormality of retinal, optic nerve or pupillary pathways, not the typical effect of cortical cataract.",
+        "The described central granular posterior opacity is characteristic of posterior subcapsular cataract, which is explicitly absent in this clinical description."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "American Academy of Ophthalmology, Cataract, EyeWiki; https://eyewiki.org/Cataract; independently authored practice question; AI draft.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    }
+  ],
+  "question_count": 20
+}

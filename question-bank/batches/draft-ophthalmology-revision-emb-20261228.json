@@ -1,0 +1,506 @@
+{
+  "batch_id": "draft-ophthalmology-revision-emb-20261228",
+  "subject": "Ophthalmology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "oph-revision-20261228-emb-001",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child has bilateral iris hypoplasia, congenital nystagmus and foveal hypoplasia on OCT. Molecular testing identifies a heterozygous loss-of-function variant in an ocular patterning transcription factor. Which additional ocular manifestation would most strongly fit the molecular diagnosis?",
+      "o": [
+        "Isolated inferior chorioretinal coloboma with a normal fovea",
+        "Progressive corneal keratopathy from limbal stem-cell dysfunction",
+        "Copper deposition in Descemet membrane",
+        "Isolated absence of the retinal pigment epithelium"
+      ],
+      "a": 1,
+      "x": "Core concept: PAX6 regulates coordinated formation of multiple ocular tissues, not simply the amount of iris present.\nMechanism: Haploinsufficiency disturbs developmental patterning and later limbal epithelial maintenance, explaining early visual impairment and progressive surface disease.\nWhy correct: The combination of bilateral iris and foveal hypoplasia indicates PAX6-related aniridia, which can be complicated by corneal keratopathy.\nHigh-yield: Congenital nystagmus and poor vision can reflect the underdeveloped fovea even before keratopathy or cataract develops.\nExam trap: Do not assume that iris hypoplasia alone explains reduced acuity; assess posterior segment development as well.\nRevision takeaway: Think of aniridia as a panocular developmental disorder involving iris, fovea, lens, angle and corneal surface.",
+      "w": [
+        "A focal chorioretinal coloboma suggests defective optic fissure closure and does not account for the characteristic bilateral foveal hypoplasia.",
+        "Copper in Descemet membrane suggests systemic copper overload, not a congenital transcription-factor defect affecting ocular patterning across tissues.",
+        "Isolated retinal pigment epithelium absence is not the expected progressive anterior surface complication of PAX6-related aniridia syndrome."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: StatPearls, Embryology, Optic Cup: https://www.ncbi.nlm.nih.gov/books/NBK545150/ (checked 2026-12-28); GeneReviews, PAX6 Aniridia Syndrome: https://www.ncbi.nlm.nih.gov/books/NBK1360/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-002",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In an experimental embryo, migrating periocular neural crest cells fail to differentiate, while the optic neuroectoderm and surface ectoderm retain their developmental potential. Which pair of mature ocular structures is most directly threatened?",
+      "o": [
+        "Lens fibres and corneal epithelium",
+        "Neural retina and pigment epithelium",
+        "Corneal endothelium and trabecular meshwork",
+        "Sphincter pupillae and nonpigmented ciliary epithelium"
+      ],
+      "a": 2,
+      "x": "Core concept: Several transparent anterior segment tissues and the conventional drainage pathway develop from periocular migrating neural crest.\nMechanism: Neural crest cells populate the developing anterior segment and differentiate into corneal endothelial cells and components of angle drainage structures.\nWhy correct: The affected pair therefore links corneal fluid regulation with aqueous outflow, even though retinal and lens development could remain relatively intact.\nHigh-yield: Anterior segment dysgenesis may cause both corneal abnormality and elevated intraocular pressure, reflecting shared developmental origins.\nExam trap: An epithelial appearance does not establish surface ectodermal origin; the corneal endothelium differs from its external epithelium.\nRevision takeaway: Neural crest forms important ocular supporting and drainage tissues; the lens and retinal layers originate from other embryonic sources.",
+      "w": [
+        "Both lens fibres and corneal surface epithelium arise through surface ectoderm differentiation, which is preserved in this hypothetical embryo.",
+        "Both neural retina and pigmented epithelium originate from the optic cup; neither directly represents periocular neural crest differentiation.",
+        "Pupillary sphincter and ciliary nonpigmented epithelium are optic neuroectoderm derivatives despite their differing functions in contraction and secretion."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: StatPearls, Embryology, Optic Cup: https://www.ncbi.nlm.nih.gov/books/NBK545150/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-003",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A developmental lineage label placed specifically in the inner optic cup layer later appears within the neural retina. In which additional adult structure should the label also appear?",
+      "o": [
+        "Nonpigmented ciliary body epithelium",
+        "Pigmented ciliary body epithelium",
+        "Corneal endothelial monolayer",
+        "Anterior lens epithelium"
+      ],
+      "a": 0,
+      "x": "Core concept: The optic cup consists of two continuous neuroectodermal sheets with distinct derivatives extending into the anterior segment.\nMechanism: Posteriorly the inner sheet differentiates as neural retina, while anterior extension forms the inner nonpigmented epithelial layer of the ciliary body.\nWhy correct: A lineage label restricted to that sheet therefore marks neural retina and nonpigmented ciliary epithelium.\nHigh-yield: The outer cup layer forms retinal pigment epithelium and the pigmented layer of the ciliary epithelium.\nExam trap: Avoid confusing the ciliary body as a whole with its epithelial components; different tissues can have different origins.\nRevision takeaway: Inner cup means sensory retina posteriorly and nonpigmented ciliary epithelium anteriorly; outer cup follows the pigmented lineage.",
+      "w": [
+        "Pigmented ciliary body epithelium extends from outer optic cup neuroectoderm and shares its lineage with retinal pigment epithelium.",
+        "Corneal endothelium arises primarily from migrating periocular neural crest, not the inner layer of the developing optic cup.",
+        "The anterior lens epithelium is the retained anterior wall of a surface-ectoderm-derived lens vesicle rather than optic neuroectoderm."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: StatPearls, Embryology, Optic Cup: https://www.ncbi.nlm.nih.gov/books/NBK545150/ (checked 2026-12-28); StatPearls, Neuroanatomy, Optic Tract: https://www.ncbi.nlm.nih.gov/books/NBK549840/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-006",
+      "s": "Ophthalmology",
+      "t": "Retina and vitreous",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Serial fetal ultrasound demonstrates blood flow from the future optic nerve region toward the posterior surface of the developing lens. Which structure should remain along this course after normal involution of the fetal vessel?",
+      "o": [
+        "Wieger ligament",
+        "Canal of Schlemm",
+        "Cloquet canal",
+        "Zonule of Zinn"
+      ],
+      "a": 2,
+      "x": "Core concept: The fetal hyaloid vascular system supplies the developing inner ocular structures before the mature avascular vitreous environment is established.\nMechanism: Regression of the hyaloid artery leaves a narrow vitreous pathway extending from the optic disc toward the posterior lens.\nWhy correct: Cloquet canal is the residual channel marking this former vascular trajectory, normally without functioning fetal circulation.\nHigh-yield: Persistence of a hyaloid stalk or vessels can result in persistent fetal vasculature and traction on adjacent structures.\nExam trap: Do not confuse a regressed central conduit with an annular anterior vitreous attachment or an aqueous drainage channel.\nRevision takeaway: Cloquet canal follows the former hyaloid artery; normal regression differs from pathological persistent fetal vascular tissue.",
+      "w": [
+        "Wieger ligament is the annular adherence between anterior vitreous and posterior lens capsule rather than a longitudinal embryonic vascular channel.",
+        "Schlemm canal lies within the iridocorneal drainage angle and conducts aqueous toward collector channels rather than running through vitreous.",
+        "The zonule of Zinn suspends the lens from the surrounding ciliary body; it does not follow the optic disc-to-lens route."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: StatPearls, Embryology, Eye: https://www.ncbi.nlm.nih.gov/books/NBK538480/ (checked 2026-12-28); GeneReviews, NDP-Related Retinopathies: https://www.ncbi.nlm.nih.gov/books/NBK1331/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-007",
+      "s": "Ophthalmology",
+      "t": "Retina and vitreous",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Anterior segment OCT shows separation of the posterior lens capsule from the anterior vitreous face, limited peripherally by a circular zone of attachment. Which anatomical structure defines that zone?",
+      "o": [
+        "Hyaloideocapsular ligament of Wieger",
+        "Vitreous base adjacent to the ora serrata",
+        "Cloquet canal",
+        "Posterior insertion of the zonular fibres"
+      ],
+      "a": 0,
+      "x": "Core concept: The potential space between the posterior lens capsule and anterior hyaloid is called Berger space when these structures separate.\nMechanism: The anterior vitreous adheres to the posterior capsule in an annular arrangement, described as the hyaloideocapsular or Wieger ligament.\nWhy correct: The circular limit of the observed separation is therefore that ring rather than a central longitudinal vitreous channel.\nHigh-yield: The space can be understood anatomically without assuming capsule rupture or loss of all zonular support.\nExam trap: The vitreous base is the strongest vitreoretinal attachment but occupies the peripheral retina near the ora serrata, not this interface.\nRevision takeaway: Berger space lies immediately behind the lens, bounded by the annular hyaloideocapsular ligament of Wieger.",
+      "w": [
+        "The vitreous base is fixed to peripheral retina and pars plana, anatomically far from the posterior lens capsule interface.",
+        "Cloquet canal traces the embryonic hyaloid vascular course through central vitreous and does not form the circular anterior boundary.",
+        "Zonular fibres suspend the lens by attaching to its capsule around the equator, rather than creating this vitreolenticular adhesion."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: Berger's space, clinical OCT review: https://www.sciencedirect.com/science/article/pii/S2173579419301446 (checked 2026-12-28); StatPearls, Embryology, Eye: https://www.ncbi.nlm.nih.gov/books/NBK538480/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-009",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During development of the optic stalk, a drug selectively prevents retinal ganglion cell axons from entering it, while photoreceptor maturation and retinal pigment epithelium differentiation proceed normally. Which resulting structure is expected to be most hypoplastic?",
+      "o": [
+        "Crystalline lens",
+        "Optic nerve",
+        "Ciliary epithelium",
+        "Corneal stroma"
+      ],
+      "a": 1,
+      "x": "Core concept: The optic nerve carries retinal output and develops as ganglion cell axons extend from the neural retina into the optic stalk.\nMechanism: These axons traverse the future nerve and then advance towards central visual targets while the stalk provides their developmental pathway.\nWhy correct: Failure of axonal entry therefore directly compromises the formation of the optic nerve even with preserved photoreceptor differentiation.\nHigh-yield: Photoreceptors initiate light transduction, but ganglion cells provide the axons that leave the eye and conduct output centrally.\nExam trap: Do not equate the optic nerve with axons of bipolar cells, which instead participate in local retinal circuits.\nRevision takeaway: The optic stalk supplies the developmental route; retinal ganglion cell axons constitute the nerve's principal signalling fibres.",
+      "w": [
+        "The lens originates independently from surface ectoderm and is not assembled from ganglion cell axons entering the optic stalk.",
+        "Ciliary epithelium develops from the anterior optic cup, so selective disruption of ganglion cell axons does not directly target its lineage.",
+        "Corneal stroma is mesenchymal in origin and is not generated through ganglion cell axonal passage into the optic stalk."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: StatPearls, Embryology, Optic Cup: https://www.ncbi.nlm.nih.gov/books/NBK545150/ (checked 2026-12-28); StatPearls, Neuroanatomy, Optic Tract: https://www.ncbi.nlm.nih.gov/books/NBK549840/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-010",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "CT after a pure orbital blowout fracture shows the inferior orbital wall displaced toward the maxillary sinus with an intact orbital rim. The patient also has hypoaesthesia of the upper lip. Which nerve pathway best links the wall injury to the sensory symptom?",
+      "o": [
+        "Nasociliary nerve traversing anterior ethmoidal canal",
+        "Zygomaticotemporal nerve crossing the lateral orbital wall",
+        "Infraorbital nerve occupying the orbital floor groove and canal",
+        "Supratrochlear nerve emerging near the superomedial orbital rim"
+      ],
+      "a": 2,
+      "x": "Core concept: The bony orbital floor doubles as the roof of the maxillary sinus and contains the infraorbital neurovascular passage.\nMechanism: The infraorbital nerve is a branch of maxillary division of the trigeminal nerve and passes through the floor to the midface.\nWhy correct: Trauma involving the groove or canal can therefore cause facial sensory loss over the cheek and upper lip.\nHigh-yield: A pure blowout involves the internal orbital wall while the rim may remain intact; ocular motility can also be affected.\nExam trap: Avoid attributing upper lip numbness to extraocular muscle entrapment, which explains diplopia but not this sensory distribution.\nRevision takeaway: Orbital floor injury plus upper lip or cheek hypoaesthesia localizes to the infraorbital branch of V2.",
+      "w": [
+        "The nasociliary nerve supplies ocular and nasal regions through V1, not the characteristic upper lip territory of infraorbital nerve.",
+        "The zygomaticotemporal nerve contributes sensation to temporal skin and follows another orbital route, making the upper lip location inconsistent.",
+        "The supratrochlear nerve supplies forehead skin via V1 and does not traverse the floor or provide sensation to the upper lip."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: StatPearls, Anatomy, Head and Neck, Orbit Bones: https://www.ncbi.nlm.nih.gov/books/NBK531490/ (checked 2026-12-28); Orbital Floor Fracture, review: https://pmc.ncbi.nlm.nih.gov/articles/PMC5556798/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-012",
+      "s": "Ophthalmology",
+      "t": "Glaucoma",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two patients have raised intraocular pressure with open angles. Patient A has an apparently intact but permeable capsule around a hypermature cataract; patient B has obvious free cortical fragments following a capsular tear. Which distinction best describes the initiating outflow obstruction?",
+      "o": [
+        "A: soluble lens proteins and protein-laden macrophages; B: liberated lens fragments",
+        "A: swollen lens pushing iris forward; B: pupillary block from an anterior lens dislocation",
+        "A: immune reaction following surgical antigen exposure; B: primary trabecular degeneration",
+        "A: iris pigment release; B: erythrocyte debris following hyphema"
+      ],
+      "a": 0,
+      "x": "Core concept: Lens-associated secondary open-angle glaucoma can arise from soluble material escaping a cataract or larger particles released by capsular damage.\nMechanism: In a hypermature cataract, lens proteins reach aqueous and interfere with trabecular drainage along with recruited macrophages; retained particles cause physical obstruction and inflammation.\nWhy correct: The first presentation matches phacolytic glaucoma, while the second follows the lens-particle mechanism after capsule disruption.\nHigh-yield: Both can raise pressure without initial angle crowding; the capsule history and nature of visible chamber material help separate mechanisms.\nExam trap: Do not use the word cataract alone to diagnose phacomorphic disease, which characteristically features mechanical angle closure.\nRevision takeaway: Distinguish protein leakage through a clinically intact capsule from actual liberated lens pieces in an open-angle eye.",
+      "w": [
+        "Both listed mechanisms involve anterior crowding or pupillary block and are not the best explanation for these open gonioscopic angles.",
+        "An antigen-driven granulomatous response is another lens-related mechanism, but does not match simple protein leakage or gross free lens fragments here.",
+        "Pigment and blood products can obstruct aqueous drainage, but neither case supplies evidence of pigment dispersion or antecedent hyphema."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: StatPearls, Lens-Induced Glaucoma: https://www.ncbi.nlm.nih.gov/books/NBK574524/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-013",
+      "s": "Ophthalmology",
+      "t": "Glaucoma",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Following extracapsular cataract surgery, a patient has persistent high intraocular pressure despite topical pressure-lowering therapy. Gonioscopy reveals a wide open angle with visible mobile whitish cortical fragments, with no granulomatous keratic precipitates. What is the most direct reason pressure may remain elevated?",
+      "o": [
+        "Posterior iris bowing caused by a reverse pupillary block",
+        "Physical trabecular obstruction and inflammatory response to retained cortex",
+        "Forward displacement of an intact newly swollen crystalline lens",
+        "Increased aqueous formation from damaged secretory ciliary epithelium"
+      ],
+      "a": 1,
+      "x": "Core concept: Lens-particle glaucoma can occur when lens matter escapes into the anterior chamber after surgery or disruption of the capsule.\nMechanism: Free cortical material obstructs the meshwork and may trigger inflammation, increasing resistance to conventional aqueous drainage despite an anatomically wide angle.\nWhy correct: Visible retained particles together with postoperative pressure elevation provide the strongest evidence for a lens-particle mechanism.\nHigh-yield: Small amounts may behave differently from substantial retained fragments, and persistent cases can require removal of residual lens material by specialists.\nExam trap: An open angle does not guarantee adequate aqueous flow through the trabecular meshwork.\nRevision takeaway: After capsule damage, distinguish particulate obstruction from angle crowding and from an intense antigen-mediated inflammatory response.",
+      "w": [
+        "Reverse pupillary block may contribute to pigment dispersion, but does not account for visible retained cortical matter following cataract surgery.",
+        "An intumescent lens produces phacomorphic angle closure; a wide angle containing free postoperative cortex supports a different mechanism instead.",
+        "Ciliary epithelial injury may impair aqueous production rather than predictably accelerate secretion; it does not explain the observed trabecular particles."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: StatPearls, Lens-Induced Glaucoma: https://www.ncbi.nlm.nih.gov/books/NBK574524/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-015",
+      "s": "Ophthalmology",
+      "t": "Glaucoma",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A young adult with ectopia lentis experiences acute pressure elevation. The displaced transparent crystalline lens has moved anteriorly and is apposed to the pupillary aperture. No cortical particles are seen. Which mechanism best explains this episode?",
+      "o": [
+        "High-molecular-weight protein leakage from a hypermature cataract",
+        "Selective autoimmune injury to ciliary secretory cells",
+        "Granulomatous trabeculitis from exposed lens antigen",
+        "Mechanical pupillary obstruction caused by anterior lens displacement"
+      ],
+      "a": 3,
+      "x": "Core concept: Displacement of the natural lens due to zonular weakness can cause mechanical secondary glaucoma even when that lens remains transparent.\nMechanism: An anteriorly displaced lens can obstruct aqueous passage through the pupil and may additionally crowd the drainage angle.\nWhy correct: Direct apposition of an ectopic lens to the pupil is evidence for the displacement-related mechanism historically termed phacotopic glaucoma.\nHigh-yield: Connective tissue disorders and trauma can weaken zonular support, making lens location rather than opacity central to diagnosis.\nExam trap: Do not confuse an anteriorly shifted clear lens with an intumescent cataract, although both may eventually close the angle.\nRevision takeaway: Think position-related block when the lens is displaced; think size-related crowding when the lens has swollen.",
+      "w": [
+        "Phacolytic pressure elevation usually involves leakage from an advanced cataract into an open angle, not a transparent anteriorly displaced lens.",
+        "Immune injury to secretory cells does not establish pupillary obstruction and would not directly account for the observed anterior lens displacement.",
+        "Phacoantigenic inflammation follows lens antigen exposure and usually produces inflammatory findings; no such lens disruption is described here."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: StatPearls, Lens-Induced Glaucoma: https://www.ncbi.nlm.nih.gov/books/NBK574524/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-016",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An embryo has an intact lens vesicle and normal corneal epithelium, but the ciliary processes fail to develop their normal secretory epithelial layers. The developmental defect most directly concerns which structure and adult physiological consequence?",
+      "o": [
+        "Anterior optic cup; impaired aqueous production",
+        "Periocular neural crest; reduced lens transparency from crystallin loss",
+        "Surface ectoderm; reduced conventional trabecular drainage",
+        "Posterior optic stalk; loss of corneal endothelial pumping"
+      ],
+      "a": 0,
+      "x": "Core concept: The ciliary epithelial bilayer comes from the anterior optic cup and is crucial to generating aqueous fluid.\nMechanism: The nonpigmented epithelium facing the posterior chamber contributes to active secretion from the blood-derived precursor fluid into the eye.\nWhy correct: Selective loss of these epithelial layers points to an anterior optic cup abnormality with impaired aqueous production.\nHigh-yield: The trabecular meshwork provides an important outward drainage route and is not the main site of primary fluid secretion.\nExam trap: Distinguish the developmental origin of epithelial layers from supporting ciliary body mesenchyme, which has different functions.\nRevision takeaway: Anterior cup derivatives include ciliary epithelium; the nonpigmented layer is central to aqueous formation.",
+      "w": [
+        "Neural crest contributes supporting or drainage structures, but the lens itself arises from surface ectoderm and retains normal development here.",
+        "The surface ectoderm forms lens and external corneal epithelium, not the principal developmental lineage of the conventional trabecular drainage structures.",
+        "The optic stalk is associated with the developing optic nerve and does not form the neural-crest-derived corneal endothelial pump."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: StatPearls, Embryology, Eye: https://www.ncbi.nlm.nih.gov/books/NBK538480/ (checked 2026-12-28); StatPearls, Embryology, Optic Cup: https://www.ncbi.nlm.nih.gov/books/NBK545150/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-017",
+      "s": "Ophthalmology",
+      "t": "Retina and vitreous",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A fetal eye initially contains vascular mesenchyme around the developing lens. Later a clear avascular gel occupies most of the vitreous cavity. The normal transition is interrupted before complete vascular regression. Which statement best integrates the normal stages and expected malformation?",
+      "o": [
+        "The tertiary vitreous remains vascular and normally becomes the central gel; disruption causes congenital coloboma",
+        "The primary vitreous is initially vascular, the secondary vitreous forms the avascular gel, and persistence of fetal vasculature can cause a retrolental stalk",
+        "The secondary vitreous forms the optic nerve; arrest produces retinal ganglion cell agenesis",
+        "The lens vesicle normally supplies the hyaloid circulation; arrest produces bilateral corneal endothelial loss"
+      ],
+      "a": 1,
+      "x": "Core concept: Vitreous development proceeds through stages, with the early primary vitreous associated with an embryonic blood supply and later transparent gel occupying the mature cavity.\nMechanism: As the secondary vitreous develops, the transient fetal vasculature regresses; remaining vascular and fibrous structures may persist abnormally.\nWhy correct: A central retrolental stalk is consistent with incomplete involution of the early hyaloid vascular network rather than normal central gel.\nHigh-yield: Tertiary vitreous is historically associated with the lens suspensory fibres, not the main vascular central vitreous network.\nExam trap: A normally avascular adult vitreous does not imply that every developmental stage was avascular.\nRevision takeaway: Primary means early vascular scaffold, secondary means avascular vitreous gel, and failed vascular regression can cause persistent fetal vasculature.",
+      "w": [
+        "The tertiary vitreous is associated with lens suspension, not the central vascular scaffold, and coloboma instead follows fissure closure failure.",
+        "Optic nerve formation depends on retinal ganglion cell axons entering the optic stalk rather than differentiation of secondary vitreous.",
+        "The lens vesicle forms the lens from surface ectoderm and does not become the fetal vascular supply or corneal endothelium."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: StatPearls, Embryology, Eye: https://www.ncbi.nlm.nih.gov/books/NBK538480/ (checked 2026-12-28); GeneReviews, NDP-Related Retinopathies: https://www.ncbi.nlm.nih.gov/books/NBK1331/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-018",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient develops diplopia after blunt periocular trauma. CT shows an isolated defect of the thin medial orbital wall with herniation into ethmoidal air cells. In contrast to a floor fracture, which adjacent structure is expected at the involved interface?",
+      "o": [
+        "Optic canal within the sphenoid body",
+        "Lesser wing of sphenoid at the superior fissure",
+        "Lamina papyracea of the ethmoid bone",
+        "Infraorbital canal within the maxilla"
+      ],
+      "a": 2,
+      "x": "Core concept: The orbital walls are shared boundaries with neighbouring cranial and paranasal structures, and their thickness varies substantially across the orbit.\nMechanism: The thin ethmoid orbital plate separates the orbit from ethmoidal air cells and can fracture under transmitted traumatic force.\nWhy correct: Herniation medially into the ethmoid sinus identifies a defect of the lamina papyracea rather than the inferior maxillary roof.\nHigh-yield: Orbital floor fractures instead open toward the maxillary sinus and may injure the infraorbital nerve.\nExam trap: Do not assume all blowout fractures communicate with the maxillary sinus; the medial wall is another vulnerable boundary.\nRevision takeaway: Ethmoid air cells identify the medial wall and lamina papyracea, while maxillary sinus herniation identifies the orbital floor.",
+      "w": [
+        "The optic canal transmits optic nerve structures near the orbital apex, but it is not the thin partition adjoining ethmoid cells.",
+        "The lesser wing contributes to orbital roof and apex relationships rather than the delicate medial partition separating orbital contents from ethmoid cells.",
+        "The infraorbital canal is associated with the maxillary orbital floor, not the characteristic communication with medial ethmoid air spaces."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: StatPearls, Anatomy, Head and Neck, Orbit Bones: https://www.ncbi.nlm.nih.gov/books/NBK531490/ (checked 2026-12-28); Orbital Floor Fracture, review: https://pmc.ncbi.nlm.nih.gov/articles/PMC5556798/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-019",
+      "s": "Ophthalmology",
+      "t": "Paediatric ophthalmology and squint",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child with congenital bilateral iris hypoplasia has poor vision and pendular nystagmus despite clear media and full cycloplegic correction. OCT demonstrates absence of the normal foveal depression. Which mechanism most directly accounts for the persistent reduced central acuity?",
+      "o": [
+        "Uncorrected spherical defocus from a steep cornea",
+        "Inadequate transmission through a dense lens opacity",
+        "Loss of aqueous outflow through the trabecular meshwork",
+        "Impaired developmental specialization of the central retina"
+      ],
+      "a": 3,
+      "x": "Core concept: PAX6-associated aniridia may involve the posterior segment as well as the iris and anterior ocular surface.\nMechanism: The fovea normally develops specialized structural organization for high-acuity vision; hypoplasia disrupts that central retinal architecture from early life.\nWhy correct: The abnormal foveal OCT, clear media and persistent reduced acuity despite refractive correction localize the deficit to developmental foveal hypoplasia.\nHigh-yield: Nystagmus can accompany early bilateral sensory impairment and may be present before progressive corneal or lens changes emerge.\nExam trap: A missing or hypoplastic iris is visually striking but is not necessarily the predominant reason for poor corrected acuity.\nRevision takeaway: Congenital iris hypoplasia plus abnormal foveal architecture points to panocular development, not merely anterior optical aperture size.",
+      "w": [
+        "Cycloplegic refraction can address spherical defocus, but correction is already provided and does not explain abnormal central retinal architecture.",
+        "The lens is optically clear in this case, so a visually significant cataract cannot directly explain the persistent central acuity deficit.",
+        "Angle dysgenesis may produce glaucoma in aniridia, but the described developmental foveal abnormality more directly accounts for this acuity pattern."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: GeneReviews, PAX6 Aniridia Syndrome: https://www.ncbi.nlm.nih.gov/books/NBK1360/ (checked 2026-12-28); StatPearls, Embryology, Optic Cup: https://www.ncbi.nlm.nih.gov/books/NBK545150/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-revision-20261228-emb-020",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A fetal tissue-labeling study follows the surface ectoderm that participates in formation of the optic apparatus. Which pair of adult structures would share its direct lineage despite functioning at very different optical interfaces?",
+      "o": [
+        "Anterior corneal epithelium and crystalline lens fibres",
+        "Corneal endothelium and crystalline lens fibres",
+        "Iris sphincter and anterior corneal epithelium",
+        "Trabecular meshwork and retinal photoreceptors"
+      ],
+      "a": 0,
+      "x": "Core concept: Surface ectoderm yields both the external epithelial covering of the cornea and the developing lens that focuses incoming light.\nMechanism: The optic vesicle interacts with adjacent surface ectoderm to induce the lens placode; its differentiation ultimately produces the lens epithelium and fibres.\nWhy correct: Both corneal epithelium and lens fibres therefore share the labelled lineage even though their mature shapes and physiology differ.\nHigh-yield: The corneal endothelial layer develops from neural crest, providing a developmentally distinct barrier at the posterior surface.\nExam trap: The word cornea is insufficient for lineage questions; identify the relevant corneal layer before assigning an embryonic origin.\nRevision takeaway: Surface ectoderm produces lens and external corneal epithelium; do not assign the whole cornea to one germ-layer derivative.",
+      "w": [
+        "Corneal endothelium is neural crest derived whereas crystalline lens fibres are surface ectoderm derived, so the requested shared lineage fails.",
+        "The iris sphincter has optic cup neuroectodermal origin, although the external corneal epithelium is indeed derived from surface ectoderm.",
+        "Trabecular drainage tissue is associated with periocular neural crest, while retinal photoreceptors derive from the inner optic cup neuroectoderm."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Original educational question; reference: StatPearls, Embryology, Optic Cup: https://www.ncbi.nlm.nih.gov/books/NBK545150/ (checked 2026-12-28); StatPearls, Embryology, Eye: https://www.ncbi.nlm.nih.gov/books/NBK538480/ (checked 2026-12-28); qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    }
+  ],
+  "question_count": 15
+}

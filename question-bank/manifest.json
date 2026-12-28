@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 5394,
+  "draft_candidates": 5449,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -1342,6 +1342,36 @@
       "medical_review_status": "pending",
       "question_count": 100,
       "path": "question-bank/batches/draft-physiology-priority-hard-20261227-membrane.json"
+    },
+    {
+      "batch_id": "draft-ophthalmology-lens-revision-20261228",
+      "subject": "Ophthalmology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 20,
+      "path": "question-bank/batches/draft-ophthalmology-lens-revision-20261228.json"
+    },
+    {
+      "batch_id": "draft-ophthalmology-revision-emb-20261228",
+      "subject": "Ophthalmology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 15,
+      "path": "question-bank/batches/draft-ophthalmology-revision-emb-20261228.json"
+    },
+    {
+      "batch_id": "draft-ophthalmology-revision-surgery-20261228",
+      "subject": "Ophthalmology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "question_count": 20,
+      "path": "question-bank/batches/draft-ophthalmology-revision-surgery-20261228.json"
     }
   ],
   "policy": {
@@ -1360,7 +1390,7 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 5521,
+  "unique_practice_questions": 5576,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
