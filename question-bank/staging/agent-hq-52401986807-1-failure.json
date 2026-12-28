@@ -1,0 +1,70 @@
+{
+  "kind": "agent-hq-failure-checkpoint-v1",
+  "run_id": 52401986807,
+  "attempt": 1,
+  "artifact_id": 18093223351,
+  "source_url": "https://github.com/j3xxx/neet-pg-practice-for-bliss./actions/runs/52401986807/artifacts/18093223351",
+  "run_head": "c35808af9c6fa84c422efaa429c2207d0d868d46",
+  "artifact_sha256": "553c65c84c205ba0706d486620802e33de7c58909ba7d5fc2c5da6eee3fbd468",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "drafts": {
+    "batch_id": "agent-hq-52401986807-1",
+    "subject": "Anatomy",
+    "topic": "Abdomen and pelvis",
+    "status": "draft",
+    "rights_status": "pending",
+    "permission_verified": false,
+    "medical_review_status": "pending",
+    "questions": []
+  },
+  "original_report": {
+    "status": "blocked",
+    "failure": "Explanation quality: correct rationale too brief",
+    "generated": 0,
+    "screened": 0,
+    "flagged": 0,
+    "unreviewed": 0,
+    "requests": 1,
+    "medical_approval": false,
+    "external_reference_verification": false,
+    "registered_exact_stem_screen": true,
+    "reviews": [],
+    "screening_decisions": {},
+    "subject": "Anatomy",
+    "topic": "Abdomen and pelvis",
+    "selection": {
+      "method": "provisional_exact_canonical_candidate_counts",
+      "canonical_headings": 177,
+      "selected_candidate_count": 0,
+      "unmapped_unique_items": 1452,
+      "verified_playable_count": null
+    }
+  },
+  "screening_decisions": {},
+  "original_screened": {
+    "batch_id": "agent-hq-52401986807-1",
+    "subject": "Anatomy",
+    "topic": "Abdomen and pelvis",
+    "status": "draft",
+    "rights_status": "pending",
+    "permission_verified": false,
+    "medical_review_status": "pending",
+    "questions": []
+  },
+  "original_flagged": {
+    "batch_id": "agent-hq-52401986807-1",
+    "subject": "Anatomy",
+    "topic": "Abdomen and pelvis",
+    "status": "draft",
+    "rights_status": "pending",
+    "permission_verified": false,
+    "medical_review_status": "pending",
+    "questions": []
+  },
+  "notes": [
+    "Actions job failed during generation and screening. The free-tier confirmation and offline regression steps succeeded. The report records one request and an explanation-length guard failure. The ZIP contains zero recoverable question records. The successful downstream validator did not validate any new questions.",
+    "The scheduled workflow was observed. The checkpoint is preserved for debugging and has no integration candidates. Keep the explanation guard. Reproduce the failure with an offline generation fixture before changing draft-generation behavior."
+  ]
+}
