@@ -1,0 +1,31 @@
+{
+  "kind": "agent-hq-release-disposition-v1",
+  "checked_main": "b41d08ca3cb120255a50e09bb5337c68634a1c17",
+  "source_path": "question-bank/staging/agent-hq-52181563125-1.json",
+  "source_blob_sha": "c2412775451fd5d5efbe5622bdc8437704b1871e",
+  "rejected_or_withheld_ids": [
+    "agent-hq-52181563125-1-4",
+    "agent-hq-52181563125-1-5"
+  ],
+  "decisions": [
+    {
+      "id": "agent-hq-52181563125-1-4",
+      "decision": "withhold",
+      "original_answer_index": 0,
+      "audit_path": "question-bank/staging/audited-agent-hq-52181563125-1-q4.json",
+      "audit_blob_sha": "9d617f97d1f1ca767799eb21263dc05fd8157e0b",
+      "next_check": "Retain the drainage relationship but remove angle-dependent wording and unsupported claims about protection of the opposite testis. Replace the readily eliminated options with plausible competing explanations. Submit revised concept-first rationales and a fresh independent content and duplicate review."
+    },
+    {
+      "id": "agent-hq-52181563125-1-5",
+      "decision": "withhold",
+      "original_answer_index": 0,
+      "audit_path": "question-bank/staging/audited-agent-hq-52181563125-1-q5.json",
+      "audit_blob_sha": "1329a131befe959a52118a4c06e3e52849dfc562",
+      "next_check": "Remove the fixed prevalence and universal vessel-course claims. Distinguish arterial and venous variants where relevant, and replace remote distractors with plausible alternatives around the femoral ring. Submit revised concept-first rationales and a fresh independent content and duplicate review."
+    }
+  ],
+  "eligible_questions": [],
+  "medical_review_status": "pending",
+  "publication_status": "draft"
+}
