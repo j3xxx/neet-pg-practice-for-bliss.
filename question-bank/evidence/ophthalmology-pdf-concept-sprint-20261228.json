@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-28",
+  "scope": "Ophthalmology revisions; two owner-provided compilations used exclusively to identify learning objectives. No verbatim questions, options, explanations, illustrations, recalled exam attributions or proprietary material are included in the public bank.",
+  "source_inventory": [
+    {
+      "name": "8 Yr PYQs INI & NEET.pdf",
+      "pages": "2904–3187",
+      "detected_question_headings": 190,
+      "limitation": "Extracted private-use font mapped to ordinary characters; image and OCR context may be incomplete."
+    },
+    {
+      "name": "Free Deep Decode (2018–2026 INICET NEET PG PYQs) Part-1.pdf",
+      "pages": "1116–1201",
+      "listed_questions": 264,
+      "limitation": "The compilation explicitly describes recall-based papers and rebuilt choices; not verified official exam items."
+    }
+  ],
+  "cross_source_stem_screen": {
+    "detected_items": 454,
+    "exact_normalized_stem_resemblances": 115,
+    "additional_jaccard_candidates": 11,
+    "limitation": "Text-only stem snippets; matches can share generic image prompts; these are overlap candidates, not verified unique exam questions."
+  },
+  "app_source_comparison": {
+    "ophthalmology_questions": 1173,
+    "source_stem_similarity_candidates": 6,
+    "exact_matches": 0,
+    "limitation": "Text-only token Jaccard candidate screening; no claim of full semantic matching."
+  },
+  "concept_index": [
+    {
+      "name": "Posterior capsular opacification",
+      "source": [
+        "8yr pp2904,2931,3165",
+        "Deep pp1133,1143"
+      ],
+      "existingCandidateCount": 16
+    },
+    {
+      "name": "Post cataract endophthalmitis",
+      "source": [
+        "8yr pp2906,2998",
+        "Deep pp1143,1145"
+      ],
+      "existingCandidateCount": 12
+    },
+    {
+      "name": "Post-refractive IOL calculation",
+      "source": [
+        "8yr p2988",
+        "Deep p1144"
+      ],
+      "existingCandidateCount": 2
+    },
+    {
+      "name": "Capsulorhexis",
+      "source": [
+        "8yr p3041",
+        "Deep p1144"
+      ],
+      "existingCandidateCount": 2
+    },
+    {
+      "name": "Viscoelastics",
+      "source": [
+        "8yr p3145",
+        "Deep pp1145–1146"
+      ],
+      "existingCandidateCount": 2
+    },
+    {
+      "name": "Zonular spaces",
+      "source": [
+        "8yr p3123",
+        "Deep p1145"
+      ],
+      "existingCandidateCount": 0
+    },
+    {
+      "name": "Phacolytic/other lens-induced glaucoma",
+      "source": [
+        "8yr p3145",
+        "Deep p1139"
+      ],
+      "existingCandidateCount": 2
+    },
+    {
+      "name": "Complicated cataract",
+      "source": [
+        "8yr p3077",
+        "Deep p1133"
+      ],
+      "existingCandidateCount": 3
+    },
+    {
+      "name": "Pseudoexfoliation",
+      "source": [
+        "Deep p1134"
+      ],
+      "existingCandidateCount": 1
+    },
+    {
+      "name": "Traumatic rosette cataract",
+      "source": [
+        "Deep p1134"
+      ],
+      "existingCandidateCount": 2
+    },
+    {
+      "name": "Ectopia lentis / syndromes",
+      "source": [
+        "Deep p1146"
+      ],
+      "existingCandidateCount": 4
+    },
+    {
+      "name": "Congenital dense cataract",
+      "source": [
+        "Deep p1134"
+      ],
+      "existingCandidateCount": 2
+    },
+    {
+      "name": "Orbit blowout",
+      "source": [
+        "8yr p2999",
+        "Deep p1179"
+      ],
+      "existingCandidateCount": 3
+    },
+    {
+      "name": "Aqueous outflow",
+      "source": [
+        "Deep pp1136,1141"
+      ],
+      "existingCandidateCount": 6
+    }
+  ],
+  "withheld_source_content": "All verbatim question and answer text deliberately excluded from Git repository. References in new drafts are independent educational/medical references. No copied source figures.",
+  "base_commit": "5a2eb21b11d339e8544de1c30350283d89242027",
+  "new_items": [
+    {
+      "id": "oph-pyqconcept-20261228-lens-001",
+      "topic": "Lens and cataract",
+      "key": 1,
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9535913/; https://pmc.ncbi.nlm.nih.gov/articles/PMC6390518/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-002",
+      "topic": "Lens and cataract",
+      "key": 0,
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK606108/; https://www.ncbi.nlm.nih.gov/books/NBK574522/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-003",
+      "topic": "Lens and cataract",
+      "key": 2,
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK470379/; https://www.ncbi.nlm.nih.gov/books/NBK574522/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-004",
+      "topic": "Lens and cataract",
+      "key": 3,
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK1524/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-005",
+      "topic": "Lens and cataract",
+      "key": 0,
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK1524/; https://pmc.ncbi.nlm.nih.gov/articles/PMC5203861/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-006",
+      "topic": "Lens and cataract",
+      "key": 1,
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK1335/; https://pmc.ncbi.nlm.nih.gov/articles/PMC2223842/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-007",
+      "topic": "Lens and cataract",
+      "key": 2,
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK84111/; https://www.ncbi.nlm.nih.gov/books/NBK1524/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-008",
+      "topic": "Lens and cataract",
+      "key": 3,
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK1114/; https://www.ncbi.nlm.nih.gov/books/NBK539699/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-009",
+      "topic": "Lens and cataract",
+      "key": 0,
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8183283/; https://pmc.ncbi.nlm.nih.gov/articles/PMC10032449/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-010",
+      "topic": "Lens and cataract",
+      "key": 1,
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK1409/; https://www.ncbi.nlm.nih.gov/books/NBK395578/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-011",
+      "topic": "Lens and cataract",
+      "key": 2,
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6363961/; https://www.ncbi.nlm.nih.gov/books/NBK539699/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-012",
+      "topic": "Lens and cataract",
+      "key": 3,
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9046400/; https://www.ncbi.nlm.nih.gov/books/NBK589671/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-013",
+      "topic": "Lens and cataract",
+      "key": 0,
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2791400/; https://pmc.ncbi.nlm.nih.gov/articles/PMC1180491/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-014",
+      "topic": "Lens and cataract",
+      "key": 1,
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7150101/; https://www.ncbi.nlm.nih.gov/books/NBK572080/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-015",
+      "topic": "Lens and cataract",
+      "key": 2,
+      "reference": "https://www.ncbi.nlm.nih.gov/books/NBK539699/; https://pmc.ncbi.nlm.nih.gov/articles/PMC9981325/; Original concept-guided AI practice draft, not an official released question."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-001",
+      "topic": "Lens and cataract",
+      "key": 0,
+      "reference": "Reference checked: https://www.aaojournal.org/article/S0161-6420%2820%2930625-4/fulltext; https://pmc.ncbi.nlm.nih.gov/articles/PMC7299214/; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-002",
+      "topic": "Lens and cataract",
+      "key": 1,
+      "reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC7299214/; https://www.aaojournal.org/article/S0161-6420%2820%2930625-4/fulltext; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-003",
+      "topic": "Lens and cataract",
+      "key": 2,
+      "reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC11980882/; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-004",
+      "topic": "Lens and cataract",
+      "key": 3,
+      "reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC8259068/; https://pmc.ncbi.nlm.nih.gov/articles/PMC4346677/; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-005",
+      "topic": "Lens and cataract",
+      "key": 0,
+      "reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC4346677/; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-006",
+      "topic": "Lens and cataract",
+      "key": 1,
+      "reference": "Reference checked: https://www.aao.org/eyenet/article/pseudoexfoliation-syndrome-in-cataract-surgery; https://www.aao.org/education/current-insight/surgical-management-of-pseudoexfoliation-preventio; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-007",
+      "topic": "Lens and cataract",
+      "key": 2,
+      "reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC5384115/; https://pmc.ncbi.nlm.nih.gov/articles/PMC10442753/; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-008",
+      "topic": "Lens and cataract",
+      "key": 3,
+      "reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC5384115/; https://pmc.ncbi.nlm.nih.gov/articles/PMC6402616/; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-009",
+      "topic": "Lens and cataract",
+      "key": 0,
+      "reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC8857612/; https://pmc.ncbi.nlm.nih.gov/articles/PMC8589875/; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-010",
+      "topic": "Lens and cataract",
+      "key": 1,
+      "reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC8589875/; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-011",
+      "topic": "Lens and cataract",
+      "key": 2,
+      "reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC6707639/; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-012",
+      "topic": "Lens and cataract",
+      "key": 3,
+      "reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC5742968/; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-013",
+      "topic": "Lens and cataract",
+      "key": 0,
+      "reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC3979536/; https://pmc.ncbi.nlm.nih.gov/articles/PMC8913541/; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-014",
+      "topic": "Lens and cataract",
+      "key": 1,
+      "reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC3979536/; https://pmc.ncbi.nlm.nih.gov/articles/PMC8913541/; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-015",
+      "topic": "Lens and cataract",
+      "key": 2,
+      "reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC4074478/; original concept-guided question, no exam recall reproduced."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-001",
+      "topic": "Ocular anatomy and physiology",
+      "key": 1,
+      "reference": "Concept: Deep Decode p1141 Q76, conventional aqueous drainage; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC3032230/; original question, supplied compilation used only for concept prioritization; not a verified past exam item."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-002",
+      "topic": "Ocular anatomy and physiology",
+      "key": 2,
+      "reference": "Concept: Deep Decode p1136 Q62 and p1141 Q76, differential outflow mechanisms; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC3032230/; original question, supplied compilation used only for concept prioritization; not a verified past exam item."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-003",
+      "topic": "Ocular anatomy and physiology",
+      "key": 0,
+      "reference": "Concept: Deep Decode p1141 Q76, aqueous formation and drainage anatomy; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC9143174/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC3032230/; original question, supplied compilation used only for concept prioritization; not a verified past exam item."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-004",
+      "topic": "Ocular anatomy and physiology",
+      "key": 3,
+      "reference": "Concept: Deep Decode p1141 Q76 and p1136 Q62, aqueous pathways; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC3032230/; original question, supplied compilation used only for concept prioritization; not a verified past exam item."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-005",
+      "topic": "Ocular anatomy and physiology",
+      "key": 1,
+      "reference": "Concept: supplied first PDF p3123 and Deep Decode p1145 Q88, zonular spaces; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC3497967/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8139560/; original question, supplied compilation used only for concept prioritization; not a verified past exam item."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-007",
+      "topic": "Glaucoma",
+      "key": 3,
+      "reference": "Concept: supplied first PDF p3114 and Deep Decode pp1135-1139, infantile glaucoma; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC4741182/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC7785809/; original question, supplied compilation used only for concept prioritization; not a verified past exam item."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-008",
+      "topic": "Glaucoma",
+      "key": 0,
+      "reference": "Concept: supplied first PDF p3114 and Deep Decode pp1135-1139, congenital glaucoma; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC7785809/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4741182/; original question, supplied compilation used only for concept prioritization; not a verified past exam item."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-009",
+      "topic": "Glaucoma",
+      "key": 1,
+      "reference": "Concept: supplied first PDF p2998 and Deep Decode p1135 Q59, ischemic retinal vascular disease and secondary glaucoma; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC7942095/; original question, supplied compilation used only for concept prioritization; not a verified past exam item."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-010",
+      "topic": "Glaucoma",
+      "key": 2,
+      "reference": "Concept: supplied first PDF p3145 and Deep Decode p1139 Q70, phacolytic glaucoma; reference: https://aao.org/eyenet/article/lens-induced-glaucoma-diagnosis-management; original question, supplied compilation used only for concept prioritization; not a verified past exam item."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-011",
+      "topic": "Glaucoma",
+      "key": 1,
+      "reference": "Concept: Deep Decode p1142 Q80, medication-induced angle closure and differential lens mechanisms; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC5159452/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC6829858/; original question, supplied compilation used only for concept prioritization; not a verified past exam item."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-012",
+      "topic": "Ocular trauma",
+      "key": 3,
+      "reference": "Concept: supplied first PDF p2999 and Deep Decode p1179 Q199, orbital floor fracture; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC6453264/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8604614/; original question, supplied compilation used only for concept prioritization; not a verified past exam item."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-014",
+      "topic": "Ocular anatomy and physiology",
+      "key": 0,
+      "reference": "Concept: Deep Decode pp1184 and 1187 Q215/Q226, orbital bony planes and infection spread; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC5905312/; original question, supplied compilation used only for concept prioritization; not a verified past exam item."
+    }
+  ],
+  "withheld_candidates": [
+    {
+      "id": "oph-pyqconcept-20261228-anat-006",
+      "reason": "Same fibrillin microfibril scaffold learning objective as new lens-006."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-013",
+      "reason": "Overlaps current forced-duction mechanical-restriction concept and existing orbital fracture questions."
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-015",
+      "reason": "Overlaps existing superior orbital fissure versus orbital apex localization objective (oph-claude-0658, oph-neuro-20261221-092)."
+    }
+  ],
+  "validation": {
+    "registered_unique_stems": 5491,
+    "registered_batches": 127,
+    "node_strict_explanation_pass": 42,
+    "existing_possible_paraphrase_warnings": 22,
+    "new_possible_paraphrase_warnings": 0,
+    "similarity_candidates": [
+      {
+        "id": "oph-pyqconcept-20261228-anat-001",
+        "similarity": 0.4628040824580678,
+        "prior": "oph-claude-1044"
+      }
+    ],
+    "practice_loader": {
+      "old": 5576,
+      "now": 5618,
+      "states": [
+        "ready",
+        "ready"
+      ],
+      "oldMock": 0,
+      "newMock": 0,
+      "added": 42,
+      "lost": 0,
+      "ophthalmology": 1215,
+      "hard": 439,
+      "chapters": {
+        "Neuro-ophthalmology": 277,
+        "Retina and vitreous": 130,
+        "Glaucoma": 99,
+        "Basic optics and refraction": 91,
+        "Conjunctiva and cornea": 152,
+        "Lens and cataract": 142,
+        "Uvea": 52,
+        "Ocular trauma": 47,
+        "Paediatric ophthalmology and squint": 63,
+        "Ocular anatomy and physiology": 63,
+        "Eyelid disorders": 35,
+        "Lacrimal apparatus": 34,
+        "Sclera and episclera": 30
+      },
+      "newChapters": {
+        "Lens and cataract": 30,
+        "Ocular anatomy and physiology": 6,
+        "Glaucoma": 5,
+        "Ocular trauma": 1
+      }
+    }
+  },
+  "limitations": "Source and editorial AI review; no qualified medical review or calibrated difficulty. Comparison based on extracted snippets, normalized stems, targeted concept review and heuristic similarity; no claim of exhaustive semantic duplicate detection. Actual app signed-in mobile Safari session not tested."
+}

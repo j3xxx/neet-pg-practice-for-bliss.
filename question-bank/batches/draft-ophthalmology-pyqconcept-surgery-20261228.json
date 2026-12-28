@@ -1,0 +1,506 @@
+{
+  "batch_id": "draft-ophthalmology-pyqconcept-surgery-20261228",
+  "subject": "Ophthalmology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "question_count": 15,
+  "questions": [
+    {
+      "id": "oph-pyqconcept-20261228-surg-001",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient who underwent myopic corneal laser ablation 12 years ago has preoperative and current corneal power measurements available. A surgeon uses a double-K version of a traditional vergence-based IOL formula. How are the two corneal measurements used?",
+      "o": [
+        "Pre-ablation power for estimating effective lens position; post-ablation power for vergence calculation",
+        "Post-ablation power for estimating effective lens position; pre-ablation power for vergence calculation",
+        "Pre-ablation power for both calculations to avoid altered corneal geometry",
+        "Mean of pre- and post-ablation powers for both calculations"
+      ],
+      "a": 0,
+      "x": "Core concept: Traditional lens-power formulas may use corneal curvature both as an optical input and as a predictor of postoperative implant position.\nMechanism: Corneal ablation changes anterior surface curvature but does not alter the native relationship between anterior anatomy and postoperative implant position in the way assumed by conventional formulae.\nWhy correct: Double-K separates the two roles of keratometry, using historical corneal power for effective lens position estimation and appropriately corrected current power for optical calculations.\nHigh-yield: This distinction matters particularly for formulas whose predicted effective lens position depends on corneal curvature.\nExam trap: A measurement supplied by standard keratometry after refractive surgery may itself require correction for altered anterior-to-posterior curvature relationships.\nRevision takeaway: Historical keratometry predicts position in double-K; current corrected keratometry supplies the optical power.",
+      "w": [
+        "This reverses the roles of the measurements: historical corneal power is used for position prediction, not the final post-ablation corneal vergence calculation.",
+        "Using the original corneal power for vergence would ignore the patient's actual refractive alteration produced by the laser ablation surgery.",
+        "Averaging historical and current power is not the double-K principle and does not independently correct the position and optical components."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://www.aaojournal.org/article/S0161-6420%2820%2930625-4/fulltext; https://pmc.ncbi.nlm.nih.gov/articles/PMC7299214/; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-002",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient presents for cataract surgery after an old myopic refractive procedure. Historical refraction and keratometry records are unavailable. The biometry software offers four calculation methods. Which is specifically designed as a no-history method for IOL calculation after myopic LASIK?",
+      "o": [
+        "Conventional Hoffer Q with unadjusted keratometry",
+        "Haigis-L with its post-refractive corneal correction",
+        "Original SRK regression using simulated keratometry",
+        "Unadjusted SRK/T with a lens-constant optimization"
+      ],
+      "a": 1,
+      "x": "Core concept: Prior corneal refractive surgery changes the relationship between measured anterior curvature and actual total corneal optical power.\nMechanism: The usual keratometric assumptions can therefore misestimate corneal power, while certain vergence formulas also introduce an effective lens position error.\nWhy correct: Haigis-L uses a specialized correction to the measured corneal radius for post-refractive eyes without depending on historical ablation data.\nHigh-yield: Several other modern post-refractive methods exist, and selection depends on available measurements and surgical history; this option is the adapted formula among those listed.\nExam trap: Optimizing a lens constant or selecting a conventional formula for a short globe does not inherently compensate for altered corneal optics after LASIK.\nRevision takeaway: Use a post-refractive calculation strategy instead of blindly applying a conventional formula to standard keratometry.",
+      "w": [
+        "Hoffer Q can perform well in selected ordinary short eyes, but its unadjusted version does not compensate for altered post-LASIK corneal power.",
+        "The original SRK formula is an empirical regression method that does not include a specific correction for previous corneal ablation.",
+        "Optimization of SRK/T lens constants reduces systematic error in ordinary eyes but does not itself correct the distinctive post-refractive corneal measurement problem."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC7299214/; https://www.aaojournal.org/article/S0161-6420%2820%2930625-4/fulltext; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-003",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with a recently implanted multifocal IOL reports intolerable optical phenomena. The refraction and macular examination are normal; slit-lamp examination shows minimal posterior capsular haze. The surgeon believes the implant optics may be responsible and might need to exchange the IOL. Which planning decision is most appropriate?",
+      "o": [
+        "Perform a wide Nd:YAG posterior capsulotomy before assessing the implant further",
+        "Open the posterior capsule surgically to facilitate a possible bag-to-bag exchange",
+        "Defer posterior capsulotomy until the likelihood of IOL exchange has been clarified",
+        "Treat the optical complaints as irreversible before considering an implant exchange"
+      ],
+      "a": 2,
+      "x": "Core concept: Nd:YAG posterior capsulotomy is effective for visually significant posterior capsule opacification, but an open posterior capsule alters the anatomy available during subsequent surgery.\nMechanism: Disrupting the posterior capsular barrier can expose the anterior vitreous and reduce the support that makes simple in-the-bag exchange possible.\nWhy correct: In this patient, the minimal haze does not establish that capsular opacity is responsible; implant optics remain a credible explanation for the symptoms.\nHigh-yield: Retaining an intact capsule until the decision about lens exchange is made may reduce additional intraoperative vitreous management and alternative fixation requirements.\nExam trap: Posterior capsulotomy is not a reversible diagnostic trial and should not be performed indiscriminately for every complaint after premium IOL implantation.\nRevision takeaway: Identify the source of pseudophakic optical symptoms before creating an irreversible capsular opening.",
+      "w": [
+        "A capsulotomy can help genuine visual-axis opacity but could complicate later IOL removal without treating symptoms due primarily to multifocal optics.",
+        "Surgically opening the capsule similarly sacrifices a potentially useful anatomical barrier and does not make routine bag-to-bag lens exchange easier.",
+        "Persistent multifocal dysphotopsia may be manageable; assessment of causes and discussion of treatment alternatives should precede declaring the symptom irreversible."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC11980882/; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-004",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During Nd:YAG treatment of posterior capsular opacification, the laser operator notices that tiny opaque marks are appearing on the acrylic implant surface. Which adjustment directly addresses the mechanism of the damage?",
+      "o": [
+        "Increase pulse energy to reduce the total number of pulses",
+        "Move the laser focus onto the anterior implant surface",
+        "Switch to a larger capsulotomy diameter without changing focus",
+        "Focus posterior to the IOL surface and use the lowest effective energy"
+      ],
+      "a": 3,
+      "x": "Core concept: Nd:YAG laser capsulotomy creates photodisruption at a selected focal point, producing plasma and local mechanical shock effects.\nMechanism: An IOL lies immediately anterior to the target capsule; inaccurate focusing or excess pulse energy can damage the implant optic.\nWhy correct: Visible marks forming on the acrylic surface indicate IOL pitting, so the operator must keep the focal disruption away from the optic itself.\nHigh-yield: Appropriate posterior offset, clear visualization and the minimum effective pulse energy help limit unnecessary intraocular laser damage.\nExam trap: Reducing the number of shots by substantially increasing each shot's energy can worsen focal damage and is not the fundamental correction for an inaccurate focus.\nRevision takeaway: Target the opaque capsule rather than the implant; the exact energy and offset depend on the clinical situation.",
+      "w": [
+        "Higher pulse energy can increase shock-wave damage and pitting when the beam is incorrectly focused on or near the implant.",
+        "Moving the focus anteriorly onto the optic places the photodisruptive effect even closer to the tissue that must be protected.",
+        "Altering opening diameter alone does not correct inaccurate laser focus; pitting may continue if each shot strikes the IOL surface."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC8259068/; https://pmc.ncbi.nlm.nih.gov/articles/PMC4346677/; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-005",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Forty-five minutes after Nd:YAG posterior capsulotomy, an adult has an IOP rise from 15 to 32 mmHg. Gonioscopy reveals a wide angle, the chamber depth is unchanged, and mobile particulate material is present in the aqueous. Which mechanism best explains the pressure elevation?",
+      "o": [
+        "Transient impairment of trabecular aqueous outflow by liberated capsular debris",
+        "Acute increase in aqueous formation from destruction of the ciliary processes",
+        "Anterior displacement of the iris-lens diaphragm from lens swelling",
+        "Fibrovascular closure of the iridocorneal angle from newly developed iris neovascularization"
+      ],
+      "a": 0,
+      "x": "Core concept: A pressure increase soon after capsulotomy is a recognized complication of posterior capsule photodisruption.\nMechanism: Capsular fragments, inflammatory products and particulate material liberated during the laser procedure can impede aqueous movement through the trabecular meshwork.\nWhy correct: The unchanged chamber depth and an anatomically open angle support an outflow obstruction within the meshwork rather than physical closure of the angle.\nHigh-yield: Glaucomatous eyes are especially vulnerable to a transient pressure rise and benefit from individualized monitoring and appropriate pressure-lowering prophylaxis or treatment.\nExam trap: Not every pressure rise after Nd:YAG laser reflects a single mechanism; pupillary block and inflammation-related angle closure are possible but do not fit this case.\nRevision takeaway: An open-angle pressure spike shortly after photodisruption can be caused by laser-generated debris obstructing trabecular drainage.",
+      "w": [
+        "Destruction of ciliary processes reduces aqueous-producing tissue instead of providing a plausible direct mechanism for the described sudden increase in secretion.",
+        "Lenticular swelling can produce phacomorphic angle closure, but this pseudophakic patient has a stable deep chamber with the angle visibly open.",
+        "Neovascularization with angle closure reflects an ischemic angiogenic process that is not explained by an immediate laser-associated particulate and pressure change."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC4346677/; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-006",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During capsulorhexis in an elderly eye with pseudoexfoliation, the capsule develops broad radial folds when the surgeon attempts to initiate a tear. The crystalline lens and surrounding capsular tissue shift together instead of the capsule remaining taut. What does this finding most strongly indicate?",
+      "o": [
+        "Excess resistance from a fibrotic posterior pole capsule",
+        "Insufficient tension from weak or disrupted zonules",
+        "Increased intralenticular pressure in a uniformly supported lens",
+        "Adhesion between the anterior capsule and the corneal endothelium"
+      ],
+      "a": 1,
+      "x": "Core concept: Zonular attachments normally maintain tension on the lens capsule and stabilize the lens-bag complex during manipulation.\nMechanism: When zonules are lax or damaged, pulling the capsule may move the bag rather than allowing the tear to propagate efficiently.\nWhy correct: Radial wrinkling and abnormal movement of the entire lens-bag complex during rhexis are intraoperative warning signs of zonular weakness.\nHigh-yield: Pseudoexfoliation can compromise both pupillary dilation and zonular stability, requiring tailored use of pupil and capsule support devices rather than forceful manipulation.\nExam trap: An intumescent cataract may have high internal pressure and radial tear extension, but that is a different mechanism from poor capsular countertraction.\nRevision takeaway: Capsular folds and movement of the bag under slight traction should raise suspicion for inadequate zonular support.",
+      "w": [
+        "A fibrotic posterior polar lesion can increase posterior capsule rupture risk, but does not explain movement of the entire bag during anterior tearing.",
+        "High intralenticular pressure can provoke rapid anterior capsular radialization, but the observed abnormal whole-bag movement suggests failure of its suspensory support.",
+        "Direct corneal adhesion would imply an abnormal anterior anatomical contact; it does not account for loss of tension in the suspended lens capsule."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://www.aao.org/eyenet/article/pseudoexfoliation-syndrome-in-cataract-surgery; https://www.aao.org/education/current-insight/surgical-management-of-pseudoexfoliation-preventio; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-007",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Eight years after uneventful cataract surgery, a patient with pseudoexfoliation develops monocular diplopia. Examination shows that the IOL remains inside the capsular bag and the original capsular tension ring is still present; however, the entire bag-ring-IOL unit is now displaced inferiorly. What best accounts for the delayed event?",
+      "o": [
+        "A late fracture of the IOL optic independent of capsular support",
+        "Migration of the IOL haptics out through a previously unnoticed posterior capsule tear",
+        "Progressive failure of the zonules supporting the intact bag complex",
+        "Early implant instability from incorrect sulcus placement"
+      ],
+      "a": 2,
+      "x": "Core concept: A capsular tension ring redistributes tension within the capsular equator but does not itself permanently anchor the entire lens-bag complex to the sclera.\nMechanism: Progressive zonular deterioration and capsular fibrosis in pseudoexfoliation may eventually exceed the available support even when original surgery appeared successful.\nWhy correct: The implant, ring and capsular bag are displaced as one anatomical unit, indicating late in-the-bag dislocation caused by failure of external suspensory attachments.\nHigh-yield: This is distinct from early out-of-the-bag dislocation, which usually reflects inadequate capsular support or an implant that was not correctly positioned during surgery.\nExam trap: The presence of a tension ring does not exclude long-term pseudophakic instability in a disease that progressively weakens zonules.\nRevision takeaway: An intact but displaced bag-ring-IOL complex points to late zonular failure, not an isolated implant malfunction.",
+      "w": [
+        "A fracture of the optic could affect image quality, but would not explain displacement of the entire structurally associated bag and tension ring.",
+        "Haptic migration through a capsule defect would alter the implant's relation to the bag, whereas the stated implant remains within the bag.",
+        "Sulcus malposition can produce early IOL instability and iris chafing, but the original in-the-bag complex has remained intact and displaced years later."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC5384115/; https://pmc.ncbi.nlm.nih.gov/articles/PMC10442753/; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-008",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Several months after cataract surgery in an eye with pseudoexfoliation, the central view has narrowed. Slit-lamp examination shows a contracted, white fibrotic circular anterior capsular opening, with folds extending radially toward the capsular equator; the central posterior capsule remains transparent. What cellular mechanism produces the obstruction?",
+      "o": [
+        "Corneal endothelial migration onto the anterior IOL surface",
+        "Neovascular ingrowth from the iris into the posterior capsule",
+        "Deposition of dispersed iris pigment on the lens optic",
+        "Fibrotic transformation and contraction of residual anterior lens epithelial cells"
+      ],
+      "a": 3,
+      "x": "Core concept: Anterior capsular contraction syndrome is an exaggerated wound-healing response involving the anterior capsulotomy margin and the remaining peripheral capsular bag.\nMechanism: Residual lens epithelial cells can undergo myofibroblastic transformation, deposit extracellular matrix and exert contractile forces on the anterior capsule.\nWhy correct: The shrinking white anterior ring with radial folds and a clear posterior capsule localizes the obstruction to anterior capsule phimosis rather than posterior capsular haze.\nHigh-yield: Capsular phimosis can also increase stress on weak zonules, producing implant decentration or later in-the-bag dislocation.\nExam trap: Elschnig pearls represent a different manifestation of lens epithelial proliferation; posterior capsulotomy specifically treats posterior visual-axis opacification, not an anterior contracted ring.\nRevision takeaway: Identify the site of opacity: a fibrotic anterior rhexis margin indicates contraction syndrome driven by residual epithelial cells.",
+      "w": [
+        "Endothelial cell loss or migration can disturb corneal transparency, but it does not produce the characteristic contractile anterior capsular ring.",
+        "Neovascular iris disease can produce hyphema and secondary glaucoma, but an avascular white contracted capsule suggests fibrotic lens epithelial transformation.",
+        "Iris pigment may deposit on the IOL in various postoperative states, but pigment deposition does not explain contraction and radial capsular folds."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC5384115/; https://pmc.ncbi.nlm.nih.gov/articles/PMC6402616/; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-009",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A surgeon wishes to use a single ophthalmic viscosurgical device that retains and maintains the anterior chamber during low-flow maneuvers, but behaves more like a dispersive material under high-flow phacoemulsification conditions. Which rheological classification matches this flow-dependent behavior?",
+      "o": [
+        "Viscoadaptive OVD",
+        "Conventional low-viscosity dispersive OVD",
+        "Conventional cohesive OVD",
+        "Balanced salt solution used for continuous irrigation"
+      ],
+      "a": 0,
+      "x": "Core concept: Ophthalmic viscosurgical devices can behave differently depending on molecular interactions, viscosity, shear conditions and irrigation flow.\nMechanism: Viscoadaptive products are designed to behave cohesively and maintain intraocular space under low-flow conditions, while demonstrating more dispersive behavior as the flow conditions change.\nWhy correct: The desired switch between low-flow space maintenance and high-flow retention or dispersive behavior is precisely the distinguishing feature of this classification.\nHigh-yield: Standard cohesive products generally maintain space efficiently and are removed relatively easily; dispersive agents are distinguished by their ability to coat tissue surfaces.\nExam trap: Do not identify the class purely by a high viscosity reading: the question specifically concerns changing behavior under different surgical fluidic conditions.\nRevision takeaway: Remember viscoadaptive as a flow-dependent device category, not simply a synonym for any cohesive or dispersive product.",
+      "w": [
+        "Conventional dispersive devices are selected mainly for coating and tissue retention; they are not specifically described as switching behavior with flow.",
+        "A conventional cohesive device can maintain space effectively, but the defined low-flow to high-flow transition is characteristic of a viscoadaptive agent.",
+        "Balanced salt solution is an irrigating fluid without the viscoelastic molecular properties required to maintain a protective, mechanically stable chamber independently."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC8857612/; https://pmc.ncbi.nlm.nih.gov/articles/PMC8589875/; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-010",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cataract surgeon notes that a folded hydrophobic acrylic IOL is not gliding freely through its injector cartridge although the haptics are correctly positioned. Which additional role for an ophthalmic viscosurgical device is relevant at this stage?",
+      "o": [
+        "Coating the corneal endothelium during ultrasound use",
+        "Lubricating the injector cartridge and facilitating controlled lens passage",
+        "Expanding the capsular bag before haptic positioning",
+        "Maintaining anterior chamber depth during capsulorhexis"
+      ],
+      "a": 1,
+      "x": "Core concept: Ophthalmic viscosurgical devices have useful mechanical functions beyond coating the endothelium and maintaining the depth of the anterior chamber.\nMechanism: An appropriate device reduces friction between an implant and the injector cartridge so the folded optic can pass through without undue mechanical stress.\nWhy correct: The scenario concerns delivery of a folded implant, making lubrication of the cartridge a direct extension of the device's protective surgical role.\nHigh-yield: The injector and OVD should be used according to their compatibility and instructions; inappropriate loading and excessive force can still damage an implant.\nExam trap: The same device has several legitimate intraocular roles; distinguish the delivery-stage problem from chamber maintenance, capsular expansion and endothelial protection.\nRevision takeaway: Use compatible OVD lubrication to support atraumatic IOL delivery, then manage residual intraocular viscoelastic appropriately.",
+      "w": [
+        "Endothelial coating is an important dispersive OVD function during phacoemulsification, but it does not address resistance within the external injector cartridge.",
+        "Bag expansion supports haptic positioning after delivery, whereas resistance during passage through the cartridge is addressed by compatible injector lubrication.",
+        "Maintaining anterior chamber depth facilitates an earlier surgical step, but cannot directly reduce friction between the folded implant and its injector."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC8589875/; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-011",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "On the first morning after clear-corneal phacoemulsification, a patient has a shallow chamber and IOP of 4 mmHg. Fluorescein applied near the incision shows a thin moving stream diluting the dye. Which complication is most directly demonstrated by this observation?",
+      "o": [
+        "Loss of corneal endothelial pump activity",
+        "Transient ocular hypotony due isolated ciliary shutdown",
+        "Non-watertight corneal incision with aqueous leakage",
+        "Posterior capsular rupture occurring after implantation"
+      ],
+      "a": 2,
+      "x": "Core concept: A cataract incision should preserve an appropriately sealed anterior chamber so the eye can maintain physiological pressure and exclude external contamination.\nMechanism: Escaping aqueous dilutes surface fluorescein and produces a characteristic moving stream on cobalt-blue examination, termed a positive Seidel test.\nWhy correct: The visible fluid egress is direct evidence that the corneal incision leaks, providing an anatomical explanation for the shallow chamber and hypotony.\nHigh-yield: Postoperative wound leakage can jeopardize wound integrity and create a route for microbial entry, requiring prompt assessment and appropriate closure or other management.\nExam trap: A low pressure alone does not distinguish leakage from reduced aqueous production, but the dynamic positive Seidel finding establishes external fluid loss.\nRevision takeaway: Postoperative hypotony with proven fluorescein dilution at the incision indicates a wound leak.",
+      "w": [
+        "Endothelial pump failure causes stromal edema and reduced corneal clarity, not a visible stream of aqueous leaking from a surgical wound.",
+        "Ciliary shutdown can cause hypotony, but cannot explain movement and dilution of fluorescein specifically at the incision by escaping ocular fluid.",
+        "Posterior capsule rupture permits vitreous prolapse or lens-fragment displacement but does not independently produce aqueous dilution at an external corneal incision."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC6707639/; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-012",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient is scheduled for elective cataract surgery in an eye with visual impairment. At the preoperative assessment, thick mucopurulent discharge is present and the clinician diagnoses active bacterial conjunctivitis. Which intervention best reduces the infection risk before intraocular surgery?",
+      "o": [
+        "Proceed after doubling the planned intracameral antibiotic dose",
+        "Proceed using a longer course of postoperative topical antibiotics",
+        "Schedule surgery using a different IOL material and a smaller incision",
+        "Treat the active surface infection and postpone elective surgery until clinically controlled"
+      ],
+      "a": 3,
+      "x": "Core concept: Postoperative infectious endophthalmitis frequently arises when organisms from the patient's eyelids or ocular surface gain access to the eye during surgery.\nMechanism: Active conjunctival infection increases the bacterial burden at the potential surgical entry site above the background flora targeted by standardized antisepsis.\nWhy correct: In an elective case, control of this modifiable source of infection before surgery is more appropriate than relying on intensified intraoperative or postoperative prophylaxis.\nHigh-yield: Routine ocular surface antisepsis and appropriate intracameral prophylaxis remain important after the infection has been adequately addressed.\nExam trap: Antibiotic prophylaxis decreases infection risk but is not a substitute for recognizing and treating an active preoperative infectious process.\nRevision takeaway: Treat clinically active ocular surface infection before elective entry into the globe.",
+      "w": [
+        "A greater antibiotic dose does not replace control of an active source and could introduce toxicity, whereas prophylaxis uses validated dosing.",
+        "Postoperative antibiotics are not a substitute for reducing the active infectious burden before the surgical wound provides possible intraocular access.",
+        "A small incision and appropriate implant choice help overall surgical outcomes but cannot directly resolve pre-existing pathogenic conjunctival infection."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC5742968/; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-013",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A pseudophakic eye develops progressive pain, hypopyon and severe vitreous inflammation after surgery. Intravitreal antibiotic therapy is being prepared. Which readily obtainable intraocular sample provides the higher microbiological yield in typical suspected bacterial postoperative endophthalmitis, if it can be collected safely without delaying treatment?",
+      "o": [
+        "Undiluted vitreous aspirate",
+        "Aqueous humor aspirate alone",
+        "Swab from the external conjunctival fornix",
+        "Tear fluid sampled from the lower meniscus"
+      ],
+      "a": 0,
+      "x": "Core concept: Postoperative endophthalmitis is an intraocular infection in which microbiological sampling can identify an organism and provide valuable antibiotic susceptibility information.\nMechanism: The vitreous compartment is commonly involved in established endophthalmitis, and direct sampling of it tends to offer greater culture yield than aqueous-only sampling.\nWhy correct: The examination documents significant vitreous inflammation, making a vitreous specimen the most appropriate microbiological target among the samples offered.\nHigh-yield: Both aqueous and vitreous samples may be submitted when feasible; empiric intravitreal treatment should proceed urgently rather than wait for microbiology results.\nExam trap: A surface culture may grow colonizing organisms without establishing that the same organism has invaded the vitreous compartment.\nRevision takeaway: Prefer direct intraocular sampling, particularly vitreous when possible, but never postpone urgent empiric treatment for laboratory confirmation.",
+      "w": [
+        "An aqueous sample can provide useful additional culture material, but vitreous sampling generally has higher yield when the infection involves posterior media.",
+        "Conjunctival swabs sample surface flora and cannot reliably identify the organism responsible for infection within the vitreous, even if culture is positive.",
+        "Tear fluid similarly represents the ocular surface rather than the infected intraocular compartment and does not replace direct specimen collection."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC3979536/; https://pmc.ncbi.nlm.nih.gov/articles/PMC8913541/; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-014",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An eye has severe postoperative intraocular inflammation with vitreous opacities and rapidly worsening sight. A vitreous sample was obtained before empiric intravitreal antibiotics, but the microbiology report subsequently shows no bacterial growth. Which interpretation is most appropriate?",
+      "o": [
+        "A negative vitreous culture is sufficiently specific to diagnose sterile toxic anterior segment syndrome",
+        "Culture negativity does not exclude infection; interpret it with the clinical course",
+        "A negative bacterial culture establishes a fungal etiology without further microbiology",
+        "A negative culture justifies de-escalating treatment despite persistent clinical evidence of infection"
+      ],
+      "a": 1,
+      "x": "Core concept: Microbiological confirmation supports diagnosis and treatment of postoperative endophthalmitis, but conventional cultures do not detect every genuine intraocular infection.\nMechanism: Sample size, organism burden, laboratory technique and organism growth characteristics influence test sensitivity and can lead to a negative culture despite infection.\nWhy correct: Clinical features are highly concerning in this case, especially vitreous involvement and rapid visual deterioration; a negative result alone cannot safely override that evidence.\nHigh-yield: Response to initial treatment, further investigation and repeat sampling when clinically appropriate guide ongoing specialist management, rather than a single laboratory result in isolation.\nExam trap: Sterile inflammation can mimic infection, but the diagnosis of toxic anterior segment syndrome should depend on the full clinical pattern and exclusion of alternative causes.\nRevision takeaway: Culture-negative endophthalmitis exists; microbiology informs but does not replace urgent clinical assessment.",
+      "w": [
+        "Toxic anterior segment syndrome is a clinical diagnosis characterized mainly by sterile anterior inflammation; absence of bacterial growth alone does not establish it.",
+        "A negative conventional bacterial culture does not specifically identify fungi; additional investigations and the clinical course would be needed for organism differentiation.",
+        "Clinical concern remains unless the complete assessment supports an alternative diagnosis; a negative culture should not itself justify abandoning treatment or follow-up."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC3979536/; https://pmc.ncbi.nlm.nih.gov/articles/PMC8913541/; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-surg-015",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A toddler has undergone bilateral congenital cataract extraction without primary IOL implantation. Both eyes are receiving accurate distance optical correction. The child can identify distant objects but struggles to handle books and toys at close working distances. Which modification directly addresses the lost function of the crystalline lens in both eyes?",
+      "o": [
+        "Increase minus correction equally in both eyes for close working tasks",
+        "Occlude one eye throughout the day despite symmetric corrected acuity",
+        "Provide an age-appropriate additional plus correction for near vision",
+        "Reduce the existing plus distance correction to stimulate accommodation"
+      ],
+      "a": 2,
+      "x": "Core concept: Aphakic eyes have no crystalline lens and therefore lack the normal lens-mediated change in optical power required for physiological accommodation.\nMechanism: Appropriate distance correction focuses parallel rays on the retina, but viewing near objects requires additional converging power beyond the distance prescription.\nWhy correct: The toddler's bilateral distance correction does not replace accommodation, so an additional age-appropriate near plus correction can improve close visual function.\nHigh-yield: Optical rehabilitation in young children often uses near overcorrection in infancy, followed by separate distance and near correction such as bifocals as development progresses.\nExam trap: Occlusion treatment addresses amblyopia in selected asymmetric cases; it cannot supply the focusing power missing from an anatomically aphakic eye.\nRevision takeaway: After lens removal, distance correction is only part of the prescription; actively address the child's near optical needs.",
+      "w": [
+        "Minus correction increases the required accommodative effort for near objects, which an aphakic eye cannot meet through a missing crystalline lens.",
+        "Continuous monocular occlusion is not a direct replacement for lost optical accommodation and would be inappropriate without an individualized amblyopia indication.",
+        "Reducing necessary plus distance power would generally leave hyperopic defocus rather than creating the additional convergence required for nearby visual tasks."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Reference checked: https://pmc.ncbi.nlm.nih.gov/articles/PMC4074478/; original concept-guided question, no exam recall reproduced.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio – original AI draft",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "batch_id": "draft-ophthalmology-pyqconcept-anatomy-20261228",
+  "subject": "Ophthalmology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "question_count": 12,
+  "questions": [
+    {
+      "id": "oph-pyqconcept-20261228-anat-001",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A perfusion model has aqueous formation 2.4 µL/min, uveoscleral flow 0.4 µL/min, conventional outflow facility 0.25 µL/min/mmHg and episcleral venous pressure 8 mmHg. An aqueous suppressant reduces formation to 1.9 µL/min. If a second treatment instead increases conventional outflow facility without changing any other baseline value, what facility would produce approximately the same pressure?",
+      "o": [
+        "0.20 µL/min/mmHg",
+        "0.33 µL/min/mmHg",
+        "0.40 µL/min/mmHg",
+        "0.50 µL/min/mmHg"
+      ],
+      "a": 1,
+      "x": "Core concept: The modified Goldmann relationship expresses pressure as episcleral venous pressure plus net pressure-dependent aqueous flow divided by conventional outflow facility.\nMechanism: After aqueous suppression, net conventional flow is 1.9 minus 0.4, or 1.5 µL/min. Dividing by 0.25 gives a 6 mmHg pressure gradient.\nWhy correct: The target pressure is therefore 14 mmHg. Restoring baseline net flow of 2.0 requires facility of 2.0 divided by 6, approximately 0.33.\nHigh-yield: At unchanged downstream pressure, either reducing formation or improving drainage can produce the same modeled pressure reduction.\nExam trap: Do not divide total production by facility when a separate uveoscleral term is given; subtract that component first.\nRevision takeaway: Match interventions using the net flow and pressure gradient, not the absolute intraocular pressure alone.",
+      "w": [
+        "Reducing facility below baseline increases the resistance to conventional drainage and therefore raises, rather than lowers, the modeled pressure.",
+        "A facility of 0.40 gives a conventional pressure gradient of 5 mmHg and a pressure of 13 mmHg, below the desired equivalent.",
+        "A facility of 0.50 gives a 4 mmHg gradient and modeled pressure of 12 mmHg, which overestimates the required drainage improvement."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Concept: Deep Decode p1141 Q76, conventional aqueous drainage; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC3032230/; original question, supplied compilation used only for concept prioritization; not a verified past exam item.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-002",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a physiologic study, ciliary muscle contraction is induced without altering ciliary epithelial secretory activity. Which paired change in aqueous drainage is expected from the mechanical effects of this contraction?",
+      "o": [
+        "Conventional outflow facility decreases; uveoscleral outflow increases",
+        "Conventional outflow facility decreases; uveoscleral outflow decreases",
+        "Conventional outflow facility increases; uveoscleral outflow decreases",
+        "Conventional outflow facility increases; uveoscleral outflow increases"
+      ],
+      "a": 2,
+      "x": "Core concept: The ciliary muscle participates in both pressure-dependent trabecular drainage and flow through the interstitial spaces of the unconventional pathway.\nMechanism: Longitudinal ciliary muscle fibers exert traction on the scleral spur and trabecular meshwork during contraction, which improves conventional outflow facility.\nWhy correct: Contraction simultaneously reduces the spaces between muscle bundles, increasing resistance to the uveoscleral route and reducing flow through that route.\nHigh-yield: This explains why a muscarinic agonist may lower intraocular pressure through conventional drainage even though its unconventional drainage effect goes in the opposite direction.\nExam trap: Do not assume that all mechanisms increasing total drainage must increase every individual route; conventional and unconventional routes have different anatomy.\nRevision takeaway: Contraction opens the trabecular route but compresses the intermuscular spaces of the uveoscleral route.",
+      "w": [
+        "This reverses both effects of contraction; a relaxed rather than contracted muscle generally favors relatively greater flow through intermuscular spaces.",
+        "Intermuscular flow can decrease, but the transmitted mechanical traction on the scleral spur tends to increase rather than decrease trabecular facility.",
+        "The improvement in conventional drainage is correct, but ciliary muscle contraction narrows rather than widens the spaces used by unconventional drainage."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Concept: Deep Decode p1136 Q62 and p1141 Q76, differential outflow mechanisms; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC3032230/; original question, supplied compilation used only for concept prioritization; not a verified past exam item.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-003",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A fluorescent macromolecular tracer passes from fenestrated ciliary process capillaries into the ciliary stroma, yet under normal conditions very little reaches posterior chamber aqueous. Which interface provides the major epithelial restriction in this particular pathway?",
+      "o": [
+        "Tight junctions between the nonpigmented ciliary epithelial cells",
+        "Adherens junctions between pigmented ciliary epithelial cells",
+        "Gap junctions joining pigmented and nonpigmented epithelial cells",
+        "Tight junctions between corneal endothelial cells"
+      ],
+      "a": 0,
+      "x": "Core concept: The posterior component of the blood-aqueous barrier limits uncontrolled passage of plasma constituents from the ciliary processes into newly formed aqueous.\nMechanism: Fenestrated ciliary capillaries permit passage of many plasma solutes into the surrounding stroma. A further epithelial barrier is therefore required.\nWhy correct: Tight junctions within the nonpigmented epithelial layer facing the posterior chamber restrict paracellular diffusion and allow aqueous composition to be selectively regulated.\nHigh-yield: Selective ion transport and osmotic water movement occur across the bilayer during aqueous formation, while barrier integrity limits protein entry.\nExam trap: Iris vascular endothelial junctions also contribute to the blood-aqueous barrier, but they are not the epithelial interface tested in this experimental ciliary pathway.\nRevision takeaway: Permeable ciliary capillaries are separated from posterior chamber aqueous by the nonpigmented epithelial barrier.",
+      "w": [
+        "The pigmented epithelial layer participates in transporting solutes from stroma but lacks the principal occluding junctions separating the posterior chamber in this route.",
+        "Gap junctions support intercellular movement of ions and metabolites across the epithelial bilayer; they are communication channels rather than the principal paracellular seal.",
+        "Corneal endothelial junctions regulate fluid exchange across the posterior cornea, but the tracer has not traveled through corneal tissue in this experiment."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Concept: Deep Decode p1141 Q76, aqueous formation and drainage anatomy; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC9143174/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC3032230/; original question, supplied compilation used only for concept prioritization; not a verified past exam item.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-004",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A tracer introduced into the anterior chamber reaches the supraciliary and suprachoroidal regions despite an experimental block at the collector channels. Which initial pathway best accounts for this residual outflow?",
+      "o": [
+        "Across the posterior iris pigment epithelium into the vitreous cavity",
+        "Through the trabecular meshwork and retrograde into ciliary capillaries",
+        "Through the inner wall of Schlemm canal into the episcleral veins",
+        "Through interstitial tissue spaces of the ciliary muscle"
+      ],
+      "a": 3,
+      "x": "Core concept: Unconventional aqueous outflow proceeds independently of the principal drainage pathway through the trabecular meshwork and Schlemm canal.\nMechanism: Fluid exits the chamber at the angle and enters the tissue spaces of the ciliary body and muscle, subsequently reaching supraciliary and suprachoroidal regions.\nWhy correct: Collector channel obstruction impairs the conventional pathway, but the observed tracer distribution is anatomically consistent with the separate uveoscleral pathway.\nHigh-yield: Prostaglandin analogues can increase unconventional outflow partly by remodeling extracellular matrix and reducing tissue resistance within this region.\nExam trap: The uveoscleral pathway is often approximated as pressure-independent in simplified equations, but real flow is more complex and can respond to pressure changes.\nRevision takeaway: Trace unconventional drainage through ciliary muscle interstitium toward the suprachoroidal space, bypassing Schlemm canal.",
+      "w": [
+        "The posterior iris pigment epithelium is an important barrier interface and does not provide the normal first step in uveoscleral outflow.",
+        "Retrograde drainage into ciliary capillaries is not the conventional sequence and does not explain tracer passage despite blocked collector channels.",
+        "Schlemm canal and collector channels conduct conventional aqueous outflow; this proposed route would remain impaired by the stated experimental obstruction."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Concept: Deep Decode p1141 Q76 and p1136 Q62, aqueous pathways; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC3032230/; original question, supplied compilation used only for concept prioritization; not a verified past exam item.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-005",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During high-resolution imaging of the lens equator, a small circumferential space is identified posterior to the main posterior zonular fibers and anterior to the hyaloid-associated zonules. Which anatomical compartment corresponds to this location?",
+      "o": [
+        "Berger space",
+        "Canal of Petit",
+        "Cloquet canal",
+        "Schlemm canal"
+      ],
+      "a": 1,
+      "x": "Core concept: The zonular apparatus comprises several fiber groups that span the ciliary region, lens capsule and anterior aspect of vitreous.\nMechanism: The space traditionally termed the canal of Petit occupies the interval between posterior lens zonular fibers and the adjacent hyaloid zonular system.\nWhy correct: The imaging plane is peripheral to the lens, separating these two zonular populations, rather than centrally between the posterior capsule and anterior vitreous.\nHigh-yield: Berger space is the central retrolenticular potential space bounded laterally by the hyaloideocapsular attachment. Cloquet canal follows the former fetal hyaloid vascular tract.\nExam trap: Historical terminology for zonular spaces varies between anatomic references; use the specifically stated boundaries rather than eponym alone.\nRevision takeaway: Identify the canal of Petit by its peripheral position between posterior and hyaloid-associated zonules.",
+      "w": [
+        "Berger space lies behind the central lens within the hyaloideocapsular attachment ring, not between these peripheral zonular fiber populations.",
+        "Cloquet canal is the axial track of the embryonic hyaloid vascular system within the vitreous, rather than a peripheral circumlental interval.",
+        "Schlemm canal is an aqueous drainage channel in the iridocorneal angle, anatomically anterior to the suspensory apparatus of the lens."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Concept: supplied first PDF p3123 and Deep Decode p1145 Q88, zonular spaces; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC3497967/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8139560/; original question, supplied compilation used only for concept prioritization; not a verified past exam item.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-007",
+      "s": "Ophthalmology",
+      "t": "Glaucoma",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Following treatment of an infant with unilateral developmental glaucoma, axial length remains longer than in the fellow eye even when intraocular pressure has normalized. Which earlier tissue-level response best explains the residual axial refractive asymmetry?",
+      "o": [
+        "Expansion of the lens nucleus from chronic aqueous protein accumulation",
+        "Progressive displacement of the retina by persistent fetal vasculature",
+        "Ciliary muscle contraction producing a sustained increase in accommodation",
+        "Pressure-induced stretching of the immature scleral envelope"
+      ],
+      "a": 3,
+      "x": "Core concept: The globe in early childhood is more distensible than the adult eye, permitting structural enlargement during sustained intraocular pressure elevation.\nMechanism: An inadequately developed conventional outflow apparatus elevates pressure, and the immature scleral and corneal tissues respond with stretching and globe enlargement.\nWhy correct: Persistent relative axial elongation after pressure normalization reflects earlier biomechanical remodeling rather than an ongoing need for accommodation.\nHigh-yield: Axial enlargement tends to produce myopic refractive asymmetry, while corneal distortion or scarring can contribute additional refractive error.\nExam trap: Raised pressure in adults usually does not produce comparable buphthalmos because the adult ocular wall is mechanically less distensible.\nRevision takeaway: Infantile pressure elevation can permanently alter axial dimensions, so refractive rehabilitation remains important after pressure is controlled.",
+      "w": [
+        "Lens protein accumulation may cause cataract or changes in optical power, but it cannot account for increased globe axial length.",
+        "Persistent fetal vasculature typically produces a small eye and identifiable retrolental developmental abnormalities rather than pressure-associated generalized globe enlargement.",
+        "Accommodation changes lens curvature and optical power, not the lasting asymmetric axial dimension observed after control of the infant's pressure."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Concept: supplied first PDF p3114 and Deep Decode pp1135-1139, infantile glaucoma; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC4741182/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC7785809/; original question, supplied compilation used only for concept prioritization; not a verified past exam item.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-008",
+      "s": "Ophthalmology",
+      "t": "Glaucoma",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A newborn with bilateral elevated intraocular pressure has a pathogenic biallelic CYP1B1 variant and no major abnormality of the iris, lens or posterior segment. Which developmental defect most directly raises pressure in this setting?",
+      "o": [
+        "Abnormal development of the trabecular meshwork and aqueous outflow structures",
+        "Persistence of the hyaloid arterial system preventing vitreous involution",
+        "Failure of lens placode separation causing a central corneal adhesion",
+        "Excess secretory differentiation of nonpigmented ciliary epithelium"
+      ],
+      "a": 0,
+      "x": "Core concept: Primary congenital glaucoma commonly results from developmental abnormalities of the anterior chamber angle, without associated major ocular structural syndromes.\nMechanism: Variants of CYP1B1 are a well-established genetic cause. A malformed trabecular outflow pathway increases resistance to drainage and elevates intraocular pressure.\nWhy correct: The isolated angle developmental defect is the mechanism linking the genetic finding and elevated pressure in this infant.\nHigh-yield: Corneal edema, photophobia and enlargement may arise secondarily from pressure acting on the immature globe, rather than being independent malformations.\nExam trap: Do not confuse elevated pressure from impaired aqueous drainage with excessive secretion, which is not the typical basis of primary congenital glaucoma.\nRevision takeaway: Primary congenital glaucoma is fundamentally a developmental disorder of aqueous outflow, often associated with recessive CYP1B1 variants.",
+      "w": [
+        "Persistent fetal vasculature can cause a retrolental membrane, traction and secondary glaucoma, but it is not the primary isolated outflow defect associated here.",
+        "Failure of normal lens-cornea separation is associated with anterior segment dysgenesis such as Peters anomaly; a central corneal adhesion is absent here.",
+        "Excess production by ciliary epithelium is not the established mechanism in primary congenital glaucoma; abnormal drainage pathway development predominates."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Concept: supplied first PDF p3114 and Deep Decode pp1135-1139, congenital glaucoma; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC7785809/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4741182/; original question, supplied compilation used only for concept prioritization; not a verified past exam item.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-009",
+      "s": "Ophthalmology",
+      "t": "Glaucoma",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An eye with severe retinal ischemia initially has newly formed angle vessels, an open angle and raised pressure. Several weeks later, gonioscopy reveals extensive permanent peripheral anterior synechiae without an increase in crystalline lens thickness. What process best explains this transition?",
+      "o": [
+        "Progressive ciliary edema moving the lens-iris diaphragm anteriorly",
+        "Contraction of a fibrovascular membrane across the iris and angle",
+        "Sudden leakage of soluble proteins from the lens into aqueous",
+        "Mechanical posterior iris bowing against anterior lens zonules"
+      ],
+      "a": 1,
+      "x": "Core concept: Neovascular glaucoma progresses from anterior segment angiogenesis to impaired trabecular drainage and eventually permanent anatomical angle closure in some eyes.\nMechanism: Retinal hypoxia drives release of VEGF and other mediators. A fibrovascular membrane extends across the angle, impeding drainage before synechial closure appears.\nWhy correct: Subsequent contraction of this membrane pulls peripheral iris into permanent contact with the angle, explaining progression despite unchanged lens thickness.\nHigh-yield: Early ischemic drive and vascular growth should be addressed promptly; established synechiae may persist even when visible neovascular vessels regress.\nExam trap: Pupillary block and phacomorphic glaucoma produce a different angle-closure mechanism, and do not explain the preceding pathological angle vessels.\nRevision takeaway: Ischemia-driven fibrovascular proliferation initially obstructs an open angle and later contracts to produce synechial closure.",
+      "w": [
+        "Ciliary effusion can cause secondary angle closure by shifting the lens-iris diaphragm, but it does not explain preceding angle neovascularization and permanent membrane-related synechiae.",
+        "High molecular weight lens proteins can obstruct outflow in phacolytic glaucoma, usually with an open angle, without the observed fibrovascular progression.",
+        "Posterior iris bowing is associated with pigment release from iris-zonule friction; it does not cause neovascular membrane contraction and peripheral anterior synechiae."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Concept: supplied first PDF p2998 and Deep Decode p1135 Q59, ischemic retinal vascular disease and secondary glaucoma; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC7942095/; original question, supplied compilation used only for concept prioritization; not a verified past exam item.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-010",
+      "s": "Ophthalmology",
+      "t": "Glaucoma",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a laboratory preparation modeling pressure elevation in an eye with a hypermature cataract and an intact but permeable lens capsule, all macrophages are removed from the aqueous sample. Trabecular outflow remains reduced when the cell-free fraction is perfused. Which component most plausibly explains the residual resistance?",
+      "o": [
+        "Low molecular weight lens-derived electrolytes producing osmotic swelling",
+        "Degraded fibrillin fibers released from damaged zonular insertions",
+        "Soluble high molecular weight lens proteins entering the drainage pathway",
+        "Contractile fibrovascular material generated by retinal ischemia"
+      ],
+      "a": 2,
+      "x": "Core concept: Phacolytic glaucoma is secondary open-angle obstruction in an eye with leakage of lens constituents through an apparently intact capsule.\nMechanism: Protein-laden macrophages can contribute to trabecular blockage, but soluble high molecular weight lens proteins also directly impede conventional aqueous drainage.\nWhy correct: The experimental cell-free fraction lacks intact macrophages, so persistence of outflow resistance supports obstruction attributable to soluble lens protein itself.\nHigh-yield: A hypermature lens is the source of the obstructing material, and definitive treatment ordinarily requires addressing the cataract after initial clinical stabilization.\nExam trap: Phacolytic pressure elevation is not exclusively a consequence of macrophage plugging; nor does this experimental finding demonstrate gross capsular rupture.\nRevision takeaway: High molecular weight soluble lens proteins may themselves obstruct the trabecular pathway independently of intact inflammatory cells.",
+      "w": [
+        "Electrolytes diffuse relatively freely in aqueous and are not the established direct obstructing macromolecular species released in this lens-induced glaucoma.",
+        "Fibrillin is a structural zonular protein; damaged zonular suspensory fibers are not the characteristic soluble material causing phacolytic outflow resistance.",
+        "Fibrovascular proliferation belongs to neovascular glaucoma, and the described cell-free lens-derived fraction contains no evidence of a proliferating angle membrane."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Concept: supplied first PDF p3145 and Deep Decode p1139 Q70, phacolytic glaucoma; reference: https://aao.org/eyenet/article/lens-induced-glaucoma-diagnosis-management; original question, supplied compilation used only for concept prioritization; not a verified past exam item.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-011",
+      "s": "Ophthalmology",
+      "t": "Glaucoma",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After beginning a new migraine-prevention medication, a previously emmetropic adult develops simultaneous bilateral myopic shift and shallow anterior chambers. Ultrasound shows supraciliary fluid and anterolateral rotation of the ciliary processes. Which mechanical sequence explains the angle closure?",
+      "o": [
+        "Posterior chamber pressure pushes the iris forward against a fixed lens",
+        "Relaxation of zonules accompanies forward movement of the lens-iris diaphragm",
+        "Loss of iris pigment leads to obstruction of an anatomically open angle",
+        "A mature cataract swells and selectively obstructs the pupil in one eye"
+      ],
+      "a": 1,
+      "x": "Core concept: Some medication-induced angle closures occur through ciliochoroidal effusion rather than primary pupillary block, and can affect both eyes simultaneously.\nMechanism: Ciliary body swelling rotates the ciliary processes anteriorly and relaxes zonules, allowing the lens to thicken and the lens-iris diaphragm to shift forward.\nWhy correct: The anatomical fluid collection and acute myopic shift are evidence for this effusion mechanism, which shallows both central and peripheral anterior chamber.\nHigh-yield: Topiramate is a recognized association. Because iris bombe is not the primary mechanism, iridotomy alone does not address the underlying effusion.\nExam trap: Unlike typical phacomorphic glaucoma, there need not be any swollen mature cataract. Medication-related effusion can occur despite a previously normal chamber.\nRevision takeaway: New bilateral myopia with angle closure and supraciliary fluid suggests anterior displacement of the lens-iris diaphragm.",
+      "w": [
+        "Relative pupillary block creates a posterior-to-anterior pressure gradient across the iris, but it does not explain demonstrated ciliary swelling and supraciliary fluid.",
+        "Pigment dispersion causes trabecular obstruction in an open angle and generally involves posterior rather than anterior iris bowing in this context.",
+        "Phacomorphic angle closure can follow enlargement of a cataractous lens, but the bilateral acute drug-related effusion indicates a different initiating mechanism."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Concept: Deep Decode p1142 Q80, medication-induced angle closure and differential lens mechanisms; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC5159452/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC6829858/; original question, supplied compilation used only for concept prioritization; not a verified past exam item.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-012",
+      "s": "Ophthalmology",
+      "t": "Ocular trauma",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child has minimal bruising after blunt orbital trauma, marked pain during attempted vertical eye movement, and a pulse that slows reproducibly when elevation is attempted. CT suggests a narrow floor defect with trapped soft tissue. Which reflex arc best accounts for the change in heart rate?",
+      "o": [
+        "Facial sensory afferent and sympathetic cardiac efferent",
+        "Maxillary sensory afferent and facial motor efferent",
+        "Oculomotor motor afferent and glossopharyngeal efferent",
+        "Ophthalmic trigeminal afferent and vagal cardiac efferent"
+      ],
+      "a": 3,
+      "x": "Core concept: The oculocardiac reflex is a trigeminovagal reflex stimulated by traction or pressure involving extraocular muscles or other orbital tissues.\nMechanism: Signals from orbital sensory nerves travel through the ophthalmic division of the trigeminal nerve and central connections recruit vagal motor output to the heart.\nWhy correct: The relationship between attempted gaze and bradycardia in a child with entrapped orbital tissue suggests this reflex rather than incidental nausea.\nHigh-yield: Elastic pediatric orbital bones can recoil around displaced muscle or periorbital tissue, producing marked restriction with few external signs and requiring urgent specialist assessment.\nExam trap: Do not be reassured by minimal external bruising or a relatively subtle fracture on imaging when movement restriction and vagal symptoms are present.\nRevision takeaway: Orbital traction activates V1 afferents with vagal cardiac efferents: bradycardia is an important warning sign of entrapment.",
+      "w": [
+        "The facial nerve predominantly mediates facial movement rather than the relevant orbital sensory afferent, and sympathetic activation would generally accelerate heart rate.",
+        "The maxillary division carries much midfacial sensation, but the key reflex afferent is ophthalmic trigeminal and the motor effect is vagal.",
+        "Oculomotor fibers supply extraocular muscles and parasympathetic ocular effectors; they are not the sensory limb of this traction-induced cardiac reflex."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Concept: supplied first PDF p2999 and Deep Decode p1179 Q199, orbital floor fracture; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC6453264/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8604614/; original question, supplied compilation used only for concept prioritization; not a verified past exam item.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-anat-014",
+      "s": "Ophthalmology",
+      "t": "Ocular anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a child with ethmoidal sinus infection, imaging reveals inflammatory fluid separating the periosteal lining from the medial orbital bone. The collection expands into the orbit without initially lying within the extraocular muscle cone. Which displacement is most directly expected from this location?",
+      "o": [
+        "Globe and medial rectus displaced laterally",
+        "Globe and inferior rectus displaced superiorly",
+        "Globe and lateral rectus displaced medially",
+        "Globe and superior rectus displaced inferiorly"
+      ],
+      "a": 0,
+      "x": "Core concept: The orbital periosteum, or periorbita, lines the bony orbit and can be lifted away by an inflammatory subperiosteal collection.\nMechanism: Ethmoid air cells are separated from the medial orbit by the thin lamina papyracea. Infection can extend across this boundary into a medial subperiosteal plane.\nWhy correct: Expansion from the medial wall pushes the adjacent medial rectus and orbital contents away from that wall, producing lateral displacement.\nHigh-yield: The distinction between preseptal, orbital and subperiosteal infection matters because postseptal disease can compromise ocular movements and vision.\nExam trap: Do not infer intraconal location merely because there is proptosis; medial extraconal collections also displace the globe and may cause motility restriction.\nRevision takeaway: A collection arising between medial orbital bone and periorbita typically displaces the medial rectus and globe laterally.",
+      "w": [
+        "Displacement superiorly would be more consistent with a collection expanding from the orbital floor rather than from the medial orbital wall.",
+        "A lateral wall collection could push the lateral rectus and globe toward the midline, opposite to the vector from a medial subperiosteal collection.",
+        "A superior orbital collection tends to push structures inferiorly; the described ethmoidal source lies medial to the orbital contents rather than superior."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Concept: Deep Decode pp1184 and 1187 Q215/Q226, orbital bony planes and infection spread; reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC5905312/; original question, supplied compilation used only for concept prioritization; not a verified past exam item.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "batch_id": "draft-ophthalmology-pyqconcept-lens-20261228",
+  "subject": "Ophthalmology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "question_count": 15,
+  "questions": [
+    {
+      "id": "oph-pyqconcept-20261228-lens-001",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with recurrent anterior uveitis develops a central posterior subcapsular opacity after prolonged topical corticosteroid treatment. Another patient with equally prolonged corticosteroid exposure but no uveitis develops a similar opacity. Which inference about the lens changes is most defensible?",
+      "o": [
+        "The location of the opacity identifies inflammation as the sole cause",
+        "Inflammation and corticosteroid exposure can both contribute to the same morphology",
+        "The similar location establishes corticosteroids as the sole cause in both eyes",
+        "Posterior synechiae exclude corticosteroid-associated lens injury"
+      ],
+      "a": 1,
+      "x": "Core concept: A complicated cataract develops in association with another ocular disorder, including chronic uveitis.\nMechanism: Persistent intraocular inflammation changes the environment of the lens, while prolonged corticosteroid exposure is independently associated with posterior subcapsular opacification.\nWhy correct: The same pattern in the two patients cannot distinguish the relative contributions of inflammation and treatment in the first patient.\nHigh-yield: Posterior subcapsular cataracts can cause disproportionately troublesome glare and near-task difficulty even before the lens becomes densely opaque.\nExam trap: Posterior synechiae indicate prior iris inflammation but do not demonstrate that a drug contributed nothing to subsequent lens changes.\nRevision takeaway: Relate morphology to the complete clinical history; a posterior subcapsular opacity alone does not identify one unique cause.",
+      "w": [
+        "A posterior subcapsular opacity occurs with uveitis, steroid exposure and other conditions, so its position cannot establish inflammation as the exclusive mechanism.",
+        "Corticosteroid toxicity is plausible, but the first patient also has recurrent inflammatory disease, which itself increases the likelihood of cataract.",
+        "Posterior synechiae result from adhesion of iris to lens after inflammation; they can coexist with corticosteroid-associated opacification of the lens."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9535913/; https://pmc.ncbi.nlm.nih.gov/articles/PMC6390518/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-002",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two excised anterior lens capsule specimens are examined. Specimen X displays delamination of the basement membrane into thin superficial sheets after prolonged occupational heat exposure. Specimen Y has surface deposits of abnormal fibrillar extracellular material with zonular weakness. Which pairing is most accurate?",
+      "o": [
+        "X: true exfoliation; Y: pseudoexfoliation",
+        "X: pseudoexfoliation; Y: true exfoliation",
+        "X: anterior lenticonus; Y: posterior lenticonus",
+        "X: anterior capsular fibrosis; Y: traumatic iris pigment deposition"
+      ],
+      "a": 0,
+      "x": "Core concept: True exfoliation and pseudoexfoliation are distinct disorders despite their superficially similar nomenclature.\nMechanism: In true exfoliation, layers of the actual lens capsule separate; pseudoexfoliation involves abnormal extracellular fibrillar deposits throughout anterior segment structures.\nWhy correct: The explicit evidence of capsular splitting in X and deposits with zonular compromise in Y identifies the two processes.\nHigh-yield: True exfoliation has been associated with infrared exposure and age; pseudoexfoliation may compromise lens support and increase glaucoma risk.\nExam trap: Do not assume that flakes of material in pseudoexfoliation represent the physical peeling of layers from the lens capsule itself.\nRevision takeaway: Differentiate capsule delamination from extracellular fibrillar deposition; both merit careful preoperative recognition.",
+      "w": [
+        "This reverses the pathology: pseudoexfoliation deposits abnormal fibrillar material, whereas true exfoliation entails cleavage or delamination of the capsule itself.",
+        "Lenticonus changes the shape and optical curvature of the lens surface; neither anterior nor posterior lenticonus is defined by these deposit patterns.",
+        "Capsular fibrosis and pigment deposition can occur after ocular injury or inflammation, but they do not explain the two specifically described histologic changes."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK606108/; https://www.ncbi.nlm.nih.gov/books/NBK574522/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-003",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After blunt trauma one eye initially has a circular patch of anterior capsular pigment. Weeks later, deeper branching opacities develop around lens fiber sutures. Which statement best explains the relationship between these two findings?",
+      "o": [
+        "Both represent iron released from an occult metallic foreign body",
+        "Both arise from degeneration of posterior lens epithelial cells",
+        "The superficial pigment comes from the iris; the deeper opacity reflects structural injury to lens fibers",
+        "The superficial ring and deeper branching lesions represent two stages of pseudoexfoliation material deposition"
+      ],
+      "a": 2,
+      "x": "Core concept: Blunt ocular trauma can produce several independent, anatomically distinct abnormalities within the same eye.\nMechanism: Transient compression may transfer iris pigment onto the anterior capsule; deformation and damage within lens fibers may later produce a rosette pattern.\nWhy correct: The different depths, geometry and temporal course indicate pigment transfer at the anterior surface followed by a true lenticular opacity.\nHigh-yield: Trauma may also cause zonular breaks, abnormal lens position and capsular rupture, which must be evaluated separately on examination.\nExam trap: Dark capsular pigment is not itself a cataract, and a rosette-shaped cataract does not require retained metal within the eye.\nRevision takeaway: Distinguish superficial iris pigment imprint from deeper traumatic fiber opacification rather than assuming a single pathological process.",
+      "w": [
+        "Siderosis follows retained intraocular iron and can cause pigmentary changes, but iron exposure is not needed to explain the characteristic post-impact findings.",
+        "The adult normal posterior lens surface lacks an epithelial monolayer; the anterior pigment imprint arises from the contacting iris, not posterior epithelial degeneration.",
+        "Pseudoexfoliation is an extracellular fibrillar deposit disorder of the anterior segment typically associated with aging, not sequential post-impact pigmentation and cortical rosette injury."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK470379/; https://www.ncbi.nlm.nih.gov/books/NBK574522/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-004",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A teenager with bilateral ectopia lentis and previous venous thrombosis has markedly raised plasma total homocysteine. Testing is performed before methionine restriction or vitamin treatment. Which additional biochemical result most strongly favors a defect in transsulfuration rather than homocysteine remethylation?",
+      "o": [
+        "Reduced methionine with increased methylmalonic acid",
+        "Reduced methionine with normal methylmalonic acid",
+        "Normal homocysteine with increased cystathionine",
+        "Increased methionine with reduced cystathionine formation"
+      ],
+      "a": 3,
+      "x": "Core concept: Homocysteine is metabolized by remethylation to methionine or by transsulfuration towards cysteine synthesis.\nMechanism: Cystathionine beta-synthase catalyzes formation of cystathionine from homocysteine and serine; deficiency blocks this route and permits methionine accumulation through remethylation.\nWhy correct: High homocysteine together with elevated methionine and decreased cystathionine formation fits the classic biochemical pattern of CBS deficiency.\nHigh-yield: Lens displacement and vascular thrombotic complications are important multisystem manifestations, making metabolic investigation urgent in appropriate pediatric presentations.\nExam trap: Remethylation defects can also produce severe hyperhomocysteinemia, but they tend to lower methionine rather than raise it.\nRevision takeaway: Interpret homocysteine alongside methionine to distinguish transsulfuration blockade from remethylation disorders.",
+      "w": [
+        "Low methionine with elevated methylmalonic acid suggests a combined remethylation and methylmalonyl-CoA metabolism defect, such as some intracellular cobalamin disorders.",
+        "Low methionine with normal methylmalonic acid favors an isolated remethylation pathway defect, which does not explain an elevated methionine profile.",
+        "Normal homocysteine does not fit the established biochemical abnormality; the CBS block impairs rather than increases the formation of cystathionine."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK1524/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-005",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child with genetically confirmed CBS-deficient homocystinuria and ectopia lentis is undergoing supervised metabolic assessment. Folate and vitamin B12 status are adequate. Which observation most directly supports a pyridoxine-responsive form of the disorder?",
+      "o": [
+        "A meaningful reduction in plasma total homocysteine under a monitored pyridoxine challenge",
+        "A rise in methionine despite unchanged plasma total homocysteine",
+        "Improvement in lens centration over several days without biochemical change",
+        "Normalization of methylmalonic acid with unchanged plasma total homocysteine"
+      ],
+      "a": 0,
+      "x": "Core concept: CBS deficiency has variable responsiveness to pyridoxine, the vitamin precursor of pyridoxal phosphate.\nMechanism: The active cofactor supports residual CBS enzyme activity in some affected individuals; response depends on the variant and functional enzyme available.\nWhy correct: A substantial fall in the principal elevated metabolite during standardized supervised assessment demonstrates biochemical responsiveness more directly than ocular appearance.\nHigh-yield: Some patients respond only partially or not at all and require metabolic-specialist-directed measures beyond pyridoxine to control homocysteine.\nExam trap: An already displaced lens is a structural manifestation that need not return to normal even when the metabolic abnormality improves.\nRevision takeaway: Assess pyridoxine responsiveness through measured biochemical changes, not restoration of lens position.",
+      "w": [
+        "An isolated methionine rise without a fall in total homocysteine does not demonstrate improved transsulfuration or adequate response to pyridoxine.",
+        "Lens position may remain abnormal from prior zonular injury; its short-term variation is not a validated marker of biochemical response.",
+        "Methylmalonic acid is relevant to cobalamin-associated pathways and is not the principal therapeutic response marker in confirmed isolated CBS deficiency."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK1524/; https://pmc.ncbi.nlm.nih.gov/articles/PMC5203861/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-006",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child with aortic-root enlargement and ectopia lentis has a pathogenic variant affecting a major component of the ciliary zonule. At microscopy the normal zonule is rich in extracellular microfibrils rather than contractile cells. Which protein family is directly implicated by this phenotype?",
+      "o": [
+        "Network-forming type IV collagen associated with basement membranes",
+        "Fibrillin-rich extracellular microfibrillar glycoproteins",
+        "Aquaporin family transmembrane water channels",
+        "Intracellular alpha-crystallin small heat-shock proteins"
+      ],
+      "a": 1,
+      "x": "Core concept: The ciliary zonule is a suspensory apparatus of extracellular microfibrils linking the lens and ciliary body.\nMechanism: Fibrillin-1 is an important structural component of these microfibrils and pathogenic FBN1 variants can weaken zonular support.\nWhy correct: The combination of characteristic cardiovascular involvement and lens displacement points toward a fibrillin-associated connective tissue disorder rather than intrinsic lens protein aggregation.\nHigh-yield: The associated cardiovascular disease is clinically important; assessment must extend beyond the lens because aortic complications account for major morbidity.\nExam trap: Remember that ectopia lentis concerns displacement of the entire lens rather than merely opacity or abnormal curvature of its central fibers.\nRevision takeaway: Connect FBN1 to fibrillin microfibrils, zonular stability and systemic connective tissue manifestations.",
+      "w": [
+        "Type IV collagen is important in basement membranes, including the lens capsule; abnormalities particularly suggest Alport-associated anterior lenticonus rather than classic Marfan zonulopathy.",
+        "Aquaporins mediate water handling and contribute to lens homeostasis, but they are membrane channels rather than structural extracellular microfibrillar components.",
+        "Alpha-crystallin is a lens fiber protein with chaperone functions; its dysfunction contributes to opacity, not the typical systemic phenotype of Marfan syndrome."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK1335/; https://pmc.ncbi.nlm.nih.gov/articles/PMC2223842/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-007",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two siblings born to unaffected consanguineous parents have bilateral ectopia lentis with iris displacement but no cardiovascular, skeletal or neurological abnormalities. Plasma homocysteine is normal. Which molecular finding is particularly suggestive of an isolated recessive eye-development disorder?",
+      "o": [
+        "Heterozygous pathogenic FBN1 variant",
+        "Biallelic pathogenic CBS variants",
+        "Biallelic pathogenic ADAMTSL4 variants",
+        "Heterozygous pathogenic COL4A5 variant"
+      ],
+      "a": 2,
+      "x": "Core concept: Ectopia lentis can be a manifestation of isolated ocular disease or a systemic connective tissue disorder.\nMechanism: ADAMTSL4 participates in extracellular matrix organization relevant to lens support; biallelic pathogenic variants cause isolated ectopia lentis and ectopia lentis et pupillae.\nWhy correct: Recessive inheritance, accompanying iris displacement, normal metabolic testing and absent systemic features make ADAMTSL4-related eye disease the best fit.\nHigh-yield: Marfan syndrome may also present with lens displacement before systemic features appear, so clinical examination alone cannot absolutely exclude future manifestations.\nExam trap: The presence of ectopia lentis does not automatically establish Marfan syndrome; inheritance and associated abnormalities refine the genetic diagnosis.\nRevision takeaway: Consider ADAMTSL4 when isolated recessive lens displacement is accompanied by pupillary abnormalities.",
+      "w": [
+        "FBN1 variants may cause isolated or syndromic dominant lens displacement, but the recessive pedigree and associated pupillary displacement favor ADAMTSL4.",
+        "CBS deficiency can cause ectopia lentis with thrombosis and skeletal changes, but normal homocysteine and isolated ocular findings argue against it.",
+        "COL4A5-related Alport syndrome classically causes basement membrane disease, hearing loss and anterior lenticonus rather than recessively inherited ectopia lentis et pupillae."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK84111/; https://www.ncbi.nlm.nih.gov/books/NBK1524/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-008",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has a short axial length yet marked myopic refraction in both eyes. Biometry shows reduced equatorial lens diameter with increased anteroposterior thickness. Gonioscopy reveals crowding of the anterior chamber by the lens. Which alteration explains the optical findings?",
+      "o": [
+        "Reduced lens curvature producing lower refractive power",
+        "Increased vitreous axial length producing axial myopia",
+        "Reduced corneal curvature with loss of zonular pigment",
+        "Greater lens surface curvature producing lenticular myopia"
+      ],
+      "a": 3,
+      "x": "Core concept: Microspherophakia is characterized by a small-diameter lens that is abnormally spherical and relatively thick.\nMechanism: Steeper lens surfaces increase optical power, while abnormal thickness and lens position may bring the iris-lens diaphragm forward.\nWhy correct: The patient has myopia despite a short eye and the measured lens shape demonstrates a lenticular rather than an axial mechanism.\nHigh-yield: Microspherophakia can be seen in Weill-Marchesani syndrome, with systemic short stature, brachydactyly and joint stiffness in typical cases.\nExam trap: A small lens is not necessarily weak optically; its curvature, thickness and index distribution all influence its refractive power.\nRevision takeaway: Remember the contrast between small equatorial diameter and increased spherical curvature, causing lenticular myopia and angle crowding.",
+      "w": [
+        "Flattening the lens surfaces generally reduces their optical power and would not explain increased myopia associated with a more spherical lens shape.",
+        "Axial elongation is a common reason for myopia, but the patient has a measured short axial length, pointing away from that mechanism.",
+        "A flatter cornea tends to reduce rather than increase total refractive power; zonular pigment change does not account for the altered lens dimensions."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK1114/; https://www.ncbi.nlm.nih.gov/books/NBK539699/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-009",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A thriving infant has isolated bilateral crystalline lens opacities, elevated urinary galactitol and normal erythrocyte galactose-1-phosphate uridylyltransferase activity. Liver function is normal. Failure of which step best explains the findings?",
+      "o": [
+        "ATP-dependent phosphorylation of galactose to galactose-1-phosphate",
+        "Transfer of uridyl groups between galactose-1-phosphate and UDP-glucose",
+        "NADPH-dependent reduction of galactose to galactitol",
+        "Conversion of UDP-galactose to UDP-glucose via epimerase"
+      ],
+      "a": 0,
+      "x": "Core concept: Galactokinase deficiency is an inherited disorder of the first committed step of galactose metabolism.\nMechanism: When phosphorylation of galactose is impaired, excess free galactose is reduced by aldose reductase to galactitol, which accumulates within lens tissues.\nWhy correct: The severe systemic manifestations of classic galactosemia are absent and normal transferase activity helps localize the block upstream to galactokinase.\nHigh-yield: Galactitol favors osmotic stress in lens fibers; specialist-guided restriction of galactose exposure can help prevent continued lens damage.\nExam trap: Classic GALT deficiency and galactokinase deficiency can both cause cataracts but have different characteristic enzyme defects and systemic risks.\nRevision takeaway: Isolated infantile cataract with excess galactitol and normal GALT activity should raise suspicion for GALK1 deficiency.",
+      "w": [
+        "This describes the reaction catalyzed by GALT, which is reported normal in the vignette and is defective in classic galactosemia.",
+        "Aldose reductase is responsible for producing galactitol from galactose; its activity contributes to, rather than directly prevents, the accumulated ocular polyol.",
+        "UDP-galactose epimerase acts later in galactose metabolism; the isolated cataract phenotype and upstream free galactose diversion favor galactokinase deficiency."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8183283/; https://pmc.ncbi.nlm.nih.gov/articles/PMC10032449/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-010",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 12-year-old develops bilateral cataracts before the appearance of Achilles tendon enlargement and progressive ataxia. The parents report longstanding unexplained diarrhea since infancy. Which finding most directly supports a metabolic diagnosis explaining the lens disease?",
+      "o": [
+        "Increased circulating copper with decreased ceruloplasmin",
+        "Markedly elevated plasma cholestanol due to impaired bile acid synthesis",
+        "Increased homocysteine from a transsulfuration defect",
+        "Increased galactose-1-phosphate after recent milk ingestion"
+      ],
+      "a": 1,
+      "x": "Core concept: Cerebrotendinous xanthomatosis is a treatable inherited disorder of bile acid synthesis caused by CYP27A1 deficiency.\nMechanism: Impaired sterol 27-hydroxylase activity leads to abnormal sterol metabolism and accumulation of cholestanol and other metabolites in tissues.\nWhy correct: Childhood cataracts combined with early diarrhea, tendon xanthomas and later neurological involvement are the characteristic multisystem sequence supporting this diagnosis.\nHigh-yield: Lens findings may precede major neurological disease; early recognition enables metabolic evaluation and disease-specific intervention such as chenodeoxycholic acid.\nExam trap: Tendon xanthomas also occur in familial hypercholesterolemia, but chronic childhood diarrhea, cataracts and neurological progression suggest another sterol disorder.\nRevision takeaway: Think of CTX when early bilateral cataracts accompany infantile diarrhea and later tendon or neurological abnormalities.",
+      "w": [
+        "Copper abnormalities are relevant to Wilson disease and can cause sunflower cataract, but they do not explain the characteristic diarrhea-xanthoma-ataxia sequence.",
+        "Classical homocystinuria may cause vascular thrombosis and ectopia lentis; it does not characteristically produce tendon xanthomas with infantile diarrhea and juvenile cataracts.",
+        "Galactose-1-phosphate accumulation occurs in classic galactosemia, often in milk-fed neonates, rather than the gradually evolving multisystem phenotype described here."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK1409/; https://www.ncbi.nlm.nih.gov/books/NBK395578/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-011",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with hepatolenticular degeneration has a central disc-like colored deposit with radiating spokes at the anterior lens surface and a peripheral corneal ring. Visual acuity is preserved. Following successful systemic metal-removal treatment the lens deposit diminishes. Which mechanism best explains that observation?",
+      "o": [
+        "Aldose reductase inhibition removes accumulated galactitol from lens fibers",
+        "Decreased oxidation of nuclear crystallins reverses age-related sclerosis",
+        "Reduction of copper deposition permits regression of the capsular discoloration",
+        "Removal of iron from the retinal pigment epithelium restores lens transparency"
+      ],
+      "a": 2,
+      "x": "Core concept: The sunflower lens appearance is a recognized ocular manifestation of systemic copper accumulation in Wilson disease.\nMechanism: Copper can be deposited in the anterior lens capsule and produce a colored central area with radial extensions without a dense conventional cataract.\nWhy correct: Regression after successful treatment of copper overload reflects reduction of deposited material rather than restoration of irreversibly disrupted mature lens fiber structure.\nHigh-yield: Kayser-Fleischer rings represent copper deposition at peripheral corneal Descemet membrane; the lens and corneal findings are anatomically distinct.\nExam trap: The label sunflower cataract can be misleading because visual acuity may remain good despite the striking slit lamp appearance.\nRevision takeaway: Recognize anterior capsular copper deposition as a potentially reversible finding in treated Wilson disease.",
+      "w": [
+        "Galactitol accumulation is responsible for osmotic lens injury in galactose disorders, often causing early lens clouding, not this colored capsular deposit pattern.",
+        "Oxidative modification and aggregation of crystallins contribute to nuclear cataract but do not generate the characteristic copper-related anterior radial discoloration.",
+        "Iron from a retained ocular foreign body can cause siderosis with retinal toxicity, but the systemic copper phenotype and response to treatment point elsewhere."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6363961/; https://www.ncbi.nlm.nih.gov/books/NBK539699/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-012",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A preschool child has a distorted unilateral central red reflex. Retinoscopy suggests marked central myopia but relative peripheral hyperopia in the same pupil. Corneal curvature and axial length are unremarkable. Which structural change can create this localized optical pattern?",
+      "o": [
+        "Diffusely increased refractive index throughout the lens nucleus",
+        "Partial displacement of the lens with an aphakic crescent",
+        "A peripheral lamellar opacity surrounding a clear central nucleus",
+        "A localized conical protrusion of the posterior lens capsule and cortex"
+      ],
+      "a": 3,
+      "x": "Core concept: Posterior lenticonus is a developmental focal deformation of the posterior lens contour and adjacent cortex.\nMechanism: The protruding central lens surface increases local refractive power, resulting in a myopic central region and a different peripheral refractive state.\nWhy correct: The central and peripheral discrepancy with otherwise normal ocular dimensions points to focal lenticular shape change rather than uniform axial or nuclear myopia.\nHigh-yield: Retinoscopic distortion and associated unilateral amblyopia may precede a dense visible cataract; posterior capsule integrity is also relevant for surgical planning.\nExam trap: Oil-droplet reflexes occur with different conditions, including anterior lenticonus and metabolic cataracts, and should be localized by careful biomicroscopy.\nRevision takeaway: Focal central over-refraction with a distorted reflex and normal axial length is consistent with a conical lens deformation.",
+      "w": [
+        "Nuclear sclerosis commonly produces a generalized myopic shift from refractive index changes but not this characteristic discrete central and peripheral optical division.",
+        "Partial lens displacement can expose an aphakic region and change the reflex; the focal central myopic contour with opposite peripheral refraction favors lenticonus.",
+        "Lamellar cataract causes a concentric region of opacity and scattering, not a localized conical contour producing this marked central versus peripheral refractive discrepancy."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9046400/; https://www.ncbi.nlm.nih.gov/books/NBK589671/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-013",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A boy with dense bilateral congenital cataracts, microcornea and a similar affected maternal uncle develops unusual screwdriver-shaped incisors and supernumerary teeth. Renal tubular screening is normal. Which diagnosis most closely connects the ocular and dental manifestations?",
+      "o": [
+        "Nance-Horan syndrome",
+        "Lowe syndrome",
+        "Weill-Marchesani syndrome",
+        "Alport syndrome"
+      ],
+      "a": 0,
+      "x": "Core concept: Nance-Horan syndrome is an X-linked developmental disorder characterized by specific eye and dental abnormalities.\nMechanism: Pathogenic NHS variants alter development of lens, craniofacial and dental structures, producing congenital cataracts and characteristic dysmorphic dental findings.\nWhy correct: The male-predominant family history, microcornea and distinctive incisors or extra teeth together fit Nance-Horan syndrome better than other inherited lens diseases.\nHigh-yield: Dental examination and genetic evaluation can refine diagnosis when a child has congenital cataract with previously unexplained dysmorphic features.\nExam trap: Another X-linked cataract disorder, Lowe syndrome, typically involves renal proximal tubular dysfunction and hypotonia rather than this specific dental pattern.\nRevision takeaway: Congenital cataract with microcornea and unusual incisors should prompt recognition of the Nance-Horan phenotype.",
+      "w": [
+        "Lowe syndrome is an X-linked oculocerebrorenal disorder with cataract and renal tubular dysfunction; the characteristic dental abnormalities favor another diagnosis here.",
+        "Weill-Marchesani syndrome produces microspherophakia and short stature with brachydactyly, rather than dense congenital lens opacity accompanied by screwdriver-shaped teeth.",
+        "Alport syndrome involves collagen-related nephropathy, sensorineural hearing loss and lenticonus, with no characteristic association with this congenital cataract plus dental pattern."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2791400/; https://pmc.ncbi.nlm.nih.gov/articles/PMC1180491/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-014",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A newborn with bilateral lens opacity, pigmentary retinal changes and sensorineural hearing impairment is evaluated for congenital infection. Maternal records reveal a rash illness during pregnancy. Which timing best accounts for the severe structural lens and systemic abnormalities?",
+      "o": [
+        "Maternal infection in the late second trimester",
+        "Maternal infection during early organogenesis in the first trimester",
+        "Maternal infection during the middle of the second trimester",
+        "Maternal infection near the end of the third trimester"
+      ],
+      "a": 1,
+      "x": "Core concept: Congenital rubella syndrome results from transplacental infection affecting multiple developing organ systems in the fetus.\nMechanism: Infection early in organogenesis can interfere with normal tissue differentiation, including development of the crystalline lens and the auditory system.\nWhy correct: The simultaneous congenital cataracts, pigmentary retinopathy and hearing impairment suggest intrauterine rubella exposure during a particularly susceptible developmental period.\nHigh-yield: Other associated findings include cardiac abnormalities; the eye may also exhibit microphthalmia or glaucoma, which influence long-term visual development.\nExam trap: A postnatal rash illness cannot explain abnormalities already established at birth, and congenital rubella differs from typical acquired childhood rubella.\nRevision takeaway: Recognize cataracts with hearing and retinal findings as clues to early fetal infection and evaluate the child systematically.",
+      "w": [
+        "Late second-trimester infection can have fetal consequences, but the constellation of severe structural eye and multisystem defects is most strongly associated with earlier organogenesis.",
+        "Mid-second-trimester infection may affect the fetus, particularly hearing, but the described combination of congenital lens and other structural abnormalities favors first-trimester exposure.",
+        "Third-trimester maternal infection occurs substantially after early lens organogenesis and is less likely to explain this full pattern of congenital structural abnormalities."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7150101/; https://www.ncbi.nlm.nih.gov/books/NBK572080/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    },
+    {
+      "id": "oph-pyqconcept-20261228-lens-015",
+      "s": "Ophthalmology",
+      "t": "Lens and cataract",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with established retinitis pigmentosa reports increasing glare and reduced central acuity. Slit lamp confirms a posterior subcapsular opacity, and imaging shows significant macular photoreceptor loss. Which conclusion about visual potential is most accurate?",
+      "o": [
+        "New central blur is entirely retinal because the photoreceptor loss is documented on OCT",
+        "New glare is entirely lenticular and preexisting retinal damage cannot affect surgical visual potential",
+        "Both lens opacity and retinal damage may contribute, so macular status limits the expected visual recovery",
+        "Posterior subcapsular morphology identifies a drug-induced cataract regardless of the underlying retinal disorder"
+      ],
+      "a": 2,
+      "x": "Core concept: Complicated cataracts are associated with other ocular diseases, including inherited retinal dystrophies such as retinitis pigmentosa.\nMechanism: Posterior subcapsular opacification can add glare and light scattering to vision already affected by dysfunction or loss of retinal photoreceptors.\nWhy correct: The documented central lens opacity and macular structural damage both potentially contribute to symptoms, so visual prognosis cannot be based on lens clarity alone.\nHigh-yield: Removal of significant cataract can improve useful visual function even in retinal degeneration, but the extent varies with preserved retinal function.\nExam trap: Do not attribute all decreased acuity to the retina or promise normal postoperative sight solely because the cataract can be treated.\nRevision takeaway: Separate the optical limitation of the lens from the neural limitation of the retina when estimating visual potential.",
+      "w": [
+        "OCT confirms a retinal component, but the new lens opacity can cause additional glare and scatter; imaging alone cannot establish that symptoms are exclusively retinal.",
+        "Cataract removal can improve optical clarity, yet existing macular photoreceptor damage may limit vision; a lens-only explanation overestimates potential improvement.",
+        "Posterior subcapsular morphology can accompany corticosteroid use, inflammation or retinal dystrophy and does not by itself identify a single etiology."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "https://www.ncbi.nlm.nih.gov/books/NBK539699/; https://pmc.ncbi.nlm.nih.gov/articles/PMC9981325/; Original concept-guided AI practice draft, not an official released question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-28"
+    }
+  ]
+}
