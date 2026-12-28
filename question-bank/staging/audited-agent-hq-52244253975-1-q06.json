@@ -1,0 +1,38 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52244253975-1.json",
+  "input_blob_sha": "4818558b89d979f449e75c64164ee787eea2d7f7",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "rejected_ids": [
+    "agent-hq-52244253975-1-6"
+  ],
+  "decisions": [
+    {
+      "id": "agent-hq-52244253975-1-6",
+      "decision": "quarantine",
+      "answer_index": 1,
+      "factual_findings": "The phenotype points toward complete androgen insensitivity, but the stated normal female-range testosterone is discordant with the usual untreated postpubertal profile with retained testes. The explanation then invokes high testosterone, contradicting the stem. The keyed androgen receptor mechanism explains resistance to androgen-dependent masculinization. Müllerian regression requires fetal Sertoli-cell anti-Müllerian hormone signaling, which remains functional in CAIS. Breast development is consistent with estrogen exposure including aromatization of testicular androgens. The item asks for the mechanism of both outcomes, but none of the four choices states both mechanisms. It also uses an absent uterus in the 5-alpha-reductase rationale as a discriminator even though Müllerian regression can occur with preserved AMH signaling in that disorder.",
+      "sources": [
+        {
+          "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea",
+          "section": "Primary amenorrhea, Müllerian agenesis and complete androgen insensitivity, serum testosterone interpretation"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1429/?report=reader",
+          "section": "Establishing the diagnosis and differential diagnosis, AR variants and Müllerian/Wolffian findings"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279170/",
+          "section": "Complete Androgen Insensitivity Syndrome, pubertal phenotype and endocrine findings"
+        }
+      ],
+      "duplicate_scope": "Targeted scan of registered records for androgen insensitivity and related terms found phys-claude-endo-adr-003, which tests 17-alpha-hydroxylase deficiency and uses androgen insensitivity only as a distractor. Complete embedded and staged semantic duplicate review remains outstanding.",
+      "unresolved_checks": [
+        "Keep the source blob quarantined. Any subsequent revision must align the lab findings with the phenotype and either narrow the question to the receptor defect or explicitly distinguish androgen signaling, AMH signaling and estrogen-mediated breast development in the options and explanations. Re-review the changed blob independently before release."
+      ]
+    }
+  ]
+}
