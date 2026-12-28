@@ -28,11 +28,11 @@
         "Passive diffusion of epinephrine across the plasma membrane"
       ],
       "a": 0,
-      "x": "Nicotinic activation depolarizes chromaffin cells, raises intracellular calcium and triggers exocytosis of stored catecholamines; synthesis need not increase for an immediate response.",
+      "x": "Core concept: Chromaffin cells store preformed catecholamines in secretory granules, so adrenal venous output can rise rapidly without any immediate change in synthesis.\nMechanism: Splanchnic nerve acetylcholine activates nicotinic receptors on chromaffin cells. Depolarization opens voltage-gated calcium channels, and calcium entry triggers granule fusion with the plasma membrane.\nWhy correct: The rise within seconds points to calcium-triggered exocytosis of stored transmitter. The unchanged synthesis rate fits mobilization of an existing vesicular pool.\nHigh-yield: Sympathetic input to the adrenal medulla converts a local cholinergic signal into endocrine catecholamine release into the circulation.\nExam trap: Increased secretion and increased synthesis describe different processes. An acute release measurement cannot establish that synthetic enzyme expression changed.\nRevision takeaway: For a rapid adrenal medullary burst, trace acetylcholine to depolarization, then calcium entry, then exocytosis.",
       "w": [
-        "Reduced degradation does not explain the immediate synchronized granule release.",
-        "Transcription and translation alter synthetic capacity over a longer time scale.",
-        "Catecholamines are polar and secretion from storage vesicles is regulated."
+        "Monoamine oxidase inhibition alters catecholamine degradation. It does not account for the direct link between a brief sympathetic stimulus and rapid release of stored granules in this stem.",
+        "Cortisol can influence PNMT expression and therefore epinephrine synthetic capacity. Changing transcription addresses longer-term replenishment and cannot account for the observed secretion within seconds.",
+        "Passive diffusion bypasses the regulated granule-fusion step. The rapid stimulus-linked output is explained by calcium-triggered exocytosis of preformed catecholamines from chromaffin cells."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -94,11 +94,11 @@
         "Increased glucose-dependent insulin secretion during the sympathetic burst"
       ],
       "a": 0,
-      "x": "Hepatic adrenergic signaling mobilizes liver glycogen and supports glucose output. Muscle uses its own glycogen locally, lacking significant glucose-6-phosphatase activity.",
+      "x": "Core concept: During exercise, plasma glucose reflects the balance between glucose entering the blood and glucose being taken up by tissues. A stable concentration can coexist with increased turnover.\nMechanism: Epinephrine stimulates adrenergic signaling in the liver and promotes glycogen breakdown. Hepatic glucose-6-phosphatase converts glucose-6-phosphate to free glucose, allowing the liver to supply the circulation.\nWhy correct: Working muscle increases glucose uptake, so increased hepatic glucose export helps match demand. The measured glucose can remain stable even as liver output rises.\nHigh-yield: Liver glycogen supports circulating glucose, while skeletal muscle uses its own glycogen primarily to supply glycolysis locally during contraction.\nExam trap: A normal plasma glucose value does not imply that the hormonal response is absent. Concentration alone cannot show how quickly glucose appears or disappears.\nRevision takeaway: In exercise, distinguish hepatic glucose export from local muscle glycogen use. Both help meet demand through different routes.",
       "w": [
-        "Catecholamines generally support counterregulatory glucagon signaling rather than suppress it.",
-        "Skeletal muscle cannot efficiently convert glucose-6-phosphate into free glucose for release.",
-        "Alpha-2 stimulation of pancreatic beta cells tends to inhibit secretion."
+        "Suppressing glucagon would remove a stimulus for hepatic glucose production. Glucagon supports liver glucose output during exercise, so its suppression would not explain sustained delivery to muscle.",
+        "Skeletal muscle has little capacity to generate free glucose from glucose-6-phosphate for export. It feeds its glycogen into local energy metabolism instead of supplying the bloodstream.",
+        "Adrenergic input during exercise tends to restrain pancreatic insulin secretion. Increased insulin would oppose hepatic glucose release, whereas the stem asks how epinephrine supports glucose supply."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -160,11 +160,11 @@
         "The circulating epinephrine response"
       ],
       "a": 3,
-      "x": "The adrenal medulla is the major endocrine source of plasma epinephrine; nerve terminals can still release norepinephrine and the pancreas can release glucagon.",
+      "x": "Core concept: Glucose counterregulation uses several hormonal and neural responses to defend plasma glucose. The adrenal medulla provides the major circulating epinephrine response.\nMechanism: Falling plasma glucose activates central pathways that increase sympathetic preganglionic drive to adrenal chromaffin cells. These cells normally release epinephrine into the blood.\nWhy correct: Selective medullary dysfunction blunts circulating epinephrine during the clamp. The stem explicitly preserves glucagon secretion and peripheral sympathetic terminals, so those responses are spared by the stated lesion.\nHigh-yield: Glucagon and epinephrine can both support hepatic glucose output. Epinephrine becomes especially important when the glucagon response to hypoglycemia is impaired.\nExam trap: Adrenal endocrine secretion and neurotransmitter release at sympathetic nerve terminals are distinct outputs. Injury to one site does not imply loss of the other.\nRevision takeaway: Localize each response to its source. The adrenal medulla supplies circulating epinephrine, while pancreatic alpha cells supply glucagon.",
       "w": [
-        "The stem stipulates that pancreatic glucagon secretion is intact.",
-        "The anterior pituitary is not part of the adrenal medulla.",
-        "The postganglionic nerve terminals have been explicitly preserved."
+        "Pancreatic alpha cells release glucagon to support hepatic glucose production. Their response is expressly intact in this clamp, so it is not the component most directly weakened.",
+        "ACTH originates in anterior pituitary corticotrophs and stimulates adrenal cortical cortisol production. The lesion is medullary and therefore does not directly remove the pituitary source of ACTH.",
+        "Peripheral sympathetic terminals can release norepinephrine at their target tissues. Those terminals are intact in the stem, so local release is distinct from the attenuated circulating epinephrine response."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -226,11 +226,11 @@
         "Catecholamine diffusion through the membrane is unrelated to ATP release"
       ],
       "a": 0,
-      "x": "Chromaffin granules contain catecholamines with ATP and other components. Coordinated release in response to fusion explains the paired response and the upstream blockade.",
+      "x": "Core concept: Adrenal medullary chromaffin cells are neuroendocrine cells that concentrate catecholamines, ATP and other molecules within large dense-core secretory vesicles. These stores permit rapid, regulated release after sympathetic stimulation.\nMechanism: Membrane depolarization normally opens voltage-gated calcium channels. Calcium entry then activates the vesicle-fusion machinery, allowing stored cargo to leave the cell during exocytosis rather than travel through the calcium channels themselves.\nWhy correct: Blocking calcium entry prevents both extracellular increases. Bypassing this upstream requirement by directly stimulating granule fusion restores the paired release, supporting a shared regulated storage-and-release mechanism.\nHigh-yield: ATP and chromogranins are components of chromaffin granules as well as catecholamines. ATP can also participate in extracellular purinergic signaling after secretion.\nExam trap: A calcium channel is part of the trigger for secretion, but it is not a pore through which granule cargo passes.\nRevision takeaway: Depolarization triggers calcium entry; calcium triggers granule fusion; fusion releases the associated catecholamine and ATP cargo.",
       "w": [
-        "The reversible stimulus-secretion manipulation argues against release requiring cell death.",
-        "These channels conduct calcium. The transmitter and ATP release occurs by granule exocytosis.",
-        "Synchronized responses to the granule-fusion intervention support shared regulated secretion rather than independent passive diffusion."
+        "The paired release can be restored by a controlled downstream intervention, supporting secretion from surviving cells rather than obligatory mitochondrial damage or necrosis.",
+        "Voltage-gated calcium channels conduct calcium ions. Catecholamines and ATP are granule cargo released by membrane fusion, rather than directly transported through those channels.",
+        "Parallel blockade and rescue support a common stimulus-dependent secretory pathway; unrelated passive leakage does not satisfactorily explain these synchronized experimental responses."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -292,11 +292,11 @@
         "CYP11A1 on the inner mitochondrial membrane"
       ],
       "a": 3,
-      "x": "The cholesterol side-chain cleavage enzyme catalyzes conversion to pregnenolone on the inner mitochondrial membrane, an early common step of steroid hormone synthesis.",
+      "x": "Core concept: Steroid hormones share cholesterol as their original precursor. The first conversion produces pregnenolone, the parent steroid from which the different adrenal cortical steroid classes derive.\nMechanism: StAR-dependent trafficking makes cholesterol available at the inner mitochondrial membrane. Mitochondrial CYP11A1, also called P450scc or cholesterol side-chain cleavage enzyme, removes the cholesterol side chain in a multistep oxidation process, forming pregnenolone. Pregnenolone can then proceed into other steroidogenic reactions, including reactions in the smooth endoplasmic reticulum.\nWhy correct: The newly labeled product appears before entering the smooth endoplasmic reticulum, matching the mitochondrial location and early substrate-product reaction of CYP11A1.\nHigh-yield: CYP11B1 and CYP11B2 also participate in mitochondrial reactions, whereas enzymes such as CYP17A1 and CYP21A2 operate in the endoplasmic reticulum.\nExam trap: Cholesterol delivery by StAR is an important regulatory step, but StAR is a transport regulator, not the enzyme that cleaves cholesterol.\nRevision takeaway: Cholesterol reaches the inner mitochondrial membrane and CYP11A1 converts it into pregnenolone.",
       "w": [
-        "21-hydroxylase acts later on progesterone derivatives.",
-        "Aldosterone synthase is mitochondrial and acts downstream in aldosterone synthesis.",
-        "Aromatase is microsomal and converts androgen precursors into estrogens."
+        "CYP21A2 catalyzes subsequent 21-hydroxylation of progesterone or 17-hydroxyprogesterone; that activity cannot account for the initial cholesterol-to-pregnenolone reaction.",
+        "Aldosterone synthase is mitochondrial, not cytosolic, and catalyzes later reactions converting deoxycorticosterone toward aldosterone rather than generating pregnenolone from cholesterol.",
+        "Aromatase is an endoplasmic-reticulum enzyme that converts aromatizable androgens to estrogens, so it neither occupies the stated location nor uses cholesterol directly."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -358,11 +358,11 @@
         "6.5 nmol/min"
       ],
       "a": 1,
-      "x": "Baseline cortisol flux is 4 nmol/min. Androgen flux is 2.5 nmol/min, of which 1.25 nmol/min is diverted to cortisol, giving 5.25 nmol/min under these stipulated conditions.",
+      "x": "Core concept: Steroidogenesis uses a common precursor pathway that branches toward glucocorticoids, mineralocorticoids and androgens. A flux question tracks the amount of precursor passing through each pathway per unit time.\nMechanism: The stipulated total pregnenolone production is 10 nmol/min. Original cortisol flux is 10 × 0.40 = 4.0 nmol/min, while androgen flux is 10 × 0.25 = 2.5 nmol/min. The remaining 3.5 nmol/min initially enters mineralocorticoid synthesis.\nWhy correct: The block diverts exactly half of the androgen flux to cortisol, adding 2.5 ÷ 2 = 1.25 nmol/min. New cortisol flux is therefore 4.0 + 1.25 = 5.25 nmol/min.\nHigh-yield: The corresponding mineralocorticoid flux becomes 3.5 + 1.25 = 4.75 nmol/min, and the two outputs sum to the original total flux of 10.\nExam trap: This is a defined mathematical model, not a claim that clinical enzyme deficiency necessarily redirects these exact percentages across the adrenal zones.\nRevision takeaway: Calculate original branch flux first, then add only the stated share of redirected substrate.",
       "w": [
-        "This is the original mineralocorticoid flux.",
-        "This is the original cortisol flux before diversion.",
-        "This incorrectly assigns all the androgen flux to cortisol."
+        "This rate describes baseline mineralocorticoid production, obtained from the remaining 35% of pregnenolone flux, not the new cortisol output.",
+        "Four nmol/min is the original cortisol rate. It omits the additional 1.25 nmol/min redistributed from the inhibited androgen branch.",
+        "This rate incorrectly transfers the entire 2.5 nmol/min androgen branch into cortisol, although only half reaches cortisol under the experimental conditions."
       ],
       "question_type": "calculation",
       "source_type": "original",
@@ -424,11 +424,11 @@
         "Persistent elevation of free cortisol caused by greater binding"
       ],
       "a": 2,
-      "x": "A rise in binding capacity initially reduces free hormone. HPA feedback adjusts secretion to restore the regulated free fraction while total concentration becomes higher.",
+      "x": "Core concept: Plasma cortisol circulates in free and protein-bound forms, notably bound to cortisol-binding globulin (CBG) and albumin. Total cortisol therefore depends on binding capacity as well as biologically available cortisol.\nMechanism: At initially unchanged total cortisol, an increase in CBG binding capacity reduces the unbound concentration. The fall in glucocorticoid feedback allows hypothalamic CRH and pituitary ACTH drive to increase secretion until free cortisol recovers. With more cortisol bound at equilibrium, total cortisol can be higher.\nWhy correct: The stem specifically describes a new steady state with free cortisol restored after an isolated binding-capacity change. Transiently increased ACTH explains how production adjusts to compensate.\nHigh-yield: Estrogen exposure can raise CBG and alter interpretation of total serum cortisol; binding-protein effects should be distinguished from excess free cortisol.\nExam trap: Do not equate a raised total cortisol concentration with chronically elevated tissue glucocorticoid exposure or permanent ACTH suppression.\nRevision takeaway: Increased binding initially lowers free cortisol; HPA feedback restores free cortisol while total cortisol may rise.",
       "w": [
-        "Aldosterone does not compensate for free glucocorticoid concentration.",
-        "Feedback reflects biologically available glucocorticoid exposure, not total concentration alone.",
-        "Greater binding initially reduces, rather than increases, free hormone at fixed total concentration."
+        "Aldosterone is a mineralocorticoid regulating renal sodium and potassium handling. It does not act as a substitute for cortisol bound to CBG.",
+        "ACTH feedback responds to biologically available glucocorticoid exposure, not merely measured total concentration; restored free cortisol need not cause chronic ACTH suppression.",
+        "At the initial fixed total cortisol, more available binding sites sequester cortisol and reduce free concentration, the opposite of this option's prediction."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -490,11 +490,11 @@
         "Compensatory insulin secretion in the presence of glucocorticoid-induced insulin resistance"
       ],
       "a": 3,
-      "x": "Excess glucocorticoids increase hepatic glucose production and reduce peripheral insulin sensitivity. Functional beta cells may compensate by increasing insulin secretion, but glucose can remain elevated.",
+      "x": "Core concept: Glucocorticoid excess disturbs glucose regulation at both liver and insulin-sensitive peripheral tissues. Plasma glucose can rise even when pancreatic insulin production is intact or compensatorily increased.\nMechanism: Glucocorticoid receptor signaling stimulates hepatic gluconeogenic capacity and antagonizes insulin-mediated glucose disposal in muscle and adipose tissue. Increased glucose stimulates functional pancreatic beta cells to augment insulin secretion, although this may not fully compensate for reduced tissue responsiveness.\nWhy correct: The combination of elevated glucose and elevated circulating insulin fits inadequate compensation for glucocorticoid-induced insulin resistance, not absolute inability to produce insulin.\nHigh-yield: Insulin resistance means diminished response at a given insulin concentration. Prolonged glucocorticoid exposure can raise the insulin requirement, and beta-cell compensation varies across individuals.\nExam trap: Hyperglycemia alone cannot distinguish insulin deficiency from insulin resistance; simultaneous insulin elevation supports impaired effectiveness rather than absolute secretory failure.\nRevision takeaway: Excess glucocorticoids increase glucose production and oppose insulin action; surviving beta cells can respond with compensatory hyperinsulinemia.",
       "w": [
-        "Enhanced sensitivity would tend to lower glucose for a given insulin concentration.",
-        "Insulin is elevated, so total beta-cell secretion failure is inconsistent.",
-        "Glucocorticoid-induced glucose production generally increases."
+        "Greater insulin sensitivity would increase peripheral glucose uptake at a given insulin concentration, tending to improve glycemic control rather than explain resistance.",
+        "Complete proinsulin production failure would impair endogenous insulin production, while elevated measured insulin in this stem indicates a functioning compensatory secretory response.",
+        "Reduced hepatic gluconeogenesis would reduce glucose appearance in blood. Excess glucocorticoids generally stimulate gluconeogenic capacity and contribute to the opposite finding."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -556,11 +556,11 @@
         "Increased steroidogenic enzyme expression and cortical cell mass"
       ],
       "a": 3,
-      "x": "ACTH stimulates short-term steroidogenic flux and has longer-term trophic effects on cortical growth and enzyme abundance. Increased cell mass requires longer exposure.",
+      "x": "Core concept: ACTH controls adrenal cortisol production both rapidly and through longer-term trophic effects that maintain the capacity of steroid-producing cortical tissue.\nMechanism: On a short timescale, ACTH activates melanocortin-2 receptors, cAMP signaling and protein kinase A, increasing cholesterol mobilization and delivery to mitochondrial steroidogenic enzymes. During sustained stimulation, altered transcription maintains cholesterol supply and steroidogenic enzyme abundance; cellular hypertrophy and hyperplasia can increase cortical mass.\nWhy correct: Increased enzyme expression coupled with increased cortical cell mass requires prolonged tissue adaptation and is consistent with chronic trophic stimulation, rather than an isolated acute signaling event.\nHigh-yield: Steroidogenic cells synthesize most steroid output on demand rather than release substantial preformed hormone from a secretory granule store.\nExam trap: Activation of a signaling enzyme or phosphorylation of an existing protein is not by itself evidence that tissue growth has occurred.\nRevision takeaway: ACTH acutely mobilizes substrate and activates signaling; persistent ACTH additionally supports steroidogenic machinery and cortical growth.",
       "w": [
-        "cAMP formation is an early signaling event.",
-        "Substrate mobilization can occur rapidly.",
-        "Protein phosphorylation is a rapid signaling mechanism, not evidence of increased tissue mass."
+        "Adenylyl cyclase activation rapidly raises cAMP following ACTH receptor stimulation, so its brief activation demonstrates acute signal transduction, not tissue growth.",
+        "Mobilizing esterified cholesterol stores supplies substrate for steroid synthesis over short timescales and can happen without increased enzyme abundance or cell mass.",
+        "Phosphorylation modifies the activity of pre-existing proteins quickly. It cannot alone demonstrate chronic changes in gene expression, hypertrophy or cell proliferation."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -622,11 +622,11 @@
         "Zona reticularis"
       ],
       "a": 2,
-      "x": "Reduced ACTH suppresses cortisol synthesis, while glomerulosa aldosterone production remains predominantly regulated by angiotensin II and plasma potassium.",
+      "x": "Core concept: The adrenal cortex contains three regions with distinct dominant steroid outputs. From outside inward, zona glomerulosa produces aldosterone, zona fasciculata produces cortisol, and zona reticularis produces adrenal androgens.\nMechanism: A glucocorticoid receptor agonist exerts negative feedback on hypothalamic-pituitary drive, reducing ACTH and therefore endogenous cortisol synthesis. The main aldosterone regulators are angiotensin II and extracellular potassium. Increased extracellular potassium depolarizes glomerulosa cells, promoting calcium-dependent aldosterone synthesis.\nWhy correct: The stated treatment suppresses ACTH but has negligible mineralocorticoid action. Potassium-dependent stimulation of the zona glomerulosa can therefore remain functional even while endogenous cortisol production declines.\nHigh-yield: ACTH may influence aldosterone transiently, but glomerulosa regulation is primarily through the renin-angiotensin and potassium signals.\nExam trap: Do not assume suppression of one adrenal cortical hormone causes equivalent suppression of every adrenal region; each zone has different physiological inputs.\nRevision takeaway: Fasciculata cortisol depends strongly on ACTH; glomerulosa aldosterone primarily follows angiotensin II and potassium.",
       "w": [
-        "Chromaffin secretion is neurally regulated and does not make aldosterone.",
-        "Fasciculata cortisol synthesis depends strongly on ACTH.",
-        "Adrenal androgen production is also ACTH responsive."
+        "Chromaffin cells are adrenal medullary cells. Their catecholamine release is regulated predominantly by sympathetic input, unlike potassium-dependent aldosterone synthesis in cortical glomerulosa cells.",
+        "The zona fasciculata primarily produces cortisol and depends strongly on ACTH; glucocorticoid negative feedback directly undermines its usual trophic and steroidogenic stimulation.",
+        "The zona reticularis produces adrenal androgens under substantial ACTH influence. It is not the principal potassium-responsive aldosterone-producing region of the cortex."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -688,11 +688,11 @@
         "Pregnenolone"
       ],
       "a": 2,
-      "x": "Granulosa cells require androgen substrate normally supplied by CYP17A1-expressing theca cells. Added androstenedione can be converted via estrone to estradiol in the FSH-stimulated granulosa compartment.",
+      "x": "Core concept: Ovarian follicular estradiol synthesis depends on cooperation between androgen-producing theca cells and aromatase-expressing granulosa cells, traditionally described as the two-cell, two-gonadotropin model.\nMechanism: LH promotes thecal androgen synthesis through steroidogenic enzymes including CYP17A1. Androstenedione passes into granulosa cells, where FSH-induced aromatase (CYP19A1) converts it to estrone. Granulosa 17β-hydroxysteroid dehydrogenase can then produce estradiol; testosterone can also serve as an alternative aromatase substrate.\nWhy correct: Removing theca cells removes endogenous androgen supply even though granulosa survival and aromatase activity remain intact. Providing androstenedione directly supplies the missing substrate and permits estrogen synthesis.\nHigh-yield: Theca and granulosa cells perform complementary biochemical reactions rather than independently completing the entire estrogen pathway.\nExam trap: Aromatase activity alone cannot generate estrogen without substrate; adding an upstream gonadotropin or steroid precursor does not bypass every missing enzyme.\nRevision takeaway: LH supports thecal androgen synthesis, while FSH supports granulosa aromatization of androgen into estrogen.",
       "w": [
-        "DHT is not efficiently aromatized into estrogen, unlike androstenedione or testosterone.",
-        "Early granulosa cells cannot replace the missing thecal androgen supply in response to LH alone.",
-        "Granulosa cells have limited CYP17A1 activity to generate androgen directly from pregnenolone."
+        "Dihydrotestosterone is a potent androgen but cannot undergo aromatase-mediated conversion into estrogen, and therefore cannot directly replenish the missing aromatizable substrate.",
+        "LH alone does not give granulosa cells the missing thecal capacity for CYP17A1-dependent androgen formation. In this culture, theca cells have been removed.",
+        "Pregnenolone is upstream of the missing androgen-producing reactions. Granulosa cells generally lack sufficient CYP17A1 activity to convert it directly into androgen substrate."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -754,11 +754,11 @@
         "Androstenedione"
       ],
       "a": 0,
-      "x": "DHT is a potent androgen formed by 5-alpha reduction of testosterone. This saturated product is not a substrate for aromatase-mediated estrogen formation.",
+      "x": "Core concept: Testosterone can be converted within tissues into two biologically distinct products: estradiol through aromatase and dihydrotestosterone (DHT) through the action of 5α-reductase.\nMechanism: Reduction of testosterone by 5α-reductase alters its A-ring structure, making DHT unsuitable as a substrate for aromatase. DHT activates the androgen receptor with high affinity, and its receptor complex is more stable than testosterone's.\nWhy correct: The assay requires both potent androgen receptor binding and inability to undergo direct aromatization. DHT satisfies these combined requirements, whereas testosterone and androstenedione are aromatizable androgen substrates and DHEA is a relatively weak precursor.\nHigh-yield: Conversion of testosterone to DHT amplifies androgen action in tissues such as the prostate and developing external genitalia.\nExam trap: High androgen receptor potency does not automatically imply resistance to aromatase; steroid structure determines whether aromatase can produce an estrogen.\nRevision takeaway: Testosterone can become either estradiol or DHT, but DHT cannot be directly aromatized into estrogen.",
       "w": [
-        "Testosterone can be aromatized into estradiol.",
-        "DHEA is a weak precursor that can be metabolized towards aromatizable androgens.",
-        "Androstenedione is a precursor for estrone via aromatase."
+        "Testosterone is an androgen receptor agonist, but aromatase can directly convert it to estradiol. It therefore does not meet the second requirement.",
+        "DHEA is a relatively weak androgen precursor and may undergo metabolism toward more potent or aromatizable androgens rather than exhibiting DHT's combined properties.",
+        "Androstenedione is an aromatase substrate that can be converted directly into estrone; it therefore fails the requested condition of non-aromatizability."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -820,11 +820,11 @@
         "Increased estradiol-induced regression of the Müllerian structures"
       ],
       "a": 0,
-      "x": "AMH-dependent Müllerian regression is separable from androgen receptor-dependent masculinization. Retained testes can secrete AMH even when androgen signaling is ineffective.",
+      "x": "Core concept: Fetal testicular differentiation produces separate signals for duct development and external genital differentiation. Sertoli cells secrete anti-Müllerian hormone (AMH); Leydig cells synthesize testosterone, which can be converted to dihydrotestosterone (DHT).\nMechanism: AMH acts through its own receptor on Müllerian duct-associated tissues, causing regression independently of the androgen receptor. An impaired androgen receptor prevents target tissues from responding appropriately to testosterone and DHT, despite intact ovarian-independent testicular hormone production.\nWhy correct: A 46,XY individual with functioning testes, female external appearance, and absent uterus is consistent with complete androgen insensitivity. Intact fetal AMH signaling explains Müllerian regression even when androgen-dependent masculinization fails.\nHigh-yield: Pubertal breast development in complete androgen insensitivity results partly from aromatization of circulating testosterone to estradiol. The uterine absence is an embryological effect, not a consequence of pubertal estrogens.\nExam trap: Do not assume absent uterus proves normal androgen action. AMH-dependent duct regression and DHT-dependent external masculinization are separate developmental mechanisms.\nRevision takeaway: AMH removes Müllerian structures; DHT masculinizes external genitalia through androgen receptors.",
       "w": [
-        "DHT signals primarily through androgen receptors, not progesterone receptors.",
-        "This does not explain measurable testosterone with preserved Müllerian regression.",
-        "Estradiol does not mediate their fetal regression."
+        "DHT activates androgen receptors rather than progesterone receptors; resistance to androgen action explains absent masculinization, not AMH-dependent Müllerian regression.",
+        "Leydig cell failure could reduce testosterone production, but this stem explicitly reports preserved testosterone and confirms receptor resistance rather than defective hormone synthesis.",
+        "Estradiol can promote breast development at puberty, but Müllerian duct regression in fetal XY development is driven by Sertoli-derived AMH."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -886,11 +886,11 @@
         "Aromatase cleavage of the 19-methyl carbon"
       ],
       "a": 1,
-      "x": "Estrone has a 17-keto group; its reduction forms estradiol, a more potent endogenous estrogen, without changing carbon number or the aromatic A ring.",
+      "x": "Core concept: Estrone (E1) and estradiol (E2) are eighteen-carbon estrogens with aromatic A rings. Estrone has a ketone group at carbon 17, whereas estradiol has a hydroxyl group in the 17β position.\nMechanism: Reductive 17β-hydroxysteroid dehydrogenase, especially HSD17B1 in ovarian granulosa cells, converts the C17 carbonyl of estrone into a hydroxyl group. The conversion changes oxidation state without removing carbon atoms or disturbing the aromatic ring.\nWhy correct: The experiment starts with an estrogen that already possesses an aromatic A ring. Reducing its C17 carbonyl gives the more potent estrogen estradiol and preserves its C18 skeleton.\nHigh-yield: Aromatase converts C19 androgen precursors into C18 estrogens. The subsequent estrone-to-estradiol step involves 17β-hydroxysteroid dehydrogenase, not aromatase.\nExam trap: Different 17β-HSD isoforms favor opposing directions; the reductive isoform activates estrone, while an oxidative isoform can reverse that reaction.\nRevision takeaway: Estrone to estradiol is C17 reduction; androgen to estrogen is aromatization.",
       "w": [
-        "Progesterone is a C21 steroid and cannot be regenerated via this conversion.",
-        "DHT formation is an androgen pathway and does not preserve an estrogen ring.",
-        "Estrone is already a C18 aromatized steroid."
+        "CYP17A1 catalyzes hydroxylase and lyase reactions on steroid precursors, not conversion of aromatic C18 estrone into C21 progesterone.",
+        "5α-reductase converts testosterone to dihydrotestosterone by reducing the A-ring double bond; this androgen pathway does not yield estradiol from estrone.",
+        "Aromatase removes the C19 methyl group from an androgen precursor, whereas estrone is already an aromatic C18 molecule."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -952,11 +952,11 @@
         "Aromatization is downstream of testosterone synthesis, not essential for the initial steroidogenic reactions"
       ],
       "a": 3,
-      "x": "Leydig cells synthesize testosterone through several upstream enzymes; aromatase converts some androgen substrate to estrogen and is not required to manufacture testosterone.",
+      "x": "Core concept: Leydig cells synthesize androgens from cholesterol under LH stimulation. Estrogen production is a related downstream pathway that converts selected androgen substrates into estrogens.\nMechanism: LH activates Leydig-cell LHCGR and cAMP-dependent signaling, supporting cholesterol transfer into mitochondria. CYP11A1 converts cholesterol to pregnenolone; subsequent steroidogenic enzymes generate androgen precursors and testosterone. Aromatase converts testosterone to estradiol, and androstenedione to estrone.\nWhy correct: Inhibition of aromatase directly limits synthesis of estradiol without blocking the preceding reactions that form testosterone. The reduced estradiol but largely maintained testosterone in culture is therefore physiologically coherent.\nHigh-yield: The initial rate-limiting acute cholesterol transfer step involves StAR, whereas CYP11A1 catalyzes cholesterol side-chain cleavage. CYP19A1 is aromatase and operates later in the pathway.\nExam trap: Do not confuse a downstream product with an obligatory intermediate. Testosterone can be produced without first synthesizing estradiol.\nRevision takeaway: LH supports steroidogenesis; aromatase diverts androgen substrates into estrogen production.",
       "w": [
-        "That step is CYP11A1 dependent.",
-        "Estradiol is a downstream steroid product, not an obligatory precursor of testosterone.",
-        "The enzyme converts steroids; its inhibition does not inherently remove LH receptor expression."
+        "Pregnenolone is synthesized from cholesterol by CYP11A1 in mitochondria; aromatase acts downstream on C19 androgen substrates rather than cholesterol.",
+        "Androgen synthesis proceeds through pregnenolone and androgen precursors; estradiol is downstream of testosterone, not a necessary upstream intermediate.",
+        "Aromatase inhibition targets the steroid-converting enzyme CYP19A1, not the LH receptor; preserved testosterone output supports intact LH-driven synthesis."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1018,11 +1018,11 @@
         "It converts DHEA into aldosterone"
       ],
       "a": 1,
-      "x": "DHEA-S is abundant and relatively long-lived; sulfate removal can regenerate precursor DHEA for local conversion to active androgens or estrogens.",
+      "x": "Core concept: Sulfation alters a steroid's physicochemical properties and can provide a relatively inactive precursor pool for tissue-specific steroid hormone generation. DHEA sulfate (DHEAS) is such a conjugated steroid.\nMechanism: Addition of sulfate to DHEA creates a highly polar molecule that does not function as a potent direct androgen receptor agonist. Steroid sulfatase can remove the sulfate group in tissues, allowing DHEA to enter pathways that produce more active androgens or estrogens.\nWhy correct: The stem describes a sulfate conjugate, not conversion into a stronger androgen through a reductive enzyme. Its major significance is access to a precursor reservoir rather than increased direct androgen receptor activation.\nHigh-yield: Steroid sulfate conjugates can require transporter-mediated entry into cells. Local sulfatase expression and other steroid-converting enzymes determine their capacity for intracrine action.\nExam trap: Distinguish a circulating precursor concentration from biological potency at the androgen receptor. DHEAS is not equivalent to testosterone or DHT.\nRevision takeaway: Sulfation stores precursor potential; desulfation and further conversion enable biological steroid action.",
       "w": [
-        "DHEA-S is not a strong direct androgen receptor agonist.",
-        "Sulfation adds sulfate without performing aromatization or estrogen synthesis.",
-        "DHEA is a C19 steroid and cannot be converted to the C21 aldosterone pathway simply by sulfation."
+        "DHT is a potent direct androgen receptor agonist; sulfated DHEA is largely a precursor rather than a DHT-like receptor activator.",
+        "Aromatization generates estrogens from suitable androgen substrates; addition of sulfate alone does not change DHEA into the estrogen estriol.",
+        "Aldosterone belongs to the mineralocorticoid steroidogenic pathway; sulfation of DHEA neither creates its structure nor confers mineralocorticoid receptor activity."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1084,11 +1084,11 @@
         "Activation of the insulin receptor intrinsic tyrosine kinase"
       ],
       "a": 2,
-      "x": "Classical estrogen signaling involves ligand-activated ERs that regulate gene expression at estrogen-responsive sites through DNA interactions and co-regulators.",
+      "x": "Core concept: Classical estrogen signaling uses intracellular estrogen receptors that act as ligand-regulated transcription factors. The location of an estrogen-responsive regulatory DNA sequence can determine a gene's transcriptional response.\nMechanism: Estradiol binds estrogen receptor alpha or beta, enabling receptor conformational changes, dimerization, and recruitment of transcriptional coregulators. The activated complex recognizes estrogen response elements or acts through other DNA-bound transcription factors to modify transcription.\nWhy correct: The reporter responds only when its specified regulatory element is present. This dependence points to receptor-mediated recognition of a DNA element and subsequent transcriptional activation, rather than a direct effect on ribosomes.\nHigh-yield: Both nuclear ER signaling and rapid membrane-associated signaling are possible. A reporter gene requiring a DNA response element specifically illustrates the genomic pathway.\nExam trap: Estradiol itself is not a sequence-specific DNA-binding protein; the receptor's DNA-binding domain confers recognition of its response element.\nRevision takeaway: Ligand binds receptor; activated receptor recruits transcription machinery at regulatory DNA.",
       "w": [
-        "Estradiol normally acts through receptor proteins, not direct sequence-specific DNA binding.",
-        "The reporter changes at transcription and requires a DNA response element.",
-        "Insulin receptor signaling is a distinct peptide-hormone pathway."
+        "Estradiol alone is not a sequence-specific transcription factor; its DNA-sequence dependence is mediated by receptor interactions and transcriptional coregulators.",
+        "Ribosomal RNA participates in translation of messenger RNA, but cannot explain why transcription depends on an upstream DNA response element.",
+        "The insulin receptor is a receptor tyrosine kinase; the estrogen receptor classically regulates transcription via binding to regulatory DNA."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1150,11 +1150,11 @@
         "Transdermal estradiol is structurally incapable of estrogen receptor binding"
       ],
       "a": 0,
-      "x": "Orally absorbed estradiol enters the portal circulation before reaching the systemic circulation, producing relatively stronger hepatic protein effects than transdermal administration even with comparable systemic estrogen exposure.",
+      "x": "Core concept: Drug delivery route affects the exposure of organs before a hormone reaches the systemic circulation. Orally absorbed estradiol reaches the liver through the portal circulation; transdermal estradiol preferentially enters systemic blood first.\nMechanism: Oral delivery produces substantial hepatic first-pass exposure, allowing liver estrogen receptors to stimulate synthesis of binding proteins. Transdermal delivery can achieve similar systemic hormone exposure while avoiding this initial portal concentration peak.\nWhy correct: The stronger hepatic protein response with oral estradiol despite comparable systemic exposure is explained by greater initial exposure of hepatocytes, not by an intrinsically different estrogen receptor affinity.\nHigh-yield: Oral estrogen typically has larger effects on hepatic production of sex hormone-binding globulin, thyroxine-binding globulin and cortisol-binding globulin than transdermal estrogen.\nExam trap: Bypassing initial hepatic first-pass metabolism does not mean the transdermal hormone never enters the liver; subsequent systemic circulation still delivers estradiol to hepatocytes.\nRevision takeaway: Similar systemic exposure does not guarantee equal first-pass hepatic exposure.",
       "w": [
-        "Both routes ultimately reach systemic circulation and the liver.",
-        "Oral absorption into portal blood gives the liver early exposure.",
-        "The route does not inherently destroy the molecule's receptor activity."
+        "Both administration routes can deliver estradiol to the liver through systemic circulation, but oral delivery adds substantial initial portal exposure.",
+        "Orally absorbed estradiol enters the portal circulation and undergoes substantial first-pass hepatic metabolism before subsequently reaching the systemic circulation.",
+        "Transdermal estradiol retains the same hormone structure and estrogen receptor activity; its delivery route, not receptor incapacity, changes exposure."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1216,11 +1216,11 @@
         "Rising progesterone from the mature corpus luteum"
       ],
       "a": 0,
-      "x": "Estrogen promotes watery, stretchy cervical mucus suitable for sperm passage. Progesterone after ovulation makes mucus thicker and less favorable for penetration.",
+      "x": "Core concept: Cervical gland secretion changes across the menstrual cycle in response to ovarian steroid concentrations. During the preovulatory estrogen-dominant phase, cervical mucus is typically abundant, transparent and stretchable.\nMechanism: Rising estradiol from the developing dominant follicle promotes a hydrated cervical secretion with reduced viscosity, facilitating sperm movement. The mucus can show increased spinnbarkeit, meaning stretchability, and a ferning pattern when dried on a slide.\nWhy correct: The change to clear, copious and highly stretchable mucus immediately before ovulation is characteristic of the late follicular estrogen effect rather than progesterone-dominant luteal physiology.\nHigh-yield: After ovulation, progesterone makes cervical mucus more opaque, thicker and less abundant. These are distinct from estrogen's preovulatory changes.\nExam trap: Prolactin regulates lactation and can suppress reproductive axis function when elevated; it is not the main cyclic secretory stimulus responsible for this characteristic mucus change.\nRevision takeaway: Estradiol produces sperm-permissive wet mucus; progesterone favors thicker postovulatory mucus.",
       "w": [
-        "Prolactin is not the principal regulator of normal periovulatory cervical mucus.",
-        "Low estrogen does not produce the marked periovulatory mucus pattern.",
-        "This produces thicker mucus, the opposite of the observation."
+        "Prolactin mainly promotes milk production and affects the hypothalamic-pituitary-gonadal axis; nipple stimulation does not explain the normal preovulatory mucus pattern.",
+        "Falling estrogen late in the preceding cycle does not generate the estrogenized mucus associated with rising estradiol before ovulation.",
+        "Corpus luteum progesterone rises after ovulation and promotes thick, scant cervical mucus, the opposite of the appearance in the stem."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -1282,11 +1282,11 @@
         "RANKL-mediated osteoclast differentiation"
       ],
       "a": 3,
-      "x": "Osteoprotegerin acts as a decoy for RANKL, which otherwise activates RANK on osteoclast precursors. Estrogen deficiency favors bone resorption through altered regulation of this pathway and other inflammatory signals.",
+      "x": "Core concept: Bone remodeling depends on osteoblast-lineage signaling to osteoclast precursors. The receptor activator of nuclear factor kappa B ligand (RANKL) pathway is essential for osteoclast differentiation.\nMechanism: Osteoblast-lineage and stromal cells produce RANKL, which binds RANK on myeloid osteoclast precursors and promotes their differentiation. Osteoprotegerin (OPG) binds RANKL as a soluble decoy receptor, preventing interaction with RANK. Reduced estrogen signaling can favor osteoclastogenesis by altering this regulatory balance and inflammatory mediators.\nWhy correct: The decoy reverses the increased differentiation of precursors, identifying a ligand that ordinarily stimulates osteoclast formation through a membrane receptor. RANKL is the expected target of OPG.\nHigh-yield: Increased RANKL relative to effective OPG enhances bone resorption; estrogen normally restrains osteoclast activity through several interrelated mechanisms.\nExam trap: RANK is the cellular receptor, RANKL is the stimulating ligand, and OPG neutralizes that ligand; these are distinct components.\nRevision takeaway: The OPG decoy intercepts RANKL, decreasing RANK-driven osteoclast differentiation.",
       "w": [
-        "Mineralocorticoid receptor blockade does not account for an OPG-like RANKL decoy response.",
-        "The culture measures osteoclast differentiation and RANKL signaling, not a renal response.",
-        "Calcitonin principally inhibits osteoclast activity, not osteoblast production via this decoy mechanism."
+        "Aldosterone chiefly regulates renal sodium and potassium transport and is not the recognized ligand bound by the osteoprotegerin decoy receptor.",
+        "PTH can promote osteoclastogenesis indirectly through bone-cell RANKL expression, but renal PTH receptors are not the target of this decoy.",
+        "Calcitonin can inhibit mature osteoclast resorption; it is not the ligand responsible for RANK-dependent differentiation neutralized by osteoprotegerin."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1348,11 +1348,11 @@
         "Markedly increased progesterone-induced cervical gland secretion"
       ],
       "a": 1,
-      "x": "Estrogen supports epithelial maturation and glycogen availability. Lactobacilli-associated metabolism helps maintain an acidic vaginal environment, which commonly becomes less acidic when estrogen is low.",
+      "x": "Core concept: Vaginal epithelium and its local microbial environment are influenced by estrogen. Estradiol supports maturation of the stratified squamous epithelium and glycogen accumulation in superficial cells.\nMechanism: Glycogen released from shedding epithelial cells can be broken down into substrates used by vaginal bacteria, including lactobacilli, to generate lactic acid. With hypoestrogenism, epithelial thinning and reduced glycogen availability often diminish this acidifying pathway, allowing vaginal pH to rise.\nWhy correct: The patient has the characteristic epithelial changes of low estrogen. Reduced glycogen substrate is consistent with decreased support for lactobacilli and less lactic acid production, leading to a tendency toward higher pH.\nHigh-yield: The estrogen-dependent acidic environment usually helps resist colonization by some pathogens; vaginal atrophy alters both the epithelial barrier and microbial ecology.\nExam trap: Elevated vaginal pH is not diagnostic of one specific disease; age, infection and other factors also influence pH.\nRevision takeaway: Less estrogen causes less epithelial glycogen, diminished acidification and higher vaginal pH.",
       "w": [
-        "The stated epithelium is thin and lacks normal superficial maturation.",
-        "This would fit enhanced rather than reduced estrogenic epithelial maturation.",
-        "Progesterone changes cervical mucus but does not explain vaginal epithelial atrophy."
+        "Hypoestrogenism decreases maturation and thickness of vaginal epithelium rather than causing an increasingly thick, glycogen-rich, cornified superficial epithelial layer.",
+        "Reduced superficial epithelial glycogen means less available substrate for acid-producing bacteria; greater glycogen-driven lactate generation is the opposite expected direction.",
+        "The postmenopausal state lacks robust cyclic corpus luteum progesterone secretion; increased cervical gland secretion is not the principal consequence here."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -1414,11 +1414,11 @@
         "Estradiol acts exclusively by directly opening vascular potassium channels without receptors"
       ],
       "a": 1,
-      "x": "Estrogen can activate membrane-associated signaling pathways, including endothelial nitric oxide signaling, on short time scales. Classical nuclear receptor regulation accounts for slower gene-expression effects.",
+      "x": "Core concept: Estrogens can signal via classical nuclear receptors and rapid extranuclear mechanisms. Signaling speed and dependence on transcription can distinguish these modes in experimental preparations.\nMechanism: Membrane-associated estrogen receptors can activate kinase pathways that stimulate existing endothelial nitric oxide synthase, increasing nitric oxide availability and causing rapid vascular smooth muscle relaxation. Nuclear estrogen receptor signaling can alter expression of endothelial genes over longer intervals.\nWhy correct: Vasodilation persists despite inhibition of new RNA synthesis, so it can result from rapid modification of pre-existing signaling proteins. Delayed transcriptional effects are compatible with a separate genomic receptor-mediated pathway.\nHigh-yield: Membrane-associated classical estrogen receptors and GPER can mediate rapid responses in certain tissues; the exact receptor and pathway depend on experimental context.\nExam trap: A non-genomic action is not synonymous with receptor-independent action. Rapid receptor signaling can use second messengers and protein phosphorylation without new transcription.\nRevision takeaway: Rapid estrogen responses can modify existing proteins; slower nuclear responses can change gene expression.",
       "w": [
-        "Differing kinetics do not imply lack of receptor mediation.",
-        "This cannot explain the preserved immediate response with RNA synthesis blocked.",
-        "Estrogen has multiple receptor-dependent genomic and non-genomic mechanisms."
+        "Fast signaling may still require membrane-associated estrogen receptors, and delayed transcriptional responses may require nuclear receptor activation; receptor independence is not implied.",
+        "The initial vasodilation can occur through modification of proteins already present, so new protein synthesis is not obligatory for every estrogen effect.",
+        "Potassium-channel modulation may contribute in some vascular settings, but exclusive direct channel action cannot explain receptor-linked signaling and delayed transcriptional changes."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -1480,11 +1480,11 @@
         "Estrogen's pituitary negative feedback prohibits all local ovarian actions"
       ],
       "a": 2,
-      "x": "Estradiol acts within the follicle as well as systemically. It can synergize with FSH during granulosa development, even while circulating estrogen participates in endocrine feedback.",
+      "x": "Core concept: Developing ovarian follicles rely on gonadotropins and intraovarian signals acting together. Granulosa cells are responsive to FSH, and local estradiol can modify follicular growth and responsiveness.\nMechanism: In the two-cell, two-gonadotropin model, LH stimulates theca cells to produce androgen substrates. FSH stimulates granulosa cells to express aromatase and convert these substrates into estrogens. Locally synthesized estradiol can support granulosa-cell function and maturation in concert with FSH.\nWhy correct: The cultured cells proliferate and acquire greater aromatase competence when estradiol is added alongside FSH. This demonstrates that local steroid actions can cooperate with gonadotropin signaling in the developing follicle.\nHigh-yield: Follicular maturation is controlled by pituitary hormones and local paracrine and autocrine factors. Granulosa-cell aromatase is an important enzyme responding to FSH.\nExam trap: Negative feedback at the hypothalamus and pituitary does not exclude supportive local effects of estradiol within ovarian follicles.\nRevision takeaway: Local ovarian estradiol reinforces follicular development in cooperation with FSH.",
       "w": [
-        "Estradiol is a steroid produced mainly by ovarian follicles during this phase.",
-        "Gonadotropins remain important for normal antral follicular maturation.",
-        "A systemic feedback effect does not eliminate local follicular responses."
+        "Estradiol is a steroid formed within gonadal and other tissues; FSH is a glycoprotein hormone secreted by anterior pituitary gonadotrophs.",
+        "Antral follicular development remains responsive to gonadotropin signaling; the experiment explicitly demonstrates enhanced responses in cells exposed to FSH alongside estradiol.",
+        "Systemic estradiol feedback on pituitary gonadotropins and its local actions within granulosa cells involve different anatomical sites and can coexist."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1546,11 +1546,11 @@
         "Progesterone withdrawal causes an immediate new LH surge independent of FSH"
       ],
       "a": 2,
-      "x": "Corpus luteum regression reduces progesterone, estradiol and inhibin A feedback. Increased FSH drives the next cohort, making recruitment partly overlap the luteal-to-follicular transition.",
+      "x": "Core concept: Transition from the luteal to early follicular phase is driven by changing feedback from the involuting corpus luteum. The next cohort of antral follicles begins gonadotropin-dependent growth before menstrual bleeding ends.\nMechanism: Corpus luteum regression reduces progesterone, estradiol and inhibin A. Loss of steroid and inhibin feedback permits pituitary FSH to increase. FSH supports survival and growth of responsive antral follicles and stimulates granulosa-cell aromatase, leading to emerging follicular estradiol and inhibin B secretion.\nWhy correct: The study shows declining luteal hormones followed by an increase in FSH, matching the release of ovarian negative feedback that enables recruitment of a new follicular cohort.\nHigh-yield: The late luteal FSH rise precedes the selection of a dominant follicle; subsequent estradiol and inhibin B tend to suppress circulating FSH.\nExam trap: Inhibin A and B inhibit FSH rather than stimulate it. An LH surge normally requires the sustained positive-feedback effect of preovulatory estradiol.\nRevision takeaway: Luteal regression reduces feedback, allowing FSH to recruit the next antral cohort.",
       "w": [
-        "Follicle recruitment depends on the early FSH rise.",
-        "Inhibin A preferentially restrains FSH and is declining in the stem.",
-        "The ovulatory LH surge normally occurs after follicular development and sustained high estradiol."
+        "FSH does not wait for dominant follicle selection; its late luteal and early follicular rise supports growth of the cohort from which selection occurs.",
+        "Inhibin A provides negative feedback preferentially on FSH; falling rather than rising inhibin allows reduced restraint of FSH secretion.",
+        "Progesterone withdrawal facilitates cycling and loss of negative feedback, but the next LH surge depends on maturation of an estrogen-producing follicle."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1612,11 +1612,11 @@
         "A constant dose of any GnRH pattern always gives identical responses"
       ],
       "a": 0,
-      "x": "Gonadotrophs decode GnRH pulse frequency and amplitude; faster frequencies generally favor LH relative to FSH, while slower pulses favor FSH production. Steroid feedback modifies these responses in vivo.",
+      "x": "Core concept: Hypothalamic GnRH reaches anterior pituitary gonadotrophs through the hypophyseal portal circulation. It is normally released in pulses, so the interval between pulses conveys information in addition to hormone concentration.\nMechanism: Repeated GnRH receptor stimulation regulates intracellular signaling and gonadotropin subunit expression. Relatively fast pulses generally favor LH production, whereas slower pulses favor FSH. Steroid feedback also influences this response in vivo.\nWhy correct: Ovarian steroid feedback is experimentally held constant. The altered LH-to-FSH response therefore demonstrates that gonadotrophs decode the temporal pattern of the GnRH signal.\nHigh-yield: LH and FSH share an alpha subunit but have distinct beta subunits that confer different receptor specificity. Inhibins and ovarian steroids further regulate their secretion.\nExam trap: Continuous GnRH exposure is not physiologically equivalent to pulses; prolonged continuous agonist exposure can desensitize gonadotrophs.\nRevision takeaway: Faster GnRH pulses favor LH, slower pulses favor FSH, with hormonal context modifying the response.",
       "w": [
-        "GnRH primarily acts on anterior pituitary gonadotrophs.",
-        "They share an alpha subunit but have distinct beta subunits and are secreted by gonadotrophs.",
-        "Pulse timing is biologically important beyond the total delivered quantity."
+        "GnRH is normally delivered through the portal circulation to anterior pituitary gonadotrophs; LH and FSH then act on ovarian targets.",
+        "The common structural component is the alpha subunit. The distinct beta subunits distinguish LH and FSH and provide receptor specificity.",
+        "The timing of GnRH pulses alters gonadotropin expression and output even when other hormones are held constant; total dose alone is insufficient."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1678,11 +1678,11 @@
         "Stimulation of LH surges independent of estradiol"
       ],
       "a": 2,
-      "x": "Both inhibins contribute to regulation of gonadotroph FSH synthesis and secretion. Their phase-dependent profiles help shape the cyclical gonadotropin response.",
+      "x": "Core concept: Inhibin A and inhibin B are ovarian glycoprotein hormones that provide feedback to the anterior pituitary, principally regulating FSH output. Their concentrations change as follicles grow and the corpus luteum develops.\nMechanism: Inhibin opposes activin-mediated stimulation of FSH synthesis and secretion from gonadotrophs. Inhibin B is especially prominent during the follicular phase, whereas inhibin A predominates during the luteal phase.\nWhy correct: The two peptides have distinct patterns of secretion but both contribute to suppression of FSH. The experimental difference in timing does not change their shared direction of feedback.\nHigh-yield: Declining ovarian feedback at the end of the luteal phase allows FSH to rise and helps recruit follicles for the following cycle.\nExam trap: Inhibin is not equivalent to estradiol; sustained preovulatory estradiol positive feedback participates in generating the LH surge, whereas inhibin primarily restrains FSH.\nRevision takeaway: B predominates before ovulation and A afterward; both preferentially inhibit pituitary FSH.",
       "w": [
-        "Oxytocin is released from the posterior pituitary and is not their major feedback target.",
-        "The inhibin feedback target here is reproductive gonadotroph function.",
-        "Inhibins mainly restrain FSH rather than trigger the LH surge."
+        "Oxytocin is produced by hypothalamic neurons and released through the posterior pituitary; this is not the major target of ovarian inhibins.",
+        "The adrenal axis involves CRH, ACTH and cortisol. Inhibin does not suppress cortisol by competing for adrenal ACTH receptors.",
+        "The LH surge is linked to sustained estradiol positive feedback; inhibin chiefly restrains FSH rather than independently stimulating an LH surge."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1744,11 +1744,11 @@
         "Activation of adenylyl cyclase directly inhibits PDE3A"
       ],
       "a": 0,
-      "x": "Reduced cGMP relieves inhibition of oocyte PDE3A, allowing cAMP hydrolysis and loss of the PKA-dependent arrest-maintaining signal. Meiotic maturation can then proceed.",
+      "x": "Core concept: Fully grown mammalian follicular oocytes remain arrested in meiotic prophase I. Elevated intracellular cAMP and protein kinase A activity maintain this state until a periovulatory signal permits progression.\nMechanism: In the mouse model, cGMP made by follicular somatic cells enters the oocyte through gap junctions and suppresses the cAMP-hydrolyzing enzyme PDE3A. LH stimulation of somatic cells lowers oocyte cGMP, relieving that inhibition. PDE3A then lowers oocyte cAMP and PKA activity.\nWhy correct: The stem explicitly describes a decline in cGMP. The removal of PDE3A inhibition increases cAMP breakdown, thereby releasing the arrest-maintaining signal.\nHigh-yield: LH responses in granulosa cells and oocytes differ by compartment. The somatic-cell signaling cascade ultimately produces a decline in oocyte cAMP.\nExam trap: Inhibiting PDE3A would have the opposite effect, preserving the high cAMP concentration that maintains meiotic arrest.\nRevision takeaway: LH lowers oocyte cGMP; PDE3A activity increases, cAMP and PKA decrease, and meiosis resumes.",
       "w": [
-        "The premise states that cGMP inhibits PDE3A-mediated cAMP breakdown, not activates it.",
-        "High cAMP maintains rather than relieves meiotic arrest in this model.",
-        "A further cAMP increase would support the arrest state."
+        "Persistently high cGMP inhibits oocyte PDE3A in this model, preserving cAMP instead of increasing its breakdown and releasing meiotic arrest.",
+        "PDE3A inhibition would raise oocyte cAMP, but high cAMP preserves meiotic arrest, so this is opposite to the required change.",
+        "Adenylyl cyclase synthesizes cAMP; the key disinhibition comes from loss of cGMP rather than direct inhibition of PDE3A by adenylyl cyclase."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1810,11 +1810,11 @@
         "Maintenance of the secretory state indefinitely despite withdrawal"
       ],
       "a": 0,
-      "x": "Withdrawal of luteal progesterone initiates molecular events leading to menstruation, including inflammatory signaling and matrix metalloproteinase activity. The functional layer is selectively destabilized.",
+      "x": "Core concept: Estrogen stimulates endometrial proliferation and progesterone promotes differentiation into a secretory lining after ovulation. When pregnancy does not occur, progesterone withdrawal from the primed endometrium is a central trigger for menstruation.\nMechanism: Loss of progesterone signaling activates inflammatory mediators, prostaglandins and local matrix-remodeling pathways. Matrix metalloproteinases contribute to breakdown of the functional layer, while the basal layer supports subsequent regeneration.\nWhy correct: The experiment isolates progesterone withdrawal by maintaining estradiol exposure. Local inflammation and matrix remodeling are the directly relevant responses to withdrawal from the previously primed tissue.\nHigh-yield: Menstrual shedding is an active, regulated local process, distinct from the earlier estrogen-driven proliferative phase and progesterone-supported secretory differentiation.\nExam trap: Ovulation is an ovarian event and cannot occur in isolated endometrial tissue. Menstruation is also not simply a passive cessation of hormone exposure.\nRevision takeaway: Estrogen builds the lining, progesterone differentiates it, and progesterone withdrawal initiates menstrual tissue breakdown.",
       "w": [
-        "Progesterone withdrawal does not generate embryonic cell lineages.",
-        "Ovulation is an ovarian event requiring follicular and endocrine mechanisms.",
-        "Sustained progesterone action is needed to maintain luteal endometrial differentiation."
+        "Fetal trophoblast derives from the early embryo rather than maternal endometrial cells; progesterone withdrawal does not create this embryonic lineage.",
+        "Ovulation requires a mature ovarian follicle responding to the periovulatory LH signal; endometrial organ culture cannot reproduce follicular rupture.",
+        "Maintaining luteal secretory differentiation requires progesterone support. Its withdrawal activates remodeling and inflammatory processes rather than indefinitely maintaining the secretory tissue state."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1876,11 +1876,11 @@
         "hCG directly activates the progesterone receptor in the nucleus"
       ],
       "a": 2,
-      "x": "LH and hCG are structurally related glycoproteins sharing the LHCGR. hCG-mediated luteal rescue in early pregnancy uses this receptor, though its pharmacokinetics and signaling dynamics differ from LH.",
+      "x": "Core concept: LH and human chorionic gonadotropin (hCG) are related glycoprotein gonadotropins that act through the LH/chorionic gonadotropin receptor (LHCGR) on ovarian steroidogenic cells.\nMechanism: Ligand binding stimulates Gs–adenylyl cyclase–cAMP–protein kinase A signaling, supporting steroidogenesis and progesterone production. LH supports luteal activity during the normal cycle; pregnancy-derived hCG acts through LHCGR to sustain the early corpus luteum.\nWhy correct: The preparation responds to both ligands with cAMP production and progesterone synthesis. Their common receptor accounts for this shared direct effect, while slower hCG clearance explains a longer-lasting stimulus in the model.\nHigh-yield: Shared receptor binding does not mean identical pharmacological or signaling behavior. The hormones differ in beta-subunit structure, glycosylation and kinetics.\nExam trap: hCG is a signaling glycoprotein, not progesterone or its precursor, and does not act through nuclear progesterone receptors.\nRevision takeaway: LH and hCG share LHCGR, which activates cAMP signaling to support luteal progesterone production.",
       "w": [
-        "hCG is a gonadotropin that stimulates steroidogenesis rather than a steroid precursor.",
-        "Their principal shared luteal target is the LH receptor, not FSHR.",
-        "hCG is a peptide hormone acting through a cell-surface receptor, not a steroid receptor."
+        "hCG is a glycoprotein signal, not a steroid precursor. Cholesterol is converted through enzymatic intermediates to progesterone within steroidogenic cells.",
+        "FSH is primarily mediated by the FSH receptor; LH and hCG instead share the LH/chorionic gonadotropin receptor on luteal cells.",
+        "The progesterone receptor responds to progesterone itself; hCG acts through its membrane receptor and stimulates the synthesis of progesterone indirectly."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1942,11 +1942,11 @@
         "Complete absence of follicular fluid pressure and local cellular changes"
       ],
       "a": 2,
-      "x": "The ovulatory cascade involves inflammatory-like local changes, proteases and prostaglandins that facilitate follicular rupture and oocyte release. Systemic feedback initiates endocrine events but is not the immediate wall-remodeling mechanism.",
+      "x": "Core concept: Ovulation is the release of the cumulus-oocyte complex from a mature follicle after coordinated endocrine, biochemical and mechanical changes. The LH surge initiates the periovulatory cascade.\nMechanism: LH induces local prostaglandin signaling and expression or activation of proteolytic systems including matrix metalloproteinases. Degradation and remodeling of extracellular matrix components weaken the follicular wall, particularly near its apex; mechanical changes also contribute to rupture.\nWhy correct: The question asks about the local process that reduces wall strength. Proteolytic and prostaglandin signaling mechanisms are directly involved, unlike an unrelated systemic renal response.\nHigh-yield: The LH surge coordinates multiple processes including meiotic maturation, expansion of the cumulus, follicular rupture and luteinization. These processes have different local downstream pathways.\nExam trap: The LH surge initiates the event but does not itself digest the extracellular matrix; pressure alone is an incomplete explanation.\nRevision takeaway: LH triggers local prostaglandins and proteases, producing matrix remodeling that permits follicular rupture.",
       "w": [
-        "Renin regulation does not rupture ovarian follicles.",
-        "Rupture requires coordinated extracellular matrix changes.",
-        "Ovulation involves active local responses and expansion, not merely a static follicle."
+        "Renin participates in the renal renin–angiotensin system, regulating vascular tone and volume; it is not the immediate ovarian wall-weakening mechanism.",
+        "Follicular rupture requires active changes in the extracellular matrix; suppressing all local remodeling would oppose rather than explain the observed rupture.",
+        "Follicular rupture is an active local process; changes in intrafollicular pressure can assist release through the weakened wall rather than being absent."
       ],
       "question_type": "integrated",
       "source_type": "original",

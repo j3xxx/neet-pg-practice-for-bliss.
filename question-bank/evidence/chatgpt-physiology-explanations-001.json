@@ -1,0 +1,355 @@
+{
+  "kind": "explanation-only-retrofit-release-v1",
+  "baseline_commit": "c047b45e8a7353546b9e3e01390afabf8063438f",
+  "assignment": "chatgpt-zero-based-even-global-index",
+  "source_path": "question-bank/batches/draft-physiology-priority-hard-20261227-adrenal-repro.json",
+  "source_blob_sha": "285644772b5af388fcb1c4d06a9babf0cc9ede2c",
+  "subject": "Physiology",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "original_question_count": 100,
+  "revised_count": 30,
+  "reviewed_items": [
+    {
+      "id": "ar-hard-20261227-001",
+      "global_index": 0,
+      "answer_index": 0,
+      "references": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6721535/",
+          "section": "2.3.2 Neuronal Regulation of the Calcium-Dependent Catecholamine Secretory Pathway and section 2.1 on synthesis"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11567461/",
+          "section": "Abstract, points 1–2 and 5"
+        }
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-003",
+      "global_index": 2,
+      "answer_index": 0,
+      "references": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4674831/",
+          "section": "Hepatic glycogen metabolism and fed-fasting physiology"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK209038/",
+          "section": "Endocrine interactions during exercise"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK279127/",
+          "section": "Glucagon increases hepatic glucose production"
+        },
+        {
+          "url": "https://journals.physiology.org/doi/10.1152/physrev.00038.2012",
+          "section": "Glucose Metabolism"
+        }
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-005",
+      "global_index": 4,
+      "answer_index": 3,
+      "references": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3755377/",
+          "section": "Physiological responses to hypoglycemia and physiological responses in the postabsorptive state"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6118578/",
+          "section": "Introduction on chromaffin cells and epinephrine counterregulation"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7983553/",
+          "section": "Counter-regulatory response to insulin-induced hypoglycaemia"
+        }
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-007",
+      "global_index": 6,
+      "answer_index": 0,
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070227/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-009",
+      "global_index": 8,
+      "answer_index": 3,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3365799/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-011",
+      "global_index": 10,
+      "answer_index": 1,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK278945/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-013",
+      "global_index": 12,
+      "answer_index": 2,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK278940/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK278945/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-015",
+      "global_index": 14,
+      "answer_index": 3,
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6185996/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-017",
+      "global_index": 16,
+      "answer_index": 3,
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5138188/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5574282/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-019",
+      "global_index": 18,
+      "answer_index": 2,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK278945/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-021",
+      "global_index": 20,
+      "answer_index": 2,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK278951/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279001/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-023",
+      "global_index": 22,
+      "answer_index": 0,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK279000/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279001/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-025",
+      "global_index": 24,
+      "answer_index": 0,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK1429/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279028/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-027",
+      "global_index": 26,
+      "answer_index": 1,
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3365799/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10175629/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-029",
+      "global_index": 28,
+      "answer_index": 3,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK279031/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3365799/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-031",
+      "global_index": 30,
+      "answer_index": 1,
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10175629/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3365799/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-033",
+      "global_index": 32,
+      "answer_index": 2,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK278933/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11113595/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-035",
+      "global_index": 34,
+      "answer_index": 0,
+      "references": [
+        "https://academic.oup.com/jcem/article/100/11/3975/2836060",
+        "https://pubmed.ncbi.nlm.nih.gov/22011208/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-037",
+      "global_index": 36,
+      "answer_index": 0,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK279054/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-039",
+      "global_index": 38,
+      "answer_index": 3,
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC152945/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279134/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-041",
+      "global_index": 40,
+      "answer_index": 1,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK559297/",
+        "https://onlinelibrary.wiley.com/doi/10.1002/sm2.17"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-043",
+      "global_index": 42,
+      "answer_index": 1,
+      "references": [
+        "https://journals.physiology.org/doi/full/10.1152/ajpregu.00338.2003",
+        "https://www.ncbi.nlm.nih.gov/books/NBK278933/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-045",
+      "global_index": 44,
+      "answer_index": 2,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK278951/",
+        "https://pubmed.ncbi.nlm.nih.gov/9029729/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-047",
+      "global_index": 46,
+      "answer_index": 2,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK279054/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-049",
+      "global_index": 48,
+      "answer_index": 0,
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4307809/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279054/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-051",
+      "global_index": 50,
+      "answer_index": 2,
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK279054/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4167436/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-053",
+      "global_index": 52,
+      "answer_index": 0,
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2680110/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3963262/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-055",
+      "global_index": 54,
+      "answer_index": 0,
+      "references": [
+        "https://journals.physiology.org/doi/full/10.1152/physrev.00031.2019",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279054/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-057",
+      "global_index": 56,
+      "answer_index": 2,
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8142593/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5454984/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    },
+    {
+      "id": "ar-hard-20261227-059",
+      "global_index": 58,
+      "answer_index": 2,
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11696709/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4212346/"
+      ],
+      "review": "independent AI factual, reference and option-order screen; no qualified medical approval"
+    }
+  ],
+  "flagged_questions": [],
+  "unreleased_ids": [],
+  "checks": {
+    "unchanged_non_explanation_fields": true,
+    "unchanged_count": true,
+    "claude_file_patches_compared": 25,
+    "claude_overlap_count": 0,
+    "strict_structural_explanation_audit": "30/30 passed",
+    "registered_bank_validator": "5394 unique stems across 121 batches passed before and after",
+    "legacy_question_count_unchanged": true
+  },
+  "checkpoint": {
+    "last_completed_id": "ar-hard-20261227-059",
+    "next_assigned_id": "ar-hard-20261227-061"
+  },
+  "review_note": "Independent reviewer cleared all 30; corrected terminology in ar-hard-20261227-035 from thyroid-binding globulin to thyroxine-binding globulin (TBG) before release. Retained draft/pending metadata."
+}
