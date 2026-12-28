@@ -1,0 +1,147 @@
+{
+  "kind": "practice-release-qa-v1",
+  "checked_main": "a5a9ed0ce8d3cb986e74ef91b4d228842e3cf95f",
+  "comparison_base": "5a05df172fb92e276ad062340ce122d398fbe6df",
+  "assignment_baseline": "c047b45e8a7353546b9e3e01390afabf8063438f",
+  "explanations": {
+    "verified_live": 70,
+    "ids": [
+      "draft-autogen-pilot-chatgpt-respiratory-20261209-dead-space-embolus",
+      "draft-autogen-pilot-chatgpt-respiratory-20261209-anaemia-content",
+      "draft-autogen-pilot-chatgpt-respiratory-20261209-haldane",
+      "draft-autogen-pilot-chatgpt-respiratory-20261209-co-unloading",
+      "ar-hard-20261227-001",
+      "ar-hard-20261227-003",
+      "ar-hard-20261227-005",
+      "ar-hard-20261227-007",
+      "ar-hard-20261227-009",
+      "ar-hard-20261227-011",
+      "ar-hard-20261227-013",
+      "ar-hard-20261227-015",
+      "ar-hard-20261227-017",
+      "ar-hard-20261227-019",
+      "ar-hard-20261227-021",
+      "ar-hard-20261227-023",
+      "ar-hard-20261227-025",
+      "ar-hard-20261227-027",
+      "ar-hard-20261227-029",
+      "ar-hard-20261227-031",
+      "ar-hard-20261227-033",
+      "ar-hard-20261227-035",
+      "ar-hard-20261227-037",
+      "ar-hard-20261227-039",
+      "ar-hard-20261227-041",
+      "ar-hard-20261227-043",
+      "ar-hard-20261227-045",
+      "ar-hard-20261227-047",
+      "ar-hard-20261227-049",
+      "ar-hard-20261227-051",
+      "ar-hard-20261227-053",
+      "ar-hard-20261227-055",
+      "ar-hard-20261227-057",
+      "ar-hard-20261227-059",
+      "ar-hard-20261227-061",
+      "ar-hard-20261227-063",
+      "ar-hard-20261227-065",
+      "ar-hard-20261227-067",
+      "ar-hard-20261227-069",
+      "ar-hard-20261227-071",
+      "ar-hard-20261227-073",
+      "ar-hard-20261227-075",
+      "ar-hard-20261227-077",
+      "ar-hard-20261227-079",
+      "ar-hard-20261227-081",
+      "ar-hard-20261227-083",
+      "ar-hard-20261227-085",
+      "ar-hard-20261227-087",
+      "ar-hard-20261227-089",
+      "ar-hard-20261227-091",
+      "ar-hard-20261227-093",
+      "ar-hard-20261227-095",
+      "ar-hard-20261227-097",
+      "ar-hard-20261227-099",
+      "mp-hard-20261227-002",
+      "mp-hard-20261227-004",
+      "mp-hard-20261227-006",
+      "mp-hard-20261227-008",
+      "mp-hard-20261227-010",
+      "mp-hard-20261227-012",
+      "mp-hard-20261227-014",
+      "mp-hard-20261227-016",
+      "mp-hard-20261227-018",
+      "b001-002",
+      "draft-renal-physiology-20261209-a-slit-diaphragm",
+      "draft-renal-physiology-20261209-a-urea-recycling",
+      "draft-renal-physiology-20261209-a-alpha-intercalated",
+      "draft-renal-physiology-20261209-a-pendrin",
+      "draft-renal-physiology-20261209-a-net-acid",
+      "draft-renal-physiology-20261209-a-descending-limb"
+    ],
+    "independent_evidence": [
+      "question-bank/evidence/chatgpt-physiology-explanations-001.json",
+      "question-bank/evidence/chatgpt-physiology-explanations-002.json"
+    ],
+    "all_ids_match_evidence": true,
+    "all_indices_even_and_match_baseline": true,
+    "changes_only_x_w": true,
+    "structure_passed": 70,
+    "batches": [
+      {
+        "path": "question-bank/batches/draft-autogen-pilot-chatgpt-respiratory-20261209-screened.json",
+        "sha": "42cffd245f1d7629a7bfbed41de02441ee1012ac",
+        "n": 4
+      },
+      {
+        "path": "question-bank/batches/draft-physiology-priority-hard-20261227-adrenal-repro.json",
+        "sha": "e453f20e9fd9254aa01296564ec390e07300ef87",
+        "n": 50
+      },
+      {
+        "path": "question-bank/batches/draft-physiology-priority-hard-20261227-membrane.json",
+        "sha": "34baf79780c086d15263afd70bd73e5e3753a3ec",
+        "n": 9
+      },
+      {
+        "path": "question-bank/batches/draft-recovered-pr3-1-screened-physiology.json",
+        "sha": "74fe1da6c59dee3618ede2636347927e787daa28",
+        "n": 1
+      },
+      {
+        "path": "question-bank/batches/draft-renal-physiology-20261209-a-screened.json",
+        "sha": "ab69baab01ec9967e642d9e63b15734ec90e7339",
+        "n": 6
+      }
+    ],
+    "production_blobs_match": true,
+    "medical_review_status": "pending"
+  },
+  "manifest": {
+    "production_blob_sha": "7df2ffef78547b030b5fe4fcaea4b3906de05c46",
+    "new_question_ids": 0
+  },
+  "ci": {
+    "run_id": 52255750890,
+    "validator_step": "success",
+    "pdf_build_step": "success"
+  },
+  "pdf": {
+    "artifact_id": 18033353512,
+    "reexports": 14,
+    "new_pdf_names": 0,
+    "comparison_artifact_id": 17995512396,
+    "extracted_text_changes": 0
+  },
+  "agent_hq": {
+    "new_artifacts": 0,
+    "cleared_for_release": 0,
+    "hold": {
+      "id": "agent-hq-52181563125-1-2",
+      "audit_path": "question-bank/staging/audited-agent-hq-52181563125-1-q2.json",
+      "audit_blob_sha": "f2ee16688204c07f4a65718daf982d07dc68eb59",
+      "source_blob_sha": "c2412775451fd5d5efbe5622bdc8437704b1871e",
+      "next_check": "Independent audit requires replacing the oral-phase clue with a coherent pharyngeal-stage deficit, then independent review and complete duplicate clearance. No corrected candidate was supplied."
+    }
+  },
+  "signed_in_production_tested": false,
+  "physical_ipad_safari_tested": false
+}
