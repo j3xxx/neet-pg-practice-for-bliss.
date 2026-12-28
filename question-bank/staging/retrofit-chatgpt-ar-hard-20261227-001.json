@@ -1,0 +1,34 @@
+{
+  "kind": "explanation-only-retrofit-v1",
+  "assignment_baseline": "c047b45e8a7353546b9e3e01390afabf8063438f",
+  "author_assignment": "ChatGPT",
+  "source_path": "question-bank/batches/draft-physiology-priority-hard-20261227-adrenal-repro.json",
+  "source_blob_sha": "285644772b5af388fcb1c4d06a9babf0cc9ede2c",
+  "stage": "authored_pending_independent_screen",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "patches": [
+    {
+      "id": "ar-hard-20261227-001",
+      "global_index": 0,
+      "x": "Core concept: Chromaffin cells store preformed catecholamines in secretory granules, so adrenal venous output can rise rapidly without any immediate change in synthesis.\nMechanism: Splanchnic nerve acetylcholine activates nicotinic receptors on chromaffin cells. Depolarization opens voltage-gated calcium channels, and calcium entry triggers granule fusion with the plasma membrane.\nWhy correct: The rise within seconds points to calcium-triggered exocytosis of stored transmitter. The unchanged synthesis rate fits mobilization of an existing vesicular pool.\nHigh-yield: Sympathetic input to the adrenal medulla converts a local cholinergic signal into endocrine catecholamine release into the circulation.\nExam trap: Increased secretion and increased synthesis describe different processes. An acute release measurement cannot establish that synthetic enzyme expression changed.\nRevision takeaway: For a rapid adrenal medullary burst, trace acetylcholine to depolarization, then calcium entry, then exocytosis.",
+      "w": [
+        "Monoamine oxidase inhibition alters catecholamine degradation. It does not account for the direct link between a brief sympathetic stimulus and rapid release of stored granules in this stem.",
+        "Cortisol can influence PNMT expression and therefore epinephrine synthetic capacity. Changing transcription addresses longer-term replenishment and cannot account for the observed secretion within seconds.",
+        "Passive diffusion bypasses the regulated granule-fusion step. The rapid stimulus-linked output is explained by calcium-triggered exocytosis of preformed catecholamines from chromaffin cells."
+      ],
+      "references": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6721535/",
+          "section": "2.3.2 Neuronal Regulation of the Calcium-Dependent Catecholamine Secretory Pathway and section 2.1 on synthesis"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11567461/",
+          "section": "Abstract, points 1–2 and 5"
+        }
+      ]
+    }
+  ],
+  "next_check": "Independently review mechanism, rationale and all three distractors in displayed order. Apply only x and w if cleared and source blob or per-item original fields still match."
+}
