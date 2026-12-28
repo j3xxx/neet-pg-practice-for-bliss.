@@ -1,0 +1,36 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52181563125-1.json",
+  "input_blob_sha": "c2412775451fd5d5efbe5622bdc8437704b1871e",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52181563125-1-3",
+      "decision": "quarantine",
+      "answer_index": 0,
+      "factual_findings": "Key supported: internal spermatic fascia derives from transversalis fascia. Middle covering derives from internal oblique and outer covering from external oblique aponeurosis. Scarpa fascia is not a cord covering. Stem gives away the source layer and tests direct recall, not hard PG reasoning; distractors are distinct layers but easily eliminated.",
+      "sources": [
+        {
+          "url": "https://anatomy.ttuhscep.edu/gastrointestinal_system/inguinal_tables.html",
+          "section": "Inguinal region anatomy tables, fascia entries"
+        },
+        {
+          "url": "https://www.kenhub.com/en/library/anatomy/inguinal-canal",
+          "section": "Inguinal canal in males, fascia"
+        }
+      ],
+      "duplicate_scope": "Not completed; no uniqueness clearance.",
+      "unresolved_checks": [
+        "Compare all staged and registered/embedded questions",
+        "Check existing per-ID handoffs",
+        "Rewrite difficulty before eligibility"
+      ]
+    }
+  ],
+  "rejected_ids": [
+    "agent-hq-52181563125-1-3"
+  ]
+}
