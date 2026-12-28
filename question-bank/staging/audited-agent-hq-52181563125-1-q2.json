@@ -1,0 +1,40 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52181563125-1.json",
+  "input_blob_sha": "c2412775451fd5d5efbe5622bdc8437704b1871e",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52181563125-1-2",
+      "decision": "quarantine",
+      "answer_index": 0,
+      "factual_findings": "Jugular foramen is consistent with posterior tongue sensation and parotid secretomotor loss, but inability to initiate voluntary oral swallowing is not explained by isolated CN IX or the IX/X/XI grouping. Oral propulsion depends on tongue movement, especially XII; IX contributes pharyngeal sensation and stylopharyngeus action during the pharyngeal stage. Replace the oral-phase deficit with impaired pharyngeal swallow triggering before reconsideration. A remains intended; B can explain oral motor deficit but not the sensory/secretory pair; C does not explain posterior tongue or parotid loss; D can affect parotid secretion but not posterior tongue sensation. Stem therefore mixes localizations. Original retained; no key change or corrected candidate released.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2882282/",
+          "section": "CN IX, Swallowing"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK554405/",
+          "section": "Structure and Function; Nerves"
+        },
+        {
+          "url": "https://teachmeanatomy.info/HEAD/CRANIAL-NERVES/GLOSSOPHARYNGEAL-NERVE/",
+          "section": "Motor Functions; Parasympathetic Functions; anatomical course"
+        }
+      ],
+      "duplicate_scope": "Not completed; no uniqueness clearance.",
+      "unresolved_checks": [
+        "Cross-run and registered/embedded semantic duplicate screening",
+        "Correct stem and concept-first rationales; independent re-review",
+        "Check other ledger naming variants"
+      ]
+    }
+  ],
+  "rejected_ids": [
+    "agent-hq-52181563125-1-2"
+  ]
+}
