@@ -1,0 +1,40 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52181563125-1.json",
+  "input_blob_sha": "c2412775451fd5d5efbe5622bdc8437704b1871e",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52181563125-1-5",
+      "decision": "quarantine",
+      "answer_index": 0,
+      "factual_findings": "A is the best answer. Corona mortis may be arterial or venous; prevalence varies by definition and study, and the vessel does not invariably encircle the sac. The stem's fixed approximate prevalence and universal course should be removed. The femoral vein is not protected from injury merely by being lateral to the ring. B rationale asserts an invariant internal iliac origin despite the option explicitly proposing a variant; this claim was not independently verified. C and D are anatomically remote alternatives and readily eliminated; the stem supplies the ring boundaries, reducing reasoning demand. Retain key and ID, revise stem and distractors before release. No corrected candidate released.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8024925/",
+          "section": "Introduction: vascular variation and hernia repair risk"
+        },
+        {
+          "url": "https://www.jacc.org/doi/full/10.1016/j.jacep.2024.01.001",
+          "section": "Opening paragraph: arterial and venous prevalence"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5075841/",
+          "section": "Important anatomic landmarks in the extraperitoneal space; Figure 10"
+        }
+      ],
+      "duplicate_scope": "Not cleared; registered, embedded and other staged runs not compared in this occurrence.",
+      "unresolved_checks": [
+        "Alternative ledger naming variants",
+        "Cross-run and registered/embedded semantic duplicate checks",
+        "Distractor-specific source verification and redesign"
+      ]
+    }
+  ],
+  "rejected_ids": [
+    "agent-hq-52181563125-1-5"
+  ]
+}
