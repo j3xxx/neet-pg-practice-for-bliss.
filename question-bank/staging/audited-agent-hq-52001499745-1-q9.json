@@ -1,0 +1,41 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-9",
+      "decision": "quarantine",
+      "answer_index": 0,
+      "factual_findings": "A is the best answer: the stem specifies heterogeneous relative risks across sleep-deprivation strata. The original rationale incorrectly equates effect modification with a regression interaction term and implies biological heterogeneity. The wrong-option rationale for random misclassification overstates uniform attenuation. Distractors are weak because publication bias and measurement errors do not describe the specified stratified pattern. Preserve original ID and answer index; hold pending stronger distractors and independent duplicate screening.",
+      "sources": [
+        {
+          "url": "https://encepp.europa.eu/encepp-toolkit/methodological-guide/chapter-7-effect-modification-and-interaction_en",
+          "section": "Chapter 7, distinction and stratified assessment"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25669305/",
+          "section": "Abstract, dependence on effect measure"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3324457/",
+          "section": "Effect modification, reporting stratum-specific estimates"
+        }
+      ],
+      "duplicate_scope": "Not cleared; other staged runs, registered and embedded bank not compared.",
+      "unresolved_checks": [
+        "Alternative ledger naming variants",
+        "Park and official Indian references",
+        "Cross-bank semantic duplicates",
+        "Distractor redesign and concept-first explanation"
+      ]
+    }
+  ],
+  "rejected_ids": [
+    "agent-hq-52001499745-1-9"
+  ]
+}
