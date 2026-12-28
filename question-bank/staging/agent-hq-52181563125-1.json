@@ -1,0 +1,595 @@
+{
+  "kind": "agent-hq-artifact-v1",
+  "run_id": 52181563125,
+  "attempt": 1,
+  "artifact_id": 18003124220,
+  "source_url": "https://github.com/j3xxx/neet-pg-practice-for-bliss./actions/runs/52181563125/artifacts/18003124220",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "drafts": {
+    "batch_id": "agent-hq-52181563125-1",
+    "subject": "Anatomy",
+    "topic": "Cross-sectional and applied anatomy",
+    "status": "draft",
+    "rights_status": "pending",
+    "permission_verified": false,
+    "medical_review_status": "pending",
+    "questions": [
+      {
+        "q": "A 56-year-old male with a history of chronic pancreatitis presents with severe left-sided portal hypertension and isolated gastric varices. During subsequent surgical intervention, the surgeon mobilizes the stomach and notes that the venous congestion is strictly confined to the short gastric and left gastroepiploic veins, while the main portal vein and splenic vein trunk remain widely patent and normal in caliber. Which specific anatomical mechanism explains the pathophysiology of isolated left-sided segmental portal hypertension in this clinical scenario?",
+        "o": [
+          "Extrinsic compression and segmental thrombosis of the splenic vein due to its intimate retropancreatic anatomical relationship",
+          "Direct retrograde flow from the left gastric vein into the coronary venous plexus bypassing the gastroesophageal junction",
+          "Incompetence of the short gastric valves leading to preferential hepatopetal shunting through the left renal vein",
+          "Complete obliteration of the inferior mesenteric vein at the inferior border of the pancreas near the ligament of Treitz"
+        ],
+        "a": 0,
+        "x": "Core concept: Segmental left-sided portal hypertension secondary to splenic vein pathology.\nMechanism: The splenic vein courses directly along the posterior surface of the pancreas, rendering it vulnerable to inflammatory enzyme exposure and subsequent luminal thrombosis during chronic pancreatitis, which isolates splenic outflow while sparing the superior mesenteric and portal trunks.\nWhy correct: Chronic inflammation in the body and tail of the pancreas directly compromises the adjacent splenic vein, causing segmental thrombosis that forces blood through the short gastric and left gastroepiploic veins into the low-pressure gastric varices without elevating systemic portal pressure.\nHigh-yield: Isolated gastric varices without splenomegaly or generalized portal hypertension are a pathognomonic clinical presentation of splenic vein thrombosis.\nExam trap: Confusing left-sided segmental portal hypertension with generalized cirrhosis-induced portal hypertension where the entire portal trunk is obstructed.\nRevision takeaway: Pancreatic pathologies directly alter splenic vein caliber through posterior anatomical contiguity, generating isolated gastric varices.",
+        "w": [
+          "The left gastric vein drains directly into the portal vein or splenic vein near the junction, and its retrograde flow typically causes esophageal varices rather than isolated gastric varices confined strictly to the short gastric distribution.",
+          "Short gastric veins do not possess functional venous valves that direct flow into the renal vein; instead, spontaneous splenorenal shunts involve larger retroperitoneal collateral pathways.",
+          "The inferior mesenteric vein typically joins the splenic vein or superior mesenteric vein inferior to the pancreas, and its occlusion results in inferior mesenteric venous congestion rather than isolated gastric varices."
+        ],
+        "id": "agent-hq-52181563125-1-1",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 45-year-old female undergoes a radical neck dissection for advanced squamous cell carcinoma of the tongue. Postoperatively, she exhibits an inability to initiate the first stage of swallowing voluntarily, combined with a characteristic sensory deficit involving the posterior third of the tongue and impaired salivation from the parotid gland. Which specific intracranial or extracranial anatomical compartment contains the common neural trunk responsible for this constellation of deficits if injured at its exit foramen?",
+        "o": [
+          "Jugular foramen involving cranial nerves IX, X, and XI",
+          "Hypoglossal canal involving cranial nerve XII and ascending pharyngeal artery",
+          "Petrous temporal bone involving the geniculate ganglion and greater petrosal nerve",
+          "Infratemporal fossa involving the otic ganglion and auriculotemporal nerve"
+        ],
+        "a": 0,
+        "x": "Core concept: Comprehensive neural structures exiting through the jugular foramen.\nMechanism: Cranial nerve IX provides sensory innervation to the posterior third of the tongue, secretomotor fibers to the parotid gland via the otic ganglion, and motor input to the stylopharyngeus muscle critical for swallowing initiation.\nWhy correct: The jugular foramen transmits cranial nerves IX, X, and XI alongside the internal jugular vein; injury here simultaneously produces glossopharyngeal, vagal, and accessory nerve deficits explaining the combined swallowing, taste, and parotid secretory dysfunctions.\nHigh-yield: Vernet syndrome or jugular foramen syndrome manifests with paralysis of nerves IX, X, and XI, leading to dysphagia, dysphonia, and sternocleidomastoid/trapezius weakness.\nExam trap: Attributing posterior third tongue sensation and parotid secretion solely to cranial nerve VII or XII rather than recognizing the glossopharyngeal nerve's extensive composite distribution.\nRevision takeaway: The jugular foramen houses critical lower cranial nerves whose combined compromise disrupts glossopharyngeal, vagal, and spinal accessory functions simultaneously.",
+        "w": [
+          "The hypoglossal canal transmits exclusively the hypoglossal nerve and a meningeal branch of the ascending pharyngeal artery, causing purely ipsilateral tongue motor paralysis without sensory or parotid secretory deficits.",
+          "The petrous temporal bone houses the facial nerve and its branches, which manage facial expression and lacrimation but do not govern posterior third lingual sensation or parotid secretory control via the glossopharyngeal pathway.",
+          "The infratemporal fossa contains branches of the mandibular nerve and the otic ganglion, which relay secretomotor fibers originating from the glossopharyngeal nerve, but it is not the primary exit foramen for the main trunk of CN IX."
+        ],
+        "id": "agent-hq-52181563125-1-2",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "During a cadaveric dissection of the inguinal region, a medical student investigates the precise anatomical layers constituting the deep inguinal ring and the coverings of the spermatic cord. The instructor asks the student to identify the exact fascial layer that directly contributes the innermost tubular sheath to the spermatic cord as it traverses the transversalis fascia. Which anatomical structure forms this specific covering?",
+        "o": [
+          "Internal spermatic fascia derived directly from the transversalis fascia",
+          "Cremasteric fascia derived from the internal oblique muscle aponeurosis",
+          "External spermatic fascia derived from the external oblique aponeurosis",
+          "Scarpa fascia derived from the membranous layer of the superficial abdominal fascia"
+        ],
+        "a": 0,
+        "x": "Core concept: Embryological and structural derivation of spermatic cord coverings.\nMechanism: As the testis descends through the anterior abdominal wall during development, it pushes sequentially through each distinct muscular and fascial layer, acquiring specific tubular layers corresponding to those strata.\nWhy correct: The deep inguinal ring is an opening in the transversalis fascia; consequently, the structure exiting through it obtains its innermost covering, the internal spermatic fascia, directly from this fascial layer.\nHigh-yield: The coverings of the spermatic cord from inside out are internal spermatic fascia (transversalis fascia), cremasteric muscle and fascia (internal oblique), and external spermatic fascia (external oblique aponeurosis).\nExam trap: Confusing the internal spermatic fascia with the cremasteric fascia, which is derived from the middle muscular layer of the abdominal wall.\nRevision takeaway: The deep wall of the inguinal canal transitions smoothly into the internal spermatic fascia via the transversalis fascia.",
+        "w": [
+          "The cremasteric fascia and muscle fibers are derived from the lower muscular fibers and aponeurosis of the internal oblique muscle, forming the middle layer of the spermatic cord coverings rather than the innermost sheath.",
+          "The external spermatic fascia is formed by the downward continuation of the intercrural fibers and the aponeurosis of the external oblique muscle as it sweeps over the superficial inguinal ring.",
+          "Scarpa fascia is the deep membranous layer of the anterior abdominal wall superficial subcutaneous tissue, which does not contribute to the tubular coverings of the spermatic cord within the inguinal canal."
+        ],
+        "id": "agent-hq-52181563125-1-3",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 62-year-old male presents with painless hematuria and a left-sided varicocele that fails to empty when the patient assumes a supine position. Diagnostic imaging reveals a large hypervascular renal cell carcinoma invading the main renal vein and extending into the inferior vena cava. Which specific anatomical venous junction explains why a left-sided varicocele develops and persists in the supine position in this retroperitoneal pathology?",
+        "o": [
+          "Drainage of the left testicular vein perpendicularly into the left renal vein under high pressure",
+          "Direct drainage of the left testicular vein into the inferior vena cava at an acute angle",
+          "Compression of the left gonadal vein by the superior mesenteric artery against the aorta",
+          "Anatomical absence of competent venous valves in the right testicular vein leading to bilateral reflux"
+        ],
+        "a": 0,
+        "x": "Core concept: Asymmetrical venous drainage of the gonadal veins.\nMechanism: The left testicular vein drains perpendicularly into the left renal vein at high hydrostatic pressure, whereas the right testicular vein drains obliquely and directly into the inferior vena cava, creating an inherent asymmetry.\nWhy correct: When tumor thrombus or invasion obstructs the left renal vein, the perpendicular drainage of the left testicular vein experiences immediate retrograde venous hypertension that cannot decompress, causing a persistent non-compressible varicocele.\nHigh-yield: A new-onset left varicocele that does not empty when lying flat is a classic warning sign of retroperitoneal malignancy invading the left renal venous system.\nExam trap: Assuming the Nutcracker phenomenon involving the superior mesenteric artery is the sole cause of all left-sided varicoceles without considering acute renal vein thrombosis or malignancy.\nRevision takeaway: The perpendicular entry of the left testicular vein into the left renal vein makes it uniquely susceptible to backup pressure during renal vein obstruction.",
+        "w": [
+          "The right testicular vein drains directly into the inferior vena cava at an acute angle, which protects the right testicle from secondary varicocele formation even during elevated central venous pressures.",
+          "Compression by the superior mesenteric artery defines the classic Nutcracker syndrome, but direct tumor invasion of the main renal vein is the specific cause of persistent non-remitting varicocele in this renal cell carcinoma scenario.",
+          "The presence or absence of valves in the right testicular vein pertains to right-sided venous variations and does not account for the unique anatomical persistence of left-sided varicoceles caused by renal venous outflow block."
+        ],
+        "id": "agent-hq-52181563125-1-4",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 28-year-old female presents with acute painful swelling in the medial aspect of her right thigh just inferior to the inguinal ligament. Exploratory surgery for an incarcerated hernia reveals a protrusion passing through the femoral ring, bounded medially by the lacunar ligament, laterally by the femoral vein, anteriorly by the inguinal ligament, and posteriorly by the pectineal ligament. Which critical vascular anomaly, present in approximately twenty percent of individuals, loops perilously around the neck of this specific hernial sac and places the patient at high risk of iatrogenic hemorrhage during surgical repair?",
+        "o": [
+          "Aberrant obturator artery arising from the inferior epigastric or external iliac artery (Corona Mortis)",
+          "Accessory pudendal artery originating directly from the deep femoral artery within the femoral triangle",
+          "Superficial circumflex iliac vein crossing superficially over the femoral sheath to join the saphenous bulb",
+          "Persistent sciatic artery running posteriorly through the greater sciatic foramen into the popliteal fossa"
+        ],
+        "a": 0,
+        "x": "Core concept: The vascular anomaly known as the Corona Mortis in femoral hernia repairs.\nMechanism: An anomalous obturator artery arising from the external iliac or inferior epigastric system courses along the superior and lateral margins of the lacunar ligament, bridging the superior pubic ramus.\nWhy correct: During the surgical release of an incarcerated femoral hernia via the lacunar ligament (Rutledge or Gimbernat method), an aberrant obturator vessel (Corona Mortis) is directly in the path of the incision and vulnerable to severe, life-threatening hemorrhage.\nHigh-yield: Corona Mortis translates to 'crown of death' and represents the vascular anastomosis between the obturator and external iliac systems situated over the superior pubic ramus.\nExam trap: Confusing the Corona Mortis with the femoral vein, which lies laterally within the femoral sheath and is protected by the medial compartment boundaries of the femoral ring.\nRevision takeaway: Awareness of the Corona Mortis is essential during femoral hernia repair to prevent catastrophic hemorrhage when dividing the lacunar ligament.",
+        "w": [
+          "An accessory pudendal artery originates from the internal iliac system and supplies pelvic structures, running well away from the lacunar ligament and femoral ring hernia sac.",
+          "The superficial circumflex iliac vein is a superficial subcutaneous tributary terminating in the saphenous bulb, posing a minor bleeding risk during superficial dissection rather than deep femoral hernia division.",
+          "A persistent sciatic artery is a rare congenital anomaly where the continuation of the internal iliac artery runs posteriorly through the greater sciatic foramen, completely separate from the anterior lacunar ligament anatomy."
+        ],
+        "id": "agent-hq-52181563125-1-5",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 54-year-old male undergoes a complex retroperitoneal lymph node dissection for metastatic testicular cancer. Postoperatively, the patient reports normal penile erection and emission, but experiences retrograde ejaculation upon achieving orgasm. Intraoperative notes describe extensive dissection directly anterior to the L5 vertebra and along the aortic bifurcation, overlying the left common iliac vein. Which specific autonomic nerve pathway and associated fascial plane were most likely disrupted to produce this precise functional deficit?",
+        "o": [
+          "Superior hypogastric plexus within the intermesenteric fascia",
+          "Inferior hypogastric plexus within the rectovaginal septum",
+          "Pelvic splanchnic nerves within the endopelvic fascia",
+          "Sacral sympathetic trunk along the ventromedial sacrum"
+        ],
+        "a": 0,
+        "x": "Core concept: Autonomic innervation of ejaculation involves coordinated sympathetic closure of the bladder neck and somatic expulsion.\nMechanism: Disruption of the superior hypogastric plexus situated over the aortic bifurcation abolishes sympathetic tone to the bladder neck, leading to retrograde ejaculation.\nWhy correct: The anatomical location directly matches the surgical field at the aortic bifurcation where the superior hypogastric plexus is vulnerable.\nHigh-yield: The superior hypogastric plexus lies anterior to the fifth lumbar vertebra and divides into right and left hypogastric nerves.\nExam trap: Confusing emission failure and retrograde ejaculation with erectile dysfunction, which relies on parasympathetic sacral outflow.\nRevision takeaway: Injury near the aortic bifurcation specifically targets sympathetic pathways, causing retrograde ejaculation while preserving penile erection.",
+        "w": [
+          "The inferior hypogastric plexus is located much lower in the true pelvis near the rectum and lateral pelvic sidewall, making it less vulnerable to high retroperitoneal aortic lymph node dissection above the pelvic brim.",
+          "Pelvic splanchnic nerves carry parasympathetic fibers originating from S2-S4 responsible for erection and detrusor contraction, but their injury typically causes erectile dysfunction rather than isolated retrograde ejaculation.",
+          "The sacral sympathetic trunk courses along the ventromedial aspect of the sac bone and is primarily involved in lower limb vasomotor and sudomotor function rather than primary control of seminal emission and bladder neck closure."
+        ],
+        "id": "agent-hq-52181563125-1-6",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 67-year-old female presents with acute visual loss in the right eye following a complicated dental extraction of a maxillary molar involving the posterior superior alveolar process. Imaging reveals extensive thrombosis propagating from the pterygoid venous plexus directly into the cranial vault. Which specific intracranial dural venous sinus is primarily and most rapidly targeted by this septic embolization via emissary veins passing through the foramen ovale or lacerum?",
+        "o": [
+          "Cavernous sinus",
+          "Sigmoid sinus",
+          "Superior sagittal sinus",
+          "Transverse sinus"
+        ],
+        "a": 0,
+        "x": "Core concept: The pterygoid venous plexus communicates directly with intracranial dural venous sinuses via emissary veins.\nMechanism: Septic emboli or thrombi traverse emissary foramina from the infratemporal fossa to directly reach the cavernous sinus.\nWhy correct: The cavernous sinus is the immediate intracranial destination for venous drainage pathways originating from the pterygoid plexus.\nHigh-yield: The cavernous sinus surrounds the internal carotid artery and contains cranial nerves III, IV, V1, V2, and VI.\nExam trap: Assuming the superior sagittal sinus is involved due to general facial venous drainage patterns rather than deep infratemporal structures.\nRevision takeaway: Infratemporal fossa infections communicate via emissary veins directly into the cavernous sinus, posing severe intracranial risk.",
+        "w": [
+          "The sigmoid sinus drains the transverse sinus into the internal jugular vein and receives blood primarily from the posterior cranial fossa and mastoid emissary veins, distant from the infratemporal pterygoid plexus.",
+          "The superior sagittal sinus occupies the upper margin of the falx cerebri and drains the cerebral hemispheres, receiving little to no direct embolic input from deep facial or infratemporal veins.",
+          "The transverse sinus courses laterally within the attached margin of the tentorium cerebelli and is primarily connected to the confluence of sinuses and posterior cranial structures rather than the pterygoid plexus."
+        ],
+        "id": "agent-hq-52181563125-1-7",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 42-year-old male presents with severe paroxysmal neuralgic pain confined strictly to the skin overlying the angle of the mandible and the parotid gland region. Diagnostic workup excludes dental pathology and typical trigeminal neuralgia, pointing instead toward an entrapment neuropathy within a deep fascial tunnel near the base of the skull. Which specific cranial nerve branch and accompanying vascular bundle traverse this anatomically constrained corridor?",
+        "o": [
+          "Auriculotemporal nerve and superficial temporal vessels",
+          "Great auricular nerve and external jugular vein",
+          "Mandibular division of trigeminal nerve and middle meningeal artery",
+          "Mental nerve and inferior alveolar vessels"
+        ],
+        "a": 0,
+        "x": "Core concept: The auriculotemporal nerve loops around the middle meningeal artery behind the neck of the mandible.\nMechanism: Entrapment within the split roots of the auriculotemporal nerve or fascial condensation near the parotid gland produces localized neuralgia.\nWhy correct: The exact anatomical distribution and trajectory over the posterior mandible match the auriculotemporal nerve and superficial temporal vessels.\nHigh-yield: The auriculotemporal nerve conveys postganglionic parasympathetic secretomotor fibers from the otic ganglion to the parotid gland.\nExam trap: Confusing the superficial sensory distribution of the great auricular nerve from the cervical plexus with the deep auriculotemporal nerve.\nRevision takeaway: Neuralgia localized to the parotid and temporal regions often involves the auriculotemporal nerve passing near the mandibular neck.",
+        "w": [
+          "The great auricular nerve is a superficial cutaneous branch of the cervical plexus arising from C2-C3 roots, crossing the sternocleidomastoid muscle rather than traveling through deep infratemporal fascial tunnels.",
+          "The mandibular division of the trigeminal nerve and middle meningeal artery pass through the foramen ovale and spinosum respectively, but do not form the specific superficial entrapment tunnel at the mandibular neck.",
+          "The mental nerve exits the mental foramen on the anterior body of the mandible to supply the lower lip and chin, completely distant from the parotid and mandibular angle region."
+        ],
+        "id": "agent-hq-52181563125-1-8",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "During a radical neck dissection involving the posterior triangle, a surgeon identifies a critical anatomical landmark formed by the fascial floor of the triangle, deep to the investing layer of deep cervical fascia. Accidental laceration of the nerve piercing this specific fascial floor results in scapular winging and inability to abduct the arm beyond ninety degrees. Which specific fascial layer forms this protective floor?",
+        "o": [
+          "Prevertebral fascia",
+          "Pretracheal fascia",
+          "Buccopharyngeal fascia",
+          "Carotid sheath"
+        ],
+        "a": 0,
+        "x": "Core concept: The posterior triangle of the neck has a distinct muscular floor covered by a specific deep fascial layer.\nMechanism: The spinal accessory nerve courses across the posterior triangle deep to the investing fascia and superficial to the prevertebral fascia.\nWhy correct: The prevertebral fascia forms the absolute floor of the posterior triangle, overlying the deep prevertebral musculature and spinal roots.\nHigh-yield: The spinal accessory nerve is vulnerable in the posterior triangle as it runs unprotected between the investing and prevertebral fascial layers.\nExam trap: Mistaking the investing deep cervical fascia, which forms the roof of the posterior triangle, for the fascial floor containing the nerve.\nRevision takeaway: The prevertebral fascia constitutes the anatomical floor of the posterior triangle, directly underlying the spinal accessory nerve.",
+        "w": [
+          "The pretracheal fascia is positioned in the anterior compartment of the neck surrounding the visceral structures such as the trachea, esophagus, and thyroid gland, completely separate from the posterior triangle.",
+          "The buccopharyngeal fascia forms the posterior outer covering of the ph constrictors and is located deeply in the retropharyngeal space rather than forming the lateral neck triangle floor.",
+          "The carotid sheath is a tubular fascial partition enclosing the internal jugular vein, common carotid artery, and vagus nerve medial to the posterior triangle and anterior to the prevertebral layer."
+        ],
+        "id": "agent-hq-52181563125-1-9",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 38-year-old female undergoes surgical resection of a deep-seated mass within the anterior compartment of the thigh, immediately lateral to the femoral vessels. Postoperatively, she experiences profound weakness of knee extension and complete loss of cutaneous sensation over the anteromedial aspect of the leg down to the medial malleolus. Which specific anatomical structure or canal contained the compressed neural element just prior to its emergence?",
+        "o": [
+          "Adductor canal",
+          "Femoral ring",
+          "Muscular lacuna",
+          "Greater sciatic foramen"
+        ],
+        "a": 0,
+        "x": "Core concept: The saphenous nerve is the terminal cutaneous branch of the femoral nerve traveling through a distinct intermuscular canal.\nMechanism: Compression within the adductor canal affects the saphenous nerve and nerve to vastus medialis while sparing motor branches to other quadriceps.\nWhy correct: The adductor canal houses the saphenous nerve, femoral artery, and femoral vein in the middle third of the thigh.\nHigh-yield: The saphenous nerve exits the adductor canal by piercing the subsartorial fascia to accompany the saphenous vein subcutaneously.\nExam trap: Confusing the femoral ring and femoral canal medial to the vessels with the adductor canal located more distally in the thigh.\nRevision takeaway: Anteromedial leg sensory loss combined with knee extension weakness points directly to pathology inside the adductor canal.",
+        "w": [
+          "The femoral ring is the proximal opening of the femoral canal, transmitting lymphatics and serving as the site of femoral hernias, but it does not house the main motor and sensory branches of the femoral nerve.",
+          "The muscular lacuna transmits the iliopsoas muscle and femoral nerve lateral to the femoral sheath, situated superiorly at the inguinal ligament rather than forming a distal intermuscular tunnel.",
+          "The greater sciatic foramen is located in the posterior pelvis and transmits the sciatic nerve and gluteal vessels into the gluteal region, entirely separate from the anterior thigh compartment."
+        ],
+        "id": "agent-hq-52181563125-1-10",
+        "s": "Anatomy",
+        "t": "Cross-sectional and applied anatomy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    ]
+  },
+  "original_report": {
+    "status": "complete",
+    "failure": null,
+    "generated": 10,
+    "screened": 8,
+    "flagged": 2,
+    "unreviewed": 0,
+    "requests": 6,
+    "medical_approval": false,
+    "external_reference_verification": false,
+    "registered_exact_stem_screen": true,
+    "reviews": [
+      {
+        "stage": "blind",
+        "model": "models/gemini-3.1-flash-lite",
+        "author": "models/gemini-3.5-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52181563125-1-1",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Left-sided (segmental) portal hypertension is classically caused by splenic vein thrombosis, often resulting from chronic pancreatitis due to the vein's proximity to the inflamed pancreas. This leads to increased pressure in the short gastric and left gastroepiploic veins (collateral drainage) without affecting the main portal vein.",
+            "reference_hint": "Sinistral portal hypertension; splenic vein thrombosis in pancreatitis"
+          },
+          {
+            "id": "agent-hq-52181563125-1-2",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The constellation of deficits (glossopharyngeal nerve IX involvement: posterior tongue sensation/parotid salivation via otic ganglion; vagus nerve X involvement: swallowing/pharyngeal; accessory nerve XI involvement: trapezius/SCM) points to the jugular foramen, where these nerves exit the skull base together.",
+            "reference_hint": "Jugular foramen syndrome (Vernet syndrome components)"
+          },
+          {
+            "id": "agent-hq-52181563125-1-3",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "As the spermatic cord passes through the deep inguinal ring, it acquires its deepest covering, the internal spermatic fascia, which is derived directly from the transversalis fascia.",
+            "reference_hint": "Anatomy of the spermatic cord coverings and inguinal canal"
+          },
+          {
+            "id": "agent-hq-52181563125-1-4",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The left testicular vein drains perpendicularly into the left renal vein. Obstruction of the left renal vein (as in renal cell carcinoma) causes retrograde pressure transmission into the left testicular vein, leading to a varicocele that does not empty when supine.",
+            "reference_hint": "Anatomy of the gonadal vein drainage; varicocele pathology"
+          },
+          {
+            "id": "agent-hq-52181563125-1-5",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The 'Corona Mortis' is an anatomical vascular anastomosis between the obturator artery (usually from the internal iliac) and the external iliac or inferior epigastric artery, passing over the superior pubic ramus. It is vulnerable during the repair of femoral hernias.",
+            "reference_hint": "Corona mortis; femoral hernia anatomy"
+          }
+        ]
+      },
+      {
+        "stage": "critique",
+        "model": "models/gemini-3.1-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52181563125-1-1",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: Segmental left-sided portal hypertension secondary to splenic vein pathology.\nMechanism: The splenic vein courses directly along the posterior surface of the pancreas, rendering it vulnerable to inflammatory enzyme exposure and subsequent luminal thrombosis during chronic pancreatitis, which isolates splenic outflow while sparing the superior mesenteric and portal trunks.\nWhy correct: Chronic inflammation in the body and tail of the pancreas directly compromises the adjacent splenic vein, causing segmental thrombosis that forces blood through the short gastric and left gastroepiploic veins into the low-pressure gastric varices without elevating systemic portal pressure.\nHigh-yield: Isolated gastric varices without splenomegaly or generalized portal hypertension are a pathognomonic clinical presentation of splenic vein thrombosis.\nExam trap: Confusing left-sided segmental portal hypertension with generalized cirrhosis-induced portal hypertension where the entire portal trunk is obstructed.\nRevision takeaway: Pancreatic pathologies directly alter splenic vein caliber through posterior anatomical contiguity, generating isolated gastric varices.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          },
+          {
+            "id": "agent-hq-52181563125-1-2",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: Comprehensive neural structures exiting through the jugular foramen.\nMechanism: Cranial nerve IX provides sensory innervation to the posterior third of the tongue, secretomotor fibers to the parotid gland via the otic ganglion, and motor input to the stylopharyngeus muscle critical for swallowing initiation.\nWhy correct: The jugular foramen transmits cranial nerves IX, X, and XI alongside the internal jugular vein; injury here simultaneously produces glossopharyngeal, vagal, and accessory nerve deficits explaining the combined swallowing, taste, and parotid secretory dysfunctions.\nHigh-yield: Vernet syndrome or jugular foramen syndrome manifests with paralysis of nerves IX, X, and XI, leading to dysphagia, dysphonia, and sternocleidomastoid/trapezius weakness.\nExam trap: Attributing posterior third tongue sensation and parotid secretion solely to cranial nerve VII or XII rather than recognizing the glossopharyngeal nerve's extensive composite distribution.\nRevision takeaway: The jugular foramen houses critical lower cranial nerves whose combined compromise disrupts glossopharyngeal, vagal, and spinal accessory functions simultaneously.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          },
+          {
+            "id": "agent-hq-52181563125-1-3",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: Embryological and structural derivation of spermatic cord coverings.\nMechanism: As the testis descends through the anterior abdominal wall during development, it pushes sequentially through each distinct muscular and fascial layer, acquiring specific tubular layers corresponding to those strata.\nWhy correct: The deep inguinal ring is an opening in the transversalis fascia; consequently, the structure exiting through it obtains its innermost covering, the internal spermatic fascia, directly from this fascial layer.\nHigh-yield: The coverings of the spermatic cord from inside out are internal spermatic fascia (transversalis fascia), cremasteric muscle and fascia (internal oblique), and external spermatic fascia (external oblique aponeurosis).\nExam trap: Confusing the internal spermatic fascia with the cremasteric fascia, which is derived from the middle muscular layer of the abdominal wall.\nRevision takeaway: The deep wall of the inguinal canal transitions smoothly into the internal spermatic fascia via the transversalis fascia.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          },
+          {
+            "id": "agent-hq-52181563125-1-4",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: Asymmetrical venous drainage of the gonadal veins.\nMechanism: The left testicular vein drains perpendicularly into the left renal vein at high hydrostatic pressure, whereas the right testicular vein drains obliquely and directly into the inferior vena cava, creating an inherent asymmetry.\nWhy correct: When tumor thrombus or invasion obstructs the left renal vein, the perpendicular drainage of the left testicular vein experiences immediate retrograde venous hypertension that cannot decompress, causing a persistent non-compressible varicocele.\nHigh-yield: A new-onset left varicocele that does not empty when lying flat is a classic warning sign of retroperitoneal malignancy invading the left renal venous system.\nExam trap: Assuming the Nutcracker phenomenon involving the superior mesenteric artery is the sole cause of all left-sided varicoceles without considering acute renal vein thrombosis or malignancy.\nRevision takeaway: The perpendicular entry of the left testicular vein into the left renal vein makes it uniquely susceptible to backup pressure during renal vein obstruction.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          },
+          {
+            "id": "agent-hq-52181563125-1-5",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: The vascular anomaly known as the Corona Mortis in femoral hernia repairs.\nMechanism: An anomalous obturator artery arising from the external iliac or inferior epigastric system courses along the superior and lateral margins of the lacunar ligament, bridging the superior pubic ramus.\nWhy correct: During the surgical release of an incarcerated femoral hernia via the lacunar ligament (Rutledge or Gimbernat method), an aberrant obturator vessel (Corona Mortis) is directly in the path of the incision and vulnerable to severe, life-threatening hemorrhage.\nHigh-yield: Corona Mortis translates to 'crown of death' and represents the vascular anastomosis between the obturator and external iliac systems situated over the superior pubic ramus.\nExam trap: Confusing the Corona Mortis with the femoral vein, which lies laterally within the femoral sheath and is protected by the medial compartment boundaries of the femoral ring.\nRevision takeaway: Awareness of the Corona Mortis is essential during femoral hernia repair to prevent catastrophic hemorrhage when dividing the lacunar ligament.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          }
+        ]
+      },
+      {
+        "stage": "blind",
+        "model": "models/gemini-3.1-flash-lite",
+        "author": "models/gemini-3.5-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52181563125-1-6",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Retrograde ejaculation is typically caused by injury to the sympathetic fibers of the superior hypogastric plexus, which are located in the intermesenteric (hypogastric) fascia overlying the L5 vertebral body and the aortic bifurcation.",
+            "reference_hint": "Anatomy of the superior hypogastric plexus and autonomic innervation of the bladder neck."
+          },
+          {
+            "id": "agent-hq-52181563125-1-7",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The pterygoid venous plexus connects to the cavernous sinus via emissary veins that pass through the foramen ovale, foramen lacerum, or the sphenoidal emissary foramen (Vesalius).",
+            "reference_hint": "Connections between the pterygoid plexus and the cavernous sinus."
+          },
+          {
+            "id": "agent-hq-52181563125-1-8",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The auriculotemporal nerve supplies the skin over the parotid gland and temporal region and, along with the superficial temporal vessels, exits the superior aspect of the parotid gland near the TMJ/base of the skull.",
+            "reference_hint": "Distribution of the auriculotemporal nerve and its relationship with the superficial temporal vessels."
+          },
+          {
+            "id": "agent-hq-52181563125-1-9",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The spinal accessory nerve (CN XI) traverses the posterior triangle and rests on the prevertebral fascia, which forms the floor of the triangle.",
+            "reference_hint": "Fascial compartments of the neck and the course of the spinal accessory nerve."
+          },
+          {
+            "id": "agent-hq-52181563125-1-10",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "The saphenous nerve is a branch of the femoral nerve that travels through the adductor (Hunter's) canal and supplies sensation to the anteromedial aspect of the leg down to the medial malleolus.",
+            "reference_hint": "Anatomy of the adductor canal and the saphenous nerve distribution."
+          }
+        ]
+      },
+      {
+        "stage": "critique",
+        "model": "models/gemini-3.1-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52181563125-1-6",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: Autonomic innervation of ejaculation involves coordinated sympathetic closure of the bladder neck and somatic expulsion.\nMechanism: Disruption of the superior hypogastric plexus situated over the aortic bifurcation abolishes sympathetic tone to the bladder neck, leading to retrograde ejaculation.\nWhy correct: The anatomical location directly matches the surgical field at the aortic bifurcation where the superior hypogastric plexus is vulnerable.\nHigh-yield: The superior hypogastric plexus lies anterior to the fifth lumbar vertebra and divides into right and left hypogastric nerves.\nExam trap: Confusing emission failure and retrograde ejaculation with erectile dysfunction, which relies on parasympathetic sacral outflow.\nRevision takeaway: Injury near the aortic bifurcation specifically targets sympathetic pathways, causing retrograde ejaculation while preserving penile erection.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          },
+          {
+            "id": "agent-hq-52181563125-1-7",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: The pterygoid venous plexus communicates directly with intracranial dural venous sinuses via emissary veins.\nMechanism: Septic emboli or thrombi traverse emissary foramina from the infratemporal fossa to directly reach the cavernous sinus.\nWhy correct: The cavernous sinus is the immediate intracranial destination for venous drainage pathways originating from the pterygoid plexus.\nHigh-yield: The cavernous sinus surrounds the internal carotid artery and contains cranial nerves III, IV, V1, V2, and VI.\nExam trap: Assuming the superior sagittal sinus is involved due to general facial venous drainage patterns rather than deep infratemporal structures.\nRevision takeaway: Infratemporal fossa infections communicate via emissary veins directly into the cavernous sinus, posing severe intracranial risk.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          },
+          {
+            "id": "agent-hq-52181563125-1-8",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: The auriculotemporal nerve loops around the middle meningeal artery behind the neck of the mandible.\nMechanism: Entrapment within the split roots of the auriculotemporal nerve or fascial condensation near the parotid gland produces localized neuralgia.\nWhy correct: The exact anatomical distribution and trajectory over the posterior mandible match the auriculotemporal nerve and superficial temporal vessels.\nHigh-yield: The auriculotemporal nerve conveys postganglionic parasympathetic secretomotor fibers from the otic ganglion to the parotid gland.\nExam trap: Confusing the superficial sensory distribution of the great auricular nerve from the cervical plexus with the deep auriculotemporal nerve.\nRevision takeaway: Neuralgia localized to the parotid and temporal regions often involves the auriculotemporal nerve passing near the mandibular neck.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          },
+          {
+            "id": "agent-hq-52181563125-1-9",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: The posterior triangle of the neck has a distinct muscular floor covered by a specific deep fascial layer.\nMechanism: The spinal accessory nerve courses across the posterior triangle deep to the investing fascia and superficial to the prevertebral fascia.\nWhy correct: The prevertebral fascia forms the absolute floor of the posterior triangle, overlying the deep prevertebral musculature and spinal roots.\nHigh-yield: The spinal accessory nerve is vulnerable in the posterior triangle as it runs unprotected between the investing and prevertebral fascial layers.\nExam trap: Mistaking the investing deep cervical fascia, which forms the roof of the posterior triangle, for the fascial floor containing the nerve.\nRevision takeaway: The prevertebral fascia constitutes the anatomical floor of the posterior triangle, directly underlying the spinal accessory nerve.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          },
+          {
+            "id": "agent-hq-52181563125-1-10",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: The saphenous nerve is the terminal cutaneous branch of the femoral nerve traveling through a distinct intermuscular canal.\nMechanism: Compression within the adductor canal affects the saphenous nerve and nerve to vastus medialis while sparing motor branches to other quadriceps.\nWhy correct: The adductor canal houses the saphenous nerve, femoral artery, and femoral vein in the middle third of the thigh.\nHigh-yield: The saphenous nerve exits the adductor canal by piercing the subsartorial fascia to accompany the saphenous vein subcutaneously.\nExam trap: Confusing the femoral ring and femoral canal medial to the vessels with the adductor canal located more distally in the thigh.\nRevision takeaway: Anteromedial leg sensory loss combined with knee extension weakness points directly to pathology inside the adductor canal.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          }
+        ]
+      }
+    ],
+    "screening_decisions": {
+      "agent-hq-52181563125-1-1": [],
+      "agent-hq-52181563125-1-2": [],
+      "agent-hq-52181563125-1-3": [],
+      "agent-hq-52181563125-1-4": [
+        "review_rationale_uncertainty"
+      ],
+      "agent-hq-52181563125-1-5": [],
+      "agent-hq-52181563125-1-6": [],
+      "agent-hq-52181563125-1-7": [
+        "review_rationale_uncertainty"
+      ],
+      "agent-hq-52181563125-1-8": [],
+      "agent-hq-52181563125-1-9": [],
+      "agent-hq-52181563125-1-10": []
+    },
+    "subject": "Anatomy",
+    "topic": "Cross-sectional and applied anatomy",
+    "selection": {
+      "method": "provisional_exact_canonical_candidate_counts",
+      "canonical_headings": 177,
+      "selected_candidate_count": 0,
+      "unmapped_unique_items": 1438,
+      "verified_playable_count": null
+    }
+  },
+  "screening_decisions": {
+    "agent-hq-52181563125-1-1": [
+      "batch_all_answer_indices_zero",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52181563125-1-2": [
+      "batch_all_answer_indices_zero",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52181563125-1-3": [
+      "batch_all_answer_indices_zero",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52181563125-1-4": [
+      "review_rationale_uncertainty",
+      "batch_all_answer_indices_zero",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52181563125-1-5": [
+      "batch_all_answer_indices_zero",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52181563125-1-6": [
+      "batch_all_answer_indices_zero",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52181563125-1-7": [
+      "review_rationale_uncertainty",
+      "batch_all_answer_indices_zero",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52181563125-1-8": [
+      "batch_all_answer_indices_zero",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52181563125-1-9": [
+      "batch_all_answer_indices_zero",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52181563125-1-10": [
+      "batch_all_answer_indices_zero",
+      "independent_source_and_duplicate_screen_pending"
+    ]
+  },
+  "notes": [
+    "Artifact digest verified (SHA-256 e1d82f7856d6c6dc50f79824e0a1ae2da647f35727d6c1ecbb82d6d3618030dd). Final report is complete, with ten distinct IDs, eight AI-unflagged and two flagged, with partition item content identical to draft entries.",
+    "Current concept-first structure: 0/10 fail. All ten answer indices are 0. Original keys and source payload are preserved for independent audit. No questions eligible.",
+    "Scheduled run observed on commit 9165ba48c1c5cc1f57476f5e4c568ed814a84ca2. No new run for the 05:53 IST occurrence on 28 December was visible on checked commits. Cause unknown."
+  ]
+}
