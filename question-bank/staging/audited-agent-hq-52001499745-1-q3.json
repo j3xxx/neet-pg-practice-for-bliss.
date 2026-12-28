@@ -1,0 +1,37 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-3",
+      "decision": "quarantine",
+      "answer_index": 0,
+      "factual_findings": "A is the best answer if the centralized system restricts access to future assignments. The original rationale overstates this as a guarantee; fixed predictable blocks or access to the schedule can undermine concealment. Sequence generation alone (B) is insufficient; blinding (C) operates after allocation; a statistician-managed table (D) does not specify recruiter access restrictions and could provide concealment if independently administered. A is conspicuously detailed and B/D overlap, weakening hard-level discrimination. Preserve ID and index; do not release.",
+      "sources": [
+        {
+          "url": "https://www.bmj.com/content/389/bmj-2024-081124",
+          "section": "CONSORT 2025 items 17–19, especially item 18"
+        },
+        {
+          "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08",
+          "section": "Chapter 8, allocation sequence concealment"
+        }
+      ],
+      "duplicate_scope": "Not cleared; cross-run, registered and embedded comparisons not completed.",
+      "unresolved_checks": [
+        "Alternative ledger names",
+        "Park and official Indian references",
+        "Cross-bank semantic duplication",
+        "Distractor redesign and concept-first explanation"
+      ]
+    }
+  ],
+  "rejected_ids": [
+    "agent-hq-52001499745-1-3"
+  ]
+}
