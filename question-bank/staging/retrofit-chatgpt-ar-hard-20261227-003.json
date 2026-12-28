@@ -1,0 +1,42 @@
+{
+  "kind": "explanation-only-retrofit-v1",
+  "assignment_baseline": "c047b45e8a7353546b9e3e01390afabf8063438f",
+  "author_assignment": "ChatGPT",
+  "source_path": "question-bank/batches/draft-physiology-priority-hard-20261227-adrenal-repro.json",
+  "source_blob_sha": "285644772b5af388fcb1c4d06a9babf0cc9ede2c",
+  "stage": "authored_pending_independent_screen",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "patches": [
+    {
+      "id": "ar-hard-20261227-003",
+      "global_index": 2,
+      "x": "Core concept: During exercise, plasma glucose reflects the balance between glucose entering the blood and glucose being taken up by tissues. A stable concentration can coexist with increased turnover.\nMechanism: Epinephrine stimulates adrenergic signaling in the liver and promotes glycogen breakdown. Hepatic glucose-6-phosphatase converts glucose-6-phosphate to free glucose, allowing the liver to supply the circulation.\nWhy correct: Working muscle increases glucose uptake, so increased hepatic glucose export helps match demand. The measured glucose can remain stable even as liver output rises.\nHigh-yield: Liver glycogen supports circulating glucose, while skeletal muscle uses its own glycogen primarily to supply glycolysis locally during contraction.\nExam trap: A normal plasma glucose value does not imply that the hormonal response is absent. Concentration alone cannot show how quickly glucose appears or disappears.\nRevision takeaway: In exercise, distinguish hepatic glucose export from local muscle glycogen use. Both help meet demand through different routes.",
+      "w": [
+        "Suppressing glucagon would remove a stimulus for hepatic glucose production. Glucagon supports liver glucose output during exercise, so its suppression would not explain sustained delivery to muscle.",
+        "Skeletal muscle has little capacity to generate free glucose from glucose-6-phosphate for export. It feeds its glycogen into local energy metabolism instead of supplying the bloodstream.",
+        "Adrenergic input during exercise tends to restrain pancreatic insulin secretion. Increased insulin would oppose hepatic glucose release, whereas the stem asks how epinephrine supports glucose supply."
+      ],
+      "references": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4674831/",
+          "section": "Hepatic glycogen metabolism and fed-fasting physiology"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK209038/",
+          "section": "Endocrine interactions during exercise"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK279127/",
+          "section": "Glucagon increases hepatic glucose production"
+        },
+        {
+          "url": "https://journals.physiology.org/doi/10.1152/physrev.00038.2012",
+          "section": "Glucose Metabolism"
+        }
+      ]
+    }
+  ],
+  "next_check": "Independently verify liver and skeletal muscle mechanisms and all three distractor rationales. Apply only x and w after clearance and confirmation that the source row still matches."
+}
