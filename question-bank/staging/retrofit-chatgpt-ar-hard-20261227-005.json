@@ -1,0 +1,38 @@
+{
+  "kind": "explanation-only-retrofit-v1",
+  "assignment_baseline": "c047b45e8a7353546b9e3e01390afabf8063438f",
+  "author_assignment": "ChatGPT",
+  "source_path": "question-bank/batches/draft-physiology-priority-hard-20261227-adrenal-repro.json",
+  "source_blob_sha": "285644772b5af388fcb1c4d06a9babf0cc9ede2c",
+  "stage": "authored_pending_independent_screen",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "patches": [
+    {
+      "id": "ar-hard-20261227-005",
+      "global_index": 4,
+      "x": "Core concept: Glucose counterregulation uses several hormonal and neural responses to defend plasma glucose. The adrenal medulla provides the major circulating epinephrine response.\nMechanism: Falling plasma glucose activates central pathways that increase sympathetic preganglionic drive to adrenal chromaffin cells. These cells normally release epinephrine into the blood.\nWhy correct: Selective medullary dysfunction blunts circulating epinephrine during the clamp. The stem explicitly preserves glucagon secretion and peripheral sympathetic terminals, so those responses are spared by the stated lesion.\nHigh-yield: Glucagon and epinephrine can both support hepatic glucose output. Epinephrine becomes especially important when the glucagon response to hypoglycemia is impaired.\nExam trap: Adrenal endocrine secretion and neurotransmitter release at sympathetic nerve terminals are distinct outputs. Injury to one site does not imply loss of the other.\nRevision takeaway: Localize each response to its source. The adrenal medulla supplies circulating epinephrine, while pancreatic alpha cells supply glucagon.",
+      "w": [
+        "Pancreatic alpha cells release glucagon to support hepatic glucose production. Their response is expressly intact in this clamp, so it is not the component most directly weakened.",
+        "ACTH originates in anterior pituitary corticotrophs and stimulates adrenal cortical cortisol production. The lesion is medullary and therefore does not directly remove the pituitary source of ACTH.",
+        "Peripheral sympathetic terminals can release norepinephrine at their target tissues. Those terminals are intact in the stem, so local release is distinct from the attenuated circulating epinephrine response."
+      ],
+      "references": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3755377/",
+          "section": "Physiological responses to hypoglycemia and physiological responses in the postabsorptive state"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6118578/",
+          "section": "Introduction on chromaffin cells and epinephrine counterregulation"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7983553/",
+          "section": "Counter-regulatory response to insulin-induced hypoglycaemia"
+        }
+      ]
+    }
+  ],
+  "next_check": "Independently verify the secretion sources and rationale order. Apply only x and w after clearance and confirmation of a matching source row."
+}
