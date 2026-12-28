@@ -1,0 +1,34 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52244253975-1.json",
+  "input_blob_sha": "4818558b89d979f449e75c64164ee787eea2d7f7",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "rejected_ids": [
+    "agent-hq-52244253975-1-2"
+  ],
+  "decisions": [
+    {
+      "id": "agent-hq-52244253975-1-2",
+      "decision": "quarantine",
+      "answer_index": 1,
+      "factual_findings": "The stem assumes definitive early pregnancy loss despite a mean gestational sac diameter of 22 mm without an embryo. Under the cited transvaginal criteria, 16–24 mm without an embryo is concerning, whereas 25 mm or more without an embryo meets the single-scan size criterion. No qualifying follow-up ultrasound is described. A slow beta-hCG rise raises concern but does not establish loss or diagnose a particular cellular cause. Even if loss were confirmed, the scan does not identify the keyed mechanism of primary trophoblastic degeneration with absent secondary yolk sac incorporation. An explanation-only edit cannot repair the keyed premise.",
+      "sources": [
+        {
+          "url": "https://assets.noviams.com/novi-file-uploads/smfm/Publications_and_Guidelines/Endorsed_Documents/SRU_Lexicon_for_First_Trimester_US_AJOG_PDF_for_Posting.pdf#page=11",
+          "section": "Table 2, concerning versus diagnostic early pregnancy loss criteria"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1546144025004971",
+          "section": "ACR Appropriateness Criteria, 2025 update, criteria for diagnosing failed intrauterine pregnancy"
+        }
+      ],
+      "duplicate_scope": "No release clearance. The targeted registered-stem and explanation search found an ectopic pregnancy question using an extrauterine yolk sac and testing a distinct diagnosis. Full embedded, staged and semantic checks remain open.",
+      "unresolved_checks": [
+        "Preserve the source and hold this keyed version. Any replacement proposal should explicitly specify the scan modality, test supported interpretation or follow-up, and supply coherent options, concept-first rationales and independent review. Do not recycle this rejected blob."
+      ]
+    }
+  ]
+}
