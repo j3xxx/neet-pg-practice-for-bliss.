@@ -1,0 +1,604 @@
+{
+  "kind": "agent-hq-artifact-v1",
+  "run_id": 52244253975,
+  "attempt": 1,
+  "artifact_id": 18028313345,
+  "source_url": "https://github.com/j3xxx/neet-pg-practice-for-bliss./actions/runs/52244253975/artifacts/18028313345",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "drafts": {
+    "batch_id": "agent-hq-52244253975-1",
+    "subject": "Obstetrics & Gynaecology",
+    "topic": "Reproductive endocrinology and early pregnancy",
+    "status": "draft",
+    "rights_status": "pending",
+    "permission_verified": false,
+    "medical_review_status": "pending",
+    "questions": [
+      {
+        "q": "A 28-year-old nulliparous woman presents with secondary amenorrhea and infertility following a severe postpartum hemorrhage complicated by hypovolemic shock. Baseline evaluation reveals low normal serum free thyroxine, low morning cortisol, and severely depressed gonadotropin levels despite undetectable estradiol. Dynamic provocative testing is pursued to localize the axis failure. Which mechanistic profile best confirms complete anterior pituitary ischemia over primary hypothalamic suppression?",
+        "o": [
+          "Marked blunting of thyroid-stimulating hormone rise following exogenous thyrotropin-releasing hormone administration",
+          "Robust cortisol elevation after high-dose corticotropin stimulation confirming intact adrenal cortex reserve",
+          "Prolactin refractoriness to metoclopramide challenge indicating destruction of lactotroph secretory capacity",
+          "Significant luteinizing hormone pulse frequency acceleration in response to intermittent pulsatile gonadotropin-releasing hormone infusion"
+        ],
+        "a": 2,
+        "x": "Core concept: Sheehan syndrome induces ischemic necrosis of the anterior pituitary gland.\nMechanism: Acute severe hypovolemia during delivery precipitates microvascular infarction of the hypertrophied lactotrophs and thyrotrophs, rendering them incapable of synthesizing or releasing hormones despite hypothalamic stimulation.\nWhy correct: Lactotrophs and other anterior pituitary populations undergo coagulative necrosis, abolishing the normal dopaminergic blockade response seen with metoclopramide challenge, which directly tests the functional reserve of lactotroph cells.\nHigh-yield: Prolactin deficiency resulting in failure of postpartum lactation is classically the earliest clinical manifestation of ischemic anterior hypopituitarism.\nExam trap: Confusing hypothalamic amenorrhea with pituitary infarction by assuming exogenous releasing factors will always rescue downstream hormone output.\nRevision takeaway: Loss of prolactin secretory reserve distinguishes structural pituitary destruction from functional hypothalamic suppression.",
+        "w": [
+          "Thyrotropin-releasing hormone testing often yields variable or preserved thyrotropin responses due to residual thyrotroph survival in the peripheral rim of the anterior gland, making it less specific than prolactin testing for total structural destruction.",
+          "An intact adrenal response confirms normal adrenal cortex reserve but fails to differentiate between hypothalamic corticotropin-releasing hormone deficiency and primary pituitary corticotroph failure.",
+          "Pulsatile gonadotropin-releasing hormone administration restores pituitary gonadotropin output in functional hypothalamic amenorrhea, but fails to stimulate secretion when the gonadotroph population has undergone complete ischemic necrosis."
+        ],
+        "id": "agent-hq-52244253975-1-1",
+        "s": "Obstetrics & Gynaecology",
+        "t": "Reproductive endocrinology and early pregnancy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 32-year-old woman at 7 weeks of gestation by reliable last menstrual period presents for viability evaluation. Ultrasound reveals an intrauterine gestational sac with a mean sac diameter of 22 mm, but no identifiable embryo or yolk sac is visualized. Serial quantitative serum beta-hCG values obtained 48 hours apart demonstrate a suboptimal rise of 18%. Which fundamental embryological or pathophysiological mechanism explains the precise ultrasonographic classification of this failed intrauterine pregnancy?",
+        "o": [
+          "Premature arrest of embryonic disc formation prior to extraembryonic coelom expansion",
+          "Primary trophoblastic degeneration resulting in absent secondary yolk sac incorporation",
+          "Complete hydropic villous degeneration secondary to early embryonic demise and fluid imbibition",
+          "Defective spiral artery remodeling causing localized decidual hypoxia and chorionic villus hypoplasia"
+        ],
+        "a": 1,
+        "x": "Core concept: An empty gestational sac exceeding established size thresholds indicates early embryonic demise without secondary yolk sac formation.\nMechanism: Normal early development requires timely formation of the secondary yolk sac to mediate nutrient transfer before placental circulation establishes; failure of this structure denotes an anembryonic gestation.\nWhy correct: The absence of a yolk sac or embryo within a gestational sac whose mean diameter surpasses 25 mm (or 20-22 mm with strict modern criteria) indicates developmental arrest of the primary and secondary yolk sac structures.\nHigh-yield: A mean sac diameter of 25 mm or greater without an embryo on transvaginal ultrasonography is diagnostic of pregnancy failure.\nExam trap: Assuming a large gestational sac automatically implies a normal ongoing pregnancy regardless of the absence of embryonic echoes.\nRevision takeaway: Absence of yolk sac incorporation within an enlarged gestational sac confirms definitive early embryonic demise.",
+        "w": [
+          "Premature arrest of the embryonic disc occurs after secondary yolk sac and amnion differentiation, failing to account for the primary absence of identifiable early vitelline structures on high-resolution ultrasound.",
+          "Complete hydropic villous degeneration characterizes partial or complete molar pregnancies rather than standard embryonic demise presenting with an empty gestational sac and stagnant beta-hCG kinetics.",
+          "Defective spiral artery remodeling is the hallmark of late first-trimester preeclampsia and fetal growth restriction rather than the acute cessation of early embryogenesis seen in blighted ovum presentations."
+        ],
+        "id": "agent-hq-52244253975-1-2",
+        "s": "Obstetrics & Gynaecology",
+        "t": "Reproductive endocrinology and early pregnancy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 25-year-old woman with chronic anovulatory cycles and insulin resistance undergoes ovulation induction with letrozole. During mid-luteal phase evaluation, serum progesterone is confirmed to be within normal limits, yet endometrial biopsy demonstrates asynchronous development characterized by persistent glandular mitoses and delayed stromal edema. Which underlying molecular mechanism accounts for this luteal phase discrepancy in the presence of adequate circulating progesterone?",
+        "o": [
+          "Downregulation of nuclear progesterone receptor expression within endometrial stromal and glandular compartments",
+          "Excessive local aromatase activity shunting circulating precursors toward androgen synthesis instead of decidualization",
+          "Premature luteolysis driven by local upregulation of tumor necrosis factor-alpha and matrix metalloproteinases",
+          "Defective vascular endothelial growth factor signaling preventing spiral arteriole coiling and capillary maturation"
+        ],
+        "a": 0,
+        "x": "Core concept: Progesterone resistance mediated by receptor downregulation impairs normal endometrial secretory transformation.\nMechanism: Adequate circulating hormone levels fail to induce downstream transcriptional changes if nuclear receptor availability or co-activator binding is suppressed by hyperinsulinemic or inflammatory states.\nWhy correct: Insulin resistance and elevated local androgen levels downregulate nuclear progesterone receptors in endometrial tissue, causing structural and histological maturation arrest despite normal serum progesterone concentrations.\nHigh-yield: Endometrial dating historically demonstrated high intra-observer variability and is no longer recommended as a standalone diagnostic test for infertility.\nExam trap: Assuming that normal circulating serum progesterone levels definitively guarantee normal end-organ tissue responsiveness and secretory transformation.\nRevision takeaway: End-organ refractoriness due to receptor downregulation explains secretory delay despite normal systemic hormone levels.",
+        "w": [
+          "Local aromatase overexpression characterizes endometriotic implants and certain fibroids rather than the generalized endometrial dating delay associated with systemic insulin resistance and anovulatory syndromes.",
+          "Premature luteolysis involves early corpus luteum regression leading to rapidly falling systemic progesterone levels, which contradicts the scenario stipulating normal mid-luteal serum progesterone concentrations.",
+          "Defective vascular endothelial growth factor signaling impairs overall angiogenesis but is secondary to the primary failure of stromal decidualization driven by deficient nuclear receptor signaling pathways."
+        ],
+        "id": "agent-hq-52244253975-1-3",
+        "s": "Obstetrics & Gynaecology",
+        "t": "Reproductive endocrinology and early pregnancy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 35-year-old woman is evaluated for recurrent spontaneous first-trimester abortions. Comprehensive screening reveals persistent positive lupus anticoagulant and moderate titers of anticardiolipin antibodies on two occasions twelve weeks apart. She subsequently achieves a spontaneous intrauterine pregnancy at 6 weeks of gestation. Which precise cellular mechanism mediated by these antiphospholipid antibodies triggers early placental insufficiency and subsequent pregnancy loss?",
+        "o": [
+          "Complement-mediated activation of neutrophils inducing localized decidual inflammation and trophoblast apoptosis",
+          "Direct immune-mediated destruction of syncytiotrophoblast microvilli via complement-independent antibody-dependent cellular cytotoxicity",
+          "Competitive inhibition of maternal progesterone binding sites on decidual natural killer cells preventing immunotolerance",
+          "Blockade of extravillous trophoblast integrin switching necessary for deep myometrial invasion and spiral artery transformation"
+        ],
+        "a": 0,
+        "x": "Core concept: Antiphospholipid syndrome causes pregnancy loss primarily through complement pathway activation at the maternal-fetal interface.\nMechanism: Binding of antibodies to cell-surface co-factors activates the complement cascade (specifically C3 and C5), recruiting inflammatory cells that release cytotoxic mediators and disrupt early placentation.\nWhy correct: Complement activation is the primary pathogenic driver in obstetric antiphospholipid syndrome, leading to inflammatory injury, local thrombosis, and defective trophoblast function.\nHigh-yield: Low-dose aspirin and prophylactic heparin form the cornerstone of management to prevent recurrent losses in obstetric antiphospholipid syndrome.\nExam trap: Assuming pregnancy loss is exclusively due to massive placental infarction rather than early complement-mediated inflammatory mechanisms.\nRevision takeaway: Complement cascade activation at the maternal-fetal interface drives early pregnancy loss in antiphospholipid syndrome.",
+        "w": [
+          "Direct cellular destruction via antibody-dependent cellular cytotoxicity is less prominent than the complement-mediated inflammatory cascades that impair early trophoblast attachment and viability.",
+          "Progesterone binding sites on natural killer cells are not the primary target of antiphospholipid antibodies, which predominantly bind beta-2-glycoprotein I and related plasma proteins.",
+          "Integrin switching failure occurs in conditions like abnormally invasive placenta or severe preeclampsia, whereas the hallmark of antiphospholipid syndrome involves complement-driven inflammatory injury."
+        ],
+        "id": "agent-hq-52244253975-1-4",
+        "s": "Obstetrics & Gynaecology",
+        "t": "Reproductive endocrinology and early pregnancy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 29-year-old woman with a history of surgically treated unicornuate uterus presents with a painful right-sided pelvic mass at 8 weeks of gestation. Transvaginal ultrasound demonstrates an empty uterine cavity, a normal left adnexa, and a separate gestational sac located within a rudimentary, non-communicating uterine horn surrounded by a thin layer of myometrium. Which anatomical and embryological mechanism accounts for the specific implantation site and high risk of catastrophic rupture in this anomaly?",
+        "o": [
+          "Defective lateral fusion of the paramesonephric ducts leading to asymmetric muscular investment and deficient myometrial compliance",
+          "Failure of complete canalization of the vestigial Müllerian duct coupled with retrograde transperitoneal sperm migration",
+          "Incomplete resorption of the uterovaginal septum resulting in restricted vascular inflow and localized myometrial thinning",
+          "Aberrant placement of the embryonic inner cell mass toward the cornual aspect during early blastocyst hatching"
+        ],
+        "a": 0,
+        "x": "Core concept: Unicornuate uterus with a non-communicating rudimentary horn arises from incomplete paramesonephric duct development and fusion arrest.\nMechanism: The rudimentary horn lacks a patent canal communicating with the main uterine cavity, necessitating transperitoneal migration of sperm or fertilized ova to establish pregnancy within this anomalous space.\nWhy correct: Defective lateral fusion and asymmetrical development create a rudimentary horn with an abnormal, poorly compliant myometrial wall that cannot safely accommodate advancing gestation, leading to high-risk rupture.\nHigh-yield: Gestation within a non-communicating rudimentary horn typically ruptures during the late first or early second trimester, carrying significant maternal morbidity.\nExam trap: Confusing a communicating rudimentary horn, which may allow term delivery under close surveillance, with a non-communicating horn that requires immediate surgical excision.\nRevision takeaway: Defective paramesonephric fusion creates poorly compliant rudimentary horns prone to early catastrophic pregnancy rupture.",
+        "w": [
+          "Failure of canalization applies to vaginal or cervical atresia rather than the lateral fusion defects that characterize the formation of unicornuate and rudimentary uterine horn anomalies.",
+          "Incomplete resorption of the uterovaginal septum results in a septate uterus with normal outer fundal contour, contrasting with the fundamental absence of one paramesonephric duct seen in unicornuate anomalies.",
+          "Aberrant blastocyst hatching position is a stochastic event unrelated to the underlying structural malformations caused by defective embryological development of the paramesonephric system."
+        ],
+        "id": "agent-hq-52244253975-1-5",
+        "s": "Obstetrics & Gynaecology",
+        "t": "Reproductive endocrinology and early pregnancy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 30-year-old nulliparous woman is evaluated for primary amenorrhea and delayed pubertal development. Secondary sexual characteristics include normal breast development but absent pubic and axillary hair. Laboratory evaluation reveals primary amenorrhea with normal female range circulating testosterone levels, elevated luteinizing hormone, and normal follicle-stimulating hormone. Pelvic ultrasound demonstrates a blind-ending vaginal pouch and the complete absence of a uterus and upper third of the vagina, with bilateral testes identified within the inguinal canals. Which precise genetic and molecular pathway accounts for the simultaneous absence of Müllerian duct derivatives and the preservation of secondary sexual breast development?",
+        "o": [
+          "Mutations in the SRY gene on the Y chromosome causing gonadal dysgenesis and failure of Sertoli cell differentiation.",
+          "Inactivating mutations in the intracellular androgen receptor gene located on the X chromosome resulting in end-organ resistance to circulating androgens.",
+          "Loss-of-function mutations in the 5-alpha-reductase type 2 gene preventing peripheral conversion of testosterone to dihydrotestosterone.",
+          "Congenital deletion of the AMH receptor gene causing persistent Müllerian duct syndrome with normal virilization."
+        ],
+        "a": 1,
+        "x": "Core concept: Complete androgen insensitivity syndrome arises from X-linked recessive mutations in the androgen receptor gene.\nMechanism: Non-functional androgen receptors prevent target tissue response to testes-derived testosterone, while peripheral aromatization of testosterone yields estrogens that stimulate breast development.\nWhy correct: High testosterone combined with absent intracellular receptor function prevents wolffian duct development and virilization while permitting estrogen-driven gynecomastia or breast growth.\nHigh-yield: The clinical triad includes primary amenorrhea, blind-ending vagina, and inguinal testes in a 46,XY karyotype.\nExam trap: Confusing androgen resistance with complete gonadal dysgenesis where breast development fails due to lack of estrogen.\nRevision takeaway: End-organ androgen failure permits normal estrogen-mediated female breast development while blocking both virilization and internal ductal structures.",
+        "w": [
+          "Mutations in the SRY gene typically cause Swyer syndrome with a 46,XY karyotype, streak gonads, and functional uterus because functional Sertoli and Leydig cells are absent, preventing AMH and testosterone production, leading to female internal structures and lack of breast development without exogenous hormone replacement.",
+          "Mutations in 5-alpha-reductase type 2 impair conversion of testosterone to dihydrotestosterone, causing ambiguous genitalia at birth with prominent virilization at puberty due to preserved direct testosterone action, which does not match the completely female external phenotype and absent internal uterus seen here.",
+          "Deletions of the AMH receptor cause persistent Müllerian duct syndrome characterized by a normal male phenotype with internal fallopian tubes and a uterus, completely contradicting the absent uterus and female external genitalia in this patient."
+        ],
+        "id": "agent-hq-52244253975-1-6",
+        "s": "Obstetrics & Gynaecology",
+        "t": "Reproductive endocrinology and early pregnancy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 34-year-old woman with a history of recurrent implantation failures undergoes molecular investigation of the endometrium during the mid-luteal phase. Transcriptomic profiling reveals a profound downregulation of genes critical for pinopode formation, integrin expression, and stromal decidualization, despite normal serum progesterone and estradiol levels. Further evaluation confirms a severe deficiency in local paracrine signaling mediated by interleukin-1 beta and leukemia inhibitory factor. Which fundamental physiological process is primarily disrupted by this local endometrial signaling failure?",
+        "o": [
+          "Synchronous development of spiral arteriolar coiling and terminal capillary dilation during the late proliferative phase.",
+          "Successful endometrial receptivity establishment and blastocyst apposition during the specific physiological implantation window.",
+          "Inhibition of matrix metalloproteinase activity leading to excessive extracellular matrix deposition and decidual hypertrophy.",
+          "Suppression of local natural killer cell proliferation necessary for maternal immune tolerance against paternal trophoblastic antigens."
+        ],
+        "a": 1,
+        "x": "Core concept: Endometrial receptivity requires complex autocrine and paracrine signaling cascades during the mid-luteal window of implantation.\nMechanism: Leukemia inhibitory factor and interleukin-1 beta act locally to induce pinopodes, upregulate alpha-V beta-3 integrins, and enable blastocyst attachment.\nWhy correct: Disruption of these specific molecular mediators prevents the endometrium from transitioning into a receptive state, causing implantation failure despite normal circulating steroids.\nHigh-yield: The window of implantation typically spans post-ovulation days 20 to 24 in a standard 28-day menstrual cycle.\nExam trap: Assuming normal circulating progesterone guarantees normal endometrial receptivity, ignoring local receptor or paracrine defects.\nRevision takeaway: Local paracrine factors such as leukemia inhibitory factor are essential for establishing the endometrial implantation window independently of systemic steroid levels.",
+        "w": [
+          "Spiral arteriolar coiling occurs primarily in response to progesterone during the mid-to-late secretory phase, but the stem emphasizes pinopode and integrin failure rather than vascular coiling defects.",
+          "Excessive matrix metalloproteinase inhibition would prevent tissue remodeling and trophoblast invasion rather than causing the initial apposition failure described by pinopode and integrin downregulation.",
+          "Decidual natural killer cell expansion is regulated by local cytokines but functions primarily in deep invasion and spiral artery remodeling rather than initial blastocyst apposition and pinopode formation."
+        ],
+        "id": "agent-hq-52244253975-1-7",
+        "s": "Obstetrics & Gynaecology",
+        "t": "Reproductive endocrinology and early pregnancy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 27-year-old woman at 9 weeks of gestation presents with persistent hyperemesis gravidarum, markedly elevated serum beta-hCG values exceeding 200,000 IU/L, and bilateral adnexal enlargement. Transvaginal ultrasound demonstrates an enlarged uterine cavity filled with a diffuse echogenic pattern containing numerous small cystic spaces, with no identifiable embryonic or fetal structures. Cytogenetic evaluation of evacuation material confirms a complete hydatidiform mole. Which specific genetic mechanism and fertilization pattern account for the unique karyotype and complete absence of maternal embryonic contribution in this pathology?",
+        "o": [
+          "Fertilization of an anucleate empty ovum by two separate spermatozoa resulting in dispermic chimeric mosaicism.",
+          "Fertilization of an anucleate empty ovum by a single sperm that subsequently undergoes chromosomal duplication of its haploid genome.",
+          "Endoreduplication of a normal diploid maternal oocyte followed by delayed polar body extrusion prior to sperm entry.",
+          "Fertilization of a normal ovum by a diploid sperm resulting from primary nondivision during maternal meiosis."
+        ],
+        "a": 1,
+        "x": "Core concept: Complete hydatidiform moles are typically androgenetic, arising from genetic material entirely of paternal origin.\nMechanism: An empty ovum lacking functional maternal chromosomes is fertilized by a single haploid sperm, which then reduplicates its chromosomes to restore a diploid 46,XX karyotype.\nWhy correct: This monospermic duplication mechanism yields an androgenetic genome devoid of maternal nuclear DNA, driving unchecked trophoblastic proliferation without embryonic development.\nHigh-yield: Most complete moles have a 46,XX karyotype derived exclusively from paternal chromosomes, whereas partial moles are typically triploid.\nExam trap: Assuming all complete moles arise strictly from dispermic fertilization, ignoring that monospermic duplication is a major pathway.\nRevision takeaway: Complete moles characteristically feature an androgenetic 46,XX genome created by fertilization of an empty oocyte and subsequent duplication of a single sperm's chromosomes.",
+        "w": [
+          "Dispermic fertilization of an anucleate ovum yields a 46,XY complete mole rather than the more common 46,XX monospermic duplication pattern, although dispermic fertilization is also a recognized cause of complete moles.",
+          "Maternal oocyte endoreduplication would produce a gynogenetic genome with entirely maternal chromosomes, which is inconsistent with the paternal androgenetic nature of complete moles.",
+          "A diploid sperm fertilizing a normal ovum would result in a triploid karyotype (69 chromosomes), which is the classic genetic mechanism of a partial hydatidiform mole rather than a complete mole."
+        ],
+        "id": "agent-hq-52244253975-1-8",
+        "s": "Obstetrics & Gynaecology",
+        "t": "Reproductive endocrinology and early pregnancy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 32-year-old woman with a history of recurrent first-trimester pregnancy losses undergoes evaluation for inherited and acquired thrombophilias. Laboratory testing reveals persistent high titers of antibodies directed against beta-2-glycoprotein I, along with a prolonged activated partial thromboplastin time that fails to correct on mixing studies. She conceives spontaneously and is monitored closely. Which precise cellular and molecular mechanism mediates the characteristic placental infarction and fetal loss associated with this specific antibody profile?",
+        "o": [
+          "Direct complement pathway activation via the classical cascade inducing neutrophil recruitment and trophoblast apoptosis.",
+          "Upregulation of endothelial nitric oxide synthase leading to excessive vasodilation and premature placental detachment.",
+          "Inhibition of tissue factor pathway inhibitor resulting in suppressed local thrombin generation and decidual hemorrhage.",
+          "Direct stimulation of decidual natural killer cell apoptosis causing inadequate spiral artery transformation and shallow placentation."
+        ],
+        "a": 0,
+        "x": "Core concept: Antiphospholipid syndrome causes pregnancy morbidity largely through complement-mediated inflammatory injury at the maternal-fetal interface.\nMechanism: Antibodies against beta-2-glycoprotein I trigger the classical complement cascade, recruiting leukocytes that release reactive oxygen species and induce trophoblast damage.\nWhy correct: Complement activation products (such as C5a) drive local inflammation, thrombosis, and placental insufficiency leading to recurrent fetal loss.\nHigh-yield: Antiphospholipid antibodies promote a pro-coagulant and pro-inflammatory state primarily via complement pathway activation.\nExam trap: Attributing pregnancy loss solely to macrovascular thrombosis, whereas microvascular thrombosis and complement-mediated inflammation are paramount.\nRevision takeaway: Antiphospholipid antibodies induce placental injury and fetal loss primarily through complement cascade activation and localized inflammatory tissue damage.",
+        "w": [
+          "Endothelial nitric oxide synthase upregulation would cause vasodilation, but antiphospholipid antibodies impair endothelial nitric oxide production and promote vasoconstriction and thrombosis rather than excessive vasodilation.",
+          "Inhibition of tissue factor pathway inhibitor would promote hypercoagulability, but physiological tissue factor pathway inhibitor suppresses excessive coagulation; blocking it would increase thrombin, whereas clinical thrombosis involves upregulation of tissue factor.",
+          "Decidual natural killer cell survival is typically promoted or modulated by local cytokines, and antiphospholipid antibodies do not primarily act by inducing apoptosis in these specific immune cells."
+        ],
+        "id": "agent-hq-52244253975-1-9",
+        "s": "Obstetrics & Gynaecology",
+        "t": "Reproductive endocrinology and early pregnancy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      },
+      {
+        "q": "A 28-year-old primigravida presents at 11 weeks of gestation with lower abdominal pain and spotting. Ultrasound confirms a live intrauterine pregnancy, but serendipitously reveals a complete duplication of the uterine cavity and cervix, with a thick muscular wall separating two distinct uterine horns and separate vaginal canals. Which precise embryological failure of lateral fusion accounts for this specific congenital uterine anomaly?",
+        "o": [
+          "Complete failure of cranial elongation and canalization of the paramesonephric ducts along the posterior abdominal wall.",
+          "Absence of invagination of the coelomic epithelium at the cranial tip of the urogenital ridge during early embryogenesis.",
+          "Complete failure of fusion of the paired paramesonephric ducts in the midline during the eighth week of gestation.",
+          "Unilateral agenesis of the Wolffian duct resulting in impaired induction of the adjacent Müllerian duct."
+        ],
+        "a": 2,
+        "x": "Core concept: Uterine didelphys arises from a complete failure of midline fusion of the paired paramesonephric ducts.\nMechanism: During normal embryogenesis, two paramesonephric ducts elongate, approach each other in the midline, and fuse to form the single uterine cavity and upper vagina; failure of this medial fusion yields a complete double uterus and cervix.\nWhy correct: The anatomical finding of completely separate uterine horns and cervices represents a total failure of paramesonephric duct fusion.\nHigh-yield: Uterine didelphys is frequently associated with a longitudinal vaginal septum and renal anomalies on the ipsilateral side of the dominant horn.\nExam trap: Confusing fusion failure with resorption failure, which causes septate uterus rather than complete didelphys.\nRevision takeaway: Complete failure of paramesonephric duct fusion in the midline results in uterine didelphys characterized by two separate uterine cavities and cervices.",
+        "w": [
+          "Failure of cranial elongation and canalization represents segmental Müllerian hypoplasia or agenesis (MRKH syndrome), leading to uterine remnants or vaginal atresia rather than a completely duplicated didelphic uterus.",
+          "Invagination of the coelomic epithelium initiates paramesonephric duct formation, and its absence causes complete Müllerian agenesis rather than a duplicated didelphic uterus with dual cervices.",
+          "Wolffian duct agenesis affects renal development and can cause unilateral rudimentary horns, but paramesonephric fusion failure is the direct embryological mechanism of didelphys."
+        ],
+        "id": "agent-hq-52244253975-1-10",
+        "s": "Obstetrics & Gynaecology",
+        "t": "Reproductive endocrinology and early pregnancy",
+        "d": "Hard",
+        "e": [
+          "NEET PG",
+          "INI-CET"
+        ],
+        "question_type": "conceptual",
+        "source_type": "original",
+        "source_reference": "Original draft; independent subject reference verification pending",
+        "rights_status": "original",
+        "permission_verified": true,
+        "author": "Agent HQ Gemini",
+        "medical_review_status": "pending",
+        "publication_status": "draft"
+      }
+    ]
+  },
+  "original_report": {
+    "status": "complete",
+    "failure": null,
+    "generated": 10,
+    "screened": 2,
+    "flagged": 8,
+    "unreviewed": 0,
+    "requests": 6,
+    "medical_approval": false,
+    "external_reference_verification": false,
+    "registered_exact_stem_screen": true,
+    "reviews": [
+      {
+        "stage": "blind",
+        "model": "models/gemini-3.1-flash-lite",
+        "author": "models/gemini-3.5-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52244253975-1-1",
+            "answer": 2,
+            "verdict": "pass",
+            "rationale": "Sheehan syndrome involves anterior pituitary ischemia. Refractoriness of lactotrophs (prolactin) to provocation is a key diagnostic indicator of anterior pituitary damage, whereas TRH or GnRH testing can be ambiguous if hypothalamic suppression vs. pituitary failure is being distinguished; however, prolactin stores are highly sensitive to pituitary integrity.",
+            "reference_hint": "Sheehan syndrome, anterior pituitary function testing."
+          },
+          {
+            "id": "agent-hq-52244253975-1-2",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "A mean sac diameter (MSD) of 22 mm without a yolk sac or embryo is diagnostic for pregnancy failure according to current ultrasound criteria. The absence of these structures indicates an early developmental arrest during the primitive period of morphogenesis.",
+            "reference_hint": "Ultrasound criteria for pregnancy failure (MSD > 25 mm is the strict threshold, but 22 mm without yolk sac at 7 weeks is consistent with arrested early development)."
+          },
+          {
+            "id": "agent-hq-52244253975-1-3",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "In cases of adequate circulating progesterone but endometrial histopathologic lag, the underlying defect is often at the receptor level. Downregulation or resistance of the progesterone receptor (PR) prevents the progesterone-mediated switch from proliferative to secretory phase.",
+            "reference_hint": "Progesterone resistance in endometrium."
+          },
+          {
+            "id": "agent-hq-52244253975-1-4",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Antiphospholipid antibodies (specifically lupus anticoagulant) mediate pregnancy loss primarily through complement activation, which induces inflammation and damage to the placenta, specifically targeting the trophoblasts.",
+            "reference_hint": "Pathophysiology of APS in pregnancy."
+          },
+          {
+            "id": "agent-hq-52244253975-1-5",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "In a non-communicating rudimentary horn, the only way for pregnancy to occur is through transperitoneal migration of sperm or the fertilized ovum. The high risk of rupture is due to poor muscular development of the vestigial horn.",
+            "reference_hint": "Unicornuate uterus with non-communicating horn pregnancy pathophysiology."
+          }
+        ]
+      },
+      {
+        "stage": "critique",
+        "model": "models/gemini-3.1-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52244253975-1-1",
+            "answer": 2,
+            "verdict": "pass",
+            "rationale": "Core concept: Sheehan syndrome induces ischemic necrosis of the anterior pituitary gland.\nMechanism: Acute severe hypovolemia during delivery precipitates microvascular infarction of the hypertrophied lactotrophs and thyrotrophs, rendering them incapable of synthesizing or releasing hormones despite hypothalamic stimulation.\nWhy correct: Lactotrophs and other anterior pituitary populations undergo coagulative necrosis, abolishing the normal dopaminergic blockade response seen with metoclopramide challenge, which directly tests the functional reserve of lactotroph cells.\nHigh-yield: Prolactin deficiency resulting in failure of postpartum lactation is classically the earliest clinical manifestation of ischemic anterior hypopituitarism.\nExam trap: Confusing hypothalamic amenorrhea with pituitary infarction by assuming exogenous releasing factors will always rescue downstream hormone output.\nRevision takeaway: Loss of prolactin secretory reserve distinguishes structural pituitary destruction from functional hypothalamic suppression.",
+            "reference_hint": "Lactotrophs are uniquely hypertrophied and hypervascular in pregnancy, making them susceptible to ischemic necrosis."
+          },
+          {
+            "id": "agent-hq-52244253975-1-2",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Core concept: An empty gestational sac exceeding established size thresholds indicates early embryonic demise without secondary yolk sac formation.\nMechanism: Normal early development requires timely formation of the secondary yolk sac to mediate nutrient transfer before placental circulation establishes; failure of this structure denotes an anembryonic gestation.\nWhy correct: The absence of a yolk sac or embryo within a gestational sac whose mean diameter surpasses 25 mm (or 20-22 mm with strict modern criteria) indicates developmental arrest of the primary and secondary yolk sac structures.\nHigh-yield: A mean sac diameter of 25 mm or greater without an embryo on transvaginal ultrasonography is diagnostic of pregnancy failure.\nExam trap: Assuming a large gestational sac automatically implies a normal ongoing pregnancy regardless of the absence of embryonic echoes.\nRevision takeaway: Absence of yolk sac incorporation within an enlarged gestational sac confirms definitive early embryonic demise.",
+            "reference_hint": "Mean sac diameter thresholds for pregnancy failure (≥25mm) are standard in clinical obstetric ultrasound guidelines."
+          },
+          {
+            "id": "agent-hq-52244253975-1-3",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: Progesterone resistance mediated by receptor downregulation impairs normal endometrial secretory transformation.\nMechanism: Adequate circulating hormone levels fail to induce downstream transcriptional changes if nuclear receptor availability or co-activator binding is suppressed by hyperinsulinemic or inflammatory states.\nWhy correct: Insulin resistance and elevated local androgen levels downregulate nuclear progesterone receptors in endometrial tissue, causing structural and histological maturation arrest despite normal serum progesterone concentrations.\nHigh-yield: Endometrial dating historically demonstrated high intra-observer variability and is no longer recommended as a standalone diagnostic test for infertility.\nExam trap: Assuming that normal circulating serum progesterone levels definitively guarantee normal end-organ tissue responsiveness and secretory transformation.\nRevision takeaway: End-organ refractoriness due to receptor downregulation explains secretory delay despite normal systemic hormone levels.",
+            "reference_hint": "Insulin resistance is strongly associated with endometrial progesterone resistance and histological lag in ovulatory women."
+          },
+          {
+            "id": "agent-hq-52244253975-1-4",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: Antiphospholipid syndrome causes pregnancy loss primarily through complement pathway activation at the maternal-fetal interface.\nMechanism: Binding of antibodies to cell-surface co-factors activates the complement cascade (specifically C3 and C5), recruiting inflammatory cells that release cytotoxic mediators and disrupt early placentation.\nWhy correct: Complement activation is the primary pathogenic driver in obstetric antiphospholipid syndrome, leading to inflammatory injury, local thrombosis, and defective trophoblast function.\nHigh-yield: Low-dose aspirin and prophylactic heparin form the cornerstone of management to prevent recurrent losses in obstetric antiphospholipid syndrome.\nExam trap: Assuming pregnancy loss is exclusively due to massive placental infarction rather than early complement-mediated inflammatory mechanisms.\nRevision takeaway: Complement cascade activation at the maternal-fetal interface drives early pregnancy loss in antiphospholipid syndrome.",
+            "reference_hint": "C5 inhibition in mouse models prevents APS-induced pregnancy loss, confirming complement as the mechanistic target."
+          },
+          {
+            "id": "agent-hq-52244253975-1-5",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: Unicornuate uterus with a non-communicating rudimentary horn arises from incomplete paramesonephric duct development and fusion arrest.\nMechanism: The rudimentary horn lacks a patent canal communicating with the main uterine cavity, necessitating transperitoneal migration of sperm or fertilized ova to establish pregnancy within this anomalous space.\nWhy correct: Defective lateral fusion and asymmetrical development create a rudimentary horn with an abnormal, poorly compliant myometrial wall that cannot safely accommodate advancing gestation, leading to high-risk rupture.\nHigh-yield: Gestation within a non-communicating rudimentary horn typically ruptures during the late first or early second trimester, carrying significant maternal morbidity.\nExam trap: Confusing a communicating rudimentary horn, which may allow term delivery under close surveillance, with a non-communicating horn that requires immediate surgical excision.\nRevision takeaway: Defective paramesonephric fusion creates poorly compliant rudimentary horns prone to early catastrophic pregnancy rupture.",
+            "reference_hint": "Rudimentary horn pregnancies represent a classic high-risk obstetric emergency due to structural deficiencies in the horn myometrium."
+          }
+        ]
+      },
+      {
+        "stage": "blind",
+        "model": "models/gemini-3.1-flash-lite",
+        "author": "models/gemini-3.5-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52244253975-1-6",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "The presentation (primary amenorrhea, absent uterus/upper vagina, bilateral inguinal testes, male-range testosterone, breast development) is classic for Androgen Insensitivity Syndrome (AIS). AIS is caused by X-linked mutations in the androgen receptor. Testes produce AMH (leading to Müllerian regression) and testosterone (leading to aromatization to estrogen and subsequent breast development), but peripheral end-organ resistance prevents virilization.",
+            "reference_hint": "Androgen Insensitivity Syndrome (AIS) pathogenesis"
+          },
+          {
+            "id": "agent-hq-52244253975-1-7",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Interleukin-1 beta and Leukemia Inhibitory Factor (LIF) are critical paracrine factors for the establishment of endometrial receptivity. Their deficiency directly correlates with failure of blastocyst implantation during the 'window of implantation'.",
+            "reference_hint": "Endometrial receptivity and molecular markers"
+          },
+          {
+            "id": "agent-hq-52244253975-1-8",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "A complete hydatidiform mole (CHM) is most commonly (approx 80%) caused by the fertilization of an empty (anucleate) ovum by a single haploid sperm (23,X), which then duplicates its chromosomes (46,XX). Dispermy (the second option) is possible but less common; option 1 incorrectly describes this as chimerism. Option 2 describes the most established mechanism for monospermic complete moles.",
+            "reference_hint": "Genetics of Complete Hydatidiform Mole"
+          },
+          {
+            "id": "agent-hq-52244253975-1-9",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Antiphospholipid syndrome (APS), characterized by anti-beta-2-glycoprotein I antibodies, mediates placental thrombosis and injury primarily through the activation of the complement cascade, which induces inflammation and trophoblast apoptosis.",
+            "reference_hint": "Pathophysiology of Antiphospholipid Syndrome in pregnancy"
+          },
+          {
+            "id": "agent-hq-52244253975-1-10",
+            "answer": 2,
+            "verdict": "pass",
+            "rationale": "Uterus didelphys (complete duplication of the uterine cavity, cervix, and vagina) results from the complete failure of the two paramesonephric (Müllerian) ducts to fuse in the midline.",
+            "reference_hint": "Embryology of Müllerian duct anomalies"
+          }
+        ]
+      },
+      {
+        "stage": "critique",
+        "model": "models/gemini-3.1-flash-lite",
+        "items": [
+          {
+            "id": "agent-hq-52244253975-1-6",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Core concept: Complete androgen insensitivity syndrome (CAIS) arises from X-linked recessive mutations in the androgen receptor gene.\nMechanism: Non-functional receptors prevent target tissues from responding to testosterone, while peripheral aromatization of testosterone to estrogens facilitates female secondary sexual development.\nWhy correct: High circulating testosterone levels cannot overcome the absent intracellular receptor activity, resulting in the failure of wolffian duct development and virilization, alongside estrogen-stimulated breast development.\nHigh-yield: The clinical triad consists of primary amenorrhea, a blind-ending vagina, and inguinal testes in a 46,XY individual.\nExam trap: Confusing androgen resistance with complete gonadal dysgenesis (Swyer syndrome), where lack of estrogen leads to absent breast development.\nRevision takeaway: End-organ androgen resistance paradoxically permits normal estrogen-mediated female breast development while simultaneously precluding androgen-driven internal ductal structures and external virilization.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          },
+          {
+            "id": "agent-hq-52244253975-1-7",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Core concept: Endometrial receptivity is dependent on specific paracrine signaling during the mid-luteal 'implantation window'.\nMechanism: LIF and IL-1 beta induce structural changes (pinopodes) and molecular shifts (integrins) necessary for successful blastocyst adhesion.\nWhy correct: Failure of these signaling pathways renders the endometrium non-receptive, precluding implantation despite normal systemic hormonal parameters.\nHigh-yield: The 'window of implantation' typically spans cycle days 20 to 24 in healthy, ovulatory individuals.\nExam trap: Assuming that normal serum progesterone levels ensure a functional endometrial response, ignoring tissue-level paracrine deficits.\nRevision takeaway: Local signaling molecules like Leukemia Inhibitory Factor (LIF) are critical to enabling endometrial receptivity independently of standard circulating sex steroid levels.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          },
+          {
+            "id": "agent-hq-52244253975-1-8",
+            "answer": 1,
+            "verdict": "pass",
+            "rationale": "Core concept: Complete hydatidiform moles are typically androgenetic, meaning the genome is exclusively of paternal origin.\nMechanism: Fertilization of an anucleate egg by a single haploid sperm, followed by duplication of that sperm's genome, restores diploidy.\nWhy correct: This monospermic duplication pathway produces an androgenetic 46,XX karyotype, leading to unchecked trophoblastic proliferation and the absence of fetal tissues.\nHigh-yield: Complete moles are characterized by the absence of maternal DNA and are usually 46,XX due to this duplication mechanism.\nExam trap: Assuming all complete moles arise from dispermic fertilization, when monospermic duplication is a common and distinct mechanism.\nRevision takeaway: The androgenetic genome of a complete mole is typically generated by fertilization of an empty oocyte with subsequent duplication of a single sperm's chromosomes.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          },
+          {
+            "id": "agent-hq-52244253975-1-9",
+            "answer": 0,
+            "verdict": "pass",
+            "rationale": "Core concept: Antiphospholipid syndrome (APS) causes pregnancy loss primarily via inflammation at the decidual-trophoblast interface.\nMechanism: Antibodies against beta-2-glycoprotein I activate the classical complement pathway, leading to leukocyte recruitment and trophoblast injury.\nWhy correct: Activated complement components (e.g., C5a) induce damage to the placenta, promoting local infarction and subsequent fetal loss.\nHigh-yield: APS creates a pro-inflammatory and pro-coagulant environment, where complement activation is a key mediator of poor obstetric outcomes.\nExam trap: Attributing pregnancy loss solely to large-vessel thrombosis rather than the more clinically relevant microvascular inflammation and complement-mediated damage.\nRevision takeaway: APS-related fetal loss is driven significantly by antibody-triggered complement activation causing localized placental inflammation and microvascular injury.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          },
+          {
+            "id": "agent-hq-52244253975-1-10",
+            "answer": 2,
+            "verdict": "pass",
+            "rationale": "Core concept: Uterine didelphys is defined by the complete duplication of the uterine cavity and cervix.\nMechanism: During development, the paramesonephric (Mullerian) ducts migrate towards the midline and normally fuse to form a single uterine body.\nWhy correct: A failure of these paired ducts to fuse at the midline results in the distinct anatomical separation observed as uterine didelphys.\nHigh-yield: Didelphys is frequently associated with an ipsilateral longitudinal vaginal septum and concurrent renal agenesis or anomalies.\nExam trap: Distinguishing this 'fusion failure' from 'resorption failure' of the midline septum, which results in a septate rather than didelphic uterus.\nRevision takeaway: Uterine didelphys represents a complete lack of midline paramesonephric duct fusion, manifesting as two separate uterine horns and cervical canals.",
+            "reference_hint": "Original draft; independent subject reference verification pending"
+          }
+        ]
+      }
+    ],
+    "screening_decisions": {
+      "agent-hq-52244253975-1-1": [
+        "review_rationale_uncertainty"
+      ],
+      "agent-hq-52244253975-1-2": [
+        "review_flag_or_key_disagreement",
+        "review_rationale_uncertainty"
+      ],
+      "agent-hq-52244253975-1-3": [
+        "review_rationale_uncertainty"
+      ],
+      "agent-hq-52244253975-1-4": [
+        "review_rationale_uncertainty"
+      ],
+      "agent-hq-52244253975-1-5": [
+        "review_flag_or_key_disagreement"
+      ],
+      "agent-hq-52244253975-1-6": [
+        "numeric_options_require_independent_calculation"
+      ],
+      "agent-hq-52244253975-1-7": [
+        "review_rationale_uncertainty"
+      ],
+      "agent-hq-52244253975-1-8": [
+        "review_rationale_uncertainty"
+      ],
+      "agent-hq-52244253975-1-9": [],
+      "agent-hq-52244253975-1-10": []
+    },
+    "subject": "Obstetrics & Gynaecology",
+    "topic": "Reproductive endocrinology and early pregnancy",
+    "selection": {
+      "method": "provisional_exact_canonical_candidate_counts",
+      "canonical_headings": 177,
+      "selected_candidate_count": 0,
+      "unmapped_unique_items": 1438,
+      "verified_playable_count": null
+    }
+  },
+  "screening_decisions": {
+    "agent-hq-52244253975-1-1": [
+      "review_rationale_uncertainty",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52244253975-1-2": [
+      "review_flag_or_key_disagreement",
+      "review_rationale_uncertainty",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52244253975-1-3": [
+      "review_rationale_uncertainty",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52244253975-1-4": [
+      "review_rationale_uncertainty",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52244253975-1-5": [
+      "review_flag_or_key_disagreement",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52244253975-1-6": [
+      "numeric_options_require_independent_calculation",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52244253975-1-7": [
+      "review_rationale_uncertainty",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52244253975-1-8": [
+      "review_rationale_uncertainty",
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52244253975-1-9": [
+      "independent_source_and_duplicate_screen_pending"
+    ],
+    "agent-hq-52244253975-1-10": [
+      "independent_source_and_duplicate_screen_pending"
+    ]
+  },
+  "notes": [
+    "Scheduled run completed successfully. ZIP SHA-256 verified: 9817563fd097b403280393ac11a52f3f9d86de77263037bb5c810ab487c46535. Final report and exact partitions match all ten original drafts: two unflagged, eight flagged. Earlier log lines show a different intermediate split.",
+    "Concept-first structure failures: 0/10. Correct option counts A/B/C/D: 4/4/2/0. All rows remain in staging pending independent source, content quality, and duplicate review."
+  ]
+}
