@@ -1,0 +1,27 @@
+{
+  "kind": "agent-hq-release-disposition-v1",
+  "checked_main": "dc34811efd288b1c6da620d703543e62320338f8",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "source_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "audit_path": "question-bank/staging/audited-agent-hq-52001499745-1-q04.json",
+  "audit_blob_sha": "40799fcf223c16c366fa01fe0233577723cacb9c",
+  "rejected_or_withheld_ids": [
+    "agent-hq-52001499745-1-4"
+  ],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-4",
+      "decision": "withhold",
+      "original_answer_index": 0,
+      "reason": "Independent audit recommends withholding the elementary sampling-frame item. The original key uses an absolute coverage claim, and the distractors test different categories. The exact source item and key match the audit; the provider left this item unflagged.",
+      "next_check": "Keep the original staged and exclude it from registration. No corrected row was handed off. Any future distinct sampling item should test realistic frame defects with comparable choices, verified Park and Indian sources, and complete duplicate and explanation checks."
+    }
+  ],
+  "schedule_observation": {
+    "expected_utc": "2026-12-28T00:23:00Z",
+    "result": "No corresponding run visible across the seven queried commit SHAs. The previously staged successful run still appears. Cause unknown."
+  },
+  "eligible_questions": [],
+  "medical_review_status": "pending",
+  "publication_status": "draft"
+}
