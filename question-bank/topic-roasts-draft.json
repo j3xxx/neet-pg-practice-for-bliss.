@@ -1,0 +1,158 @@
+{
+  "status": "draft-not-wired",
+  "selectionPolicy": "Prefer unseen topic lines, then unseen subject lines; persist seen IDs across sessions; use neutral feedback on exhaustion; suppress roasts on low scores.",
+  "subjects": {
+    "Anatomy": [
+      "Ee nerve evideya pokunne? Answer pole vazhi thettiyo?",
+      "Brachial plexus kandappo options ellam tangled aayo?",
+      "Cadaver vare correct option kaanichu tharum.",
+      "That answer needs anatomical repositioning."
+    ],
+    "Physiology": [
+      "Negative feedback padichathalle? De pidicho feedback.",
+      "Answer kandappo ente sympathetic system activate aayi.",
+      "Homeostasis padichittu ente peace kalayalle.",
+      "That guess has a very short refractory period."
+    ],
+    "Biochemistry": [
+      "Krebs cycle complete aayi, answer ippozhum vazhiyil aanu.",
+      "Ee optioninu activation energy kurachu kooduthal venam.",
+      "ATP save cheythathaano reasoning skip cheythathu?",
+      "That answer took the scenic metabolic pathway."
+    ],
+    "Pathology": [
+      "Slide nokkiyappo optioninu entho pathology undallo.",
+      "Ee reasoning biopsy cheythu nokkanam.",
+      "Differential diagnosis listil correct answerum undayirunnu mole.",
+      "The specimen is fine; the interpretation needs a second look."
+    ],
+    "Pharmacology": [
+      "Ithinu oru loading dose of revision venam.",
+      "Guessinu dose kurachu koodippoyi.",
+      "Mechanism of action chodichappo imagination of action koduthu.",
+      "That option failed its efficacy trial."
+    ],
+    "Microbiology": [
+      "Ee guess culture cheythal confusion valarum.",
+      "Correct option isolate cheyyan pattiyillalle.",
+      "Sterilisation kazhinjittum ee distractor survive cheythallo.",
+      "The distractor grew faster than the evidence."
+    ],
+    "Forensic Medicine": [
+      "Ee answerinte evidence evide ponnu?",
+      "Option select cheythathinu witness undo?",
+      "Reasoninginte chain of custody onnu check cheyyam.",
+      "The evidence does not support that verdict."
+    ],
+    "Community Medicine": [
+      "Ee guessinu confidence interval entha mole?",
+      "Correct answer screeningil miss aayallo.",
+      "Park thurannal ee mystery solve aavum.",
+      "Your conclusion needs a better study design."
+    ],
+    "ENT": [
+      "Correct answer oru cheviyil keri matte cheviyil poyo?",
+      "Ee option kandappo tuning fork vare confused aayi.",
+      "Distractorinu nalla voice undayirunnalle.",
+      "That guess needs a little recalibration."
+    ],
+    "Ophthalmology": [
+      "Ponnu, correct answer kaanan slit lamp vendi varuo?",
+      "Glaucoma padichittu ente pressure koottalle.",
+      "Option focus cheythappo correct answer blur aayo?",
+      "That distractor was clearly out of focus."
+    ],
+    "Medicine": [
+      "Ee case sheetil clue undayirunnu mole.",
+      "Differential listil correct answerine discharge cheythallo.",
+      "History eduthu kazhinju; option onnu reevaluate cheyyam.",
+      "That diagnosis needs a second opinion."
+    ],
+    "Surgery": [
+      "Ee optionine excise cheythittu correct answer nokkam.",
+      "Reasoninginu oru stitch missing aanu.",
+      "Scalpel ready, distractor remove cheyyam.",
+      "The guess needs a minor revision procedure."
+    ],
+    "Obstetrics & Gynaecology": [
+      "Correct option delivery aavan ithra delay enthina?",
+      "Ee timeline onnu antenatal chart pole check cheyyam.",
+      "Mechanism chodichappo option vere presentationil vannallo.",
+      "That answer needs a careful timeline review."
+    ],
+    "Paediatrics": [
+      "Ee reasoning milestone onnu miss aayallo.",
+      "Optioninu kurachu growth monitoring venam.",
+      "Ponnu, age-specific clue evide poyi?",
+      "That guess hasn't quite reached its milestone."
+    ],
+    "Orthopaedics": [
+      "Ee answerinte alignment shariyakkam.",
+      "Distractor kandappo reasoning dislocate aayo?",
+      "Optioninu reduction venam mole.",
+      "That conclusion needs better structural support."
+    ],
+    "Dermatology": [
+      "Ee optioninte morphology onnu nokkiye.",
+      "Distractor nalla camouflage aayirunnalle.",
+      "Lesion describe cheythu, clue mathram miss aayi.",
+      "That answer is only superficially convincing."
+    ],
+    "Psychiatry": [
+      "Ee questionile wording aanu twist mole.",
+      "Criteria onnu koodi nokkiyal answer kittum.",
+      "Distractor nalla convincing aayirunnalle ponnu.",
+      "The timeline matters more than the tempting label."
+    ],
+    "Anaesthesia": [
+      "Ee distractor reasoningine sedate cheythallo.",
+      "Monitoring on aakki clue onnu check cheyyam.",
+      "Option select cheyyum munne pre-check maranno?",
+      "That guess needs closer monitoring."
+    ],
+    "Radiology": [
+      "Ee clue contrast koduthittum highlight aayillalle.",
+      "Scan onnu zoom cheythu nokkiye mole.",
+      "Distractor foregroundil, correct answer backgroundil aayi.",
+      "That interpretation needs another view."
+    ]
+  },
+  "topics": {
+    "Basic optics and refraction": [
+      "Ee answerinu corrective lens venam.",
+      "Focus point vere evideyo poyi."
+    ],
+    "Conjunctiva and cornea": [
+      "Corneal clue transparent aayirunnu mole.",
+      "Distractor nalla surface-level performance aayirunnu."
+    ],
+    "Lens and cataract": [
+      "Lens nucleus orderil oru traffic jam undallo.",
+      "Ee optioninu clarity kuravanu ponnu."
+    ],
+    "Glaucoma": [
+      "Ee guess kandappo tonometer edukkan thonni.",
+      "Angle onnu check cheythittu option lock cheyyam."
+    ],
+    "Uvea": [
+      "Inflammation evideyaanennu onnu koodi nokkiye.",
+      "Ee distractorinu iris-level disguise undayirunnu."
+    ],
+    "Retina and vitreous": [
+      "Retinal clue peripheral visionil poyo?",
+      "Fundus nokkiyittu option vere directionil poyi."
+    ],
+    "Neuro-ophthalmology": [
+      "Visual pathwayil answer oru wrong turn eduthu.",
+      "Pupil reaction clue miss aayallo."
+    ],
+    "Ocular trauma": [
+      "Mechanism clue first nokkanam mole.",
+      "Ee distractorine safe distanceil nirtham."
+    ],
+    "Paediatric ophthalmology and squint": [
+      "Options alignment onnu check cheyyam.",
+      "Age clue kandittu answer vere sideilekku nokki."
+    ]
+  }
+}
