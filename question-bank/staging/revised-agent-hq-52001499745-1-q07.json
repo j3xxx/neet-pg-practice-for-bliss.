@@ -1,0 +1,68 @@
+{
+  "kind": "agent-hq-revision-proposal-v1",
+  "checked_main": "06f69a71536028bbda9885bc2e39cdd105a40686",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "source_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "reviewed_inputs": [
+    {
+      "path": "question-bank/staging/audited-agent-hq-52001499745-1-q7.json",
+      "blob_sha": "d0ecc62bcfdc036708d31f9c46310073d4460e87"
+    },
+    {
+      "path": "question-bank/staging/audited-agent-hq-52001499745-1-q07.json",
+      "blob_sha": "3cd6434ac89cfd61e2d6a9e6bcdc67c5782719fb"
+    },
+    {
+      "path": "question-bank/staging/release-qa-agent-hq-52001499745-1-q07.json",
+      "blob_sha": "a0f0b690d9c24a1525ca938da68702183a0c1d64"
+    }
+  ],
+  "eligible_questions": [],
+  "corrected_candidates": [
+    {
+      "q": "In a referral clinic, 200 of 1,000 patients have a target neurological disorder. At the original biomarker threshold, sensitivity is 90% and specificity 75%. At a higher threshold, sensitivity is 60% and specificity 95%. Assuming all patients undergo the same reference standard, which pair gives the change in positive predictive value and the number of additional false negatives?",
+      "o": [
+        "47.4% to 75.0% and 60 additional false negatives",
+        "47.4% to 75.0% and 80 additional false negatives",
+        "52.6% to 25.0% and 60 additional false negatives",
+        "18.0% to 12.0% and 60 additional false negatives"
+      ],
+      "a": 0,
+      "x": "Core concept: Positive predictive value is the fraction of positive results that are true positives. The false-negative count is the number of affected patients whose tests are negative.\nMechanism: Of 200 affected patients, the old and new thresholds detect 180 and 120. Of 800 unaffected patients, the corresponding false-positive counts are 200 and 40.\nWhy correct: Divide 180 by 380 and 120 by 160 to obtain 47.4% and 75.0%. Missed cases increase from 20 to 80, a rise of 60.\nHigh-yield: At the same prevalence, positive predictive value rises when the positive likelihood ratio rises. Here it moves from 3.6 to 12.\nExam trap: A higher cutoff does not guarantee higher positive predictive value. Fewer false positives favor an increase, but fewer true positives can offset that gain.\nRevision takeaway: Build both contingency tables, divide by all positive tests for predictive value, then subtract the old missed-case count from the new one.",
+      "w": [
+        "The predictive values are correct, but 80 is the total number of false negatives after the threshold change. There were already 20 misses, so the increase is 60.",
+        "These percentages divide false positives by all positive results at each threshold. They describe the false discovery proportion, which is the complement of positive predictive value.",
+        "These percentages divide true positives by all 1,000 patients at each threshold. Predictive value instead divides true positives by the number of positive results, which differs between thresholds."
+      ],
+      "id": "agent-hq-52001499745-1-7",
+      "s": "Community Medicine",
+      "t": "Epidemiology and study designs",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "AHRQ Methods Guide for Medical Test Reviews, Appendix: Test Performance Metrics, Sensitivity and Specificity: https://www.ncbi.nlm.nih.gov/books/NBK98249/; MoHFW National Laboratory Guidelines for Testing of Viral Hepatitis, Annexure 2 p.63: https://www.nvhcp.mohfw.gov.in/common_libs/national-laboratory-guidelines.pdf#page=63; Park reference pending verification.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Agent HQ Gemini",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ],
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "references": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK98249/table/appendix.t1/",
+    "https://www.nvhcp.mohfw.gov.in/common_libs/national-laboratory-guidelines.pdf#page=63"
+  ],
+  "remaining_checks": [
+    "Independent screen of the revised calculation and option order",
+    "Verify Park edition and section",
+    "Complete semantic duplicate check against staged, registered and embedded pools",
+    "Full bank and loader release validation"
+  ],
+  "notes": "The original remains rejected. This proposal applies the prior QA request to replace giveaway percentages with three explicit diagnostic-table mistakes. The prior corrected stem and keyed index are preserved."
+}
