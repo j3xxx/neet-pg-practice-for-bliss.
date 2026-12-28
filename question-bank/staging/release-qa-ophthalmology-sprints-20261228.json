@@ -1,0 +1,311 @@
+{
+  "kind": "practice-release-qa-v1",
+  "checked_main": "6ace3551ae2f2502735d88c5c4a687948a58d741",
+  "comparison_base": "5a7efe2aa8f8cc551bd5bfbe4b8f6e6c36b19191",
+  "production": {
+    "alias": "https://neet-pg-practice-for-bliss.vercel.app/",
+    "manifest_blob": "cd443a4a05fd01b7d8ea2b111020f459a0a3c5",
+    "index_and_seven_affected_batch_blobs_match": true,
+    "playable_before": 5521,
+    "playable_after": 5618,
+    "new_ids": [
+      "oph-revision-20261228-lens-001",
+      "oph-revision-20261228-lens-002",
+      "oph-revision-20261228-lens-003",
+      "oph-revision-20261228-lens-004",
+      "oph-revision-20261228-lens-005",
+      "oph-revision-20261228-lens-006",
+      "oph-revision-20261228-lens-007",
+      "oph-revision-20261228-lens-008",
+      "oph-revision-20261228-lens-009",
+      "oph-revision-20261228-lens-010",
+      "oph-revision-20261228-lens-011",
+      "oph-revision-20261228-lens-012",
+      "oph-revision-20261228-lens-013",
+      "oph-revision-20261228-lens-014",
+      "oph-revision-20261228-lens-015",
+      "oph-revision-20261228-lens-016",
+      "oph-revision-20261228-lens-017",
+      "oph-revision-20261228-lens-018",
+      "oph-revision-20261228-lens-019",
+      "oph-revision-20261228-lens-020",
+      "oph-revision-20261228-emb-001",
+      "oph-revision-20261228-emb-002",
+      "oph-revision-20261228-emb-003",
+      "oph-revision-20261228-emb-006",
+      "oph-revision-20261228-emb-007",
+      "oph-revision-20261228-emb-009",
+      "oph-revision-20261228-emb-010",
+      "oph-revision-20261228-emb-012",
+      "oph-revision-20261228-emb-013",
+      "oph-revision-20261228-emb-015",
+      "oph-revision-20261228-emb-016",
+      "oph-revision-20261228-emb-017",
+      "oph-revision-20261228-emb-018",
+      "oph-revision-20261228-emb-019",
+      "oph-revision-20261228-emb-020",
+      "oph-revision-20261228-surg-001",
+      "oph-revision-20261228-surg-002",
+      "oph-revision-20261228-surg-003",
+      "oph-revision-20261228-surg-004",
+      "oph-revision-20261228-surg-005",
+      "oph-revision-20261228-surg-006",
+      "oph-revision-20261228-surg-007",
+      "oph-revision-20261228-surg-008",
+      "oph-revision-20261228-surg-009",
+      "oph-revision-20261228-surg-010",
+      "oph-revision-20261228-surg-011",
+      "oph-revision-20261228-surg-012",
+      "oph-revision-20261228-surg-013",
+      "oph-revision-20261228-surg-014",
+      "oph-revision-20261228-surg-015",
+      "oph-revision-20261228-surg-016",
+      "oph-revision-20261228-surg-017",
+      "oph-revision-20261228-surg-018",
+      "oph-revision-20261228-surg-019",
+      "oph-revision-20261228-surg-020",
+      "oph-pyqconcept-20261228-lens-001",
+      "oph-pyqconcept-20261228-lens-002",
+      "oph-pyqconcept-20261228-lens-003",
+      "oph-pyqconcept-20261228-lens-004",
+      "oph-pyqconcept-20261228-lens-005",
+      "oph-pyqconcept-20261228-lens-006",
+      "oph-pyqconcept-20261228-lens-007",
+      "oph-pyqconcept-20261228-lens-008",
+      "oph-pyqconcept-20261228-lens-009",
+      "oph-pyqconcept-20261228-lens-010",
+      "oph-pyqconcept-20261228-lens-011",
+      "oph-pyqconcept-20261228-lens-012",
+      "oph-pyqconcept-20261228-lens-013",
+      "oph-pyqconcept-20261228-lens-014",
+      "oph-pyqconcept-20261228-lens-015",
+      "oph-pyqconcept-20261228-surg-001",
+      "oph-pyqconcept-20261228-surg-002",
+      "oph-pyqconcept-20261228-surg-003",
+      "oph-pyqconcept-20261228-surg-004",
+      "oph-pyqconcept-20261228-surg-005",
+      "oph-pyqconcept-20261228-surg-006",
+      "oph-pyqconcept-20261228-surg-007",
+      "oph-pyqconcept-20261228-surg-008",
+      "oph-pyqconcept-20261228-surg-009",
+      "oph-pyqconcept-20261228-surg-010",
+      "oph-pyqconcept-20261228-surg-011",
+      "oph-pyqconcept-20261228-surg-012",
+      "oph-pyqconcept-20261228-surg-013",
+      "oph-pyqconcept-20261228-surg-014",
+      "oph-pyqconcept-20261228-surg-015",
+      "oph-pyqconcept-20261228-anat-001",
+      "oph-pyqconcept-20261228-anat-002",
+      "oph-pyqconcept-20261228-anat-003",
+      "oph-pyqconcept-20261228-anat-004",
+      "oph-pyqconcept-20261228-anat-005",
+      "oph-pyqconcept-20261228-anat-007",
+      "oph-pyqconcept-20261228-anat-008",
+      "oph-pyqconcept-20261228-anat-009",
+      "oph-pyqconcept-20261228-anat-010",
+      "oph-pyqconcept-20261228-anat-011",
+      "oph-pyqconcept-20261228-anat-012",
+      "oph-pyqconcept-20261228-anat-014"
+    ],
+    "lost_ids": 0,
+    "verified_mock_additions": 0,
+    "chapter_headings_below_100": 161
+  },
+  "added_by_registered_chapter": {
+    "Lens and cataract": 70,
+    "Ocular anatomy and physiology": 14,
+    "Retina and vitreous": 3,
+    "Glaucoma": 8,
+    "Paediatric ophthalmology and squint": 1,
+    "Ocular trauma": 1
+  },
+  "existing_revisions": [
+    {
+      "id": "oph-claude-1023",
+      "fields": [
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1381",
+      "fields": [
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1382",
+      "fields": [
+        "o",
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1384",
+      "fields": [
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1385",
+      "fields": [
+        "o",
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1386",
+      "fields": [
+        "o",
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1387",
+      "fields": [
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1388",
+      "fields": [
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1392",
+      "fields": [
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1393",
+      "fields": [
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1395",
+      "fields": [
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1396",
+      "fields": [
+        "o",
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1397",
+      "fields": [
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1398",
+      "fields": [
+        "o",
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1410",
+      "fields": [
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1430",
+      "fields": [
+        "o",
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1432",
+      "fields": [
+        "o",
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1439",
+      "fields": [
+        "o",
+        "x",
+        "w",
+        "source_reference"
+      ]
+    },
+    {
+      "id": "oph-claude-1478",
+      "fields": [
+        "x",
+        "w",
+        "source_reference"
+      ]
+    }
+  ],
+  "revision_observation": "All 19 revise explanations and source references. Eight also revise options, with keyed indices unchanged. The keyed range for oph-claude-1385 changed and is explicitly listed in the revision evidence as an option revision.",
+  "checks": {
+    "validator": "5,491 unique registered stems, 127 batches, 22 review warnings",
+    "fast_engine": "pass",
+    "webkit_fixture": "16/21 checks passed at tablet and phone sizes with mocked sign-in. All 97 new IDs load and no previous ID is missing from the overall pool. Subject count, answer taps, scoring, another set, topic retention and exhaustion checks passed.",
+    "unresolved": [
+      "Five earlier narrow-filter assertions failed on current production-matched code. Upper Limb showed 495 instead of 415 and the Cubital Fossa, Shoulder Muscles and Rotator Cuff lookups each resolved to 495. Consolidated Embryology showed 431 instead of 433. Check current alias rules before treating the prior narrow expectations as deliberate changes.",
+      "Signed-in production and physical iPad Safari untested."
+    ]
+  },
+  "pdf": {
+    "run_id": 52298970591,
+    "artifact_id": 18050144301,
+    "new_files": [
+      "ophthalmology--lens-and-cataract--100.pdf"
+    ],
+    "reexports": 14,
+    "prior_artifact_id": 18033353512,
+    "existing_extracted_text_changes": 0
+  },
+  "agent_hq": {
+    "newly_staged": 0,
+    "cleared": 0,
+    "registered": 0,
+    "live_additions": 0,
+    "observation": "No run corresponding to the 17:53 IST occurrence on 28 December returned for the checked main heads. Cause unknown. The q8 audit has zero eligible items and points to the original already held by prior QA."
+  }
+}
