@@ -1,0 +1,37 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52181563125-1.json",
+  "input_blob_sha": "c2412775451fd5d5efbe5622bdc8437704b1871e",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52181563125-1-10",
+      "decision": "quarantine",
+      "answer_index": 0,
+      "independent_answer_index": 2,
+      "factual_findings": "Quadriceps weakness plus medial leg sensory loss localizes to the femoral nerve proximal to its motor and saphenous branches. The femoral nerve enters the thigh through the muscular lacuna, lateral to the femoral sheath. The adductor canal carries the saphenous nerve rather than the parent femoral trunk; an isolated saphenous lesion cannot explain profound quadriceps weakness. Femoral ring is medial to the vein; greater sciatic foramen is not the femoral nerve exit. Key A is incorrect; C is best. Preserve original record and do not silently change key. For a future revision retaining answer position, exchange A and C and regenerate all rationales; clarify proximal thigh location.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11671740/",
+          "section": "Anatomy and sonographic imaging of the femoral nerve; subinguinal compartments"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK532982/",
+          "section": "Nerves Innervating the Muscles Associated With the Femur — Femoral Nerve"
+        }
+      ],
+      "duplicate_scope": "Not completed; no uniqueness clearance.",
+      "unresolved_checks": [
+        "Cross-run and registered/embedded semantic duplication",
+        "Check other handoff naming variants",
+        "Correct key by option reorder and independently verify concept-first explanations before eligibility"
+      ]
+    }
+  ],
+  "rejected_ids": [
+    "agent-hq-52181563125-1-10"
+  ]
+}
