@@ -52,7 +52,31 @@ for(const tier of fin)for(const [type,deck] of [["title",tier.titles],["line",ti
 const blocked=boot({getItem(){throw Error("blocked")},setItem(){throw Error("blocked")}});
 assert.equal(blocked("takeUnseenReaction('x',['only'])"),"only");
 assert.equal(blocked("takeUnseenReaction('x',['only'])"),"");
-assert.equal(source.includes('message:selectStudyReaction(cat.mood,x.s)'),true);
+const topicLocal=new Map();
+const chapters=JSON.parse(run("JSON.stringify(TOPIC_ROAST_DECKS)"));
+const chapterLines=Object.values(chapters).flatMap(x=>Object.values(x).flat());
+assert.equal(new Set([...lines,...chapterLines]).size,lines.length+chapterLines.length);
+let topicRun=boot({getItem:k=>topicLocal.get(k)||null,setItem:(k,v)=>topicLocal.set(k,v)});
+for(const [subject,topics] of Object.entries(chapters))for(const [topic,deck] of Object.entries(topics)){
+ const expr="selectStudyReaction('tease',"+JSON.stringify(subject)+","+JSON.stringify(topic)+")";
+ const got=deck.map(()=>topicRun(expr));
+ assert.equal(new Set(got).size,deck.length);
+ assert(got.every(x=>deck.includes(x)),subject+" / "+topic);
+ topicRun=boot({getItem:k=>topicLocal.get(k)||null,setItem:(k,v)=>topicLocal.set(k,v)});
+ assert(!deck.includes(topicRun(expr)), "exhausted chapter cannot recycle");
+}
+
+assert.equal(source.includes('message:selectStudyReaction(cat.mood,x.s,practiceChapter(x))'),true);
+const blueprint=JSON.parse(source.match(/const TOPIC_BLUEPRINT=(\[[^\n]+\]);/)[1]);
+assert.equal(Object.keys(chapters).length,19);
+for(const {subject,topics} of blueprint)for(const topic of topics)assert(chapters[subject]?.[topic]?.length,subject+" / "+topic);
+for (const alias of ["General anatomy","Embryology"]) {
+ const session=boot({getItem:()=>null,setItem:()=>{}});
+ assert(chapters.Anatomy["General anatomy and embryology"].includes(session("selectStudyReaction('tease','Anatomy',"+JSON.stringify(alias)+")")));
+}
+const noTease=boot({getItem:()=>null,setItem:()=>{}});
+assert(decks.rescue.includes(noTease("selectStudyReaction('rescue','Anatomy','Upper limb')")));
+console.log("TOPIC PASS",JSON.stringify({subjects:Object.keys(chapters).length,chapters:Object.values(chapters).reduce((n,x)=>n+Object.keys(x).length,0),chapterLines:chapterLines.length,globalUnique:lines.length+chapterLines.length}));
 assert.equal(source.includes("||tier.titles[0]"),false);
 assert.equal(source.includes("||tier.lines[0]"),false);
 for(const match of source.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))if(match[1].trim())new Function(match[1]);
