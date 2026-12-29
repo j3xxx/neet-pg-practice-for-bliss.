@@ -1,0 +1,342 @@
+{
+  "kind": "practice-release-qa-v1",
+  "checked_main": "6bc3914c7e01bb9d9e2a2a5fb202dbd081f50cfc",
+  "release_commit": "cf0fc9828a86607ee9a79604f0fa84c95f97672e",
+  "baseline_manifest_blob": "cd443a4a05fd01b7d8ea2b111020f459a0a0a3c5",
+  "production": {
+    "alias": "https://neet-pg-practice-for-bliss.vercel.app/",
+    "deployment_id": "dpl_AMnGkWT19x1Zm3Zj6CAPPJhQHU6N",
+    "manifest_blob": "c256d1e4b5c895f7a1c2e6156a490ca6fa5c5e88",
+    "index_blob": "c86dd96187566d8614e738b4a53ce356a9cc7051",
+    "batch_blob": "9df7f02b88bacb34c19d9683df3cb99899c27bde",
+    "added_ids": [
+      "derm-day1-20261229-a-001",
+      "derm-day1-20261229-a-002",
+      "derm-day1-20261229-a-003",
+      "derm-day1-20261229-a-004",
+      "derm-day1-20261229-a-005",
+      "derm-day1-20261229-a-006",
+      "derm-day1-20261229-a-007",
+      "derm-day1-20261229-a-008",
+      "derm-day1-20261229-a-009",
+      "derm-day1-20261229-a-010",
+      "derm-day1-20261229-a-011",
+      "derm-day1-20261229-a-012",
+      "derm-day1-20261229-a-013",
+      "derm-day1-20261229-a-014",
+      "derm-day1-20261229-a-015",
+      "derm-day1-20261229-a-016",
+      "derm-day1-20261229-a-017",
+      "derm-day1-20261229-a-018",
+      "derm-day1-20261229-a-019",
+      "derm-day1-20261229-a-020",
+      "derm-day1-20261229-b-001",
+      "derm-day1-20261229-b-002",
+      "derm-day1-20261229-b-003",
+      "derm-day1-20261229-b-004",
+      "derm-day1-20261229-b-005",
+      "derm-day1-20261229-b-006",
+      "derm-day1-20261229-b-007",
+      "derm-day1-20261229-b-008",
+      "derm-day1-20261229-b-009",
+      "derm-day1-20261229-b-010",
+      "derm-day1-20261229-b-011",
+      "derm-day1-20261229-b-012",
+      "derm-day1-20261229-b-013",
+      "derm-day1-20261229-b-014",
+      "derm-day1-20261229-b-015",
+      "derm-day1-20261229-b-016",
+      "derm-day1-20261229-b-017",
+      "derm-day1-20261229-b-018",
+      "derm-day1-20261229-b-019",
+      "derm-day1-20261229-b-020",
+      "derm-day1-20261229-c-001",
+      "derm-day1-20261229-c-002",
+      "derm-day1-20261229-c-003",
+      "derm-day1-20261229-c-004",
+      "derm-day1-20261229-c-005",
+      "derm-day1-20261229-c-006",
+      "derm-day1-20261229-c-007",
+      "derm-day1-20261229-c-008",
+      "derm-day1-20261229-c-009",
+      "derm-day1-20261229-c-010",
+      "derm-day1-20261229-c-011",
+      "derm-day1-20261229-c-012",
+      "derm-day1-20261229-c-013",
+      "derm-day1-20261229-c-014",
+      "derm-day1-20261229-c-015",
+      "derm-day1-20261229-c-016",
+      "derm-day1-20261229-c-017",
+      "derm-day1-20261229-c-018",
+      "derm-day1-20261229-c-019",
+      "derm-day1-20261229-c-020"
+    ],
+    "evidence": "Production HTML, manifest and Dermatology batch match GitHub blobs. WebKit fixtures used those assets with mock authentication and previously matched unchanged shards. No signed-in production session or physical Safari device tested."
+  },
+  "playable": {
+    "before": 5618,
+    "after": 5678,
+    "chapter_counts": {
+      "Basic dermatology and lesion morphology": [
+        2,
+        32
+      ],
+      "Papulosquamous disorders": [
+        2,
+        5
+      ],
+      "Eczema and drug eruptions": [
+        2,
+        6
+      ],
+      "Autoimmune blistering and connective tissue disease": [
+        4,
+        4
+      ],
+      "Bacterial, viral and fungal infections": [
+        3,
+        5
+      ],
+      "Leprosy and tropical dermatoses": [
+        3,
+        4
+      ],
+      "Pigmentary and hair disorders": [
+        1,
+        11
+      ],
+      "Sexually transmitted infections": [
+        1,
+        1
+      ],
+      "Cutaneous malignancy": [
+        1,
+        11
+      ]
+    },
+    "both_viewports_exact_new_ids": true,
+    "old_ids_lost": 0,
+    "chapter_headings_below_100": 161,
+    "lowest_playable_count": 1,
+    "test_results": [
+      {
+        "viewport": [
+          820,
+          1024
+        ],
+        "results": [
+          {
+            "name": "loader finished with no missing batches",
+            "result": "PASS"
+          },
+          {
+            "name": "six FND practice-only IDs load",
+            "result": "PASS"
+          },
+          {
+            "name": "Ophthalmology retains corrected IDs and excludes the five holds",
+            "result": "PASS"
+          },
+          {
+            "name": "all 19 subject filters and no mock eligibility",
+            "result": "PASS"
+          },
+          {
+            "name": "repaired legacy questions load into correct topics",
+            "result": "PASS"
+          },
+          {
+            "name": "recovered PR drafts load under correct topics",
+            "result": "PASS"
+          },
+          {
+            "name": "three precision repairs load under correct topics",
+            "result": "PASS"
+          },
+          {
+            "name": "canonical chapters include exactly the intended legacy questions",
+            "result": "FAIL",
+            "error": "205 != 3"
+          },
+          {
+            "name": "Anatomy classification restores direct topic access only",
+            "result": "FAIL",
+            "error": "431 != 433"
+          },
+          {
+            "name": "duplicate suppression retains history and respects same-key seen rotation",
+            "result": "FAIL",
+            "error": "495 != 415"
+          },
+          {
+            "name": "cross-filter duplicates collapse while narrow topics and review history remain available",
+            "result": "FAIL",
+            "error": "Narrow filter lost owner-pack-anat-pdf-01-161"
+          },
+          {
+            "name": "reference-screened five items remain available with four explanations each",
+            "result": "FAIL",
+            "error": "Missing corrected item owner-pack-anat-pdf-05-090"
+          },
+          {
+            "name": "fifteen reference-screened repairs are eligible with original answer positions",
+            "result": "PASS"
+          },
+          {
+            "name": "new 25 rationale completions preserve keys, filters and practice-only status",
+            "result": "PASS"
+          },
+          {
+            "name": "new 29 rationale completions preserve keys, eligibility and mock gate",
+            "result": "PASS"
+          },
+          {
+            "name": "45 additional rationales and standalone stems preserve keys and mock gate",
+            "result": "PASS"
+          },
+          {
+            "name": "40 reviewed rationales preserve active/fallback selection and mock gate",
+            "result": "PASS"
+          },
+          {
+            "name": "mock sign-in, mood, verse and upper limb picker",
+            "result": "PASS"
+          },
+          {
+            "name": "answer taps score once and subsequent set is distinct",
+            "result": "PASS"
+          },
+          {
+            "name": "exhausted selection does not recycle or switch",
+            "result": "PASS"
+          },
+          {
+            "name": "no page overflow or JS error",
+            "result": "PASS"
+          }
+        ]
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "results": [
+          {
+            "name": "loader finished with no missing batches",
+            "result": "PASS"
+          },
+          {
+            "name": "six FND practice-only IDs load",
+            "result": "PASS"
+          },
+          {
+            "name": "Ophthalmology retains corrected IDs and excludes the five holds",
+            "result": "PASS"
+          },
+          {
+            "name": "all 19 subject filters and no mock eligibility",
+            "result": "PASS"
+          },
+          {
+            "name": "repaired legacy questions load into correct topics",
+            "result": "PASS"
+          },
+          {
+            "name": "recovered PR drafts load under correct topics",
+            "result": "PASS"
+          },
+          {
+            "name": "three precision repairs load under correct topics",
+            "result": "PASS"
+          },
+          {
+            "name": "canonical chapters include exactly the intended legacy questions",
+            "result": "FAIL",
+            "error": "205 != 3"
+          },
+          {
+            "name": "Anatomy classification restores direct topic access only",
+            "result": "FAIL",
+            "error": "431 != 433"
+          },
+          {
+            "name": "duplicate suppression retains history and respects same-key seen rotation",
+            "result": "FAIL",
+            "error": "495 != 415"
+          },
+          {
+            "name": "cross-filter duplicates collapse while narrow topics and review history remain available",
+            "result": "FAIL",
+            "error": "Narrow filter lost owner-pack-anat-pdf-01-161"
+          },
+          {
+            "name": "reference-screened five items remain available with four explanations each",
+            "result": "FAIL",
+            "error": "Missing corrected item owner-pack-anat-pdf-05-090"
+          },
+          {
+            "name": "fifteen reference-screened repairs are eligible with original answer positions",
+            "result": "PASS"
+          },
+          {
+            "name": "new 25 rationale completions preserve keys, filters and practice-only status",
+            "result": "PASS"
+          },
+          {
+            "name": "new 29 rationale completions preserve keys, eligibility and mock gate",
+            "result": "PASS"
+          },
+          {
+            "name": "45 additional rationales and standalone stems preserve keys and mock gate",
+            "result": "PASS"
+          },
+          {
+            "name": "40 reviewed rationales preserve active/fallback selection and mock gate",
+            "result": "PASS"
+          },
+          {
+            "name": "mock sign-in, mood, verse and upper limb picker",
+            "result": "PASS"
+          },
+          {
+            "name": "answer taps score once and subsequent set is distinct",
+            "result": "PASS"
+          },
+          {
+            "name": "exhausted selection does not recycle or switch",
+            "result": "PASS"
+          },
+          {
+            "name": "no page overflow or JS error",
+            "result": "PASS"
+          }
+        ]
+      }
+    ]
+  },
+  "checks": {
+    "bank_validator": "5551 unique stems across 128 batches",
+    "fast_engine": "pass",
+    "inventory": "pass",
+    "strict_explanations": "60/60 pass",
+    "loader": "21 pass",
+    "aliases": "pass",
+    "note": "Five older WebKit expectations fail at both widths. The Dermatology release did not change index.html. The wider subject filters, 20-question rotation, selecting/scoring and topic retention passed in the fixture."
+  },
+  "pdf": {
+    "workflow_run": 52434026664,
+    "artifact_id": 18107963912,
+    "files": 15,
+    "dermatology_files": 0,
+    "url": "https://github.com/j3xxx/neet-pg-practice-for-bliss./actions/runs/52434026664/artifacts/18107963912"
+  },
+  "agent_hq": {
+    "scheduled_slot_ist": "2026-12-29T11:53:00+05:30",
+    "observed": "No matching run returned on the checked heads as of the recheck. Cause unverified.",
+    "newly_staged": 0,
+    "independently_cleared": 0,
+    "registered": 0,
+    "live": 0
+  }
+}
