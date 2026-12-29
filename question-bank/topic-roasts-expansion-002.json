@@ -1,0 +1,644 @@
+{
+  "source": "original Manglish expansion",
+  "scope": "chapter reactions only",
+  "minimum_chapter_deck": 5,
+  "added": 384,
+  "chapters_expanded": 110,
+  "total_chapter_lines": 1095,
+  "total_active_lines": 2001,
+  "screening": "AI editorial review; no exact normalized duplicates; no character-trigram Dice similarity >= 0.65 with existing or new active lines. Not medical approval.",
+  "roasts": {
+    "Ophthalmology": {
+      "Neuro-ophthalmology": [
+        "Visual field chart-il clue front row seat book cheythu; option interval kazhinjanu vannathu."
+      ]
+    },
+    "Anatomy": {
+      "General anatomy and embryology": [
+        "Embryology timeline nokkiyappo distractor dating app-il profile age maattiya pole thonni."
+      ],
+      "Cross-sectional and applied anatomy": [
+        "Axial section kandappo option parallel universe-il ninnu auditioninu vannatha?",
+        "CT slice onnu koodi scroll cheyyam, answer thumbnail kandittu cinema judge cheyyalle."
+      ]
+    },
+    "Forensic Medicine": {
+      "Legal procedures and medical ethics": [
+        "Ethics questioninte case file-il distractorinu oru temporary visitor pass mathrame undayirunnu."
+      ],
+      "Injuries and wound interpretation": [
+        "Injury description onnu koodi vaayikkam; option sketch artist kurachu creative freedom eduthu."
+      ],
+      "Violence and sexual offences": [
+        "Forensic documentation questionil evidence aanu main character; distractorinu side role kodukkam."
+      ],
+      "Forensic toxicology": [
+        "Toxicology table kandappol aa answer wrong row-il autograph ittathu nokkiye.",
+        "Poison identification steminu label undayirunnu, distractor sticker exchange cheythu."
+      ],
+      "Medicolegal aspects of clinical practice": [
+        "Case note complete cheyyam; aa optioninu supporting evidence attach cheyyaan marannu.",
+        "Medicolegal paper trail follow cheyyumbol distractor plot spoiler paranjittu odi."
+      ]
+    },
+    "Community Medicine": {
+      "Epidemiology and study designs": [
+        "Study design questionil exposureum outcomeum ready; distractor random wedding guest aayi vannu.",
+        "Case-control clue-ne reverse gearil onnu nokkam; option horn adichu attention eduthu."
+      ],
+      "Biostatistics and screening": [
+        "PPV questioninu calculator und; distractorinu marketing team undayirunnu.",
+        "ROC curve nokkumbol aa option ticket illathe graph-il kayari.",
+        "Confidence interval kandittu distractor randu kayyum veeshi confidence show cheythu."
+      ],
+      "Communicable diseases": [
+        "Transmission chain trace cheythappol distractor connection request ayachu; accept cheyyenda.",
+        "Outbreak investigation stemil lead kitti; option fake detective badge vechu vannu."
+      ],
+      "Non-communicable diseases": [
+        "Risk factor tableil clue bookmark cheythirunnu; aa option page number confuse cheythu."
+      ],
+      "National health programmes": [
+        "Programme acronym questionil distractor oru extra letter fancy dress ittu vannu."
+      ],
+      "Maternal and child health": [
+        "Growth chart nokkiyaal mathi ponnu; guessinte trendline cinema climax pole twist aanu.",
+        "Maternal health indicator stemil clue highlighted aanu; option colour coding maatti."
+      ],
+      "Nutrition and environmental health": [
+        "Nutrition survey questionil answer menu nokki order cheyyu; distractor complimentary item aanu."
+      ],
+      "Occupational health": [
+        "Occupational historyil clue duty roster-il und; distractor casual leave eduthu vannu."
+      ],
+      "Health systems and demography": [
+        "Demography tableile row check cheyyam; guess attendance sheetil vere classinte peru ezhuthi."
+      ],
+      "Immunisation and cold chain": [
+        "Cold chain chart nokkiyappol aa choice fridge door thurannittu poyallo.",
+        "Vaccine schedule calendaril clue red circle ittathu; option random sticker aayi kayari.",
+        "Immunisation questionile acronym kandappol distractor password guessing mode aayi.",
+        "Cold chain equipment listil aa optioninu oru fridge magnetinte popularity mathrame ullu."
+      ]
+    },
+    "ENT": {
+      "Hearing loss and audiology": [
+        "Audiogram plotinu axis label undayirunnu; distractor music playerile shuffle button aanu pidichathu.",
+        "Tuning fork questionile clue subtle aanu, pakshe distractor sound system full volume-il vannallo."
+      ],
+      "Vestibular disorders": [
+        "Vestibular stemile timeline follow cheyyam; aa answer amusement park ride book cheythathu pole twist und."
+      ],
+      "Pharynx and tonsils": [
+        "Pharyngeal anatomy stemile landmark nokkiye; distractor throat clearing cheythu speech thudangi."
+      ],
+      "Larynx and voice": [
+        "Voice questioninte auditionil distractor mic pidichu; clue backstage queue-il wait cheythu.",
+        "Laryngeal diagramil arrow undayirunnu; answer karaoke lyrics pole vere line follow cheythu."
+      ],
+      "ENT emergencies and instruments": [
+        "Instrument tray MCQ-il clue silhouette ready aanu; distractor toolbox-il ninnu guest star aayi vannu."
+      ]
+    },
+    "Medicine": {
+      "Respiratory medicine": [
+        "Peak flow meter eduthittu nokkiyaal ee guessinte momentum mathram record aayene.",
+        "Pulmonary function reportile curves kandu option roller-coaster ticket eduthu.",
+        "Chest exam clues orumichu paadumbol ee choice vere pitchil karaoke.",
+        "Aa ABG values match cheyyan vendi reasoninginu oru oxygen break venam."
+      ],
+      "Gastroenterology and hepatology": [
+        "LFT table kandappol aa choice tourist brochure pole attractive aayirunnu.",
+        "Endoscopy camera clueinte mel focus cheythu; answer frameinu purathayi.",
+        "Bilirubin chartinte colour palette kandittu guess artist aayi.",
+        "GI stemile food history vechu distractor Zomato review ezhuthiyallo."
+      ],
+      "Nephrology and electrolyte disorders": [
+        "Creatinine trendinte direction graphil undu; ee guess GPS off aakki.",
+        "Urine analysis tableile detail correct choiceinu invitation card aayirunnu.",
+        "Acid-base questionil plus-minus arinjappo distractor maths tuition thudangi.",
+        "Nephron diagramile clue nokkatte; wrong option passport stampinginu vere tubuleil."
+      ],
+      "Endocrinology and metabolism": [
+        "Feedback loopinte arrow nokkiye, aa guess circle karangikkonde irikkuva.",
+        "Glucose chart kandappol distractor glucose biscuit pole irresistible aayi.",
+        "Receptor diagramile key kandappol wrong choice duplicate lock eduthu vannu.",
+        "Endocrine panel match cheyyenda neram, guess chartine wallpaper aakki."
+      ],
+      "Neurology": [
+        "Localization mapile clue mark cheythittu aa answer railway station maari irangi.",
+        "Reflex hammer kandappo distractor first responder aayi act cheythu.",
+        "Cranial nerve listinu number undu; aa choice random password type cheythallo.",
+        "Neuro examination findings ellam oru team aanu, guess captaincy thaniye eduthu."
+      ],
+      "Infectious diseases": [
+        "Culture reportinte label nokkiyaal distractorinte fake moustache poyene.",
+        "Travel historyil clue kaathirunnu; aa diagnosis baggage beltinte opposite sideil.",
+        "Fever timeline oru detective novel aanu, wrong option climax spoiler aayi.",
+        "Antibiotic questionile test data thurakkum munpe guess recommendation letter vaangi."
+      ],
+      "Rheumatology and immunology": [
+        "Joint pattern diagram puzzle aayirunnu; aa option missing piece pole act cheythu.",
+        "ANA panel nokkiyappol distractor autograph edukkan vannu.",
+        "Inflammation markerinte clue vechu reasoning assemble cheyyam; guess flat-pack furniture without manual.",
+        "Morning stiffness timing questionil aa choice snooze button amarthi."
+      ],
+      "Hematology and oncology": [
+        "CBC table Excel sheet pole arranged aanu, option mathram random cell select cheythu.",
+        "Bone marrow reportile clue reading kazhinjittu distractorinte CV onnu nokkam.",
+        "Staging clues vechu story order aakkanam; aa choice trailer kandu climax decide cheythu.",
+        "Hematology differentialil wrong option ellaa boxilum tick ittu chutti nadakkunnu."
+      ],
+      "Emergency and critical care": [
+        "Monitorile waveform clue samadhanathode nokkam; aa choice siren ittu vannallo.",
+        "Resuscitation stemile sequence nokkiyappol guess fast-forward button adichu.",
+        "ICU chartile clue read cheyyanda neram aa option commercial break eduthu.",
+        "Emergency management questionil wrong choice instruction manualinte back cover vaayichu."
+      ],
+      "Dermatologic and multisystem medicine": [
+        "Lesioninte morphology clues detailed aanu; ee option Instagram caption mathram vaayichu.",
+        "Multiple systems connect cheyyenda puzzleil guess charger cable eduthu vannu.",
+        "Skin exam findinginu oru clinical context undu; distractor fashion contestinu poyallo.",
+        "Caseile organ clues onnu assemble cheyyam; wrong option puzzle boxile photo nokki finish aakki."
+      ]
+    },
+    "Surgery": {
+      "General principles and perioperative care": [
+        "Pre-op checklistile clue tick cheyyu; aa answer attendance proxy koduthallo.",
+        "Consent form pole carefully stem vaayichal ee choiceinte fine print kittum.",
+        "Post-op chartinte chronology nokkatte; distractor recovery roomil check-in marannu.",
+        "Suture choice questionil option logic randu loose knots aayi."
+      ],
+      "Wound healing and surgical infections": [
+        "Wound edge clue focus cheythappo distractor wallpaper border pole pretty.",
+        "Culture sample context vechu diagnosis consider cheyyam; guess lab coat borrowed aayirunnu.",
+        "Healing timeline puzzle solve cheyyan aa choice calendar upside-down pidichu.",
+        "Infection risk details koodi vaayikkam; distractor antiseptic smell vechu convincing aayi."
+      ],
+      "Trauma and shock": [
+        "Trauma survey sequenceil wrong choice intervalinu theatre vittupoyi.",
+        "Perfusion clue nokkiyappo guess sound effects mathram full volume.",
+        "Shock chartinte vital trends compare cheyyu; aa option graph draw cheyyumbo pencil odinju.",
+        "Mechanism clueinte case file thurakkum munpe distractor press conference nadathi."
+      ],
+      "Gastrointestinal surgery": [
+        "Abdominal examinationile clue tap cheythittu answer vere tab thurannallo.",
+        "Bowel anatomy map fold cheyyumbo aa guess orientation maatti pidichu.",
+        "GI surgical differentialinu case details venam; option menu card pole present aayi.",
+        "Obstruction stemile clue queueil undayirunnu; guess advance booking cheythu."
+      ],
+      "Hepatobiliary and pancreatic surgery": [
+        "Gallbladder imaging clue kandappol distractor ellaa borderum highlighter ittu.",
+        "Liver segment diagram GPS route alla mole, aa choice rerouting busy aanu.",
+        "Pancreatic surgery stemile key findingine wrong answer kitchen recipe pole mix cheythu.",
+        "Duct anatomy labelinu place decide cheyyam; guess package wrong addressil deliver aayi."
+      ],
+      "Breast and endocrine surgery": [
+        "Thyroid assessmentile clues gather cheyyam; distractor necklace pole attention pidichu.",
+        "Breast imaging reportile detail skip cheythappol option fancy wrapping paperil vannu.",
+        "Endocrine surgery workupil aa choice stamp collection pole tests add cheythu.",
+        "Lymph node mapinu orientation venam; wrong guess seating chart maatti ezhuthi."
+      ],
+      "Vascular surgery": [
+        "Doppler waveform clue kandittu aa choice remix version play cheythu.",
+        "Vessel anatomy flowchartil wrong guess red marker kondu doodle cheythu.",
+        "Vascular examination data match cheyyan distractor choose-your-own-adventure book aakki.",
+        "Pulse examination clues orumichu vaayikkanam; guess rhythm mark cheyyumbo offbeat aayi."
+      ],
+      "Urology": [
+        "Renal imagingile finding clue nokkatte; distractor screenshot crop cheythu.",
+        "Urology test reportile units check cheyyumbo aa guess tape measure eduthu.",
+        "Urinary symptoms chronology correct answerinte address label aayirunnu.",
+        "Stone questionil wrong option treasure huntinte fake map vechu odi."
+      ],
+      "Neurosurgery and thoracic surgery": [
+        "Thoracic imagingile structure label cheyyam; guess background scenery select cheythu.",
+        "Neurosurgical localization questionil correct clue seat number vechu kaathirunnu.",
+        "Spinal level diagram nokkiyappo aa choice lift wrong button amarthi.",
+        "Chest surgical workupile sequence shuffle cheythittu distractor DJ aayi."
+      ],
+      "Transplantation and surgical oncology": [
+        "Transplant workup checklistile match nokkatte; aa option blind date arrange cheythu.",
+        "Oncology staging clue orderil ezhutham; guess pages stapler kondu random aakki.",
+        "Tumour margins stemile context nokkiyittu distractor art frame select cheythu.",
+        "Surgical oncology planinte reasoning assemble cheyyan aa choice spare parts maathram konduvannu."
+      ]
+    },
+    "Obstetrics & Gynaecology": {
+      "Maternal physiology and antenatal care": [
+        "Gestational timeline nokkiyappo aa choice calendarile date sticker maatti.",
+        "Antenatal screen reportile clue match cheyyam; guess alarm off aakki.",
+        "Maternal physiology diagramil wrong option arrow kondu swantham signature ezhuthi.",
+        "Prenatal historyile detail kandittu distractor baby-shower invitation pole glossy aayi."
+      ],
+      "Normal labour and mechanism of delivery": [
+        "Mechanism of delivery diagram oru choreography aanu; aa choice rehearsal miss aayi.",
+        "Labour timeline arrange cheyyam; option countdown clock reset cheythu.",
+        "Pelvic anatomy landmarks nokkatte; guess city map upside-down pidichu.",
+        "Partograph clues vayikkan nokkumbol aa distractor graph paperil rangoli varachu."
+      ],
+      "Obstetric complications and emergencies": [
+        "Obstetric emergency stemile findings onnu order cheyyam; distractor priority list scramble aakki.",
+        "Management sequence questionil option elevatoril ella floorum press cheythu.",
+        "Case timelineil clues oronnu connect cheyyam; wrong answer series trailer kandu decide cheythu.",
+        "Maternal observation chartile clue next lineil undayirunnu; guess bookmark vere pagil."
+      ],
+      "Hypertensive disorders and medical disorders in pregnancy": [
+        "Antenatal BP trend nokkatte; aa choice random number generator thurannu.",
+        "Pregnancy medical workupil relevant clue match cheyyam; distractor handbagil ella reportum pack cheythu.",
+        "Hypertensive caseile laboratory data vaayichappo guess graphinu glitter ittu.",
+        "Medical disorders in pregnancy stemil correct detail bold aayirunnu; option italics nokki."
+      ],
+      "Postpartum care and haemorrhage": [
+        "Postpartum monitoring chartile arrows nokkiyappo guess compass north maatti.",
+        "Haemorrhage management stemile sequence onnu revise cheyyam; option scene order confusion.",
+        "Post-delivery case chronology mark cheyyu; distractor timelineile credits first play cheythu.",
+        "Observation details connect cheyyanda neram aa choice checkbox list colour code mathram nokki."
+      ],
+      "Contraception and family planning": [
+        "Contraception questionile preference clues nokkiyappo guess catalogue cover vaayichu.",
+        "Family planning scenarioil suitability compare cheyyam; distractor size chart disregard cheythu.",
+        "Counselling stemile individual context correct answerinte main ingredient aanu; option garnish maathram.",
+        "Method selectionile timeline lesson veendum nokkam; wrong choice calendar invitation accept cheythathu vere dateil."
+      ],
+      "Menstrual disorders and infertility": [
+        "Menstrual history chartile dates connect cheyyam; guess calendar squaresil ludo kalichu.",
+        "Infertility workupile finding vechu next clue choose cheyyu; distractor search engine suggestion pole.",
+        "Cycle phases diagram label cheyyanda samayam aa choice stickers collection thudangi.",
+        "Reproductive history puzzleil clue oru piece aanu; option boxil ninnoru puzzle piece alla."
+      ],
+      "Benign gynaecology": [
+        "Benign lesion scanile features compare cheyyam; wrong option silhouette mathram nokki decide cheythu.",
+        "Gynae caseile symptoms timeline kandappol aa choice reverse playback adichu.",
+        "Pelvic examination detailinu context undu; distractor headline readingil busy aanu.",
+        "Benign gynaecology workupil aa answer crosswordile vere columnil fit cheythu."
+      ],
+      "Gynaecological malignancy": [
+        "Malignancy staging gridile findings map cheyyam; aa choice spreadsheet format maatti.",
+        "Gynae oncology reportile key phrase skip aayi; distractor highlight cheythathu page number.",
+        "Pathology context nokki stage consider cheyyam; guess theatre show ticket verify cheythu.",
+        "Tumour workup clues detective team aanu; option background dancer pole scene pidichu."
+      ],
+      "Reproductive endocrinology and early pregnancy": [
+        "Early pregnancy timelineil dates align cheyyam; distractor clockinte second hand maatti.",
+        "Hormone trend graphile clue detailed aanu; guess graph nokki mountain trek book cheythu.",
+        "Reproductive endocrinology pathway clue nokkiye; option circuit boardil random connection aakki.",
+        "Early pregnancy investigationsinte order compare cheyyam; wrong choice to-do list alphabetical aakki."
+      ]
+    },
+    "Paediatrics": {
+      "Growth and development": [
+        "Developmental milestone ages match cheyyam; aa option school timetable wrong classil koduthu.",
+        "Growth chartile clue percentile lineil undu; guess cricket boundary nokki.",
+        "Development assessmentile details orumichu nokkatte; distractor toy boxil extra piece cherthu.",
+        "Age-specific clue correct answerinte entry pass aayirunnu; option fancy ID card print cheythu."
+      ],
+      "Neonatology": [
+        "Neonatal caseile age in hours nokkiyappo guess phone clock twelve-hour formatil maatti.",
+        "Newborn examination findings compare cheyyam; distractor cute cover picture pole convincing.",
+        "Neonatal monitoring chartile trend clue nokkuu; aa choice lullaby playlist thurannu.",
+        "Birth history timeline assemble cheyyam; option scrapbookile pages shuffle cheythu."
+      ],
+      "Nutrition and deficiency disorders": [
+        "Nutrition questionile food history and lab clue mix cheyyam; guess masala mathram add cheythu.",
+        "Deficiency pattern table nokkiyappo distractor buffetil ellam choose cheythu.",
+        "Micronutrient clueinu context venam; wrong option supplement labelinte design nokki.",
+        "Anthropometry chartile measurement compare cheyyam; aa guess rulerinte zero point marannu."
+      ],
+      "Immunisation": [
+        "Vaccination cardile doses and intervals vaayikkam; guess passport stamp collector aayi.",
+        "Immunisation stemile age clue read cheythaal optioninte boarding pass cancel aayene.",
+        "Vaccine schedule revisionile timeline mark cheyyu; distractor reminder notification swipe cheythu.",
+        "Immunisation historyil correct detail small printil aayirunnu; guess brochure logo select cheythu."
+      ],
+      "Paediatric infections": [
+        "Paediatric infection caseile exposure details compare cheyyam; wrong option mystery storyile fake suspect pole.",
+        "Immunisation status clue nokkumbol distractor profile picture maathram show cheythu.",
+        "Lab test panelil correct clue match cheyyanda samayam guess bingo card thurannu.",
+        "Fever duration questionil aa choice stopwatch paathi vazhiyil reset cheythu."
+      ],
+      "Respiratory and cardiovascular disorders": [
+        "Heart sound clue and clinical context read cheyyam; guess Bluetooth speaker bass boost cheythu.",
+        "Paediatric respiratory chartile trend nokkiyappo aa choice music visualizer kandu dance.",
+        "Cardiac lesion stemile findings align cheyyu; wrong option Lego piece pole thonni but fit aayilla.",
+        "Age and symptom details correct code aayirunnu; distractor keypadil random PIN enter cheythu."
+      ],
+      "Gastrointestinal and renal disorders": [
+        "Paediatric fluid questionil units compare cheyyam; aa choice kitchen cup measure eduthu.",
+        "Urinary chartile findings and history nokkiye; guess label illatha container select cheythu.",
+        "GI caseile nutrition and symptoms clue nokkaam; option menu order maatti ezhuthi.",
+        "Renal investigation trendile detail thappi nokkatte; distractor graph paperine paper plane aakki."
+      ],
+      "Neurology and developmental disorders": [
+        "Developmental history orderil arrange cheyyam; aa choice puzzle solve cheyyumbo picture flip cheythu.",
+        "Neurological examination clues trace cheyyu; guess cartoon GPS pin select cheythu.",
+        "Age-specific neurological findinginu context undu; option school textbookinte bookmark mathram nokki.",
+        "Developmental assessment timeline nokkanda neram aa choice skip intro cheythu."
+      ],
+      "Haematology and oncology": [
+        "Paediatric CBC values age contextil nokkam; distractor spreadsheetile next row copy cheythu.",
+        "Peripheral smear clue vechu findings connect cheyyam; guess microscope focus backgroundil vachu.",
+        "Oncology stemile report carefully compare cheyyu; wrong option report cover colour select cheythu.",
+        "Haematology test interpretationil aa choice crossword puzzleil number fill cheythu."
+      ],
+      "Paediatric emergencies and genetics": [
+        "Paediatric emergency scenarioile priority clues check cheyyam; guess notification list mute cheythu.",
+        "Inheritance diagramile connections nokkatte; aa choice family album random shuffle aakki.",
+        "Genetics stemile symbols correctly vaayichal guessine leave letter koduthene.",
+        "Emergency assessmentile observations orumichu nokki decide cheyyu; distractor headline breaking news aakki."
+      ]
+    },
+    "Orthopaedics": {
+      "Basic science and bone healing": [
+        "Bone healing chapterinu correct sequence venam; aa choice wedding procession pole vere vazhi eduthu.",
+        "Callus clue kandittum distractorinu red carpet virichu koduthallo.",
+        "Ee optioninte reasoning onnu plasteril vechu rest kodukkam.",
+        "Ortho notesile healing diagram veendum nokkam; guessinu revision physiotherapy venam."
+      ],
+      "Fractures and dislocations": [
+        "Fracture classificationil aa distractor membership form submit cheythu; eligibility illa.",
+        "X-rayil fracture line thappumbol answer key optioninte logicil crack kandu.",
+        "Dislocation MCQ aayirunnu; aa answer thanne syllabusil ninnu dislocate aayi.",
+        "Reduction technique revise cheyyu; ee optioninte confidence kurakkan oru traction venam."
+      ],
+      "Upper limb injuries": [
+        "Shoulder questionil aa choice evidence illathe muscle flex cheythallo.",
+        "Elbow clue clearly undayirunnu; distractor ottakku arm wrestling jayichu.",
+        "Hand injury caseile landmarks veendum nokkam; answer map inverted aayi.",
+        "Upper limb diagramil clues ellam attendance koduthu; selected option proxy vechu kayari."
+      ],
+      "Lower limb injuries": [
+        "Hip and knee questionil ee answerinu nalla support venam, reasoning walker edukkam.",
+        "Lower limb landmarks mark cheyyu; distractor marathon bib ittittu shortcut pidichu.",
+        "Ankle injury stemil aa choice evidencine trip cheythittu podiumil ninnu.",
+        "Ee lower limb guessinte footprint follow cheythal revision tableil ethum."
+      ],
+      "Spine and spinal disorders": [
+        "Spinal anatomy diagraminu index undallo; distractor chapter page thanne fold cheythu.",
+        "Vertebral landmarks test aayirunnu; aa option oru random building permission eduthu.",
+        "Spine caseile findings match cheyyam; selected option nalla kathayum paranju escalatoril kayari.",
+        "Aa option spine diagraminu pinne hide cheythirunnu; evidence vechu purathirakkam."
+      ],
+      "Bone and soft-tissue tumours": [
+        "Bone tumour questionile age, site, appearance clues orumichu nokkam; distractor solo concert booked.",
+        "Lesion location kandittum aa choice imaginary pin drop ittallo.",
+        "Musculoskeletal tumour differential listil cinema trailer pole distractor kurachu overacting.",
+        "Ee tumour questioninu evidence form venam; aa selected option empty envelope aayi vannu."
+      ],
+      "Infections and metabolic bone disease": [
+        "Metabolic bone questionil lab clues koottiyappo distractor separate budget prepare cheythallo.",
+        "Ortho infection clues review cheyyam; wrong option chartil spelling bee jayikkan vannathaano?",
+        "Bone metabolism chartil aa guess accountant illatha balance sheet pole aanu.",
+        "Infection and bone disease questionil findings detective aanu; distractor thanne alibi invent cheythu."
+      ],
+      "Arthritis and joint replacement": [
+        "Joint replacement caseil ee answer test drive kazhinju return counteril kodukkam.",
+        "Arthritis clue check cheyyu; distractor joint committee meetingil uninvited chairman aayi.",
+        "Ee prosthesis questionil option tailor measuring tape marannallo.",
+        "Joint findings match aakanam; guess sofa set vaangunna pole colour nokki select cheythu."
+      ],
+      "Paediatric orthopaedics": [
+        "Paediatric ortho questionile growth clues nokkam; distractor graphil random sticker ottichu.",
+        "Growth plate anatomy revise cheyyu; aa choice classroomil wrong timetable follow cheythu.",
+        "Paediatric limb caseile developmental timeline correct page thurakkan wait cheyyunnu.",
+        "Ee paediatric deformity MCQil distractor drawing competitioninu vannath pole details invent cheythu."
+      ],
+      "Nerve injuries and rehabilitation": [
+        "Nerve injury function chart nokkiye; wrong option keyboard shortcut manasilakkiyilla.",
+        "Rehab goal veendum check cheyyam; distractor gym membership mathram eduthittu certificate chodichu.",
+        "Nerve lesion clue pair cheyyu; aa choice wiring diagramil extension cord vechu experiment cheythu.",
+        "Functional assessment MCQil distractor progress report swanthamayi design cheythallo."
+      ]
+    },
+    "Dermatology": {
+      "Basic dermatology and lesion morphology": [
+        "Lesion morphology describe cheyyan paranjappo aa option fashion magazine cover aayi.",
+        "Ee questionile distribution clue nokkiye; distractor geography map colour cheythu kalanju.",
+        "Derm glossary thurakkam; selected option ellam same sticker aayi label cheythallo.",
+        "Primary lesion MCQil distractor dress code ariyathe partyil kayari."
+      ],
+      "Papulosquamous disorders": [
+        "Papulosquamous pattern clues read cheyyu; wrong option wallpaper sample eduthu vannu.",
+        "Scale morphology questioninu aa guess glitter spray add cheythallo.",
+        "Distribution chartile details check cheyyam; distractor costume departmentil ninnu wrong parcel eduthu.",
+        "Ee rash questionil differential list tailor shop pole; answerinu correct fitting venam."
+      ],
+      "Eczema and drug eruptions": [
+        "Drug history timeline nokkiye; distractor pharmacy invoiceil wrong date print cheythu.",
+        "Eczema caseile trigger clue review cheyyam; selected option calendar page skip cheythallo.",
+        "Ee eruption questionil evidence detective case solve cheyyum munpe answer press conference nadathi.",
+        "Exposure clue nokkumbol aa option parcel return label illathe delivery aayi."
+      ],
+      "Autoimmune blistering and connective tissue disease": [
+        "Blistering disease differentialil ee answer kurachu bubbles undakki, evidence illa.",
+        "Connective tissue disorder clues match cheyyam; guess knitting pattern onnu mix aakki.",
+        "Autoimmune caseile test report clue nokku; wrong option password illathe login cheyyan nokki.",
+        "Skin pathology imageile landmarks thurannu nokku; distractor evidence fileinu fancy ribbon mathram ketti."
+      ],
+      "Bacterial, viral and fungal infections": [
+        "Fungal, viral, bacterial clues compare cheyyam; distractor specimen queueil token edukkathirunnu.",
+        "Skin infection caseile morphology test link nokkiye; ee answer detective hat mathram ittu.",
+        "Microbe clue correct lockeril idam; aa option key bunch muzhuvan shake cheythittu randomayi select cheythu.",
+        "Ee infection questionil distractor passportil wrong organism stamp ittallo."
+      ],
+      "Leprosy and tropical dermatoses": [
+        "Tropical derm caseile travel history check cheyyu; distractor itinerary thanne puthiyathu undakki.",
+        "Leprosy questionile exam findings veendum vaayikkam; ee choice checklistinte back cover submit cheythu.",
+        "Tropical derm differential compare cheyyu; answer evidence illathe monsoon forecast pole vannallo.",
+        "Caseile skin and sensory findings nokkam; distractor research posteril data section marannallo."
+      ],
+      "Pigmentary and hair disorders": [
+        "Hair and pigment clues veendum check cheyyu; guess shampoo ad pole promise mathram thannu.",
+        "Pigment distribution map nokkiye; aa selection marker cap thurakkathe diagram complete cheythallo.",
+        "Hair disorder differentialil wrong choice salon appointmentinu thanne book cheythu.",
+        "Clinical pattern answer match cheyyam; distractor paint sample book kondu vannittu diagnosis paranju."
+      ],
+      "Sexually transmitted infections": [
+        "STI caseile lab clue and history connect cheyyam; answer key double tick mathram kaathirunnu.",
+        "Clinical diagnosis MCQil aa option inboxil wrong thread reply cheythallo.",
+        "Test selection and timing revise cheyyu; distractor appointment slip swanthamayi edit cheythu.",
+        "History and examination clues align cheyyam; wrong option confidential envelopeil blank paper aayi vannu."
+      ],
+      "Cutaneous malignancy": [
+        "Cutaneous malignancy caseile dermoscopy details nokkiye; distractor movie posteril thanne casting cheythu.",
+        "Skin lesion risk clues read cheyyam; selected option screening form fill cheyyathe stamp adichu.",
+        "Ee biopsy questionile pattern details revise cheyyu; distractor reportil logo mathram design cheythallo.",
+        "Lesion evolution timeline nokkam; wrong choice calendaril holidays mathram mark cheythu."
+      ]
+    },
+    "Psychiatry": {
+      "Foundations, assessment and classification": [
+        "Assessment stemil clue list ready aayirunnu; aa option minutes of meeting ezhuthathe conclusion paranju.",
+        "Psychiatry classification chart veendum nokkam; distractor file label maatti kayari.",
+        "Interview caseile chronology note cheyyu; aa guess voice note half kelkittu reply ayachu.",
+        "Mental status exam questionil aa answer evidence sectioninu 'loading' ittittu submit cheythu."
+      ],
+      "Schizophrenia and psychotic disorders": [
+        "Psychosis differentialil case features compare cheyyu; wrong choice title page vaayichittu book review ezhuthi.",
+        "Schizophrenia stemile duration clue nokkiye; distractor stopwatch off aakki vannu.",
+        "Diagnostic criteria questionil aa answer entry ticket illathe theatreil kayari.",
+        "Case historyile key distinctions onnu mark cheyyam; selected option checklistil signature mathram ittu."
+      ],
+      "Mood disorders": [
+        "Mood episode clues calendaril align cheyyam; wrong option weekly planneril sticker ottichu marachu.",
+        "Mood disorders differentialil aa choice duration field blank ittittu form submit cheythallo.",
+        "Episode history veendum vaayikkam; guess reelinte caption nokki full cinema classify cheythu.",
+        "Case timeline evidence kodukkumbo distractor schedule undo ennu paranjittu meeting cancel cheythu."
+      ],
+      "Anxiety, OCD and trauma-related disorders": [
+        "Anxiety differential questionil criteria nokkiye; wrong option evidence gateil shoes oori ninnu.",
+        "OCD and trauma chapterile feature list compare cheyyam; guess two folders merge cheythu.",
+        "Caseile onset context vaayikku; aa answer trailer kandu genre decide cheythu.",
+        "Ee diagnostic distinction questionile clues note cheyyu; distractor manifestil wrong parcel aayi kayari."
+      ],
+      "Somatic symptom and dissociative disorders": [
+        "Somatic and dissociative caseile details compare cheyyam; wrong option index card swap cheythu.",
+        "Clinical assessment clue veendum vaayikkam; aa guess bookmarkine answer key aakki.",
+        "Case definition check cheyyu; distractor formile multiple columns arrow kondu connect cheythu.",
+        "Symptom timeline note cheyyam; selected choice documentinte revision history delete cheythu."
+      ],
+      "Substance use disorders": [
+        "Substance use assessmentile history and timing align cheyyam; distractor spreadsheet filter maatti.",
+        "Withdrawal and exposure clues nokkiye; wrong choice equationil units leave cheythallo.",
+        "Aa substance use questionile sequence review cheyyu; distractor diaryil pages shuffle cheythu.",
+        "Management context read cheyyam; answer case summary miss cheythittu presentation slide design cheythu."
+      ],
+      "Personality and neurodevelopmental disorders": [
+        "Personality and developmental patterns compare cheyyam; wrong option checklist screenshot crop cheythu.",
+        "Long-term case history thurannu nokku; guess oru single headline vechu newspaper print cheythu.",
+        "Ee diagnostic classification stemil aa choice folder name correct aakki, contents verify cheythilla.",
+        "Developmental milestones and context nokkiye; distractor chartil random sticky note ottichu."
+      ],
+      "Child and geriatric psychiatry": [
+        "Age and baseline clues check cheyyam; aa option family history page skip cheythallo.",
+        "Child or older adult case assessmentile context revise cheyyu; distractor wrong class timetable eduthu.",
+        "Clinical change timeline nokkiye; selected answer report cover kandittu conclusion post cheythu.",
+        "Age-specific assessment questionil aa guess puzzle box nokkathe piece fit cheyyan nokki."
+      ],
+      "Psychopharmacology": [
+        "Drug adverse-effect and mechanism clues compare cheyyam; distractor prescription padil doodle cheythu.",
+        "Psychopharmacology class table review cheyyu; wrong option bus route colours nokki randomayi kayari.",
+        "Medication history stemil clue undo nokkiye; aa answer pharmacy inventoryil wrong shelf mark cheythu.",
+        "Drug selection context thurannal mathi; distractor calculatoril display mathram polish cheythu."
+      ],
+      "Psychotherapies and emergencies": [
+        "Therapy and emergency management MCQil aa option checklistinte bottomil ninnu start cheythu.",
+        "Psychotherapy indication clue read cheyyam; wrong answer theatre scriptinte last scene aadyam vaayichu.",
+        "Risk and treatment context note cheyyu; distractor group projectil title slide mathram prepare cheythu.",
+        "Clinical priority questionil selected option queue token confuse aakki."
+      ]
+    },
+    "Anaesthesia": {
+      "Pre-anaesthetic assessment and monitoring": [
+        "Pre-op history list check cheyyu; aa choice theatre pass without verification eduthu.",
+        "Monitoring trend nokkam; distractor instrument stand decoration mathram aakki.",
+        "Anaesthesia assessment questionil evidence clipboardile sheet missing aayallo.",
+        "Pre-op assessmentile risk clue read cheyyu; aa guess checklistil emoji mathram ittallo."
+      ],
+      "Airway management": [
+        "Airway anatomy clue trace cheyyam; ee choice terminal wrong gateil boarding cheythu.",
+        "Airway equipment caseil distractor unopened toolkit eduthu ninnu pose cheythu.",
+        "Airway assessmentstemile findings nokkiye; wrong answer diagram rotate cheythittu lock cheythu.",
+        "Management plan questionil ee option theatre GPSine airport map aakki."
+      ],
+      "General anaesthesia": [
+        "General anaesthesia class list review cheyyu; wrong choice inductioninu invitation card mathram kondu vannu.",
+        "Monitor and drug clues nokkam; distractor theatre lights off aayappo podium pidichu.",
+        "Anaesthesia mechanism questionil aa answer instrument trolleyil wrong drawer thurannu.",
+        "Recovery caseile timeline vaayikku; distractor cinema intervalil thanne climax decide cheythu."
+      ],
+      "Regional and local anaesthesia": [
+        "Regional block questionile site clue nokkiye; selected option mapsil random pin bookmark cheythu.",
+        "Local anaesthetic drug table veendum nokkam; distractor mechanism flowchartinu straight shortcut varachu.",
+        "Block anatomy stemil landmarks check cheyyu; aa choice tracing paperil wrong sheet vechu.",
+        "Regional anaesthesia MCQil option theatre cap ittu, indication badge marannu."
+      ],
+      "Fluids, blood and transfusion": [
+        "Transfusion compatibility clues check cheyyam; wrong selection swantham barcode print cheythu.",
+        "Fluid calculationile units nokkiye; distractor calculatoril currency symbol select cheythallo.",
+        "Blood and fluids questionile clinical context read cheyyu; guess chartil stationery bill add cheythu.",
+        "Volume chart review cheyyam; aa option nalla presentation graph undakki, data mathram illa."
+      ],
+      "Pain medicine": [
+        "Pain management assessment clues weigh cheyyu; wrong choice treatment ladderinte handrail nokki select cheythu.",
+        "Analgesia questionile contraindication clue nokkam; distractor pharmacy shopping list eduthu.",
+        "Pain mechanism distinction review cheyyu; aa answer flowchartil arrows mathram count cheythu.",
+        "Treatment plan caseil patient context ready; distractor empty prescription header kondu vannu."
+      ],
+      "Critical care and resuscitation": [
+        "Critical care trend chart compare cheyyam; wrong option monitor display brightness koodiyal mathi ennu vicharichu.",
+        "ICU case management clue nokkiye; distractor fileile colour tabs mathram read cheythu.",
+        "Resuscitation sequence questionile steps check cheyyam; selected option checklist sideways print cheythu.",
+        "Critical care calculationil aa answer unit conversionine extra homeworkinu vittu."
+      ],
+      "Anaesthesia for special populations": [
+        "Special population caseile age and condition nokkiye; distractor universal remote pole ellathinum same button amarthi.",
+        "Anaesthesia plan caseil patient-specific notes read cheyyu; wrong choice template duplicate cheythu.",
+        "Special population management questionil aa answer protocol title search cheythu, findings skip cheythu.",
+        "Clinical context compare cheyyam; distractor one-size-fits-all sticker ottichu vannu."
+      ],
+      "Complications and patient safety": [
+        "Safety incident questionile timeline review cheyyu; distractor reportile footer sign cheythu mathram.",
+        "Anaesthesia complication clue nokkiye; wrong choice instrument alarmine ringtone contest aakki.",
+        "Patient safety checklistil aa answer evidence box blank ittittu green pen kondu tick ittu.",
+        "Complication management stemile priority review cheyyam; guess theatre dooril 'all set' board thookki."
+      ]
+    },
+    "Radiology": {
+      "Imaging physics and radiation safety": [
+        "Imaging physics formula units read cheyyu; aa answer calculatoril brightness adjust cheythallo.",
+        "Radiation safety questionil distractor protective badge pole shiny, evidence zero.",
+        "Physics graphile axis nokkam; wrong choice graph sideways vechu pretty pattern kandupidichu.",
+        "Imaging modality parameter review cheyyu; selected option camera manual kandittu lens cap marannu."
+      ],
+      "Chest imaging": [
+        "Chest imageile landmarks trace cheyyam; distractor lungsinu pinne film credits ezhuthi.",
+        "CXR pattern clue nokkiye; wrong option popcorn vaangi theatreil kayari.",
+        "Chest imaging differentialil aa answer image annotationinde cursor mathram follow cheythu.",
+        "Case history and film pair cheyyam; distractor subtitle sync aakatha cinema pole."
+      ],
+      "Abdominal and gastrointestinal imaging": [
+        "Abdominal imaging anatomy slice trace cheyyu; guess radiology vieweril scrolling direction maatti.",
+        "GI imaging pattern clue nokkiye; wrong option organ mapinu restaurant menu ottichu.",
+        "Abdominal modality questionil aa answer room booking listile first item aakki edit cheythu.",
+        "Cross-sectional findings compare cheyyam; distractor each slice separate album aakki."
+      ],
+      "Neuroradiology": [
+        "Neuroimaging plane check cheyyu; wrong choice scan vieweril landscape portrait swap aakki.",
+        "Brain imageile landmark clue nokkiye; aa option road mapil compass illathe vannu.",
+        "Neuroradiology case context review cheyyam; distractor reporting templateil photo mathram upload cheythu.",
+        "Scan modality and timing clue match cheyyu; selected answer slide projectoril wrong carousel ittu."
+      ],
+      "Musculoskeletal imaging": [
+        "MSK imageile landmark note cheyyu; wrong option measuring scaleine bookmark aakki.",
+        "Musculoskeletal differential compare cheyyam; distractor X-ray film frame hang cheyyan vannu.",
+        "MSK modality caseile clinical context nokkiye; aa answer studio light kandittu photo shoot book cheythu.",
+        "Radiographic pattern review cheyyam; wrong choice zoom cheythittu cornerile label mathram read cheythu."
+      ],
+      "Genitourinary and obstetric imaging": [
+        "GU imaging anatomy clues trace cheyyu; aa option ultrasound menu madhurapalaharam list pole scroll cheythu.",
+        "Obstetric imaging caseile timeline note cheyyam; distractor ultrasound imageinu wrong date caption edit cheythu.",
+        "Clinical indication and modality compare cheyyu; wrong answer appointment cardile clinic name mathram match cheythu.",
+        "Scan measurement clue nokkiye; selected choice image viewerile ruler calibration exam kazhinjittu cheyyamennu paranju."
+      ],
+      "Breast and thyroid imaging": [
+        "Breast and thyroid imaging features read cheyyu; distractor reportil heading underline cheythittu rest skip cheythu.",
+        "Imaging classification clue compare cheyyam; wrong option colour-coded folderil correct document miss cheythu.",
+        "Ultrasound caseile clinical context nokkiye; aa answer imaging probe coverine clue aakki.",
+        "Diagnostic imaging pattern review cheyyu; guess screening formil surname mathram fill cheythu."
+      ],
+      "Paediatric imaging": [
+        "Paediatric imaging caseile age clue review cheyyam; wrong option birth year columnine roll number aakki.",
+        "Modality choice for paediatric case read cheyyu; distractor radiation safety worksheetile doodle nokki select cheythu.",
+        "Paediatric imaging timeline nokkiye; aa choice reportinte school diary signature mathram check cheythu.",
+        "Growth context and imaging findings compare cheyyu; wrong answer scan folderinu cute emoji perittu close cheythu."
+      ],
+      "Interventional radiology and contrast reactions": [
+        "Interventional radiology planning clues check cheyyu; distractor procedure trolleyil wrong tray decorate cheythu.",
+        "Contrast history and indication compare cheyyam; aa answer consent formine movie ticket pole fold cheythu.",
+        "Procedure pathway review cheyyu; wrong option guidewire diagramine earphone cable aakki.",
+        "Contrast reaction assessment caseil context nokkiye; distractor alert cardinu cover design mathram cheythu."
+      ]
+    }
+  }
+}
