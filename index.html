@@ -1235,6 +1235,128 @@ function selectStudyReaction(mood,subject,topic){
  }
  return takeUnseenReaction("study-feedback-"+mood,STUDY_REACTION_DECKS[mood]);
 }
+// Answer-aware feedback uses only the displayed choices and literal stem phrases.
+// No AI calls, medical deductions, or changes to the answer key.
+const QUESTION_REACTION_TEMPLATES={
+ tease:[
+  ["t01",(w,r)=>w+"-inu full confidence, answer key "+r+"-inte side-il aanu. 😂"],
+  ["t02",(w,r)=>"Ponnu, "+w+"-inu vote cheythallo; "+r+" aanu election jayichathu."],
+  ["t03",(w,r)=>w+" booked the main role, but "+r+" was in the actual script."],
+  ["t04",(w,r)=>"Ee MCQ-il "+w+"-inu surprise entry; "+r+"-inu mathram official ticket. 😭"],
+  ["t05",(w,r)=>w+"-inte marketing kollam; "+r+"-inte answer key nokkiye."],
+  ["t06",(w,r)=>"Option swap aayi, mole: "+w+" select cheythu, "+r+" aanu key."],
+  ["t07",(w,r)=>"The plot twist was "+w+"; the answer key wanted "+r+"."],
+  ["t08",(w,r)=>w+"-ine hero aakkiyallo, "+r+"-ine credits-il idalle!"],
+  ["t09",(w,r)=>"Ee round-il "+w+" audition jayichu; verdict "+r+" aanu."],
+  ["t10",(w,r)=>"Answer key: "+r+". "+w+"-inte cameo unexpected aayirunnu. 😂"],
+  ["t11",(w,r)=>w+"-inu red carpet virichu; correct seat "+r+"-inu aayirunnu."],
+  ["t12",(w,r)=>"Ponnu, "+w+"-inu boarding pass koduthu; destination "+r+" aayirunnu."],
+  ["t13",(w,r)=>w+"-inte fan club active aanu; correct pick "+r+" aayirunnu."],
+  ["t14",(w,r)=>"Ee option drama kazhinju: "+w+" picked, "+r+" keyed."],
+  ["t15",(w,r)=>"Aaha! "+w+" got the click; "+r+" got the mark."],
+  ["t16",(w,r)=>"Nammude answer "+w+"; answer key "+r+". Plot onnu revise cheyyam."],
+  ["t17",(w,r)=>w+"-ine shortlist cheythu; final selection "+r+" aayirunnu. 😅"],
+  ["t18",(w,r)=>"The examiner's guest list has "+r+", not "+w+"."]
+ ],
+ sideeye:[
+  ["s01",(w,r)=>"Small detour, ponnu: "+w+" pick cheythu, "+r+" aanu key. Compare the two below."],
+  ["s02",(w,r)=>"Ee randu options onnu separate aakki padikkam: "+w+" vs "+r+"."],
+  ["s03",(w,r)=>"Selected "+w+"; keyed "+r+". Ee distinction next time orkkam."],
+  ["s04",(w,r)=>"Pause for a second: "+r+" aanu key, "+w+" alla. Rationale nokkam."],
+  ["s05",(w,r)=>w+" got the click this time. See why the key chose "+r+"."],
+  ["s06",(w,r)=>"Ponnu, "+w+" and "+r+" — explanation onnu compare cheyyam."],
+  ["s07",(w,r)=>"Oru useful revision point: "+w+" was selected, "+r+" was keyed."],
+  ["s08",(w,r)=>"Next time ee pair orkkam: selected "+w+"; answer "+r+"."],
+  ["s09",(w,r)=>"Close this gap slowly: "+w+" vs the keyed "+r+"."],
+  ["s10",(w,r)=>"A little reset: "+w+" selected; "+r+" keyed. Read, then move on."]
+ ],
+ rescue:[
+  ["r01",(w,r)=>"Saramilla ponnu. You picked "+w+"; the key is "+r+". Read the difference, one step at a time."],
+  ["r02",(w,r)=>"Oru miss aanu, ponnu. Compare "+w+" with "+r+" below, then take the next question slowly."],
+  ["r03",(w,r)=>"Take your time: "+w+" was selected; "+r+" is keyed. Focus on the explanation."],
+  ["r04",(w,r)=>"No need to rush. "+w+" vs "+r+" — make this distinction your takeaway."],
+  ["r05",(w,r)=>"Nammukku ith onnu revise cheyyam: "+w+" selected; "+r+" keyed."],
+  ["r06",(w,r)=>"One question at a time. Look at why the answer key chose "+r+" over "+w+"."],
+  ["r07",(w,r)=>"Keep going gently, ponnu. Review "+w+" and "+r+" before the next one."],
+  ["r08",(w,r)=>"Ithu revision list-il orkkam: your choice "+w+"; keyed option "+r+"."]
+ ]
+};
+const QUESTION_REACTION_CLUES=["mechanic's hands","visual field","optic cup","pinhole","fundus","slit lamp","intraocular pressure","brachial plexus","cranial nerve","cubital fossa","rotator cuff","anion gap","glomerular filtration","action potential","cardiac output","oxygen dissociation","acid-base","Gram stain","culture report","polymerase chain reaction","confidence interval","relative risk","odds ratio","sensitivity and specificity","partograph","Doppler","audiogram","glomerulus","ECG","ABG","CBC","CT scan","MRI","dermoscopy","kinase","receptor","antibody","biopsy","histology","spirometry","nephron","hormone","vaccine","fracture","refraction","cataract"];
+const questionReactionRecent=[];
+function questionReactionLabels(q,picked){
+ if(!q||!Array.isArray(q.o)||!Number.isInteger(q.a)||!Number.isInteger(picked)||picked===q.a||picked<0||q.a<0||picked>=q.o.length||q.a>=q.o.length)return null;
+ const raw=[q.o[picked],q.o[q.a]];
+ if(raw.some(s=>typeof s!=="string"||!s.trim()))return null;
+ const clean=s=>s.replace(/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/g," ").replace(/\s+/g," ").trim();
+ const texts=raw.map(clean);
+ if(texts.some(s=>!s))return null;
+ const letter=i=>"Option "+String.fromCharCode(65+i);
+ const equal=texts[0].toLowerCase()===texts[1].toLowerCase();
+ const labels=texts.map((s,j)=>{
+  const l=letter(j===0?picked:q.a);
+  if(equal)return l+" (“"+Array.from(s).slice(0,64).join("")+(Array.from(s).length>64?"…":"")+"”)";
+  if(Array.from(s).length<=84)return "“"+s+"”";
+  let part=Array.from(s).slice(0,68).join("");
+  const space=part.lastIndexOf(" ");if(space>42)part=part.slice(0,space);
+  return l+" (“"+part+"…”)";
+ });
+ return {wrong:labels[0],right:labels[1],rawWrong:texts[0],rawRight:texts[1]};
+}
+function questionReactionHash(s){
+ let h=2166136261;
+ for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}
+ return (h>>>0).toString(36);
+}
+function questionReactionClue(q){
+ const stem=String(q.q||"").replace(/[\u2018\u2019]/g,"'").toLowerCase();
+ if(/\b(?:except|not|false|incorrect|least|contraindicated)\b/.test(stem))return "";
+ return QUESTION_REACTION_CLUES.find(word=>(" "+stem+" ").includes(word.toLowerCase()))||"";
+}
+function selectQuestionReaction(mood,q,picked,chapter){
+ if(!Object.prototype.hasOwnProperty.call(QUESTION_REACTION_TEMPLATES,mood))
+  return selectStudyReaction(mood,q?.s,chapter);
+ const pair=questionReactionLabels(q,picked);
+ if(!pair)return "";
+ // Sensitive cases remain supportive even on a first miss.
+ const stem=String(q.q||"").replace(/[\u2018\u2019]/g,"'").toLowerCase();
+ if(/\b(?:suicid\w*|sexual assault|sexual offences?|rape|child abuse|self.harm|domestic violence)\b/.test(stem+" "+String(chapter||"").toLowerCase()))mood="rescue";
+ const w=pair.wrong,r=pair.right;
+ const templates=QUESTION_REACTION_TEMPLATES[mood].map(([id,fn])=>[id,fn(w,r)]);
+ const clue=questionReactionClue(q);
+ const specific=[],focused=[];
+ if(mood==="tease"&&clue){
+  if(clue==="mechanic's hands"&&/^(?:anti[- ]histidyl trna synthetase\s*\(jo[- ]?1\)|anti[- ]jo[- ]?1|jo[- ]?1)$/i.test(pair.rawRight)&&/^anti[- ]type vii collagen$/i.test(pair.rawWrong)){
+   specific.push(["jo1a","Mechanic's hands questionil "+w+" select cheythallo, ponnu — workshop maari poyo? Key: "+r+". 😂"],
+    ["jo1b","Mechanic's hands mention undayirunnu; "+w+" took the spotlight, "+r+" was the keyed answer."]);
+  }
+  focused.push(["c01","“"+clue+"” questionil "+w+"-inu guest appearance; answer key "+r+" aanu."],
+   ["c02","Ponnu, stem-il “"+clue+"” undallo. "+w+" pick cheythu; "+r+" aanu key."],
+   ["c03","“"+clue+"” was in the stem. "+w+" got the click, "+r+" got the mark."]);
+ }
+ // The same displayed choice pair shares history across questions, even if IDs differ.
+ const category="answer-aware-v1:"+questionReactionHash(JSON.stringify([w,r]));
+ const recentKey=KEY+":answer-aware-recent-v1";
+ let recent=questionReactionRecent.slice();
+ try{const stored=JSON.parse(localStorage.getItem(recentKey)||"[]");if(Array.isArray(stored))recent=[...new Set([...recent,...stored.filter(x=>typeof x==="string")])].slice(-8);}catch(_){}
+ const all=[...specific,...focused,...templates];
+ let line="";
+ // Prefer unseen focused jokes first, then avoid recent template patterns.
+ for(const tier of [specific,focused,templates].map(t=>t.filter(([id])=>!recent.includes(id))).concat([specific,focused,templates])){
+  if(tier.length)line=takeUnseenReaction(category,tier.map(([,s])=>s));
+  if(line)break;
+ }
+ if(!line)return ""; // existing neutral message; never silently recycle.
+ const id=all.find(([,s])=>s===line)?.[0];
+ if(id){
+  recent=[...recent.filter(x=>x!==id),id].slice(-8);
+  questionReactionRecent.splice(0,questionReactionRecent.length,...recent);
+  try{localStorage.setItem(recentKey,JSON.stringify(recent));}catch(_){}
+ }
+ return line;
+}
+function answerFeedbackMood(mood,answeredCount,correctCount){
+ return mood==="tease"&&answeredCount>=5&&correctCount/answeredCount<0.4?"rescue":mood;
+}
 function reactionVariants(starts,ends){return starts.flatMap(a=>ends.map(b=>a+" "+b));}
 
 function answer(i){if(answered||!current())return;clearPracticeCountdown();let x=current();answered=true;chosen=i;if(!startedAt){startedAt=Date.now();timerInt=setInterval(()=>{let s=Math.floor((Date.now()-startedAt)/1000);$("timer").textContent=fmtTime(s)},250)}
@@ -1251,7 +1373,8 @@ const roasts=["Ponnu… that answer needs a little parental guidance. 😭","The
 const positive=reactionVariants(["Clean answer, doctor.","The answer key approves.","That concept is behaving.","Another mark secured.","Nicely reasoned.","The distractors have been dismissed.","A tidy little win.","That was a solid call.","The textbook agrees.","One more concept conquered."],["Next challenge?","Keep the momentum.","On to the next one.","That deserves a tiny victory dance.","Bank that confidence.","No unnecessary drama.","The revision is paying off.","A good reason to smile.","Keep building on it.","The syllabus can wait its turn.","Nice work, Ponnu.","One step at a time.","Let that one stick.","Take the win.","More of that, please.","A little progress adds up.","The next mark awaits.","That's the spirit.","Carry that focus forward.","Well played."]);
 const gentle=reactionVariants(["That distractor deserves an acting award.","The answer key has a different plot.","A sneaky option won this round.","The question pulled a little prank.","That choice has been sent back to the notes.","The distractor's campaign ends here.","A small detour in the syllabus.","The correct option gets the final word.","That option is off the guest list.","A plot twist, not a catastrophe."],["Read the rationale and move on.","Save the distinction for revision.","The explanation is the comeback.","Spot the clue next time.","One useful lesson earned.","Give the concept another look.","No need to rush the next one.","Compare the two closest options.","Make a mental note of the trap.","Next question, fresh start.","A rematch belongs in revision.","The mark can be won next time.","Focus on the key distinction.","Check what the stem actually asks.","Keep the takeaway, ditch the distractor.","A good moment to revisit the basics.","Let the explanation settle.","Keep going at your pace.","The lesson matters more than the miss.","Now we know what to review."]);
 const cat=studyCatStep(catReactionState,ok);
-const reaction={...cat,message:selectStudyReaction(cat.mood,x.s,practiceChapter(x))};
+const feedbackMood=answerFeedbackMood(cat.mood,runAnswered,runCorrect);
+const reaction={...cat,mood:feedbackMood,message:selectQuestionReaction(feedbackMood,x,i,practiceChapter(x))};
 renderPracticeFeedback(x,i,reaction);$("nextBtn").disabled=false;$("nextBtn").textContent=index===pool.length-1?"Finish set ✓":"Next question →"}
 function fmtTime(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
 function stopTimer(){if(timerInt){clearInterval(timerInt);timerInt=null}if(startedAt){let elapsed=Math.floor((Date.now()-startedAt)/1000);$("timer").textContent=fmtTime(elapsed)}startedAt=null}
