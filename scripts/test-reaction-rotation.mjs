@@ -69,7 +69,7 @@ for(const [subject,topics] of Object.entries(chapters))for(const [topic,deck] of
 assert.equal(source.includes('message:selectStudyReaction(cat.mood,x.s,practiceChapter(x))'),true);
 const blueprint=JSON.parse(source.match(/const TOPIC_BLUEPRINT=(\[[^\n]+\]);/)[1]);
 assert.equal(Object.keys(chapters).length,19);
-for(const {subject,topics} of blueprint)for(const topic of topics)assert(chapters[subject]?.[topic]?.length,subject+" / "+topic);
+for(const {subject,topics} of blueprint)for(const topic of topics)assert(chapters[subject]?.[topic]?.length>=5,subject+" / "+topic+" must retain at least five distinct lines");
 for (const alias of ["General anatomy","Embryology"]) {
  const session=boot({getItem:()=>null,setItem:()=>{}});
  assert(chapters.Anatomy["General anatomy and embryology"].includes(session("selectStudyReaction('tease','Anatomy',"+JSON.stringify(alias)+")")));
