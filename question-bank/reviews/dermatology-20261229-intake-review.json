@@ -1,0 +1,3893 @@
+{
+  "considered": 390,
+  "registered_new": 367,
+  "withheld": {
+    "derm-gpt-next-eight-040": "Existing owner177-097: Both specifically ask characteristic anticentromere antibody association of limited cutaneous systemic sclerosis; extra clinical details do not change tested objective.",
+    "derm-deep-next-0044": "Existing owner177-140: All ask which nerve produces foot drop plus dorsiflexion and eversion weakness; leprosy instead of fracture changes etiology but not localization objective or answer, common fibular nerve.",
+    "derm-deep-next-0077": "Existing 25: Both ask which complement defect predisposes to recurrent invasive Neisseria infections and key terminal C5–C9 deficiency; same specific immunologic teaching point.",
+    "derm-next-root-059": "Existing oph-claude-0700: Both test the same interaction: concurrent isotretinoin and tetracycline/doxycycline exposure with headache suggesting drug-associated intracranial hypertension. Different symptom details do not change answer mechanism.",
+    "derm-deep-next-0096": "Existing derm-day1-20261229-a-010: Both ask the histologic reaction pattern of a dense lymphocytic band at the dermoepidermal junction with basal injury (lichenoid interface dermatitis).",
+    "derm-gpt-next-eight-045": "Existing derm-day1-20261229-c-011: Both ask identification of BCC from histologic basaloid islands, peripheral palisading and clefts/retraction. Existing key is more specific nodular BCC.",
+    "derm-deep-next-0083": "Existing derm-day1-20261229-b-014: New asks nail matrix localization of psoriatic pitting, which is explicitly asked and keyed in existing paired pitting and oil-drop nail question.",
+    "derm-deep-next-0084": "Existing derm-day1-20261229-b-014: New asks nail bed localization of oil-drop sign, explicitly asked and keyed in existing paired psoriatic nail question.",
+    "derm-gpt-next-eight-022": "Existing cm-occ-014-004: Both occupational repeated detergent exposure with fissured hands asks same cumulative irritant barrier injury mechanism.",
+    "derm-gpt-next-eight-024": "Existing phys-cellhome-20261223-0082: Both ask direct enzyme/process blocked by tacrolimus; calcineurin (NFAT dephosphorylation) is the identical mechanism; clinical setting does not alter it.",
+    "derm-pdf-origin-0086": "Existing rest15d-20261212-3: Both ask immunologic mechanism of sensitized allergic contact dermatitis; delayed T-cell response to cutaneous haptens. The hair dye scenario merely contextualizes the same mechanism.",
+    "derm-pdf-origin-0001": "Existing phys-owner100-20261209-0145: Both ask cause of mucosal and skin hyperpigmentation in primary adrenal insufficiency; existing key explicitly explains cortisol-feedback related ACTH elevation and POMC-derived melanocortin. New equivalent answer contrasts low ACTH in pituitary disease but repeats primary teaching point.",
+    "derm-next-root-007": "Same objective and essentially reversed question as existing narrowband UVB wavelength question. Prefer replacement with a different clinically meaningful phototherapy objective.",
+    "derm-next-root-008": "Same vitamin D receptor-mediated keratinocyte proliferation/differentiation objective as existing question. Prefer revision to a different calcipotriol learning objective.",
+    "derm-next-root-050": "Inverse form of existing erythema nodosum clinical/pathology objective; both use tender bilateral shin nodules without ulceration, ask for diagnosis ↔ septal panniculitis.",
+    "derm-next-root-052": "Inverse form of existing nodular vasculitis question, essentially repeats presentation and lobular panniculitis with vasculitis association.",
+    "derm-next-root-057": "Existing item covers lesional mast cell degranulation at rubbing-induced Darier sign in a child; strong overlap. Replace or differentiate. Current reference to urticaria not specific; use mastocytosis source.",
+    "derm-next-root-060": "Same clinical scenario and rationale as existing benzoyl peroxide co-treatment prevents antimicrobial resistance question.",
+    "derm-gpt-next-0021": "Same Hailey-Hailey ATP2C1 objective as derm-gpt-next-eight-016.",
+    "derm-pdf-origin-0103": "Same poxvirus cytoplasmic replication objective as derm-pdf-origin-0065.",
+    "derm-pdf-origin-0110": "Same dermatophyte genus and hair tropism as derm-pdf-origin-0066.",
+    "derm-deep-next-0050": "Same G6PD screening and oxidant hemolysis objective as derm-gpt-next-eight-012.",
+    "derm-gpt-next-0047": "Substantially same vignette and diagnostic learning objective as derm-pdf-origin-0051 (lobulated nasal enlargement with sebaceous proliferation and fibrosis). Rhinophyma is nasal phymatous rosacea. Retain one only."
+  },
+  "repaired": {
+    "derm-pdf-origin-0007": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0016": [
+      {
+        "field": "q",
+        "reason": "Clarify persistence for at least six months and absence of subclinical muscle disease."
+      },
+      {
+        "field": "source_reference",
+        "reason": "Direct amyopathic DM sources."
+      },
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0018": [
+      {
+        "field": "q",
+        "reason": "Remove false premise of direct bacterial killing."
+      },
+      {
+        "field": "x",
+        "reason": "Remove misleading implication of direct antibacterial activity."
+      },
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0022": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0023": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0024": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0038": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0056": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      },
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0062": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0065": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      },
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      },
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0073": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0078": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0079": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      },
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      },
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0095": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0096": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0097": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0098": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0099": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0100": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0102": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-pdf-origin-0105": [
+      {
+        "field": "o",
+        "reason": "Prefer modern evidence of drug deposition rather than unproven lipofuscinosis."
+      },
+      {
+        "field": "x",
+        "reason": "Clarify drug deposition with recent evidence relative to old hypothesis."
+      },
+      {
+        "field": "source_reference",
+        "reason": "Direct literature documenting amiodarone in photodistributed skin."
+      }
+    ],
+    "derm-deep-next-0012": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-deep-next-0030": [
+      {
+        "field": "source_reference",
+        "reason": "Direct paronychia reference."
+      },
+      {
+        "field": "x",
+        "reason": "Replace generic answer rationale with clinical mechanism."
+      }
+    ],
+    "derm-deep-next-0048": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-deep-next-0049": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-deep-next-0060": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-deep-next-0061": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-deep-next-0062": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-deep-next-0073": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-deep-next-0075": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-eight-038": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0001": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      }
+    ],
+    "derm-gpt-next-0002": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      }
+    ],
+    "derm-gpt-next-0005": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      }
+    ],
+    "derm-gpt-next-0006": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      }
+    ],
+    "derm-gpt-next-0007": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      }
+    ],
+    "derm-gpt-next-0008": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      }
+    ],
+    "derm-gpt-next-0013": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      }
+    ],
+    "derm-gpt-next-0018": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0019": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      }
+    ],
+    "derm-gpt-next-0022": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0024": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0025": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0026": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0027": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0028": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0030": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0032": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0033": [
+      {
+        "field": "w",
+        "reason": "Correct misleading reference to invasion by a melanoma in situ distractor."
+      },
+      {
+        "field": "source_reference",
+        "reason": "Use diagnosis-specific clinical reference."
+      },
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0034": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0035": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0036": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0039": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0040": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0042": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0049": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      }
+    ],
+    "derm-gpt-next-0050": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      }
+    ],
+    "derm-gpt-next-0054": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      }
+    ],
+    "derm-gpt-next-0055": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      },
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0056": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0057": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0059": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0060": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0061": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0062": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0064": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0065": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0066": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0067": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      }
+    ],
+    "derm-gpt-next-0068": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0069": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      },
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-gpt-next-0070": [
+      {
+        "field": "d",
+        "reason": "Independent reviewer identified recall or direct-clue terminology, rather than hard multistep reasoning."
+      }
+    ],
+    "derm-next-root-001": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-next-root-012": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-next-root-040": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ],
+    "derm-next-root-058": [
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      },
+      {
+        "field": "source_reference",
+        "reason": "Targeted source check"
+      }
+    ]
+  },
+  "all_originals_pending": true,
+  "answer_order": "Seeded item-specific option shuffle with exact wrong-rationale mapping checks, IDs preserved",
+  "previous_drafts": 5551,
+  "new_drafts": 5918,
+  "baseline_unique_practice_questions": 5678,
+  "expected_new_unique_practice_questions": 6045,
+  "existing_registered_count_checked": 5551,
+  "embedded_rows_checked": 214,
+  "source_pdf_candidates_not_imported": 110,
+  "limitations": [
+    "AI editorial and targeted source checks, not qualified medical approval.",
+    "Specific topic/source reference URLs checked selectively; no claim of comprehensive clinician validation.",
+    "Manual duplicate candidates plus lexical scan; semantic uniqueness not guaranteed."
+  ],
+  "loader_test": {
+    "loaded": 6062,
+    "unique": 6045,
+    "derm": 449,
+    "newDrafts": 367,
+    "newMockEligible": 0,
+    "allMockEligible": 0,
+    "loadState": "ready",
+    "newByDifficulty": {
+      "Hard": 258,
+      "Moderate": 109
+    },
+    "newByTopic": {
+      "Pigmentary and hair disorders": 39,
+      "Autoimmune blistering and connective tissue disease": 46,
+      "Basic dermatology and lesion morphology": 91,
+      "Cutaneous malignancy": 30,
+      "Bacterial, viral and fungal infections": 60,
+      "Eczema and drug eruptions": 29,
+      "Leprosy and tropical dermatoses": 24,
+      "Papulosquamous disorders": 28,
+      "Sexually transmitted infections": 20
+    }
+  },
+  "repository_validator": {
+    "existing_baseline": 5551,
+    "new_total": 5918,
+    "new_batches": 4,
+    "status": "pass",
+    "new_paraphrase_warnings": 0
+  },
+  "strict_explanation_audit": {
+    "status": "pass",
+    "count": 367
+  },
+  "reviewer_reports": {
+    "audit_add_01.json": {
+      "batch_id": "draft-dermatology-pdf-expansion-20261229-01",
+      "reviewed_ids": [
+        "derm-pdf-origin-0001",
+        "derm-pdf-origin-0002",
+        "derm-pdf-origin-0003",
+        "derm-pdf-origin-0004",
+        "derm-pdf-origin-0005",
+        "derm-pdf-origin-0006",
+        "derm-pdf-origin-0007",
+        "derm-pdf-origin-0008",
+        "derm-pdf-origin-0009",
+        "derm-pdf-origin-0010",
+        "derm-pdf-origin-0011",
+        "derm-pdf-origin-0012",
+        "derm-pdf-origin-0013",
+        "derm-pdf-origin-0014",
+        "derm-pdf-origin-0015",
+        "derm-pdf-origin-0016",
+        "derm-pdf-origin-0017",
+        "derm-pdf-origin-0018",
+        "derm-pdf-origin-0019",
+        "derm-pdf-origin-0020",
+        "derm-pdf-origin-0021",
+        "derm-pdf-origin-0022",
+        "derm-pdf-origin-0023",
+        "derm-pdf-origin-0024",
+        "derm-pdf-origin-0025",
+        "derm-pdf-origin-0026",
+        "derm-pdf-origin-0027",
+        "derm-pdf-origin-0028",
+        "derm-pdf-origin-0029",
+        "derm-pdf-origin-0030",
+        "derm-pdf-origin-0031",
+        "derm-pdf-origin-0032",
+        "derm-pdf-origin-0033",
+        "derm-pdf-origin-0034",
+        "derm-pdf-origin-0035",
+        "derm-pdf-origin-0036",
+        "derm-pdf-origin-0037",
+        "derm-pdf-origin-0038",
+        "derm-pdf-origin-0039",
+        "derm-pdf-origin-0040",
+        "derm-pdf-origin-0041",
+        "derm-pdf-origin-0042",
+        "derm-pdf-origin-0043",
+        "derm-pdf-origin-0044",
+        "derm-pdf-origin-0045",
+        "derm-pdf-origin-0046",
+        "derm-pdf-origin-0047",
+        "derm-pdf-origin-0048",
+        "derm-pdf-origin-0049",
+        "derm-pdf-origin-0050",
+        "derm-pdf-origin-0051",
+        "derm-pdf-origin-0052",
+        "derm-pdf-origin-0053",
+        "derm-pdf-origin-0054",
+        "derm-pdf-origin-0055",
+        "derm-pdf-origin-0056",
+        "derm-pdf-origin-0057",
+        "derm-pdf-origin-0058",
+        "derm-pdf-origin-0059",
+        "derm-pdf-origin-0060",
+        "derm-pdf-origin-0061",
+        "derm-pdf-origin-0062",
+        "derm-pdf-origin-0063",
+        "derm-pdf-origin-0064",
+        "derm-pdf-origin-0065",
+        "derm-pdf-origin-0066",
+        "derm-pdf-origin-0067",
+        "derm-pdf-origin-0068",
+        "derm-pdf-origin-0069",
+        "derm-pdf-origin-0070",
+        "derm-pdf-origin-0071",
+        "derm-pdf-origin-0072",
+        "derm-pdf-origin-0073",
+        "derm-pdf-origin-0074",
+        "derm-pdf-origin-0075",
+        "derm-pdf-origin-0076",
+        "derm-pdf-origin-0077",
+        "derm-pdf-origin-0078",
+        "derm-pdf-origin-0079",
+        "derm-pdf-origin-0080",
+        "derm-pdf-origin-0081",
+        "derm-pdf-origin-0082",
+        "derm-pdf-origin-0083",
+        "derm-pdf-origin-0084",
+        "derm-pdf-origin-0085",
+        "derm-pdf-origin-0086",
+        "derm-pdf-origin-0087",
+        "derm-pdf-origin-0088",
+        "derm-pdf-origin-0089",
+        "derm-pdf-origin-0090",
+        "derm-pdf-origin-0091",
+        "derm-pdf-origin-0092",
+        "derm-pdf-origin-0093",
+        "derm-pdf-origin-0094",
+        "derm-pdf-origin-0095",
+        "derm-pdf-origin-0096",
+        "derm-pdf-origin-0097",
+        "derm-pdf-origin-0098",
+        "derm-pdf-origin-0099",
+        "derm-pdf-origin-0100"
+      ],
+      "recommend_accept_ids": [
+        "derm-pdf-origin-0001",
+        "derm-pdf-origin-0002",
+        "derm-pdf-origin-0003",
+        "derm-pdf-origin-0004",
+        "derm-pdf-origin-0005",
+        "derm-pdf-origin-0006",
+        "derm-pdf-origin-0007",
+        "derm-pdf-origin-0008",
+        "derm-pdf-origin-0009",
+        "derm-pdf-origin-0010",
+        "derm-pdf-origin-0011",
+        "derm-pdf-origin-0012",
+        "derm-pdf-origin-0013",
+        "derm-pdf-origin-0014",
+        "derm-pdf-origin-0015",
+        "derm-pdf-origin-0017",
+        "derm-pdf-origin-0019",
+        "derm-pdf-origin-0020",
+        "derm-pdf-origin-0021",
+        "derm-pdf-origin-0022",
+        "derm-pdf-origin-0023",
+        "derm-pdf-origin-0024",
+        "derm-pdf-origin-0025",
+        "derm-pdf-origin-0026",
+        "derm-pdf-origin-0027",
+        "derm-pdf-origin-0028",
+        "derm-pdf-origin-0029",
+        "derm-pdf-origin-0030",
+        "derm-pdf-origin-0031",
+        "derm-pdf-origin-0032",
+        "derm-pdf-origin-0033",
+        "derm-pdf-origin-0034",
+        "derm-pdf-origin-0035",
+        "derm-pdf-origin-0036",
+        "derm-pdf-origin-0037",
+        "derm-pdf-origin-0038",
+        "derm-pdf-origin-0039",
+        "derm-pdf-origin-0040",
+        "derm-pdf-origin-0041",
+        "derm-pdf-origin-0042",
+        "derm-pdf-origin-0043",
+        "derm-pdf-origin-0044",
+        "derm-pdf-origin-0045",
+        "derm-pdf-origin-0046",
+        "derm-pdf-origin-0047",
+        "derm-pdf-origin-0048",
+        "derm-pdf-origin-0049",
+        "derm-pdf-origin-0050",
+        "derm-pdf-origin-0051",
+        "derm-pdf-origin-0052",
+        "derm-pdf-origin-0053",
+        "derm-pdf-origin-0054",
+        "derm-pdf-origin-0055",
+        "derm-pdf-origin-0056",
+        "derm-pdf-origin-0057",
+        "derm-pdf-origin-0058",
+        "derm-pdf-origin-0059",
+        "derm-pdf-origin-0060",
+        "derm-pdf-origin-0061",
+        "derm-pdf-origin-0062",
+        "derm-pdf-origin-0063",
+        "derm-pdf-origin-0064",
+        "derm-pdf-origin-0065",
+        "derm-pdf-origin-0066",
+        "derm-pdf-origin-0067",
+        "derm-pdf-origin-0068",
+        "derm-pdf-origin-0069",
+        "derm-pdf-origin-0070",
+        "derm-pdf-origin-0071",
+        "derm-pdf-origin-0072",
+        "derm-pdf-origin-0073",
+        "derm-pdf-origin-0074",
+        "derm-pdf-origin-0075",
+        "derm-pdf-origin-0076",
+        "derm-pdf-origin-0077",
+        "derm-pdf-origin-0078",
+        "derm-pdf-origin-0079",
+        "derm-pdf-origin-0080",
+        "derm-pdf-origin-0081",
+        "derm-pdf-origin-0082",
+        "derm-pdf-origin-0083",
+        "derm-pdf-origin-0084",
+        "derm-pdf-origin-0085",
+        "derm-pdf-origin-0086",
+        "derm-pdf-origin-0087",
+        "derm-pdf-origin-0088",
+        "derm-pdf-origin-0089",
+        "derm-pdf-origin-0090",
+        "derm-pdf-origin-0091",
+        "derm-pdf-origin-0092",
+        "derm-pdf-origin-0093",
+        "derm-pdf-origin-0094",
+        "derm-pdf-origin-0095",
+        "derm-pdf-origin-0096",
+        "derm-pdf-origin-0097",
+        "derm-pdf-origin-0098",
+        "derm-pdf-origin-0099",
+        "derm-pdf-origin-0100"
+      ],
+      "flags": [
+        {
+          "id": "derm-pdf-origin-0007",
+          "severity": "reference",
+          "reason": "Pellagra image-detail source is weaker than a disease overview for nutritional mechanism and GI presentation."
+        },
+        {
+          "id": "derm-pdf-origin-0016",
+          "severity": "revise",
+          "reason": "Clarify sustained duration of characteristic skin-only disease (classically at least 6 months), and exclude subclinical myopathy/clinical mimics; reference should be directly to clinically amyopathic dermatomyositis rather than drug-induced dermatomyositis."
+        },
+        {
+          "id": "derm-pdf-origin-0018",
+          "severity": "revise",
+          "reason": "Stem falsely presupposes isotretinoin has direct antibacterial effects that subsequently disappear. Its clinical effect on C. acnes is indirect, primarily via reduction of sebum and altered follicular milieu. Rewrite as sustained improvement after completing treatment."
+        },
+        {
+          "id": "derm-pdf-origin-0022",
+          "severity": "reference",
+          "reason": "Reference to miliaria is too indirect to substantiate eccrine cholinergic physiology; use a sweat gland physiology or hyperhidrosis reference."
+        },
+        {
+          "id": "derm-pdf-origin-0023",
+          "severity": "reference",
+          "reason": "Miliaria source is indirect for apocrine gland morphology/odor; use a sweat gland anatomy/physiology reference. Concept overlaps the deep-concept apocrine histology item."
+        },
+        {
+          "id": "derm-pdf-origin-0024",
+          "severity": "reference",
+          "reason": "Miliaria source does not directly substantiate sebocyte holocrine secretion; replace with sweat/sebaceous gland histology reference."
+        },
+        {
+          "id": "derm-pdf-origin-0027",
+          "severity": "quality",
+          "reason": "Stem gives the hair finding that is repeated essentially verbatim by correct option; consider asking for clinical distinction (absence of marked cutaneous cancer predisposition) or avoiding repeating the test result in stem."
+        },
+        {
+          "id": "derm-pdf-origin-0035",
+          "severity": "reference",
+          "reason": "The listed sources do not specifically substantiate vismodegib drug binding. Add an approved drug-label or targeted-agent review."
+        },
+        {
+          "id": "derm-pdf-origin-0038",
+          "severity": "reference",
+          "reason": "Add a specific source on BRAF V600/MAPK signaling and targeted therapy rather than generic cutaneous cancer references alone."
+        },
+        {
+          "id": "derm-pdf-origin-0047",
+          "severity": "reference",
+          "reason": "Add a juvenile dermatomyositis or calcinosis cutis source rather than adult-only dermatomyositis reference."
+        },
+        {
+          "id": "derm-pdf-origin-0056",
+          "severity": "reference",
+          "reason": "IHS4 computation/key correct (20, severe), but source DermNet currently prints unclear boundary symbols. Use original validation paper or latest European guideline specifying ≤3, 4–10, ≥11."
+        },
+        {
+          "id": "derm-pdf-origin-0065",
+          "severity": "reference",
+          "reason": "Historical PDF concept reference only. Add disease-specific reference supporting Henderson–Paterson bodies and cytoplasmic poxvirus replication."
+        },
+        {
+          "id": "derm-pdf-origin-0066",
+          "severity": "reference",
+          "reason": "Add a dermatophyte mycology reference specifically documenting clavate macroconidia, absent microconidia and hair tropism of Epidermophyton."
+        },
+        {
+          "id": "derm-pdf-origin-0070",
+          "severity": "reference",
+          "reason": "Add dermatitis artefacta reference; wording appropriately avoids attributing deliberate injury based only on morphology."
+        },
+        {
+          "id": "derm-pdf-origin-0073",
+          "severity": "reference",
+          "reason": "Add a Tzanck smear reference from contemporary clinical guidance; the question correctly limits inference to likely herpes infection without viral typing."
+        },
+        {
+          "id": "derm-pdf-origin-0078",
+          "severity": "reference",
+          "reason": "CDC scrub typhus reference supports vector and eschar; add exact link."
+        },
+        {
+          "id": "derm-pdf-origin-0079",
+          "severity": "quality",
+          "reason": "Petechiae and mucocutaneous hemorrhage are documented but neither specific nor invariably present in KFD; clarify that these are possible findings and scrub typhus can also cause hemorrhage. Avoid implying a distinctive generalized petechial KFD rash."
+        },
+        {
+          "id": "derm-pdf-origin-0095",
+          "severity": "reference",
+          "reason": "Source is PDF review only; add a standard embryology reference for neural crest melanoblasts and hematopoietic Langerhans cells."
+        },
+        {
+          "id": "derm-pdf-origin-0096",
+          "severity": "reference",
+          "reason": "Add sensory physiology reference for cutaneous mechanoreceptor modalities."
+        },
+        {
+          "id": "derm-pdf-origin-0097",
+          "severity": "reference",
+          "reason": "Add sensory physiology reference for mechanoreceptor adaptation."
+        },
+        {
+          "id": "derm-pdf-origin-0098",
+          "severity": "reference",
+          "reason": "Add reference on tryptophan depletion and carcinoid-associated pellagra."
+        },
+        {
+          "id": "derm-pdf-origin-0099",
+          "severity": "reference",
+          "reason": "Add trace-element biochemistry reference on copper-dependent tyrosinase and lysyl oxidase."
+        },
+        {
+          "id": "derm-pdf-origin-0100",
+          "severity": "reference",
+          "reason": "Add NF1/neurofibromin-specific clinical genetics reference."
+        }
+      ],
+      "reference_checks": [
+        {
+          "ids": [
+            "derm-pdf-origin-0016"
+          ],
+          "source": "https://pubmed.ncbi.nlm.nih.gov/19294477/",
+          "result": "Supports six-month duration in classic amyopathic dermatomyositis definition; revise stem."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0018"
+          ],
+          "source": "https://www.tandfonline.com/doi/full/10.4161/derm.1.3.9364",
+          "result": "Peer-reviewed isotretinoin review explicitly states no direct antimicrobial effect; revise false premise."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0045",
+            "derm-pdf-origin-0046"
+          ],
+          "source": "https://dermnetnz.org/topics/adult-onset-dermatomyositis",
+          "result": "Supports anti-MDA5 association with rapidly progressive ILD and anti-TIF1-gamma with malignancy."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0055",
+            "derm-pdf-origin-0056",
+            "derm-pdf-origin-0057"
+          ],
+          "source": "https://dermnetnz.org/topics/hidradenitis-suppurativa",
+          "result": "Supports follicular rupture/dysbiosis, weighted IHS4 formula, and deroofing of persistent tunnels."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0056"
+          ],
+          "source": "https://www.onlinelibrary.wiley.com/doi/full/10.1111/bjd.15748",
+          "result": "Original IHS4 validation confirms 1/2/4 weights and severe >=11."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0056"
+          ],
+          "source": "https://onlinelibrary.wiley.com/doi/10.1111/jdv.20472",
+          "result": "European S2k guideline confirms current IHS4 classification and thresholds."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0062"
+          ],
+          "source": "https://dermnetnz.org/topics/melasma",
+          "result": "Supports iron oxide-containing broad-spectrum sunscreen in melasma."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0062"
+          ],
+          "source": "https://dermnetnz.org/topics/topical-sunscreen-agents",
+          "result": "Supports tinted formulations for visible-light exacerbated pigment disorders."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0073",
+            "derm-pdf-origin-0065"
+          ],
+          "source": "https://dermnetnz.org/topics/tzanck-smear",
+          "result": "Provides cytologic testing context and recommends specific confirmation when needed; not a comprehensive viral testing guideline."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0078"
+          ],
+          "source": "https://www.cdc.gov/typhus/hcp/clinical-overview/clinical-overview-of-scrub-typhus.html",
+          "result": "Confirms mite vector, eschar, and possible systemic hemorrhage in severe scrub typhus."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0079"
+          ],
+          "source": "https://www.cdc.gov/kyasanur/about/",
+          "result": "Confirms tick transmission and possible bleeding manifestations in KFD."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0079"
+          ],
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11527609/",
+          "result": "2022 case-control study documents skin/mucosal petechial hemorrhage in KFD; uncommon in this study."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0079"
+          ],
+          "source": "https://academic.oup.com/jtm/article/31/5/taae071/7675432",
+          "result": "Recent case documents KFD-associated palatal petechiae."
+        }
+      ],
+      "limitations": "AI editorial review and targeted clinical verification only; not qualified clinician or dermatologist sign-off. Accept means no substantive editorial hold identified; medical_review_status must remain pending. URLs not systematically opened; PDF topic-page provenance has not been independently remapped for each item. No edits to content, IDs or repository. Items 94–100 were authored by this reviewer during earlier creation, so those seven are a self-check rather than independent review. Some remaining treatment or microscopy references are broad or PDF-only; full evidence-level review is required before physician-approved marking. Distractor explanations in all 100 were assessed in option-display order excluding the key; no apparent ordering mismatch identified.",
+      "batch_notes": [
+        "Numerous items cite bundled topic references, with several unrelated links for one item. Replace these with targeted citations where feasible and preserve PDF concept attribution.",
+        "Several items use implausible absolute distractors, lowering difficulty; consider strengthening distractors when grading. Some overlap in topic objectives (e.g., apocrine anatomy items 23/94, AN architecture item 10 and mechanistic item 28) is acceptable if deliberately retained as distinct learning objectives."
+      ],
+      "review_summary": {
+        "reviewed": 100,
+        "editorial_accept": 98,
+        "revise_holds": 2,
+        "nonblocking_quality_or_reference_flags": 21
+      }
+    },
+    "audit_add_02.json": {
+      "batch_id": "draft-dermatology-pdf-expansion-20261229-02",
+      "reviewed_count": 100,
+      "total": 100,
+      "reviewed_ids": [
+        "derm-pdf-origin-0101",
+        "derm-pdf-origin-0102",
+        "derm-pdf-origin-0103",
+        "derm-pdf-origin-0104",
+        "derm-pdf-origin-0105",
+        "derm-pdf-origin-0106",
+        "derm-pdf-origin-0107",
+        "derm-pdf-origin-0108",
+        "derm-pdf-origin-0109",
+        "derm-pdf-origin-0110",
+        "derm-pdf-origin-0111",
+        "derm-pdf-origin-0112",
+        "derm-pdf-origin-0114",
+        "derm-pdf-origin-0116",
+        "derm-pdf-origin-0117",
+        "derm-deep-next-0001",
+        "derm-deep-next-0002",
+        "derm-deep-next-0003",
+        "derm-deep-next-0004",
+        "derm-deep-next-0005",
+        "derm-deep-next-0006",
+        "derm-deep-next-0007",
+        "derm-deep-next-0008",
+        "derm-deep-next-0009",
+        "derm-deep-next-0010",
+        "derm-deep-next-0011",
+        "derm-deep-next-0012",
+        "derm-deep-next-0013",
+        "derm-deep-next-0014",
+        "derm-deep-next-0015",
+        "derm-deep-next-0016",
+        "derm-deep-next-0017",
+        "derm-deep-next-0018",
+        "derm-deep-next-0019",
+        "derm-deep-next-0020",
+        "derm-deep-next-0021",
+        "derm-deep-next-0022",
+        "derm-deep-next-0023",
+        "derm-deep-next-0024",
+        "derm-deep-next-0025",
+        "derm-deep-next-0026",
+        "derm-deep-next-0027",
+        "derm-deep-next-0028",
+        "derm-deep-next-0029",
+        "derm-deep-next-0030",
+        "derm-deep-next-0031",
+        "derm-deep-next-0032",
+        "derm-deep-next-0033",
+        "derm-deep-next-0034",
+        "derm-deep-next-0035",
+        "derm-deep-next-0036",
+        "derm-deep-next-0037",
+        "derm-deep-next-0038",
+        "derm-deep-next-0039",
+        "derm-deep-next-0040",
+        "derm-deep-next-0041",
+        "derm-deep-next-0042",
+        "derm-deep-next-0043",
+        "derm-deep-next-0044",
+        "derm-deep-next-0045",
+        "derm-deep-next-0046",
+        "derm-deep-next-0047",
+        "derm-deep-next-0048",
+        "derm-deep-next-0049",
+        "derm-deep-next-0050",
+        "derm-deep-next-0051",
+        "derm-deep-next-0052",
+        "derm-deep-next-0053",
+        "derm-deep-next-0054",
+        "derm-deep-next-0055",
+        "derm-deep-next-0056",
+        "derm-deep-next-0057",
+        "derm-deep-next-0058",
+        "derm-deep-next-0059",
+        "derm-deep-next-0060",
+        "derm-deep-next-0061",
+        "derm-deep-next-0062",
+        "derm-deep-next-0063",
+        "derm-deep-next-0064",
+        "derm-deep-next-0065",
+        "derm-deep-next-0066",
+        "derm-deep-next-0067",
+        "derm-deep-next-0068",
+        "derm-deep-next-0069",
+        "derm-deep-next-0070",
+        "derm-deep-next-0071",
+        "derm-deep-next-0072",
+        "derm-deep-next-0073",
+        "derm-deep-next-0074",
+        "derm-deep-next-0075",
+        "derm-deep-next-0076",
+        "derm-deep-next-0077",
+        "derm-deep-next-0078",
+        "derm-deep-next-0079",
+        "derm-deep-next-0080",
+        "derm-deep-next-0081",
+        "derm-deep-next-0082",
+        "derm-deep-next-0083",
+        "derm-deep-next-0084",
+        "derm-deep-next-0085"
+      ],
+      "recommended_accept_ids": [
+        "derm-pdf-origin-0101",
+        "derm-pdf-origin-0102",
+        "derm-pdf-origin-0104",
+        "derm-pdf-origin-0106",
+        "derm-pdf-origin-0107",
+        "derm-pdf-origin-0108",
+        "derm-pdf-origin-0109",
+        "derm-pdf-origin-0110",
+        "derm-pdf-origin-0111",
+        "derm-pdf-origin-0112",
+        "derm-pdf-origin-0114",
+        "derm-pdf-origin-0116",
+        "derm-pdf-origin-0117",
+        "derm-deep-next-0001",
+        "derm-deep-next-0002",
+        "derm-deep-next-0003",
+        "derm-deep-next-0004",
+        "derm-deep-next-0005",
+        "derm-deep-next-0006",
+        "derm-deep-next-0007",
+        "derm-deep-next-0008",
+        "derm-deep-next-0009",
+        "derm-deep-next-0010",
+        "derm-deep-next-0011",
+        "derm-deep-next-0012",
+        "derm-deep-next-0013",
+        "derm-deep-next-0014",
+        "derm-deep-next-0015",
+        "derm-deep-next-0016",
+        "derm-deep-next-0017",
+        "derm-deep-next-0018",
+        "derm-deep-next-0019",
+        "derm-deep-next-0020",
+        "derm-deep-next-0021",
+        "derm-deep-next-0022",
+        "derm-deep-next-0023",
+        "derm-deep-next-0024",
+        "derm-deep-next-0025",
+        "derm-deep-next-0026",
+        "derm-deep-next-0027",
+        "derm-deep-next-0028",
+        "derm-deep-next-0029",
+        "derm-deep-next-0031",
+        "derm-deep-next-0032",
+        "derm-deep-next-0033",
+        "derm-deep-next-0034",
+        "derm-deep-next-0035",
+        "derm-deep-next-0036",
+        "derm-deep-next-0037",
+        "derm-deep-next-0038",
+        "derm-deep-next-0039",
+        "derm-deep-next-0040",
+        "derm-deep-next-0041",
+        "derm-deep-next-0042",
+        "derm-deep-next-0043",
+        "derm-deep-next-0044",
+        "derm-deep-next-0045",
+        "derm-deep-next-0046",
+        "derm-deep-next-0047",
+        "derm-deep-next-0048",
+        "derm-deep-next-0049",
+        "derm-deep-next-0050",
+        "derm-deep-next-0051",
+        "derm-deep-next-0052",
+        "derm-deep-next-0053",
+        "derm-deep-next-0054",
+        "derm-deep-next-0055",
+        "derm-deep-next-0056",
+        "derm-deep-next-0057",
+        "derm-deep-next-0058",
+        "derm-deep-next-0059",
+        "derm-deep-next-0060",
+        "derm-deep-next-0061",
+        "derm-deep-next-0062",
+        "derm-deep-next-0063",
+        "derm-deep-next-0064",
+        "derm-deep-next-0065",
+        "derm-deep-next-0066",
+        "derm-deep-next-0067",
+        "derm-deep-next-0068",
+        "derm-deep-next-0069",
+        "derm-deep-next-0070",
+        "derm-deep-next-0071",
+        "derm-deep-next-0072",
+        "derm-deep-next-0073",
+        "derm-deep-next-0074",
+        "derm-deep-next-0075",
+        "derm-deep-next-0076",
+        "derm-deep-next-0077",
+        "derm-deep-next-0078",
+        "derm-deep-next-0079",
+        "derm-deep-next-0080",
+        "derm-deep-next-0081",
+        "derm-deep-next-0082",
+        "derm-deep-next-0083",
+        "derm-deep-next-0084",
+        "derm-deep-next-0085"
+      ],
+      "recommended_after_revision_ids": [
+        "derm-pdf-origin-0103",
+        "derm-pdf-origin-0105",
+        "derm-deep-next-0030"
+      ],
+      "items": [
+        {
+          "id": "derm-pdf-origin-0101",
+          "key_checked": "CD1a and langerin (CD207)",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-pdf-origin-0102",
+          "key_checked": "Use IgG-based tissue transglutaminase or deamidated gliadin peptide assays",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-pdf-origin-0103",
+          "key_checked": "Host cytoplasm",
+          "rationale_order_checked": true,
+          "status": "revise_then_accept_draft",
+          "flags": [
+            {
+              "type": "reference",
+              "reason": "Replace Tzanck smear reference with a specific poxvirus/molluscum replication reference; key is correct."
+            },
+            {
+              "type": "concept_overlap",
+              "reason": "Related to derm-pdf-origin-0065, which identifies poxvirus cytoplasmic replication as the mechanism of molluscum inclusions; distinct exact question but substantially redundant fact."
+            }
+          ]
+        },
+        {
+          "id": "derm-pdf-origin-0104",
+          "key_checked": "Anti-histidyl tRNA synthetase (Jo-1)",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-pdf-origin-0105",
+          "key_checked": "Dermal accumulation of drug-associated lipofuscin-like material",
+          "rationale_order_checked": true,
+          "status": "revise_then_accept_draft",
+          "flags": [
+            {
+              "type": "medical_precision",
+              "reason": "Answer is directionally correct but older lipofuscinosis hypothesis is disputed. Prefer “Dermal deposition of amiodarone/drug-associated material” and clarify lipofuscin-like appearance is not proof of actual lipofuscin."
+            }
+          ]
+        },
+        {
+          "id": "derm-pdf-origin-0106",
+          "key_checked": "Painless lesion despite extensive surrounding edema",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "difficulty",
+              "reason": "Correct feature is explicitly repeated in stem, other choices describe unrelated morphologies; not a genuinely hard question."
+            }
+          ]
+        },
+        {
+          "id": "derm-pdf-origin-0107",
+          "key_checked": "Low bacillary burden associated with relatively effective cellular immunity",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-pdf-origin-0108",
+          "key_checked": "Virus-specific PCR from the lesion",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "concept_overlap",
+              "reason": "Closely related to derm-pdf-origin-0073; one asks the limitation of Tzanck cytology, this asks the appropriate virus-specific confirmation. Distinct learning outcome but same vignette."
+            }
+          ]
+        },
+        {
+          "id": "derm-pdf-origin-0109",
+          "key_checked": "Muriform bodies",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-pdf-origin-0110",
+          "key_checked": "Epidermophyton",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "concept_overlap",
+              "reason": "Same genus-tissue tropism association as derm-pdf-origin-0066 (different question angle, but very related)."
+            }
+          ]
+        },
+        {
+          "id": "derm-pdf-origin-0111",
+          "key_checked": "Long-term exposure to contaminated well water",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-pdf-origin-0112",
+          "key_checked": "RNA synthesis through DNA-dependent RNA polymerase inhibition",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-pdf-origin-0114",
+          "key_checked": "HHV-8 latency-associated nuclear antigen",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-pdf-origin-0116",
+          "key_checked": "Limited cutaneous systemic sclerosis",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "concept_overlap",
+              "reason": "Near-reverse of anticentromere/limited systemic sclerosis association in derm-gpt-next-eight-040; distinct ANA morphology angle, but review diversity."
+            }
+          ]
+        },
+        {
+          "id": "derm-pdf-origin-0117",
+          "key_checked": "Scleroderma renal crisis",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "concept_overlap",
+              "reason": "Shares systemic sclerosis autoantibody risk association with derm-gpt-next-eight-041, but tests RNA polymerase III renal crisis rather than anti-topoisomerase I interstitial lung disease. Retain."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0001",
+          "key_checked": "Desmoglein 1",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0002",
+          "key_checked": "Compensatory expression of desmoglein 3",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0003",
+          "key_checked": "Extension of infection into the dermis",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0004",
+          "key_checked": "Upper dermis and superficial lymphatics",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0005",
+          "key_checked": "Necrotizing soft-tissue infection",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0006",
+          "key_checked": "Superantigen-driven widespread cytokine activation",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0007",
+          "key_checked": "Bacterial degradation of the stratum corneum",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0008",
+          "key_checked": "Corynebacterium species",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0009",
+          "key_checked": "Pseudomonas aeruginosa",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0010",
+          "key_checked": "Malassezia yeasts",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "concept_overlap",
+              "reason": "Similar presentation to existing derm-day1-20261229-b-004, which tests diagnostic microscopy rather than organism. Retain if variation desired."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0011",
+          "key_checked": "Water-soluble bacterial porphyrins were washed away",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0012",
+          "key_checked": "Transient arrest of proximal nail matrix growth",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0013",
+          "key_checked": "Eczema herpeticum",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "concept_overlap",
+              "reason": "Very similar clinical stem to existing derm-day1-20261229-c-010, which tests HSV etiology rather than complication diagnosis. Consider diversify presentation."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0014",
+          "key_checked": "Postherpetic neuralgia from sensory neural injury",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0015",
+          "key_checked": "Herpetic whitlow",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0016",
+          "key_checked": "Thrombosed or traumatized capillaries",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0017",
+          "key_checked": "Cutaneous squamous cell carcinoma on sun-exposed sites",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0018",
+          "key_checked": "Epstein–Barr virus",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0019",
+          "key_checked": "Parapoxvirus",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0020",
+          "key_checked": "Lipophilic Malassezia yeast",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0021",
+          "key_checked": "Delayed normalization of pigmentation does not necessarily indicate persistent infection",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0022",
+          "key_checked": "Tinea incognito",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "concept_overlap",
+              "reason": "Closely related to existing derm-day1-20261229-c-008, which asks KOH confirmation of steroid-masked tinea. This tests diagnosis, so not exact duplicate."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0023",
+          "key_checked": "Active peripheral scaly margin",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0024",
+          "key_checked": "Kerion",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0025",
+          "key_checked": "Infection extends into hair shafts and follicular structures",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0026",
+          "key_checked": "Hyperkeratotic tinea pedis",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0027",
+          "key_checked": "Two feet–one hand syndrome",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0028",
+          "key_checked": "Tinea cruris",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "difficulty",
+              "reason": "Question names Candida as comparator, with implausible remaining alternatives; consider harder distractors."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0029",
+          "key_checked": "Nonfungal nail disorders may closely mimic onychomycosis",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0030",
+          "key_checked": "Repeated moisture-related barrier injury and inflammation",
+          "rationale_order_checked": true,
+          "status": "revise_then_accept_draft",
+          "flags": [
+            {
+              "type": "reference",
+              "reason": "Replace candidiasis of skin folds reference with a specific chronic paronychia source; key positively supports barrier/irritant pathogenesis."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0031",
+          "key_checked": "Tinea nigra",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0032",
+          "key_checked": "Spread through cutaneous lymphatics",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0033",
+          "key_checked": "Fungal forms can be sparse in clinical tissue",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0034",
+          "key_checked": "Transepidermal elimination of fungal material and cellular debris",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0035",
+          "key_checked": "Thick-walled yeast with broad-based budding",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0036",
+          "key_checked": "Histoplasma capsulatum",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0037",
+          "key_checked": "Mucicarmine",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "difficulty",
+              "reason": "Change “Fontana-Masson for DNA” to “Fontana-Masson”; the stain is not DNA-specific, and the inaccurate qualifier makes the distractor trivially removable. Rationale should explain fungal melanin versus capsule."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0038",
+          "key_checked": "Broad irregular pauciseptate hyphae",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0039",
+          "key_checked": "Squalene epoxidase",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0040",
+          "key_checked": "Poor pathogen-specific cell-mediated immune control",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0041",
+          "key_checked": "Density of acid-fast organisms in examined smears",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0042",
+          "key_checked": "Nonviable bacilli may remain microscopically detectable",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0043",
+          "key_checked": "Ulnar nerve",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0044",
+          "key_checked": "Common fibular nerve",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0045",
+          "key_checked": "Erythema nodosum leprosum (type 2 reaction)",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0046",
+          "key_checked": "Active neuritis threatening irreversible nerve function",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0047",
+          "key_checked": "Grenz zone",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0048",
+          "key_checked": "Autonomic fibers supplying eccrine glands",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0049",
+          "key_checked": "Methemoglobinemia",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0050",
+          "key_checked": "Oxidative hemolysis",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "concept_overlap",
+              "reason": "Same dapsone/G6PD oxidative hemolysis fact as derm-gpt-next-eight-012 in reverse (screen enzyme versus toxicity); optional diversity revision."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0051",
+          "key_checked": "Amastigote",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0052",
+          "key_checked": "Mucocutaneous leishmaniasis",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0053",
+          "key_checked": "Crusted scabies with very high mite burden",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0054",
+          "key_checked": "Delayed development of hypersensitivity to mite antigens",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0055",
+          "key_checked": "Asymptomatic infestation can maintain transmission and reinfestation",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0056",
+          "key_checked": "Humans are accidental hosts unsuitable for normal larval development",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "difficulty",
+              "reason": "“Photosynthetic epidermal cells” and “coronary arteries” are implausible distractors. Replace with more plausible parasite developmental mechanisms and rationale."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0057",
+          "key_checked": "Much more rapid movement and recurrent autoinfection-associated eruption",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0058",
+          "key_checked": "Skin penetration by nonhuman schistosome larvae unable to complete development",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0059",
+          "key_checked": "Triad of tumefaction, draining sinuses and grains",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "difficulty",
+              "reason": "Correct triad explicitly repeated in the stem; test mechanism or organism classification instead, avoiding overlap with derm-pdf-origin-0084."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0060",
+          "key_checked": "Prozone phenomenon caused by antibody excess",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0061",
+          "key_checked": "Serial quantitative RPR using a consistent test",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0062",
+          "key_checked": "Fourfold decrease",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "difficulty",
+              "reason": "Simple fourfold arithmetic appropriate foundational recall, not hard level."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0063",
+          "key_checked": "Jarisch–Herxheimer reaction",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0064",
+          "key_checked": "Dissemination despite resolution of the local chancre",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0065",
+          "key_checked": "Moth-eaten alopecia",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0066",
+          "key_checked": "Transplacental passage of Treponema pallidum",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0067",
+          "key_checked": "Sensory nerve ganglia",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0068",
+          "key_checked": "Initial phosphorylation by viral thymidine kinase",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0069",
+          "key_checked": "Loss or alteration of viral thymidine kinase function",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0070",
+          "key_checked": "Haemophilus ducreyi",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0071",
+          "key_checked": "Donovan bodies",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0072",
+          "key_checked": "L1, L2 and L3",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0073",
+          "key_checked": "Inguinal ligament",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Verified specific groove sign reference in StatPearls; supplement the CDC LGV guideline for anatomy."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0074",
+          "key_checked": "HPV types 6 and 11",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0075",
+          "key_checked": "Koilocytosis",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Use DermNet condyloma acuminatum pathology in addition to general CDC genital wart guideline."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0076",
+          "key_checked": "Neisseria gonorrhoeae",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0077",
+          "key_checked": "Deficiency of terminal complement components C5–C9",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0078",
+          "key_checked": "Clinical features of genital ulcer etiologies overlap and coinfection can occur",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0079",
+          "key_checked": "Asymptomatic viral shedding",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0080",
+          "key_checked": "Koebner phenomenon",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": [
+            {
+              "type": "concept_overlap",
+              "reason": "Same named phenomenon as derm-pdf-origin-0031, using psoriasis instead of vitiligo. Distinct contextual examples but repeat answer association."
+            }
+          ]
+        },
+        {
+          "id": "derm-deep-next-0081",
+          "key_checked": "Dilated capillary loops beneath thinned suprapapillary epidermis",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0082",
+          "key_checked": "Munro microabscesses",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0083",
+          "key_checked": "Proximal nail matrix",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0084",
+          "key_checked": "Nail bed",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-deep-next-0085",
+          "key_checked": "Guttate psoriasis",
+          "rationale_order_checked": true,
+          "status": "accept_draft",
+          "flags": []
+        }
+      ],
+      "global_flags": [
+        {
+          "type": "test_integrity",
+          "affected": "All derm-deep-next-* items",
+          "reason": "Correct-option indices are cyclic 0,1,2,3 by question ID; shuffle each item independently by seed and reorder its w rationales correspondingly."
+        },
+        {
+          "type": "quality",
+          "affected": "Most derm-deep-next-* items",
+          "reason": "Formulaic Why correct sentence frequently duplicates a wrong rationale and includes a generic concluding clause. Many distractors are unrelated to the mechanism/differential; hard difficulty label may be overstated."
+        },
+        {
+          "type": "medical_review",
+          "affected": "All items",
+          "reason": "AI study-content review, not medical-professional approval. Retain draft status and medical_review_status pending; no publication claims."
+        }
+      ],
+      "verified_reference_checks": [
+        {
+          "ids": [
+            "derm-pdf-origin-0102"
+          ],
+          "url": "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/digestive-diseases/celiac-disease-health-care-professionals",
+          "supports": "IgG celiac assays are useful in selective IgA deficiency."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0105"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18209173/",
+          "supports": "Amiodarone pigmentation is drug deposition in photodistributed dermis; the earlier lipofuscin hypothesis is contested."
+        },
+        {
+          "ids": [
+            "derm-deep-next-0011"
+          ],
+          "url": "https://dermnetnz.org/topics/erythrasma",
+          "supports": "Recent washing removes water-soluble bacterial porphyrins and can eliminate diagnostic fluorescence."
+        },
+        {
+          "ids": [
+            "derm-deep-next-0012"
+          ],
+          "url": "https://www.aafp.org/afp/2019/1015/p497",
+          "supports": "Temporary nail matrix activity cessation can cause delayed onychomadesis after HFMD."
+        },
+        {
+          "ids": [
+            "derm-deep-next-0076",
+            "derm-deep-next-0077"
+          ],
+          "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm",
+          "supports": "Disseminated gonorrhea includes arthritis/tenosynovitis, acral pustules; terminal complement deficiency is a dissemination risk."
+        },
+        {
+          "ids": [
+            "derm-deep-next-0048"
+          ],
+          "url": "https://internationaltextbookofleprosy.org/clinical-sciences/clinical-aspects/neurological-manifestations-of-leprosy",
+          "supports": "Regional sudomotor dysfunction follows small autonomic fiber involvement in leprosy."
+        },
+        {
+          "ids": [
+            "derm-pdf-origin-0103"
+          ],
+          "url": "https://dermnetnz.org/topics/molluscum-contagiosum-pathology",
+          "supports": "Molluscum poxvirus virions proliferate in cytoplasm of epithelial cells."
+        },
+        {
+          "ids": [
+            "derm-deep-next-0030"
+          ],
+          "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/nail-disorders/chronic-paronychia",
+          "supports": "Chronic paronychia is inflammatory and linked to prolonged water/irritant exposure."
+        },
+        {
+          "ids": [
+            "derm-deep-next-0060",
+            "derm-deep-next-0061",
+            "derm-deep-next-0062"
+          ],
+          "url": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7301a1.htm",
+          "supports": "CDC 2024 syphilis laboratory recommendations support prozone and consistent quantitative nontreponemal testing."
+        },
+        {
+          "ids": [
+            "derm-deep-next-0061",
+            "derm-deep-next-0062",
+            "derm-deep-next-0063"
+          ],
+          "url": "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm",
+          "supports": "Fourfold titers, longitudinal use of same assay and distinction from persistent treponemal seropositivity."
+        },
+        {
+          "ids": [
+            "derm-deep-next-0049",
+            "derm-deep-next-0050"
+          ],
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9365429/",
+          "supports": "Dapsone can cause methemoglobinemia and oxidative hemolysis, including in G6PD deficient and nondeficient patients."
+        },
+        {
+          "ids": [
+            "derm-deep-next-0073"
+          ],
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK544283/",
+          "supports": "LGV groove sign reflects inguinal ligament between affected nodal groups."
+        },
+        {
+          "ids": [
+            "derm-deep-next-0075"
+          ],
+          "url": "https://dermnetnz.org/topics/condyloma-acuminatum-pathology",
+          "supports": "Koilocytes with vacuolated cytoplasm and irregular nuclei are characteristic HPV-associated cells."
+        }
+      ],
+      "limitations": "Reviewed semantics and answer ordering manually for reported items; selective external source checks for uncertain or more consequential claims. Not every linked page or underlying PDF inspiration page independently verified; no medical licensure or qualified review; no live app verification."
+    },
+    "audit_add_03.json": {
+      "batch_id": "draft-dermatology-pdf-expansion-20261229-03",
+      "review_type": "independent AI educational-content screen, not qualified medical review",
+      "reviewed_ids": [
+        "derm-deep-next-0086",
+        "derm-deep-next-0087",
+        "derm-deep-next-0088",
+        "derm-deep-next-0089",
+        "derm-deep-next-0090",
+        "derm-deep-next-0091",
+        "derm-deep-next-0092",
+        "derm-deep-next-0093",
+        "derm-deep-next-0094",
+        "derm-deep-next-0095",
+        "derm-deep-next-0096",
+        "derm-deep-next-0097",
+        "derm-deep-next-0098",
+        "derm-deep-next-0099",
+        "derm-deep-next-0100",
+        "derm-gpt-next-eight-001",
+        "derm-gpt-next-eight-002",
+        "derm-gpt-next-eight-003",
+        "derm-gpt-next-eight-004",
+        "derm-gpt-next-eight-005",
+        "derm-gpt-next-eight-006",
+        "derm-gpt-next-eight-007",
+        "derm-gpt-next-eight-008",
+        "derm-gpt-next-eight-009",
+        "derm-gpt-next-eight-010",
+        "derm-gpt-next-eight-011",
+        "derm-gpt-next-eight-012",
+        "derm-gpt-next-eight-013",
+        "derm-gpt-next-eight-014",
+        "derm-gpt-next-eight-015",
+        "derm-gpt-next-eight-016",
+        "derm-gpt-next-eight-017",
+        "derm-gpt-next-eight-018",
+        "derm-gpt-next-eight-019",
+        "derm-gpt-next-eight-020",
+        "derm-gpt-next-eight-021",
+        "derm-gpt-next-eight-022",
+        "derm-gpt-next-eight-023",
+        "derm-gpt-next-eight-024",
+        "derm-gpt-next-eight-025",
+        "derm-gpt-next-eight-026",
+        "derm-gpt-next-eight-027",
+        "derm-gpt-next-eight-028",
+        "derm-gpt-next-eight-029",
+        "derm-gpt-next-eight-030",
+        "derm-gpt-next-eight-031",
+        "derm-gpt-next-eight-032",
+        "derm-gpt-next-eight-033",
+        "derm-gpt-next-eight-034",
+        "derm-gpt-next-eight-035",
+        "derm-gpt-next-eight-036",
+        "derm-gpt-next-eight-037",
+        "derm-gpt-next-eight-038",
+        "derm-gpt-next-eight-039",
+        "derm-gpt-next-eight-040",
+        "derm-gpt-next-eight-041",
+        "derm-gpt-next-eight-042",
+        "derm-gpt-next-eight-043",
+        "derm-gpt-next-eight-044",
+        "derm-gpt-next-eight-045",
+        "derm-gpt-next-eight-046",
+        "derm-gpt-next-eight-047",
+        "derm-gpt-next-eight-048",
+        "derm-gpt-next-eight-049",
+        "derm-gpt-next-eight-050",
+        "derm-gpt-next-eight-051",
+        "derm-gpt-next-eight-052",
+        "derm-gpt-next-eight-053",
+        "derm-gpt-next-eight-054",
+        "derm-gpt-next-eight-055",
+        "derm-gpt-next-eight-056",
+        "derm-gpt-next-eight-057",
+        "derm-gpt-next-eight-058",
+        "derm-gpt-next-eight-059",
+        "derm-gpt-next-eight-060",
+        "derm-gpt-next-eight-061",
+        "derm-gpt-next-eight-062",
+        "derm-gpt-next-eight-063",
+        "derm-gpt-next-eight-064",
+        "derm-gpt-next-eight-065",
+        "derm-gpt-next-eight-066",
+        "derm-gpt-next-0001",
+        "derm-gpt-next-0002",
+        "derm-gpt-next-0005",
+        "derm-gpt-next-0006",
+        "derm-gpt-next-0007",
+        "derm-gpt-next-0008",
+        "derm-gpt-next-0009",
+        "derm-gpt-next-0010",
+        "derm-gpt-next-0011",
+        "derm-gpt-next-0012",
+        "derm-gpt-next-0013",
+        "derm-gpt-next-0014",
+        "derm-gpt-next-0018",
+        "derm-gpt-next-0019",
+        "derm-gpt-next-0020",
+        "derm-gpt-next-0021",
+        "derm-gpt-next-0022",
+        "derm-gpt-next-0023",
+        "derm-gpt-next-0024"
+      ],
+      "accepted_ids": [
+        "derm-deep-next-0086",
+        "derm-deep-next-0087",
+        "derm-deep-next-0088",
+        "derm-deep-next-0089",
+        "derm-deep-next-0090",
+        "derm-deep-next-0091",
+        "derm-deep-next-0092",
+        "derm-deep-next-0093",
+        "derm-deep-next-0094",
+        "derm-deep-next-0095",
+        "derm-deep-next-0096",
+        "derm-deep-next-0097",
+        "derm-deep-next-0098",
+        "derm-deep-next-0099",
+        "derm-deep-next-0100",
+        "derm-gpt-next-eight-001",
+        "derm-gpt-next-eight-002",
+        "derm-gpt-next-eight-003",
+        "derm-gpt-next-eight-004",
+        "derm-gpt-next-eight-005",
+        "derm-gpt-next-eight-006",
+        "derm-gpt-next-eight-007",
+        "derm-gpt-next-eight-008",
+        "derm-gpt-next-eight-009",
+        "derm-gpt-next-eight-010",
+        "derm-gpt-next-eight-011",
+        "derm-gpt-next-eight-012",
+        "derm-gpt-next-eight-013",
+        "derm-gpt-next-eight-014",
+        "derm-gpt-next-eight-015",
+        "derm-gpt-next-eight-016",
+        "derm-gpt-next-eight-017",
+        "derm-gpt-next-eight-018",
+        "derm-gpt-next-eight-019",
+        "derm-gpt-next-eight-020",
+        "derm-gpt-next-eight-021",
+        "derm-gpt-next-eight-022",
+        "derm-gpt-next-eight-023",
+        "derm-gpt-next-eight-024",
+        "derm-gpt-next-eight-025",
+        "derm-gpt-next-eight-026",
+        "derm-gpt-next-eight-027",
+        "derm-gpt-next-eight-028",
+        "derm-gpt-next-eight-029",
+        "derm-gpt-next-eight-030",
+        "derm-gpt-next-eight-031",
+        "derm-gpt-next-eight-032",
+        "derm-gpt-next-eight-033",
+        "derm-gpt-next-eight-034",
+        "derm-gpt-next-eight-035",
+        "derm-gpt-next-eight-036",
+        "derm-gpt-next-eight-037",
+        "derm-gpt-next-eight-038",
+        "derm-gpt-next-eight-039",
+        "derm-gpt-next-eight-040",
+        "derm-gpt-next-eight-041",
+        "derm-gpt-next-eight-042",
+        "derm-gpt-next-eight-043",
+        "derm-gpt-next-eight-044",
+        "derm-gpt-next-eight-045",
+        "derm-gpt-next-eight-046",
+        "derm-gpt-next-eight-047",
+        "derm-gpt-next-eight-048",
+        "derm-gpt-next-eight-049",
+        "derm-gpt-next-eight-050",
+        "derm-gpt-next-eight-051",
+        "derm-gpt-next-eight-052",
+        "derm-gpt-next-eight-053",
+        "derm-gpt-next-eight-054",
+        "derm-gpt-next-eight-055",
+        "derm-gpt-next-eight-056",
+        "derm-gpt-next-eight-057",
+        "derm-gpt-next-eight-058",
+        "derm-gpt-next-eight-059",
+        "derm-gpt-next-eight-060",
+        "derm-gpt-next-eight-061",
+        "derm-gpt-next-eight-062",
+        "derm-gpt-next-eight-063",
+        "derm-gpt-next-eight-064",
+        "derm-gpt-next-eight-065",
+        "derm-gpt-next-eight-066",
+        "derm-gpt-next-0001",
+        "derm-gpt-next-0002",
+        "derm-gpt-next-0005",
+        "derm-gpt-next-0006",
+        "derm-gpt-next-0007",
+        "derm-gpt-next-0008",
+        "derm-gpt-next-0009",
+        "derm-gpt-next-0010",
+        "derm-gpt-next-0011",
+        "derm-gpt-next-0012",
+        "derm-gpt-next-0013",
+        "derm-gpt-next-0014",
+        "derm-gpt-next-0018",
+        "derm-gpt-next-0019",
+        "derm-gpt-next-0020",
+        "derm-gpt-next-0022",
+        "derm-gpt-next-0023",
+        "derm-gpt-next-0024"
+      ],
+      "flags": {
+        "derm-gpt-next-0021": {
+          "severity": "hold_duplicate",
+          "description": "Same Hailey-Hailey ATP2C1 gene answer, familial flexural presentation and acantholytic dilapidated brick-wall clue as batch item derm-gpt-next-eight-016. Keep the earlier ID or revise the learning objective; no factual correction needed."
+        }
+      },
+      "references": [
+        {
+          "source": "DermNet flexural psoriasis",
+          "url": "https://dermnetnz.org/topics/flexural-psoriasis",
+          "ids": [
+            "derm-deep-next-0086"
+          ],
+          "finding": "Supported inverse/flexural psoriasis location and absent/prominent scale distinction."
+        },
+        {
+          "source": "DermNet SJS/TEN",
+          "url": "https://dermnetnz.org/topics/stevens-johnson-syndrome-toxic-epidermal-necrolysis",
+          "ids": [
+            "derm-gpt-next-eight-026",
+            "derm-gpt-next-eight-027"
+          ],
+          "finding": "Confirms 10–30% overlap classification; supports extent-based classification."
+        },
+        {
+          "source": "DermNet Dapsone",
+          "url": "https://dermnetnz.org/topics/dapsone",
+          "ids": [
+            "derm-gpt-next-eight-012"
+          ],
+          "finding": "Pre-treatment G6PD testing, increased anemia risk in deficiency."
+        },
+        {
+          "source": "DailyMed Dapsone tablet label",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e369b26d-219a-4e23-b8d4-f94048d36acd",
+          "ids": [
+            "derm-gpt-next-eight-012"
+          ],
+          "finding": "Hemolysis may occur with or without G6PD deficiency; rise in methemoglobin also documented."
+        },
+        {
+          "source": "Orphanet Lupus erythematosus panniculitis",
+          "url": "https://www.orpha.net/en/disease/detail/90285",
+          "ids": [
+            "derm-gpt-next-eight-038"
+          ],
+          "finding": "Confirms lymphocytic lobular panniculitis and hyaline fat necrosis."
+        },
+        {
+          "source": "DermNet Beau lines",
+          "url": "https://dermnetnz.org/topics/beau-lines",
+          "ids": [
+            "derm-gpt-next-0018"
+          ],
+          "finding": "Confirms proximal nail matrix disruption and transverse depressions."
+        },
+        {
+          "source": "DermNet Recessive X-linked ichthyosis",
+          "url": "https://dermnetnz.org/topics/recessive-x-linked-ichthyosis",
+          "ids": [
+            "derm-gpt-next-0022"
+          ],
+          "finding": "Corroborates clinical phenotype and X-linked inheritance."
+        },
+        {
+          "source": "DermNet Epidermolytic ichthyosis",
+          "url": "https://dermnetnz.org/topics/epidermolytic-ichthyosis",
+          "ids": [
+            "derm-gpt-next-0024"
+          ],
+          "finding": "Corroborates KRT1 and KRT10 gene involvement."
+        }
+      ],
+      "limitations": [
+        "Medical review status remains pending; acceptance indicates no material error identified in this independent AI review, not physician validation.",
+        "Reviewed question stems, four options, keyed answers, explanations, ordered distractor rationales, supplied reference labels; reference verification was selective, not claim-by-claim.",
+        "Some questions have formulaic phrasing, relatively weak distractors, or provide a clue explicitly in the question; these quality issues do not by themselves invalidate an answer.",
+        "IDs with derm-gpt-next- prefix (rows 82–100) originated in my prior generation task; I re-read and screened each but this subset is not independent review.",
+        "Reviewed all 100, no material factual/key/rationale mismatch found by this screening; one duplicate learning objective flagged, four reference repairs suggested; not a full external clinical fact-check.",
+        "No staged data or Git files edited by auditor."
+      ],
+      "reference_repairs": {
+        "derm-gpt-next-0018": {
+          "reason": "Current source concerns onycholysis rather than Beau lines.",
+          "source_reference": "Original item; clinical reference for review: DermNet, Beau lines, https://dermnetnz.org/topics/beau-lines. Draft; medical review pending."
+        },
+        "derm-gpt-next-0022": {
+          "reason": "Current reference is a general site homepage.",
+          "source_reference": "Original item; clinical reference for review: DermNet, Recessive X-linked ichthyosis, https://dermnetnz.org/topics/recessive-x-linked-ichthyosis. Draft; medical review pending."
+        },
+        "derm-gpt-next-0024": {
+          "reason": "Current reference is a general site homepage.",
+          "source_reference": "Original item; clinical reference for review: DermNet, Epidermolytic ichthyosis, https://dermnetnz.org/topics/epidermolytic-ichthyosis. Draft; medical review pending."
+        },
+        "derm-gpt-next-eight-038": {
+          "reason": "More specific corroborating reference for characteristic lupus panniculitis histology.",
+          "source_reference": "Original concept-based question; clinical reference for review: Orphanet, Lupus erythematosus panniculitis, https://www.orpha.net/en/disease/detail/90285; StatPearls, Dermatopathology Evaluation of Panniculitis, https://www.ncbi.nlm.nih.gov/books/NBK606121/. Draft; medical review pending."
+        }
+      },
+      "nonblocking_overlap": {
+        "derm-gpt-next-eight-012": "Reciprocal relationship with derm-deep-next-0050 (G6PD screening in dapsone vs toxicity); different keyed concept; keep if reciprocal testing is intentional.",
+        "derm-gpt-next-eight-040": "Reciprocal phenotype-marker question overlaps derm-pdf-origin-0116 but latter uses immunofluorescence pattern as diagnostic cue.",
+        "derm-gpt-next-eight-041": "Complementary SSc antibody risk question to derm-pdf-origin-0117, which asks renal crisis risk associated with anti-RNA polymerase III.",
+        "derm-gpt-next-eight-063": "Reciprocal diagnosis-histology pairing with derm-next-root-052; same core idea, different answer. Can drop if stricter conceptual uniqueness required."
+      }
+    },
+    "audit_root04_independent.json": {
+      "reviewed_ids": [
+        "derm-next-root-001",
+        "derm-next-root-002",
+        "derm-next-root-003",
+        "derm-next-root-004",
+        "derm-next-root-005",
+        "derm-next-root-006",
+        "derm-next-root-007",
+        "derm-next-root-008",
+        "derm-next-root-010",
+        "derm-next-root-012",
+        "derm-next-root-017",
+        "derm-next-root-018",
+        "derm-next-root-019",
+        "derm-next-root-020",
+        "derm-next-root-021",
+        "derm-next-root-022",
+        "derm-next-root-024",
+        "derm-next-root-025",
+        "derm-next-root-026",
+        "derm-next-root-027",
+        "derm-next-root-028",
+        "derm-next-root-029",
+        "derm-next-root-030",
+        "derm-next-root-031",
+        "derm-next-root-034",
+        "derm-next-root-035",
+        "derm-next-root-036",
+        "derm-next-root-037",
+        "derm-next-root-038",
+        "derm-next-root-039",
+        "derm-next-root-040",
+        "derm-next-root-041",
+        "derm-next-root-042",
+        "derm-next-root-043",
+        "derm-next-root-044",
+        "derm-next-root-045",
+        "derm-next-root-046",
+        "derm-next-root-047",
+        "derm-next-root-050",
+        "derm-next-root-051",
+        "derm-next-root-052",
+        "derm-next-root-053",
+        "derm-next-root-054",
+        "derm-next-root-055",
+        "derm-next-root-056",
+        "derm-next-root-057",
+        "derm-next-root-058",
+        "derm-next-root-059",
+        "derm-next-root-060",
+        "derm-next-root-061",
+        "derm-next-root-062"
+      ],
+      "accepted_ids": [
+        "derm-next-root-001",
+        "derm-next-root-002",
+        "derm-next-root-003",
+        "derm-next-root-004",
+        "derm-next-root-005",
+        "derm-next-root-006",
+        "derm-next-root-007",
+        "derm-next-root-008",
+        "derm-next-root-010",
+        "derm-next-root-012",
+        "derm-next-root-017",
+        "derm-next-root-018",
+        "derm-next-root-019",
+        "derm-next-root-020",
+        "derm-next-root-021",
+        "derm-next-root-022",
+        "derm-next-root-024",
+        "derm-next-root-025",
+        "derm-next-root-026",
+        "derm-next-root-027",
+        "derm-next-root-028",
+        "derm-next-root-029",
+        "derm-next-root-030",
+        "derm-next-root-031",
+        "derm-next-root-034",
+        "derm-next-root-035",
+        "derm-next-root-036",
+        "derm-next-root-037",
+        "derm-next-root-038",
+        "derm-next-root-039",
+        "derm-next-root-040",
+        "derm-next-root-041",
+        "derm-next-root-042",
+        "derm-next-root-043",
+        "derm-next-root-044",
+        "derm-next-root-045",
+        "derm-next-root-046",
+        "derm-next-root-047",
+        "derm-next-root-050",
+        "derm-next-root-051",
+        "derm-next-root-052",
+        "derm-next-root-053",
+        "derm-next-root-054",
+        "derm-next-root-055",
+        "derm-next-root-056",
+        "derm-next-root-057",
+        "derm-next-root-058",
+        "derm-next-root-059",
+        "derm-next-root-060",
+        "derm-next-root-061",
+        "derm-next-root-062"
+      ],
+      "recommend_accept_ids": [
+        "derm-next-root-001",
+        "derm-next-root-002",
+        "derm-next-root-003",
+        "derm-next-root-004",
+        "derm-next-root-005",
+        "derm-next-root-006",
+        "derm-next-root-007",
+        "derm-next-root-008",
+        "derm-next-root-010",
+        "derm-next-root-012",
+        "derm-next-root-017",
+        "derm-next-root-018",
+        "derm-next-root-019",
+        "derm-next-root-020",
+        "derm-next-root-021",
+        "derm-next-root-022",
+        "derm-next-root-024",
+        "derm-next-root-025",
+        "derm-next-root-026",
+        "derm-next-root-027",
+        "derm-next-root-028",
+        "derm-next-root-029",
+        "derm-next-root-030",
+        "derm-next-root-031",
+        "derm-next-root-034",
+        "derm-next-root-035",
+        "derm-next-root-036",
+        "derm-next-root-037",
+        "derm-next-root-038",
+        "derm-next-root-039",
+        "derm-next-root-040",
+        "derm-next-root-041",
+        "derm-next-root-042",
+        "derm-next-root-043",
+        "derm-next-root-044",
+        "derm-next-root-045",
+        "derm-next-root-046",
+        "derm-next-root-047",
+        "derm-next-root-050",
+        "derm-next-root-051",
+        "derm-next-root-052",
+        "derm-next-root-053",
+        "derm-next-root-054",
+        "derm-next-root-055",
+        "derm-next-root-056",
+        "derm-next-root-057",
+        "derm-next-root-058",
+        "derm-next-root-059",
+        "derm-next-root-060",
+        "derm-next-root-061",
+        "derm-next-root-062"
+      ],
+      "recommended_diversity_revision_ids": [
+        "derm-next-root-007",
+        "derm-next-root-008",
+        "derm-next-root-050",
+        "derm-next-root-052",
+        "derm-next-root-057",
+        "derm-next-root-060"
+      ],
+      "flags": [
+        {
+          "id": "derm-next-root-007",
+          "severity": "duplicate_angle",
+          "reason": "Same objective and essentially reversed question as existing narrowband UVB wavelength question. Prefer replacement with a different clinically meaningful phototherapy objective.",
+          "related_id": "derm-deep-next-0091"
+        },
+        {
+          "id": "derm-next-root-008",
+          "severity": "duplicate_angle",
+          "reason": "Same vitamin D receptor-mediated keratinocyte proliferation/differentiation objective as existing question. Prefer revision to a different calcipotriol learning objective.",
+          "related_id": "derm-deep-next-0092"
+        },
+        {
+          "id": "derm-next-root-012",
+          "severity": "reference",
+          "reason": "Use direct phototesting/photopatch testing reference rather than broad patch testing. DermNet phototesting confirms isolated irradiated-side reaction supports photoallergy; proper reading and controls matter."
+        },
+        {
+          "id": "derm-next-root-022",
+          "severity": "overlap_distinct",
+          "reason": "Overlaps p19 pathway topic but drug-specific guselkumab vs ustekinumab target remains a distinct learning objective.",
+          "related_id": "derm-deep-next-0090"
+        },
+        {
+          "id": "derm-next-root-028",
+          "severity": "quality",
+          "reason": "Stem already specifies extension well beyond the original wound and asks which feature distinguishes keloid. Correct; weak discrimination because clue is repeated in the correct option."
+        },
+        {
+          "id": "derm-next-root-040",
+          "severity": "reference",
+          "reason": "Use direct Mohs micrographic surgery reference rather than generic skin surgery; mapping and near-complete assessment of peripheral/deep margins verified."
+        },
+        {
+          "id": "derm-next-root-050",
+          "severity": "duplicate_angle",
+          "reason": "Inverse form of existing erythema nodosum clinical/pathology objective; both use tender bilateral shin nodules without ulceration, ask for diagnosis ↔ septal panniculitis.",
+          "related_id": "derm-gpt-next-eight-062"
+        },
+        {
+          "id": "derm-next-root-052",
+          "severity": "duplicate_angle",
+          "reason": "Inverse form of existing nodular vasculitis question, essentially repeats presentation and lobular panniculitis with vasculitis association.",
+          "related_id": "derm-gpt-next-eight-063"
+        },
+        {
+          "id": "derm-next-root-057",
+          "severity": "duplicate_angle",
+          "reason": "Existing item covers lesional mast cell degranulation at rubbing-induced Darier sign in a child; strong overlap. Replace or differentiate. Current reference to urticaria not specific; use mastocytosis source.",
+          "related_id": "derm-gpt-next-eight-066"
+        },
+        {
+          "id": "derm-next-root-058",
+          "severity": "reference",
+          "reason": "Chloroquine disease page may not cover current hydroxychloroquine monitoring guidance for cutaneous lupus. Prefer a current ophthalmology screening guideline; answer general and correct."
+        },
+        {
+          "id": "derm-next-root-060",
+          "severity": "duplicate_angle",
+          "reason": "Same clinical scenario and rationale as existing benzoyl peroxide co-treatment prevents antimicrobial resistance question.",
+          "related_id": "derm-gpt-next-0042"
+        },
+        {
+          "id": "derm-next-root-061",
+          "severity": "overlap_distinct",
+          "reason": "Terbinafine target also covered elsewhere, but resistance-associated mutation is a distinct, useful objective.",
+          "related_id": "derm-deep-next-0039"
+        }
+      ],
+      "reference_checks": [
+        {
+          "ids": [
+            "derm-next-root-001"
+          ],
+          "source": "https://dermnetnz.org/topics/acitretin",
+          "finding": "Alcohol avoidance is advised and pregnancy prevention is important; direct etretinate conversion merits official prescribing-information citation."
+        },
+        {
+          "ids": [
+            "derm-next-root-012",
+            "derm-next-root-027"
+          ],
+          "source": "https://dermnetnz.org/topics/phototesting",
+          "finding": "Directly confirms dual UVA photopatch setup, isolated irradiated response indicating photoallergy, and phototesting framework."
+        },
+        {
+          "ids": [
+            "derm-next-root-040"
+          ],
+          "source": "https://dermnetnz.org/cme/lesions/surgical-procedures",
+          "finding": "Supports high-risk/recurrent BCC Mohs indications, mapping/margins, selective further excision."
+        },
+        {
+          "ids": [
+            "derm-next-root-044",
+            "derm-next-root-045"
+          ],
+          "source": "https://dermnetnz.org/topics/azathioprine-and-mercaptopurine",
+          "finding": "Supports TPMT/NUDT15-related metabolism and potential toxic thioguanine, xanthine oxidase inhibition by allopurinol, and necessity of full blood count monitoring."
+        },
+        {
+          "ids": [
+            "derm-next-root-057"
+          ],
+          "source": "https://dermnetnz.org/topics/mastocytosis",
+          "finding": "Supports lesional urtication/Darier sign as a mastocytosis diagnostic clue; targeted source preferred."
+        },
+        {
+          "ids": [
+            "derm-next-root-059"
+          ],
+          "source": "https://dermnetnz.org/topics/oral-retinoids",
+          "finding": "Supports risk of raised intracranial pressure from tetracycline with oral retinoid."
+        },
+        {
+          "ids": [
+            "derm-next-root-001"
+          ],
+          "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2150bb0f-551b-4059-a97b-187d3ab22519",
+          "finding": "Official label documents etretinate formation during concomitant acitretin/ethanol exposure; supports answer directly."
+        },
+        {
+          "ids": [
+            "derm-next-root-058"
+          ],
+          "source": "https://www.aao.org/education/clinical-statement/revised-recommendations-on-screening-chloroquine-h",
+          "finding": "Current AAO report confirms variable onset of retinopathy and need for risk-adapted screening; appropriate more specific reference."
+        },
+        {
+          "ids": [
+            "derm-next-root-058"
+          ],
+          "source": "https://www.aaojournal.org/article/S0161-6420%2825%2900709-2/abstract",
+          "finding": "Current AAO report supports typically irreversible retinopathy and the purpose of recognizing subtle changes early."
+        }
+      ],
+      "summary": {
+        "reviewed": 51,
+        "clinically_plausible_key": 51,
+        "material_medical_hold": 0,
+        "duplicate_angle": 6,
+        "other_flags": 6
+      },
+      "limitations": "AI editorial review only, not qualified independent medical sign-off. Checked all 51 stems, options, keyed answers, Mechanism/Why correct/High-yield and distractor rationale alignment, cross-bank overlap via TF-IDF screening and manual comparison, selected clinical sources. Other portions and citation accuracy were spot checked; no exhaustive verification of individual claims or supplied PDF page provenance. Batch 01 seven self-authored questions not independently re-reviewed because they are indeed mine. All medical review statuses should remain pending. No content/ID/Git changes."
+    },
+    "audit_gpt_next_independent.json": {
+      "reviewed_count": 58,
+      "reviewed_ids": [
+        "derm-gpt-next-0001",
+        "derm-gpt-next-0002",
+        "derm-gpt-next-0005",
+        "derm-gpt-next-0006",
+        "derm-gpt-next-0007",
+        "derm-gpt-next-0008",
+        "derm-gpt-next-0009",
+        "derm-gpt-next-0010",
+        "derm-gpt-next-0011",
+        "derm-gpt-next-0012",
+        "derm-gpt-next-0013",
+        "derm-gpt-next-0014",
+        "derm-gpt-next-0018",
+        "derm-gpt-next-0019",
+        "derm-gpt-next-0020",
+        "derm-gpt-next-0021",
+        "derm-gpt-next-0022",
+        "derm-gpt-next-0023",
+        "derm-gpt-next-0024",
+        "derm-gpt-next-0025",
+        "derm-gpt-next-0026",
+        "derm-gpt-next-0027",
+        "derm-gpt-next-0028",
+        "derm-gpt-next-0030",
+        "derm-gpt-next-0032",
+        "derm-gpt-next-0033",
+        "derm-gpt-next-0034",
+        "derm-gpt-next-0035",
+        "derm-gpt-next-0036",
+        "derm-gpt-next-0037",
+        "derm-gpt-next-0038",
+        "derm-gpt-next-0039",
+        "derm-gpt-next-0040",
+        "derm-gpt-next-0042",
+        "derm-gpt-next-0043",
+        "derm-gpt-next-0044",
+        "derm-gpt-next-0045",
+        "derm-gpt-next-0047",
+        "derm-gpt-next-0048",
+        "derm-gpt-next-0049",
+        "derm-gpt-next-0050",
+        "derm-gpt-next-0053",
+        "derm-gpt-next-0054",
+        "derm-gpt-next-0055",
+        "derm-gpt-next-0056",
+        "derm-gpt-next-0057",
+        "derm-gpt-next-0058",
+        "derm-gpt-next-0059",
+        "derm-gpt-next-0060",
+        "derm-gpt-next-0061",
+        "derm-gpt-next-0062",
+        "derm-gpt-next-0064",
+        "derm-gpt-next-0065",
+        "derm-gpt-next-0066",
+        "derm-gpt-next-0067",
+        "derm-gpt-next-0068",
+        "derm-gpt-next-0069",
+        "derm-gpt-next-0070"
+      ],
+      "accepted_ids": [
+        "derm-gpt-next-0001",
+        "derm-gpt-next-0002",
+        "derm-gpt-next-0005",
+        "derm-gpt-next-0006",
+        "derm-gpt-next-0007",
+        "derm-gpt-next-0008",
+        "derm-gpt-next-0009",
+        "derm-gpt-next-0010",
+        "derm-gpt-next-0011",
+        "derm-gpt-next-0012",
+        "derm-gpt-next-0013",
+        "derm-gpt-next-0014",
+        "derm-gpt-next-0018",
+        "derm-gpt-next-0019",
+        "derm-gpt-next-0020",
+        "derm-gpt-next-0022",
+        "derm-gpt-next-0023",
+        "derm-gpt-next-0024",
+        "derm-gpt-next-0025",
+        "derm-gpt-next-0026",
+        "derm-gpt-next-0027",
+        "derm-gpt-next-0028",
+        "derm-gpt-next-0030",
+        "derm-gpt-next-0032",
+        "derm-gpt-next-0034",
+        "derm-gpt-next-0035",
+        "derm-gpt-next-0036",
+        "derm-gpt-next-0037",
+        "derm-gpt-next-0038",
+        "derm-gpt-next-0039",
+        "derm-gpt-next-0040",
+        "derm-gpt-next-0043",
+        "derm-gpt-next-0044",
+        "derm-gpt-next-0045",
+        "derm-gpt-next-0048",
+        "derm-gpt-next-0049",
+        "derm-gpt-next-0050",
+        "derm-gpt-next-0053",
+        "derm-gpt-next-0054",
+        "derm-gpt-next-0055",
+        "derm-gpt-next-0056",
+        "derm-gpt-next-0057",
+        "derm-gpt-next-0058",
+        "derm-gpt-next-0059",
+        "derm-gpt-next-0060",
+        "derm-gpt-next-0061",
+        "derm-gpt-next-0062",
+        "derm-gpt-next-0064",
+        "derm-gpt-next-0065",
+        "derm-gpt-next-0066",
+        "derm-gpt-next-0067",
+        "derm-gpt-next-0068",
+        "derm-gpt-next-0069",
+        "derm-gpt-next-0070"
+      ],
+      "withheld_ids": [
+        "derm-gpt-next-0021",
+        "derm-gpt-next-0033",
+        "derm-gpt-next-0042",
+        "derm-gpt-next-0047"
+      ],
+      "withheld_reasons": {
+        "derm-gpt-next-0021": "Substantially duplicated clinical stem and exact ATP2C1/SPCA1 learning objective in derm-gpt-next-eight-016. Retain only one (if counterpart retained); no medical key error.",
+        "derm-gpt-next-0033": "Correct key nevus spilus; wrong-option rationale for melanoma in situ misleadingly contrasts with “proving invasive transformation,” even though in situ melanoma is by definition not invasive. Revise to explain that regular superimposed discrete darker nevi on a longstanding tan patch favor nevus spilus, but focal change/asymmetry warrant evaluation. Then accept.",
+        "derm-gpt-next-0042": "Substantially same vignette and antibiotic-stewardship learning objective as derm-next-root-060 (benzoyl peroxide with topical antibiotic). Retain one only if diversity is the goal.",
+        "derm-gpt-next-0047": "Substantially same vignette and diagnostic learning objective as derm-pdf-origin-0051 (lobulated nasal enlargement with sebaceous proliferation and fibrosis). Rhinophyma is nasal phymatous rosacea. Retain one only."
+      },
+      "items": [
+        {
+          "id": "derm-gpt-next-0001",
+          "correct_option": "Acanthosis",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0002",
+          "correct_option": "Spongiosis",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "related_concept",
+              "reason": "Related to owner177-143 (spongiosis as eczema histology); current item tests morphologic definition, not disease association."
+            },
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0005",
+          "correct_option": "Patch",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "related_concept",
+              "reason": "Complementary to owner177-141/rest15d-20261212-1 (macule distinction); this asks patch, so retained."
+            },
+            {
+              "type": "reference_improvement",
+              "reason": "Use clinical morphology terminology rather than pathology nomenclature."
+            },
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0006",
+          "correct_option": "Erosion",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Use clinical morphology terminology and lesion depth."
+            },
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0007",
+          "correct_option": "Subcutaneous panniculus",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "related_concept",
+              "reason": "Related to erythema nodosum septal panniculitis in derm-gpt-next-eight-062 (different question angle, asks tissue compartment)."
+            },
+            {
+              "type": "reference_improvement",
+              "reason": "Use panniculitis/erythema nodosum specific reference."
+            },
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0008",
+          "correct_option": "Parakeratosis",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "related_concept",
+              "reason": "Related to derm-day1-20261229-a-008 (parakeratosis and orthokeratosis); current item tests one term directly."
+            },
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0009",
+          "correct_option": "Bubble hair",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-gpt-next-0010",
+          "correct_option": "Hair-specific keratins",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-gpt-next-0011",
+          "correct_option": "Trichorrhexis nodosa",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-gpt-next-0012",
+          "correct_option": "Menkes disease",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-gpt-next-0013",
+          "correct_option": "Trichoptilosis",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0014",
+          "correct_option": "Netherton syndrome",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-gpt-next-0018",
+          "correct_option": "Temporary arrest or slowing of proximal nail matrix growth",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "related_concept",
+              "reason": "Related to derm-deep-next-0012 (nail matrix arrest leading to postviral shedding); this tests Beau lines rather than onychomadesis."
+            },
+            {
+              "type": "reference_improvement",
+              "reason": "Original link onycholysis is not Beau lines."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/beau-lines",
+            "supports": "Beau lines reflect proximal nail matrix disruption."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0019",
+          "correct_option": "Air entering a plane of nail plate separation",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0020",
+          "correct_option": "SERCA2 calcium pump dysfunction",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "related_concept",
+              "reason": "Related to derm-gpt-next-eight-017 (Darier histologic bodies; this tests calcium pump)."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0021",
+          "correct_option": "SPCA1 encoded by ATP2C1",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "withhold_or_revise",
+          "flags": [
+            {
+              "type": "withhold",
+              "reason": "Substantially duplicated clinical stem and exact ATP2C1/SPCA1 learning objective in derm-gpt-next-eight-016. Retain only one (if counterpart retained); no medical key error."
+            },
+            {
+              "type": "reference_improvement",
+              "reason": "Original generic homepage insufficient."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/familial-benign-pemphigus-pathology",
+            "supports": "ATP2C1 mutation and brick-wall acantholysis."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0022",
+          "correct_option": "Steroid sulfatase",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Original generic homepage insufficient."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/recessive-x-linked-ichthyosis",
+            "supports": "STS deficiency and impaired desquamation."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0023",
+          "correct_option": "Collodion baby is a phenotype with multiple possible genetic causes",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-gpt-next-0024",
+          "correct_option": "Keratins 1 or 10",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Original generic homepage insufficient."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/epidermolytic-ichthyosis",
+            "supports": "KRT1/KRT10 and evolution from neonatal blistering to scaling."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0025",
+          "correct_option": "Vohwinkel syndrome",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Original generic homepage insufficient."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://medlineplus.gov/genetics/condition/vohwinkel-syndrome/",
+            "supports": "Pseudoainhum and starfish keratoses."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0026",
+          "correct_option": "Keratin intermediate filament network",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Original generic homepage insufficient."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/pachyonychia-congenita",
+            "supports": "Keratin disorder and nail/plantar/mucosal phenotype."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0027",
+          "correct_option": "Lysosomal trafficking and regulation of organelle size",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Original generic homepage insufficient."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK507881/",
+            "supports": "LYST variants and giant granulocyte granules."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0028",
+          "correct_option": "Hermansky-Pudlak syndrome",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Original generic homepage insufficient."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK1287/",
+            "supports": "Albinism and absent platelet dense bodies."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0030",
+          "correct_option": "Preferential scattering of shorter wavelengths by tissue overlying deeper melanin",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Vitiligo reference is not specific to congenital dermal melanocytosis."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/lumbosacral-dermal-melanocytosis",
+            "supports": "Blue-grey sacral pigmentation from dermal melanocytes; confirms diagnosis, not detailed optical physics."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0032",
+          "correct_option": "Progressive macular hypomelanosis",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Vitiligo link is unrelated to primary diagnosis."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/progressive-macular-hypomelanosis",
+            "supports": "Typical truncal hypopigmentation; red follicular Wood lamp fluorescence."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0033",
+          "correct_option": "Nevus spilus",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "withhold_or_revise",
+          "flags": [
+            {
+              "type": "withhold",
+              "reason": "Correct key nevus spilus; wrong-option rationale for melanoma in situ misleadingly contrasts with “proving invasive transformation,” even though in situ melanoma is by definition not invasive. Revise to explain that regular superimposed discrete darker nevi on a longstanding tan patch favor nevus spilus, but focal change/asymmetry warrant evaluation. Then accept."
+            },
+            {
+              "type": "reference_improvement",
+              "reason": "Vitiligo link is unrelated to primary diagnosis."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/congenital-melanocytic-naevus-pathology",
+            "supports": "Tan background lentigo and dark speckles; supports diagnosis."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0034",
+          "correct_option": "Melanin incontinence after interface injury",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Vitiligo link is unrelated to primary diagnosis."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/postinflammatory-hyperpigmentation",
+            "supports": "Postinflammatory pigment changes."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0035",
+          "correct_option": "Hydroxylation of proline and lysine in collagen synthesis",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Zinc deficiency and phrynoderma references do not establish scurvy."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/scurvy",
+            "supports": "Perifollicular purpura, corkscrew hairs, gum bleeding."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0036",
+          "correct_option": "Increased plasma triene-to-tetraene ratio",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Zinc and phrynoderma references do not establish EFAD lab marker."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://lpi.oregonstate.edu/mic/other-nutrients/essential-fatty-acids",
+            "supports": "Triene:tetraene ratio in essential fatty acid deficiency."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0037",
+          "correct_option": "Phrynoderma can accompany several nutritional deficiencies and is not pathognomonic for vitamin A deficiency",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-gpt-next-0038",
+          "correct_option": "SLC39A4 encoding ZIP4",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-gpt-next-0039",
+          "correct_option": "SLC30A2 encoding ZnT2",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "General zinc deficiency refs not specific to maternal transporter mechanism."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://www.ncbi.nlm.nih.gov/medgen/330858",
+            "supports": "SLC30A2 association with transient neonatal zinc deficiency due to low maternal milk zinc."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0040",
+          "correct_option": "Riboflavin deficiency",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Zinc deficiency/phrynoderma references not specific to ariboflavinosis."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/riboflavin-deficiency",
+            "supports": "Angular cheilitis and seborrheic dermatitis in riboflavin deficiency."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0042",
+          "correct_option": "Reduce selection of antibiotic-resistant Cutibacterium acnes",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "withhold_or_revise",
+          "flags": [
+            {
+              "type": "withhold",
+              "reason": "Substantially same vignette and antibiotic-stewardship learning objective as derm-next-root-060 (benzoyl peroxide with topical antibiotic). Retain one only if diversity is the goal."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://www.guidelinecentral.com/guideline/21839/",
+            "supports": "2024 AAD acne guideline specifically recommends concomitant benzoyl peroxide to prevent antibiotic resistance."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0043",
+          "correct_option": "Acne conglobata",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-gpt-next-0044",
+          "correct_option": "Medication-associated acneiform eruption",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Prefer lithium-related acneiform drug eruption source."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0045",
+          "correct_option": "Chloracne",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Prefer chloracne-specific source; broad acne reference inadequate for toxic exposure."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0047",
+          "correct_option": "Rhinophyma",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "withhold_or_revise",
+          "flags": [
+            {
+              "type": "withhold",
+              "reason": "Substantially same vignette and diagnostic learning objective as derm-pdf-origin-0051 (lobulated nasal enlargement with sebaceous proliferation and fibrosis). Rhinophyma is nasal phymatous rosacea. Retain one only."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0048",
+          "correct_option": "Ivermectin",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": []
+        },
+        {
+          "id": "derm-gpt-next-0049",
+          "correct_option": "Atrophy",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0050",
+          "correct_option": "Crust",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0053",
+          "correct_option": "Type I collagen bundles",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Use skin mechanics/dermal collagen source rather than terminology glossary."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0054",
+          "correct_option": "Cicatricial alopecia",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "related_concept",
+              "reason": "Related to scarring alopecia in other questions; this asks specific general category, not disease-specific consequence."
+            },
+            {
+              "type": "reference_improvement",
+              "reason": "Use scarring alopecia source rather than shaft disorders."
+            },
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0055",
+          "correct_option": "True leukonychia",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Onycholysis reference does not establish true leukonychia."
+            },
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/white-nail",
+            "supports": "True leukonychia localization."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0056",
+          "correct_option": "Muehrcke lines",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Onycholysis reference does not establish Muehrcke lines."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/white-nail",
+            "supports": "Muehrcke lines and hypoalbuminemia."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0057",
+          "correct_option": "Chronic kidney disease",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Onycholysis reference does not establish half-and-half nails."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/white-nail",
+            "supports": "Lindsay nails and CKD."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0058",
+          "correct_option": "Clubbing with loss of the Schamroth window",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Onycholysis reference unrelated to clubbing Schamroth sign."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0059",
+          "correct_option": "V-sign from adjacent hairs broken at a similar level",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/trichotillomania",
+            "supports": "Hair pulling disorder; details of V-sign should use trichoscopy-specific reference."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0060",
+          "correct_option": "Frontal fibrosing alopecia",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Use frontal fibrosing alopecia-specific source."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/frontal-fibrosing-alopecia",
+            "supports": "Scarring frontal hairline alopecia, often in postmenopausal women."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0061",
+          "correct_option": "Chronic mechanical traction on follicles",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Use traction alopecia-specific source."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/traction-alopecia",
+            "supports": "Chronic mechanical traction mechanism."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0062",
+          "correct_option": "Alpha-galactosidase A",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Generic DermNet homepage insufficient."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/fabry-disease",
+            "supports": "Alpha-galactosidase A deficiency and Gb3 accumulation."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0064",
+          "correct_option": "Type V collagen chains",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Generic DermNet homepage insufficient."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK1244/",
+            "supports": "Classic EDS and type V collagen genes."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0065",
+          "correct_option": "mTOR signaling",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Generic DermNet homepage insufficient."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK1220/",
+            "supports": "Tuberous sclerosis diagnostic features and genetics."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0066",
+          "correct_option": "Laugier-Hunziker syndrome",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Vitiligo ref is unrelated to primary diagnosis."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/laugier-hunziker-syndrome",
+            "supports": "Acquired labial/oral and nail pigmentation."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0067",
+          "correct_option": "Predominantly epidermal melanin",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Recommend epidermal pigmentation source, not vitiligo."
+            },
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ]
+        },
+        {
+          "id": "derm-gpt-next-0068",
+          "correct_option": "Fibroblast production of glycosaminoglycans associated with autoimmune thyroid disease",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Zinc deficiency/phrynoderma refs do not establish pretibial myxedema."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/pretibial-myxoedema",
+            "supports": "Fibroblast-derived hyaluronic acid accumulation."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0069",
+          "correct_option": "Lipids in dermal macrophages",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Zinc deficiency/phrynoderma refs unrelated to xanthomatosis."
+            },
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ],
+          "targeted_reference": {
+            "url": "https://dermnetnz.org/topics/xanthoma",
+            "supports": "Eruptive xanthomas and severe hypertriglyceridemia."
+          }
+        },
+        {
+          "id": "derm-gpt-next-0070",
+          "correct_option": "Poliosis",
+          "key_checked": true,
+          "rationale_order_checked": true,
+          "recommendation": "accept_draft",
+          "flags": [
+            {
+              "type": "reference_improvement",
+              "reason": "Specific poliosis source preferred to shaft defect overview."
+            },
+            {
+              "type": "difficulty",
+              "reason": "Recall/basic terminology or the answer is directly apparent from the stem; hard label may be overstated."
+            }
+          ]
+        }
+      ],
+      "source_check_count": 29,
+      "limitations": "AI-assisted review with targeted independent web sources for selected claims. No independently qualified medical approval; retain all accepted additions as pending-medical-review drafts. Broader source links were not exhaustively verified and should be improved as indicated. Review addresses semantic keys, options and mapping; not clinical use or live deployment."
+    },
+    "audit_cross_overlap.json": {
+      "scan_scope": {
+        "staged_candidates_total": 390,
+        "existing_question_rows": 5765,
+        "existing_sources": [
+          "repo-check/question-bank/batches/*.json",
+          "embedded_current.json"
+        ],
+        "focus": "New non-self-authored MCQs against all subjects; lexical retrieval across stems and keyed options plus manual same-angle comparison. Strict duplicate threshold: same tested concept using materially equivalent clue, not topic overlap.",
+        "retrieval": "Word/bigram/character TF-IDF across stem and key, followed by an explanation-enriched similarity pass; 87 stem/key and 210 explanation-enriched candidate pairs surfaced and screened for identical tested facts."
+      },
+      "duplicates": {
+        "derm-gpt-next-eight-040": {
+          "existing_id": "owner177-097",
+          "existing_subject": "Medicine",
+          "why": "Both specifically ask characteristic anticentromere antibody association of limited cutaneous systemic sclerosis; extra clinical details do not change tested objective."
+        },
+        "derm-deep-next-0044": {
+          "existing_id": "owner177-140",
+          "other_existing_ids": [
+            "anat-lower-limb-pdf-046",
+            "owner-pack-anat-pdf-03-017"
+          ],
+          "existing_subject": "Orthopaedics/Anatomy",
+          "why": "All ask which nerve produces foot drop plus dorsiflexion and eversion weakness; leprosy instead of fracture changes etiology but not localization objective or answer, common fibular nerve."
+        },
+        "derm-deep-next-0077": {
+          "existing_id": 25,
+          "existing_subject": "Microbiology",
+          "why": "Both ask which complement defect predisposes to recurrent invasive Neisseria infections and key terminal C5–C9 deficiency; same specific immunologic teaching point."
+        },
+        "derm-next-root-059": {
+          "existing_id": "oph-claude-0700",
+          "existing_subject": "Ophthalmology",
+          "why": "Both test the same interaction: concurrent isotretinoin and tetracycline/doxycycline exposure with headache suggesting drug-associated intracranial hypertension. Different symptom details do not change answer mechanism."
+        },
+        "derm-deep-next-0096": {
+          "existing_id": "derm-day1-20261229-a-010",
+          "existing_subject": "Dermatology",
+          "why": "Both ask the histologic reaction pattern of a dense lymphocytic band at the dermoepidermal junction with basal injury (lichenoid interface dermatitis)."
+        },
+        "derm-gpt-next-eight-045": {
+          "existing_id": "derm-day1-20261229-c-011",
+          "existing_subject": "Dermatology",
+          "why": "Both ask identification of BCC from histologic basaloid islands, peripheral palisading and clefts/retraction. Existing key is more specific nodular BCC."
+        },
+        "derm-deep-next-0083": {
+          "existing_id": "derm-day1-20261229-b-014",
+          "existing_subject": "Dermatology",
+          "why": "New asks nail matrix localization of psoriatic pitting, which is explicitly asked and keyed in existing paired pitting and oil-drop nail question."
+        },
+        "derm-deep-next-0084": {
+          "existing_id": "derm-day1-20261229-b-014",
+          "existing_subject": "Dermatology",
+          "why": "New asks nail bed localization of oil-drop sign, explicitly asked and keyed in existing paired psoriatic nail question."
+        },
+        "derm-gpt-next-eight-022": {
+          "existing_id": "cm-occ-014-004",
+          "existing_subject": "Community Medicine",
+          "why": "Both occupational repeated detergent exposure with fissured hands asks same cumulative irritant barrier injury mechanism."
+        },
+        "derm-gpt-next-eight-024": {
+          "existing_id": "phys-cellhome-20261223-0082",
+          "existing_subject": "Physiology",
+          "why": "Both ask direct enzyme/process blocked by tacrolimus; calcineurin (NFAT dephosphorylation) is the identical mechanism; clinical setting does not alter it."
+        },
+        "derm-pdf-origin-0086": {
+          "existing_id": "rest15d-20261212-3",
+          "existing_subject": "Dermatology",
+          "why": "Both ask immunologic mechanism of sensitized allergic contact dermatitis; delayed T-cell response to cutaneous haptens. The hair dye scenario merely contextualizes the same mechanism."
+        },
+        "derm-pdf-origin-0001": {
+          "existing_id": "phys-owner100-20261209-0145",
+          "existing_subject": "Physiology",
+          "why": "Both ask cause of mucosal and skin hyperpigmentation in primary adrenal insufficiency; existing key explicitly explains cortisol-feedback related ACTH elevation and POMC-derived melanocortin. New equivalent answer contrasts low ACTH in pituitary disease but repeats primary teaching point."
+        }
+      },
+      "limitations": [
+        "Automated lexical candidate retrieval plus manual review of flagged pairs is not exhaustive semantic duplicate certification.",
+        "Reciprocal questions asking diagnosis versus organism, sign, test result or subtype were not automatically excluded where the tested facts differ.",
+        "No repo or staged files changed."
+      ]
+    }
+  }
+}
