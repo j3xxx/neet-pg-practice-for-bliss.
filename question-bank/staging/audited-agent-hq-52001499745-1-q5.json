@@ -1,0 +1,37 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-5",
+      "decision": "quarantine",
+      "answer_index": 1,
+      "factual_findings": "B is best among supplied options, but the stem promises actual baseline balance regardless of confounders. Random allocation makes groups comparable in expectation, not necessarily in an individual finite trial. Restriction on HbA1c does not address other prognostic variables. Post-allocation matching cannot establish randomized baseline exchangeability; blinded endpoint adjudication addresses measurement bias rather than baseline assignment. The item tests simple recognition and has weak distractors. Rewrite around a chance baseline imbalance after concealed randomization, preserving B as the correct position. Do not infer randomization failure solely from chance imbalance.",
+      "sources": [
+        {
+          "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08",
+          "section": "8.3 Bias arising from the randomization process; 8.3.1 Approaches to sequence generation"
+        },
+        {
+          "url": "https://www.cochrane.de/sites/cochrane.de/files/uploads/RoB_2.0_guidance_2019.pdf",
+          "section": "4.3.3.2 and 4.3.4 baseline imbalance and adjustment"
+        }
+      ],
+      "duplicate_scope": "Same-run Q3 concerns allocation concealment, Q2 matching, Q10 outcome masking; related but different primary objectives. Other runs and registered/embedded banks not cleared.",
+      "unresolved_checks": [
+        "Alternative audit ledger filenames",
+        "Park and official Indian references",
+        "Cross-bank semantic duplication",
+        "Hard-level rewrite and concept-first explanation"
+      ]
+    }
+  ],
+  "rejected_ids": [
+    "agent-hq-52001499745-1-5"
+  ]
+}
