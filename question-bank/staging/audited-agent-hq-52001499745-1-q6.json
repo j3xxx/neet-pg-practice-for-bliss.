@@ -1,0 +1,41 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-6",
+      "decision": "quarantine",
+      "answer_index": 0,
+      "factual_findings": "A is best: consecutive recruitment from the intended symptomatic population reduces spectrum-related selection problems but does not guarantee representativeness. B: masking reduces interpretation bias; incorporation bias instead arises when the index test contributes to the reference standard. C: artificial disease balance changes predictive values and does not ensure representative severity. D: selective verification creates workup bias; direction and magnitude depend on verification mechanism. A is conspicuously longer and D contradicts its own stated goal. Hard-level distractor quality fails.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5128957/",
+          "section": "Introduction; participant recruitment and applicability"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4115600/",
+          "section": "Circularity: incorporation bias"
+        },
+        {
+          "url": "https://ole.uff.br/wp-content/uploads/sites/419/2019/04/The_STARD_Statement_for_Report.pdf",
+          "section": "Items 16–18: verification and spectrum effects"
+        }
+      ],
+      "duplicate_scope": "Not cleared; other staged runs, registered and embedded banks not compared.",
+      "unresolved_checks": [
+        "Alternative ledger filenames",
+        "Park and official Indian references",
+        "Cross-bank semantic duplication",
+        "Hard distractor redesign and concept-first explanation"
+      ]
+    }
+  ],
+  "rejected_ids": [
+    "agent-hq-52001499745-1-6"
+  ]
+}
