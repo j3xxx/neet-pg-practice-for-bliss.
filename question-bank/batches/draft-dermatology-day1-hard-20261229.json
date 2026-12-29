@@ -1,0 +1,1970 @@
+{
+  "batch_id": "draft-dermatology-day1-hard-20261229",
+  "subject": "Dermatology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "derm-day1-20261229-a-001",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A reconstructed epidermis contains normally anucleate corneocytes, but extracellular lipid lamellae are almost absent. Water loss through the epidermis is markedly increased. Impaired delivery from which organelle best explains this finding?",
+      "o": [
+        "Lamellar bodies",
+        "Melanosomes",
+        "Keratohyalin granules",
+        "Birbeck granules"
+      ],
+      "a": 0,
+      "x": "Core concept: The epidermal permeability barrier depends on corneocytes surrounded by extracellular lipid layers rather than keratin alone.\nMechanism: Lamellar bodies in differentiating keratinocytes deliver lipid precursors and lipid processing enzymes to the extracellular space near the granular layer boundary.\nWhy correct: Normal corneocyte formation with missing intercellular lipid specifically points to failure of the lamellar body secretory system.\nHigh-yield: Corneocytes provide structural strength while extracellular lipids, including ceramides, help limit passive water movement across the skin.\nExam trap: Keratohyalin granules and lamellar bodies coexist during differentiation but do not deliver equivalent products.\nRevision takeaway: Distinguish the intracellular protein scaffold from the extracellular lipid component of epidermal barrier function.",
+      "w": [
+        "Melanosomes package melanin and transfer pigment to neighboring keratinocytes; this does not create the extracellular lipid lamellae.",
+        "Keratohyalin granules provide profilaggrin and contribute to keratin organization, not the direct delivery of most extracellular barrier lipids.",
+        "Birbeck granules are ultrastructural features of Langerhans cells, which participate in immune surveillance rather than barrier lipid secretion."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Epithelial barrier repair and prevention of allergy: https://pmc.ncbi.nlm.nih.gov/articles/PMC6436854/; StatPearls, Dermatopathology Epidermis Histology: https://www.ncbi.nlm.nih.gov/sites/books/NBK592423/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-002",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child with an inherited keratinization disorder has reduced filaggrin in the epidermis. Which normal intracellular event is most directly disrupted before corneocytes form?",
+      "o": [
+        "Desmosomal cadherin binding between keratinocytes",
+        "Laminin binding by basal keratinocytes",
+        "Aggregation of keratin intermediate filaments",
+        "Melanosome movement toward dendrite tips"
+      ],
+      "a": 2,
+      "x": "Core concept: Filaggrin is an important structural protein involved in terminal epidermal keratinocyte differentiation within the granular layer.\nMechanism: Profilaggrin in keratohyalin granules is processed to filaggrin, which promotes bundling of keratin filaments as cells flatten and mature.\nWhy correct: The question asks for the direct intracellular structural action, not the secondary effects on moisture retention or inflammation.\nHigh-yield: Filaggrin breakdown products also contribute to natural moisturizing factor, which supports hydration of the outer epidermis.\nExam trap: Desmosomes and hemidesmosomes transmit mechanical forces between different structures but neither is the principal direct target of filaggrin.\nRevision takeaway: Remember filaggrin by linking granular keratohyalin to intracellular filament aggregation and later stratum corneum hydration.",
+      "w": [
+        "Desmosomal cadherins physically bind neighboring cells, whereas filaggrin acts within cells during the process of terminal differentiation.",
+        "Basal cells use hemidesmosomes to connect to basement membrane laminins; this is an attachment rather than filament aggregation mechanism.",
+        "Melanosome movement supports pigment transfer from melanocytes, whereas the protein defect described involves differentiating keratinocytes and their cytoskeleton."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Epithelial barrier repair and prevention of allergy: https://pmc.ncbi.nlm.nih.gov/articles/PMC6436854/; StatPearls, Anatomy Skin (Integument), Epidermis: https://www.ncbi.nlm.nih.gov/books/NBK470464/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-003",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An epidermal cell is dendritic, expresses CD1a and CD207, and migrates to a regional lymph node after encountering a cutaneous antigen. Which structure is characteristic of this cell on electron microscopy?",
+      "o": [
+        "Keratohyalin granules",
+        "Stage IV melanosomes",
+        "Dense-core neurosecretory granules",
+        "Birbeck granules"
+      ],
+      "a": 3,
+      "x": "Core concept: Langerhans cells are specialized epidermal antigen presenting cells contributing to immune surveillance at the interface with the environment.\nMechanism: They acquire antigen locally and can migrate to lymph nodes, where interactions with T cells help shape adaptive immune responses.\nWhy correct: The combination of CD1a and CD207, also called langerin, identifies this epidermal population; Birbeck granules are their characteristic organelles.\nHigh-yield: Their dendritic appearance resembles pigment cells, so morphology alone can be insufficient to establish the correct cell lineage.\nExam trap: S100 positivity can occur in both Langerhans cells and melanocytes; more specific markers resolve the distinction.\nRevision takeaway: Link the antigen presenting epidermal cell to CD1a, langerin and Birbeck granules.",
+      "w": [
+        "Keratohyalin granules are seen in differentiating granular layer keratinocytes and contain proteins important for cornification, not antigen presentation.",
+        "Mature melanosomes are organelles specialized for pigmentation within melanocytes and keratinocytes and lack the characteristic Langerhans cell association.",
+        "Dense-core granules support the neuroendocrine characteristics of Merkel cells, which have mechanosensory functions rather than this migratory immune role."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "StatPearls, Dermatopathology Epidermis Histology: https://www.ncbi.nlm.nih.gov/sites/books/NBK592423/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-004",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In sensory testing of a digital skin graft, a patient cannot accurately appreciate a sustained stationary indentation. A biopsy shows loss of CK20-positive epithelial cells contacting afferent nerve terminals. Which sensory unit is specifically affected?",
+      "o": [
+        "Merkel cell-neurite complex",
+        "Pacinian corpuscle",
+        "Meissner corpuscle",
+        "Free nociceptive ending"
+      ],
+      "a": 0,
+      "x": "Core concept: Merkel cells are specialized epithelial cells in the basal epidermis that participate in the detection of mechanical stimuli.\nMechanism: Associated sensory afferents form slowly adapting mechanoreceptive units that can signal maintained pressure and spatial details of touch.\nWhy correct: The sustained indentation deficit plus loss of cytokeratin 20 positive epithelial cells identifies the Merkel cell and afferent complex.\nHigh-yield: Meissner corpuscles lie superficially in dermal papillae and are particularly useful for dynamically changing light touch and vibration.\nExam trap: Merely locating a receptor in glabrous skin cannot distinguish two superficial touch systems with different adaptation properties.\nRevision takeaway: For stationary fine tactile features, associate basal epithelial Merkel cells and slowly adapting afferents.",
+      "w": [
+        "Pacinian corpuscles respond particularly to vibration and rapid mechanical changes; their deep lamellated structures lack an epidermal Merkel component.",
+        "Meissner corpuscles are encapsulated superficial dermal receptors for moving light touch; they do not comprise basal CK20-positive epithelial cells.",
+        "Free nociceptive endings detect potentially damaging stimuli rather than the specific epithelial cell mediated mechanism of discriminative sustained touch."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "StatPearls, Dermatopathology Epidermis Histology: https://www.ncbi.nlm.nih.gov/sites/books/NBK592423/; StatPearls, Histology Meissner Corpuscle: https://www.ncbi.nlm.nih.gov/books/NBK518980/; NCBI Neuroscience, mechanoreceptors: https://www.ncbi.nlm.nih.gov/books/NBK10895/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-005",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Skin immunofluorescence reveals an epidermal blister caused by disruption of junctions that normally connect adjacent keratinocytes through cytoplasmic intermediate filaments. The basal cells remain attached to their substrate. Which junction has failed?",
+      "o": [
+        "Hemidesmosome",
+        "Desmosome",
+        "Tight junction",
+        "Adherens junction"
+      ],
+      "a": 1,
+      "x": "Core concept: Desmosomes are intercellular adhesive contacts that confer mechanical integrity on sheets of epidermal keratinocytes exposed to friction.\nMechanism: Cadherin family proteins in these junctions connect neighboring cells while intracellular plaque proteins couple the contacts to keratin intermediate filaments.\nWhy correct: Loss of adhesion between adjacent cells with persistent attachment to their underlying substrate specifically localizes failure to desmosomes.\nHigh-yield: Hemidesmosomes instead attach basal keratinocytes to their basement membrane and likewise involve intermediate filaments, but at the cell matrix interface.\nExam trap: Intermediate filament linkage alone does not distinguish the two junctions because the identity of the opposing attachment partner matters.\nRevision takeaway: Cell to cell keratin filament attachment suggests desmosomes; cell to basement membrane attachment suggests hemidesmosomes.",
+      "w": [
+        "Hemidesmosomes anchor basal keratinocytes to basement membrane components; preserved basal attachment argues against failure of this particular junction.",
+        "Tight junctions regulate the permeability of cellular interfaces, particularly in differentiating epidermis, but do not provide this intermediate filament tether.",
+        "Adherens junctions typically connect the actin cytoskeleton between adjacent cells instead of linking their keratin intermediate filament networks."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "StatPearls, Dermatopathology Epidermis Histology: https://www.ncbi.nlm.nih.gov/sites/books/NBK592423/; Heparanase inhibitors and basement membrane assembly, Basement membrane section: https://pmc.ncbi.nlm.nih.gov/articles/PMC5070419/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-006",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Electron microscopy of mechanically fragile skin demonstrates a normal lamina densa but severe deficiency of the fibrils that extend beneath it and bind to the superficial dermal matrix. Which protein is principally missing?",
+      "o": [
+        "Type IV collagen",
+        "Type VII collagen",
+        "Laminin-332",
+        "Type XVII collagen"
+      ],
+      "a": 1,
+      "x": "Core concept: The dermoepidermal junction is a specialized attachment apparatus connecting basal epidermis with the superficial dermal connective tissue matrix.\nMechanism: Anchoring fibrils containing type VII collagen extend below the lamina densa, physically integrating the basement membrane with the dermis.\nWhy correct: An intact lamina densa with loss of sublamina densa attachment fibrils points directly to defective type VII collagen assembly.\nHigh-yield: The classic dystrophic group of inherited epidermolysis bullosa involves abnormalities of type VII collagen and cleavage below the lamina densa.\nExam trap: Type IV collagen and type VII collagen are both present near the basement membrane but build different structural arrays.\nRevision takeaway: Recall type IV as the lamina densa network and type VII as its anchoring fibrils.",
+      "w": [
+        "Type IV collagen forms a sheetlike basement membrane network, so its primary defect would not specifically eliminate the sublamina densa fibrils.",
+        "Laminin-332 participates in epidermal attachment to the basement membrane but is not the principal structural constituent of anchoring fibrils.",
+        "Type XVII collagen is a transmembrane hemidesmosomal component present at the basal keratinocyte interface, not the main anchoring fibril protein."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Heparanase inhibitors and basement membrane assembly, Basement membrane section: https://pmc.ncbi.nlm.nih.gov/articles/PMC5070419/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-007",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After friction, electron microscopy identifies rupture through basal keratinocyte cytoplasm while the underlying basement membrane remains continuous. A dominant variant disrupts intermediate filament assembly. Which protein pair is most directly implicated?",
+      "o": [
+        "Keratin 5 and keratin 14",
+        "Keratin 1 and keratin 10",
+        "Keratin 8 and keratin 18",
+        "Keratin 6 and keratin 16"
+      ],
+      "a": 0,
+      "x": "Core concept: The expression pattern of keratin pairs changes as keratinocytes differentiate, and the site of mechanical failure can indicate the affected pair.\nMechanism: Basal keratinocytes normally use keratin five and keratin fourteen to form a resilient intermediate filament cytoskeleton under physical stress.\nWhy correct: A dominant variant causing cytolysis within the basal layer without basement membrane cleavage is consistent with disruption of this basal pair.\nHigh-yield: This is the usual keratin mechanism underlying many cases of epidermolysis bullosa simplex, although other genetic causes exist.\nExam trap: A superficial cleavage plane involving differentiated cells would instead prompt consideration of different keratin proteins and mechanisms.\nRevision takeaway: For friction induced basal cell rupture, prioritize the K5 and K14 pair over upper epidermal keratins.",
+      "w": [
+        "Keratin one and keratin ten are associated with differentiating suprabasal epidermis rather than the principal intermediate filament network of basal cells.",
+        "Keratin eight and keratin eighteen are typically associated with simple epithelial cells, not the characteristic basal keratins of stratified epidermis.",
+        "Keratin six and keratin sixteen may be induced in activated or hyperproliferative epidermis; they are not the classic basal pair here."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "NCBI Bookshelf, Keratin Intermediate Filaments and Diseases of the Skin: https://www.ncbi.nlm.nih.gov/books/NBK6247/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-008",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two histology specimens have visibly thick stratum corneum. In specimen A the corneocytes retain pyknotic nuclei, while in specimen B no corneocyte nuclei are identified. Which pair of terms correctly describes A and B respectively?",
+      "o": [
+        "Dyskeratosis and hypogranulosis",
+        "Acanthosis and dyskeratosis",
+        "Parakeratosis and orthokeratosis",
+        "Orthokeratosis and parakeratosis"
+      ],
+      "a": 2,
+      "x": "Core concept: Hyperkeratosis describes increased thickness of the stratum corneum, while the state of nuclear retention determines a more specific histological term.\nMechanism: Normally cornifying cells lose their nuclei during terminal differentiation, whereas altered differentiation can leave residual nuclei in the cornified layer.\nWhy correct: Specimen A has retained cornified layer nuclei and thus parakeratosis, while specimen B demonstrates orthokeratotic hyperkeratosis with anucleate corneocytes.\nHigh-yield: Parakeratosis can accompany accelerated turnover and inflammatory disease, but it is a histologic feature rather than a unique diagnosis.\nExam trap: Dyskeratosis describes abnormal premature keratinization of individual cells, not simply the presence of nuclei in the outer cornified layer.\nRevision takeaway: Separate increased cornified layer thickness from nuclear retention to correctly classify the two types of keratosis.",
+      "w": [
+        "Dyskeratosis denotes premature individual cell cornification and hypogranulosis denotes reduction of the granular layer, neither of which is described.",
+        "Acanthosis concerns thickening of the viable squamous epidermis, whereas dyskeratosis involves abnormal premature keratinization in individual epidermal cells.",
+        "The order is reversed; the nucleated cornified cells in specimen A indicate parakeratosis rather than ordinary orthokeratotic hyperkeratosis."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "DermNet, Inflammatory skin diseases: https://dermnetnz.org/cme/dermatopathology/inflammatory-skin-diseases",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-009",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A biopsy of a hyperkeratotic papule shows rounded detached keratinocytes in a suprabasal cleft and scattered cells with eosinophilic condensed cytoplasm and premature keratinization. What paired process is best demonstrated?",
+      "o": [
+        "Acanthosis with papillomatosis",
+        "Parakeratosis with hypergranulosis",
+        "Spongiosis with exocytosis",
+        "Acantholysis with dyskeratosis"
+      ],
+      "a": 3,
+      "x": "Core concept: Some characteristic dermatopathology reaction patterns combine abnormalities of both cellular adhesion and the normal sequence of keratinocyte differentiation.\nMechanism: Loss of keratinocyte adhesion produces rounded separated cells, whereas abnormal premature cornification produces eosinophilic individual keratinocytes within viable epidermis.\nWhy correct: Suprabasal clefting with detached cells plus premature keratinization therefore represents acantholysis accompanied by dyskeratosis, not merely epidermal edema.\nHigh-yield: Corps ronds and grains are classic dyskeratotic cells encountered in disorders with this combined histological reaction pattern.\nExam trap: The reaction pattern may occur in more than one disease, so the morphology alone does not uniquely name an underlying disorder.\nRevision takeaway: Detached rounded cells identify acantholysis; early eosinophilic cornification identifies dyskeratosis.",
+      "w": [
+        "Acanthosis thickens the viable epidermis while papillomatosis alters its surface architecture; this pair does not describe detached prematurely keratinizing cells.",
+        "Parakeratosis involves nuclei within cornified cells, whereas hypergranulosis expands the granular layer; the abnormal individual suprabasal cells indicate dyskeratosis.",
+        "Spongiosis is intercellular edema and exocytosis is movement of inflammatory cells into epidermis, neither specifying premature keratinization here."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "DermNet, Glossary of dermatopathological terms: https://dermnetnz.org/topics/dermatopathological-terminology",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-010",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A histopathologist describes a dense lymphocytic band obscuring the dermoepidermal junction with basal keratinocyte injury. There is little widening between suprabasal keratinocytes. Which overarching epidermal reaction pattern fits best?",
+      "o": [
+        "Lichenoid dermatitis",
+        "Spongiotic dermatitis",
+        "Psoriasiform dermatitis",
+        "Subcorneal pustular dermatitis"
+      ],
+      "a": 0,
+      "x": "Core concept: Inflammatory skin biopsies can be grouped according to the dominant location and pattern of epidermal or dermal injury.\nMechanism: In a lichenoid pattern, inflammatory cells track along the epidermal interface and attack basal keratinocytes, often producing obscuration of the junction.\nWhy correct: The sharply emphasized basal layer damage and dense band of lymphocytes support this reaction pattern despite a lack of marked spongiosis.\nHigh-yield: Lichenoid inflammation is a pattern seen in lichen planus and other disorders, so correlation with clinical findings remains necessary.\nExam trap: A few inflammatory cells in the superficial dermis do not alone establish lichenoid dermatitis; basal injury provides essential context.\nRevision takeaway: A basal interface infiltrate dense enough to obscure the junction favors lichenoid rather than primarily spongiotic inflammation.",
+      "w": [
+        "Spongiotic dermatitis is primarily characterized by epidermal intercellular edema, a feature stated to be minimal in this specimen.",
+        "Psoriasiform dermatitis features a proliferative epidermal pattern with elongated rete ridges; that architecture is not the dominant described finding.",
+        "Subcorneal pustular reactions contain collections of inflammatory cells below the stratum corneum, not a characteristic band at the basal interface."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "DermNet, Inflammatory skin diseases: https://dermnetnz.org/cme/dermatopathology/inflammatory-skin-diseases",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-011",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After mechanical trauma, lesions of identical diameter develop on two sites. Lesion A loses only the upper epidermis and heals without a scar. Lesion B heals with a depressed fibrous scar. Which microscopic change best explains the different healing outcome?",
+      "o": [
+        "Loss of epidermis extending into dermal matrix",
+        "Nuclear retention within cornified keratinocytes",
+        "Transient edema confined to superficial dermis",
+        "Increased thickness of residual stratum corneum"
+      ],
+      "a": 0,
+      "x": "Core concept: The outcome of healing after surface tissue loss depends more on the depth of the defect than on its diameter.\nMechanism: Residual viable keratinocytes can restore an epidermis-only defect by migration and proliferation; destruction of dermal matrix requires connective tissue repair and collagen remodeling.\nWhy correct: A depressed fibrous scar following healing implies loss of dermal architecture rather than merely a superficial erosion.\nHigh-yield: An erosion is a superficial tissue defect, whereas an ulcer extends through the epidermis and into the underlying dermis.\nExam trap: Changes in epidermal thickness or keratinocyte differentiation are not equivalent to dermal destruction and cannot alone explain a depressed scar.\nRevision takeaway: In secondary skin lesions, depth of damage predicts scarring more reliably than the measured surface diameter.",
+      "w": [
+        "Parakeratosis indicates incomplete nuclear loss during keratinocyte cornification rather than the connective tissue destruction needed to explain this scar.",
+        "Dermal edema separates tissue components temporarily but does not in itself constitute a lost matrix requiring fibrous replacement.",
+        "Hyperkeratosis is an increased thickness of the cornified layer and does not establish destruction of tissue architecture underlying a scar."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "DermNet, Terminology in dermatology: https://dermnetnz.org/topics/terminology",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-012",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two new red-purple lesions appear after minor trauma on previously normally pigmented skin. Under gentle pressure from a transparent slide, one becomes completely pale; the second retains its color. The nonblanching lesion is most likely associated with which histological change?",
+      "o": [
+        "Dilated superficial vessels containing circulating erythrocytes",
+        "Extravascular erythrocytes within the tissue",
+        "Epidermal melanin transfer to adjacent keratinocytes",
+        "Transient edema of the superficial dermis"
+      ],
+      "a": 1,
+      "x": "Core concept: Diascopy is a bedside technique used to evaluate the relationship between a visible color change and blood within superficial cutaneous vessels.\nMechanism: Gentle external pressure empties compressible vessels and diminishes intravascular redness, but blood that has leaked into tissue is not displaced.\nWhy correct: In the specified red purple lesion that retains its color during compression, extravasated erythrocytes explain the failure to blanch.\nHigh-yield: This distinguishes vascular erythema from purpura and may help refine the clinical differential without establishing the underlying cause.\nExam trap: A nonblanching appearance is not by itself proof of vasculitis; hemorrhage may arise from several different vascular or hematologic mechanisms.\nRevision takeaway: Blanching suggests blood inside compressible vessels; persistent purpuric color suggests blood outside those vessels.",
+      "w": [
+        "Superficial vessels carrying freely circulating erythrocytes generally become less visible with sufficient pressure, accounting for the first, blanching lesion.",
+        "Epidermal melanin may create persistent brown pigmentation, but does not explain the specifically red-purple hemorrhagic contrast in this question.",
+        "Dermal edema produces a temporary elevated wheal in suitable circumstances; it does not directly account for fixed purpuric discoloration."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Clinical Methods, Office Techniques for Dermatologic Diagnosis: https://www.ncbi.nlm.nih.gov/books/NBK212/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-013",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A raised pink lesion changes shape over 30 minutes and subsequently disappears completely. Before disappearance the surface remains smooth, without a scale, crust or palpable solid center. Which change produces this primary lesion?",
+      "o": [
+        "Proliferation of epidermal keratinocytes",
+        "Transient leakage of fluid into superficial dermis",
+        "Localized collection of intraepidermal serum",
+        "Accumulation of inflammatory cells in a dermal nodule"
+      ],
+      "a": 1,
+      "x": "Core concept: A wheal is a transient raised lesion whose elevation is produced by localized fluid accumulation in the dermis rather than tissue growth.\nMechanism: Increased vascular permeability allows fluid to enter surrounding tissue temporarily, and resolution follows when leakage subsides and the fluid is cleared.\nWhy correct: The rapidly reversible shape and smooth surface with no residual structural alteration identify dermal edema as the mechanism.\nHigh-yield: An urticarial wheal usually lasts less than twenty four hours, unlike many fixed inflammatory papules or nodules.\nExam trap: A vesicle can contain clear fluid too, but its fluid is collected in a discrete blister cavity, not diffuse dermal swelling.\nRevision takeaway: Fast appearance and disappearance of a raised smooth lesion indicates a wheal caused by transient dermal edema.",
+      "w": [
+        "Keratinocyte proliferation changes the physical architecture of epidermis and would not be expected to disappear completely within thirty minutes.",
+        "Intraepidermal serum collection forms a discrete blister containing fluid rather than diffuse transient elevation of an otherwise smooth skin surface.",
+        "A dermal inflammatory infiltrate produces a more persistent solid palpable lesion, not the rapidly shifting elevation explained here by edema."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "DermNet, Terminology in dermatology: https://dermnetnz.org/topics/terminology",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-014",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient who repeatedly rubs her pruritic ankle develops a firm leathery plaque with exaggerated skin markings. The scratching has persisted for months. Which biopsy pattern provides the strongest correlation with the chronic mechanical change seen clinically?",
+      "o": [
+        "Prominent papillomatosis with upper epidermal koilocytosis",
+        "Basal vacuolar injury with a dense junctional lymphocytic band",
+        "Irregular acanthosis with vertically oriented collagen bundles in papillary dermis",
+        "Regular psoriasiform hyperplasia with attenuation of suprapapillary plates"
+      ],
+      "a": 2,
+      "x": "Core concept: Lichenification is thickening and accentuation of skin markings due to chronic repetitive rubbing, not a single specific primary inflammatory disease.\nMechanism: Repeated mechanical stimulation induces reactive viable epidermal thickening and alters the organization of superficial dermal collagen, which often becomes oriented vertically within papillae.\nWhy correct: The irregular acanthosis and vertically aligned papillary collagen correlate with the characteristic leathery texture and prolonged scratching history.\nHigh-yield: Lichen simplex chronicus may occur independently or overlie another pruritic dermatosis, so these changes need clinical correlation to determine the cause.\nExam trap: Lichenoid inflammation and lichenification sound similar but interface injury and chronic mechanical remodeling represent different reaction patterns.\nRevision takeaway: Match chronic rubbing and accentuated skin lines to reactive acanthosis and vertically aligned superficial dermal collagen.",
+      "w": [
+        "Papillomatosis associated with koilocytes suggests viral wart morphology, which does not match the chronic scratch-associated plaque and exaggerated skin markings.",
+        "Basal vacuolar damage with dense interface inflammation favors a lichenoid reaction pattern, not the dominant histological response to prolonged rubbing.",
+        "Regular rete elongation with thin suprapapillary plates is a characteristic psoriasiform reaction rather than the irregular chronic mechanical change described."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "DermNet, Terminology in dermatology: https://dermnetnz.org/topics/terminology; DermNet, What is dermatopathology? https://dermnetnz.org/topics/dermatopathology; Lichen simplex chronicus histopathology: https://www.nature.com/articles/s41379-019-0400-z; StatPearls: https://www.ncbi.nlm.nih.gov/books/NBK499991/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-015",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A full-thickness skin section shows a thin superficial connective tissue zone with delicate collagen, capillary loops and close contact with epidermal rete projections. Which compartment is being examined?",
+      "o": [
+        "Subcutaneous septum",
+        "Stratum spinosum",
+        "Papillary dermis",
+        "Reticular dermis"
+      ],
+      "a": 2,
+      "x": "Core concept: The dermis consists of superficial papillary connective tissue and deeper dense reticular connective tissue serving overlapping but distinct structural roles.\nMechanism: The papillary zone forms projections toward the epidermis and contains delicate extracellular matrix and blood vessels that support superficial skin.\nWhy correct: The close relationship with epidermal rete projections, capillary loops and loose connective tissue identifies the papillary compartment directly below epidermis.\nHigh-yield: The thicker reticular layer contains coarser collagen bundles and houses many larger adnexal structures and neurovascular structures.\nExam trap: Rete ridges belong to the epidermis whereas dermal papillae are upward projections of connective tissue; the two interdigitate.\nRevision takeaway: Associate superficial delicate vascular connective tissue with papillary dermis and deep thicker collagen bundles with reticular dermis.",
+      "w": [
+        "Subcutaneous septa divide fat lobules beneath the dermis, and therefore do not directly interdigitate with the epidermal rete projections.",
+        "Stratum spinosum comprises viable epidermal keratinocytes linked by desmosomes; it does not contain connective tissue collagen bundles or vessels.",
+        "Reticular dermis is deeper and predominantly dense connective tissue with larger bundles of collagen rather than delicate superficial matrix."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "StatPearls, Histology Dermis: https://www.ncbi.nlm.nih.gov/books/NBK535346/; DermNet, Structure of normal skin: https://dermnetnz.org/topics/the-structure-of-normal-skin",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-016",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A biopsy of an asymptomatic sole shows a prominent cornified layer and a translucent band of flattened cells immediately superficial to the granular layer. A forearm biopsy lacks the band. Which interpretation best accounts for the discrepancy without implying abnormal epidermal differentiation?",
+      "o": [
+        "Abnormally premature cornification of individual viable cells",
+        "Retention of nuclei due to regional acceleration of cornification",
+        "Additional anucleate transition zone in thick glabrous skin",
+        "Reactive thickening of viable suprabasal keratinocytes"
+      ],
+      "a": 2,
+      "x": "Core concept: Normal epidermal architecture varies by anatomical site; thick glabrous skin normally shows a distinct transition layer during keratinocyte differentiation.\nMechanism: Beyond the granular layer, keratinocytes lose nuclei and organelles as they undergo terminal differentiation before incorporation into the outer cornified layer.\nWhy correct: The translucent anucleate zone, stratum lucidum, is normally recognizable in thick plantar and palmar skin but not as a distinct band in forearm skin.\nHigh-yield: Thick skin has a prominent stratum corneum, and its regional distinction should not be mistaken for evidence of a disease-associated keratinization defect.\nExam trap: Parakeratosis and dyskeratosis are abnormalities of nuclear loss and site of keratinization respectively, rather than normal formation of the lucid layer.\nRevision takeaway: Interpret epidermal thickness and differentiation in relation to tissue site; a sole normally contains a lucid transition zone.",
+      "w": [
+        "Dyskeratosis is premature abnormal individual cell keratinization within the viable epidermis, rather than regular terminal differentiation beyond the granular layer.",
+        "Retention of nuclei in the cornified layer defines parakeratosis, which would be abnormal rather than the anucleate transition zone described.",
+        "Acanthosis refers to thickening of viable squamous epidermis, not the normal clear zone above the granular layer of glabrous skin."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "StatPearls, Anatomy Skin (Integument), Epidermis: https://www.ncbi.nlm.nih.gov/books/NBK470464/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-017",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Selective injury to glabrous digital skin damages encapsulated nerve endings in superficial dermal papillae. A subject notices loss of sensitivity to moving light touch and low-frequency vibration. Which mechanoreceptor is predominantly impaired?",
+      "o": [
+        "Merkel cell-neurite complex",
+        "Pacinian corpuscle",
+        "Ruffini ending",
+        "Meissner corpuscle"
+      ],
+      "a": 3,
+      "x": "Core concept: Cutaneous mechanoreceptors occupy different anatomical depths and differ in how they respond to maintained or changing mechanical deformation of skin.\nMechanism: Meissner corpuscles are rapidly adapting encapsulated endings within papillary dermis of glabrous skin that detect dynamic low amplitude mechanical stimuli.\nWhy correct: Damage specifically to superficial dermal papillary receptors plus impaired moving touch and low frequency vibration strongly identifies these corpuscles.\nHigh-yield: Merkel cell afferents instead involve basal epidermal epithelial cells that respond to maintained pressure and spatial aspects of touch.\nExam trap: A superficial location is not enough to identify a receptor without considering whether its response adapts rapidly or slowly.\nRevision takeaway: Dermal papillae and moving gentle touch suggest Meissner; sustained basal epithelial touch points to Merkel.",
+      "w": [
+        "The Merkel complex includes basal epithelial cells contacting afferents and responds prominently to maintained indentation, rather than this encapsulated dermal receptor.",
+        "Pacinian corpuscles are deep lamellated receptors particularly sensitive to higher frequency vibration, not papillary corpuscles for low-frequency light touch.",
+        "Ruffini endings are associated with sustained skin stretch and are not the superficial glabrous dermal papillae structures described here."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "StatPearls, Histology Meissner Corpuscle: https://www.ncbi.nlm.nih.gov/books/NBK518980/; StatPearls, Dermatopathology Epidermis Histology: https://www.ncbi.nlm.nih.gov/sites/books/NBK592423/; NCBI Neuroscience, mechanoreceptors: https://www.ncbi.nlm.nih.gov/books/NBK10895/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-018",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A biochemical inhibitor prevents the enzyme transglutaminase 1 from working normally in differentiating epidermal keratinocytes. Which barrier-building event would be directly impaired?",
+      "o": [
+        "Secretion of intercellular lipid precursors",
+        "Cross-linking of cornified envelope proteins",
+        "Proteolytic breakdown of corneodesmosomes",
+        "Aggregation of keratin intermediate filaments"
+      ],
+      "a": 1,
+      "x": "Core concept: The cornified envelope is an insoluble protein scaffold formed around mature corneocytes during terminal differentiation of epidermal keratinocytes.\nMechanism: Transglutaminase one promotes covalent cross linking of structural proteins such as involucrin and loricrin to construct this protective envelope.\nWhy correct: An inhibitor that specifically prevents the enzyme from functioning therefore directly interferes with envelope cross linking, rather than lipid secretion or basement membrane assembly.\nHigh-yield: The cornified envelope and adjacent extracellular lipid lamellae work together and disruption of either can impair epidermal barrier function.\nExam trap: Do not equate all cornification disorders with failure of filaggrin-mediated filament aggregation; envelope assembly is a distinct enzymatic step.\nRevision takeaway: Transglutaminase one connects proteins of the cornified envelope, whereas the extracellular lipids provide a separate permeability barrier.",
+      "w": [
+        "Lamellar bodies release lipid cargo into intercellular spaces, whereas transglutaminase one principally links structural proteins of the cornified cells.",
+        "Corneodesmosome degradation near the skin surface permits controlled desquamation; this is not the protein cross linking reaction performed by transglutaminase one.",
+        "Filaggrin is principally involved in intracellular keratin filament aggregation, a separate step from covalent assembly of the cornified envelope."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Epithelial barrier repair and prevention of allergy: https://pmc.ncbi.nlm.nih.gov/articles/PMC6436854/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-019",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At a skin physiology station, ultraviolet exposure of isolated normal epidermis increases a secosteroid precursor before any hepatic or renal processing. Which conversion occurs directly as the initiating photochemical event?",
+      "o": [
+        "25-hydroxyvitamin D to calcitriol",
+        "Cholecalciferol to 25-hydroxyvitamin D",
+        "Previtamin D3 to cholecalciferol",
+        "7-dehydrocholesterol to previtamin D3"
+      ],
+      "a": 3,
+      "x": "Core concept: Cutaneous synthesis of vitamin D begins with a sterol precursor in epidermis and proceeds through distinct photochemical and enzymatic stages.\nMechanism: Ultraviolet B radiation induces structural rearrangement of seven dehydrocholesterol to produce previtamin D3, which then converts thermally to vitamin D3.\nWhy correct: The question specifically asks for the immediate light dependent step before subsequent thermal conversion or processing in distant organs.\nHigh-yield: Vitamin D3 is subsequently hydroxylated in liver to the major circulating metabolite and can be further hydroxylated to active calcitriol in kidney.\nExam trap: Previtamin D3 and vitamin D3 are sequential intermediates; only the first conversion from the original sterol directly requires ultraviolet photons.\nRevision takeaway: Skin produces previtamin D3 photochemically; liver and kidney carry out subsequent principal hydroxylation steps.",
+      "w": [
+        "Renal one alpha hydroxylation produces calcitriol after prior formation of twenty five hydroxyvitamin D, well downstream of the cutaneous photochemical reaction.",
+        "Hepatic twenty five hydroxylation generates the main circulating vitamin D metabolite, not the immediate ultraviolet dependent process in skin.",
+        "Previtamin D3 undergoes thermal isomerization to cholecalciferol after the initial photochemical formation of previtamin D3 from its sterol precursor."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "National Academies, Overview of Vitamin D: https://www.ncbi.nlm.nih.gov/books/NBK56061/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-a-020",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A study of sun-exposed epidermis reveals isolated shrunken eosinophilic cells with condensed nuclei, rather than diffuse separation of keratinocytes. Which basic histopathological process accounts for these sunburn cells?",
+      "o": [
+        "Papillomatosis",
+        "Spongiosis",
+        "Acantholysis",
+        "Apoptosis"
+      ],
+      "a": 3,
+      "x": "Core concept: Sunburn cells represent individual epidermal keratinocytes undergoing a regulated form of cell death in response to ultraviolet related injury.\nMechanism: Activation of cell death pathways produces characteristic cellular shrinkage, nuclear condensation and eventually fragmentation and removal of affected cells.\nWhy correct: The described discrete eosinophilic shrunken keratinocytes with condensed nuclei are consistent with apoptotic cells rather than loss of epithelial adhesion.\nHigh-yield: Apoptotic keratinocytes can also occur at the epidermal interface in inflammatory skin disease, so the finding needs clinical context for interpretation.\nExam trap: Acantholysis produces separated rounded keratinocytes due to junctional failure and should not be confused with scattered shrinking cells showing nuclear condensation.\nRevision takeaway: Individual damaged eosinophilic keratinocytes after ultraviolet exposure are sunburn cells, a morphologic expression of apoptosis.",
+      "w": [
+        "Papillomatosis changes tissue architecture through surface projections, whereas the described abnormalities involve the morphology of isolated dying epidermal cells.",
+        "Spongiosis consists of edema between keratinocytes and widens intercellular spaces; it does not create the typical nuclear condensation of apoptosis.",
+        "Acantholysis results from disruption of connections between neighboring keratinocytes; no widespread cellular separation is reported in the described specimen."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "DermNet, Glossary of dermatopathological terms: https://dermnetnz.org/topics/dermatopathological-terminology; UV-induced keratinocyte apoptosis: https://pmc.ncbi.nlm.nih.gov/articles/PMC2291295/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "derm-day1-20261229-b-001",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 16-year-old girl develops both inflammatory facial papules and noninflamed closed comedones. The clinician chooses a topical retinoid specifically to target the precursor lesion before visible inflammation. Which process is the most direct target?",
+      "o": [
+        "Proliferation of pilosebaceous bacteria within sebum",
+        "Abnormal cohesion and retention of keratinocytes in the follicular infundibulum",
+        "Neutrophil migration into a ruptured follicle",
+        "Androgen-dependent enlargement of the sebaceous gland"
+      ],
+      "a": 1,
+      "x": "Core concept: Acne vulgaris begins within the pilosebaceous unit; the microscopic comedone precedes many clinically visible acne lesions.\nMechanism: Abnormal desquamation of follicular keratinocytes causes retention of keratin and sebum. The plug expands the follicular infundibulum.\nWhy correct: Topical retinoids normalize follicular keratinization and reduce formation of new microcomedones, making them suitable for comedonal disease.\nHigh-yield: Sebum production, Cutibacterium acnes and inflammation also contribute to acne, so several pathways may be targeted together.\nExam trap: Do not assume bacteria alone initiate every acne lesion; an open or closed comedone is evidence of follicular plugging.\nRevision takeaway: Think follicular keratin retention first when the question asks how to prevent new comedones.",
+      "w": [
+        "Cutibacterium acnes participates in acne inflammation and antimicrobial approaches reduce bacterial burden, but they do not principally normalize keratin retention.",
+        "Neutrophilic inflammation is important after follicular rupture and contributes to pustules, but reducing it is not the direct comedolytic action.",
+        "Androgen signaling promotes sebaceous activity and can be targeted by antiandrogen approaches, but that does not explain topical retinoid comedolysis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, What causes acne? https://dermnetnz.org/topics/what-causes-acne; educational reference for an original practice question. DermNet, Comedonal acne https://dermnetnz.org/topics/comedonal-acne and Topical therapy for acne https://dermnetnz.org/cme/follicular/topical-therapy-for-acne.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-002",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 19-year-old with longstanding truncal acne develops rapidly worsening tender hemorrhagic ulcerated nodules, fever, severe knee pains and neutrophilic leukocytosis. Comedones were present before this abrupt deterioration. Which diagnosis best accounts for the systemic findings?",
+      "o": [
+        "Hidradenitis suppurativa",
+        "Acne conglobata",
+        "Gram-negative folliculitis",
+        "Acne fulminans"
+      ],
+      "a": 3,
+      "x": "Core concept: Acne fulminans is an uncommon severe acne syndrome that produces sudden destructive inflammation, often accompanied by systemic illness.\nMechanism: The marked inflammatory reaction within and around pilosebaceous units can produce friability, ulceration and a systemic inflammatory response.\nWhy correct: The combination of explosive worsening, ulcerated truncal nodules, fever, arthralgia and neutrophilia distinguishes this presentation from stable severe acne.\nHigh-yield: Inflammatory markers may be elevated in acne fulminans and musculoskeletal involvement may occur; the abrupt progression is especially informative.\nExam trap: Acne conglobata also causes severe nodules and scarring, but a sudden febrile ulcerative episode favors the fulminant variant.\nRevision takeaway: Severe ulcerative acne plus acute systemic inflammation should immediately suggest acne fulminans.",
+      "w": [
+        "Hidradenitis suppurativa predominantly involves intertriginous sites with recurrent tunnels, whereas this evolution starts from ordinary acne on the trunk.",
+        "Acne conglobata produces grouped comedones, abscesses and scars, but a sudden febrile destructive episode with arthralgia favors fulminans.",
+        "Gram-negative folliculitis can complicate prolonged antibiotic exposure and cause pustules, but the distinctive systemic ulcerative syndrome is not typical."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Acne fulminans https://dermnetnz.org/topics/acne-fulminans; Follicular occlusion syndrome https://dermnetnz.org/topics/follicular-occlusion-syndrome; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-003",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 39-year-old patient has intermittent facial flushing, now persistent central facial erythema, inflammatory cheek papules, eyelid-margin inflammation and grittiness of both eyes. No comedones are seen. What unifies the skin and eye findings?",
+      "o": [
+        "Periorificial dermatitis",
+        "Papulopustular and ocular rosacea",
+        "Acne vulgaris with incidental blepharitis",
+        "Seborrhoeic dermatitis"
+      ],
+      "a": 1,
+      "x": "Core concept: Rosacea is a chronic inflammatory disorder of the central face that may involve cutaneous vessels and the ocular surface.\nMechanism: Neurovascular dysregulation and inflammatory pathways contribute to flushing, fixed redness and inflammatory papules in susceptible individuals.\nWhy correct: Central facial redness, recurrent flushing and associated ocular irritation without comedones strongly favor rosacea over acne or dermatitis.\nHigh-yield: Ocular manifestations include blepharitis and dry or irritated eyes; ocular involvement may coexist with or precede obvious facial disease.\nExam trap: Papules and pustules occur in both acne and rosacea, so the presence or absence of comedones and vascular symptoms matters.\nRevision takeaway: Papulopustules with flushing and ocular symptoms point to rosacea rather than ordinary acne.",
+      "w": [
+        "Periorificial dermatitis typically clusters around facial openings and may spare the lip margin, but recurrent diffuse central flushing is less characteristic.",
+        "Acne can produce papules and pustules, but chronic flushing, telangiectatic facial redness and blepharitis together fit rosacea much better.",
+        "Seborrhoeic dermatitis commonly affects eyebrow and nasolabial regions with scale, rather than persistent flushing and a central papulopustular eruption."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Rosacea https://dermnetnz.org/topics/rosacea; Periorificial dermatitis https://dermnetnz.org/topics/periorificial-dermatitis; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-004",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An athlete using an occlusive synthetic vest develops intensely itchy, uniform follicular papules and small pustules across the upper chest and shoulders after several weeks of oral antibiotics for presumed acne. No comedones are found. Which investigation is most likely to demonstrate the cause directly?",
+      "o": [
+        "Wood lamp detection of coral-red fluorescence",
+        "Direct immunofluorescence for linear basement membrane IgG",
+        "Gram stain and culture yielding Gram-negative rods",
+        "Microscopy of extracted follicular contents showing budding yeasts"
+      ],
+      "a": 3,
+      "x": "Core concept: Malassezia folliculitis is an acne-like eruption resulting from proliferation of lipophilic yeasts in susceptible pilosebaceous units.\nMechanism: Heat, occlusion and antimicrobial exposure can alter the follicular environment, allowing yeast overgrowth and local inflammatory reaction.\nWhy correct: The itchy monomorphic follicular eruption without comedones is typical; microscopy of follicular material can show characteristic yeasts.\nHigh-yield: Sampling affected follicles is more useful than simply documenting normal surface colonization with Malassezia, which is common.\nExam trap: Do not label all acneiform eruptions as acne vulgaris merely because they involve sebaceous areas of the trunk.\nRevision takeaway: Uniform itchy papulopustules without comedones suggest yeast folliculitis, especially after antibacterial treatment.",
+      "w": [
+        "Coral-red fluorescence is classically associated with erythrasma involving the folds and does not establish follicular Malassezia infection in this case.",
+        "Linear basement membrane IgG suggests a subepidermal autoimmune blistering process, which creates a different pattern than uniform follicular papulopustules.",
+        "Gram-negative folliculitis can follow prolonged acne antibiotic therapy, but usually favors a pustular facial distribution rather than intensely itchy monomorphic truncal lesions."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Malassezia folliculitis https://dermnetnz.org/topics/malassezia-folliculitis; Wood lamp skin examination https://dermnetnz.org/topics/wood-lamp-skin-examination; educational reference for an original practice question. DermNet, Gram-negative folliculitis https://dermnetnz.org/topics/gram-negative-folliculitis.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-005",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman repeatedly applies a potent topical corticosteroid around her mouth for a mildly burning eruption. The rash recurs whenever she stops. Tiny papules surround the mouth and nostrils, but a narrow zone immediately adjacent to the red lip margin is unaffected. Which diagnosis is favored?",
+      "o": [
+        "Papulopustular rosacea",
+        "Allergic contact cheilitis",
+        "Periorificial dermatitis",
+        "Acne vulgaris"
+      ],
+      "a": 2,
+      "x": "Core concept: Periorificial dermatitis is an inflammatory papular eruption concentrated around facial openings, frequently affecting young adult women.\nMechanism: Topical corticosteroid exposure may provoke or perpetuate the eruption, and withdrawal of corticosteroids can produce a temporary flare.\nWhy correct: Perioral and perinasal papules with relative preservation of the immediate vermilion-adjacent skin and steroid dependence support the diagnosis.\nHigh-yield: Facial distribution can extend to the periocular region. Burning or sensitivity may predominate over more intense pruritus.\nExam trap: Apparent benefit from topical steroids does not prove eczema; suppression followed by recurrence can be a feature of this disorder.\nRevision takeaway: Papules around orifices with vermilion sparing after chronic facial steroid exposure suggest periorificial dermatitis.",
+      "w": [
+        "Rosacea is a plausible papulopustular facial disorder, but central flushing and vascular erythema are more discriminating than vermilion-adjacent sparing.",
+        "Contact cheilitis usually produces dryness, scaling or inflammation of the lips themselves and does not characteristically preserve the immediately adjacent zone.",
+        "Acne vulgaris often includes open or closed comedones and is less constrained to facial openings or a spared perioral margin."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Periorificial dermatitis https://dermnetnz.org/topics/periorificial-dermatitis; DermNet CME https://dermnetnz.org/cme/follicular/perioral-dermatitis; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-006",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with hidradenitis suppurativa has recurrent axillary abscesses and separated draining tunnels with normal skin between them. At follow-up, which new structural finding would most strongly support progression from Hurley stage II to stage III?",
+      "o": [
+        "Two more separate draining tunnels bounded by normal skin",
+        "Several new isolated nodules between previously separated tunnels",
+        "An additional circumscribed abscess without a connecting tract",
+        "Diffuse interconnected draining tunnels involving nearly the entire axilla"
+      ],
+      "a": 3,
+      "x": "Core concept: Hidradenitis suppurativa is a chronic inflammatory follicular disorder that may cause substantial tissue damage from repeated flares.\nMechanism: Follicular occlusion and rupture initiate inflammation; persistent disease can lead to epithelialized tunnels and permanent fibrosis.\nWhy correct: The initial separated scarred or tunneled lesions indicate Hurley stage II; the development of extensive interconnected tunnels across a region supports stage III.\nHigh-yield: Hurley classification evaluates structural involvement of an anatomical region, rather than only the number of currently active lesions.\nExam trap: Increasing pain or the count of discrete abscesses does not by itself establish diffuse interconnected disease.\nRevision takeaway: Stage II has separated tunnels and scars, while stage III has diffuse or near-diffuse interconnected involvement.",
+      "w": [
+        "Multiple separate tunnels with normal intervening skin remain consistent with stage II, despite increased total lesion burden.",
+        "Additional isolated inflammatory nodules indicate active disease but do not show the diffuse interconnected structural changes required for Hurley stage III.",
+        "An isolated abscess indicates ongoing inflammatory activity, but the absence of extension or connections does not establish progression to stage III."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Hidradenitis suppurativa https://dermnetnz.org/topics/hidradenitis-suppurativa; Assessment tools and phenotype classification for hidradenitis suppurativa https://www.cidjournal.com/article/S0738-081X%2823%2900095-0/fulltext; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-007",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A young adult has chronic interconnected truncal acne abscesses, axillary hidradenitis, a recurrent pilonidal sinus and fluctuant draining scalp nodules that leave permanent alopecia. Which process most directly links this group of disorders?",
+      "o": [
+        "Small-vessel injury mediated by circulating immune complexes",
+        "Interface inflammation centered on follicular stem cells",
+        "Primary infection of apocrine glands by Staphylococcus",
+        "Follicular plugging followed by rupture and deep inflammation"
+      ],
+      "a": 3,
+      "x": "Core concept: The follicular occlusion tetrad includes hidradenitis suppurativa, acne conglobata, dissecting cellulitis of the scalp and pilonidal disease.\nMechanism: Follicular retention and plugging are followed by disruption of follicular walls and inflammation in surrounding tissue, producing suppurative lesions.\nWhy correct: The linked manifestations across flexural, truncal, natal cleft and scalp sites fit the follicular occlusion group rather than unrelated infections.\nHigh-yield: Tunnels, purulent abscesses and fibrosis can develop where sustained inflammation destroys follicles and surrounding tissue, particularly in hidradenitis and dissecting cellulitis.\nExam trap: Although hidradenitis affects apocrine-bearing skin, the disease is understood principally as follicular rather than primary infectious apocrine injury.\nRevision takeaway: Recognize convergent chronic follicular occlusion and inflammation in this cluster rather than assuming simple repeated bacterial boils.",
+      "w": [
+        "Immune-complex small-vessel injury can cause inflammatory purpura and ulceration but cannot unify these anatomically characteristic recurrent follicular lesions.",
+        "Interface inflammation targeting the upper follicle is important in lichenoid cicatricial alopecia but does not explain widespread nodulocystic acne and hidradenitis.",
+        "Secondary bacteria can contribute to suppuration, but primary infection of apocrine glands does not explain the shared pilosebaceous disease across these sites."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Follicular occlusion syndrome https://dermnetnz.org/topics/follicular-occlusion-syndrome; Lichen planopilaris https://dermnetnz.org/topics/lichen-planopilaris; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-008",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A construction worker in a humid climate has repeated episodes of prickly heat. During a later episode, the trunk develops firm skin-colored papules with little itching and reduced sweating rather than superficial clear vesicles. Where is the sweat duct blockage most likely located?",
+      "o": [
+        "In the middle epidermal layers",
+        "At or below the dermoepidermal junction",
+        "Within the pilosebaceous infundibulum",
+        "In the stratum corneum"
+      ],
+      "a": 1,
+      "x": "Core concept: Miliaria refers to sweat retention due to obstruction of eccrine ducts, with subtypes distinguished by the level of obstruction.\nMechanism: Repeated episodes of deeper epidermal inflammation may damage ducts near the dermoepidermal junction, allowing sweat to escape into the dermis.\nWhy correct: This deeper obstruction causes miliaria profunda, which explains the skin-colored deep papules and impaired sweating rather than superficial vesicles.\nHigh-yield: Miliaria profunda can compromise heat dissipation; the preceding recurrent episodes of typical prickly heat are an important clue.\nExam trap: Do not confuse the deep papules of profunda with inflammatory erythematous papulovesicles of rubra or delicate vesicles of crystallina.\nRevision takeaway: Remember crystallina as superficial, rubra as intraepidermal and profunda as junctional or deeper.",
+      "w": [
+        "Mid-epidermal obstruction causes miliaria rubra, the itchy red papulovesicular variant usually called prickly heat, rather than the later deep variant.",
+        "Pilosebaceous infundibular plugging underlies comedonal acne, but miliaria involves sweat ducts independent of the hair follicle.",
+        "Crystallina results from very superficial sweat duct blockage and causes fragile clear vesicles rather than firm dermal skin-colored papules."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Miliaria https://dermnetnz.org/topics/miliaria; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-009",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A student reports bilateral excessive palmar sweating since adolescence, especially during examinations, but not during sleep. A local treatment reduces sweating by impairing neurotransmitter release from the autonomic nerves to sweat glands. Which neural pathway is predominantly interrupted?",
+      "o": [
+        "Postganglionic parasympathetic cholinergic signaling to eccrine glands",
+        "Postganglionic sympathetic cholinergic signaling to eccrine glands",
+        "Postganglionic sympathetic noradrenergic signaling to apocrine glands",
+        "Preganglionic sympathetic cholinergic signaling directly to eccrine glands"
+      ],
+      "a": 1,
+      "x": "Core concept: Primary focal hyperhidrosis involves excessive sweating, usually in symmetric areas such as palms or soles without an underlying systemic cause.\nMechanism: Eccrine sweat glands predominantly receive cholinergic postganglionic sympathetic fibers, an important exception to the usual noradrenergic sympathetic pattern.\nWhy correct: A local therapy such as botulinum toxin reduces secretion by blocking acetylcholine release from these nerves supplying eccrine glands.\nHigh-yield: Primary focal hyperhidrosis commonly begins early in life, may worsen with emotional stimuli and tends to cease during sleep.\nExam trap: Acetylcholine does not automatically indicate parasympathetic innervation; eccrine glands exemplify cholinergic signaling within the sympathetic nervous system.\nRevision takeaway: Palmar sweat is predominantly eccrine secretion driven by sympathetic postganglionic acetylcholine.",
+      "w": [
+        "Parasympathetic postganglionic fibers generally release acetylcholine, but the autonomic innervation regulating eccrine sweating belongs to the sympathetic system.",
+        "Most sympathetic postganglionic fibers release noradrenaline, but palmar eccrine sweating depends predominantly on cholinergic fibers rather than apocrine secretion.",
+        "Preganglionic sympathetic fibers release acetylcholine within ganglia, not directly at the gland where the local intervention exerts its effect."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "American Academy of Family Physicians, Hyperhidrosis: Management Options https://www.aafp.org/afp/2018/0601/p729; NCBI Bookshelf, Anatomy, Skin, Sudoriferous Gland https://www.ncbi.nlm.nih.gov/sites/books/NBK513244/; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-010",
+      "s": "Dermatology",
+      "t": "Pigmentary and hair disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has sharply defined patchy scalp alopecia with preserved follicular openings and short broken hairs that narrow toward their proximal ends. Histology is obtained from an active edge. Which finding most strongly supports the underlying diagnosis?",
+      "o": [
+        "Distorted follicular architecture with trichomalacia and pigment casts",
+        "Increased telogen follicles without inflammatory infiltrate",
+        "Dense peribulbar lymphocytes surrounding anagen follicles",
+        "Perifollicular fibrosis around the infundibulum and isthmus"
+      ],
+      "a": 2,
+      "x": "Core concept: Alopecia areata is a nonscarring immune-mediated disorder in which growing hair follicles are targeted without permanent follicular destruction.\nMechanism: Inflammation around the anagen bulb interrupts normal shaft production, producing dystrophic hairs that may taper toward the scalp.\nWhy correct: The characteristic short tapered hairs and preserved follicular ostia support alopecia areata; acute biopsy may show dense peribulbar lymphocytes.\nHigh-yield: Hair shedding and dystrophic change may precede complete bald patches. Regrowth remains possible because follicular regenerative capacity is preserved.\nExam trap: Chronic lesions may lack the classic inflammatory infiltrate, so the biopsy location and clinical findings remain important for interpretation.\nRevision takeaway: Nonscarring patches plus proximal hair tapering and peribulbar lymphocytes point to active alopecia areata.",
+      "w": [
+        "Mechanical pulling in trichotillomania can produce traumatized follicles and pigment casts, but dense inflammatory infiltrates surrounding anagen bulbs favor alopecia areata.",
+        "An increase in telogen follicles without inflammation is typical of telogen effluvium and does not explain the localized tapered hairs.",
+        "Perifollicular fibrosis around the upper follicle suggests a cicatricial process, such as lichen planopilaris, rather than this nonscarring presentation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Alopecia areata https://dermnetnz.org/topics/alopecia-areata; Trichotillomania https://dermnetnz.org/topics/trichotillomania; Telogen effluvium https://dermnetnz.org/topics/telogen-effluvium; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-011",
+      "s": "Dermatology",
+      "t": "Pigmentary and hair disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Three months after a prolonged febrile illness, a woman notices sudden diffuse shedding of hairs while brushing. The shed hairs have club-shaped nonpigmented roots; follicular openings are preserved and the scalp is uninflamed. Which hair-cycle disturbance is expected?",
+      "o": [
+        "Premature conversion of many anagen follicles to telogen with delayed release",
+        "Direct destruction of mitotic cells in actively growing hair matrix",
+        "Progressive shortening of anagen with terminal follicle miniaturization",
+        "Immune-mediated destruction of follicular stem cells with permanent fibrosis"
+      ],
+      "a": 0,
+      "x": "Core concept: Telogen effluvium is temporary diffuse hair shedding following a disturbance that changes the proportions of follicles in the hair cycle.\nMechanism: Systemic stress can push many growing follicles prematurely into the resting phase; subsequent shedding occurs after the physiological delay.\nWhy correct: The onset several months after fever and the club-shaped roots are key clues favoring telogen rather than dystrophic anagen hairs.\nHigh-yield: In telogen effluvium, the scalp usually lacks scarring and a biopsy generally preserves the terminal to vellus hair ratio.\nExam trap: Anagen effluvium appears sooner after direct matrix injury and often yields malformed or broken hair shafts rather than mature clubs.\nRevision takeaway: Delayed diffuse shedding of club hairs after systemic stress points to telogen effluvium.",
+      "w": [
+        "Direct hair matrix injury occurs in anagen effluvium, classically after cytotoxic chemotherapy, and produces dystrophic hairs over a shorter interval.",
+        "Terminal follicle miniaturization occurs in patterned alopecia, usually with gradual thinning and altered hair diameter rather than abrupt postfebrile shedding.",
+        "Destruction of follicular stem cells can lead to scarring alopecia and loss of follicular openings, neither of which is seen here."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Telogen effluvium https://dermnetnz.org/topics/telogen-effluvium; Anagen effluvium https://dermnetnz.org/topics/anagen-effluvium; Female pattern hair loss https://dermnetnz.org/topics/female-pattern-hair-loss; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-012",
+      "s": "Dermatology",
+      "t": "Pigmentary and hair disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two weeks after beginning a cytotoxic chemotherapy regimen, a patient develops extensive diffuse alopecia involving the scalp and eyebrows. Hair microscopy reveals narrowed, fractured, pigmented proximal shafts rather than mature club roots. Which structure is the immediate site of chemotherapy-induced injury?",
+      "o": [
+        "Rapidly dividing anagen hair matrix keratinocytes",
+        "Hair follicle bulge stem cells",
+        "Arrector pili muscle cells",
+        "Sebaceous gland acinar cells"
+      ],
+      "a": 0,
+      "x": "Core concept: Anagen effluvium is abrupt hair loss caused by interruption of the active growth phase rather than premature entry into resting phase.\nMechanism: Cytotoxic drugs inhibit proliferation of the rapidly dividing matrix keratinocytes at the bulb, impairing shaft formation and producing dystrophic hairs.\nWhy correct: The timing within weeks of chemotherapy and distorted growing shafts instead of mature club hairs indicate direct anagen matrix damage.\nHigh-yield: Hair follicles are often retained and regrowth may occur after the insult stops, although permanent loss can occur with some regimens.\nExam trap: Telogen effluvium also follows physiological insults, but its characteristic lag of several months reflects completion of the resting phase.\nRevision takeaway: Rapid dystrophic shedding after cytotoxic exposure identifies anagen effluvium and injury to the growing matrix.",
+      "w": [
+        "Bulge stem-cell destruction is associated with permanent follicular loss and cicatricial alopecia, unlike the typical acute chemotherapy-related matrix effect.",
+        "Arrector pili smooth muscle regulates piloerection rather than producing hair keratin, so its injury does not cause dystrophic anagen hairs.",
+        "Sebaceous acinar dysfunction changes sebum output rather than directly explaining abrupt defective production of the growing hair shaft after chemotherapy."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Anagen effluvium https://dermnetnz.org/topics/anagen-effluvium; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-013",
+      "s": "Dermatology",
+      "t": "Pigmentary and hair disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman with slowly expanding alopecic patches has burning of the scalp. Active margins show tubular perifollicular scaling and erythema; central areas lack follicular openings. A marginal biopsy shows lichenoid inflammation around the isthmus and infundibulum with perifollicular fibrosis. Which diagnosis is most likely?",
+      "o": [
+        "Female pattern hair loss",
+        "Chronic alopecia areata",
+        "Lichen planopilaris",
+        "Dissecting cellulitis of the scalp"
+      ],
+      "a": 2,
+      "x": "Core concept: Lichen planopilaris is a primary lymphocytic cicatricial alopecia that damages the upper portion of the hair follicle.\nMechanism: Inflammation at the follicular epithelial interface affects the region containing regenerative stem cells; progressive follicular destruction leaves fibrotic tracts.\nWhy correct: Perifollicular tubular scale, marginal erythema, loss of ostia and the lichenoid upper follicle infiltrate together support lichen planopilaris.\nHigh-yield: Biopsy of the inflamed margin is useful because a fully scarred central area may lack the primary diagnostic inflammatory pattern.\nExam trap: Not all patchy hair loss is reversible; loss of follicular openings is a key clinical sign of scarring.\nRevision takeaway: Lichenoid upper follicular inflammation with scale and absent ostia favors lichen planopilaris.",
+      "w": [
+        "Female pattern hair loss causes progressive miniaturization rather than lichenoid destruction of upper follicles with focal scarring and erythema.",
+        "Alopecia areata targets the growing follicular bulb and usually preserves the ostia; the scarring upper follicle lesion here argues against it.",
+        "Dissecting cellulitis can produce scarred bald areas, but deep suppurative nodules and interconnected abscesses rather than a lichenoid infiltrate are characteristic."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Lichen planopilaris https://dermnetnz.org/topics/lichen-planopilaris; Review https://pmc.ncbi.nlm.nih.gov/articles/PMC9133245/; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-014",
+      "s": "Dermatology",
+      "t": "Basic dermatology and lesion morphology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with confirmed psoriatic nail disease has pitting in one fingernail and a translucent orange-yellow patch beneath another. The clinician wishes to localize the primary pathological process responsible for each sign. Which association is correct?",
+      "o": [
+        "Pitting: nail bed; orange-yellow patch: nail matrix",
+        "Pitting: nail matrix; orange-yellow patch: nail bed",
+        "Pitting: hyponychium; orange-yellow patch: proximal nail fold",
+        "Pitting: nail matrix; orange-yellow patch: proximal nail fold"
+      ],
+      "a": 1,
+      "x": "Core concept: Nail psoriasis can affect both the matrix, where the nail plate forms, and the bed, which supports the emerging plate.\nMechanism: Focal abnormal matrix keratinization produces defects that detach from the nail surface as pits; bed inflammation alters the tissue beneath it.\nWhy correct: The orange-yellow oil-drop or salmon-patch sign reflects nail-bed involvement, whereas pitting indicates matrix involvement in this setting.\nHigh-yield: Nail-bed disease can also manifest as onycholysis and subungual hyperkeratosis; nail pitting is not specific to psoriasis alone.\nExam trap: Distinguish pathology that changes production of the plate from pathology visible beneath the already formed nail plate.\nRevision takeaway: Matrix disease changes the plate itself; a salmon patch indicates underlying nail-bed involvement.",
+      "w": [
+        "The association is reversed: pitting originates in the matrix and the oil-drop discoloration arises from psoriatic changes in the nail bed.",
+        "Hyponychial involvement may contribute to distal separation, and the nail fold can be inflamed, but neither pair explains these specific signs.",
+        "The matrix association is correct for pitting, but the orange-yellow discoloration seen through the plate indicates disease in the bed beneath it."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Nail psoriasis https://dermnetnz.org/topics/nail-psoriasis; Optimal management of nail disease in patients with psoriasis https://pmc.ncbi.nlm.nih.gov/articles/PMC5683109/; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-015",
+      "s": "Dermatology",
+      "t": "Pigmentary and hair disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child developed a chalk-white patch confined to the right forehead at age six. It expanded rapidly for several months, stopped at the midline and subsequently remained stable for three years. Hair within the patch has turned white, and the original skin was normally pigmented at birth. Which disorder best explains the course?",
+      "o": [
+        "Segmental vitiligo",
+        "Nonsegmental acrofacial vitiligo",
+        "Piebaldism",
+        "Achromic naevus"
+      ],
+      "a": 0,
+      "x": "Core concept: Vitiligo may be segmental or nonsegmental, with distinctive differences in distribution, age of onset and evolution over time.\nMechanism: Segmental vitiligo produces acquired regional loss of pigment; involved follicles may also lose melanocytes, causing visibly white hairs.\nWhy correct: The acquired unilateral patch, initial rapid extension followed by stability and localized leukotrichia strongly favor the segmental form.\nHigh-yield: Nonsegmental vitiligo more commonly produces bilateral or symmetrical lesions, while congenital hypomelanotic birthmarks usually remain proportionate as the child grows.\nExam trap: The presence of white hair alone does not establish piebaldism because leukotrichia also occurs in acquired segmental vitiligo.\nRevision takeaway: Acquired unilateral depigmentation that expands then stabilizes, especially with leukotrichia, suggests segmental vitiligo.",
+      "w": [
+        "Acrofacial nonsegmental vitiligo typically affects acral and facial sites more symmetrically, rather than a sharply unilateral stable forehead segment.",
+        "Piebaldism is typically evident at birth with stable white skin patches and poliosis; the previously normal skin and later expansion argue against it.",
+        "Achromic naevus is usually congenital or appears early and is incompletely depigmented, not an acquired expanding chalk-white regional lesion."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Vitiligo https://dermnetnz.org/topics/vitiligo; Achromic naevus https://dermnetnz.org/topics/achromic-naevus; Piebaldism https://dermnetnz.org/topics/piebaldism; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-016",
+      "s": "Dermatology",
+      "t": "Pigmentary and hair disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During phototherapy for vitiligo, small islands of pigment reappear around individual hairs within a previously depigmented patch. A neighboring patch where hairs have become white shows little improvement. Which explanation best links the two observations?",
+      "o": [
+        "Increased melanin production by dermal macrophages surrounding blood vessels",
+        "Pigment synthesis by proliferating hair shaft keratinocytes independent of melanocytes",
+        "Migration of surviving follicular melanocyte precursors into the epidermis",
+        "Transfer of pigment from migrating epidermal Langerhans cells"
+      ],
+      "a": 2,
+      "x": "Core concept: Repigmentation in vitiligo can develop as tiny pigmented islands around hair follicles before spreading through previously white epidermis.\nMechanism: Follicular melanocyte reservoirs may survive epidermal pigment loss. With stimulation, surviving cells proliferate and migrate into the epidermis.\nWhy correct: The perifollicular islands show this pattern of pigment recovery; white hairs suggest reduced follicular melanocyte reserves and potentially poor response.\nHigh-yield: Other patterns of repigmentation also occur, including marginal and diffuse patterns, so recovery does not always depend exclusively on hair follicles.\nExam trap: Leukotrichia does not necessarily establish active disease, but it has implications for the ability of a lesion to repigment.\nRevision takeaway: Follicular melanocyte reserves explain perifollicular recovery and help predict response in hairy skin.",
+      "w": [
+        "Dermal macrophages may store engulfed melanin in pigmentary disorders, but do not supply new functional epidermal melanocytes during repigmentation.",
+        "Hair shaft keratinocytes receive pigment but cannot independently replace melanocyte-mediated synthesis, so their proliferation is not the source of repigmentation.",
+        "Langerhans cells are antigen-presenting epidermal cells; their migration does not restore the melanin-producing cell population of a vitiligo patch."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "DermNet, Vitiligo https://dermnetnz.org/topics/vitiligo; educational reference for an original practice question. Review, Deciphering skin re-pigmentation patterns in vitiligo https://pmc.ncbi.nlm.nih.gov/articles/PMC7249724/.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-017",
+      "s": "Dermatology",
+      "t": "Pigmentary and hair disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A newborn has a white forelock and sharply demarcated depigmented patches over the central forehead and anterior trunk with scattered islands of normally pigmented skin. A parent has an identical lifelong pattern. Hearing is normal. Dysfunction of which gene most commonly underlies this phenotype?",
+      "o": [
+        "KIT",
+        "LYST",
+        "HPS1",
+        "TYR"
+      ],
+      "a": 0,
+      "x": "Core concept: Piebaldism is an inherited congenital pigmentary disorder characterized by regional absence of pigmentation, often accompanied by a white forelock.\nMechanism: Pathogenic variants in KIT commonly impair the development and migration of melanoblasts, leaving selected skin regions deficient in melanocytes.\nWhy correct: The stable congenital distribution, localized poliosis and affected parent support autosomal dominant piebaldism rather than a generalized pigment synthesis disorder.\nHigh-yield: Normally pigmented or hyperpigmented islands can occur within affected patches, and hearing loss is not characteristic of uncomplicated piebaldism.\nExam trap: White hair is also found in vitiligo or syndromic pigment disorders, so congenital onset and patch distribution help identify the condition.\nRevision takeaway: Congenital stable patchy leukoderma with white forelock and dominant inheritance suggests a KIT-related melanoblast defect.",
+      "w": [
+        "LYST defects cause Chediak-Higashi syndrome, which combines partial albinism with immune and other systemic abnormalities rather than isolated congenital patches.",
+        "HPS1 variants can cause Hermansky-Pudlak syndrome with generalized dilution of pigmentation and a bleeding tendency, not a typical dominant white forelock pattern.",
+        "TYR variants can cause autosomal recessive oculocutaneous albinism with diffuse pigment reduction and ocular manifestations rather than patterned congenital depigmentation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Piebaldism https://dermnetnz.org/topics/piebaldism; Albinism https://dermnetnz.org/topics/albinism; GeneReviews Chediak-Higashi syndrome https://www.ncbi.nlm.nih.gov/books/NBK5188/; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-018",
+      "s": "Dermatology",
+      "t": "Pigmentary and hair disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with lifelong oculocutaneous hypopigmentation has recurrent epistaxis and prolonged bleeding after minor dental procedures despite a normal platelet count. Progressive exertional dyspnoea is attributed to pulmonary fibrosis. Platelet electron microscopy reveals absent dense bodies. Which mechanism explains the pigmentation and bleeding together?",
+      "o": [
+        "Defective tyrosinase catalytic activity in otherwise intact melanosomes",
+        "LYST-dependent formation of giant fused granules in leukocytes",
+        "Abnormal biogenesis or trafficking of lysosome-related organelles",
+        "Loss of KIT-dependent melanoblast migration from neural crest"
+      ],
+      "a": 2,
+      "x": "Core concept: Hermansky-Pudlak syndrome combines oculocutaneous albinism and a bleeding disorder due to abnormalities in specialized intracellular organelles.\nMechanism: Melanosomes and platelet dense granules are lysosome-related organelles. Defects in their formation or trafficking impair both pigmentation and platelet secretion.\nWhy correct: Absent platelet dense bodies directly support Hermansky-Pudlak syndrome despite a normal platelet count; pulmonary fibrosis occurs in certain genetic subtypes.\nHigh-yield: Platelet aggregation can show impaired secondary responses because dense-granule mediators normally amplify activation and aggregation at injury sites.\nExam trap: Chediak-Higashi syndrome also has pigment dilution and possible bleeding, but giant intracellular leukocyte granules distinguish that disorder.\nRevision takeaway: Hypopigmentation plus absent platelet dense bodies points to Hermansky-Pudlak syndrome, an organelle trafficking disorder.",
+      "w": [
+        "Tyrosinase deficiency disrupts melanin synthesis and explains isolated oculocutaneous albinism, but it does not account for the platelet secretion defect.",
+        "LYST-associated giant granules characterize Chediak-Higashi syndrome, which more often has immune dysfunction and a distinct finding on peripheral blood smear.",
+        "KIT-related melanoblast migration defects cause regional congenital depigmentation in piebaldism; they do not explain abnormal platelet dense granules or pulmonary fibrosis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "GeneReviews, Hermansky-Pudlak Syndrome https://www.ncbi.nlm.nih.gov/sites/books/NBK1287/; Chediak-Higashi Syndrome https://www.ncbi.nlm.nih.gov/books/NBK5188/; educational reference for an original practice question.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-019",
+      "s": "Dermatology",
+      "t": "Pigmentary and hair disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman has symmetrical malar hyperpigmentation with sharply outlined dark-brown areas adjacent to ill-defined blue-grey areas. Under a Wood lamp, only the brown components accentuate. Dermoscopy also shows features of both superficial and deep pigmentation. Which interpretation is best?",
+      "o": [
+        "Pure dermal melasma",
+        "Postinflammatory melanosis exclusively within the dermis",
+        "Pure epidermal melasma",
+        "Mixed melasma with epidermal and dermal pigment components"
+      ],
+      "a": 3,
+      "x": "Core concept: Melasma is an acquired facial hyperpigmentation disorder whose clinical appearance varies according to the distribution of excess pigment.\nMechanism: Superficial melanin absorption increases contrast under Wood light, whereas deeper pigment contributes a blue-grey appearance and often accentuates less.\nWhy correct: Contrasting patches on the same face, with different colors and different accentuation, suggest a mixture of epidermal and dermal pigment.\nHigh-yield: Mixed pigment distributions are common; dermoscopy and the clinical pattern aid assessment beyond the traditional Wood lamp classification.\nExam trap: Wood lamp assessment is imperfect, particularly in darker phototypes; do not rely on the test alone for histological depth, prognosis or treatment decisions.\nRevision takeaway: Coexisting accentuated brown and nonaccentuated blue-grey melasma components support a mixed distribution.",
+      "w": [
+        "Pure dermal pigmentation would tend not to accentuate under Wood light; the distinctly accentuated brown components suggest additional superficial pigment.",
+        "Dermal postinflammatory pigmentation can look blue-grey, but the symmetric malar pattern and accentuated superficial areas do not support exclusively dermal melanosis.",
+        "Pure epidermal melanosis typically produces brown accentuated areas, but the ill-defined blue-grey regions suggest a deeper component in this patient."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Melasma https://dermnetnz.org/topics/melasma; Wood lamp skin examination https://dermnetnz.org/topics/wood-lamp-skin-examination; educational reference for an original practice question. NCBI Bookshelf, Melasma https://www.ncbi.nlm.nih.gov/books/NBK459271/.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-b-020",
+      "s": "Dermatology",
+      "t": "Pigmentary and hair disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Months after resolution of an intensely inflammatory lichenoid eruption, a patient retains blue-grey macules in the same sites. Biopsy demonstrates Fontana-Masson-positive, iron-stain-negative pigment within macrophages in the papillary dermis beneath a previously damaged basal layer. Which process best accounts for the pigment location?",
+      "o": [
+        "Pigment incontinence with uptake of leaked melanin by dermal macrophages",
+        "Increased transfer of intact melanosomes limited to suprabasal keratinocytes",
+        "Selective proliferation of junctional melanocytes in nests",
+        "Deposition of iron after persistent dermal capillary hemorrhage"
+      ],
+      "a": 0,
+      "x": "Core concept: Postinflammatory hyperpigmentation may be epidermal, dermal or mixed depending on the nature and depth of the preceding inflammatory injury.\nMechanism: Damage at the dermoepidermal interface allows melanin to leak into the dermis, where macrophages ingest the displaced pigment.\nWhy correct: The previous lichenoid inflammation and basal injury, followed by blue-grey macules and dermal melanophages, identify pigment incontinence.\nHigh-yield: Pigment lying deeper in the skin often persists longer than epidermal pigmentation and may respond less readily to superficial therapies.\nExam trap: Do not confuse an increase in superficial melanin synthesis with physical displacement of melanin into the dermis after interface injury.\nRevision takeaway: Blue-grey postinflammatory macules with dermal melanophages indicate pigment incontinence rather than isolated epidermal hypermelanosis.",
+      "w": [
+        "Transfer of melanosomes within the epidermis contributes to epidermal hyperpigmentation, which does not explain the documented pigment in dermal macrophages.",
+        "Junctional melanocytic nests may occur in melanocytic lesions, but dermal pigment-laden macrophages after basal damage indicate a different mechanism.",
+        "Hemosiderin can follow dermal hemorrhage and causes brown discoloration, but an iron-negative, melanin-positive pigment following interface injury supports pigment incontinence."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "DermNet, Postinflammatory hyperpigmentation https://dermnetnz.org/topics/postinflammatory-hyperpigmentation; NCBI Bookshelf https://www.ncbi.nlm.nih.gov/books/NBK559150/; educational reference for an original practice question. Histopathological patterns of postinflammatory hyperpigmentation https://doi.org/10.1111/cup.12849.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu NEET PG Practice Studio",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-001",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 19-year-old develops a sudden crop of small erythematous scaly papules on the trunk 12 days after pharyngitis. The clinical differential includes guttate psoriasis and pityriasis rosea. Which biopsy combination would most strongly favor guttate psoriasis?",
+      "o": [
+        "Focal spongiosis with erythrocyte extravasation and patchy parakeratosis",
+        "Neutrophils in parakeratotic scale with reduced granular layer",
+        "Irregular psoriasiform hyperplasia with vertically arranged papillary collagen",
+        "Basal vacuolar alteration with a dense junctional lymphocytic band"
+      ],
+      "a": 1,
+      "x": "Core concept: Guttate psoriasis is an acute variant of psoriasis, often occurring in younger individuals following an episode of streptococcal pharyngitis.\nMechanism: Psoriatic inflammation accelerates epidermal turnover and recruits neutrophils to the superficial epidermis; disturbed cornification results in parakeratosis and diminished granular layer.\nWhy correct: The acute crop of small papules after pharyngitis supports guttate psoriasis, while a neutrophil-rich parakeratotic scale further strengthens the histological distinction.\nHigh-yield: Munro microabscesses are clusters of neutrophils in the stratum corneum; acute guttate lesions may have less hyperplasia than chronic plaques.\nExam trap: Pityriasis rosea can show focal parakeratosis and spongiosis but does not usually display the combined mature psoriatic pattern with neutrophilic cornified scale.\nRevision takeaway: Compare inflammatory cell type and epidermal differentiation rather than relying solely on the presence of parakeratosis, which is not specific.",
+      "w": [
+        "Focal spongiosis, red cell extravasation and patchy parakeratosis favor pityriasis rosea over the characteristic neutrophil-rich psoriatic epidermal pattern.",
+        "Vertically oriented collagen in superficial dermis and irregular reactive hyperplasia are characteristic of repeated mechanical rubbing in lichen simplex chronicus.",
+        "A dense junctional lymphocytic band and basal keratinocyte damage would suggest a lichenoid reaction such as lichen planus, not classic psoriasis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; DermNet, Guttate psoriasis, https://dermnetnz.org/topics/guttate-psoriasis; DermNet, Pityriasis rosea, https://dermnetnz.org/topics/pityriasis-rosea; Inflammatory Diseases of the Dermis and Epidermis, https://clinicalpub.com/inflammatory-diseases-of-the-dermis-and-epidermis/; Modern Pathology, https://www.nature.com/articles/s41379-019-0400-z",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-002",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with itchy violaceous wrist papules has fine white intersecting surface lines. Which biopsy finding would most specifically unify the clinical appearance and underlying disease process?",
+      "o": [
+        "Regular psoriasiform acanthosis with hypogranulosis",
+        "Prominent dermal eosinophils with a subepidermal cleft",
+        "Subcorneal aggregates of neutrophils and little interface damage",
+        "Band-like lymphocytes at the junction with basal keratinocyte injury"
+      ],
+      "a": 3,
+      "x": "Core concept: Lichen planus is an inflammatory interface dermatitis that may involve the skin, mucosal surfaces, scalp and nails.\nMechanism: Immune-mediated damage to basal keratinocytes produces apoptotic bodies and attracts lymphocytes close to the dermoepidermal junction, with irregular epidermal remodeling.\nWhy correct: The violaceous papules and white Wickham striae fit lichen planus; a junctional lymphocytic band with basal injury is its characteristic correlate.\nHigh-yield: Wedge-shaped granular layer thickening and pointed rete ridges are additional histologic clues that distinguish its lichenoid pattern from psoriasis.\nExam trap: The white striae do not represent fungal colonies or superficial collections of inflammatory cells; they reflect changes within the epidermis.\nRevision takeaway: Match violaceous pruritic papules and Wickham striae with a cytotoxic interface reaction affecting the basal epidermis.",
+      "w": [
+        "Regular epidermal elongation and reduced granular layer suggest psoriasis, not the basal cell destruction characteristic of a lichenoid interface reaction.",
+        "A subepidermal cleft with eosinophils suggests a blistering process such as bullous pemphigoid, usually producing tense blisters rather than Wickham striae.",
+        "Neutrophilic collections in the superficial epidermis may occur in psoriasis or pustular eruptions but do not explain the characteristic violaceous lesions."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/lichen-planus; DermNet https://dermnetnz.org/topics/lichen-planus-pathology",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-003",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 22-year-old notices a single oval scaly truncal plaque. Eleven days later many smaller plaques appear, their long axes following skin cleavage lines. The scale lies inside the edge of each plaque. What is the most likely diagnosis?",
+      "o": [
+        "Secondary syphilis",
+        "Guttate psoriasis",
+        "Tinea corporis",
+        "Pityriasis rosea"
+      ],
+      "a": 3,
+      "x": "Core concept: Pityriasis rosea is a usually self-limited papulosquamous eruption affecting adolescents and young adults with a characteristic temporal sequence.\nMechanism: The first larger lesion is followed by a secondary eruption; the distribution follows skin tension lines and reflects the orientation of the lesions.\nWhy correct: The initial solitary plaque, interval before the smaller lesions and inward-facing collarette scale together favor pityriasis rosea.\nHigh-yield: The pattern may create a branching appearance on the back, while lesions typically resolve over several weeks without permanent scarring.\nExam trap: Tinea can mimic the first lesion, and secondary syphilis should be considered in an atypical generalized eruption or an appropriate exposure history.\nRevision takeaway: Combine the herald-to-secondary sequence, collarette scale and alignment along cleavage lines rather than identifying a rash from scale alone.",
+      "w": [
+        "Secondary syphilis may resemble pityriasis rosea but lacks its usual herald-to-secondary sequence; consider serology when exposure risk or atypical features exist.",
+        "Guttate psoriasis usually produces many small scaly papules abruptly, frequently after streptococcal infection, rather than a herald plaque with characteristic collarette scale.",
+        "Dermatophytosis typically has an advancing scaly margin and relative central clearing; sequential lesions following cleavage lines favor pityriasis rosea instead."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/pityriasis-rosea; DermNet https://dermnetnz.org/topics/guttate-psoriasis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-004",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A man with Parkinson disease has flaking in the eyebrows, nasolabial folds, external ears and scalp. The plaques have poorly defined pink margins, greasy yellow scales and little itch. Which intervention target is most closely linked to this cutaneous disorder?",
+      "o": [
+        "Staphylococcal toxin production within follicles",
+        "Cutaneous Malassezia yeast activity",
+        "Immunoglobulin deposition along the basement membrane",
+        "Dermatophyte growth within the hair shaft"
+      ],
+      "a": 1,
+      "x": "Core concept: Seborrhoeic dermatitis is a chronic relapsing inflammatory eruption occurring in skin regions with abundant sebaceous activity.\nMechanism: Lipid-dependent Malassezia species are implicated in the inflammatory response; the host response and skin barrier also influence clinical expression.\nWhy correct: The distribution around the scalp, central face and ears, greasy scale and neurological association are characteristic of seborrhoeic dermatitis.\nHigh-yield: Antifungal therapy directed at Malassezia may improve disease, but identifying this normal skin inhabitant alone does not establish the diagnosis.\nExam trap: Psoriasis can affect the scalp and overlap with seborrhoeic dermatitis, yet sharply defined thicker plaques and nail signs would favor psoriasis.\nRevision takeaway: Think distribution plus scale quality when separating seborrhoeic dermatitis from other scaly facial and scalp eruptions.",
+      "w": [
+        "Staphylococcal folliculitis causes follicular papules or pustules, and toxin-mediated disease is not the typical mechanism of seborrhoeic dermatitis in this setting.",
+        "Basement membrane antibody deposition suggests autoimmune blistering disease, which does not account for the characteristic greasy scale on sebaceous sites.",
+        "Dermatophytes may invade hair in tinea capitis, which often produces patchy alopecia or broken hairs rather than symmetric seborrhoeic facial scaling."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/seborrhoeic-dermatitis; DermNet https://dermnetnz.org/topics/sebopsoriasis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-005",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman develops pruritic eczema of the forehead, anterior neck and dorsal forearms when using a new sunscreen outdoors. The upper eyelids and submental region are relatively spared. Which paired test result would most specifically support photoallergic contact dermatitis?",
+      "o": [
+        "Delayed eczematous reaction at the UVA-irradiated allergen site only",
+        "Immediate wheal formation at the allergen-prick site",
+        "An identical persistent reaction at irradiated and unirradiated allergen sites",
+        "Both identical allergen patches negative, with no reaction after UVA"
+      ],
+      "a": 0,
+      "x": "Core concept: Photocontact dermatitis is inflammation caused by the interaction of light with a substance on or within the skin.\nMechanism: In photoallergic disease the light-dependent alteration of a substance can generate an antigenic stimulus for a delayed immune response.\nWhy correct: The eczema distribution on exposed skin with relative sparing of shaded sites suggests a photoallergic rather than ordinary contact reaction.\nHigh-yield: Photopatch testing compares identical applied substances with and without controlled UVA exposure; selective delayed positivity at the irradiated site supports photoallergy.\nExam trap: Phototoxic reactions can also involve exposed skin but tend to resemble direct sunburn and do not require an antigen-specific delayed allergy.\nRevision takeaway: Distinguish photoallergy from ordinary contact allergy by demonstrating a substance-specific delayed reaction dependent on light exposure.",
+      "w": [
+        "An immediate prick-test wheal reflects an immediate hypersensitivity process; photoallergic contact dermatitis instead typically presents with delayed eczematous inflammation.",
+        "Equivalent reactions on both sides support ordinary contact allergy to the test substance rather than dependence on light for allergen activation.",
+        "A negative pair does not demonstrate the light-dependent delayed reaction, although negative photopatch testing cannot rule out every possible photoallergen."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/photocontact-dermatitis; DermNet https://dermnetnz.org/topics/phototesting",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-006",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A man develops a sharply demarcated dusky plaque on his left thigh several hours after an intermittent analgesic. It resolves leaving brown discoloration. A later exposure causes inflammation at precisely the previous site. Which local cell population explains this recurrence?",
+      "o": [
+        "Persistent epidermal CD8-positive memory T cells",
+        "Dermal mast cells releasing histamine",
+        "Neutrophils activated by local immune-complex deposition",
+        "IgG-secreting plasma cells targeting desmoglein"
+      ],
+      "a": 0,
+      "x": "Core concept: Fixed drug eruption is a localized adverse drug reaction distinguished by reproducible reactivation at a previously affected location.\nMechanism: Resident epidermal memory cytotoxic T cells persist at the site after healing and react rapidly when the responsible agent is reintroduced.\nWhy correct: The same site, short interval after repeat exposure and subsequent pigmentary change distinguish fixed drug eruption from generalized drug exanthems.\nHigh-yield: Interface injury and basal keratinocyte damage can cause pigment incontinence, accounting for brown discoloration that outlasts the active inflammation.\nExam trap: Localized erythema after medication should not automatically be called urticaria, because urticarial wheals usually disappear rapidly without persistent pigmentation.\nRevision takeaway: Remember the site-specific immune memory explains both repeated localization and the characteristic residual discoloration after inflammation.",
+      "w": [
+        "Mast-cell mediator release is fundamental in many urticarial reactions, which generally produce transient wheals instead of a reproducibly fixed residual patch.",
+        "Immune-complex-associated neutrophilic vessel wall inflammation can occur in cutaneous vasculitis but does not account for a location-specific T-cell memory drug reaction.",
+        "Desmoglein antibodies produce acantholysis in pemphigus; they do not explain repeated solitary dusky plaques associated with intermittent medication exposure."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/fixed-drug-eruption",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-007",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two days after starting an antibiotic, a patient develops fever and numerous tiny sterile nonfollicular pustules on edematous erythema, beginning in body folds. Blood shows neutrophilia. A biopsy reveals intraepidermal pustules with papillary dermal edema and eosinophils. Which diagnosis is best supported?",
+      "o": [
+        "Subcorneal pustular dermatosis",
+        "Generalized pustular psoriasis",
+        "Acute generalized exanthematous pustulosis",
+        "Drug reaction with eosinophilia and systemic symptoms"
+      ],
+      "a": 2,
+      "x": "Core concept: Acute generalized exanthematous pustulosis is an uncommon drug-associated cutaneous eruption characterized by a rapid onset of superficial sterile pustules.\nMechanism: Drug-specific inflammatory pathways recruit neutrophils into the epidermis; dermal edema and eosinophils may accompany this response.\nWhy correct: The sudden eruption soon after antibiotic exposure, flexural onset, neutrophilia and eosinophil-containing biopsy favor AGEP over its competing pustular differential.\nHigh-yield: Lesions usually desquamate as they resolve after removal of the trigger, and some affected individuals have internal organ involvement.\nExam trap: Generalized pustular psoriasis can closely resemble AGEP, so medication chronology, previous psoriasis and histopathology must be interpreted together.\nRevision takeaway: Rapid drug-associated flexural pustules with edema and neutrophilia are a high-yield pattern, not a diagnosis from pustules alone.",
+      "w": [
+        "Subcorneal pustular dermatosis is generally a chronic relapsing disorder with flaccid pustules, not this rapidly evolving febrile antibiotic-associated reaction.",
+        "Generalized pustular psoriasis may produce fever and sterile pustules, but abrupt drug chronology and accompanying dermal eosinophils favor AGEP here.",
+        "DRESS more commonly has a prolonged drug latency, widespread exanthem and systemic abnormalities; the rapid superficial pustular morphology supports AGEP."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/acute-generalised-exanthematous-pustulosis; DermNet https://dermnetnz.org/topics/acute-generalised-exanthematous-pustulosis-pathology",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-008",
+      "s": "Dermatology",
+      "t": "Bacterial, viral and fungal infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A man treats an itchy annular groin plaque with a potent topical corticosteroid. The itching briefly settles, but the eruption extends with less distinct scaling and scattered pustules. Which next investigation best tests the leading explanation?",
+      "o": [
+        "Patch testing to the corticosteroid vehicle",
+        "Tzanck smear from the center of the plaque",
+        "Direct immunofluorescence of perilesional skin",
+        "KOH microscopy of scrapings from the active margin"
+      ],
+      "a": 3,
+      "x": "Core concept: Tinea incognito is a dermatophyte infection whose expected clinical morphology has been altered by immunosuppressive treatment, especially topical steroids.\nMechanism: Suppression of local inflammation reduces itching and characteristic scale without eliminating fungal growth, allowing the infection to spread unnoticed.\nWhy correct: The initial annular lesion and paradoxical expansion despite symptomatic improvement suggest steroid-modified dermatophytosis; active-margin scrapings test for fungal hyphae.\nHigh-yield: Microscopy and fungal culture may assist diagnosis, and if little scale remains, clinicians may obtain samples after stopping topical preparations.\nExam trap: Improvement of itching alone is not evidence that corticosteroid treatment has eradicated the underlying cause of an eruption.\nRevision takeaway: Question a presumed eczema diagnosis when corticosteroids reduce symptoms but the lesion progressively expands or changes shape.",
+      "w": [
+        "Patch testing is useful for allergic contact dermatitis, including possible steroid allergy, but does not directly identify fungal elements within the plaque.",
+        "Tzanck cytology may demonstrate viral cytopathic changes in vesicular herpes infections; it does not provide the appropriate test for dermatophytosis.",
+        "Direct immunofluorescence helps characterize antibody deposition in autoimmune blistering disorders and does not directly confirm steroid-modified dermatophyte infection."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/tinea-incognito; DermNet https://dermnetnz.org/topics/tinea-incognito-pathology",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-009",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Several people in a household develop nocturnal itching. Dermoscopy of a subtle interdigital burrow reveals a small dark triangle at its terminal end. What anatomical structure does the dark triangle represent?",
+      "o": [
+        "A cluster of mite fecal pellets at the entry point",
+        "A dilated capillary loop in inflamed papillary dermis",
+        "The anterior portion of the burrowing mite",
+        "A collection of mite eggs within the burrow"
+      ],
+      "a": 2,
+      "x": "Core concept: Scabies is a transmissible infestation caused by Sarcoptes scabiei, which inhabits and tunnels through the superficial horny skin layer.\nMechanism: The mite and its products elicit immune responses causing intense itch, particularly at night, and lesions may develop away from burrows.\nWhy correct: At dermoscopy the dark triangular structure corresponds to the mite's pigmented anterior region, while its tunnel creates the trailing linear appearance.\nHigh-yield: Recognition of a mite, ova or fecal pellets in material collected from the skin helps confirm scabies; affected close contacts provide further support.\nExam trap: Multiple itchy papules alone are nonspecific, and scratching may obscure the actual thin burrows, especially when the eruption has been treated.\nRevision takeaway: Associate the terminal triangular dermoscopic structure with the mite itself, not an egg or unrelated blood vessel.",
+      "w": [
+        "Mite feces may be found within scrapings or tunnels but do not themselves form the characteristic mite-head triangle on dermoscopy.",
+        "Inflamed skin may have visible vascular structures, yet a terminal triangle associated with a burrow reflects an organism rather than a capillary.",
+        "Eggs occupy the tunnel and may be visualized by microscopy, but the distinctive terminal dark triangle identifies the anterior mite structure."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/scabies",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-010",
+      "s": "Dermatology",
+      "t": "Bacterial, viral and fungal infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A young adult with atopic dermatitis develops fever, malaise and rapidly spreading monomorphic painful vesicles and punched-out erosions over previously eczematous skin. Which pathogen most commonly accounts for this complication?",
+      "o": [
+        "Coxsackievirus A6",
+        "Staphylococcus aureus",
+        "Herpes simplex virus",
+        "Varicella-zoster virus"
+      ],
+      "a": 2,
+      "x": "Core concept: Eczema herpeticum is a disseminated cutaneous herpes infection occurring particularly in people with an underlying impaired skin barrier.\nMechanism: Barrier disruption in eczema facilitates widespread viral infection of epidermal cells, producing vesicles that rupture and leave characteristically uniform erosions.\nWhy correct: Fever, pain and numerous similarly shaped punched-out erosions within pre-existing eczema are a strong diagnostic combination supporting herpes simplex infection.\nHigh-yield: Prompt recognition matters because disease can be severe; PCR testing of a fresh lesion can establish the viral diagnosis when necessary.\nExam trap: Secondary bacterial infection may accompany eczema herpeticum, and an impetiginized appearance should not obscure the underlying systemic herpetic eruption.\nRevision takeaway: Suspect disseminated herpes when eczema abruptly becomes painful, vesicular and associated with systemic illness rather than simply more pruritic.",
+      "w": [
+        "Coxsackievirus A6 can cause eczema coxsackium, a competing vesicular diagnosis, but herpes simplex is the usual organism in eczema herpeticum.",
+        "Staphylococci may complicate eczema and produce crusting, but they do not explain the typical uniform punched-out erosions of disseminated herpes.",
+        "Varicella-zoster virus produces chickenpox or dermatomal zoster; it is not the predominant cause of eczema herpeticum in atopic skin."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/eczema-herpeticum",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-011",
+      "s": "Dermatology",
+      "t": "Cutaneous malignancy",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A biopsy from a slowly enlarging pearly cheek papule shows islands of basaloid cells. The peripheral nuclei are radially aligned, spaces separate the nests from a mucin-rich stroma, and mitotic figures are present. Which diagnosis is best supported?",
+      "o": [
+        "Nodular basal cell carcinoma",
+        "Sebaceous carcinoma",
+        "Basaloid squamous cell carcinoma",
+        "Trichoepithelioma"
+      ],
+      "a": 0,
+      "x": "Core concept: Basal cell carcinoma is a keratinocytic malignancy that frequently affects sun-exposed skin and can produce considerable local destruction.\nMechanism: Tumor cells differentiate toward a basaloid phenotype; their architecture and interaction with surrounding stroma produce characteristic nest formation and retraction spaces.\nWhy correct: The pearly lesion accompanied by peripheral nuclear palisading and clefting from a mucin-rich stroma strongly supports nodular basal cell carcinoma.\nHigh-yield: Basaloid tumors are not all identical; correlation of morphology, stromal characteristics and ancillary stains helps distinguish histologically similar follicular tumors.\nExam trap: Peripheral palisading alone is not absolutely specific for basal cell carcinoma, because some benign follicular neoplasms have overlapping histologic appearances.\nRevision takeaway: Use the combination of basaloid nests, their peripheral arrangement and stromal retraction rather than relying on one isolated feature.",
+      "w": [
+        "Sebaceous carcinoma often demonstrates atypical cells with vacuolated lipid-rich cytoplasm; the described palisading and mucinous clefting support basal cell carcinoma.",
+        "Basaloid squamous carcinoma may show primitive epithelial cells but squamous maturation or other supportive features are usually needed to establish that diagnosis.",
+        "Trichoepithelioma is a benign follicular tumor that may show basaloid nests but characteristically has specialized follicular stroma and horn cysts."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/basal-cell-carcinoma-pathology; DermNet https://dermnetnz.org/topics/squamous-cell-carcinoma-pathology",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-012",
+      "s": "Dermatology",
+      "t": "Cutaneous malignancy",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A pale indurated scar-like plaque on the nasal ala has no history of injury. Biopsy demonstrates narrow irregular cords of basaloid cells infiltrating dense fibrous stroma beyond the visible edge. Which procedure most directly addresses that growth pattern by evaluating the peripheral and deep margins during removal?",
+      "o": [
+        "Superficial shave removal",
+        "Mohs micrographic surgery",
+        "Curettage with electrodesiccation",
+        "Conventional excision with representative bread-loaf sections"
+      ],
+      "a": 1,
+      "x": "Core concept: Morpheaform basal cell carcinoma is an infiltrative subtype that can clinically resemble a scar and extend beyond the apparent lesion.\nMechanism: Inconspicuous cords of malignant epithelial cells traverse fibrotic stroma, producing ill-defined boundaries and increasing the chance of residual tumor after removal.\nWhy correct: The nasal location, poorly circumscribed clinical plaque and infiltrative histology make comprehensive intraoperative assessment of peripheral and deep margins particularly valuable.\nHigh-yield: Mohs surgery examines mapped margins in staged tissue removal, enabling further targeted removal where residual tumor remains while conserving uninvolved skin.\nExam trap: Minimal surface change can underestimate the extent of infiltrative carcinoma; a small visible scar-like plaque need not mean a superficial tumor.\nRevision takeaway: Recognize aggressive architecture and hidden margins as distinct considerations from tumor diameter when selecting a margin-controlled surgical technique.",
+      "w": [
+        "Shave removal samples or removes superficial tissue but cannot reliably encompass deep infiltrative cords and lacks comprehensive margin assessment during removal.",
+        "Curettage with electrodesiccation may suit selected low-risk tumors but does not provide mapped microscopic evaluation of peripheral and deep tumor margins.",
+        "Conventional bread-loaf histology samples representative vertical slices rather than comprehensively displaying the mapped entire peripheral and deep margin intraoperatively."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/basal-cell-carcinoma-pathology; DermNet https://dermnetnz.org/topics/mohs-micrographic-surgery",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-013",
+      "s": "Dermatology",
+      "t": "Cutaneous malignancy",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A kidney transplant recipient has a small invasive cutaneous squamous cell carcinoma. Four features are recorded in the pathology report. Which feature is most directly associated with aggressive local spread along anatomical structures and high-risk behavior?",
+      "o": [
+        "Compact laminated keratin pearls",
+        "Marked solar elastosis in adjacent uninvolved dermis",
+        "Tumor cells tracking within a nerve sheath",
+        "Well-developed intercellular epithelial bridges"
+      ],
+      "a": 2,
+      "x": "Core concept: Cutaneous squamous cell carcinoma is a malignant keratinocytic tumor whose metastatic and recurrence risks vary substantially with clinical and histological features.\nMechanism: Perineural invasion describes tumor extension along a nerve sheath, creating a potential route of spread beyond the clinically visible tumor.\nWhy correct: The finding of malignant cells within a nerve sheath is an adverse prognostic feature and carries particular concern in an immunosuppressed recipient.\nHigh-yield: Other adverse features include substantial depth, poor differentiation, certain anatomical sites and immunosuppression; small diameter alone does not eliminate risk.\nExam trap: Keratin pearls and intercellular bridges show squamous differentiation, but these features do not themselves demonstrate dangerous spread along nerves.\nRevision takeaway: Read the invasive interface and perineural or lymphovascular status separately from the degree of keratin formation in a squamous tumor.",
+      "w": [
+        "Keratin pearls indicate squamous maturation and may accompany well-differentiated carcinoma; they do not demonstrate tumor extension along an anatomical conduit.",
+        "Solar elastosis reflects chronic ultraviolet exposure and contributes background risk; it is not evidence of the tumor tracking beyond its visible border.",
+        "Intercellular bridges reflect keratinocyte differentiation and help identify squamous lineage but are not equivalent to invasion of a nerve sheath."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/cutaneous-squamous-cell-carcinoma; DermNet https://dermnetnz.org/topics/squamous-cell-carcinoma-pathology",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-014",
+      "s": "Dermatology",
+      "t": "Cutaneous malignancy",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A persistent scaly erythematous plaque is biopsied. Atypical mitotic keratinocytes occupy nearly the entire epidermis; the basement membrane remains intact without tumor in the dermis. Which diagnostic category fits best?",
+      "o": [
+        "Invasive well-differentiated squamous cell carcinoma",
+        "Superficial basal cell carcinoma",
+        "Squamous cell carcinoma in situ",
+        "Melanoma in situ"
+      ],
+      "a": 2,
+      "x": "Core concept: Bowen disease is cutaneous squamous cell carcinoma in situ, an intraepidermal malignant keratinocyte proliferation confined without stromal invasion.\nMechanism: Neoplastic keratinocytes disrupt normal epidermal maturation, causing architectural disorder, nuclear atypia and mitoses at levels above the basal layer.\nWhy correct: The described widespread keratinocyte atypia throughout the epidermis with an intact boundary to the dermis supports carcinoma in situ.\nHigh-yield: Lesions may resemble several inflammatory scaly plaques; persistence and failure to match expected clinical behavior can warrant histologic characterization.\nExam trap: Invasion is an anatomical distinction, not simply a measure of atypia severity, and requires malignant epithelial cells extending into dermal stroma.\nRevision takeaway: Full-thickness keratinocyte atypia without dermal invasion is the characteristic distinction between Bowen disease and invasive squamous carcinoma.",
+      "w": [
+        "Invasive squamous carcinoma requires tumor extension through the epidermal basement membrane into the dermis; the specimen specifically lacks that finding.",
+        "Superficial basal cell carcinoma consists of basaloid buds attached to the epidermis, not widespread atypical keratinocytes disrupting its full thickness.",
+        "Melanoma in situ instead consists of atypical melanocytes confined to the epidermal compartment and is not a disorder of keratinocyte maturation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/squamous-cell-carcinoma-in-situ-pathology; DermNet https://dermnetnz.org/topics/intraepidermal-squamous-cell-carcinoma; DermNet https://dermnetnz.org/cme/dermatopathology/cutaneous-tumours",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-015",
+      "s": "Dermatology",
+      "t": "Cutaneous malignancy",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An elderly outdoor worker has multiple rough gritty macules on a balding scalp. Over several weeks, one lesion becomes tender, indurated, and grows into a small nodular focus. Which diagnosis must now be specifically excluded by an adequately deep biopsy?",
+      "o": [
+        "Hypertrophic actinic keratosis",
+        "Invasive squamous cell carcinoma",
+        "Bowenoid actinic keratosis",
+        "Irritated seborrhoeic keratosis"
+      ],
+      "a": 1,
+      "x": "Core concept: Actinic keratoses reflect ultraviolet-induced atypical keratinocyte growth in chronically sun-exposed skin and may precede cutaneous squamous cell carcinoma.\nMechanism: Accumulated ultraviolet damage generates abnormal epidermal clones within a broader field of photodamaged skin; some lesions subsequently become invasive tumors.\nWhy correct: The evolution from a gritty macule into a thick tender growing nodule raises concern that the atypical keratinocytes have invaded dermis.\nHigh-yield: Invasion is confirmed histologically by malignant keratinocytes extending into the dermal compartment; a sufficiently deep biopsy helps establish whether this has occurred.\nExam trap: Hypertrophic actinic keratosis and carcinoma in situ can resemble early invasive disease, so the distinction cannot safely be made on visible keratin alone.\nRevision takeaway: Among changing actinic lesions, progressive induration, nodularity and tenderness are clinical cues to specifically exclude invasive squamous cell carcinoma.",
+      "w": [
+        "Hypertrophic actinic keratosis can produce considerable surface keratin and thickness; clinically, progressive tender induration still requires exclusion of invasive carcinoma.",
+        "Bowenoid actinic keratosis has severe intraepidermal atypia and is a competing diagnosis, but excluding deeper invasive growth is the critical priority.",
+        "An irritated seborrhoeic keratosis may be tender and hyperkeratotic, but a changing lesion in a field of actinic keratoses raises concern for invasive squamous carcinoma."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/actinic-keratosis; DermNet https://dermnetnz.org/topics/cutaneous-squamous-cell-carcinoma",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-016",
+      "s": "Dermatology",
+      "t": "Cutaneous malignancy",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A rapidly enlarging firm blue-black nodule was not preceded by a broad pigmented patch. Histology demonstrates a cohesive dermal mass of malignant melanocytes with little lateral epidermal spread beyond it. Which melanoma subtype best matches this growth pattern?",
+      "o": [
+        "Lentigo maligna melanoma",
+        "Nodular melanoma",
+        "Superficial spreading melanoma",
+        "Acral lentiginous melanoma"
+      ],
+      "a": 1,
+      "x": "Core concept: Nodular melanoma is a malignant melanocytic neoplasm characterized clinically by an enlarging nodular lesion and histologically by prominent vertical growth.\nMechanism: The tumor develops a dermal mass with relatively limited surrounding radial epidermal extension, allowing appreciable depth even without a wide lesion.\nWhy correct: The rapid enlargement and dermal-dominant architecture with negligible lateral growth are characteristic of the nodular subtype rather than the lentiginous or superficial spreading patterns.\nHigh-yield: Clinical attention to an elevated firm growing lesion is helpful because a melanoma nodule may not display the conventional asymmetric flat-patch features.\nExam trap: A symmetric surface shape or uniform dark color does not reliably exclude nodular melanoma; its growth kinetics and tissue architecture are important.\nRevision takeaway: Recognize the discordance of small surface area with potentially substantial depth in melanomas dominated by vertical proliferation.",
+      "w": [
+        "Lentigo maligna melanoma develops against a lentiginous in situ component commonly involving sun-damaged facial skin rather than an isolated nodular pattern.",
+        "Superficial spreading melanoma typically shows a conspicuous radial intraepidermal component extending beyond the invasive focus, unlike this dermal-dominant architecture.",
+        "Acral lentiginous melanoma develops in acral locations and typically features a lentiginous epidermal component, which is not the defining architecture described here."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/melanoma-pathology; DermNet https://dermnetnz.org/topics/nodular-melanoma",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-017",
+      "s": "Dermatology",
+      "t": "Cutaneous malignancy",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 73-year-old with extensive facial photodamage has a slowly enlarging irregular tan-brown macule on the cheek. Dermoscopy shows asymmetrically pigmented follicular openings and gray rhomboidal structures. Histology reveals atypical melanocytes along the epidermal junction and extending down follicular epithelium without dermal invasion. Which diagnosis is most likely?",
+      "o": [
+        "Lentigo maligna",
+        "Lichen planus-like keratosis",
+        "Pigmented actinic keratosis",
+        "Solar lentigo"
+      ],
+      "a": 0,
+      "x": "Core concept: Lentigo maligna is a melanoma in situ occurring predominantly on chronically sun-damaged skin, classically affecting the head and neck.\nMechanism: Atypical melanocytes proliferate along the epidermal junction and can extend along adnexal epithelium, helping produce irregular perifollicular pigmentation on dermoscopy.\nWhy correct: The slow enlargement, facial dermoscopic findings and atypical junctional melanocytes tracking along follicles with no dermal invasion establish lentigo maligna.\nHigh-yield: Histology establishes whether the process remains in situ or has developed invasive lentigo maligna melanoma; clinical and dermoscopic signs alone cannot determine invasion.\nExam trap: Pigmented actinic keratosis can overlap substantially on dermoscopy, so suspicious lesions require clinicopathologic correlation rather than diagnosis from one sign.\nRevision takeaway: Relate irregular follicular pigmentation on a photodamaged face to lentiginous melanocytic growth and interpret invasion as a separate histologic finding.",
+      "w": [
+        "Lichen planus-like keratosis may display gray granularity from regression, but it does not produce the described atypical junctional and follicular melanocytic proliferation.",
+        "Pigmented actinic keratosis may share gray perifollicular findings, but the atypical melanocytic proliferation rather than keratinocyte atypia distinguishes this lesion.",
+        "Solar lentigo is a benign photodamage-associated macule; atypical melanocytes extensively involving the epidermal junction and follicular epithelium instead indicate a melanocytic neoplasm."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/lentigo-maligna-and-lentigo-maligna-melanoma-dermoscopy; DermNet https://dermnetnz.org/topics/melanoma-pathology",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-018",
+      "s": "Dermatology",
+      "t": "Cutaneous malignancy",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An irregular brown-black macule on the plantar sole has enlarged over several months. Dermoscopy shows preferential pigmentation along dermatoglyphic ridges. Which finding in an otherwise similar lesion would most strongly favor a benign acral melanocytic nevus?",
+      "o": [
+        "Irregular multicolor parallel ridge pigmentation",
+        "Diffuse pigmentation disregarding ridge and furrow anatomy",
+        "Asymmetric irregular blotches across ridges and furrows",
+        "Regular pigmentation confined predominantly to parallel furrows"
+      ],
+      "a": 3,
+      "x": "Core concept: Acral melanocytic lesions occur on glabrous skin where dermatoglyphics create recognizable parallel ridge and furrow arrangements on surface examination.\nMechanism: Pigmented melanocytes can cluster differently within the specialized epidermal architecture, producing dermoscopic patterns that correlate with the underlying localization of pigment.\nWhy correct: Regular parallel furrow pigmentation is a classical benign acral nevus pattern and is more reassuring than asymmetric pigmentation over ridges.\nHigh-yield: Melanoma may show several patterns, including irregular diffuse pigmentation; the parallel ridge sign is concerning but not present in every acral melanoma.\nExam trap: Distribution of pigment is more useful than mere darkness, and a suspicious changing lesion cannot be excluded by one isolated benign-looking structure.\nRevision takeaway: On acral skin, interpret symmetric furrow pigmentation as generally reassuring and asymmetric ridge pigmentation as an important warning clue.",
+      "w": [
+        "An irregular multicolor parallel ridge pattern is a concerning feature of acral melanoma, not a characteristic indicator of a benign nevus.",
+        "Diffuse irregular pigment crossing anatomical ridges and furrows is suspicious because the lesion disregards the normal patterned structure of acral skin.",
+        "Asymmetric irregular blotches suggest disordered melanocytic architecture rather than the regular localization of pigment expected in many benign acral nevi."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/acral-lentiginous-melanoma-dermoscopy",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-019",
+      "s": "Dermatology",
+      "t": "Cutaneous malignancy",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An elderly immunosuppressed patient has a painless rapidly growing red-violet nodule on a sun-exposed forearm. Histology shows dermal small blue cells with nuclear molding and numerous mitoses. Which immunohistochemical profile most strongly favors a primary cutaneous Merkel cell carcinoma over pulmonary small-cell carcinoma metastatic to skin?",
+      "o": [
+        "Perinuclear dot-like CK20 positivity with TTF-1 negativity",
+        "CK20 negative with nuclear TTF-1 positivity",
+        "CD45 positivity with CD3 positivity",
+        "Diffuse SOX10 positivity with Melan-A positivity"
+      ],
+      "a": 0,
+      "x": "Core concept: Merkel cell carcinoma is an aggressive cutaneous neuroendocrine malignancy often arising in older individuals, including those with immunosuppression.\nMechanism: The densely cellular tumor is composed of proliferative neuroendocrine cells, frequently with brisk mitotic activity and a high nuclear-to-cytoplasmic ratio.\nWhy correct: The dot-like pattern of CK20 staining and absence of TTF-1 support the usual immunophenotype of Merkel cell carcinoma rather than metastatic pulmonary small-cell carcinoma.\nHigh-yield: Neuroendocrine stains such as synaptophysin may be positive in both diseases, so interpretation requires additional lineage markers and clinical assessment.\nExam trap: Neither CK20 nor TTF-1 is perfectly sensitive or specific in isolation; occasional atypical profiles occur and panel interpretation is necessary.\nRevision takeaway: Use the complementary CK20 and TTF-1 pattern to distinguish morphologically similar cutaneous and pulmonary neuroendocrine tumors.",
+      "w": [
+        "Pulmonary small-cell carcinoma frequently expresses TTF-1 and usually lacks the characteristic CK20 dot staining; this reversed pattern favors a lung primary.",
+        "CD45 and CD3 support a hematolymphoid and T-cell lineage respectively, pointing towards lymphoma instead of a primary cutaneous neuroendocrine tumor.",
+        "SOX10 and Melan-A identify melanocytic differentiation and would favor melanoma among small round blue cell neoplasms rather than Merkel cell carcinoma."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/merkel-cell-carcinoma-pathology",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    },
+    {
+      "id": "derm-day1-20261229-c-020",
+      "s": "Dermatology",
+      "t": "Cutaneous malignancy",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has persistent scaly patches on covered areas of the trunk that have gradually become infiltrated plaques despite years of eczema-directed therapy. Biopsy shows cerebriform atypical lymphocytes migrating into the epidermis, including small intraepidermal clusters, with little spongiosis. Which diagnosis is most likely?",
+      "o": [
+        "Pityriasis lichenoides chronica",
+        "Lichen planus",
+        "Chronic spongiotic dermatitis",
+        "Mycosis fungoides"
+      ],
+      "a": 3,
+      "x": "Core concept: Mycosis fungoides is a primary cutaneous T-cell lymphoma that can evolve slowly from patches to plaques and eventually tumors.\nMechanism: Neoplastic lymphocytes exhibit epidermal tropism; their migration into the epidermis may produce grouped collections of atypical cells in more established lesions.\nWhy correct: Persistent patches progressing to plaques despite dermatitis therapy, together with cerebriform epidermotropic lymphocytes and scant spongiosis, support mycosis fungoides.\nHigh-yield: Early disease can mimic inflammatory dermatoses both clinically and histologically; diagnosis may require repeated biopsies, immunophenotyping and evaluation of T-cell clonality.\nExam trap: The name does not indicate a fungal infection, and intraepidermal lymphocyte clusters should not be confused with neutrophilic pustules of psoriasis.\nRevision takeaway: Consider cutaneous lymphoma when longstanding atypical dermatitis evolves despite treatment and histology shows disproportionate epidermotropism of atypical lymphocytes.",
+      "w": [
+        "Pityriasis lichenoides chronica typically shows smaller recurrent papules with a different interface reaction; progressing infiltrated plaques with atypical clusters favor lymphoma.",
+        "Lichen planus features junctional inflammation and basal keratinocyte damage rather than malignant-appearing cerebriform lymphocytes disproportionally infiltrating the epidermis.",
+        "Chronic eczema may show epidermal lymphocytes but typically has spongiotic changes and lacks the convincing atypical epidermotropic clusters described here."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original clinical item; medical reference: DermNet https://dermnetnz.org/topics/mycosis-fungoides-pathology",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "OpenAI",
+      "medical_review_status": "pending",
+      "publication_status": "draft",
+      "created_at": "2026-12-29"
+    }
+  ]
+}
