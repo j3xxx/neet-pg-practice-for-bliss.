@@ -4,7 +4,7 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 5551,
+  "draft_candidates": 5918,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
@@ -17,6 +17,46 @@
       "medical_review_status": "pending",
       "path": "question-bank/batches/draft-dermatology-day1-hard-20261229.json",
       "question_count": 60
+    },
+    {
+      "batch_id": "draft-dermatology-pdf-expansion-20261229-01",
+      "subject": "Dermatology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-dermatology-pdf-expansion-20261229-01.json",
+      "question_count": 98
+    },
+    {
+      "batch_id": "draft-dermatology-pdf-expansion-20261229-02",
+      "subject": "Dermatology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-dermatology-pdf-expansion-20261229-02.json",
+      "question_count": 93
+    },
+    {
+      "batch_id": "draft-dermatology-pdf-expansion-20261229-03",
+      "subject": "Dermatology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-dermatology-pdf-expansion-20261229-03.json",
+      "question_count": 94
+    },
+    {
+      "batch_id": "draft-dermatology-pdf-expansion-20261229-04",
+      "subject": "Dermatology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-dermatology-pdf-expansion-20261229-04.json",
+      "question_count": 82
     },
     {
       "batch_id": "draft-physiology-renal-hard-20261226",
@@ -1430,7 +1470,7 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 5678,
+  "unique_practice_questions": 6045,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
@@ -1471,4 +1511,3 @@
     }
   ]
 }
-
