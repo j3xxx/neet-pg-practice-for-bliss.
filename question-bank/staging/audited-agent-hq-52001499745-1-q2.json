@@ -1,0 +1,41 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+  "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-2",
+      "decision": "quarantine",
+      "answer_index": 0,
+      "factual_findings": "A is best under exact individual matching and conditional analysis; the stated ±1 year tolerance makes the claim of identical age distributions and absolute non-estimability too strong. Matching alone does not remove confounding; appropriate analysis is needed. B conflates odds ratio with risk difference; C and D are implausible absolute claims. The item does not meet hard-level distractor quality. Preserve original ID and index. Recommended revision: specify exact age matching and conditional logistic regression with pair-specific intercepts, ask which main effect cannot be identified from within-pair contrasts; distinguish effect modification from main effect.",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html",
+          "section": "Matching in Case–Control Studies"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10760465/",
+          "section": "Purpose of Matching in Case-Control Studies"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK126187/",
+          "section": "Important Considerations"
+        }
+      ],
+      "duplicate_scope": "Not cleared: other staged runs, registered and embedded banks not compared.",
+      "unresolved_checks": [
+        "Alternative audit ledger names",
+        "Park and official Indian references",
+        "Cross-bank semantic duplication",
+        "Hard distractor redesign and concept-first explanation"
+      ]
+    }
+  ],
+  "rejected_ids": [
+    "agent-hq-52001499745-1-2"
+  ]
+}
