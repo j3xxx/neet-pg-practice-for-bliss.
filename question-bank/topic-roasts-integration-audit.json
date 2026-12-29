@@ -1,0 +1,1115 @@
+{
+  "source_branch": "feature/topic-manglish-roasts",
+  "sources": [
+    "topic-roasts-draft.json",
+    "topic-roasts-chatgpt-002.json",
+    "topic-roasts-chatgpt-003.json",
+    "topic-roasts-chatgpt-004.json",
+    "topic-roasts-claude-001-007.json"
+  ],
+  "screening": "AI screening for tone and potentially misleading clinical claims; not medical approval; withheld source text remains on source branch.",
+  "stats": {
+    "newLines": 1005,
+    "chapterLines": 711,
+    "subjectNew": 294,
+    "coveredChapters": 177,
+    "globalUnique": 1617,
+    "withheld": 131,
+    "duplicates": 0
+  },
+  "excluded": [
+    {
+      "id": null,
+      "text": "Cadaver vare correct option kaanichu tharum."
+    },
+    {
+      "id": "chatgpt-roast-0260"
+    },
+    {
+      "id": "chatgpt-roast-0315"
+    },
+    {
+      "id": "claude-roast-0004"
+    },
+    {
+      "id": "claude-roast-0032"
+    },
+    {
+      "id": "claude-roast-0035"
+    },
+    {
+      "id": "claude-roast-0049"
+    },
+    {
+      "id": "claude-roast-0051"
+    },
+    {
+      "id": "claude-roast-0055"
+    },
+    {
+      "id": "claude-roast-0056"
+    },
+    {
+      "id": "claude-roast-0057"
+    },
+    {
+      "id": "claude-roast-0058"
+    },
+    {
+      "id": "claude-roast-0062"
+    },
+    {
+      "id": "claude-roast-0070"
+    },
+    {
+      "id": "claude-roast-0074"
+    },
+    {
+      "id": "claude-roast-0077"
+    },
+    {
+      "id": "claude-roast-0082"
+    },
+    {
+      "id": "claude-roast-0090"
+    },
+    {
+      "id": "claude-roast-0094"
+    },
+    {
+      "id": "claude-roast-0099"
+    },
+    {
+      "id": "claude-roast-0103"
+    },
+    {
+      "id": "claude-roast-0108"
+    },
+    {
+      "id": "claude-roast-0131"
+    },
+    {
+      "id": "claude-roast-0135"
+    },
+    {
+      "id": "claude-roast-0136"
+    },
+    {
+      "id": "claude-roast-0138"
+    },
+    {
+      "id": "claude-roast-0143"
+    },
+    {
+      "id": "claude-roast-0159"
+    },
+    {
+      "id": "claude-roast-0160"
+    },
+    {
+      "id": "claude-roast-0167"
+    },
+    {
+      "id": "claude-roast-0168"
+    },
+    {
+      "id": "claude-roast-0171"
+    },
+    {
+      "id": "claude-roast-0184"
+    },
+    {
+      "id": "claude-roast-0185"
+    },
+    {
+      "id": "claude-roast-0188"
+    },
+    {
+      "id": "claude-roast-0194"
+    },
+    {
+      "id": "claude-roast-0198"
+    },
+    {
+      "id": "claude-roast-0201"
+    },
+    {
+      "id": "claude-roast-0205"
+    },
+    {
+      "id": "claude-roast-0213"
+    },
+    {
+      "id": "claude-roast-0214"
+    },
+    {
+      "id": "claude-roast-0219"
+    },
+    {
+      "id": "claude-roast-0225"
+    },
+    {
+      "id": "claude-roast-0236"
+    },
+    {
+      "id": "claude-roast-0241"
+    },
+    {
+      "id": "claude-roast-0257"
+    },
+    {
+      "id": "claude-roast-0263"
+    },
+    {
+      "id": "claude-roast-0267"
+    },
+    {
+      "id": "claude-roast-0268"
+    },
+    {
+      "id": "claude-roast-0272"
+    },
+    {
+      "id": "claude-roast-0275"
+    },
+    {
+      "id": "claude-roast-0280"
+    },
+    {
+      "id": "claude-roast-0281"
+    },
+    {
+      "id": "claude-roast-0284"
+    },
+    {
+      "id": "claude-roast-0285"
+    },
+    {
+      "id": "claude-roast-0296"
+    },
+    {
+      "id": "claude-roast-0302"
+    },
+    {
+      "id": "claude-roast-0313"
+    },
+    {
+      "id": "claude-roast-0314"
+    },
+    {
+      "id": "claude-roast-0315"
+    },
+    {
+      "id": "claude-roast-0322"
+    },
+    {
+      "id": "claude-roast-0326"
+    },
+    {
+      "id": "claude-roast-0332"
+    },
+    {
+      "id": "claude-roast-0337"
+    },
+    {
+      "id": "claude-roast-0344"
+    },
+    {
+      "id": "claude-roast-0353"
+    },
+    {
+      "id": "claude-roast-0369"
+    },
+    {
+      "id": "claude-roast-0377"
+    },
+    {
+      "id": "claude-roast-0386"
+    },
+    {
+      "id": "claude-roast-0395"
+    },
+    {
+      "id": "claude-roast-0409"
+    },
+    {
+      "id": "claude-roast-0410"
+    },
+    {
+      "id": "claude-roast-0411"
+    },
+    {
+      "id": "claude-roast-0417"
+    },
+    {
+      "id": "claude-roast-0419"
+    },
+    {
+      "id": "claude-roast-0438"
+    },
+    {
+      "id": "claude-roast-0447"
+    },
+    {
+      "id": "claude-roast-0451"
+    },
+    {
+      "id": "claude-roast-0456"
+    },
+    {
+      "id": "claude-roast-0457"
+    },
+    {
+      "id": "claude-roast-0469"
+    },
+    {
+      "id": "claude-roast-0473"
+    },
+    {
+      "id": "claude-roast-0475"
+    },
+    {
+      "id": "claude-roast-0476"
+    },
+    {
+      "id": "claude-roast-0479"
+    },
+    {
+      "id": "claude-roast-0481"
+    },
+    {
+      "id": "claude-roast-0485"
+    },
+    {
+      "id": "claude-roast-0487"
+    },
+    {
+      "id": "claude-roast-0488"
+    },
+    {
+      "id": "claude-roast-0493"
+    },
+    {
+      "id": "claude-roast-0522"
+    },
+    {
+      "id": "claude-roast-0526"
+    },
+    {
+      "id": "claude-roast-0531"
+    },
+    {
+      "id": "claude-roast-0542"
+    },
+    {
+      "id": "claude-roast-0543"
+    },
+    {
+      "id": "claude-roast-0548"
+    },
+    {
+      "id": "claude-roast-0549"
+    },
+    {
+      "id": "claude-roast-0551"
+    },
+    {
+      "id": "claude-roast-0552"
+    },
+    {
+      "id": "claude-roast-0556"
+    },
+    {
+      "id": "claude-roast-0557"
+    },
+    {
+      "id": "claude-roast-0559"
+    },
+    {
+      "id": "claude-roast-0561"
+    },
+    {
+      "id": "claude-roast-0563"
+    },
+    {
+      "id": "claude-roast-0570"
+    },
+    {
+      "id": "claude-roast-0575"
+    },
+    {
+      "id": "claude-roast-0576"
+    },
+    {
+      "id": "claude-roast-0580"
+    },
+    {
+      "id": "claude-roast-0583"
+    },
+    {
+      "id": "claude-roast-0587"
+    },
+    {
+      "id": "claude-roast-0594"
+    },
+    {
+      "id": "claude-roast-0596"
+    },
+    {
+      "id": "claude-roast-0597"
+    },
+    {
+      "id": "claude-roast-0598"
+    },
+    {
+      "id": "claude-roast-0599"
+    },
+    {
+      "id": "claude-roast-0610"
+    },
+    {
+      "id": "claude-roast-0611"
+    },
+    {
+      "id": "claude-roast-0614"
+    },
+    {
+      "id": "claude-roast-0619"
+    },
+    {
+      "id": "claude-roast-0624"
+    },
+    {
+      "id": "claude-roast-0629"
+    },
+    {
+      "id": "claude-roast-0631"
+    },
+    {
+      "id": "claude-roast-0634"
+    },
+    {
+      "id": "claude-roast-0642"
+    },
+    {
+      "id": "claude-roast-0656"
+    },
+    {
+      "id": "claude-roast-0659"
+    },
+    {
+      "id": "claude-roast-0668"
+    },
+    {
+      "id": "claude-roast-0679"
+    },
+    {
+      "id": "claude-roast-0683"
+    },
+    {
+      "id": "claude-roast-0684"
+    },
+    {
+      "id": "claude-roast-0691"
+    }
+  ],
+  "duplicates": [],
+  "new_gap_rows": [
+    {
+      "id": "chatgpt-roast-gap-001",
+      "subject": "Medicine",
+      "topic": "Respiratory medicine",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Spirometry graph nokkiyappo correct optioninu oru breath edukkaan polum time koduthillallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-002",
+      "subject": "Medicine",
+      "topic": "Gastroenterology and hepatology",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Ee distractor kandittu liver enzymes alla, ente eyebrows aanu raise aayathu."
+    },
+    {
+      "id": "chatgpt-roast-gap-003",
+      "subject": "Medicine",
+      "topic": "Nephrology and electrolyte disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Electrolytes balansil aakan nokkiyappo answer selection balance poyallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-004",
+      "subject": "Medicine",
+      "topic": "Endocrinology and metabolism",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Hormone pathway full traffic signal aanu; aa option wrong junctionil thirinjallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-005",
+      "subject": "Medicine",
+      "topic": "Neurology",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Neurology stemil clue undayirunnu; distractor shortcut vazhi vannu seat pidichallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-006",
+      "subject": "Medicine",
+      "topic": "Infectious diseases",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Infection history thappi thappi vannappol distractor guest appearance koduthallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-007",
+      "subject": "Medicine",
+      "topic": "Rheumatology and immunology",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Autoantibody panelile markerinekkal distractorinu publicity aayallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-008",
+      "subject": "Medicine",
+      "topic": "Hematology and oncology",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Peripheral smearil clue ready aanu; option mathram vere slideil poyi."
+    },
+    {
+      "id": "chatgpt-roast-gap-009",
+      "subject": "Medicine",
+      "topic": "Emergency and critical care",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Triage cheythappo correct clue waitlistil poyallo, ponnu."
+    },
+    {
+      "id": "chatgpt-roast-gap-010",
+      "subject": "Medicine",
+      "topic": "Dermatologic and multisystem medicine",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Systemic clues ellam koodi vannu; distractor mathram solo performance aayirunnu."
+    },
+    {
+      "id": "chatgpt-roast-gap-011",
+      "subject": "Surgery",
+      "topic": "General principles and perioperative care",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Surgical time-out edukkam; wrong option theatre listil engane vannu?"
+    },
+    {
+      "id": "chatgpt-roast-gap-012",
+      "subject": "Surgery",
+      "topic": "Wound healing and surgical infections",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Ee guessinte reasoninginu oru dressing change mathram porallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-013",
+      "subject": "Surgery",
+      "topic": "Trauma and shock",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "ABCDE stem nokkiyittu distractor Z vazhi vannallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-014",
+      "subject": "Surgery",
+      "topic": "Gastrointestinal surgery",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Anastomosis padikkunnathinidayil clue-answer connection miss aayallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-015",
+      "subject": "Surgery",
+      "topic": "Hepatobiliary and pancreatic surgery",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Biliary tree route map undo? Aa option vere branchil kayari."
+    },
+    {
+      "id": "chatgpt-roast-gap-016",
+      "subject": "Surgery",
+      "topic": "Breast and endocrine surgery",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Surgical workup listil distractor oru surprise uninvited entry."
+    },
+    {
+      "id": "chatgpt-roast-gap-017",
+      "subject": "Surgery",
+      "topic": "Vascular surgery",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Vascular map follow cheythappol aa guess exit eduthu poyi."
+    },
+    {
+      "id": "chatgpt-roast-gap-018",
+      "subject": "Surgery",
+      "topic": "Urology",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Urology stemile clues flow cheythu; aa option vere route eduthallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-019",
+      "subject": "Surgery",
+      "topic": "Neurosurgery and thoracic surgery",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Theatre light on aanu; distractor mathram spotlight moshtichu."
+    },
+    {
+      "id": "chatgpt-roast-gap-020",
+      "subject": "Surgery",
+      "topic": "Transplantation and surgical oncology",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Compatibility checkil ee optioninu approval stamp evide?"
+    },
+    {
+      "id": "chatgpt-roast-gap-021",
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Maternal physiology and antenatal care",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Antenatal chartil clue appointment eduthirunnu; distractor walk-in aayi vannallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-022",
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Normal labour and mechanism of delivery",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Partograph nokkiyappo optioninte journey vere chartil aayipoyi."
+    },
+    {
+      "id": "chatgpt-roast-gap-023",
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Obstetric complications and emergencies",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Obstetric case clue first priority aayirunnu; distractor queue cut cheythallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-024",
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Hypertensive disorders and medical disorders in pregnancy",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "BP chartile numbers kandittu distractor extra drama create cheythu."
+    },
+    {
+      "id": "chatgpt-roast-gap-025",
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Postpartum care and haemorrhage",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Postpartum case timelineil aa option oru out-of-syllabus cameo."
+    },
+    {
+      "id": "chatgpt-roast-gap-026",
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Contraception and family planning",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Family planning questionile counselling clue distractor cover cheythallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-027",
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Menstrual disorders and infertility",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Cycle calendarile clue nokkiye; aa guess date maari vannu."
+    },
+    {
+      "id": "chatgpt-roast-gap-028",
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Benign gynaecology",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Pelvic scanile clue clear aanu; distractor filter ittu vannallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-029",
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Gynaecological malignancy",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Staging questionil ee optioninu stage pass aar koduthu?"
+    },
+    {
+      "id": "chatgpt-roast-gap-030",
+      "subject": "Obstetrics & Gynaecology",
+      "topic": "Reproductive endocrinology and early pregnancy",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Hormone chartil clues sync aayirunnu; answer mathram shuffle modeil."
+    },
+    {
+      "id": "chatgpt-roast-gap-031",
+      "subject": "Paediatrics",
+      "topic": "Growth and development",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Milestone chartile clue ready; distractor oru extra birthday candle pole vannu."
+    },
+    {
+      "id": "chatgpt-roast-gap-032",
+      "subject": "Paediatrics",
+      "topic": "Neonatology",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Neonatal chartile detail nokkumbol aa option side story paranjallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-033",
+      "subject": "Paediatrics",
+      "topic": "Nutrition and deficiency disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Nutrition stemil evidence full plate aanu; distractor dessert aayi kayari."
+    },
+    {
+      "id": "chatgpt-roast-gap-034",
+      "subject": "Paediatrics",
+      "topic": "Immunisation",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Vaccine scheduleile clue correct appointmentil vannu; option date maari poyi."
+    },
+    {
+      "id": "chatgpt-roast-gap-035",
+      "subject": "Paediatrics",
+      "topic": "Paediatric infections",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Paediatric historyile clue hide and seek kalichilla; distractor mathram champion aayi."
+    },
+    {
+      "id": "chatgpt-roast-gap-036",
+      "subject": "Paediatrics",
+      "topic": "Respiratory and cardiovascular disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Paediatric caseinte heart-lung clues orchestra aayirunnu; option offbeat aayi."
+    },
+    {
+      "id": "chatgpt-roast-gap-037",
+      "subject": "Paediatrics",
+      "topic": "Gastrointestinal and renal disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Fluid chart note kandappol distractor vere calculation konduvannallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-038",
+      "subject": "Paediatrics",
+      "topic": "Neurology and developmental disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Developmental historyile timeline straight aanu; aa answer scenic route eduthu."
+    },
+    {
+      "id": "chatgpt-roast-gap-039",
+      "subject": "Paediatrics",
+      "topic": "Haematology and oncology",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Paediatric blood reportil clue irunnu; guessinu VIP entry kittiyallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-040",
+      "subject": "Paediatrics",
+      "topic": "Paediatric emergencies and genetics",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Pedigree chartile branch count cheythappo distractor family friend pole kayari."
+    },
+    {
+      "id": "chatgpt-roast-gap-041",
+      "subject": "Orthopaedics",
+      "topic": "Basic science and bone healing",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Bone healing stages onnu align cheyyam; ee guessinu extra scaffolding venam."
+    },
+    {
+      "id": "chatgpt-roast-gap-042",
+      "subject": "Orthopaedics",
+      "topic": "Fractures and dislocations",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Fracture film nokkiyittu distractor wrong angleil pose cheythallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-043",
+      "subject": "Orthopaedics",
+      "topic": "Upper limb injuries",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Upper limb anatomy clue kai neetti; answer high-five koduthathu vere optioninu."
+    },
+    {
+      "id": "chatgpt-roast-gap-044",
+      "subject": "Orthopaedics",
+      "topic": "Lower limb injuries",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Lower limb stemil evidence steady aanu; guess shortcutil odippoyi."
+    },
+    {
+      "id": "chatgpt-roast-gap-045",
+      "subject": "Orthopaedics",
+      "topic": "Spine and spinal disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Spine levels count cheythappol aa option vere flooril irangi."
+    },
+    {
+      "id": "chatgpt-roast-gap-046",
+      "subject": "Orthopaedics",
+      "topic": "Bone and soft-tissue tumours",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Bone lesion imageil clue frameil thanne undu; distractor photobomb cheythu."
+    },
+    {
+      "id": "chatgpt-roast-gap-047",
+      "subject": "Orthopaedics",
+      "topic": "Infections and metabolic bone disease",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Lab reportum X-rayum orumichu vannappol aa option thanichu cinema pidichu."
+    },
+    {
+      "id": "chatgpt-roast-gap-048",
+      "subject": "Orthopaedics",
+      "topic": "Arthritis and joint replacement",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Joint questionil aa choiceinu fitting appointment veendum edukkatte."
+    },
+    {
+      "id": "chatgpt-roast-gap-049",
+      "subject": "Orthopaedics",
+      "topic": "Paediatric orthopaedics",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Age clue first rowil irunnu; distractor mathram front bench pidichu."
+    },
+    {
+      "id": "chatgpt-roast-gap-050",
+      "subject": "Orthopaedics",
+      "topic": "Nerve injuries and rehabilitation",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Rehab planinu route map undu; ee guessinu oru GPS koodi vaangam."
+    },
+    {
+      "id": "chatgpt-roast-gap-051",
+      "subject": "Dermatology",
+      "topic": "Basic dermatology and lesion morphology",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Morphology clue zoom cheyyu; distractor portrait modeil blur undakki."
+    },
+    {
+      "id": "chatgpt-roast-gap-052",
+      "subject": "Dermatology",
+      "topic": "Papulosquamous disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Scale pattern nokkumbol aa option costume change cheythallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-053",
+      "subject": "Dermatology",
+      "topic": "Eczema and drug eruptions",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Exposure historyile clue nokkiye; distractor adichu kayariyathu nokku."
+    },
+    {
+      "id": "chatgpt-roast-gap-054",
+      "subject": "Dermatology",
+      "topic": "Autoimmune blistering and connective tissue disease",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Skin biopsy clue ready aayi; distractor report coveril pose cheythu."
+    },
+    {
+      "id": "chatgpt-roast-gap-055",
+      "subject": "Dermatology",
+      "topic": "Bacterial, viral and fungal infections",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Skin specimen identificationil aa optioninu fake visitor badge kittiyallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-056",
+      "subject": "Dermatology",
+      "topic": "Leprosy and tropical dermatoses",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Dermatology caseile history and examination veendum nokkam; distractor vazhi thetti vannu."
+    },
+    {
+      "id": "chatgpt-roast-gap-057",
+      "subject": "Dermatology",
+      "topic": "Pigmentary and hair disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Pigment patternile clue full resolutionil undu; guess mathram colour filter ittu."
+    },
+    {
+      "id": "chatgpt-roast-gap-058",
+      "subject": "Dermatology",
+      "topic": "Sexually transmitted infections",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Clinical timeline and test clue match cheyyam; aa option vere pageil ninnanu."
+    },
+    {
+      "id": "chatgpt-roast-gap-059",
+      "subject": "Dermatology",
+      "topic": "Cutaneous malignancy",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Lesion border clue undayirunnu; distractor frame kadannu vannallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-060",
+      "subject": "Psychiatry",
+      "topic": "Foundations, assessment and classification",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Assessment interviewile answers kelkkan examiner ready; distractor mic pidichallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-061",
+      "subject": "Psychiatry",
+      "topic": "Schizophrenia and psychotic disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Case historyinte evidence follow cheyyam; aa optioninu criteria pass evide?"
+    },
+    {
+      "id": "chatgpt-roast-gap-062",
+      "subject": "Psychiatry",
+      "topic": "Mood disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Episode timeline chartil undu; distractor date maatti vannallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-063",
+      "subject": "Psychiatry",
+      "topic": "Anxiety, OCD and trauma-related disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Criteria listil necessary clue wait cheyyunnu; aa answer skip button amarthi."
+    },
+    {
+      "id": "chatgpt-roast-gap-064",
+      "subject": "Psychiatry",
+      "topic": "Somatic symptom and dissociative disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Clinical narrative first muthal nokkam; guess last pageil ninnu start cheythu."
+    },
+    {
+      "id": "chatgpt-roast-gap-065",
+      "subject": "Psychiatry",
+      "topic": "Substance use disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Caseile duration clue nokkumbol aa option wrong chapter bookmark cheythallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-066",
+      "subject": "Psychiatry",
+      "topic": "Personality and neurodevelopmental disorders",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Longitudinal historyile pattern ready aanu; distractor random cameo kalichu."
+    },
+    {
+      "id": "chatgpt-roast-gap-067",
+      "subject": "Psychiatry",
+      "topic": "Child and geriatric psychiatry",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Age-specific clinical clue spotlightil aanu; distractor stage takeover cheythu."
+    },
+    {
+      "id": "chatgpt-roast-gap-068",
+      "subject": "Psychiatry",
+      "topic": "Psychopharmacology",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Psychopharmacology chartile drug clue align cheyyu; aa option playlist shuffle cheythu."
+    },
+    {
+      "id": "chatgpt-roast-gap-069",
+      "subject": "Psychiatry",
+      "topic": "Psychotherapies and emergencies",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Management questionil order important aanu; guess fast-forward adichallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-070",
+      "subject": "Anaesthesia",
+      "topic": "Pre-anaesthetic assessment and monitoring",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Pre-op checklistil ee distractorinu tick aar ittu?"
+    },
+    {
+      "id": "chatgpt-roast-gap-071",
+      "subject": "Anaesthesia",
+      "topic": "Airway management",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Airway planile clue straight routeil vannu; guessinu diversion board kitti."
+    },
+    {
+      "id": "chatgpt-roast-gap-072",
+      "subject": "Anaesthesia",
+      "topic": "General anaesthesia",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Anaesthesia stemile clue monitoril ready; distractor bell adichu vannallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-073",
+      "subject": "Anaesthesia",
+      "topic": "Regional and local anaesthesia",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Block anatomy onnu trace cheyyam; aa option vere landmark kandu ninnu."
+    },
+    {
+      "id": "chatgpt-roast-gap-074",
+      "subject": "Anaesthesia",
+      "topic": "Fluids, blood and transfusion",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Fluid chartile clue calculate cheythappo answer calculator battery save aakki."
+    },
+    {
+      "id": "chatgpt-roast-gap-075",
+      "subject": "Anaesthesia",
+      "topic": "Pain medicine",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Pain management caseile context full screen aanu; distractor pop-up vannu."
+    },
+    {
+      "id": "chatgpt-roast-gap-076",
+      "subject": "Anaesthesia",
+      "topic": "Critical care and resuscitation",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "ICU monitorile trend nokkiye; aa choice single frameil freeze aayi."
+    },
+    {
+      "id": "chatgpt-roast-gap-077",
+      "subject": "Anaesthesia",
+      "topic": "Anaesthesia for special populations",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Patient-specific detail caseil bold aanu; guess font maatti vaayichallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-078",
+      "subject": "Anaesthesia",
+      "topic": "Complications and patient safety",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Safety checklistil wrong optioninu red pen kondu oru circle idam."
+    },
+    {
+      "id": "chatgpt-roast-gap-079",
+      "subject": "Radiology",
+      "topic": "Imaging physics and radiation safety",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Imaging physics calculationile clue sharp aanu; guess mathram pixelated."
+    },
+    {
+      "id": "chatgpt-roast-gap-080",
+      "subject": "Radiology",
+      "topic": "Chest imaging",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Chest filmile clues nokkiye; distractor silhouette vechu cinema kalichu."
+    },
+    {
+      "id": "chatgpt-roast-gap-081",
+      "subject": "Radiology",
+      "topic": "Abdominal and gastrointestinal imaging",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Abdominal scan slice by slice nokkumbol aa option channel maattiyallo."
+    },
+    {
+      "id": "chatgpt-roast-gap-082",
+      "subject": "Radiology",
+      "topic": "Neuroradiology",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Neuro scanile anatomical landmark visible aanu; answer side mirroril nokki."
+    },
+    {
+      "id": "chatgpt-roast-gap-083",
+      "subject": "Radiology",
+      "topic": "Musculoskeletal imaging",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "MSK filmile alignment nokkumbol distractor vere angleil selfie eduthu."
+    },
+    {
+      "id": "chatgpt-roast-gap-084",
+      "subject": "Radiology",
+      "topic": "Genitourinary and obstetric imaging",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "GU-obstetric imageile measurement nokkiye; guess ruler upside down pidichu."
+    },
+    {
+      "id": "chatgpt-roast-gap-085",
+      "subject": "Radiology",
+      "topic": "Breast and thyroid imaging",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Ultrasoundile lesion features note cheyyam; aa choice backgroundil hero aayi."
+    },
+    {
+      "id": "chatgpt-roast-gap-086",
+      "subject": "Radiology",
+      "topic": "Paediatric imaging",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Paediatric imageil age clue caption pole undu; distractor subtitle maatti."
+    },
+    {
+      "id": "chatgpt-roast-gap-087",
+      "subject": "Radiology",
+      "topic": "Interventional radiology and contrast reactions",
+      "language": "manglish",
+      "scope": "chapter",
+      "text": "Procedure planinte contrast clue screenshotil undu; option filter overdo cheythallo."
+    }
+  ]
+}
