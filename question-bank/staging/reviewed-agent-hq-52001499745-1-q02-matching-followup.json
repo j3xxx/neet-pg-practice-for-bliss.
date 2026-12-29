@@ -1,0 +1,45 @@
+{
+  "kind": "agent-hq-release-qa-followup-v1",
+  "checked_main": "8de1c2041ee02af768686f114dd803b0be70f9c5",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "id": "agent-hq-52001499745-1-2",
+  "source": {
+    "path": "question-bank/staging/agent-hq-52001499745-1.json",
+    "blob": "a5321c9a8b57732fa5112dae5063a94db83724d6"
+  },
+  "audit": {
+    "path": "question-bank/staging/audited-agent-hq-52001499745-1-q2.json",
+    "blob": "4997b849fae931d642176a1b5b857bc57bfd3cda",
+    "disposition": "Existing quarantine remains in force."
+  },
+  "duplicate_followup": {
+    "manifest_blob": "cd443a4a05fd01b7d8ea2b111020f459a0a0a3c5",
+    "embedded_blob": "30c23690363f1dc2df718dc9795013b566740ccf",
+    "scope": "Targeted matching, conditional-logistic and within-pair term scan in registered records, embedded Community Medicine records and four staged Agent HQ runs. Records were compared by learning objective. This is not complete duplicate clearance.",
+    "closest": [
+      {
+        "id": "agent-hq-52000554538-1-3",
+        "blob": "560ac0413574c3b37d6709014cf111e82d9a1d7a",
+        "finding": "Tests overmatching on a causal intermediate, distinct from identifying the main effect of a within-pair constant covariate."
+      },
+      {
+        "id": "agent-hq-52000179940-1-8",
+        "blob": "4b270401d8368663b5932aee930edd2f5e5cfd55",
+        "finding": "Matching is background; the question tests differential detection and selection."
+      }
+    ]
+  },
+  "references": [
+    {
+      "url": "https://www.bmj.com/content/352/bmj.i969",
+      "scope": "Distinguishes matching in the design from control for matching factors in the analysis."
+    },
+    {
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Static/1772106496_prospectus2026.pdf#page=31",
+      "scope": "ICMR-NIE syllabus lists conditional logistic regression for matched pairs. It establishes curriculum relevance and does not establish the identifiability claim."
+    }
+  ],
+  "repair_request": "Supply a separate revised blob and preserve the rejected original. If testing identifiability, require identical age within each pair and explicitly condition on pairs. In a pairwise comparison the age main effect cancels because both members have the same age. A flexible tolerance does not make the same claim valid. Write plausible options about estimable effects under the stated model, add concept-first rationales, and verify the Park edition and section before an independent reviewer screens the revised item."
+}
