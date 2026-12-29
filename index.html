@@ -1174,7 +1174,7 @@ function studyCatStep(state,ok){
 }
 function renderStudyReaction(reaction,correct){
  const r=typeof reaction==="object"&&reaction?reaction:{mood:correct?"pleased":"tease",message:reaction};
- const mood=Object.prototype.hasOwnProperty.call(STUDY_REACTION_DECKS,r.mood)?r.mood:(correct?"pleased":"tease");
+ if(!correct&&!r.message&&!r.label)return "";\n const mood=Object.prototype.hasOwnProperty.call(STUDY_REACTION_DECKS,r.mood)?r.mood:(correct?"pleased":"tease");
  const status=r.label||(r.streak>=2?r.streak+" correct in a row":r.mood==="comeback"?"Comeback mode":"");
  return '<div class="study-inline-reaction reaction-'+mood+'">'+(status?'<span class="study-inline-streak">'+esc(status)+'</span>':'')+'<p>'+esc(r.message||(correct?"Nicely done, Ponnu!":"Read the explanation and try the next one."))+'</p></div>';
 }
@@ -1313,46 +1313,23 @@ function questionReactionClue(q){
  return QUESTION_REACTION_CLUES.find(word=>(" "+stem+" ").includes(word.toLowerCase()))||"";
 }
 function selectQuestionReaction(mood,q,picked,chapter){
- if(!Object.prototype.hasOwnProperty.call(QUESTION_REACTION_TEMPLATES,mood))
-  return selectStudyReaction(mood,q?.s,chapter);
  const pair=questionReactionLabels(q,picked);
- if(!pair)return "";
- // Sensitive cases remain supportive even on a first miss.
- const stem=String(q.q||"").replace(/[\u2018\u2019]/g,"'").toLowerCase();
- if(/\b(?:suicid\w*|sexual assault|sexual offences?|rape|child abuse|self.harm|domestic violence)\b/.test(stem+" "+String(chapter||"").toLowerCase()))mood="rescue";
- const w=pair.wrong,r=pair.right;
- const templates=QUESTION_REACTION_TEMPLATES[mood].map(([id,fn])=>[id,fn(w,r)]);
- const clue=questionReactionClue(q);
- const specific=[],focused=[];
- if(mood==="tease"&&clue){
-  if(clue==="mechanic's hands"&&/^(?:anti[- ]histidyl trna synthetase\s*\(jo[- ]?1\)|anti[- ]jo[- ]?1|jo[- ]?1)$/i.test(pair.rawRight)&&/^anti[- ]type vii collagen$/i.test(pair.rawWrong)){
-   specific.push(["jo1a","Mechanic's hands questionil "+w+" select cheythallo, ponnu — workshop maari poyo? Key: "+r+". 😂"],
-    ["jo1b","Mechanic's hands mention undayirunnu; "+w+" took the spotlight, "+r+" was the keyed answer."]);
-  }
-  focused.push(["c01","“"+clue+"” questionil "+w+"-inu guest appearance; answer key "+r+" aanu."],
-   ["c02","Ponnu, stem-il “"+clue+"” undallo. "+w+" pick cheythu; "+r+" aanu key."],
-   ["c03","“"+clue+"” was in the stem. "+w+" got the click, "+r+" got the mark."]);
- }
- // The same displayed choice pair shares history across questions, even if IDs differ.
- const category="answer-aware-v1:"+questionReactionHash(JSON.stringify([w,r]));
- const recentKey=KEY+":answer-aware-recent-v1";
- let recent=questionReactionRecent.slice();
- try{const stored=JSON.parse(localStorage.getItem(recentKey)||"[]");if(Array.isArray(stored))recent=[...new Set([...recent,...stored.filter(x=>typeof x==="string")])].slice(-8);}catch(_){}
- const all=[...specific,...focused,...templates];
- let line="";
- // Prefer unseen focused jokes first, then avoid recent template patterns.
- for(const tier of [specific,focused,templates].map(t=>t.filter(([id])=>!recent.includes(id))).concat([specific,focused,templates])){
-  if(tier.length)line=takeUnseenReaction(category,tier.map(([,s])=>s));
-  if(line)break;
- }
- if(!line)return ""; // existing neutral message; never silently recycle.
- const id=all.find(([,s])=>s===line)?.[0];
- if(id){
-  recent=[...recent.filter(x=>x!==id),id].slice(-8);
-  questionReactionRecent.splice(0,questionReactionRecent.length,...recent);
-  try{localStorage.setItem(recentKey,JSON.stringify(recent));}catch(_){}
- }
- return line;
+ if(!pair)return selectStudyReaction(mood,q?.s,chapter);
+ const stem=String(q.q||"").toLowerCase();
+ if(mood==="rescue"||/\b(?:suicid\w*|rape|sexual assault|child abuse|self.harm|domestic violence)\b/.test(stem+" "+String(chapter||"").toLowerCase()))return "";
+ const decks={
+ "Anatomy":["Cadaver vare ezhunettu vannu atlas thurakkum ee answer kandaal. 😭","Nerve supply chodichappol parcel vere department-il ethichallo."],
+ "Physiology":["Body homeostasis maintain cheyyunnundu. Ee answer aanu unstable.","Feedback loop vare ee option reject cheythu. 😂"],
+ "Dermatology":["Ee diagnosis kandaal dermatoscope thanne off aavum.","Skin deep question aayirunnu, answer underground poyi. 😭"],
+ "Ophthalmology":["Kanninte question aayittum correct option kandilla alle? 😂","Ee optioninu pinhole test cheythittum improvement illa."],
+ "Pharmacology":["Ee prescription kandaal pharmacist leave edukkum.","Distractorinu therapeutic effect undennu thonnunnu. 😂"],
+ "Psychiatry":["Case vignette aayirunnu ponne, suspense thriller alla."],
+ "ENT":["Correct option vilichittu kelkkaathathu conductive aano sensorineural aano? 😂"]
+ };
+ const special=[];
+ if(/pitted keratolysis|plantar pits|malodorous feet/.test(stem)&&/folate|folic/i.test(pair.rawWrong))special.push("Kaalil bacteria, answer-il folic acid. Bacteriakkum nutrition kodukkan aano plan? 😭");
+ const general=["NEET PG options aanu ponne, lucky draw alla. 😂","Distractorinu ithrem support kittumennu examiner polum karuthiyilla.","Ee option select cheythappol answer key phone silent aakki.","Option kandappol love at first sight aayirunno? 😭","Examiner itta bait-il meen vare ithrem speed-il kerilla.","Ee MCQ-inu oru plot twist vendayirunnu. Nee athum koduthu.","Correct option avide wait cheyyuvaayirunnu. Nee vere route pidichu."];
+ return takeUnseenReaction("roast-v2-specific:"+String(q.id),special)||takeUnseenReaction("roast-v2-subject:"+String(q.s),decks[q.s]||[])||takeUnseenReaction("roast-v2-general",general);
 }
 function answerFeedbackMood(mood,answeredCount,correctCount){
  return mood==="tease"&&answeredCount>=5&&correctCount/answeredCount<0.4?"rescue":mood;
