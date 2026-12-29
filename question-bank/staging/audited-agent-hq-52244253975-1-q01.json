@@ -1,0 +1,38 @@
+{
+  "kind": "independent-audit-handoff",
+  "stage": "independently_screened",
+  "source_path": "question-bank/staging/agent-hq-52244253975-1.json",
+  "input_blob_sha": "4818558b89d979f449e75c64164ee787eea2d7f7",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "rejected_ids": [
+    "agent-hq-52244253975-1-1"
+  ],
+  "decisions": [
+    {
+      "id": "agent-hq-52244253975-1-1",
+      "decision": "quarantine",
+      "answer_index": 2,
+      "factual_findings": "The postpartum hemorrhage, shock, amenorrhea and multiple axis abnormalities support postpartum hypopituitarism. The stem's nulliparous description lacks context about the previous pregnancy and delivery. A blunted prolactin response to metoclopramide has been described in Sheehan syndrome, but it assesses one axis and cannot confirm complete anterior pituitary necrosis or by itself distinguish the competing etiologies posed. The TRH option can also be consistent with impaired pituitary reserve. Sheehan syndrome can cause partial or extensive hypopituitarism. Low free T4 or low-normal free T4 without the paired TSH value does not establish central hypothyroidism in this stem.",
+      "sources": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK622122/?report=reader",
+          "section": "Sheehan Syndrome, postpartum ischemic damage and variable pituitary deficits"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3090247/",
+          "section": "Historical comparison measured prolactin responses in Sheehan syndrome and controls. It supports the observed blunting and does not validate confirmation of total pituitary necrosis."
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK459166/",
+          "section": "Evaluation, basal testing and role of pituitary MRI"
+        }
+      ],
+      "duplicate_scope": "Targeted search surfaced registered phys-claude-endo-pit-002, which tests the vulnerability of the enlarged anterior pituitary and its portal circulation after postpartum hemorrhage. The two share a presentation; the draft instead asks about a dynamic test. A revision must add a distinct inference beyond recognizing the existing vignette or explaining portal vulnerability. Full semantic review remains outstanding.",
+      "unresolved_checks": [
+        "Keep the original on hold. A revision needs an unambiguous postpartum history, a defined single diagnostic inference, defensible competing options and source-supported concept-first explanations. Do not use a single prolactin challenge as proof of total pituitary destruction. Independently review any new blob and check overlap with the retained physiology item."
+      ]
+    }
+  ]
+}
