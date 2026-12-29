@@ -50,17 +50,17 @@
       ],
       "q": "Which nerve supplies taste from circumvallate papillae despite their location just anterior to the sulcus terminalis?",
       "o": [
-        "Lingual nerve (V3)",
+        "Chorda tympani",
         "Glossopharyngeal nerve (IX)",
-        "Vagus nerve (X)",
-        "Hypoglossal nerve (XII)"
+        "Internal laryngeal nerve",
+        "Lingual nerve (V3)"
       ],
       "a": 1,
       "x": "CN IX carries both general sensation and taste from the posterior third of tongue and supplies circumvallate papillae. It also provides the usual afferent limb of the gag reflex.",
       "w": [
-        "The lingual nerve supplies touch, pain and temperature from the anterior tongue and oral floor. After joining chorda tympani, it also carries taste and parasympathetic fibers originating in CN VII.",
-        "Vagal sensory fibers travel in the internal laryngeal nerve to the supraglottic larynx and epiglottic region. This pathway participates in protective cough and swallowing reflexes.",
-        "CN XII supplies intrinsic and most extrinsic tongue muscles. A lower motor neuron lesion weakens ipsilateral genioglossus, causing deviation toward the lesion on protrusion and eventual atrophy."
+        "Serves taste from the oral anterior two-thirds, excluding the vallate papillae.",
+        "Serves the epiglottic region, not vallate papillae.",
+        "General sensation from the anterior two-thirds, not vallate taste."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -208,19 +208,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which nerve carries sensation and taste from the epiglottic region via its internal laryngeal branch?",
+      "q": "Which cranial nerve carries general sensation and taste from the epiglottic region?",
       "o": [
-        "Hypoglossal nerve (XII)",
+        "Facial nerve (VII)",
         "Glossopharyngeal nerve (IX)",
-        "Lingual nerve (V3)",
+        "Mandibular nerve (V3)",
         "Vagus nerve (X)"
       ],
       "a": 3,
       "x": "Vagal sensory fibers travel in the internal laryngeal nerve to the supraglottic larynx and epiglottic region. This pathway participates in protective cough and swallowing reflexes.",
       "w": [
-        "CN XII supplies intrinsic and most extrinsic tongue muscles. A lower motor neuron lesion weakens ipsilateral genioglossus, causing deviation toward the lesion on protrusion and eventual atrophy.",
-        "CN IX carries both general sensation and taste from the posterior third of tongue and supplies circumvallate papillae. It also provides the usual afferent limb of the gag reflex.",
-        "The lingual nerve supplies touch, pain and temperature from the anterior tongue and oral floor. After joining chorda tympani, it also carries taste and parasympathetic fibers originating in CN VII."
+        "Its chorda tympani serves taste from the anterior two-thirds of the tongue.",
+        "Serves the posterior third and oropharynx, not chiefly the epiglottic region.",
+        "Its lingual branch gives general sensation to the anterior tongue."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -276,15 +276,15 @@
       "o": [
         "Glossopharyngeal nerve",
         "Chorda tympani",
-        "Otic ganglion",
+        "Facial nerve",
         "Auriculotemporal nerve"
       ],
       "a": 0,
       "x": "CN IX carries parotid preganglionic fibers from the inferior salivatory nucleus via its tympanic branch, tympanic plexus and lesser petrosal nerve to the otic ganglion.",
       "w": [
-        "Chorda tympani crosses the middle ear and joins the lingual nerve. Its parasympathetic fibers synapse in the submandibular ganglion to supply submandibular and sublingual glands.",
-        "The otic ganglion lies medial to V3 near the foramen ovale. Preganglionic fibers arrive through the lesser petrosal nerve; postganglionic fibers travel with the auriculotemporal nerve.",
-        "This V3 branch carries postganglionic parotid secretomotor fibers from the otic ganglion and sensory fibers from the temporal region. Aberrant autonomic reinnervation after surgery underlies Frey syndrome."
+        "Carries secretomotor fibres to submandibular and sublingual glands.",
+        "Its parasympathetic outflow supplies lacrimal, nasal, submandibular and sublingual glands.",
+        "Carries postganglionic fibres to the parotid after the otic relay."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -339,16 +339,16 @@
       "q": "Which foramen transmits the mandibular division of trigeminal nerve from the cranial cavity?",
       "o": [
         "Foramen ovale",
-        "Hypoglossal canal",
+        "Foramen rotundum",
         "Foramen spinosum",
-        "Jugular foramen"
+        "Foramen lacerum"
       ],
       "a": 0,
       "x": "Foramen ovale in the greater wing of sphenoid carries V3 into the infratemporal fossa. Other variable contents include accessory meningeal vessels, emissary veins and sometimes the lesser petrosal nerve.",
       "w": [
-        "The hypoglossal canal lies in the occipital bone near the occipital condyle. It carries the hypoglossal nerve, with accompanying venous and small arterial structures; injury causes tongue motor deficits.",
-        "Foramen spinosum usually transmits the middle meningeal artery and vein and a recurrent meningeal branch of V3. The artery supplies dura and can be injured in temporal bone fractures.",
-        "The jugular foramen transmits glossopharyngeal, vagus and accessory nerves, and venous channels including the sigmoid sinus continuation. Combined nerve deficits can produce dysphagia, dysphonia and shoulder weakness."
+        "Transmits V2.",
+        "Transmits the middle meningeal artery.",
+        "Filled by cartilage in life; V3 does not pass through it."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -754,7 +754,7 @@
       ],
       "q": "Which fissure communicates with the pterygopalatine and infratemporal fossae and transmits infraorbital and zygomatic nerves?",
       "o": [
-        "Common tendinous ring",
+        "Foramen rotundum",
         "Superior orbital fissure",
         "Inferior orbital fissure",
         "Optic canal"
@@ -762,9 +762,9 @@
       "a": 2,
       "x": "The inferior orbital fissure lies between orbital floor and lateral wall. It transmits V2-derived nerves and vessels and allows venous communication with the pterygoid plexus.",
       "w": [
-        "The annulus of Zinn surrounds the optic canal and medial portion of the superior orbital fissure. It gives origin to rectus muscles and separates structures entering within versus outside the ring.",
-        "The superior orbital fissure lies between the greater and lesser sphenoid wings. It conveys ocular motor nerves, ophthalmic trigeminal branches and the superior ophthalmic vein among other structures.",
-        "The optic canal lies in the lesser wing of sphenoid and carries CN II and the ophthalmic artery with sympathetic fibers. It is distinct from the adjacent superior orbital fissure."
+        "Carries V2 from the middle cranial fossa to the pterygopalatine fossa; it does not open into the infratemporal fossa.",
+        "Communicates the orbit with the middle cranial fossa.",
+        "Carries the optic nerve and ophthalmic artery."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -820,15 +820,15 @@
       "o": [
         "Pterygoid canal",
         "Foramen rotundum",
-        "Sphenopalatine foramen",
-        "Pterygopalatine ganglion"
+        "Foramen ovale",
+        "Inferior orbital fissure"
       ],
       "a": 1,
       "x": "Foramen rotundum lies in the greater wing of sphenoid and transmits the maxillary division of trigeminal nerve. V2 enters the pterygopalatine fossa before branching to the midface and palate.",
       "w": [
-        "The pterygoid canal carries the nerve of the pterygoid canal, formed from greater petrosal parasympathetic and deep petrosal sympathetic fibers. These travel toward the pterygopalatine ganglion.",
-        "The sphenopalatine foramen is a passage between the pterygopalatine fossa and posterior nasal cavity. It transmits the sphenopalatine vessels and posterior superior nasal nerve branches.",
-        "Preganglionic fibers from facial nerve reach this ganglion through greater petrosal and the nerve of the pterygoid canal. Postganglionic fibers distribute along trigeminal branches, including a route toward lacrimal nerve."
+        "Carries the nerve of pterygoid canal and arises near the foramen lacerum.",
+        "Transmits V3 to the infratemporal fossa.",
+        "Connects the orbit with the pterygopalatine and infratemporal fossae."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -850,17 +850,17 @@
       ],
       "q": "Which thyroid fascial attachment anchors the gland to the cricoid and upper trachea, near the entry of the recurrent laryngeal nerve?",
       "o": [
-        "Inferior thyroid artery",
-        "Thyroid ima artery",
+        "Levator glandulae thyroideae",
+        "Median cricothyroid ligament",
         "Berry ligament",
-        "Superior thyroid artery"
+        "Median thyrohyoid ligament"
       ],
       "a": 2,
       "x": "The suspensory ligament of Berry is a condensation of pretracheal fascia attaching thyroid to the cricoid and upper tracheal rings. The recurrent laryngeal nerve is closely related and vulnerable during dissection.",
       "w": [
-        "The inferior thyroid artery commonly arises from the thyrocervical trunk. Its branches have variable relations to the recurrent laryngeal nerve, and they frequently provide the principal parathyroid vascular supply.",
-        "The thyroid ima artery is an inconstant vessel that may originate from the brachiocephalic trunk, aortic arch or another vessel. Its pretracheal course can create a bleeding risk during tracheostomy.",
-        "The superior thyroid artery commonly branches from the external carotid near the bifurcation, although origin varies. Its upper pole relationship with the external laryngeal nerve is important in surgery."
+        "A variable fibromuscular band from the isthmus or pyramidal lobe towards the hyoid.",
+        "A laryngeal ligament between cricoid and thyroid cartilage, not the gland's posteromedial anchor.",
+        "Joins the hyoid and thyroid cartilage."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1042,17 +1042,17 @@
       ],
       "q": "A cavernous sinus thrombus injures the cranial nerve that travels within the sinus adjacent to the internal carotid artery rather than in its lateral wall. Which nerve is affected?",
       "o": [
-        "Maxillary division of trigeminal nerve",
+        "Oculomotor nerve",
         "Abducens nerve",
-        "Pterygoid venous plexus",
-        "Angular vein"
+        "Trochlear nerve",
+        "Maxillary division of trigeminal nerve"
       ],
       "a": 1,
       "x": "CN VI runs within the cavernous sinus near the internal carotid artery. This location makes it particularly susceptible to sinus pathology, producing impaired abduction and horizontal diplopia.",
       "w": [
-        "V2 is a sensory nerve of the midface, upper teeth and palate. It runs in the lower cavernous sinus lateral wall before leaving through foramen rotundum for the pterygopalatine fossa.",
-        "The pterygoid plexus surrounds pterygoid muscles in the infratemporal fossa and drains toward the maxillary vein. Emissary communications with intracranial sinuses provide another possible route for infection spread.",
-        "The angular vein is the upper continuation of the facial vein near the medial canthus. Communication with ophthalmic veins permits potential intracranial spread of facial infection."
+        "Runs in the lateral wall of the sinus.",
+        "Runs in the lateral wall of the sinus.",
+        "Related to the lower lateral wall."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1171,16 +1171,16 @@
       "q": "A patient has weakness turning the face to the left against resistance after injury to the right accessory nerve proximal to its muscular branches. Which right muscle is primarily tested?",
       "o": [
         "Trapezius",
-        "Thyrohyoid",
-        "Omohyoid",
+        "Splenius capitis",
+        "Anterior scalene",
         "Sternocleidomastoid"
       ],
       "a": 3,
       "x": "Unilateral sternocleidomastoid rotates the face to the opposite side and tilts the head ipsilaterally. Motor supply is CN XI, with cervical plexus contributions chiefly for proprioception.",
       "w": [
-        "Trapezius elevates, retracts and upwardly rotates the scapula. Its motor supply is the spinal accessory nerve, vulnerable during posterior triangle surgery; weakness impairs overhead elevation.",
-        "Thyrohyoid approximates the hyoid and thyroid cartilage, elevating the larynx when the hyoid is fixed. Unlike most strap muscles, its innervation is C1 via hypoglossal nerve.",
-        "Omohyoid depresses and stabilizes the hyoid. Its two bellies are linked by an intermediate tendon; the inferior belly subdivides the posterior triangle and receives ansa cervicalis innervation."
+        "Accessory-supplied, but it elevates and rotates the scapula rather than being the test for head turning.",
+        "Rotates the head to the same side and is supplied by cervical dorsal rami.",
+        "Supplied by cervical ventral rami; not an accessory nerve muscle."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1296,19 +1296,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A mandibular third molar operation damages the lingual nerve distal to its union with chorda tympani. Which nerve normally carries general sensation from the anterior two-thirds of the tongue?",
+      "q": "After mandibular third molar surgery, a patient has numbness and loss of taste over the anterior two-thirds of one side of the tongue. Which nerve normally carries the lost general sensation?",
       "o": [
         "Lingual nerve (V3)",
-        "Vagus nerve (X)",
+        "Chorda tympani",
         "Glossopharyngeal nerve (IX)",
-        "Hypoglossal nerve (XII)"
+        "Inferior alveolar nerve"
       ],
       "a": 0,
       "x": "The lingual nerve supplies touch, pain and temperature from the anterior tongue and oral floor. After joining chorda tympani, it also carries taste and parasympathetic fibers originating in CN VII.",
       "w": [
-        "Vagal sensory fibers travel in the internal laryngeal nerve to the supraglottic larynx and epiglottic region. This pathway participates in protective cough and swallowing reflexes.",
-        "CN IX carries both general sensation and taste from the posterior third of tongue and supplies circumvallate papillae. It also provides the usual afferent limb of the gag reflex.",
-        "CN XII supplies intrinsic and most extrinsic tongue muscles. A lower motor neuron lesion weakens ipsilateral genioglossus, causing deviation toward the lesion on protrusion and eventual atrophy."
+        "Its fibres account for the taste loss, not general sensation.",
+        "Supplies the posterior third.",
+        "Supplies lower teeth and, via the mental branch, lip and chin."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1360,19 +1360,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which branch of CN VII carries preganglionic secretomotor fibers to the submandibular ganglion along with taste from the anterior tongue?",
+      "q": "Which nerve carries preganglionic secretomotor fibres to the submandibular ganglion together with taste fibres from the anterior tongue?",
       "o": [
         "Chorda tympani",
-        "Auriculotemporal nerve",
-        "Glossopharyngeal nerve",
-        "Otic ganglion"
+        "Greater petrosal nerve",
+        "Lesser petrosal nerve",
+        "Nerve to mylohyoid"
       ],
       "a": 0,
       "x": "Chorda tympani crosses the middle ear and joins the lingual nerve. Its parasympathetic fibers synapse in the submandibular ganglion to supply submandibular and sublingual glands.",
       "w": [
-        "This V3 branch carries postganglionic parotid secretomotor fibers from the otic ganglion and sensory fibers from the temporal region. Aberrant autonomic reinnervation after surgery underlies Frey syndrome.",
-        "CN IX carries parotid preganglionic fibers from the inferior salivatory nucleus via its tympanic branch, tympanic plexus and lesser petrosal nerve to the otic ganglion.",
-        "The otic ganglion lies medial to V3 near the foramen ovale. Preganglionic fibers arrive through the lesser petrosal nerve; postganglionic fibers travel with the auriculotemporal nerve."
+        "Carries fibres to the pterygopalatine ganglion and palatal taste.",
+        "Carries IX parasympathetic fibres to the otic ganglion.",
+        "Motor to mylohyoid and anterior digastric."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1651,16 +1651,16 @@
       "q": "Which longitudinal pharyngeal muscle is the exception to vagal motor supply and receives direct innervation from CN IX?",
       "o": [
         "Stylopharyngeus",
-        "Inferior constrictor",
-        "Superior constrictor",
-        "Middle constrictor"
+        "Palatopharyngeus",
+        "Salpingopharyngeus",
+        "Levator veli palatini"
       ],
       "a": 0,
       "x": "Stylopharyngeus arises from the styloid process and passes between superior and middle constrictors. It elevates the pharynx during swallowing and is uniquely supplied by glossopharyngeal nerve.",
       "w": [
-        "The inferior constrictor includes thyropharyngeus and cricopharyngeus. The latter contributes to the upper esophageal sphincter; the weak area between components is associated with Zenker diverticulum.",
-        "The superior constrictor arises from the pterygoid region, pterygomandibular raphe, mandible and tongue. It forms the upper constrictor layer and contracts during pharyngeal swallowing.",
-        "Middle constrictor fibers arise from the hyoid horns and stylohyoid ligament, inserting into the pharyngeal raphe. They help propel the bolus and receive motor supply predominantly via the vagal pharyngeal plexus."
+        "Longitudinal, but supplied by the vagus through the pharyngeal plexus.",
+        "Longitudinal, but supplied by the vagus through the pharyngeal plexus.",
+        "A palatal muscle supplied by the vagus through the pharyngeal plexus."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1810,17 +1810,17 @@
       ],
       "q": "Which ganglion is the synaptic relay for parasympathetic fibers destined for the parotid gland?",
       "o": [
-        "Glossopharyngeal nerve",
-        "Auriculotemporal nerve",
-        "Chorda tympani",
+        "Submandibular ganglion",
+        "Pterygopalatine ganglion",
+        "Ciliary ganglion",
         "Otic ganglion"
       ],
       "a": 3,
       "x": "The otic ganglion lies medial to V3 near the foramen ovale. Preganglionic fibers arrive through the lesser petrosal nerve; postganglionic fibers travel with the auriculotemporal nerve.",
       "w": [
-        "CN IX carries parotid preganglionic fibers from the inferior salivatory nucleus via its tympanic branch, tympanic plexus and lesser petrosal nerve to the otic ganglion.",
-        "This V3 branch carries postganglionic parotid secretomotor fibers from the otic ganglion and sensory fibers from the temporal region. Aberrant autonomic reinnervation after surgery underlies Frey syndrome.",
-        "Chorda tympani crosses the middle ear and joins the lingual nerve. Its parasympathetic fibers synapse in the submandibular ganglion to supply submandibular and sublingual glands."
+        "Relays VII fibres to submandibular and sublingual glands.",
+        "Relays VII fibres to lacrimal, nasal and palatal glands.",
+        "Relays III fibres to sphincter pupillae and ciliary muscle."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1845,14 +1845,14 @@
         "Inferior orbital fissure",
         "Superior orbital fissure",
         "Optic canal",
-        "Common tendinous ring"
+        "Foramen rotundum"
       ],
       "a": 2,
       "x": "The optic canal lies in the lesser wing of sphenoid and carries CN II and the ophthalmic artery with sympathetic fibers. It is distinct from the adjacent superior orbital fissure.",
       "w": [
-        "The inferior orbital fissure lies between orbital floor and lateral wall. It transmits V2-derived nerves and vessels and allows venous communication with the pterygoid plexus.",
-        "The superior orbital fissure lies between the greater and lesser sphenoid wings. It conveys ocular motor nerves, ophthalmic trigeminal branches and the superior ophthalmic vein among other structures.",
-        "The annulus of Zinn surrounds the optic canal and medial portion of the superior orbital fissure. It gives origin to rectus muscles and separates structures entering within versus outside the ring."
+        "Does not transmit the optic nerve or ophthalmic artery.",
+        "Carries III, IV, V1 branches and VI.",
+        "Carries V2."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2194,17 +2194,17 @@
       ],
       "q": "Which opening connects the pterygopalatine fossa to the nasal cavity and transmits the sphenopalatine artery?",
       "o": [
-        "Pterygopalatine ganglion",
+        "Pterygomaxillary fissure",
         "Sphenopalatine foramen",
-        "Foramen rotundum",
+        "Greater palatine canal",
         "Pterygoid canal"
       ],
       "a": 1,
       "x": "The sphenopalatine foramen is a passage between the pterygopalatine fossa and posterior nasal cavity. It transmits the sphenopalatine vessels and posterior superior nasal nerve branches.",
       "w": [
-        "Preganglionic fibers from facial nerve reach this ganglion through greater petrosal and the nerve of the pterygoid canal. Postganglionic fibers distribute along trigeminal branches, including a route toward lacrimal nerve.",
-        "Foramen rotundum lies in the greater wing of sphenoid and transmits the maxillary division of trigeminal nerve. V2 enters the pterygopalatine fossa before branching to the midface and palate.",
-        "The pterygoid canal carries the nerve of the pterygoid canal, formed from greater petrosal parasympathetic and deep petrosal sympathetic fibers. These travel toward the pterygopalatine ganglion."
+        "Connects the pterygopalatine and infratemporal fossae.",
+        "Leads down to the palate.",
+        "Leads back towards the foramen lacerum."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2290,17 +2290,17 @@
       ],
       "q": "Which extracranial venous network communicates with the cavernous sinus through emissary veins and receives drainage from deep facial structures?",
       "o": [
-        "Abducens nerve",
+        "Pharyngeal venous plexus",
         "Pterygoid venous plexus",
         "Angular vein",
-        "Maxillary division of trigeminal nerve"
+        "Superior ophthalmic vein"
       ],
       "a": 1,
       "x": "The pterygoid plexus surrounds pterygoid muscles in the infratemporal fossa and drains toward the maxillary vein. Emissary communications with intracranial sinuses provide another possible route for infection spread.",
       "w": [
-        "CN VI runs within the cavernous sinus near the internal carotid artery. This location makes it particularly susceptible to sinus pathology, producing impaired abduction and horizontal diplopia.",
-        "The angular vein is the upper continuation of the facial vein near the medial canthus. Communication with ophthalmic veins permits potential intracranial spread of facial infection.",
-        "V2 is a sensory nerve of the midface, upper teeth and palate. It runs in the lower cavernous sinus lateral wall before leaving through foramen rotundum for the pterygopalatine fossa."
+        "Drains the pharynx; it is not the main recipient of the deep facial vein.",
+        "A single tributary at the medial canthus, not a deep venous network.",
+        "Connects the face with the cavernous sinus directly but is an orbital vein, not an extracranial plexus."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2802,17 +2802,17 @@
       ],
       "q": "Which trigeminal division runs in the inferior part of the cavernous sinus lateral wall and exits via foramen rotundum?",
       "o": [
-        "Abducens nerve",
-        "Pterygoid venous plexus",
+        "Ophthalmic division of trigeminal nerve",
+        "Mandibular division of trigeminal nerve",
         "Maxillary division of trigeminal nerve",
-        "Angular vein"
+        "Trochlear nerve"
       ],
       "a": 2,
       "x": "V2 is a sensory nerve of the midface, upper teeth and palate. It runs in the lower cavernous sinus lateral wall before leaving through foramen rotundum for the pterygopalatine fossa.",
       "w": [
-        "CN VI runs within the cavernous sinus near the internal carotid artery. This location makes it particularly susceptible to sinus pathology, producing impaired abduction and horizontal diplopia.",
-        "The pterygoid plexus surrounds pterygoid muscles in the infratemporal fossa and drains toward the maxillary vein. Emissary communications with intracranial sinuses provide another possible route for infection spread.",
-        "The angular vein is the upper continuation of the facial vein near the medial canthus. Communication with ophthalmic veins permits potential intracranial spread of facial infection."
+        "Leaves through the superior orbital fissure as its branches.",
+        "Exits through foramen ovale and does not run in the sinus wall.",
+        "Lies higher in the lateral wall and exits through the superior orbital fissure."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2867,16 +2867,16 @@
       "q": "A mass within the carotid sheath displaces the nerve normally lying posteriorly between artery and vein. Which nerve is it?",
       "o": [
         "Cervical sympathetic trunk",
-        "Internal jugular vein",
+        "Phrenic nerve",
         "Vagus nerve",
         "Ansa cervicalis"
       ],
       "a": 2,
       "x": "CN X descends within the carotid sheath between and posterior to the carotid artery and internal jugular vein. It provides pharyngeal, laryngeal and visceral autonomic branches.",
       "w": [
-        "The sympathetic trunk lies on prevertebral muscles posterior to the carotid sheath. Interruption of ascending sympathetic fibers can cause Horner syndrome with ptosis, miosis and variable anhidrosis.",
-        "The internal jugular vein drains the intracranial dural venous sinuses and deep head and neck. It descends lateral to the carotid artery, usually joining the subclavian vein.",
-        "The ansa cervicalis is formed predominantly by C1-C3 fibers. It supplies sternohyoid, sternothyroid and omohyoid; thyrohyoid receives C1 fibers traveling with the hypoglossal nerve instead."
+        "Lies behind the carotid sheath, outside its usual compartment.",
+        "Lies on anterior scalene, deep to prevertebral fascia.",
+        "Usually lies on or in the anterior wall of the sheath."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2899,16 +2899,16 @@
       "q": "Which vein at the medial angle of the eye communicates with ophthalmic veins, providing a pathway from the facial danger area toward the cavernous sinus?",
       "o": [
         "Angular vein",
-        "Maxillary division of trigeminal nerve",
-        "Pterygoid venous plexus",
-        "Abducens nerve"
+        "Deep facial vein",
+        "Retromandibular vein",
+        "Superficial temporal vein"
       ],
       "a": 0,
       "x": "The angular vein is the upper continuation of the facial vein near the medial canthus. Communication with ophthalmic veins permits potential intracranial spread of facial infection.",
       "w": [
-        "V2 is a sensory nerve of the midface, upper teeth and palate. It runs in the lower cavernous sinus lateral wall before leaving through foramen rotundum for the pterygopalatine fossa.",
-        "The pterygoid plexus surrounds pterygoid muscles in the infratemporal fossa and drains toward the maxillary vein. Emissary communications with intracranial sinuses provide another possible route for infection spread.",
-        "CN VI runs within the cavernous sinus near the internal carotid artery. This location makes it particularly susceptible to sinus pathology, producing impaired abduction and horizontal diplopia."
+        "Links the facial vein with the pterygoid plexus lower in the face, not at the medial canthus.",
+        "Formed in the parotid from superficial temporal and maxillary veins.",
+        "Drains the scalp in front of the ear."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -3026,17 +3026,17 @@
       ],
       "q": "Which infrahyoid muscle receives C1 fibers via CN XII and can elevate the larynx toward a fixed hyoid?",
       "o": [
-        "Trapezius",
+        "Sternohyoid",
         "Thyrohyoid",
         "Omohyoid",
-        "Sternocleidomastoid"
+        "Sternothyroid"
       ],
       "a": 1,
       "x": "Thyrohyoid approximates the hyoid and thyroid cartilage, elevating the larynx when the hyoid is fixed. Unlike most strap muscles, its innervation is C1 via hypoglossal nerve.",
       "w": [
-        "Trapezius elevates, retracts and upwardly rotates the scapula. Its motor supply is the spinal accessory nerve, vulnerable during posterior triangle surgery; weakness impairs overhead elevation.",
-        "Omohyoid depresses and stabilizes the hyoid. Its two bellies are linked by an intermediate tendon; the inferior belly subdivides the posterior triangle and receives ansa cervicalis innervation.",
-        "Unilateral sternocleidomastoid rotates the face to the opposite side and tilts the head ipsilaterally. Motor supply is CN XI, with cervical plexus contributions chiefly for proprioception."
+        "Infrahyoid depressor supplied by the ansa cervicalis.",
+        "Supplied by the ansa cervicalis.",
+        "Depresses the larynx and is supplied by the ansa cervicalis."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -3122,17 +3122,17 @@
       ],
       "q": "Which canal conveys the combined greater and deep petrosal nerves into the pterygopalatine fossa?",
       "o": [
-        "Pterygopalatine ganglion",
+        "Palatovaginal canal",
         "Foramen rotundum",
-        "Sphenopalatine foramen",
+        "Greater palatine canal",
         "Pterygoid canal"
       ],
       "a": 3,
       "x": "The pterygoid canal carries the nerve of the pterygoid canal, formed from greater petrosal parasympathetic and deep petrosal sympathetic fibers. These travel toward the pterygopalatine ganglion.",
       "w": [
-        "Preganglionic fibers from facial nerve reach this ganglion through greater petrosal and the nerve of the pterygoid canal. Postganglionic fibers distribute along trigeminal branches, including a route toward lacrimal nerve.",
-        "Foramen rotundum lies in the greater wing of sphenoid and transmits the maxillary division of trigeminal nerve. V2 enters the pterygopalatine fossa before branching to the midface and palate.",
-        "The sphenopalatine foramen is a passage between the pterygopalatine fossa and posterior nasal cavity. It transmits the sphenopalatine vessels and posterior superior nasal nerve branches."
+        "Carries pharyngeal branches of the pterygopalatine ganglion and maxillary artery.",
+        "Carries V2.",
+        "Carries palatine nerves and vessels downwards."
       ],
       "question_type": "conceptual",
       "source_type": "original",

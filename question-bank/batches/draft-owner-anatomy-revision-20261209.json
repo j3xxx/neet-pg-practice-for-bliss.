@@ -145,17 +145,17 @@
       ],
       "q": "Which nerve crosses the submandibular region superficial to hyoglossus and supplies tongue muscles?",
       "o": [
-        "Vagus",
-        "Glossopharyngeal",
-        "Accessory",
+        "Lingual nerve",
+        "Glossopharyngeal nerve",
+        "Nerve to mylohyoid",
         "Hypoglossal"
       ],
       "a": 3,
       "x": "CN XII travels superficial to hyoglossus and provides most tongue motor innervation.",
       "w": [
-        "Supplies palatoglossus but does not follow this course.",
-        "Passes deep to hyoglossus and supplies posterior tongue sensation.",
-        "Supplies SCM and trapezius."
+        "Also crosses hyoglossus but is sensory to the tongue.",
+        "Passes deep to the posterior border of hyoglossus.",
+        "Runs on the superficial surface of mylohyoid and does not supply tongue muscles."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -305,7 +305,7 @@
       ],
       "q": "Carotid sinus afferent impulses predominantly travel in which cranial nerve?",
       "o": [
-        "Accessory",
+        "Vagus",
         "Hypoglossal",
         "Glossopharyngeal",
         "Facial"
@@ -313,9 +313,9 @@
       "a": 2,
       "x": "Hering nerve, a CN IX branch, carries baroreceptor input.",
       "w": [
-        "Is motor to SCM and trapezius.",
-        "Is mainly somatic motor to tongue muscles.",
-        "Carries taste and facial motor fibers, not carotid sinus afferents."
+        "Carries aortic arch baroreceptor afferents (and some carotid body fibres); the sinus is mainly IX.",
+        "Motor nerve to the tongue.",
+        "No baroreceptor afferent role at the carotid sinus."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -817,17 +817,17 @@
       ],
       "q": "Which nerve supplies the posterior belly of digastric?",
       "o": [
-        "Ansa cervicalis",
+        "Hypoglossal nerve",
         "Nerve to mylohyoid",
         "Facial nerve",
-        "Lingual nerve"
+        "Glossopharyngeal nerve"
       ],
       "a": 2,
       "x": "The posterior belly is a second-arch muscle supplied by VII.",
       "w": [
-        "It supplies most infrahyoid muscles.",
-        "It supplies anterior digastric.",
-        "It carries oral sensation and hitchhiking secretomotor fibers."
+        "Supplies tongue muscles, not either belly of digastric.",
+        "Supplies the anterior belly.",
+        "Its only muscle is stylopharyngeus."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1044,14 +1044,14 @@
         "Temporal branch",
         "Marginal mandibular branch",
         "Zygomatic branch",
-        "Greater petrosal nerve"
+        "Cervical branch"
       ],
       "a": 1,
       "x": "It courses near the lower mandibular border and controls lower lip muscles.",
       "w": [
-        "It supplies forehead muscles.",
-        "It contributes to eyelid closure.",
-        "It is an intratemporal parasympathetic pathway."
+        "Runs across the zygomatic arch.",
+        "Runs towards the orbit, well above the mandible.",
+        "Passes downwards into the neck to platysma; it does not supply lower-lip depressors along the border."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1265,17 +1265,17 @@
       ],
       "q": "Which sensory deficit suggests lingual nerve injury before it joins chorda tympani?",
       "o": [
-        "Loss of cheek skin sensation only",
-        "Loss of posterior third taste",
+        "Loss of taste over the anterior two-thirds with preserved general sensation",
+        "Loss of both taste and general sensation over the anterior two-thirds",
         "Loss of general sensation over anterior two-thirds of tongue",
-        "Loss of vocal fold sensation"
+        "Reduced submandibular secretion with preserved tongue sensation"
       ],
       "a": 2,
       "x": "The proximal lingual nerve is V3 sensory; taste fibers join it farther distally.",
       "w": [
-        "The buccal nerve is a different V3 branch.",
-        "This is glossopharyngeal territory.",
-        "This is vagal territory."
+        "Suggests chorda tympani injury.",
+        "Expected after the chorda tympani has joined.",
+        "Indicates loss of chorda tympani parasympathetic fibres."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1585,17 +1585,17 @@
       ],
       "q": "Which nerve crosses both carotid branches and then passes toward the tongue in the upper carotid triangle?",
       "o": [
-        "Recurrent laryngeal nerve",
-        "Accessory nerve",
-        "Phrenic nerve",
+        "Vagus nerve",
+        "Glossopharyngeal nerve",
+        "Superior laryngeal nerve",
         "Hypoglossal nerve"
       ],
       "a": 3,
       "x": "CN XII curves anteriorly across the carotid vessels before reaching the tongue.",
       "w": [
-        "It ascends toward the larynx near the tracheoesophageal groove.",
-        "It passes toward SCM and trapezius.",
-        "It descends on anterior scalene."
+        "Descends within the carotid sheath rather than crossing forward to the tongue.",
+        "Passes between the internal and external carotids, higher up.",
+        "Passes deep to the carotids towards the larynx."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1713,17 +1713,17 @@
       ],
       "q": "Which nerve carries motor fibers to geniohyoid before they leave for the muscle?",
       "o": [
-        "Facial nerve",
+        "Nerve to mylohyoid",
         "Hypoglossal nerve",
-        "Vagus nerve",
-        "Glossopharyngeal nerve"
+        "Ansa cervicalis",
+        "Lingual nerve"
       ],
       "a": 1,
       "x": "C1 fibers hitchhike along XII to geniohyoid.",
       "w": [
-        "It supplies stylohyoid and posterior digastric.",
-        "It supplies most pharyngeal muscles.",
-        "It supplies stylopharyngeus."
+        "A V3 branch supplying mylohyoid and anterior digastric.",
+        "Carries C1-C3 fibres to most infrahyoid muscles, not geniohyoid.",
+        "Sensory; does not carry the C1 fibres."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1745,17 +1745,17 @@
       ],
       "q": "Which nerve passes through the thyrohyoid membrane with the superior laryngeal artery?",
       "o": [
-        "Hypoglossal nerve",
+        "Recurrent laryngeal nerve",
         "External laryngeal nerve",
-        "Ansa cervicalis",
+        "Pharyngeal branch of vagus",
         "Internal laryngeal nerve"
       ],
       "a": 3,
       "x": "This sensory branch enters the larynx through the membrane.",
       "w": [
-        "It courses into the tongue.",
-        "It descends externally to cricothyroid.",
-        "It lies on the carotid sheath."
+        "Enters the larynx from below with the inferior laryngeal artery.",
+        "Runs with the superior thyroid artery to cricothyroid without piercing the membrane.",
+        "Goes to the pharyngeal plexus."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1778,16 +1778,16 @@
       "q": "Which branch of the vagus is at risk near the superior thyroid vascular pedicle?",
       "o": [
         "Internal laryngeal nerve",
-        "Auricular branch",
+        "Recurrent laryngeal nerve",
         "Pharyngeal branch",
         "External branch of superior laryngeal nerve"
       ],
       "a": 3,
       "x": "Its close relation to superior thyroid vessels makes cricothyroid weakness a risk.",
       "w": [
-        "It enters via the thyrohyoid membrane.",
-        "It supplies part of the external ear.",
-        "It joins the pharyngeal plexus higher in the neck."
+        "Pierces the thyrohyoid membrane, away from the thyroid pedicle.",
+        "Related to the inferior thyroid artery.",
+        "Passes to the pharynx high in the neck."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2162,16 +2162,16 @@
       "q": "Which nerve has a variable relationship to the inferior thyroid artery near the gland?",
       "o": [
         "Recurrent laryngeal nerve",
-        "Lesser occipital nerve",
-        "Greater petrosal nerve",
-        "Great auricular nerve"
+        "External laryngeal nerve",
+        "Vagus nerve trunk",
+        "Phrenic nerve"
       ],
       "a": 0,
       "x": "It may pass anterior, posterior or between arterial branches.",
       "w": [
-        "It ascends along posterior SCM.",
-        "It runs within the skull.",
-        "It crosses superficial SCM."
+        "Related to the superior thyroid artery.",
+        "Lies in the carotid sheath, lateral to the gland.",
+        "Lies on anterior scalene, deep to prevertebral fascia."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2323,15 +2323,15 @@
       "o": [
         "Cervical branch of facial nerve",
         "Ansa cervicalis",
-        "Accessory nerve",
+        "Marginal mandibular branch of facial nerve",
         "Transverse cervical nerve"
       ],
       "a": 0,
       "x": "It delivers branchial motor fibers to this second-arch muscle.",
       "w": [
-        "It supplies most strap muscles.",
-        "It supplies SCM and trapezius.",
-        "It is a cutaneous sensory nerve."
+        "Supplies infrahyoid muscles.",
+        "Supplies lower-lip and chin muscles.",
+        "Sensory to skin of the anterior neck."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2799,19 +2799,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which nerve may be preserved during an isolated accessory nerve injury distal to its exit from SCM?",
+      "q": "After the spinal accessory nerve gives off its branch to sternocleidomastoid, it is divided in the posterior triangle. Which motor branch of the spinal accessory nerve itself has already been given off?",
       "o": [
-        "All motor supply to trapezius",
-        "Motor branch to trapezius",
+        "Branch to upper fibres of trapezius",
+        "Branch to middle fibres of trapezius",
         "Motor branch to sternocleidomastoid",
-        "All sensory supply to the neck"
+        "Branch to lower fibres of trapezius"
       ],
       "a": 2,
-      "x": "It has already left XI before the nerve crosses the posterior triangle.",
+      "x": "The spinal accessory nerve supplies sternocleidomastoid before traversing the posterior triangle to reach trapezius. This question concerns branches of CN XI itself, not variable cervical plexus contributions.",
       "w": [
-        "It depends predominantly on XI.",
-        "It is distal and typically affected.",
-        "Multiple nerves supply neck skin, so this is not a specific XI branch."
+        "The CN XI supply to upper trapezius is downstream of the described injury.",
+        "The CN XI supply to middle trapezius is downstream of the described injury.",
+        "The CN XI supply to lower trapezius is downstream of the described injury."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -3217,17 +3217,17 @@
       ],
       "q": "Following an anterior cranial fossa fracture, a patient develops anosmia. Which fibers are most directly at risk?",
       "o": [
-        "Facial fibers",
-        "Trochlear fibers",
+        "Anterior ethmoidal nerve fibres",
+        "Posterior nasal branches of the maxillary nerve",
         "Olfactory filaments",
         "Optic fibers"
       ],
       "a": 2,
       "x": "They traverse the cribriform plate and may be sheared.",
       "w": [
-        "Enter the internal acoustic meatus.",
-        "Pass through the superior orbital fissure.",
-        "Pass through the optic canal."
+        "V1 general sensory fibres, not olfaction.",
+        "General sensation of the nasal cavity.",
+        "Injury causes visual loss, not anosmia."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -3345,17 +3345,17 @@
       ],
       "q": "A patient has complete ptosis, a down-and-out eye and dilated pupil. Which nerve is affected?",
       "o": [
-        "Abducens",
+        "Superior division of the oculomotor",
         "Oculomotor",
-        "Optic",
-        "Trochlear"
+        "Cervical sympathetic chain",
+        "Ciliary ganglion"
       ],
       "a": 1,
       "x": "Loss of most extraocular muscles, levator and parasympathetic supply explains all signs.",
       "w": [
-        "Causes impaired abduction, usually with esotropia.",
-        "Affects vision and afferent pupillary input.",
-        "Causes vertical diplopia without this full pattern."
+        "Ptosis and elevation weakness only; spares the pupil.",
+        "Horner syndrome: mild ptosis and miosis.",
+        "A lesion gives a dilated (tonic) pupil without ptosis or ophthalmoplegia."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -3444,14 +3444,14 @@
         "Right abducens",
         "Left trochlear",
         "Right trochlear",
-        "Right optic"
+        "Right inferior division of oculomotor"
       ],
       "a": 2,
       "x": "Superior oblique weakness impairs depression in adduction.",
       "w": [
-        "Produces horizontal diplopia on right gaze.",
-        "Would primarily affect left superior oblique function.",
-        "Causes visual loss rather than ocular misalignment."
+        "Horizontal diplopia on right gaze.",
+        "Would affect the left eye in adduction and depression.",
+        "Affects medial and inferior recti and inferior oblique, not this isolated superior oblique pattern."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -3506,14 +3506,14 @@
       "q": "Which trigeminal division passes through foramen rotundum?",
       "o": [
         "Maxillary (V2)",
-        "Facial (VII)",
+        "Nerve of pterygoid canal",
         "Ophthalmic (V1)",
         "Mandibular (V3)"
       ],
       "a": 0,
       "x": "V2 enters the pterygopalatine fossa via rotundum.",
       "w": [
-        "Enters the internal acoustic meatus.",
+        "Passes through the pterygoid canal and is not a trigeminal division.",
         "Uses the superior orbital fissure.",
         "Uses foramen ovale."
       ],
@@ -3535,19 +3535,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which trigeminal division carries motor fibers to muscles of mastication?",
+      "q": "Which of the following carries motor fibres to the muscles of mastication?",
       "o": [
-        "Greater petrosal",
-        "Maxillary",
+        "Facial nerve",
+        "Maxillary division of trigeminal",
         "Mandibular",
-        "Ophthalmic"
+        "Ophthalmic division of trigeminal"
       ],
       "a": 2,
       "x": "V3 is mixed and distributes branchial motor fibers.",
       "w": [
-        "Is a facial nerve branch carrying parasympathetics.",
-        "Is sensory.",
-        "Is sensory."
+        "Supplies muscles of facial expression, including buccinator, which is not classed as a muscle of mastication.",
+        "Purely sensory.",
+        "Purely sensory."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -3569,17 +3569,17 @@
       ],
       "q": "A mandibular nerve lesion causes jaw deviation on opening toward which side?",
       "o": [
-        "Away from affected side",
-        "Always toward the dominant hand",
-        "No deviation ever occurs",
+        "Away from the affected side",
+        "Straight opening with reduced mouth opening only",
+        "Away initially, returning to midline at full opening",
         "Toward the affected side"
       ],
       "a": 3,
       "x": "Unopposed contralateral lateral pterygoid pushes the jaw toward weakness.",
       "w": [
-        "Would oppose the expected direction in unilateral V3 motor injury.",
-        "Hand dominance is irrelevant.",
-        "Unilateral pterygoid weakness can cause deviation."
+        "The intact lateral pterygoid pushes the mandible towards the weak side.",
+        "A unilateral motor lesion produces asymmetrical pterygoid pull.",
+        "The unopposed pull persists and increases towards the weak side."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -3635,15 +3635,15 @@
       "o": [
         "Mesencephalic nucleus",
         "Principal sensory nucleus",
-        "Dorsal motor nucleus of vagus",
+        "Nucleus of the solitary tract",
         "Spinal trigeminal nucleus"
       ],
       "a": 3,
       "x": "Receives descending nociceptive and thermal input from the face.",
       "w": [
-        "Primarily carries proprioceptive information.",
-        "Primarily processes discriminative touch.",
-        "Provides preganglionic visceral parasympathetics."
+        "Jaw proprioception.",
+        "Discriminative touch.",
+        "Taste and visceral afferents."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -3759,19 +3759,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Raised intracranial pressure can cause a false-localizing palsy of which nerve?",
+      "q": "Raised intracranial pressure classically causes a false-localising palsy of which cranial nerve?",
       "o": [
-        "Olfactory",
-        "Glossopharyngeal",
-        "Hypoglossal",
+        "Trochlear",
+        "Trigeminal",
+        "Facial",
         "Abducens"
       ],
       "a": 3,
       "x": "Its long intracranial course makes it susceptible to stretch.",
       "w": [
-        "Is classically vulnerable to cribriform plate trauma.",
-        "Produces pharyngeal sensory and motor deficits.",
-        "Produces tongue weakness."
+        "Isolated IV palsy from raised pressure is uncommon.",
+        "Rarely involved as a false localiser.",
+        "Reported but much less typical than VI."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -3953,17 +3953,17 @@
       ],
       "q": "A facial nerve injury proximal to the stapedius branch can cause which symptom?",
       "o": [
-        "Loss of corneal afferent sensation",
-        "Anosmia",
-        "Isolated sensorineural deafness",
+        "Loss of general sensation over the anterior tongue",
+        "Reduced parotid secretion",
+        "Sensorineural deafness",
         "Hyperacusis"
       ],
       "a": 3,
       "x": "Stapedius paralysis reduces dampening of sound transmission.",
       "w": [
-        "V1 dysfunction.",
-        "Olfactory pathway dysfunction.",
-        "More typical of cochlear or CN VIII pathology."
+        "A lingual (V3) function.",
+        "Parotid supply is from IX.",
+        "Requires cochlear or VIII involvement."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -4019,15 +4019,15 @@
       "o": [
         "Ipsilateral facial expression weakness",
         "Loss of anterior tongue taste",
-        "Loss of corneal sensation",
+        "Hyperacusis",
         "Reduced lacrimation"
       ],
       "a": 0,
       "x": "The extracranial trunk is primarily branchial motor at this point.",
       "w": [
-        "Chorda tympani branches proximally within the facial canal.",
-        "Corneal afferents use V1.",
-        "Greater petrosal branches proximally."
+        "Chorda tympani leaves before the stylomastoid foramen.",
+        "Nerve to stapedius arises within the facial canal.",
+        "Greater petrosal arises at the geniculate ganglion."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -4049,16 +4049,16 @@
       ],
       "q": "Which structure carries CN VII and VIII into the temporal bone together?",
       "o": [
-        "Hypoglossal canal",
-        "Foramen ovale",
+        "Facial canal",
+        "Stylomastoid foramen",
         "Jugular foramen",
         "Internal acoustic meatus"
       ],
       "a": 3,
       "x": "Both enter the petrous temporal bone through this canal.",
       "w": [
-        "Transmits XII.",
-        "Transmits V3.",
+        "Carries VII only, beyond the fundus of the meatus.",
+        "Exit of VII from the temporal bone.",
         "Transmits IX, X and XI."
       ],
       "question_type": "conceptual",
@@ -4079,19 +4079,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which nerve is most directly responsible for sensorineural hearing loss due to a vestibular schwannoma compressing its cochlear component?",
+      "q": "A patient has progressive unilateral sensorineural hearing loss and tinnitus with an enhancing mass in the internal acoustic meatus. Compression of which nerve best explains the hearing loss?",
       "o": [
         "Trigeminal",
         "Vestibulocochlear",
-        "Glossopharyngeal",
+        "Nervus intermedius",
         "Facial"
       ],
       "a": 1,
       "x": "CN VIII carries auditory and vestibular signals.",
       "w": [
-        "Carries facial sensation.",
-        "Carries pharyngeal sensory and other fibers.",
-        "Supplies expression and stapedius, not primary auditory transmission."
+        "Large tumours may reduce corneal sensation, not hearing.",
+        "Carries taste and parasympathetic fibres.",
+        "Shares the meatus but causes facial weakness."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -4145,7 +4145,7 @@
       ],
       "q": "Which nerve supplies stylopharyngeus?",
       "o": [
-        "Accessory",
+        "Facial",
         "Glossopharyngeal",
         "Hypoglossal",
         "Vagus"
@@ -4153,7 +4153,7 @@
       "a": 1,
       "x": "CN IX provides the muscle's branchial motor innervation.",
       "w": [
-        "Supplies SCM and trapezius.",
+        "Supplies stylohyoid, not stylopharyngeus.",
         "Supplies tongue muscles.",
         "Supplies most other pharyngeal muscles."
       ],
@@ -4243,15 +4243,15 @@
       "o": [
         "Away from the affected side",
         "Toward the affected side",
-        "Toward the side of sensory loss regardless of motor function",
-        "Always downward only"
+        "Remains midline because each levator has bilateral vagal supply",
+        "Remains midline because glossopharyngeal supply compensates"
       ],
       "a": 0,
       "x": "The functioning contralateral palatal musculature pulls it toward the healthy side.",
       "w": [
-        "Typical for tongue deviation in LMN XII injury, not uvular deviation here.",
-        "Motor imbalance determines the direction.",
-        "Asymmetric palatal weakness commonly causes lateral deviation."
+        "The intact levator veli palatini pulls towards the normal side.",
+        "The peripheral vagus supplies the same-side levator.",
+        "IX does not supply levator veli palatini."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -4369,7 +4369,7 @@
       ],
       "q": "A thoracic aortic arch aneurysm causes hoarseness. Which nerve is classically compressed?",
       "o": [
-        "Left hypoglossal",
+        "Left internal laryngeal",
         "Right recurrent laryngeal",
         "Left recurrent laryngeal",
         "Left phrenic"
@@ -4377,9 +4377,9 @@
       "a": 2,
       "x": "Loops under the aortic arch near ligamentum arteriosum.",
       "w": [
-        "Travels in the neck to the tongue.",
-        "Loops around the right subclavian artery.",
-        "Supplies diaphragm; injury causes diaphragmatic weakness."
+        "Sensory above the folds and does not loop under the arch.",
+        "Loops under the right subclavian artery.",
+        "Injury affects the diaphragm, not the voice."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -4434,7 +4434,7 @@
       "q": "Which nerves are jointly affected in a classic jugular foramen syndrome?",
       "o": [
         "X, XI, XII",
-        "III, IV, VI",
+        "IX, X, XII",
         "IX, X, XI",
         "VII, VIII, IX"
       ],
@@ -4442,7 +4442,7 @@
       "x": "These pass through the jugular foramen and may produce dysphagia, hoarseness and shoulder weakness.",
       "w": [
         "XII uses the hypoglossal canal.",
-        "These pass through the superior orbital fissure.",
+        "XII does not traverse the jugular foramen.",
         "VII and VIII enter the internal acoustic meatus."
       ],
       "question_type": "conceptual",
@@ -4529,16 +4529,16 @@
       ],
       "q": "Which cells in the olfactory bulb send axons into the olfactory tract?",
       "o": [
-        "Rods",
+        "Granule cells",
         "Mitral cells",
-        "Purkinje cells",
+        "Periglomerular cells",
         "Olfactory receptor cells"
       ],
       "a": 1,
       "x": "Mitral and tufted cells are principal projection neurons of the bulb.",
       "w": [
-        "They are retinal photoreceptors.",
-        "They are cerebellar cortical output neurons.",
+        "Inhibitory interneurons without axons in the olfactory tract.",
+        "Local interneurons within the bulb.",
         "Their axons end in bulb glomeruli."
       ],
       "question_type": "conceptual",
@@ -4975,9 +4975,9 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which trigeminal division is transmitted through foramen ovale?",
+      "q": "Which nerve passes through foramen ovale?",
       "o": [
-        "Facial nerve",
+        "Greater petrosal nerve",
         "Ophthalmic nerve",
         "Maxillary nerve",
         "Mandibular nerve"
@@ -4985,9 +4985,9 @@
       "a": 3,
       "x": "V3 leaves the middle cranial fossa through foramen ovale.",
       "w": [
-        "It enters the temporal bone through the internal acoustic meatus.",
-        "It reaches the orbit via the superior orbital fissure.",
-        "It leaves through foramen rotundum."
+        "Runs from the facial hiatus towards foramen lacerum, not through foramen ovale.",
+        "Its branches use the superior orbital fissure.",
+        "Uses foramen rotundum."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -5137,17 +5137,17 @@
       ],
       "q": "Where are most primary sensory cell bodies for facial touch and pain situated?",
       "o": [
-        "Ciliary ganglion",
-        "Otic ganglion",
-        "Facial motor nucleus",
+        "Mesencephalic trigeminal nucleus",
+        "Principal sensory trigeminal nucleus",
+        "Spinal trigeminal nucleus",
         "Trigeminal ganglion"
       ],
       "a": 3,
       "x": "It contains pseudounipolar sensory cell bodies for all three divisions.",
       "w": [
-        "It contains parasympathetic postganglionic cells.",
-        "It relays parotid secretomotor fibers.",
-        "It contains lower motor neurons for facial expression."
+        "Holds primary proprioceptive neurons, not most touch and pain neurons.",
+        "Second-order neurons for touch.",
+        "Second-order neurons for pain and temperature."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -5169,17 +5169,17 @@
       ],
       "q": "Which trigeminal branch serves as the usual postganglionic carrier of parotid secretomotor fibers?",
       "o": [
-        "Supraorbital nerve",
+        "Buccal nerve",
         "Auriculotemporal nerve",
-        "Infraorbital nerve",
+        "Inferior alveolar nerve",
         "Lingual nerve"
       ],
       "a": 1,
       "x": "Fibers from the otic ganglion travel with this V3 branch.",
       "w": [
-        "It carries forehead somatic sensation.",
-        "It carries midfacial somatic sensation.",
-        "It carries submandibular and sublingual secretomotor fibers."
+        "Sensory to cheek skin and mucosa.",
+        "Sensory to lower teeth; its mylohyoid branch is motor.",
+        "Carries chorda tympani fibres for submandibular and sublingual secretion."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -5199,19 +5199,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which lesion causes inability to move both eyes toward the right while preserving leftward gaze, assuming an isolated abducens nucleus injury?",
+      "q": "A patient cannot move either eye to the right, while leftward gaze and convergence are preserved. Which single lesion explains this?",
       "o": [
         "Right abducens nerve",
-        "Right optic nerve",
-        "Left trochlear nerve",
+        "Right medial longitudinal fasciculus",
+        "Left abducens nucleus",
         "Right abducens nucleus"
       ],
       "a": 3,
       "x": "It contains motor neurons and interneurons for conjugate rightward gaze.",
       "w": [
-        "It weakens only right eye abduction.",
-        "It causes visual loss rather than conjugate gaze palsy.",
-        "It weakens left superior oblique."
+        "Affects only right eye abduction.",
+        "Impairs right eye adduction on leftward gaze.",
+        "Causes a leftward gaze palsy."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -5268,14 +5268,14 @@
         "Around the abducens nucleus",
         "Around the dorsal motor vagal nucleus",
         "Around the hypoglossal nucleus",
-        "Around the red nucleus"
+        "Around the trigeminal motor nucleus"
       ],
       "a": 0,
       "x": "Facial motor fibers form the internal genu around CN VI nucleus in the pons.",
       "w": [
-        "This is in the medulla.",
-        "This is in the medulla.",
-        "This is in the midbrain."
+        "A medullary nucleus, away from the facial colliculus.",
+        "Lies under the hypoglossal trigone in the medulla.",
+        "Lies in the mid-pons and is not looped by VII."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -5329,17 +5329,17 @@
       ],
       "q": "Which ganglion contains primary taste sensory neuron cell bodies of CN VII?",
       "o": [
-        "Trigeminal motor nucleus",
-        "Submandibular ganglion",
+        "Nucleus of the solitary tract",
+        "Trigeminal ganglion",
         "Pterygopalatine ganglion",
         "Geniculate ganglion"
       ],
       "a": 3,
       "x": "It contains sensory cell bodies of the facial nerve, including taste fibers.",
       "w": [
-        "It supplies first-arch muscles.",
-        "It relays salivary parasympathetic fibers.",
-        "It relays parasympathetic fibers for lacrimal and nasal glands."
+        "Second-order taste neurons.",
+        "Cell bodies for general sensation of the face, not CN VII taste.",
+        "Parasympathetic relay; taste fibres pass through without cell bodies there."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -5426,16 +5426,16 @@
       "q": "Which nerve joins the greater petrosal nerve to form the nerve of the pterygoid canal?",
       "o": [
         "Chorda tympani",
-        "Greater occipital nerve",
+        "Tympanic nerve",
         "Deep petrosal nerve",
         "Lesser petrosal nerve"
       ],
       "a": 2,
       "x": "It carries sympathetic fibers from the internal carotid plexus.",
       "w": [
-        "It joins the lingual nerve.",
-        "It arises from the C2 dorsal ramus.",
-        "It heads toward the otic ganglion."
+        "Joins the lingual nerve.",
+        "Forms the tympanic plexus.",
+        "Goes to the otic ganglion."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -5460,14 +5460,14 @@
         "Cervical branch",
         "Marginal mandibular branch",
         "Temporal branch",
-        "Chorda tympani"
+        "Zygomatic branch"
       ],
       "a": 2,
       "x": "It carries VII motor fibers to the forehead muscles.",
       "w": [
-        "It supplies platysma.",
-        "It supplies lower lip muscles.",
-        "It carries taste and preganglionic parasympathetic fibers."
+        "Supplies platysma.",
+        "Supplies lower-lip muscles.",
+        "Mainly supplies orbicularis oculi; frontalis is supplied by the temporal branch."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -5489,17 +5489,17 @@
       ],
       "q": "During parotidectomy, which structure divides into temporofacial and cervicofacial divisions?",
       "o": [
-        "Hypoglossal nerve",
+        "Retromandibular vein",
         "Facial nerve trunk",
-        "Auriculotemporal nerve",
-        "Glossopharyngeal nerve"
+        "External carotid artery",
+        "Great auricular nerve"
       ],
       "a": 1,
       "x": "It branches in the parotid to innervate facial expression muscles, not the gland itself.",
       "w": [
-        "It supplies tongue muscles.",
-        "It carries sensory and postganglionic secretomotor fibers.",
-        "Its parasympathetic route supplies parotid secretion indirectly."
+        "Has anterior and posterior divisions, not temporofacial and cervicofacial.",
+        "Ends as the maxillary and superficial temporal arteries.",
+        "Divides into anterior and posterior branches superficial to the gland."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -5681,17 +5681,17 @@
       ],
       "q": "Which nerve supplies general sensation and taste to most of the posterior third of the tongue?",
       "o": [
-        "Facial nerve",
+        "Internal laryngeal nerve",
         "Glossopharyngeal nerve",
-        "Hypoglossal nerve",
+        "Chorda tympani",
         "Lingual nerve"
       ],
       "a": 1,
       "x": "CN IX carries both modalities from this region.",
       "w": [
-        "It carries taste from most anterior two-thirds.",
-        "It is predominantly motor to tongue.",
-        "It carries general sensation from anterior tongue."
+        "Supplies the most posterior region near the epiglottis only.",
+        "Taste from the anterior two-thirds.",
+        "General sensation from the anterior two-thirds."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -5713,17 +5713,17 @@
       ],
       "q": "Taste from circumvallate papillae is carried chiefly by which nerve despite their anterior location relative to the sulcus terminalis?",
       "o": [
-        "Lingual nerve alone",
+        "Lingual nerve (V3)",
         "Chorda tympani",
         "Glossopharyngeal nerve",
-        "Hypoglossal nerve"
+        "Internal laryngeal nerve"
       ],
       "a": 2,
       "x": "Circumvallate papillae are a classic exception to anterior tongue taste supply.",
       "w": [
-        "It carries general somatic sensation.",
-        "It carries taste from most other anterior tongue papillae.",
-        "It supplies tongue motor function."
+        "General sensation from the anterior two-thirds, not vallate taste.",
+        "Taste from the anterior tongue excluding vallate papillae.",
+        "Taste near the epiglottis."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -5747,15 +5747,15 @@
       "o": [
         "Carotid sinus nerve",
         "Tympanic nerve of Jacobson",
-        "Chorda tympani",
-        "Pharyngeal branch of X"
+        "Lesser petrosal nerve",
+        "Chorda tympani"
       ],
       "a": 1,
       "x": "It conveys sensory fibers and preganglionic parasympathetic fibers toward the lesser petrosal pathway.",
       "w": [
-        "It carries afferents from carotid receptors.",
-        "It traverses the middle ear but belongs to VII.",
-        "It joins the pharyngeal plexus."
+        "Descends to the carotid sinus and body.",
+        "Leaves the tympanic plexus rather than entering to form it.",
+        "A VII branch crossing the middle ear without forming the plexus."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -5811,15 +5811,15 @@
       "o": [
         "Glossopharyngeal",
         "Vagus",
-        "Optic",
-        "Accessory spinal root"
+        "Mandibular division of trigeminal",
+        "Hypoglossal"
       ],
       "a": 1,
       "x": "Its branchial motor output contracts pharyngeal muscles.",
       "w": [
-        "It provides the classic afferent limb.",
-        "It mediates visual afference.",
-        "It supplies SCM and trapezius."
+        "Provides the main afferent limb.",
+        "Motor to mastication muscles and tensors, not the gag efferent.",
+        "Motor to tongue muscles."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -5969,7 +5969,7 @@
       ],
       "q": "Which vagal nucleus supplies much of the preganglionic parasympathetic output to abdominal viscera?",
       "o": [
-        "Spinal trigeminal nucleus",
+        "Nucleus of the solitary tract",
         "Inferior salivatory nucleus",
         "Dorsal motor nucleus of vagus",
         "Nucleus ambiguus"
@@ -5977,9 +5977,9 @@
       "a": 2,
       "x": "It provides visceral efferent fibers to many thoracoabdominal organs.",
       "w": [
-        "It receives somatic sensory afferents.",
-        "It supplies IX parotid secretomotor fibers.",
-        "It supplies branchial motor and some cardiac parasympathetic fibers."
+        "Receives visceral afferents.",
+        "IX outflow to the parotid.",
+        "Branchial motor and cardioinhibitory fibres, not most abdominal output."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -6002,16 +6002,16 @@
       "q": "Stimulation of the posterior external auditory canal evokes cough in some patients. Which branch mediates the afferent trigger?",
       "o": [
         "Auricular branch of vagus",
-        "Greater petrosal nerve",
-        "Lesser petrosal nerve",
-        "Hypoglossal nerve"
+        "Auriculotemporal nerve",
+        "Great auricular nerve",
+        "Tympanic branch of glossopharyngeal"
       ],
       "a": 0,
       "x": "Arnold nerve supplies part of the external acoustic canal.",
       "w": [
-        "It carries parasympathetic fibers.",
-        "It carries IX secretomotor fibers.",
-        "It supplies tongue muscles."
+        "Supplies the anterior and superior canal; it is not the cough (Arnold) reflex afferent.",
+        "Supplies skin over the lower auricle and angle of jaw.",
+        "Sensory to the middle ear, not the posterior canal."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -6066,16 +6066,16 @@
       "q": "Which skull opening does the spinal accessory root enter before leaving the skull through the jugular foramen?",
       "o": [
         "Foramen magnum",
-        "Foramen spinosum",
-        "Optic canal",
+        "Foramen lacerum",
+        "Stylomastoid foramen",
         "Hypoglossal canal"
       ],
       "a": 0,
       "x": "Spinal rootlets ascend into the cranial cavity via this opening.",
       "w": [
-        "It transmits the middle meningeal artery.",
-        "It transmits II and ophthalmic artery.",
-        "It transmits XII."
+        "No XI root passes through it.",
+        "Exit for VII.",
+        "Transmits XII."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -6671,19 +6671,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which nerve corresponds to the first pharyngeal arch?",
+      "q": "Which nerve supplies the muscles derived from the first pharyngeal arch?",
       "o": [
-        "Facial",
-        "Glossopharyngeal",
-        "Vagus",
-        "Trigeminal, chiefly V3 for motor supply"
+        "Facial nerve",
+        "Glossopharyngeal nerve",
+        "Maxillary division of trigeminal (V2)",
+        "Mandibular division of trigeminal (V3)"
       ],
       "a": 3,
       "x": "First arch muscles include mastication and receive V3 motor fibers.",
       "w": [
-        "Associated with the second arch.",
-        "Associated with the third arch.",
-        "Associated with fourth and sixth arches."
+        "Nerve of the second arch.",
+        "Nerve of the third arch.",
+        "Purely sensory, so it supplies no arch muscles."
       ],
       "question_type": "conceptual",
       "source_type": "original",

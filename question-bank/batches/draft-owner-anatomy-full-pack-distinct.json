@@ -19,15 +19,15 @@
       "o": [
         "Optic canal",
         "Superior orbital fissure",
-        "Inferior orbital fissure",
-        "Foramen ovale"
+        "Foramen rotundum",
+        "Inferior orbital fissure"
       ],
       "a": 1,
       "x": "These nerves enter the orbit through this fissure, with different relations to the tendinous ring.",
       "w": [
-        "It transmits CN II and ophthalmic artery.",
-        "It transmits structures including infraorbital and zygomatic nerves.",
-        "It transmits V3."
+        "Carries CN II and ophthalmic artery.",
+        "Carries V2.",
+        "Carries infraorbital and zygomatic branches of V2."
       ],
       "question_type": "conceptual",
       "source_type": "adapted_from_supplied_pdf",
@@ -51,16 +51,16 @@
       "q": "Which nucleus processes discriminative touch from the face?",
       "o": [
         "Spinal trigeminal nucleus",
-        "Nucleus ambiguus",
+        "Nucleus of the solitary tract",
         "Mesencephalic trigeminal nucleus",
         "Principal sensory trigeminal nucleus"
       ],
       "a": 3,
       "x": "Located in the pons, it relays tactile information.",
       "w": [
-        "It is principally associated with pain and temperature.",
-        "It is a branchial motor nucleus.",
-        "It contains primary proprioceptive neuron bodies."
+        "Pain and temperature.",
+        "Taste and visceral afferents.",
+        "Jaw proprioception."
       ],
       "question_type": "conceptual",
       "source_type": "adapted_from_supplied_pdf",
@@ -183,16 +183,16 @@
       "q": "A 46-year-old woman undergoes parotidectomy for a pleomorphic adenoma. Postoperatively, she notices sweating and flushing over the preauricular and temporal skin whenever she eats sour foods. Which anatomical nerve injury and aberrant regeneration explain Frey syndrome?",
       "o": [
         "Injury to auriculotemporal nerve fibers; aberrant reinnervation of sweat glands by parasympathetic secretomotor fibers from the otic ganglion",
-        "Injury to chorda tympani nerve; aberrant reinnervation of submandibular gland by facial motor fibers",
-        "Injury to greater petrosal nerve; aberrant regeneration into the lacrimal gland",
-        "Injury to lingual nerve; loss of general sensation from the anterior two-thirds of the tongue"
+        "Injury to great auricular nerve fibres; aberrant reinnervation of sweat glands by sympathetic fibres from the superior cervical ganglion",
+        "Injury to facial nerve cervical branch; aberrant reinnervation of sweat glands by secretomotor fibres from the submandibular ganglion",
+        "Injury to greater petrosal nerve; aberrant reinnervation of sweat glands by parasympathetic fibres from the pterygopalatine ganglion"
       ],
       "a": 0,
-      "x": "Postganglionic parasympathetic fibers (from the glossopharyngeal nerve → tympanic plexus → lesser petrosal nerve → otic ganglion) travel in the auriculotemporal nerve to the parotid gland; damaged fibers cross-innervate cholinergic sympathetic sweat glands of overlying facial skin.",
+      "x": "After parotid surgery, injured postganglionic parasympathetic fibers from the otic ganglion traveling with the auriculotemporal nerve may regenerate toward cutaneous eccrine sweat glands instead of salivary tissue. Eccrine sweat glands normally receive sympathetic cholinergic innervation; aberrant cholinergic stimulation during eating causes gustatory sweating.",
       "w": [
-        "Chorda tympani (from facial nerve) carries taste from anterior two-thirds of tongue and secretomotor fibers to submandibular/sublingual glands via the submandibular ganglion.",
-        "Greater petrosal nerve carries parasympathetic secretomotor fibers to the lacrimal gland via the pterygopalatine ganglion (“crocodile tears” when aberrantly misdirected).",
-        "Lingual nerve carries general somatic sensation from the anterior two-thirds of the tongue, not secretomotor fibers to parotid sweat glands."
+        "Great auricular injury causes numbness over the lower ear; it does not produce gustatory sweating.",
+        "The cervical branch supplies platysma, and submandibular fibres are not involved.",
+        "This pathway serves lacrimal and nasal glands, not the parotid bed."
       ],
       "question_type": "conceptual",
       "source_type": "adapted_from_supplied_pdf",
@@ -316,15 +316,15 @@
       "o": [
         "Right subclavian artery",
         "Arch of the aorta adjacent to the ligamentum arteriosum",
-        "Common carotid artery",
-        "Internal jugular vein"
+        "Left subclavian artery",
+        "Brachiocephalic trunk"
       ],
       "a": 1,
       "x": "The left recurrent laryngeal nerve passes beneath the aortic arch near the ligamentum arteriosum. The left fourth aortic arch contributes to the definitive aortic arch; the dorsal left sixth arch forms the ductus arteriosus, which becomes the ligamentum arteriosum after closure. Persistence of the left sixth arch during development explains the low position of this nerve.",
       "w": [
-        "The right recurrent laryngeal nerve loops beneath the right subclavian artery (derived from the right fourth aortic arch) after regression of the distal right sixth arch.",
-        "The common carotid artery arises from the third aortic arch and does not form the loop for the recurrent laryngeal nerve.",
-        "The internal jugular vein is a systemic venous channel, not the arterial arch under which the nerve hooks."
+        "Loop of the right recurrent laryngeal nerve.",
+        "The left nerve hooks more distally, under the aortic arch.",
+        "Neither recurrent laryngeal nerve normally loops under it."
       ],
       "question_type": "conceptual",
       "source_type": "adapted_from_supplied_pdf",
@@ -380,17 +380,17 @@
       ],
       "q": "A patient with mitral stenosis develops left atrial enlargement that compresses an adjacent structure in the posterior/middle mediastinum, causing hoarseness due to left vocal cord paralysis. Which nerve is compressed?",
       "o": [
-        "Right phrenic nerve",
-        "Left recurrent laryngeal nerve (Ortner / cardiovocal syndrome)",
-        "Right vagus nerve posterior to the right bronchus",
-        "Thoracodorsal nerve"
+        "Left phrenic nerve",
+        "Left recurrent laryngeal nerve",
+        "Right recurrent laryngeal nerve",
+        "External branch of the left superior laryngeal nerve"
       ],
       "a": 1,
       "x": "Ortner (cardiovocal) syndrome occurs when an enlarged left atrium or pulmonary artery compresses the left recurrent laryngeal nerve beneath the aortic arch.",
       "w": [
-        "The right phrenic nerve passes along the right brachiocephalic vein, superior vena cava, and right atrium to innervate the right hemidiaphragm.",
-        "Compression of the vagus trunk does not selectively cause isolated vocal cord hoarseness via left atrial enlargement.",
-        "The thoracodorsal nerve innervates latissimus dorsi in the posterior axillary wall."
+        "Supplies the diaphragm; injury does not paralyse a vocal cord.",
+        "Loops under the right subclavian artery, away from the left atrium.",
+        "Lies in the neck near the superior thyroid vessels, not near the left atrium."
       ],
       "question_type": "conceptual",
       "source_type": "adapted_from_supplied_pdf",
@@ -1174,15 +1174,15 @@
       "o": [
         "External branch of the superior laryngeal nerve",
         "Internal branch of the superior laryngeal nerve",
-        "Ansa cervicalis",
-        "Hypoglossal nerve"
+        "Recurrent laryngeal nerve",
+        "Ansa cervicalis (superior root)"
       ],
       "a": 0,
       "x": "The external laryngeal nerve descends near the superior thyroid vessels to innervate the cricothyroid muscle (which tenses/lengthens the vocal folds to raise pitch); injury causes loss of high- pitched voice and vocal fatigue/hoarseness.",
       "w": [
-        "The internal laryngeal nerve pierces the thyrohyoid membrane to provide sensory innervation above the vocal folds (afferent limb of cough reflex).",
-        "Ansa cervicalis (C1–C3) innervates infrahyoid strap muscles (omohyoid, sternohyoid, sternothyroid).",
-        "Hypoglossal nerve (CN XII) innervates extrinsic and intrinsic tongue muscles (except palatoglossus)."
+        "Sensory; runs with the superior laryngeal artery through the thyrohyoid membrane.",
+        "Related to the inferior thyroid artery.",
+        "Supplies strap muscles; injury does not typically cause this voice change."
       ],
       "question_type": "conceptual",
       "source_type": "adapted_from_supplied_pdf",
@@ -1203,19 +1203,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A 50-year-old man presents with left-sided Horner syndrome (ptosis, miosis, anhidrosis of left face) and left-sided tongue deviation to the left on protrusion due to a lesion in the medial medulla or hypoglossal canal. Which structure is damaged when tongue deviation occurs?",
+      "q": "A patient's tongue deviates to the left on protrusion, with left-sided atrophy and fasciculations. Which of the listed structures best explains this lower motor neuron pattern?",
       "o": [
         "Right hypoglossal nerve",
         "Left hypoglossal nerve (CN XII)",
-        "Left glossopharyngeal nerve (CN IX)",
-        "Left vagus nerve (CN X)"
+        "Left corticobulbar fibres above the hypoglossal nucleus",
+        "Right corticobulbar fibres above the hypoglossal nucleus"
       ],
       "a": 1,
-      "x": "When the left genioglossus is paralyzed by a left CN XII lesion, the unopposed right genioglossus pushes the tongue tip toward the paralyzed left side on protrusion.",
+      "x": "A left hypoglossal lower motor neuron lesion causes ipsilateral weakness, atrophy and fasciculations. The intact right genioglossus deviates the protruded tongue leftward. The hypoglossal nucleus or fascicle may cause similar findings; of the options, the left hypoglossal nerve is the best fit.",
       "w": [
-        "Injury to the right hypoglossal nerve would deviate the protruded tongue to the right (because genioglossus pushes the tongue forward and toward the opposite side).",
-        "CN IX innervates stylopharyngeus and provides taste/sensation to the posterior one-third of the tongue.",
-        "CN X innervates most palatal and pharyngeal muscles and causes uvular deviation away from a unilateral lesion."
+        "A right hypoglossal lesion produces right-sided lower motor neuron signs.",
+        "A left supranuclear lesion typically weakens the right side without denervation signs.",
+        "A right supranuclear lesion may cause leftward deviation but typically lacks denervation atrophy and fasciculations."
       ],
       "question_type": "conceptual",
       "source_type": "adapted_from_supplied_pdf",
@@ -2294,17 +2294,17 @@
       ],
       "q": "Which structure lies most medial in the carotid sheath (which contains the common/internal carotid artery, internal jugular vein, and vagus nerve)?",
       "o": [
-        "Common / internal carotid artery (medial); internal jugular vein (lateral); vagus nerve (posterior between artery and vein)",
-        "Internal jugular vein (medial); carotid artery (lateral)",
-        "Vagus nerve (anterior to carotid artery); phrenic nerve (inside sheath)",
-        "Sympathetic chain (inside carotid sheath)"
+        "Common / internal carotid artery",
+        "Internal jugular vein",
+        "Vagus nerve",
+        "Deep cervical lymph nodes"
       ],
       "a": 0,
       "x": "Within the carotid sheath, the carotid artery sits medially, the internal jugular vein sits laterally, and the vagus nerve runs posteriorly in the groove between them.",
       "w": [
-        "Reverses medial and lateral positions of the artery and vein.",
-        "The phrenic nerve lies on the anterior surface of scalenus anterior on the prevertebral fascia, outside the carotid sheath.",
-        "The cervical sympathetic chain lies posterior to the carotid sheath on the prevertebral fascia/longus capitis/colli."
+        "Lies lateral to the artery.",
+        "Lies posteriorly in the groove between artery and vein.",
+        "Lie mainly along the internal jugular vein, laterally."
       ],
       "question_type": "conceptual",
       "source_type": "adapted_from_supplied_pdf",
@@ -3086,17 +3086,17 @@
       ],
       "q": "A 54-year-old man presents with a left-sided facial nerve (CN VII) palsy involving both the upper and lower face (inability to close left eye, loss of left nasolabial fold, drooling at left corner of mouth) along with left abducens (CN VI) palsy and right-sided hemiparesis. Where is the lesion located?",
       "o": [
-        "Caudal/ventral left pons (Millard-Gubler / pontine lesion involving CN VII fascicle/nucleus, CN VI, and corticospinal tract)",
-        "Left primary motor cortex (contralateral lower-face-sparing central facial palsy)",
-        "Midbrain oculomotor nucleus",
-        "Medullary pyramid alone"
+        "Left caudal pons",
+        "Left facial motor cortex and corticobulbar tract",
+        "Left cerebellopontine angle",
+        "Left midbrain at the cerebral peduncle"
       ],
       "a": 0,
       "x": "A lower motor neuron facial nerve lesion in the pons paralyzes both upper and lower ipsilateral facial muscles, accompanied by ipsilateral CN VI (lateral rectus) palsy and contralateral corticospinal hemiparesis.",
       "w": [
-        "An upper motor neuron (cortical/capsular) lesion spares the forehead/upper face due to bilateral corticobulbar innervation of the upper facial motor nucleus.",
-        "CN III and IV nuclei lie in the midbrain, not the pons.",
-        "A medullary pyramid lesion causes contralateral hemiparesis without CN VI or VII involvement."
+        "Gives right-sided lower facial weakness, sparing the forehead.",
+        "Affects VII and VIII without contralateral hemiparesis or typical VI palsy.",
+        "Weber syndrome involves CN III, not VI and VII."
       ],
       "question_type": "conceptual",
       "source_type": "adapted_from_supplied_pdf",
@@ -3117,19 +3117,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A 30-year-old man presents with a right-sided facial nerve palsy (both forehead and lower face affected), hyperacusis in the right ear, and loss of taste from the anterior two-thirds of the right tongue, with normal lacrimation and normal stapedius/chorda tympani function distal to a stylomastoid foramen lesion. At which level along the facial nerve course is the lesion located?",
+      "q": "A complete focal right facial nerve lesion causes weakness of the whole right face, hyperacusis and loss of taste over the anterior two-thirds of the right tongue, with preserved lacrimation. At which level is the lesion most likely?",
       "o": [
-        "Facial canal proximal to the chorda tympani and nerve to stapedius, but distal to the geniculate ganglion / greater petrosal nerve",
-        "Stylomastoid foramen (extratemporal exit)",
-        "Internal acoustic meatus / geniculate ganglion",
-        "Parotid gland terminal branches only"
+        "Facial canal between the geniculate ganglion and the nerve to stapedius",
+        "Stylomastoid foramen",
+        "Internal acoustic meatus",
+        "Facial canal between the nerve to stapedius and the chorda tympani"
       ],
       "a": 0,
-      "x": "A lesion in the facial canal above the chorda tympani and nerve to stapedius—but below the greater petrosal nerve—causes ipsilateral facial paralysis, hyperacusis (loss of stapedius dampening), and loss of anterior two-thirds taste (chorda tympani), while sparing lacrimation (greater petrosal nerve).",
+      "x": "The affected segment is distal to the origin of the greater petrosal nerve, preserving tear secretion, but proximal to the nerve to stapedius and the chorda tympani. This explains the facial paralysis, hyperacusis and taste loss.",
       "w": [
-        "A stylomastoid foramen lesion (classic Bell’s palsy) causes motor facial paralysis alone without hyperacusis or chorda tympani taste loss.",
-        "A geniculate ganglion lesion additionally impairs lacrimation via the greater petrosal nerve.",
-        "Intraparotid lesions affect only motor branches to facial expression muscles."
+        "At this level the intratemporal branches to stapedius and chorda tympani have already departed.",
+        "A complete lesion here also interrupts lacrimal secretomotor fibers before the greater petrosal nerve branches.",
+        "At this level taste is affected, but the nerve to stapedius has already departed."
       ],
       "question_type": "conceptual",
       "source_type": "adapted_from_supplied_pdf",
@@ -3155,14 +3155,14 @@
         "Maxillary nerve (CN V2)",
         "Mandibular nerve (CN V3)",
         "Middle meningeal artery",
-        "Optic nerve (CN II)"
+        "Ophthalmic nerve (CN V1)"
       ],
       "a": 0,
       "x": "Foramen rotundum transmits the maxillary division of the trigeminal nerve (CN V2) from the middle cranial fossa into the pterygopalatine fossa.",
       "w": [
-        "The mandibular nerve (CN V3) exits the skull through the foramen ovale (along with the accessory meningeal artery and lesser petrosal nerve).",
-        "The middle meningeal artery (branch of maxillary artery) enters the middle cranial fossa via the foramen spinosum.",
-        "The optic nerve (CN II) and ophthalmic artery pass through the optic canal."
+        "Uses foramen ovale.",
+        "Uses foramen spinosum.",
+        "Its branches use the superior orbital fissure."
       ],
       "question_type": "conceptual",
       "source_type": "adapted_from_supplied_pdf",
@@ -5660,17 +5660,17 @@
       ],
       "q": "Which description correctly identifies the motor innervation of trapezius?",
       "o": [
-        "Medial pectoral nerve primarily",
-        "Medial and lateral pectoral nerves",
-        "Nerve to subclavius",
+        "Dorsal scapular nerve",
+        "Thoracodorsal nerve",
+        "Suprascapular nerve",
         "Spinal accessory nerve"
       ],
       "a": 3,
       "x": "Trapezius: Spinal accessory nerve. Cranial nerve XI provides its principal motor supply; upper cervical spinal nerve contributions carry sensation including proprioceptive input.",
       "w": [
-        "The medial pectoral nerve ordinarily supplies the pectoralis minor and also contributes to the pectoralis major; it is not the principal motor supply of trapezius.",
-        "These brachial plexus branches supply the pectoralis major rather than the posterior scapular muscle trapezius.",
-        "The nerve to subclavius supplies the small muscle beneath the clavicle; it does not supply trapezius."
+        "Supplies rhomboids.",
+        "Supplies latissimus dorsi.",
+        "Supplies supraspinatus and infraspinatus."
       ],
       "question_type": "conceptual",
       "source_type": "adapted_from_supplied_pdf",
