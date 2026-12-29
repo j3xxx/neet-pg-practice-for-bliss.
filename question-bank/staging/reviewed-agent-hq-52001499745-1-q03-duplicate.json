@@ -1,0 +1,48 @@
+{
+  "kind": "agent-hq-duplicate-disposition-v1",
+  "checked_main": "5feca02e77e9c4a0409316ee91184e31930b0bb5",
+  "manifest_blob": "cd443a4a05fd01b7d8ea2b111020f459a0a0a3c5",
+  "medical_review_status": "pending",
+  "publication_status": "draft",
+  "eligible_questions": [],
+  "rejected_ids": [
+    "agent-hq-52001499745-1-3",
+    "agent-hq-52000554538-1-4"
+  ],
+  "retain": {
+    "id": "draft-0095",
+    "path": "question-bank/batches/draft-community-epidemiology-005.json",
+    "blob": "7ecadaf63bc5b108c541fd132326c2c187c7669d",
+    "also_embedded": true,
+    "playable_in_previous_production_matched_fixture": true
+  },
+  "prior_audit": {
+    "path": "question-bank/staging/audited-agent-hq-52001499745-1-q3.json",
+    "blob": "ee4dd18d809d3df7eef1316cb5e368733eed5326"
+  },
+  "decisions": [
+    {
+      "id": "agent-hq-52001499745-1-3",
+      "input_blob_sha": "a5321c9a8b57732fa5112dae5063a94db83724d6",
+      "source_path": "question-bank/staging/agent-hq-52001499745-1.json",
+      "decision": "withhold_concept_duplicate",
+      "duplicate_of": "draft-0095",
+      "reason": "Both test recognition that allocation concealment prevents recruiters from predicting the next assignment. The draft asks the learner to pick an implementation of the same safeguard. Block randomization is a stem detail and does not add a separate tested inference."
+    },
+    {
+      "id": "agent-hq-52000554538-1-4",
+      "input_blob_sha": "560ac0413574c3b37d6709014cf111e82d9a1d7a",
+      "source_path": "question-bank/staging/agent-hq-52000554538-1.json",
+      "decision": "withhold_concept_duplicate",
+      "duplicate_of": "draft-0095",
+      "reason": "The centralized web response system cues the same intervention-assignment safeguard. The earlier empty generation-screen flags do not constitute independent clearance."
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08",
+      "section": "8.3.1–8.3.2, sequence generation, allocation concealment and blinding"
+    }
+  ],
+  "notes": "Preserve the original drafts and existing question. Do not return either draft to the rewrite or release queue merely by changing wording or explanation length. Targeted comparison only. No changes to the playable chapter count were made."
+}
