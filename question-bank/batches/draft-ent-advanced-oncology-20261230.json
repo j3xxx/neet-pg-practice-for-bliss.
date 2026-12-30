@@ -1,0 +1,650 @@
+{
+  "batch_id": "draft-ent-advanced-oncology-20261230",
+  "subject": "ENT",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "ent-advanced-20261230-head-001",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A fit patient undergoes resection of a lateral oral tongue squamous carcinoma and adequate neck dissection. Margins are clear, but one cervical nodal metastasis shows microscopic extranodal extension. Renal function and hearing are adequate. What postoperative approach best reflects the ASCO recommendation for this high-risk pathological feature?",
+      "o": [
+        "Surveillance only because there is a single positive node",
+        "Postoperative chemotherapy without irradiation",
+        "Postoperative radiotherapy with concurrent cisplatin if eligible",
+        "Postoperative unilateral neck radiotherapy alone because the primary margin is clear"
+      ],
+      "a": 2,
+      "x": "Core concept: Adjuvant treatment after oral cavity cancer surgery depends on pathological features predicting recurrence, not only the primary resection margin or number of involved nodes.\nMechanism: Extranodal extension signifies metastatic carcinoma extending beyond a lymph node capsule into surrounding tissue, indicating aggressive regional behavior and possible residual microscopic disease.\nWhy correct: ASCO recommends concurrent cisplatin-based postoperative chemoradiotherapy for eligible oral cavity cancer patients with extranodal extension in any positive node.\nHigh-yield: Clear primary margins and limited nodal number do not negate the adverse significance of histologically documented extranodal extension in a medically suitable patient.\nExam trap: An isolated positive node without extranodal extension after adequate dissection may be handled differently, so read the nodal pathology carefully.\nRevision takeaway: Separate postoperative radiotherapy indications from the especially high-risk features that support adding concurrent systemic therapy to radiation.",
+      "w": [
+        "Surveillance alone overlooks the high-risk extranodal extension, even though the primary was removed and only one involved lymph node was counted.",
+        "Chemotherapy alone does not deliver the definitive postoperative locoregional radiation component indicated for this pattern of high-risk resected oral cavity disease.",
+        "Radiotherapy alone may be appropriate when concurrent treatment is contraindicated, but the vignette specifically describes eligibility for cisplatin and confirmed extranodal extension."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ASCO Clinical Practice Guideline: Management of the Neck in Squamous Cell Carcinoma of the Oral Cavity and Oropharynx https://doi.org/10.1200/JCO.18.01921; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-002",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After resection of a localized oral cavity carcinoma, a focal mucosal margin contains invasive carcinoma. The surgical team judges a further limited excision feasible without major functional compromise. Which initial multidisciplinary strategy most directly addresses the inadequate primary-site clearance?",
+      "o": [
+        "Re-resection to establish a negative margin, with adjuvant therapy based on final risk factors",
+        "Assume small positive margins are equivalent to close but negative margins",
+        "Perform only another elective neck dissection without treating the primary bed",
+        "Use surveillance until macroscopic tumor is demonstrated"
+      ],
+      "a": 0,
+      "x": "Core concept: A positive margin means viable invasive carcinoma reaches the resection edge and carries a different risk from a histologically negative but close margin.\nMechanism: Additional appropriately planned surgery may remove residual primary-site cancer and clarify final pathological margin status when acceptable functional outcomes remain possible.\nWhy correct: Indian clinical practice guidance supports re-resection for positive margins when feasible, followed by risk-adapted adjuvant treatment rather than ignoring residual disease.\nHigh-yield: If further excision is not feasible or other adverse features remain, postoperative chemoradiotherapy or other appropriate specialist-selected treatment may be required.\nExam trap: Margin status and nodal risk are related but distinct issues; additional nodal surgery cannot directly clear an involved mucosal primary margin.\nRevision takeaway: For an actionable positive margin, consider whether oncologically adequate further resection is feasible before deciding definitive postoperative therapy.",
+      "w": [
+        "A close negative margin is not identical to invasive tumor at the cut surface, and pathological involvement cannot be dismissed merely because focal.",
+        "Elective neck dissection addresses regional nodal disease and would not remove the primary tumor cells present at the involved mucosal resection edge.",
+        "Waiting for visible recurrence leaves a recognized possibility of microscopic residual cancer untreated when further oncologic management is already indicated."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Indian Clinical Practice Consensus Guidelines for Oral Cavity Cancer: Update 2022 https://admin.oralcancertaskforce.org/uploads/indian_clinical_practice_consensus_guidelines_for_2_7a1e936941.pdf; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-003",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with pT2 oral cavity squamous carcinoma has clear margins, no perineural or lymphovascular invasion, and one small ipsilateral node without extranodal extension. A high-quality neck dissection removed 26 nodes. Which principle best matches the ASCO recommendation regarding routine adjuvant irradiation of the neck?",
+      "o": [
+        "Every metastatic cervical node automatically mandates concurrent chemoradiotherapy",
+        "Neck irradiation is mandatory solely because the node was ipsilateral",
+        "A second radical neck dissection is routinely required when at least 18 nodes have been sampled",
+        "Neck radiotherapy is not routinely indicated for isolated pN1 without extranodal extension after adequate dissection and no other adverse features"
+      ],
+      "a": 3,
+      "x": "Core concept: The need for postoperative neck irradiation is determined by residual regional risk, adequacy of dissection, nodal pathology and adverse features of the primary.\nMechanism: An adequately dissected neck with a single small involved node lacking extranodal extension represents a different risk group from higher nodal burden.\nWhy correct: ASCO does not routinely recommend adjuvant neck radiation in this carefully specified low-risk pN1 setting when no independent primary-site risk warrants it.\nHigh-yield: Management still requires complete staging, multidisciplinary review and appropriate surveillance, and individual anatomical or pathological details may change the decision.\nExam trap: Do not treat all pN-positive disease as one category; extranodal extension, nodal burden and quality of surgery affect the postoperative strategy.\nRevision takeaway: Interpret pN1 without extranodal extension in the context of the primary tumor features before deciding whether neck irradiation is necessary.",
+      "w": [
+        "Concurrent chemotherapy is not required merely because any node is positive; specific high-risk features and medical suitability inform that escalation.",
+        "Ipsilateral location alone is not a sufficient reason to mandate neck irradiation following adequate dissection with no additional adverse primary features.",
+        "A high-quality nodal yield supports staging adequacy; repeating a radical neck dissection is not routinely required simply because one node was involved."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ASCO Clinical Practice Guideline: Management of the Neck in Squamous Cell Carcinoma of the Oral Cavity and Oropharynx https://doi.org/10.1200/JCO.18.01921; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-004",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with a lateral oral tongue carcinoma is planned for resection. Imaging and clinical assessment indicate ipsilateral cN0 disease, but the team elects prophylactic neck dissection because occult nodal metastasis remains a concern. Which selective nodal field is recommended in this setting?",
+      "o": [
+        "Levels II, III and IV only, leaving the submandibular region intact",
+        "Levels Ia, Ib, II and III",
+        "Levels V and VI only",
+        "Level VI with bilateral paratracheal clearance"
+      ],
+      "a": 1,
+      "x": "Core concept: Elective neck dissection in clinically node-negative oral cavity squamous carcinoma aims to manage occult disease in the lymphatic basins most relevant to the primary.\nMechanism: Submental and submandibular lymph nodes as well as upper and middle jugular nodes are important regional drainage pathways for oral cavity malignancies.\nWhy correct: ASCO identifies levels Ia, Ib, II and III as the recommended ipsilateral elective dissection field for clinically negative oral cavity necks in appropriate patients.\nHigh-yield: A clinically positive neck may require a different therapeutic field, including additional levels according to nodal involvement and anatomical risk.\nExam trap: A negative clinical nodal assessment does not mean microscopic nodal metastasis is impossible or make all neck levels equally likely to contain disease.\nRevision takeaway: Distinguish elective oral cavity neck dissection of levels I through III from therapeutic dissection or central compartment thyroid-oriented surgery.",
+      "w": [
+        "Levels II through IV omit level I, including the submental and submandibular groups important for drainage of the oral cavity primary site.",
+        "Levels V and VI target posterior triangle and central compartment nodes rather than covering the main elective lymphatic drainage field of oral tongue carcinoma.",
+        "Central paratracheal clearance chiefly addresses the anterior central neck, not the standard elective lateral cervical nodal field for this oral cavity malignancy."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ASCO Clinical Practice Guideline: Management of the Neck in Squamous Cell Carcinoma of the Oral Cavity and Oropharynx https://doi.org/10.1200/JCO.18.01921; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-005",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During treatment planning for an advanced floor-of-mouth squamous carcinoma approaching the midline, the ipsilateral neck contains metastatic disease but contralateral imaging is negative. Which anatomical consideration justifies discussion of elective treatment of the clinically negative contralateral neck?",
+      "o": [
+        "The contralateral cervical lymphatic system cannot receive drainage from oral tumors",
+        "Electrical activity in spinal accessory nerve proves every contralateral node is malignant",
+        "The approaching-midline primary has access to bilateral lymphatic drainage pathways",
+        "Level VI is invariably the only route of spread for floor-of-mouth carcinoma"
+      ],
+      "a": 2,
+      "x": "Core concept: Regional lymphatic drainage patterns influence whether treatment of a clinically uninvolved contralateral neck is appropriate in advanced oral cavity malignancy.\nMechanism: Tumors close to the midline in the oral tongue or floor of mouth can drain across midline into contralateral cervical lymphatic basins.\nWhy correct: The primary's site and extent therefore support consideration of elective contralateral neck management despite absent radiologically evident disease on that side.\nHigh-yield: ASCO discusses elective contralateral dissection for selected advanced or approaching-midline oral tongue and floor-of-mouth tumors with contralateral cN0 disease.\nExam trap: Negative imaging establishes clinical nodal status but cannot reliably exclude microscopic metastases in an anatomically at-risk contralateral basin.\nRevision takeaway: Consider both the tumor's location relative to the midline and its extent when evaluating risks of bilateral cervical nodal spread.",
+      "w": [
+        "Contralateral lymphatic drainage is possible for tumors near the midline, so a negative clinical examination does not establish absence of that pathway.",
+        "Accessory nerve electrical activity assesses neural function and provides no direct evidence that any lymph node contains metastatic squamous carcinoma.",
+        "The floor of mouth drains to relevant cervical lymphatic basins including level I and jugular groups, not invariably through central level VI alone."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ASCO Clinical Practice Guideline: Management of the Neck in Squamous Cell Carcinoma of the Oral Cavity and Oropharynx https://doi.org/10.1200/JCO.18.01921; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-006",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Under AJCC eighth-edition clinical staging, a transcriptionally active HPV-associated oropharyngeal tonsillar carcinoma has three ipsilateral metastatic cervical nodes, measuring 2.0, 4.0 and 5.5 cm. There are no contralateral nodes, and no distant metastases. What is the clinical regional N category?",
+      "o": [
+        "cN2b",
+        "cN3",
+        "cN2",
+        "cN1"
+      ],
+      "a": 3,
+      "x": "Core concept: HPV-mediated oropharyngeal squamous carcinoma has an AJCC eighth-edition clinical nodal staging framework distinct from conventional p16-negative head and neck cancer.\nMechanism: For this staging system the critical clinical features include nodal laterality and whether any involved node exceeds six centimeters in greatest dimension.\nWhy correct: Multiple ipsilateral nodes remain cN1 if none exceeds six centimeters, as is true for all three described nodal metastases.\nHigh-yield: Clinical nodal staging should be distinguished from pathological nodal staging after resection, which categorizes HPV-mediated disease differently using the number of nodes.\nExam trap: Do not import the conventional cN2b label for multiple ipsilateral nodes into the explicitly specified HPV-mediated clinical staging system.\nRevision takeaway: For AJCC eighth-edition HPV-mediated oropharyngeal cN staging, ipsilateral-only nodes no larger than six centimeters qualify as cN1.",
+      "w": [
+        "cN2b is used in conventional head and neck staging classifications but is not a distinct HPV-mediated eighth-edition clinical N subdivision.",
+        "cN3 requires nodal disease exceeding six centimeters in greatest dimension, and all reported ipsilateral nodes fall below that threshold.",
+        "cN2 under this clinical HPV-mediated system denotes contralateral or bilateral nodal involvement with none larger than six centimeters; neither laterality is present."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "National Cancer Institute PDQ: Oropharyngeal Cancer Treatment https://www.cancer.gov/types/head-and-neck/hp/adult/oropharyngeal-treatment-pdq; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-007",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with surgically treated HPV-mediated oropharyngeal squamous carcinoma has six metastatic cervical lymph nodes on final pathology, all confined to the ipsilateral neck. Using AJCC eighth-edition pathological staging, what is the pN category?",
+      "o": [
+        "pN2",
+        "pN1",
+        "pN3a",
+        "pN0"
+      ],
+      "a": 0,
+      "x": "Core concept: AJCC eighth-edition pathological nodal staging for HPV-associated oropharyngeal squamous carcinoma uses the number of metastatic nodes identified after surgical assessment.\nMechanism: The system categorizes one to four involved nodes as pN1 and more than four metastatic nodes as pN2 irrespective of nodal laterality.\nWhy correct: Six histologically involved nodes therefore meet the pN2 criterion even though all are situated on the same side of the neck.\nHigh-yield: By contrast, the clinical nodal scheme relies more on size and sidedness, so an identical neck could receive a different clinical category.\nExam trap: The laterality information is deliberately included but is not the decisive variable for this HPV-mediated pathological nodal classification.\nRevision takeaway: For the specified pathological staging system, count positive nodes rather than automatically applying the clinical ipsilateral node category.",
+      "w": [
+        "pN1 includes a maximum of four involved lymph nodes under this pathological classification, whereas six nodes exceed that numerical boundary.",
+        "pN3a is not an available pathological category in the specified HPV-mediated eighth-edition staging system; its conventional meaning cannot be transferred here.",
+        "pN0 denotes no regional lymph node metastasis on pathological evaluation, which contradicts the six confirmed involved nodes described after surgery."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Review of the 8th edition of the AJCC staging system for oropharyngeal cancer according to HPV status https://pmc.ncbi.nlm.nih.gov/articles/PMC7410862/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-008",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with HPV-mediated base-of-tongue squamous carcinoma has superficial mucosal extension onto the lingual surface of the epiglottis without invasion of laryngeal framework or extrinsic tongue muscle. The tumor measures 3 cm. Which T classification applies in the AJCC eighth edition?",
+      "o": [
+        "T2",
+        "T3",
+        "T4",
+        "Tis"
+      ],
+      "a": 1,
+      "x": "Core concept: Oropharyngeal tumor staging includes both primary tumor size and defined patterns of anatomical extension, including involvement of the lingual epiglottic surface.\nMechanism: Superficial mucosal extension from a base-of-tongue primary onto the lingual epiglottis is specifically distinguished from true invasion of laryngeal structures.\nWhy correct: This extent qualifies the HPV-mediated oropharyngeal primary as T3 even though its measured greatest dimension is only three centimeters.\nHigh-yield: Deep laryngeal invasion or qualifying invasion of adjacent structures would establish a more advanced local T category, but those findings are absent.\nExam trap: The lingual surface of epiglottis is a potentially confusing anatomical boundary; mucosal extension does not automatically establish actual laryngeal invasion.\nRevision takeaway: Apply the specified epiglottic mucosal extension criterion independently of surface diameter when assigning the primary oropharyngeal T category.",
+      "w": [
+        "T2 could apply based on a three-centimeter diameter alone, but the defined extension onto lingual epiglottic mucosa separately upgrades the primary.",
+        "T4 requires qualifying advanced invasion; mucosal spread onto the lingual epiglottic surface alone does not constitute laryngeal invasion under these criteria.",
+        "Tis means carcinoma confined to epithelium without invasion, whereas the vignette explicitly describes an invasive primary of established oropharyngeal origin."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "National Cancer Institute PDQ: Oropharyngeal Cancer Treatment https://www.cancer.gov/types/head-and-neck/hp/adult/oropharyngeal-treatment-pdq; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-009",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A medically eligible patient with locoregionally advanced HPV-positive oropharyngeal squamous carcinoma is planned for definitive radiotherapy with concurrent systemic therapy. The team considers substituting cetuximab solely to de-intensify treatment despite suitability for cisplatin. Which conclusion is supported by the randomized comparisons?",
+      "o": [
+        "Cetuximab has conclusively demonstrated noninferior survival with lower toxicity in every patient",
+        "HPV positivity alone proves that concurrent systemic treatment is unnecessary",
+        "Cetuximab substitution is not an equivalent evidence-based de-intensification strategy for cisplatin-eligible patients",
+        "Cetuximab is mandatory whenever p16 expression is detected"
+      ],
+      "a": 2,
+      "x": "Core concept: HPV-positive oropharyngeal carcinoma has a comparatively favorable prognosis in many patients, leading investigators to study less intensive regimens that maintain cancer control.\nMechanism: Cetuximab targets the epidermal growth factor receptor, whereas cisplatin acts through DNA damage and is established as a radiosensitizing systemic agent in selected patients.\nWhy correct: Randomized studies comparing these concurrent approaches did not establish cetuximab as an equivalent substitute and demonstrated inferior oncological outcomes compared with cisplatin.\nHigh-yield: Treatment selection may differ for patients who cannot receive cisplatin, but the question specifies a patient with no identified contraindication to it.\nExam trap: A favorable prognostic marker does not prove that every reduced intensity or alternative regimen has equal efficacy.\nRevision takeaway: Distinguish favorable HPV-associated prognosis from evidence that a particular alternative regimen safely preserves survival and locoregional control.",
+      "w": [
+        "The randomized comparisons did not establish universal noninferiority of cetuximab, and its potential adverse effects also differ rather than disappearing entirely.",
+        "HPV positivity is not sufficient by itself to justify omission of indicated systemic therapy in all locoregionally advanced disease presentations.",
+        "p16 expression helps classify the HPV-mediated tumor but does not independently mandate treatment with an epidermal growth factor receptor inhibitor."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "National Cancer Institute PDQ: Oropharyngeal Cancer Treatment https://www.cancer.gov/types/head-and-neck/hp/adult/oropharyngeal-treatment-pdq; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-010",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with established Sjögren disease has longstanding symmetric parotid enlargement and xerostomia. One gland progressively becomes disproportionately enlarged and firm, with low complement C4 and a newly identified monoclonal B-cell population. Which complication requires directed evaluation?",
+      "o": [
+        "Ordinary bilateral obstructive duct calculi with no additional investigation",
+        "Diffuse reactive edema expected to resolve with simple hydration",
+        "A sporadic Warthin tumor as the only feasible diagnosis",
+        "Salivary extranodal marginal zone lymphoma of mucosa-associated lymphoid tissue"
+      ],
+      "a": 3,
+      "x": "Core concept: Sjögren disease causes chronic autoimmune exocrine gland inflammation and confers a clinically important increased risk of B-cell lymphoproliferative disorders.\nMechanism: Chronic B-cell activation and lymphoid proliferation in involved salivary tissue may progress to clonally expanded neoplastic populations, including MALT lymphoma.\nWhy correct: Persistent disproportionately unilateral gland enlargement, low complement and monoclonality are concerning features warranting specialist evaluation for salivary gland lymphoma.\nHigh-yield: A tissue diagnosis is necessary because distinct benign inflammatory conditions and various malignancies may have overlapping clinical manifestations in an enlarged gland.\nExam trap: Not every parotid enlargement in Sjögren disease is lymphoma, but changes in asymmetry or persistence accompanied by risk markers should prompt reassessment.\nRevision takeaway: Recognize persistent salivary swelling with abnormal B-cell markers as a possible lymphoma rather than automatically attributing it to baseline autoimmune disease.",
+      "w": [
+        "Ordinary calculous obstruction may cause salivary swelling related to meals, but it does not adequately explain the monoclonal population and systemic risk markers.",
+        "Reactive edema may fluctuate with inflammation, but progressive focal firmness and B-cell monoclonality cannot safely be dismissed as uncomplicated transient edema.",
+        "Warthin tumor is a distinct oncocytic gland neoplasm that may present as a parotid mass; the autoimmune and clonal findings particularly raise lymphoma concern."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "MSD Manual Professional: Sjögren Disease https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/sj%C3%B6gren-disease; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-011",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has a progressively enlarging parotid mass deep to the mandibular ramus, with focal facial pain and suspicious ultrasound findings. The surgeon wants to define soft-tissue extension and possible involvement of the cranial nerve pathway before treatment. Which cross-sectional modality is generally preferred when there is no contraindication?",
+      "o": [
+        "Noncontrast CT of only the external auditory canal",
+        "Contrast-enhanced MRI of the relevant head and neck region",
+        "Plain mandibular occlusal radiography",
+        "High-frequency ultrasound alone without cross-sectional assessment"
+      ],
+      "a": 1,
+      "x": "Core concept: Assessment of suspected salivary malignancy requires both tissue confirmation and characterization of local extension, including relationships to adjacent soft tissue and neural pathways.\nMechanism: MRI provides strong soft tissue contrast and multiplanar depiction of the deep salivary spaces, skull base and relevant nerve courses.\nWhy correct: ESMO recommends MRI as the preferred imaging modality when salivary malignancy is suspected, with contrast-enhanced CT as an alternative when MRI is contraindicated.\nHigh-yield: Imaging does not replace pathological diagnosis, and the required coverage should reflect the anatomical extent and specific clinical concern.\nExam trap: Ultrasound is valuable for initial lesion evaluation and image-guided sampling but can be limited for deep or skull-base anatomy.\nRevision takeaway: For a potentially malignant deep salivary mass, choose cross-sectional imaging capable of delineating both the tumor and possible locoregional extension.",
+      "w": [
+        "A limited noncontrast study of the ear canal would not adequately cover or characterize the entire deep parotid lesion and neural pathways.",
+        "An occlusal radiograph is useful for selected dental and calcific findings but cannot characterize deep soft tissue and skull-base nerve involvement.",
+        "Ultrasonography can characterize accessible salivary tissue and guide sampling but does not reliably delineate every deep tissue or skull-base segment of interest."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ESMO–EURACAN Clinical Practice Guideline: Salivary gland cancer https://pmc.ncbi.nlm.nih.gov/articles/PMC9808465/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-012",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A suspicious submandibular mass has undergone ultrasound-guided fine-needle aspiration twice, giving fragments insufficient to classify the lesion. The team requires additional tissue architecture before committing to definitive surgery. Which sampling strategy is a generally accepted next option?",
+      "o": [
+        "Image-guided core needle biopsy after appropriate specialist assessment",
+        "Repeat a clinical inspection only and assume benignity if there is no pain",
+        "Perform routine blind open transcutaneous incisional biopsy of every major gland mass",
+        "Avoid obtaining tissue and proceed to radiotherapy based on sonographic echogenicity"
+      ],
+      "a": 0,
+      "x": "Core concept: Preoperative distinction between salivary gland neoplasms is important because histological type and grade can alter operative planning and subsequent oncological management.\nMechanism: Fine-needle aspiration primarily provides cytological material, whereas a core needle specimen may preserve additional tissue architecture useful in selected indeterminate cases.\nWhy correct: Image-guided core needle biopsy is an accepted consideration when FNA is nondiagnostic or when additional histological material is required for classification.\nHigh-yield: The choice should consider anatomical safety, local expertise and the patient's complete clinical and imaging findings rather than a universal approach.\nExam trap: A nondiagnostic FNA result represents insufficient classification information and is not equivalent to a reliable benign pathological diagnosis.\nRevision takeaway: When repeated cytology fails to adequately characterize a suspicious major salivary mass, discuss appropriately performed core biopsy to improve tissue assessment.",
+      "w": [
+        "Lack of pain does not establish benignity, and a suspicious mass with repeatedly inadequate tissue requires further diagnostic evaluation rather than inspection alone.",
+        "Open biopsy of major salivary gland masses is not routinely preferred because of surgical planning complications and potential risk to surrounding structures.",
+        "Radiotherapy is not selected solely from echogenicity because accurate pathological classification and disease staging are essential for an appropriate oncological plan."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ESMO–EURACAN Clinical Practice Guideline: Salivary gland cancer https://pmc.ncbi.nlm.nih.gov/articles/PMC9808465/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-013",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An unresectable recurrent salivary secretory carcinoma demonstrates an in-frame NTRK fusion on molecular testing. Conventional local options have been reviewed. Which drug class specifically targets the actionable molecular alteration?",
+      "o": [
+        "Androgen receptor antagonist solely because the tumor arose from a salivary gland",
+        "Anti-HER2 monoclonal antibody irrespective of receptor status",
+        "BCR-ABL tyrosine kinase inhibitor chosen solely on gland location",
+        "Tropomyosin receptor kinase inhibitor such as larotrectinib"
+      ],
+      "a": 3,
+      "x": "Core concept: Secretory carcinoma of salivary origin may contain gene fusions involving NTRK that generate a constitutively active oncogenic kinase signaling pathway.\nMechanism: The encoded TRK fusion protein can drive tumor growth, creating a therapeutic vulnerability distinct from many other salivary carcinoma subtypes.\nWhy correct: TRK inhibitors are established targeted options in appropriately selected advanced cancers with confirmed actionable NTRK gene fusions, including secretory carcinoma.\nHigh-yield: The exact agent and eligibility depend on prior therapy, regulatory context, molecular result, availability and individual specialist oncology assessment.\nExam trap: Do not assume that expression of a receptor, the anatomical gland of origin or any unspecified mutation establishes eligibility for molecular targeted therapy.\nRevision takeaway: Connect a validated oncogenic NTRK fusion with TRK inhibition rather than choosing treatments intended for unrelated salivary molecular pathways.",
+      "w": [
+        "Androgen receptor blockade may be relevant for selected androgen receptor-positive salivary duct carcinoma, not simply all tumors arising within a salivary gland.",
+        "HER2-directed therapy depends on relevant HER2 testing and disease context, rather than being a mechanistically appropriate response to an NTRK fusion alone.",
+        "BCR-ABL inhibitors are selected for cancers with relevant sensitive kinase alterations; the identified NTRK fusion specifically points toward TRK-directed therapy."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ESMO–EURACAN Clinical Practice Guideline: Salivary gland cancer https://pmc.ncbi.nlm.nih.gov/articles/PMC9808465/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-014",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A recurrent metastatic salivary duct carcinoma shows intense androgen receptor immunoreactivity, lacks HER2 amplification, and has no demonstrated NTRK fusion. Which biomarker-associated systemic treatment strategy is a rational consideration in specialist oncology review?",
+      "o": [
+        "An NTRK inhibitor selected without evidence of a fusion",
+        "Anti-HER2 therapy for the absent amplification alone",
+        "Androgen deprivation or combined androgen blockade",
+        "Radioactive iodine because the tumor is located in a gland near the thyroid"
+      ],
+      "a": 2,
+      "x": "Core concept: Salivary duct carcinoma is an aggressive malignant epithelial tumor that can express molecular targets permitting selected systemic therapies in the recurrent or metastatic setting.\nMechanism: An androgen receptor-positive tumor may depend partly on androgen-related signaling for growth, providing a rationale for interfering with this pathway.\nWhy correct: ESMO discusses androgen blockade as an important systemic option in androgen receptor-positive recurrent or metastatic salivary duct carcinoma.\nHigh-yield: The choice between potential therapies depends on receptor profile, disease pace, symptoms, prior treatment and clinical context, rather than salivary origin alone.\nExam trap: This vignette removes other key target alterations to make the relevant biomarker-dependent treatment strategy unambiguous without specifying a universal regimen.\nRevision takeaway: In advanced salivary duct carcinoma, interpret androgen receptor and HER2 results as distinct actionable pathways that can inform treatment.",
+      "w": [
+        "TRK inhibitors require an appropriate NTRK gene fusion or another relevant indication, which is not demonstrated in this molecularly defined case.",
+        "HER2-directed treatment is not justified by salivary duct histology alone when the necessary positive HER2 finding has not been demonstrated.",
+        "Radioactive iodine relies on relevant iodine-avid thyroid tissue biology and is not a general therapy for androgen receptor-positive salivary malignancies."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ESMO–EURACAN Clinical Practice Guideline: Salivary gland cancer https://pmc.ncbi.nlm.nih.gov/articles/PMC9808465/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-015",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with rapidly progressive metastatic salivary duct carcinoma has confirmed HER2 amplification and absent androgen receptor expression. Which biomarker-matched treatment class deserves particular consideration?",
+      "o": [
+        "HER2-directed systemic therapy, for example trastuzumab in an appropriate specialist-selected regimen",
+        "Androgen deprivation selected despite absence of receptor expression",
+        "TRK inhibitor without relevant molecular fusion evidence",
+        "Radioiodine ablation of the salivary gland bed"
+      ],
+      "a": 0,
+      "x": "Core concept: Molecular characterization of salivary duct carcinoma can reveal actionable targets, and HER2 amplification identifies a subgroup that may benefit from HER2 inhibition.\nMechanism: Elevated HER2 signaling can promote growth through receptor-mediated pathways, making the receptor an actionable target in tumors with confirmed positive status.\nWhy correct: ESMO describes HER2-directed regimens, including trastuzumab combined with taxane-based treatment, as studied options for advanced HER2-positive salivary duct carcinoma.\nHigh-yield: Specific drug choice depends on the patient's broader clinical status, prior therapy and current oncology recommendations, not just a single laboratory result.\nExam trap: Androgen receptor positivity and HER2 amplification can coexist or occur independently; one marker cannot be inferred from the other or from gland location.\nRevision takeaway: When a salivary duct cancer has confirmed HER2 amplification, consider the HER2-directed pathway rather than automatically using hormonal or unrelated kinase therapy.",
+      "w": [
+        "Androgen deprivation is directed at androgen-driven disease and is not the biomarker-matched choice for a tumor reported to lack androgen receptor expression.",
+        "TRK inhibitors address an appropriate NTRK fusion, not the receptor gene amplification specified as the actionable molecular finding in this patient.",
+        "Radioactive iodine depends on relevant thyroid-specific uptake mechanisms and does not target HER2 signaling in metastatic salivary duct carcinoma cells."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ESMO–EURACAN Clinical Practice Guideline: Salivary gland cancer https://pmc.ncbi.nlm.nih.gov/articles/PMC9808465/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-016",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient had complete surgical treatment for adenoid cystic carcinoma of a minor salivary gland five years earlier. Neck MRI remains unremarkable and the patient is asymptomatic. Which surveillance consideration is particularly important because of this histological subtype's pattern of recurrence?",
+      "o": [
+        "Routine audiometry alone as sufficient cancer surveillance",
+        "Longer-term oncologic follow-up including appropriate chest imaging for possible late pulmonary metastases",
+        "Close surveillance only for the first six months because late recurrence is exceptionally unlikely",
+        "Periodic thyroid scintigraphy to detect exclusively iodine-avid metastatic deposits"
+      ],
+      "a": 1,
+      "x": "Core concept: Adenoid cystic carcinoma is characterized by important risks of locoregional recurrence, neural spread and distant metastases that may develop after prolonged intervals.\nMechanism: Pulmonary metastases can emerge over time even when the original salivary tumor appears controlled locally and the patient has no new symptoms.\nWhy correct: Longer-term surveillance incorporating appropriate locoregional imaging and chest assessment is therefore a meaningful consideration for patients treated for this tumor subtype.\nHigh-yield: A suitable follow-up schedule depends on pathology, treatment details, current health and specialist assessment, with chest CT often considered in guidance.\nExam trap: Absence of detectable local recurrence does not guarantee that hematogenous distant disease has not developed or cannot arise later.\nRevision takeaway: Remember adenoid cystic carcinoma's long natural history and pulmonary metastatic tendency when planning longitudinal oncologic assessment.",
+      "w": [
+        "Audiometry may be relevant to treatment toxicity but cannot detect local tumor recurrence or assess the lungs for hematogenous metastatic disease.",
+        "Limiting meaningful surveillance to six months fails to account for this malignancy's established possibility of recurrence or distant metastasis many years later.",
+        "Thyroid scintigraphy detects radiotracer uptake in functioning thyroid tissue and does not ordinarily assess pulmonary metastases from adenoid cystic carcinoma."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ESMO–EURACAN Clinical Practice Guideline: Salivary gland cancer https://pmc.ncbi.nlm.nih.gov/articles/PMC9808465/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-017",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with known adenoid cystic carcinoma of a palatal minor gland develops numbness over the cheek and upper lip. MRI suggests continuous enhancement from the pterygopalatine fossa along the maxillary nerve toward the skull base. What pathological route best explains the new neurological finding?",
+      "o": [
+        "Isolated lymphatic spread through the submental nodes only",
+        "Implantation into the contralateral ear canal",
+        "Metastatic dissemination limited to the pulmonary circulation",
+        "Perineural tumor spread along the second division of the trigeminal nerve"
+      ],
+      "a": 3,
+      "x": "Core concept: Adenoid cystic carcinoma is notable for neural involvement that can extend beyond the gross limits of the visible primary salivary lesion.\nMechanism: The maxillary branch of trigeminal nerve carries sensation from the midface, and its course through the pterygopalatine region provides an anatomical pathway toward the skull base.\nWhy correct: The progressive V2 sensory deficit plus linear enhancement following the named nerve territory supports perineural tumor spread rather than isolated nodal metastasis.\nHigh-yield: Recognizing the full neural pathway is consequential for assessing disease extent and planning local treatment because symptoms may develop remote from the original lesion.\nExam trap: Do not assume numbness necessarily indicates hematogenous distant metastasis when the imaging abnormality follows a recognizable contiguous nerve route.\nRevision takeaway: Associate palatal adenoid cystic carcinoma and new trigeminal sensory symptoms with potential contiguous perineural extension that warrants careful skull-base assessment.",
+      "w": [
+        "Submental nodal metastasis may occur with selected oral cancers but does not explain enhancement continuously following the maxillary nerve toward the skull base.",
+        "Contralateral external ear canal implantation cannot account for a focal maxillary sensory deficit and the contiguous neural enhancement pattern shown on MRI.",
+        "Pulmonary hematogenous spread may occur in adenoid cystic carcinoma but does not directly explain this localized maxillary nerve pathway and sensory change."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ESMO–EURACAN Clinical Practice Guideline: Salivary gland cancer https://pmc.ncbi.nlm.nih.gov/articles/PMC9808465/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-018",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient treated with radiotherapy for an oral cancer develops persistent mandibular bone exposure, pain and mixed lytic-sclerotic destructive changes months after therapy. Imaging shows small intraosseous gas foci; directed specialist assessment finds no evidence of recurrent carcinoma. Which process best explains the findings?",
+      "o": [
+        "Uncomplicated dental hypersensitivity alone",
+        "Expected transient post-radiotherapy edema without bony injury",
+        "Mandibular osteoradionecrosis",
+        "A new normal site of hematopoietic marrow production"
+      ],
+      "a": 2,
+      "x": "Core concept: Osteoradionecrosis is a complication of irradiation in which affected bone has impaired healing, with potentially chronic exposure and destructive structural changes.\nMechanism: Radiation-associated vascular and cellular injury can impair bone repair, while local trauma or infection may contribute to progressive damage in susceptible tissue.\nWhy correct: Persistent exposed bone and lytic-sclerotic mandibular changes after irradiation, with recurrent carcinoma appropriately excluded, favor mandibular osteoradionecrosis.\nHigh-yield: Imaging findings may overlap with infection or recurrence, so the diagnostic process must account for clinical examination, prior radiation field and relevant specialist evaluation.\nExam trap: Do not label every destructive lesion within an irradiated field as recurrent cancer without considering treatment-related tissue injury and other alternative causes.\nRevision takeaway: Remember jaw osteoradionecrosis as a delayed post-treatment complication in the differential for chronically exposed and poorly healing irradiated mandibular bone.",
+      "w": [
+        "Dental hypersensitivity can produce pain but does not explain chronically exposed devitalized bone together with destructive mandibular imaging changes after radiation.",
+        "Transient soft tissue edema alone should not cause prolonged exposed jaw bone, lytic-sclerotic cortical destruction and gas foci within the affected bone.",
+        "Normal hematopoietic marrow production is not expected to cause persistent painful exposed mandibular bone with destructive changes in an irradiated field."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Imaging of the Posttreatment Head and Neck: Expected Findings and Potential Complications https://pmc.ncbi.nlm.nih.gov/articles/PMC10825710/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-019",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A tumor board reviews a parotid malignancy with rapid enlargement, pain, and newly reduced facial movement. The FNA report is indeterminate. Which preoperative planning principle is best supported?",
+      "o": [
+        "Reserve discussion of possible facial nerve involvement until the surgery is complete",
+        "Clarify histology and extent before surgery and counsel regarding possible more extensive resection if indicated",
+        "Presume every facial nerve branch is anatomically infiltrated solely from any indeterminate FNA result",
+        "Avoid further imaging because facial dysfunction already establishes the exact anatomical tumor boundaries"
+      ],
+      "a": 1,
+      "x": "Core concept: Major salivary gland carcinoma may directly involve important neurovascular structures and should be characterized adequately before a definitive surgical intervention.\nMechanism: Facial dysfunction, pain and rapid growth increase concern for aggressive disease, but they do not individually establish exact histology or structural extent.\nWhy correct: Appropriate imaging and pathological evaluation can inform whether more extensive surgery could be needed and allow meaningful preoperative counseling and multidisciplinary planning.\nHigh-yield: Resection decisions should balance oncological clearance and preservation of uninvolved structures; unexpected malignancy after incomplete or inappropriate surgery can complicate revision.\nExam trap: Do not equate an indeterminate tissue sample with a definitive diagnostic classification or assume that the full extent is known from symptoms.\nRevision takeaway: Recognize poor facial function as a warning finding that strengthens the need for planned specialist oncological evaluation before major gland surgery.",
+      "w": [
+        "Deferring discussion until after surgery deprives the patient of the opportunity to consider potential functional outcomes and surgical alternatives in advance.",
+        "An indeterminate cytology result does not demonstrate diffuse infiltration of every facial nerve branch; actual involvement requires further anatomical and operative assessment.",
+        "Facial dysfunction can suggest involvement but cannot define the entire tumor boundary, deep extension or skull-base involvement without appropriate further investigation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ESMO–EURACAN Clinical Practice Guideline: Salivary gland cancer https://pmc.ncbi.nlm.nih.gov/articles/PMC9808465/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-advanced-20261230-head-020",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Histopathology of an ulcerated oral tongue carcinoma measures the distance from its ulcer base to the deepest invasive front as 4 mm. Reconstruction of the adjacent normal mucosal basement membrane projects 5 mm superficial to the ulcer base. What depth of invasion should be used?",
+      "o": [
+        "9 mm based on the reconstructed normal mucosal baseline",
+        "4 mm because tumor thickness and depth of invasion are always identical",
+        "5 mm because the deepest invasive front should be disregarded",
+        "0 mm because ulceration prevents meaningful staging"
+      ],
+      "a": 0,
+      "x": "Core concept: Depth of invasion in oral cavity carcinoma is defined relative to a reconstructed reference plane corresponding to the basement membrane of adjacent uninvolved mucosa.\nMechanism: Ulceration can lower the apparent tumor surface, so a measurement from the ulcer base may underestimate the distance travelled beneath the original anatomical baseline.\nWhy correct: Here the reconstructed baseline lies five millimeters above the ulcer base, and invasion proceeds a further four millimeters below the base, giving nine millimeters.\nHigh-yield: Unlike tumor thickness, depth of invasion is intended to account for the relation of malignant infiltration to the normal mucosal reference.\nExam trap: This geometrical distinction is clinically meaningful because depth of invasion contributes to AJCC eighth-edition oral cavity primary tumor staging.\nRevision takeaway: In an ulcerated tumor, measure invasion from the reconstructed normal mucosal baseline rather than blindly using the visible ulcer surface as zero.",
+      "w": [
+        "The four-millimeter measurement begins at the ulcer base and omits the additional five-millimeter displacement from the reconstructed normal basement membrane plane.",
+        "Five millimeters accounts only for the difference between baseline and ulcer base; the four-millimeter additional distance to the invasive front must be included.",
+        "Ulceration does not mandate assigning zero invasion; pathology can reconstruct the reference plane from adjacent mucosa and measure the deepest infiltrative focus."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "International Collaboration on Cancer Reporting: Oral cavity depth of invasion https://www.iccr-cancer.org/docs/ICCR-Oral-Depthinvas.pdf; National Cancer Institute PDQ: Lip and Oral Cavity Cancer Treatment https://www.cancer.gov/types/head-and-neck/hp/adult/lip-mouth-treatment-pdq; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
