@@ -1,0 +1,970 @@
+{
+  "batch_id": "draft-ent-ear-audiology-20261230",
+  "subject": "ENT",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "ent-20261230-ear-001",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During tympanoplasty, a fine nerve passing between the incus and the manubrium is stretched. The patient later reports a metallic taste over the anterior tongue but normal tongue touch sensation. Which additional function of the injured nerve is most directly affected?",
+      "o": [
+        "Parotid secretomotor innervation",
+        "Submandibular and sublingual secretomotor innervation",
+        "Lacrimal secretomotor innervation",
+        "Motor innervation of the stapedius"
+      ],
+      "a": 1,
+      "x": "Core concept: The chorda tympani is a facial nerve branch carrying special sensory and preganglionic parasympathetic fibers.\nMechanism: It crosses the tympanic cavity between two ossicles, exits the petrotympanic fissure and joins the lingual nerve in the infratemporal fossa.\nWhy correct: Taste change after middle ear surgery localizes the injury to chorda tympani; its parasympathetic fibers synapse in the submandibular ganglion.\nHigh-yield: The postganglionic secretomotor fibers supply submandibular and sublingual glands, while general sensation travels through lingual nerve fibers of V3.\nExam trap: Although both types of fibers travel with the lingual nerve distally, primary taste and general sensory neurons have different ganglia.\nRevision takeaway: Isolated middle ear chorda injury alters taste and salivation while sparing ordinary touch perception.",
+      "w": [
+        "Parotid secretion uses glossopharyngeal preganglionic fibers through the lesser petrosal nerve and otic ganglion rather than chorda tympani.",
+        "Greater petrosal nerve conveys facial parasympathetic fibers toward the pterygopalatine ganglion, which supplies lacrimal and nasal glands.",
+        "The nerve to stapedius is a separate intratemporal branch of facial nerve; paralysis of that muscle causes hyperacusis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Anatomy, Head and Neck, Chorda Tympani, NCBI Bookshelf NBK546586, https://www.ncbi.nlm.nih.gov/books/NBK546586/; Comprehensive Review of Inner Ear Anatomy on Photon-Counting CT, https://pmc.ncbi.nlm.nih.gov/articles/PMC12091973/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-002",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A temporal bone model has an effective vibrating tympanic area of 54 mm², footplate area of 3 mm², and an ossicular force lever ratio of 1.25. Ignoring energy losses and other effects, what is the predicted pressure increase at the oval window?",
+      "o": [
+        "18-fold (25.1 dB)",
+        "14.4-fold (23.2 dB)",
+        "22.5-fold (27.0 dB)",
+        "5.6-fold (15.0 dB)"
+      ],
+      "a": 2,
+      "x": "Core concept: The middle ear acts primarily as an impedance transformer from air vibrations into relatively high impedance cochlear fluid.\nMechanism: An ideal lever multiplies force by its lever ratio, while transmitting that force to a smaller area raises pressure further.\nWhy correct: The area ratio is 54 divided by 3, or 18; multiplying by 1.25 yields a pressure gain of 22.5.\nHigh-yield: A pressure ratio is converted to decibels with twenty times the base-ten logarithm, yielding approximately 27 decibels in this model.\nExam trap: Using the ten-times logarithm for a pressure ratio confuses amplitude gain with power ratio; real ears also have frequency-dependent losses.\nRevision takeaway: Multiply ideal effective area ratio by force leverage for pressure gain, then apply the pressure decibel formula.",
+      "w": [
+        "An eighteenfold gain uses the membrane area ratio alone and neglects the additional mechanical advantage of the ossicular lever.",
+        "Dividing the area ratio by leverage reverses the specified force amplification; that would model a different lever arrangement.",
+        "This result neither equals the product of the two specified factors nor follows the ideal pressure transformer model."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Middle Ear Anatomy and Physiology, NCBI Bookshelf NBK482338, https://www.ncbi.nlm.nih.gov/books/NBK482338/; Structure and function of the mammalian middle ear. II: Inferring function from structure, https://pmc.ncbi.nlm.nih.gov/articles/PMC4718164/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-003",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A lab records a hair-cell receptor potential when stereocilia are deflected toward their tallest members. Endolymph has an unusually positive voltage and abundant potassium. Which initial ionic event at stereociliary tips produces the normal depolarization?",
+      "o": [
+        "Sodium influx driven by high endolymphatic sodium",
+        "Potassium efflux driven by the intracellular potassium concentration",
+        "Calcium efflux through voltage-gated channels",
+        "Predominantly potassium influx through mechanically gated channels"
+      ],
+      "a": 3,
+      "x": "Core concept: Cochlear hair cells perform mechanotransduction through stereociliary bundles exposed at their apical surface to potassium-rich endolymph.\nMechanism: Positive deflection tensions tip links, opening transduction channels; the endolymphatic potential and potassium gradient favor net inward potassium current.\nWhy correct: The stem describes excitation by physiological displacement, so potassium influx through mechanosensitive channels is the primary depolarizing current.\nHigh-yield: Basal voltage-gated calcium channels subsequently open, increasing glutamate release onto spiral ganglion afferents; potassium exits basolaterally during repolarization.\nExam trap: Typical neuronal sodium-based depolarization should not be transferred uncritically to the specialized apical environment of the cochlea.\nRevision takeaway: Hair bundle motion becomes potassium-driven depolarization before calcium-mediated signaling to auditory nerve fibers.",
+      "w": [
+        "Endolymph differs sharply from ordinary extracellular fluid: sodium is relatively low, and physiologic hair-cell transduction mainly depends on potassium entry.",
+        "Potassium can exit across the basolateral surface, but the positive endolymph potential drives inward current when apical channels open.",
+        "Calcium enters through channels during excitation and helps transmitter release; its efflux cannot explain initial tip-link gated depolarization."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Inner Ear Anatomy and Cochlear Physiology, NCBI Bookshelf NBK538335, https://www.ncbi.nlm.nih.gov/books/NBK538335/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-004",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A hereditary disorder selectively disrupts the stria vascularis while the hair-cell bundles remain morphologically intact. Which physiological abnormality most directly explains the hearing deficit?",
+      "o": [
+        "Reduction of the positive endocochlear potential",
+        "Loss of impedance transformation at the incudostapedial joint",
+        "Interruption of glutamate release by spiral ganglion central axons",
+        "Failure of the round-window membrane to accommodate pressure"
+      ],
+      "a": 0,
+      "x": "Core concept: The stria vascularis is the specialized vascular epithelium of the lateral wall of the cochlear duct.\nMechanism: It supports potassium-rich endolymph and generates the positive endocochlear potential, providing electrical driving force for sensory transduction.\nWhy correct: Selective strial dysfunction therefore reduces the ionic driving force that normally allows hair cells to generate adequate receptor potentials.\nHigh-yield: Preserved hair-cell morphology does not prove normal hearing because metabolically maintained ionic conditions are essential for their function.\nExam trap: The stria is not a neural relay and does not move the ossicles; it maintains the cochlear electrochemical environment.\nRevision takeaway: Identify strial defects by disturbed endolymph composition and endocochlear voltage, not by a mechanical air conduction obstruction.",
+      "w": [
+        "The incudostapedial joint is in the aerated middle ear, so loss of its coupling causes a mechanical conductive deficit.",
+        "Spiral ganglion central fibers transmit signals into cochlear nuclei; the stem specifically identifies lateral wall pathology rather than neuronal output failure.",
+        "Round window motion allows fluid displacement, but isolated strial dysfunction primarily interferes with generation of the endocochlear potential."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Inner Ear Anatomy and Cochlear Physiology, NCBI Bookshelf NBK538335, https://www.ncbi.nlm.nih.gov/books/NBK538335/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-005",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In an animal preparation, the outer hair cells are rendered unable to change length during membrane depolarization, while inner hair cell synapses are preserved. Which characteristic of normal cochlear processing is expected to deteriorate most directly?",
+      "o": [
+        "Transmission of neural impulses from spiral ganglion to cochlear nucleus",
+        "Frequency selectivity and amplification of faint sounds",
+        "Pressure compensation at the round window",
+        "Production of endolymph by the stria vascularis"
+      ],
+      "a": 1,
+      "x": "Core concept: Outer hair cells act as active mechanical elements of the cochlea, using voltage-dependent changes in length to reinforce vibration.\nMechanism: Prestin-mediated electromotility feeds mechanical energy into the cochlear partition and sharpens the traveling-wave peak for a given frequency.\nWhy correct: Eliminating electromotility weakens amplification at low stimulus levels and broadens tuning even though inner hair cell afferent synapses survive.\nHigh-yield: Outer hair-cell dysfunction can increase thresholds and diminish otoacoustic emissions; inner hair cells supply most cochlear afferent neural information.\nExam trap: Outer and inner hair cells have distinct dominant roles, so preservation of one population does not restore the active cochlear amplifier.\nRevision takeaway: Loss of outer hair-cell motility means poor sensitivity and reduced frequency resolution, not complete interruption of every afferent axon.",
+      "w": [
+        "Central transmission reflects auditory nerve fibers and cochlear nuclei; intact inner hair cell synapses can still provide neural input.",
+        "The round window compensates for fluid displacement passively; that mechanism is not performed by electromotile sensory cells.",
+        "Endolymph formation and ionic regulation depend on the stria vascularis rather than outer hair cell changes in length."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Inner Ear Anatomy and Cochlear Physiology, NCBI Bookshelf NBK538335, https://www.ncbi.nlm.nih.gov/books/NBK538335/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-006",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A cochlea-specific synaptic lesion predominantly damages the afferent terminals contacting the single medial row of sensory cells. Outer hair cell function is preserved. Which structure loses its main sensory input?",
+      "o": [
+        "Medial olivocochlear efferent fibers",
+        "Tensor tympani motor nucleus",
+        "Type I spiral ganglion neurons",
+        "Endolymphatic sac epithelium"
+      ],
+      "a": 2,
+      "x": "Core concept: The organ of Corti contains one inner hair-cell row and multiple outer rows whose sensory and mechanical roles differ.\nMechanism: Most cochlear sensory afferents are type I spiral ganglion neurons, which receive glutamatergic input from inner hair cells.\nWhy correct: The single inner row is selectively disconnected in the stem, so the dominant loss occurs at type I afferent input.\nHigh-yield: Type II afferents primarily contact outer hair cells, whereas medial olivocochlear efferents modulate outer hair cell function.\nExam trap: Detectable outer hair cell activity cannot guarantee normal auditory afferent transmission; neural encoding and cochlear amplification are separate processes.\nRevision takeaway: Associate inner hair cells with the principal sensory input to the auditory nerve and outer cells with active mechanical feedback.",
+      "w": [
+        "Medial olivocochlear fibers descend from the brainstem to outer hair cells and are efferent, not the principal inner hair cell afferents.",
+        "The trigeminal motor nucleus supplies tensor tympani, a middle ear muscle, and does not receive direct cochlear sensory synapses.",
+        "The endolymphatic sac helps inner ear fluid regulation; it is not the main neural target of cochlear hair cells."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Inner Ear Anatomy and Cochlear Physiology, NCBI Bookshelf NBK538335, https://www.ncbi.nlm.nih.gov/books/NBK538335/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-007",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A short intracochlear electrode array stimulates neural elements only near the round window. Compared with deeper insertion toward the apex, this location naturally corresponds to which part of the frequency map?",
+      "o": [
+        "Lowest frequencies because the basilar membrane is widest near the window",
+        "All frequencies equally because cochlear mechanical tuning is absent",
+        "Lowest frequencies because the basal partition is more compliant",
+        "Highest frequencies because the basal partition is narrow and stiff"
+      ],
+      "a": 3,
+      "x": "Core concept: Cochlear frequency discrimination depends on systematic mechanical properties of the basilar membrane along its base-to-apex length.\nMechanism: The basal partition is relatively stiff and narrow, so high frequency traveling waves reach maximal displacement near the cochlear base.\nWhy correct: The round window is located near the cochlear base, making stimulation nearby correspond naturally to higher frequency neural regions.\nHigh-yield: The apical membrane is wider and more compliant and responds preferentially to low frequencies; cochlear implants exploit this place map.\nExam trap: The direction of wave travel begins near the base even for low frequencies, but excitation peaks at different positions.\nRevision takeaway: Remember high frequencies at the base and low frequencies at the apex, including the tonotopic logic of implants.",
+      "w": [
+        "The maximum membrane width is apical, not basal; the round window is in the region associated with high frequencies.",
+        "Cochlear tonotopy is a fundamental mechanical and neural property, so nearby neurons do not normally represent all frequencies equally.",
+        "The basal partition is stiffer than its apical counterpart, and its greater stiffness favors high rather than low frequency tuning."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Inner Ear Anatomy and Cochlear Physiology, NCBI Bookshelf NBK538335, https://www.ncbi.nlm.nih.gov/books/NBK538335/; Purves et al., Neuroscience, The Inner Ear, NCBI Bookshelf NBK10946, https://www.ncbi.nlm.nih.gov/books/NBK10946/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-008",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An inner-ear model contains a freely mobile stapes footplate and intact cochlear fluids, but the round-window membrane is artificially immobilized. What functional consequence is most directly expected during attempted stapes displacement?",
+      "o": [
+        "Impaired cochlear fluid displacement and reduced basilar-membrane motion",
+        "Selective abolition of inner hair cell neurotransmitter stores",
+        "Increased gain by recruitment of the tensor tympani muscle",
+        "Preferential activation of the taste pathway through VII"
+      ],
+      "a": 0,
+      "x": "Core concept: The oval and round windows provide two compliant interfaces linking the air-filled middle ear to the fluid-containing cochlea.\nMechanism: Because perilymph is nearly incompressible, inward footplate movement is normally accompanied by outward round-window displacement, permitting a pressure difference across the partition.\nWhy correct: Fixing the round window limits normal fluid motion and reduces mechanical effectiveness of a mobile stapes footplate.\nHigh-yield: The basilar membrane responds to pressure differential, not merely a uniform increase in pressure throughout the cochlea.\nExam trap: An intact ossicular chain alone is insufficient if the downstream fluid displacement pathway becomes constrained by the window mechanics.\nRevision takeaway: A mobile oval window needs a compensating compliant window for effective pressure-driven cochlear vibration.",
+      "w": [
+        "Neurotransmitter availability is a synaptic issue; immobilizing the round window primarily disrupts mechanical fluid movement before sensory transduction.",
+        "Tensor tympani changes middle ear tension and stiffness, but its recruitment cannot restore the missing compliance of the round window.",
+        "Taste fibers cross the middle ear as chorda tympani, but their activation does not follow from fixing a cochlear window."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Inner Ear Anatomy and Cochlear Physiology, NCBI Bookshelf NBK538335, https://www.ncbi.nlm.nih.gov/books/NBK538335/; Purves et al., Neuroscience, The Inner Ear, NCBI Bookshelf NBK10946, https://www.ncbi.nlm.nih.gov/books/NBK10946/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-009",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During reconstruction of a segmented cochlear model, a small communicating channel is identified at the apex beyond the end of the cochlear partition. Which two compartments should be connected there?",
+      "o": [
+        "Scala media and scala vestibuli",
+        "Scala vestibuli and scala tympani",
+        "Scala media and scala tympani",
+        "Saccule and semicircular duct"
+      ],
+      "a": 1,
+      "x": "Core concept: The scala vestibuli and scala tympani are perilymph-filled channels surrounding the endolymph-containing scala media in the cochlear spiral.\nMechanism: The cochlear partition terminates near the apex, leaving an opening called the helicotrema through which the two perilymph spaces communicate.\nWhy correct: The location beyond the apical end of the partition identifies the helicotrema and links scala vestibuli with scala tympani.\nHigh-yield: The scala media has a distinct potassium-rich fluid and electrical potential maintained by its epithelial barriers and stria vascularis.\nExam trap: Confusing the helicotrema with a connection into scala media would incorrectly mix two fluids required to remain compositionally different.\nRevision takeaway: Helicotrema means an apical continuity between perilymphatic scalae; the cochlear duct remains a separate endolymphatic compartment.",
+      "w": [
+        "Scala vestibuli contains perilymph and scala media contains endolymph; Reissner membrane separates these spaces rather than connecting them apically.",
+        "The basilar membrane supports organ of Corti above scala tympani, and normal scala media does not open through the helicotrema.",
+        "These are structures of the vestibular membranous labyrinth and do not identify the perilymphatic connection at the cochlear apex."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: Purves et al., Neuroscience, The Inner Ear, NCBI Bookshelf NBK10946, https://www.ncbi.nlm.nih.gov/books/NBK10946/; StatPearls: Inner Ear Anatomy and Cochlear Physiology, NCBI Bookshelf NBK538335, https://www.ncbi.nlm.nih.gov/books/NBK538335/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-010",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Intraoperative inspection demonstrates that the bony canal immediately superior to the stapes footplate is dehiscent. Which segment of the facial nerve is exposed at this location, placing it at risk during manipulation of the oval window?",
+      "o": [
+        "Labyrinthine segment between internal acoustic meatus and geniculate ganglion",
+        "Vertical mastoid segment below the second genu",
+        "Horizontal tympanic segment",
+        "Extratemporal segment in the parotid gland"
+      ],
+      "a": 2,
+      "x": "Core concept: The facial nerve traverses the temporal bone in several segments before emerging through the stylomastoid foramen.\nMechanism: After the geniculate region, the tympanic segment extends posteriorly along the medial tympanic wall, above the oval window and below the lateral semicircular canal.\nWhy correct: A bony dehiscence directly superior to the footplate therefore exposes the tympanic segment and risks operative facial dysfunction.\nHigh-yield: At the second genu the nerve turns inferiorly into its mastoid segment, while thinner bony coverage varies along the tympanic course.\nExam trap: The labyrinthine segment is proximal near the cochlea and geniculate ganglion, but not the horizontal canal over the footplate.\nRevision takeaway: During oval window surgery, recognize the horizontal facial nerve directly superior to the stapes as a vital landmark.",
+      "w": [
+        "The labyrinthine segment lies proximally between the internal auditory canal and geniculate ganglion, not directly over the oval window.",
+        "The mastoid segment descends after the second genu, making it an important posterior landmark rather than the horizontal segment described.",
+        "The extratemporal facial nerve traverses the parotid gland after leaving the temporal bone and cannot be exposed at the footplate."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: Comprehensive Review of Inner Ear Anatomy on Photon-Counting CT, https://pmc.ncbi.nlm.nih.gov/articles/PMC12091973/; StatPearls: Middle Ear Anatomy and Physiology, NCBI Bookshelf NBK482338, https://www.ncbi.nlm.nih.gov/books/NBK482338/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-011",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A surgeon identifies a nerve network on the cochlear promontory. Injury to its tympanic branch component would interrupt preganglionic parasympathetic fibers that normally eventually supply which gland?",
+      "o": [
+        "Sublingual gland",
+        "Lacrimal gland",
+        "Submandibular gland",
+        "Parotid gland"
+      ],
+      "a": 3,
+      "x": "Core concept: The tympanic plexus on the medial wall of the middle ear contains branches of glossopharyngeal and sympathetic origin.\nMechanism: Jacobson nerve, the tympanic branch of IX, supplies contributions to the plexus; secretomotor fibers continue through the lesser petrosal pathway.\nWhy correct: These parasympathetic fibers synapse in the otic ganglion, with postganglionic fibers reaching the parotid gland along auriculotemporal nerve.\nHigh-yield: The same tympanic plexus participates in middle ear mucosal sensation, so its anatomy is relevant to both otalgia and surgical localization.\nExam trap: Submandibular and sublingual secretion use the chorda tympani pathway, which traverses a different part of the middle ear.\nRevision takeaway: Promontory plexus and Jacobson nerve connect glossopharyngeal parasympathetic outflow to parotid through the lesser petrosal and otic ganglion.",
+      "w": [
+        "Sublingual secretion uses facial preganglionic fibers that pass through chorda tympani and synapse in the submandibular ganglion instead.",
+        "Lacrimal parasympathetic fibers travel chiefly in the greater petrosal branch of facial nerve and synapse within pterygopalatine ganglion.",
+        "Submandibular secretion depends on facial nerve fibers via chorda tympani and not the glossopharyngeal tympanic plexus pathway."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Middle Ear Anatomy and Physiology, NCBI Bookshelf NBK482338, https://www.ncbi.nlm.nih.gov/books/NBK482338/; Comprehensive microsurgical anatomy of the middle cranial fossa: Part I, https://pmc.ncbi.nlm.nih.gov/articles/PMC10080110/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-012",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "While demonstrating the classical facial recess route for posterior tympanotomy, the instructor points to the incus buttress superiorly and the mastoid facial nerve medially. Which nerve defines the remaining lateral limit of this classical surgical triangle?",
+      "o": [
+        "Chorda tympani",
+        "Greater petrosal nerve",
+        "Tympanic nerve of Jacobson",
+        "Auricular branch of vagus"
+      ],
+      "a": 0,
+      "x": "Core concept: The classic facial recess is a triangular anatomical access route from the mastoid toward the posterior middle ear.\nMechanism: Its superior boundary is the incus buttress, its medial boundary the mastoid facial nerve and its lateral boundary chorda tympani.\nWhy correct: With the superior and medial margins identified, the remaining classical margin is therefore the chorda tympani nerve.\nHigh-yield: The route can provide access to the round window for cochlear implantation while avoiding injury to the taste pathway and facial motor trunk.\nExam trap: Extended posterior tympanotomy definitions can use a different lateral boundary, so the qualifier classical is essential to this anatomy question.\nRevision takeaway: Learn the facial recess boundaries together: incus buttress superior, facial nerve medial, and chorda tympani lateral.",
+      "w": [
+        "The greater petrosal nerve leaves the geniculate ganglion region anteriorly and is unrelated to the lateral classical facial recess boundary.",
+        "Jacobson nerve contributes to the tympanic plexus on the promontory, which lies medial and anterior to the posterior tympanotomy route.",
+        "The auricular vagal branch supplies parts of the external ear and does not define the classical facial recess triangle."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: Surgical anatomy and pathology of the middle ear, https://pmc.ncbi.nlm.nih.gov/articles/PMC4718166/; Dimensions of the Posterior Tympanotomy and Round Window Visibility Through the Facial Recess, https://pmc.ncbi.nlm.nih.gov/articles/PMC9411450/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-013",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A physiological study presents identical low-frequency tones to both ears but delays the onset at one ear by a few hundred microseconds. Which auditory brainstem region is specialized for extracting the interaural timing cue for horizontal sound localization?",
+      "o": [
+        "Lateral superior olive",
+        "Medial superior olive",
+        "Dorsal cochlear nucleus alone",
+        "Medial geniculate body alone"
+      ],
+      "a": 1,
+      "x": "Core concept: The auditory system compares input from both ears to identify the horizontal direction of a sound source.\nMechanism: Low frequency sounds can provide precise interaural timing and phase information; bilateral inputs converge in the medial superior olive.\nWhy correct: A small onset delay between otherwise similar tones specifically tests binaural timing differences, making medial superior olive the expected specialization.\nHigh-yield: Lateral superior olive circuitry is especially important for interaural level differences in high-frequency sounds, aided by the acoustic head shadow.\nExam trap: Sound localization must not be confused with detecting absolute frequency, sound intensity, or unilateral thresholds at an individual cochlea.\nRevision takeaway: Medial superior olive primarily compares timing, whereas lateral superior olive circuitry chiefly compares level differences.",
+      "w": [
+        "The lateral superior olive primarily compares sound levels through excitation and inhibition, particularly when high frequency sounds create head shadow.",
+        "Cochlear nuclei receive auditory nerve input and supply binaural pathways, but the specialized timing comparison identified occurs within medial superior olive.",
+        "Medial geniculate body is an auditory thalamic relay, not the initial specialized binaural timing-comparison region in the brainstem."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: Purves et al., Neuroscience, Integrating Information from the Two Ears, NCBI Bookshelf NBK10820, https://www.ncbi.nlm.nih.gov/books/NBK10820/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-014",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An otologist stimulates the left cochlea with sound and records a normal reflex on both sides. A selective motor lesion of the right nerve to stapedius is then introduced, leaving auditory nerves and brainstem pathways intact. What happens with both ipsilateral and contralateral stimulation of the right-ear probe?",
+      "o": [
+        "Right reflex preserved only with contralateral stimulation",
+        "Right reflex preserved only with ipsilateral stimulation",
+        "Right reflex absent regardless of stimulated ear",
+        "Right reflex present with either stimulated ear"
+      ],
+      "a": 2,
+      "x": "Core concept: The human acoustic reflex principally involves contraction of stapedius, which receives its motor supply from the facial nerve.\nMechanism: Sufficient auditory input from either ear activates bilateral brainstem pathways and drives stapedius contraction through the facial nerve on each side.\nWhy correct: An interruption of the right stapedius motor branch eliminates the mechanical response measured in the right ear for either stimulus route.\nHigh-yield: The left stapedius reflex can remain measurable because its efferent motor pathway and both auditory inputs are specified as intact.\nExam trap: Read the probe ear separately from the stimulus ear: missing efferent function abolishes measured activity irrespective of which cochlea is stimulated.\nRevision takeaway: An isolated stapedius motor lesion causes absent reflexes in the probe ear, not necessarily absence from the opposite probe ear.",
+      "w": [
+        "Contralateral input remains capable of central activation, but it cannot bypass the damaged right-sided stapedius motor branch to produce contraction.",
+        "Ipsilateral left or right input does not repair the final motor defect; right-ear stapedius movement requires an intact right efferent pathway.",
+        "Although both stimuli normally activate bilateral brainstem circuitry, the right efferent interruption prevents local measurable stiffening of the right ossicular chain."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Middle Ear Anatomy and Physiology, NCBI Bookshelf NBK482338, https://www.ncbi.nlm.nih.gov/books/NBK482338/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-ear-015",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient develops brief bouts of coughing during careful cleaning of the external auditory canal. There is no taste disturbance or facial weakness. Which sensory pathway most directly mediates this ear-cough reflex?",
+      "o": [
+        "Greater petrosal nerve of facial nerve",
+        "Lesser petrosal nerve of glossopharyngeal nerve",
+        "Chorda tympani nerve of facial nerve",
+        "Auricular branch of vagus nerve"
+      ],
+      "a": 3,
+      "x": "Core concept: Parts of the external auditory canal receive somatic sensory innervation from the auricular branch of the vagus nerve.\nMechanism: Mechanical stimulation of its cutaneous receptive field can activate vagal afferents and initiate a reflex cough through brainstem circuitry.\nWhy correct: The tight temporal relation of canal stimulation to coughing, without facial or gustatory deficits, identifies the auricular vagal reflex pathway.\nHigh-yield: The phenomenon is commonly called Arnold nerve reflex; external ear sensation otherwise overlaps territories of several other cranial nerves.\nExam trap: Not every ear sensation or reflex is carried by facial nerve, despite its close relation to the tympanic cavity.\nRevision takeaway: An external canal stimulus eliciting cough is a classic clinical clue to the auricular branch of cranial nerve ten.",
+      "w": [
+        "Greater petrosal nerve mainly conveys facial parasympathetic fibers to the pterygopalatine ganglion, not sensory input for the ear-cough reflex.",
+        "Lesser petrosal nerve carries glossopharyngeal preganglionic fibers toward the otic ganglion, rather than canal afferents triggering a cough.",
+        "Chorda tympani transmits anterior tongue taste and salivary secretomotor fibers; canal contact-induced coughing indicates a different cranial nerve pathway."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: Anatomy and Neurophysiology of Cough, Chest, https://journal.chestnet.org/article/S0012-3692%2815%2951535-3/fulltext; Anatomic basis of Arnold’s ear-cough reflex, PMID 3107144, https://pubmed.ncbi.nlm.nih.gov/3107144/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-001",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At 500, 1000 and 2000 Hz, masked right-ear air thresholds are 60, 65 and 70 dB HL respectively; bone thresholds are 30, 35 and 40 dB HL. The left ear is normal. Which interpretation best integrates the three-frequency averages?",
+      "o": [
+        "Pure conductive loss with 65 dB average air–bone gap",
+        "Mixed loss with 65 dB air average and 30 dB mean air–bone gap",
+        "Pure sensorineural loss with 35 dB mean air–bone gap",
+        "Mixed loss with normal cochlear reserve and 65 dB mean gap"
+      ],
+      "a": 1,
+      "x": "Core concept: Audiometric classification depends on air thresholds, bone thresholds and the difference between them after appropriate ear-specific masking.\nMechanism: Bone thresholds estimate sensitivity bypassing the usual outer and middle ear route; elevated values suggest a sensorineural component.\nWhy correct: The average air threshold is 65 dB HL and mean bone threshold is 35 dB HL, giving a 30 dB mean gap.\nHigh-yield: Both bone threshold elevation and a significant conductive air–bone gap coexist, which together establish a mixed pattern in this example.\nExam trap: The total measured air threshold is not identical to the conductive component, and the air–bone gap is not an absolute threshold.\nRevision takeaway: Calculate air and bone averages separately, then subtract bone from air to identify the additional conductive component.",
+      "w": [
+        "The bone-conduction thresholds are elevated, so cochlear reserve is not normal; the actual mean air–bone gap is only 30 dB.",
+        "A purely sensorineural loss shows elevated air and bone thresholds without a significant intervening gap, unlike this measured pattern.",
+        "The gap is 30 dB rather than 65 dB, and bone thresholds clearly indicate impaired rather than normal cochlear sensitivity."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Audiogram Interpretation, NCBI Bookshelf NBK578179, https://www.ncbi.nlm.nih.gov/books/NBK578179/; StatPearls: Sensorineural Hearing Loss, NCBI Bookshelf NBK565860, https://www.ncbi.nlm.nih.gov/books/NBK565860/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-002",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At 1 kHz, an unmasked right air-conduction threshold is 65 dB HL and the left bone-conduction threshold is 10 dB HL. Assume interaural attenuation of 40 dB for the supra-aural transducer used. Which testing step is required to establish the true right threshold?",
+      "o": [
+        "Repeat right air conduction without a masker because the left threshold is normal",
+        "Mask the right ear while measuring right air conduction",
+        "Mask the left ear while establishing the right air-conduction threshold",
+        "Use left-ear bone conduction as the final estimate of right air conduction"
+      ],
+      "a": 2,
+      "x": "Core concept: An audiometric stimulus delivered to one ear can be transmitted through the skull and heard by the contralateral cochlea.\nMechanism: Cross-hearing is possible when the test-ear air stimulus exceeds the better non-test cochlear threshold by at least the interaural attenuation.\nWhy correct: Here the difference is 65 minus 10, or 55 dB, exceeding the assumed attenuation; the left ear needs masking.\nHigh-yield: Appropriate noise at the non-test ear suppresses its perception while avoiding crossover into the test ear; bone-conduction masking uses different considerations.\nExam trap: Interaural attenuation varies with transducer type and individual anatomy; the question explicitly provides a simplified value for this calculation.\nRevision takeaway: Mask the non-test ear when the presented signal could cross the head and activate its cochlea.",
+      "w": [
+        "Repetition without masking does not eliminate cross-hearing, and the better left cochlea can generate an apparent right-ear response.",
+        "Masking the right test ear would suppress the response being sought; the potential contaminating response originates from the left cochlea.",
+        "A left cochlear threshold reflects left sensitivity rather than direct right air sensitivity, so substitution cannot establish the right threshold."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Audiogram Interpretation, NCBI Bookshelf NBK578179, https://www.ncbi.nlm.nih.gov/books/NBK578179/; StatPearls: Pure-Tone Audiometry, NCBI Bookshelf NBK580531, https://www.ncbi.nlm.nih.gov/books/NBK580531/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-003",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with established profound right sensorineural loss reports hearing a 512 Hz fork when its base is on the right mastoid, but not beside the right canal. Tympanometry is normal on both sides. What explains this apparent negative right Rinne test?",
+      "o": [
+        "Right middle-ear effusion despite normal tympanometry",
+        "A right stapes footplate fixation that improves cochlear sensitivity",
+        "Auditory neural adaptation exclusively in the right ear",
+        "Transcranial bone conduction detected by the functioning left cochlea"
+      ],
+      "a": 3,
+      "x": "Core concept: The Rinne test compares air-conducted and bone-conducted perception, but neither observation automatically guarantees that the intended cochlea perceived the stimulus.\nMechanism: Bone vibration applied to one mastoid is transmitted through the skull and may stimulate the opposite functioning cochlea.\nWhy correct: With established profound unilateral sensorineural deafness, right mastoid stimulation can therefore yield a response through the left cochlea.\nHigh-yield: Masked ear-specific audiometry resolves the discrepancy and avoids interpreting this false-negative Rinne as proof of right conductive loss.\nExam trap: The standard rule that bone conduction exceeding air conduction suggests a conductive deficit assumes correct attribution of the perceived sound.\nRevision takeaway: In a severely deaf ear, suspect crossover rather than diagnosing a conductive deficit solely from a negative Rinne.",
+      "w": [
+        "Effusion tends to alter middle ear mechanics and is not required to explain the classic crossover artifact in profound unilateral deafness.",
+        "Stapes fixation can cause conductive loss, but the known profound sensorineural deficit and crossover route explain the misleading mastoid response.",
+        "Adaptation can change perception of sustained signals, but transcranial delivery to the better cochlea explains this specific bone-only response."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Rinne Test, PMID 28613725, https://pubmed.ncbi.nlm.nih.gov/28613725/; StatPearls: Pure-Tone Audiometry, NCBI Bookshelf NBK580531, https://www.ncbi.nlm.nih.gov/books/NBK580531/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-004",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Adult tympanometry gives a reproducible flat tracing at 226 Hz, with an equivalent ear-canal volume of 5.0 mL on the symptomatic side and 1.0 mL on the opposite side. The probe is well seated and there is no tympanostomy tube. Which finding best explains this difference?",
+      "o": [
+        "Tympanic membrane perforation",
+        "Middle ear effusion behind an intact tympanic membrane",
+        "Stapes fixation with normal static pressure",
+        "An external canal occlusion blocking the probe tip"
+      ],
+      "a": 0,
+      "x": "Core concept: A flat type B tympanogram records little change in measured acoustic admittance as canal air pressure is varied.\nMechanism: When the tympanic membrane is perforated, the acoustic measurement includes more than the isolated external canal because of continuity with middle ear air spaces.\nWhy correct: The unusually large unilateral measured volume with a well-sealed probe therefore favors an open tympanic membrane rather than an intact fluid-filled membrane.\nHigh-yield: A patent ventilation tube may create the same pattern, but its absence was specified; confirmation by otoscopy is essential.\nExam trap: The type B shape is nonspecific by itself, so measured canal volume and direct membrane inspection are critical differentiators.\nRevision takeaway: Flat tracing plus markedly enlarged equivalent canal volume suggests perforation or another open path into the middle ear.",
+      "w": [
+        "An intact membrane with effusion commonly produces a flat trace but a measured canal volume appropriate to the external canal alone.",
+        "Stapes ankylosis generally reduces compliance with an otherwise relatively normal volume, often showing type As or even type A patterns.",
+        "A blocked probe tends to measure a small effective volume rather than the very large continuous air space described here."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Audiogram Interpretation, NCBI Bookshelf NBK578179, https://www.ncbi.nlm.nih.gov/books/NBK578179/; ASHA: Tympanometry, https://www.asha.org/policy/RP1988-00027/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-005",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After healed blunt temporal bone injury, an adult has a persistent 35-dB air–bone gap. Otoscopy reveals an intact, nonatrophic membrane, and tympanometry shows an unusually high compliance peak near ambient pressure. Which mechanical lesion best fits?",
+      "o": [
+        "Stapes footplate fixation",
+        "Ossicular chain discontinuity",
+        "Persistent middle ear effusion",
+        "Obstructive Eustachian tube dysfunction with negative pressure"
+      ],
+      "a": 1,
+      "x": "Core concept: Tympanometry measures mobility of the tympanic membrane and coupled middle ear structures while changing external canal pressure.\nMechanism: Disruption of an ossicular connection can unload the tympanic membrane, causing excessive input admittance despite impaired delivery of force to the oval window.\nWhy correct: A large air–bone gap after trauma with a hypercompliant type Ad pattern and nonatrophic membrane therefore supports ossicular discontinuity.\nHigh-yield: A thin monomeric membrane can also produce excessive compliance, so membrane inspection and trauma history are important before localizing the lesion.\nExam trap: High measured membrane mobility is not evidence of efficient transmission; the ossicular chain may no longer transfer that motion.\nRevision takeaway: Conductive loss plus posttraumatic hypercompliance with an intact nonatrophic membrane strongly suggests disrupted ossicular coupling.",
+      "w": [
+        "Stapes fixation increases mechanical stiffness and commonly decreases measured compliance rather than generating the pronounced hypermobile tracing after trauma.",
+        "Middle ear effusion usually restricts membrane movement and produces a flat or reduced-compliance tracing, not an abnormally high compliance peak.",
+        "Dilatory Eustachian tube dysfunction often shifts the pressure peak toward negative values and does not directly explain this excessive compliance."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Audiogram Interpretation, NCBI Bookshelf NBK578179, https://www.ncbi.nlm.nih.gov/books/NBK578179/; ASHA: Tympanometry, https://www.asha.org/policy/RP1988-00027/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-006",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with otosclerosis has masked bone thresholds of 10 dB HL at 500 Hz, 10 at 1 kHz, 35 at 2 kHz and 10 at 4 kHz. After successful stapedotomy the 2-kHz bone threshold approaches 10 dB HL. Why did bone conduction improve?",
+      "o": [
+        "New outer hair cells regenerated at 2 kHz",
+        "Surgery restored auditory nerve conduction by decompressing the internal auditory canal",
+        "Correction of a mechanical contribution to the Carhart notch",
+        "The former 2-kHz threshold represented a temporary noise-induced cochlear lesion"
+      ],
+      "a": 2,
+      "x": "Core concept: The Carhart notch is a relative depression in measured bone conduction near two kilohertz associated with abnormal ossicular mechanics.\nMechanism: Bone-conducted hearing includes mechanical contributions from the middle ear and ossicular inertia, which are altered by stapes fixation.\nWhy correct: Correcting the mechanical defect can restore this contribution and improve the apparent 2-kHz bone threshold without regenerating sensory cells.\nHigh-yield: A Carhart notch supports a mechanical cause but is not pathognomonic of otosclerosis; other ossicular disorders can also produce it.\nExam trap: An isolated bone threshold dip does not necessarily represent irreversible cochlear damage when a substantial conductive component is present.\nRevision takeaway: Recognize the 2-kHz Carhart notch as a potentially reversible audiometric mechanical effect of impaired ossicular transmission.",
+      "w": [
+        "Mature human cochlear hair cell regeneration is not the expected consequence of stapedotomy, which directly modifies stapes mechanics.",
+        "Stapedotomy repairs sound transmission at the oval window and does not decompress the internal auditory canal or directly repair neural conduction.",
+        "Noise injury typically affects a broader high-frequency region near 3–6 kHz and cannot account for this specific surgery-linked recovery."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Otosclerosis, NCBI Bookshelf NBK560671, https://www.ncbi.nlm.nih.gov/books/NBK560671/; Merck Manual Professional: Otosclerosis, https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/middle-ear-and-tympanic-membrane-disorders/otosclerosis. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-007",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After an upper respiratory infection, a patient has aural fullness. Otoscopy shows a retracted intact tympanic membrane without visible fluid. Tympanometry has normal peak admittance, but maximal admittance occurs at −230 daPa. Which interpretation best fits these findings?",
+      "o": [
+        "Stapes fixation producing low admittance at atmospheric pressure",
+        "Patent tympanostomy tube causing a flat high-volume tracing",
+        "Negative middle-ear pressure from impaired ventilation, not proof of effusion",
+        "Ossicular discontinuity producing an excessively tall peak"
+      ],
+      "a": 2,
+      "x": "Core concept: Tympanometry estimates mechanical properties of the middle ear as pressure in the external ear canal is deliberately varied.\nMechanism: The highest admittance occurs when pressure across the tympanic membrane is closest to equilibrium; therefore the location of the peak estimates middle-ear pressure.\nWhy correct: A well-defined peak displaced to markedly negative pressure with retraction suggests under-ventilation of the middle-ear space rather than an absent compliance peak.\nHigh-yield: A type C tracing may occur with impaired auditory-tube function and can coexist with fluid, but alone does not establish an effusion diagnosis.\nExam trap: Peak pressure and peak height describe different mechanical features, so negative pressure must not be confused with reduced static admittance.\nRevision takeaway: Interpret a shifted peak primarily as altered middle-ear pressure and correlate it with otoscopy before diagnosing fluid.",
+      "w": [
+        "Stapes fixation can reduce middle-ear admittance and produce a shallow tracing, but it does not explain this pronounced negative peak with preserved height.",
+        "A patent tube allows transmission of probe pressure into the middle ear and typically produces a flat tracing with a large equivalent volume.",
+        "Ossicular discontinuity typically increases static admittance in an intact system; the defining finding here is negative peak pressure rather than extreme peak height."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ASHA Practice Portal: Hearing Loss in Adults https://www.asha.org/practice-portal/clinical-topics/hearing-loss/; AAO-HNSF Clinical Practice Guideline: Otitis Media with Effusion (Update), doi:10.1177/0194599815623467; original educational question; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-008",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child reliably detects some pure tones but understands speech very poorly, particularly in noise. Diagnostic testing shows a clear cochlear microphonic and present otoacoustic emissions, yet repeated ABR lacks reproducible neural waves after artifact exclusion. Which localization is most likely?",
+      "o": [
+        "Inner hair cell synapse or auditory nerve dysfunction causing neural dyssynchrony",
+        "Primary outer hair cell destruction throughout the cochlea",
+        "Mechanical obstruction by middle ear fluid",
+        "Isolated damage confined to the medial geniculate body"
+      ],
+      "a": 0,
+      "x": "Core concept: Auditory neuropathy spectrum disorder reflects disrupted neural encoding of sound despite relatively preserved cochlear outer hair cell responses in many patients.\nMechanism: Failure at inner hair cell synapses or the auditory nerve can disturb synchronized transmission to brainstem generators and degrade temporal speech coding.\nWhy correct: Preserved otoacoustic emissions and microphonic activity together with absent neural ABR waves and poor speech understanding support this localization.\nHigh-yield: Behavioral thresholds in auditory neuropathy vary widely; emissions may disappear over time, so a retained cochlear microphonic can provide additional evidence.\nExam trap: Normal otoacoustic emissions alone must not be mistaken for complete hearing pathway integrity, particularly when speech perception is disproportionately impaired.\nRevision takeaway: Contrast preserved preneural cochlear responses with poor synchronized neural activity when evaluating suspected auditory neuropathy spectrum disorder.",
+      "w": [
+        "Extensive outer hair cell destruction would usually reduce or abolish measurable emissions, contrary to the retained cochlear amplifier response.",
+        "Middle ear fluid often disrupts both stimulus delivery and reverse transmission of emissions; the described profile particularly suggests neural dyssynchrony.",
+        "Medial geniculate body lies above the major ABR brainstem generators, so an isolated lesion there does not explain absent peripheral neural waves."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Auditory Brainstem Response: Clinical Applications and Interpretation, NCBI Bookshelf NBK597358, https://www.ncbi.nlm.nih.gov/books/NBK597358/; StatPearls: Sensorineural Hearing Loss, NCBI Bookshelf NBK565860, https://www.ncbi.nlm.nih.gov/books/NBK565860/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-009",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with progressive asymmetric sensorineural hearing loss and unilateral tinnitus has a technically adequate, normal click ABR. Speech recognition remains substantially worse in the symptomatic ear. Which interpretation is most appropriate?",
+      "o": [
+        "A small vestibular schwannoma has been excluded by the normal ABR",
+        "A retrocochlear lesion is still possible and internal auditory canal MRI may be indicated",
+        "The discrepancy proves functional hearing loss requiring no further evaluation",
+        "Normal ABR establishes normal speech perception in the symptomatic ear"
+      ],
+      "a": 1,
+      "x": "Core concept: Auditory brainstem response characterizes neural timing and waveform integrity across early stages of the auditory pathway following acoustic stimulation.\nMechanism: Some retrocochlear lesions disrupt neural latencies or signal synchrony, but small lesions can produce normal measurable ABR waveforms.\nWhy correct: The persistent asymmetric sensorineural pattern and poorer speech recognition warrant consideration of retrocochlear pathology despite the apparently normal electrophysiological result.\nHigh-yield: MRI of the internal auditory canals and cerebellopontine angle is more sensitive for small vestibular schwannomas when clinical evaluation indicates imaging.\nExam trap: An ABR with normal waves does not independently validate all hearing functions or exclude every structural lesion of the auditory nerve.\nRevision takeaway: Use ABR as complementary physiological evidence rather than a definitive exclusion test for small retrocochlear tumors.",
+      "w": [
+        "Small vestibular schwannomas can produce normal ABR findings, so this result cannot definitively rule out a retrocochlear mass.",
+        "Inconsistency can have multiple organic and technical explanations; asymmetric speech scores should not be labelled functional without appropriate diagnostic evaluation.",
+        "ABR measures electrophysiological neural responses to stimuli, whereas speech recognition evaluates suprathreshold perception and can remain impaired despite normal waveforms."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Auditory Brainstem Response: Clinical Applications and Interpretation, NCBI Bookshelf NBK597358, https://www.ncbi.nlm.nih.gov/books/NBK597358/; StatPearls: Sensorineural Hearing Loss, NCBI Bookshelf NBK565860, https://www.ncbi.nlm.nih.gov/books/NBK565860/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-010",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient reports a unilateral pure-tone threshold of 80 dB HL but responds reliably at 15 dB HL in the other ear. During Stenger testing, the better ear receives the same-frequency tone at 25 dB HL and the reportedly poor ear receives 55 dB HL simultaneously. The patient now gives no response repeatedly. Which interpretation is best?",
+      "o": [
+        "Negative Stenger test confirming the reported threshold",
+        "Evidence of cochlear recruitment in both ears",
+        "Positive Stenger response suggesting a nonorganic component",
+        "Definitive evidence of intentional deception without need for objective testing"
+      ],
+      "a": 2,
+      "x": "Core concept: The Stenger principle describes preferential perception of the louder of two simultaneous same-frequency stimuli presented separately to the ears.\nMechanism: When the poorer ear has better sensitivity than reported, its stronger test tone can dominate perceived sound despite being below the claimed threshold.\nWhy correct: Failure to respond when the better ear alone would hear its tone constitutes a positive Stenger pattern supporting unreliable reported thresholds.\nHigh-yield: The response raises the possibility of a functional or nonorganic contribution, which should be evaluated with complementary behavioral and objective testing.\nExam trap: A positive Stenger test does not establish conscious intention, and organic hearing loss can coexist with functional exaggeration of severity.\nRevision takeaway: Positive Stenger means the reported asymmetric behavioral thresholds need verification, not that an individual has necessarily feigned symptoms.",
+      "w": [
+        "A negative test typically preserves the response from the better ear because the poorer ear cannot detect its subthreshold stimulus.",
+        "Recruitment refers to abnormal loudness growth, usually in cochlear pathology, and is not the interpretation of absent responses in this Stenger paradigm.",
+        "Response inconsistencies can reflect functional symptoms, understanding or other factors; a test result alone cannot establish an intention to deceive."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Pure-Tone Audiometry, NCBI Bookshelf NBK580531, https://www.ncbi.nlm.nih.gov/books/NBK580531/; StatPearls: Audiogram Interpretation, NCBI Bookshelf NBK578179, https://www.ncbi.nlm.nih.gov/books/NBK578179/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-011",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A native speaker completes an adjudicated, language-appropriate audiogram: masked air thresholds at 500, 1000 and 2000 Hz are each near 55 dB HL with a flat configuration, but the same ear has a spondee recognition threshold of 15 dB HL. What is the most defensible immediate interpretation?",
+      "o": [
+        "This confirms a 40-dB air–bone gap",
+        "The better speech threshold proves retrocochlear disease",
+        "Pure-tone audiometry is inherently invalid for this audiometric configuration",
+        "The cross-check is inconsistent; repeat and verify behavioral test reliability"
+      ],
+      "a": 3,
+      "x": "Core concept: The speech recognition threshold reflects the level at which a listener recognizes approximately half of familiar speech material.\nMechanism: Given a relatively flat audiogram, the speech recognition threshold should usually agree reasonably with the average pure-tone thresholds at speech frequencies.\nWhy correct: A forty-decibel difference between two ear-specific measures of threshold is too large for ordinary expected agreement and should prompt reliability checks.\nHigh-yield: Possible explanations include misunderstandings, calibration issues, response inconsistency and functional hearing loss; results should be reconciled before localization or classification.\nExam trap: The speech threshold is not the same as word-recognition performance at suprathreshold levels, which addresses a different aspect of hearing.\nRevision takeaway: A major mismatch between speech recognition threshold and pure-tone average calls for careful verification rather than an immediate etiological diagnosis.",
+      "w": [
+        "An air–bone gap compares air and bone conduction at the same frequency; a speech threshold does not replace bone-conduction measurements.",
+        "Poor suprathreshold word recognition can raise retrocochlear concern, but the unusually low recognition threshold here is a reliability discrepancy.",
+        "Pure-tone audiometry remains applicable to flat losses; flat configuration actually makes agreement with speech threshold a valuable cross-check."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: ASHA Practice Portal: Hearing Loss in Adults, https://www.asha.org/practice-portal/clinical-topics/hearing-loss; StatPearls: Audiogram Interpretation, NCBI Bookshelf NBK578179, https://www.ncbi.nlm.nih.gov/books/NBK578179/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-012",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An elderly patient with narrow, soft external canals has a surprising high-frequency air–bone gap only when tested using supra-aural headphones. Bone thresholds, otoscopy without headphones, and tympanometry are otherwise unchanged. Which modification best tests the suspected artifact?",
+      "o": [
+        "Repeat appropriately calibrated air thresholds using insert earphones",
+        "Increase bone oscillator pressure to suppress canal airflow",
+        "Mask the contralateral ear more intensely without changing headphones",
+        "Use a larger supra-aural cushion with greater clamping force"
+      ],
+      "a": 0,
+      "x": "Core concept: Air-conduction testing with supra-aural headphones can alter anatomy by compressing a pliable external auditory canal, especially in older individuals.\nMechanism: Canal collapse partially obstructs transmission of the air-conducted signal and can create an apparent conductive gap despite preserved cochlear sensitivity.\nWhy correct: Insert earphones reduce external canal collapse from headphone pressure and offer a practical way to retest this suspected artificial threshold elevation.\nHigh-yield: Calibration must match the transducer; inserts also usually increase interaural attenuation, which may change masking requirements during the repeat assessment.\nExam trap: A normal canal on ordinary otoscopy does not exclude temporary obstruction caused by the headphone placement during the audiometric examination.\nRevision takeaway: When a new high-frequency conductive component depends on headphone compression, retest with inserts before attributing the deficit to ossicular disease.",
+      "w": [
+        "Changing bone oscillator pressure may distort bone thresholds and does not resolve the pressure-induced air-conduction obstruction from the headphones.",
+        "Contralateral masking addresses cross-hearing, not mechanical collapse of the tested canal, so it would not correct this proposed artifact.",
+        "Increasing supra-aural clamping force may worsen external canal compression and is inappropriate for testing whether the air gap is artifactual."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: StatPearls: Pure-Tone Audiometry, NCBI Bookshelf NBK580531, https://www.ncbi.nlm.nih.gov/books/NBK580531/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-013",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A hospital is selecting a newborn hearing-screening protocol for infants who required neonatal intensive care. Which test is particularly important when the objective is to detect neural dysfunction that may be missed by a screening technique measuring only outer hair cell responses?",
+      "o": [
+        "Standard 226-Hz tympanometry alone",
+        "Automated auditory brainstem response (A-ABR)",
+        "Transient-evoked otoacoustic emissions alone",
+        "Behavioral pure-tone audiometry with conventional button responses"
+      ],
+      "a": 1,
+      "x": "Core concept: Physiological newborn hearing screening assesses hearing pathways without requiring conscious behavioral responses from the infant during testing.\nMechanism: Automated auditory brainstem response uses surface electrodes to record synchronized responses from the auditory nerve and brainstem after acoustic stimulation.\nWhy correct: Neural dysfunction may preserve outer hair cell emissions, and this risk is particularly relevant in infants receiving neonatal intensive care.\nHigh-yield: Both ABR and emissions are screening tests, not final diagnostic audiograms; neither excludes all mild, isolated-frequency or delayed-onset losses.\nExam trap: Otoacoustic emissions verify aspects of peripheral cochlear function but alone cannot adequately test neural synchrony beyond the outer hair cells.\nRevision takeaway: For neural screening in higher-risk newborns, A-ABR provides information not obtainable from emission screening alone.",
+      "w": [
+        "Tympanometry assesses middle ear mechanics rather than neural synchrony and is not sufficient to screen for auditory neuropathy in newborns.",
+        "Transient evoked otoacoustic emissions primarily reflect outer hair cell function; they can remain detectable when neural synchrony is abnormal.",
+        "Conventional button-press pure-tone testing requires behavioral cooperation and is unsuitable as the stated screening procedure for newborn infants."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: ASHA Practice Portal: Newborn Hearing Screening, https://www.asha.org/practice-portal/professional-issues/newborn-hearing-screening/; StatPearls: Auditory Brainstem Response: Clinical Applications and Interpretation, NCBI Bookshelf NBK597358, https://www.ncbi.nlm.nih.gov/books/NBK597358/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-014",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A worker with chronic industrial noise exposure has bilateral masked air and bone thresholds near 15 dB HL through 2 kHz, 50 dB HL at 4 kHz, 30 dB HL at 6 kHz and 15 dB HL at 8 kHz. Which conclusion best describes this configuration?",
+      "o": [
+        "Typical stapes fixation with a mechanical Carhart notch",
+        "Presbycusis with a uniformly descending high-frequency curve",
+        "A noise-compatible sensorineural notch requiring correlation with exposure history",
+        "A flat conductive loss related to external canal disease"
+      ],
+      "a": 2,
+      "x": "Core concept: Chronic excessive sound exposure can injure cochlear sensory structures and produce a characteristic but not completely specific audiometric configuration.\nMechanism: Early noise-induced loss often affects frequencies from roughly three to six kilohertz, with relative preservation or recovery at eight kilohertz.\nWhy correct: Both air and bone thresholds dip near four kilohertz and recover toward eight kilohertz without a gap, matching that pattern.\nHigh-yield: Exposure duration, intensity, baseline testing, age and alternative causes remain important; a noise notch alone cannot prove occupational causation.\nExam trap: A four-kilohertz sensorineural notch is different from the two-kilohertz bone-conduction Carhart notch due to impaired ossicular mechanics.\nRevision takeaway: Use the 3–6 kHz notch with recovery at 8 kHz as supportive—not definitive—evidence of noise-related cochlear injury.",
+      "w": [
+        "Stapes fixation generally creates an air–bone gap and may produce a 2-kHz mechanical bone notch, not the described matched thresholds.",
+        "Age-related hearing loss often shows progressively poorer high frequencies and would not classically produce this conspicuous 8-kHz recovery.",
+        "External canal pathology impairs air transmission relative to bone conduction, whereas matched abnormal air and bone thresholds establish a sensorineural pattern here."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: CDC NIOSH: Understand Noise Exposure, https://www.cdc.gov/niosh/noise/prevent/understand.html; StatPearls: Audiogram Interpretation, NCBI Bookshelf NBK578179, https://www.ncbi.nlm.nih.gov/books/NBK578179/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-20261230-aud-015",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Distortion-product otoacoustic emissions become absent during a transient conductive loss. Masked bone thresholds remain normal, but tympanometry now shows low middle ear admittance. Which interpretation is most appropriate?",
+      "o": [
+        "Absent emissions prove irreversible loss of outer hair cells",
+        "Preserved bone thresholds prove normal otoacoustic emissions must be measurable",
+        "The effusion must have interrupted the cochlear nerve itself",
+        "Impaired forward and reverse acoustic transmission can abolish measured emissions despite preserved outer hair cell activity"
+      ],
+      "a": 3,
+      "x": "Core concept: Otoacoustic emissions are cochlea-generated acoustic signals that are recorded in the external ear canal by a sensitive probe microphone.\nMechanism: The input acoustic stimulus must reach the cochlea and the resulting signal must travel back through the middle ear to the canal.\nWhy correct: Middle ear transmission impairment can attenuate both directions sufficiently to prevent a detectable emission despite retained cochlear generator function.\nHigh-yield: The normal bone thresholds and reduced admittance support a conductive explanation, but emissions should be repeated after middle ear recovery if clinically necessary.\nExam trap: Absent emissions are not automatically equivalent to demonstrated outer hair cell death, because external and middle ear conditions influence recordings.\nRevision takeaway: Always interpret emission measurements with otoscopy, tympanometry and other auditory tests before localizing the deficit to the cochlea.",
+      "w": [
+        "Loss of emissions can reflect conductive transmission through the ear rather than irreversible outer hair cell destruction, so that conclusion is unjustified.",
+        "Bone thresholds bypass ordinary air conduction pathways, whereas emission recording depends on those pathways for both the input and returning signals.",
+        "Middle ear fluid mechanically attenuates sound and may abolish measured emissions without implying injury to the cochlear division of cranial nerve eight."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational item; concept references: ASHA Practice Portal: Newborn Hearing Screening, https://www.asha.org/practice-portal/professional-issues/newborn-hearing-screening/; StatPearls: Audiogram Interpretation, NCBI Bookshelf NBK578179, https://www.ncbi.nlm.nih.gov/books/NBK578179/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
