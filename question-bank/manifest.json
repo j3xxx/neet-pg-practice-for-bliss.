@@ -4,10 +4,50 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 6747,
+  "draft_candidates": 6947,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
+    {
+      "batch_id": "draft-dermatology-extended-1-20261230",
+      "subject": "Dermatology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-dermatology-extended-1-20261230.json",
+      "question_count": 64
+    },
+    {
+      "batch_id": "draft-dermatology-extended-4-20261230",
+      "subject": "Dermatology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-dermatology-extended-4-20261230.json",
+      "question_count": 25
+    },
+    {
+      "batch_id": "draft-dermatology-extended-2-20261230",
+      "subject": "Dermatology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-dermatology-extended-2-20261230.json",
+      "question_count": 58
+    },
+    {
+      "batch_id": "draft-dermatology-extended-3-20261230",
+      "subject": "Dermatology",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-dermatology-extended-3-20261230.json",
+      "question_count": 53
+    },
     {
       "batch_id": "draft-dermatology-cases-20261230",
       "subject": "Dermatology",
@@ -1710,7 +1750,7 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 6874,
+  "unique_practice_questions": 7074,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
