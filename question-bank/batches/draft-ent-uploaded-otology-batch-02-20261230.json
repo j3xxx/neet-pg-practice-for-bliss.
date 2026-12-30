@@ -1,0 +1,1194 @@
+{
+  "batch_id": "draft-ent-uploaded-otology-batch-02-20261230",
+  "subject": "ENT",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "ent-otology-original-051",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A newborn has a well-formed pinna but a preauricular pit that intermittently discharges, anterior to the ascending helix. Which developmental error best explains it?",
+      "o": [
+        "Persistence of the tubotympanic recess of the first pouch",
+        "Failure of the meatal plug to canalise during late fetal life",
+        "Incomplete fusion of the auricular hillocks of the first and second arches",
+        "Persistence of the ventral part of the first pharyngeal cleft as a duplicated external auditory canal"
+      ],
+      "a": 2,
+      "x": "Core concept: The pinna forms from six mesenchymal hillocks (of His) around the first pharyngeal cleft.\nMechanism: Three hillocks arise from the first arch and three from the second during about the sixth week. Faulty fusion leaves an epithelium-lined tract, usually in front of the ascending limb of the helix, which may collect debris and become infected. The first cleft itself becomes the external auditory canal, while the tragus and crus of helix come from first-arch hillocks and most of the remaining pinna from second-arch hillocks. A tract left between adjacent hillocks is blind-ending and superficial, although it can branch extensively.\nWhy correct: Incomplete fusion of the auricular hillocks of the first and second arches. The position at the anterior helix is typical of a hillock fusion defect.\nHigh-yield: Infected sinuses are treated with antibiotics first; excision is done when quiet, removing the whole tract, often with a little cartilage, to prevent recurrence. Preauricular pits with deafness or renal anomalies suggest branchio-oto-renal syndrome. An asymptomatic pit needs no treatment.\nExam trap: An acutely abscessed sinus should be aspirated or drained with minimal disturbance, because scarring makes later complete excision harder.\nRevision takeaway: Pit at the helix: hillock fusion defect; lesion tracking to canal or neck: first cleft.",
+      "w": [
+        "The tubotympanic recess forms the middle ear cavity and eustachian tube and does not open on the preauricular skin.",
+        "Failed canalisation causes canal atresia or stenosis, not a preauricular pit. In contrast, in the tested case: Three hillocks arise from the first arch and three from the second during about the sixth week.",
+        "A first cleft anomaly (Work types) produces a sinus or cyst around the ear canal or below the angle of the mandible, often related to the facial nerve, not a small pit at the helical root."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-052",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A worker's audiogram shows bilateral sensorineural loss with a maximal dip at 4000 Hz and recovery at 8000 Hz. Which additional feature would be LEAST consistent with noise as the sole cause?",
+      "o": [
+        "Difficulty understanding speech in background noise",
+        "Tinnitus that is worse after a work shift",
+        "A large unilateral air-bone gap with a type B tympanogram",
+        "Temporary threshold shift that partly recovers over the weekend"
+      ],
+      "a": 2,
+      "x": "Core concept: Noise-induced hearing loss is sensorineural, typically symmetrical and notched.\nMechanism: Outer hair cells in the region about 8-10 mm from the oval window are vulnerable, reflecting ear canal resonance and travelling wave mechanics. Conduction through the middle ear is unaffected. Early noise injury is usually confined to about 3-6 kHz, so conversation seems normal until the notch widens into the speech frequencies. A conductive gap would in fact reduce the energy reaching the cochlea.\nWhy correct: A large unilateral air-bone gap with a type B tympanogram. A conductive component indicates an additional middle ear problem.\nHigh-yield: Presbycusis slopes down without recovery at 8 kHz. Prevention with ear protection and serial audiometry is key. Susceptibility increases with intensity, duration and concurrent solvent or ototoxic drug exposure. A commonly used occupational limit is about 85 dBA averaged over 8 hours, with national rules varying.\nExam trap: Firearm use can cause asymmetry, worse in the ear nearer the muzzle.\nRevision takeaway: Noise: 4 kHz notch, sensorineural. A large unilateral air-bone gap with a type B tympanogram.",
+      "w": [
+        "High-frequency loss removes consonant information and causes this complaint. In contrast, in the tested case: Early noise injury is usually confined to about 3-6 kHz, so conversation seems normal until the notch widens into the speech frequencies.",
+        "Tinnitus commonly accompanies noise injury. In contrast, in the tested case: Early noise injury is usually confined to about 3-6 kHz, so conversation seems normal until the notch widens into the speech frequencies.",
+        "Temporary shift precedes permanent shift in noise exposure. In contrast, in the tested case: A commonly used occupational limit is about 85 dBA averaged over 8 hours, with national rules varying."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-053",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A boy with enlarged vestibular aqueduct and another child with bilateral aminoglycoside vestibulotoxicity are compared. The second complains that the world bounces while walking. What is the mechanism of this symptom?",
+      "o": [
+        "Bilateral loss of the vestibulo-ocular reflex causing oscillopsia",
+        "Extraocular muscle weakness from drug toxicity",
+        "Unilateral irritative nystagmus from hydrops",
+        "Cerebellar tonsillar herniation"
+      ],
+      "a": 0,
+      "x": "Core concept: The vestibulo-ocular reflex stabilises gaze during head movement.\nMechanism: With both labyrinths damaged, the eyes cannot counter-rotate quickly; images slip on the retina with each step. There is little vertigo because the loss is symmetrical. Walking produces head movements too rapid for visual tracking, which only the reflex can offset. Without it, print and faces blur while moving but become clear when the person stands still.\nWhy correct: Bilateral loss of the vestibulo-ocular reflex causing oscillopsia. Symmetrical loss produces oscillopsia and imbalance without spinning.\nHigh-yield: Gentamicin and streptomycin are mainly vestibulotoxic; amikacin and kanamycin mainly cochleotoxic. Imbalance is worse in darkness. Treatment is vestibular rehabilitation using substitution. Clues include reduced dynamic visual acuity, bilateral corrective saccades on head impulse and worsening on soft surfaces in the dark.\nExam trap: Monitor symptoms during aminoglycoside therapy, as audiometry may stay normal.\nRevision takeaway: Oscillopsia: think bilateral vestibular loss. Bilateral loss of the vestibulo-ocular reflex causing oscillopsia.",
+      "w": [
+        "Aminoglycosides do not paralyse eye muscles in this way. In contrast, in the tested case: With both labyrinths damaged, the eyes cannot counter-rotate quickly; images slip on the retina with each step.",
+        "Unilateral disease causes vertigo rather than motion-dependent blurring. In contrast, in the tested case: There is little vertigo because the loss is symmetrical.",
+        "This produces downbeat nystagmus and neck pain, unrelated to the drug. In contrast, in the tested case: Walking produces head movements too rapid for visual tracking, which only the reflex can offset."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Cummings Otolaryngology: Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-054",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 7-year-old with Down syndrome has bilateral effusion for 2 months with flat (type B) tympanograms, 35 dB conductive loss and speech delay. What is the most appropriate approach?",
+      "o": [
+        "Prescribe antihistamines and decongestants for 3 months",
+        "Offer ventilation tubes without waiting the usual full observation period",
+        "Give a prolonged course of oral corticosteroids",
+        "Wait at least 12 months because spontaneous resolution is invariable"
+      ],
+      "a": 1,
+      "x": "Core concept: At-risk children need earlier intervention for otitis media with effusion.\nMechanism: Down syndrome involves narrow canals, hypotonia and tubal dysfunction, so effusion persists. Hearing loss compounds speech and learning difficulty. Guidelines separate children by baseline risk because the same 35 dB loss has a much larger effect when language development is already vulnerable. A flat tympanogram also predicts slow resolution.\nWhy correct: Offer ventilation tubes without waiting the usual full observation period. Early ventilation protects development.\nHigh-yield: Not-at-risk children: watchful waiting for 3 months. Other at-risk states: cleft palate, autism, visual impairment, permanent hearing loss. Hearing aids are an alternative when canals are very narrow.\nExam trap: Recheck hearing after tube insertion, since sensorineural loss can coexist, and follow up because tube extrusion, otorrhoea and recurrence are common in this group.\nRevision takeaway: Risk factor changes the timeline. Offer ventilation tubes without waiting the usual full observation period.",
+      "w": [
+        "These are ineffective. In contrast, in the tested case: Not-at-risk children: watchful waiting for 3 months.",
+        "Guidelines advise against steroids for effusion. In contrast, in the tested case: Guidelines separate children by baseline risk because the same 35 dB loss has a much larger effect when language development is already vulnerable.",
+        "Children with developmental risk are unlikely to clear quickly and are harmed by delay. In contrast, in the tested case: Guidelines separate children by baseline risk because the same 35 dB loss has a much larger effect when language development is already vulnerable."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Scott-Brown's Otorhinolaryngology Head and Neck Surgery; AAO-HNSF Clinical Practice Guideline: Otitis Media with Effusion (2016). Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-057",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 30-year-old woman has progressive bilateral conductive loss. Which combination of tympanometry and acoustic reflex findings best fits early to established otosclerosis?",
+      "o": [
+        "Type C curve with reflexes present at reduced intensity",
+        "Type Ad curve with normal reflexes of large amplitude",
+        "Type As curve with absent reflexes, sometimes preceded by an on-off diphasic response",
+        "Type B curve with a small canal volume and absent reflexes"
+      ],
+      "a": 2,
+      "x": "Core concept: Stapes fixation stiffens the middle ear.\nMechanism: The compliance peak is reduced or normal at normal pressure (A or As). The fixed footplate prevents stapedius contraction from changing admittance. In early disease a brief negative deflection at stimulus onset and offset may be seen. Tympanometry measures how readily the drum accepts sound energy as canal pressure changes. Fixation of the footplate adds stiffness while the middle ear remains air filled, so the peak stays near zero daPa but may be shallow.\nWhy correct: Type As curve with absent reflexes, sometimes preceded by an on-off diphasic response. Stiffness without fluid plus lost reflex fits stapes fixation.\nHigh-yield: Tympanometry can be normal type A, so reflexes are more sensitive. Carhart notch at 2000 Hz is a mechanical artefact that often improves after surgery. Pure tone audiometry shows low-frequency conductive loss first (stiffness tilt), later becoming flat as mass effect adds.\nExam trap: A normal reflex in a patient with a conductive gap should make you reconsider the diagnosis.\nRevision takeaway: Otosclerosis: A or As, reflexes lost.",
+      "w": [
+        "Type C indicates negative middle ear pressure. In contrast, in the tested case: Type As curve with absent reflexes, sometimes preceded by an on-off diphasic response.",
+        "A hypercompliant curve suggests a flaccid drum or discontinuity. In contrast, in the tested case: Type As curve with absent reflexes, sometimes preceded by an on-off diphasic response.",
+        "A flat curve indicates fluid or artefact, not ossicular fixation. In contrast, in the tested case: Type As curve with absent reflexes, sometimes preceded by an on-off diphasic response."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Cummings Otolaryngology: Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-058",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Gelle test is performed by raising pressure in the ear canal while a vibrating fork rests on the mastoid. In which patient will the loudness remain unchanged?",
+      "o": [
+        "A patient with presbycusis",
+        "A patient with a cochlear lesion from Meniere disease",
+        "A patient with normal hearing",
+        "A patient with stapes fixation from otosclerosis"
+      ],
+      "a": 3,
+      "x": "Core concept: Gelle test assesses mobility of the ossicular chain.\nMechanism: Raised canal pressure moves the drum and ossicles, stiffening the inner ear fluid system and reducing bone-conducted loudness. A fixed stapes or a disconnected chain cannot transmit this effect. The test is done with a Siegle speculum or a rubber bulb that alternately raises and releases pressure. A normal subject hears the tone fade and return in time with the pressure changes, showing that drum movement is reaching the oval window.\nWhy correct: A patient with stapes fixation from otosclerosis. Fixation gives a negative Gelle test.\nHigh-yield: Schwabach test compares the patient's bone conduction with the examiner's; absolute bone conduction does so with the canal occluded. Tympanometry and reflexes have largely replaced Gelle test. A positive Gelle test in a patient with hearing loss indicates a mobile chain, pointing to a sensorineural cause.\nExam trap: The test depends on the patient's subjective report and can be unreliable in children.\nRevision takeaway: Gelle negative: chain fixed or broken.",
+      "w": [
+        "The mobile chain transmits pressure, so loudness still falls. In contrast, in the tested case: A positive Gelle test in a patient with hearing loss indicates a mobile chain, pointing to a sensorineural cause.",
+        "The middle ear is normal, so the test is positive. In contrast, in the tested case: Schwabach test compares the patient's bone conduction with the examiner's; absolute bone conduction does so with the canal occluded.",
+        "Pressure pushes the chain inward and reduces loudness, a positive test. In contrast, in the tested case: A positive Gelle test in a patient with hearing loss indicates a mobile chain, pointing to a sensorineural cause."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-059",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Compared with that of an adult, the eustachian tube of an infant predisposes to otitis media mainly because it is:",
+      "o": [
+        "Narrower at the pharyngeal end and protected by a longer bony segment",
+        "Shorter, more horizontal and less effectively opened by the tensor veli palatini",
+        "Shorter, more vertical and supported by a stiffer cartilage",
+        "Longer, more horizontal and lined by a thicker layer of goblet cells that traps organisms"
+      ],
+      "a": 1,
+      "x": "Core concept: Tube anatomy determines ventilation, clearance and protection of the middle ear.\nMechanism: The adult tube is about 36 mm long and angled about 45 degrees; the infant tube is about half as long and about 10 degrees. Floppy cartilage and an immature muscle action impair opening, while the short flat course lets nasopharyngeal secretions reflux. A healthy tube ventilates the middle ear, drains secretions by mucociliary action and protects against nasopharyngeal pressure and reflux. Each of these functions is weaker in infancy, and frequent viral infections add mucosal oedema to an already marginal lumen.\nWhy correct: Shorter, more horizontal and less effectively opened by the tensor veli palatini. These three features combine poor ventilation with easy reflux.\nHigh-yield: The adult tube has an outer bony third and inner cartilaginous two-thirds. Tensor veli palatini (V3) is the main dilator, which explains middle ear effusion in cleft palate. Other risk factors include bottle feeding lying flat, day care, passive smoking, pacifier use and allergy. The tube reaches near-adult configuration at about 7 years, when otitis media becomes much less frequent.\nExam trap: Adenoids can obstruct the tube and act as a bacterial reservoir.\nRevision takeaway: Infant tube: short, straight, floppy. Shorter, more horizontal and less effectively opened by the tensor veli palatini.",
+      "w": [
+        "The bony segment is relatively longer in infants but this is not protective, and the pharyngeal opening is not the main issue.",
+        "The infant tube is close to horizontal and its cartilage is floppier, not stiffer. In contrast, in the tested case: Shorter, more horizontal and less effectively opened by the tensor veli palatini.",
+        "The infant tube is about half the adult length, not longer. In contrast, in the tested case: The adult tube is about 36 mm long and angled about 45 degrees; the infant tube is about half as long and about 10 degrees."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-060",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Three weeks after acute otitis media, a child has persistent profuse discharge, mastoid tenderness and sagging of the posterosuperior meatal wall. CT shows loss of the mastoid air cell septa. What is the most appropriate management approach?",
+      "o": [
+        "Adenotonsillectomy",
+        "Outpatient topical antibiotic drops with repeated aural toilet and review after two weeks",
+        "Admit for intravenous antibiotics and urgent ENT assessment, with middle-ear drainage and cortical mastoidectomy for complications or inadequate response",
+        "Radical mastoidectomy"
+      ],
+      "a": 2,
+      "x": "Core concept: Acute coalescent mastoiditis involves destruction of mastoid air-cell septa and requires urgent specialist management.\nMechanism: Mastoid suppuration and bony destruction can progress to extracranial or intracranial complications. Intravenous antibiotics and drainage are central; the extent and timing of surgical source control depend on severity, complications and early response.\nWhy correct: Intravenous antibiotics and urgent ENT assessment address invasive disease. Myringotomy/tympanostomy may provide middle-ear drainage; mastoidectomy is commonly used when there is complicated disease or inadequate improvement under appropriate initial treatment.\nHigh-yield: Assess urgently for abscess, venous sinus thrombosis and other complications.\nExam trap: Simple mastoid opacification on CT is nonspecific; erosion of air-cell septa indicates coalescence.\nRevision takeaway: Coalescent mastoiditis needs urgent intravenous therapy and individualized drainage/source control.",
+      "w": [
+        "Does not treat mastoiditis. In contrast, in the tested case: Acute coalescent mastoiditis involves destruction of mastoid air-cell septa and requires urgent specialist management.",
+        "Topical drops are insufficient for invasive mastoid disease. In contrast, in the tested case: Intravenous antibiotics and urgent ENT assessment address invasive disease.",
+        "Radical mastoidectomy is not routinely required for acute mastoiditis without cholesteatoma. In contrast, in the tested case: Acute coalescent mastoiditis involves destruction of mastoid air-cell septa and requires urgent specialist management."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; https://pmc.ncbi.nlm.nih.gov/articles/PMC7122426/; https://www.entuk.org/_userfiles/pages/files/clinical_guideline_management_of_acute_mastoiditis_in_children.pdf. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-061",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Speech reception threshold in a patient's right ear is 10 dB although the pure tone average is 55 dB HL. Which is the most likely explanation?",
+      "o": [
+        "Inconsistent behavioral thresholds requiring reassessment and cross-checking",
+        "A large right air-bone gap",
+        "Presbycusis with phonemic regression",
+        "Severe cochlear nerve disease"
+      ],
+      "a": 0,
+      "x": "Core concept: Speech reception threshold should agree with the pure tone average.\nMechanism: Normally the two are within about 10 dB. A speech threshold much better than the tones suggests the patient may have better hearing than the reported pure-tone responses. A very steep audiogram can also cause some disagreement. The speech threshold is the lowest level at which half of familiar two-syllable words are repeated correctly. Words are redundant, but they cannot normally be recognised far below the average tone threshold in the speech frequencies.\nWhy correct: Inconsistent behavioral thresholds requiring reassessment and cross-checking. The internal inconsistency indicates unreliable thresholds.\nHigh-yield: Repeat with clear instruction and confirm with objective tests. Speech discrimination score is measured about 30-40 dB above SRT. In a steeply sloping loss use the average of the best two frequencies, which should then agree with the speech threshold before attributing the inconsistency to a nonorganic component.\nExam trap: A mismatch does not establish intentional deception.\nRevision takeaway: SRT far better than PTA: question the PTA.",
+      "w": [
+        "Conductive loss raises speech and pure tone thresholds similarly. In contrast, in the tested case: A speech threshold much better than the tones suggests the patient may have better hearing than the reported pure-tone responses.",
+        "This also worsens speech results relative to thresholds. In contrast, in the tested case: The speech threshold is the lowest level at which half of familiar two-syllable words are repeated correctly.",
+        "Neural disease gives speech performance worse, not far better, than pure tones predict. In contrast, in the tested case: A speech threshold much better than the tones suggests the patient may have better hearing than the reported pure-tone responses."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Cummings Otolaryngology: Head and Neck Surgery; https://www.ncbi.nlm.nih.gov/books/NBK580555/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-062",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 55-year-old has unilateral pulsatile tinnitus, conductive loss and a red mass behind the drum that blanches on pneumatic pressure. What is the appropriate next step?",
+      "o": [
+        "Myringotomy with grommet insertion",
+        "High-resolution CT and contrast MRI before any intervention",
+        "Topical antibiotic-steroid drops and review",
+        "Office biopsy of the mass through the drum"
+      ],
+      "a": 1,
+      "x": "Core concept: Blanching pulsatile retrotympanic mass suggests glomus tumour (Brown sign).\nMechanism: Paragangliomas are highly vascular and arise from glomus bodies along Jacobson or Arnold nerves. CT shows whether the jugular plate is eroded; MRI shows extent. The same appearance can come from an aberrant carotid artery or high jugular bulb, where a needle or knife would be disastrous. CT shows bony boundaries and MRI may show the salt-and-pepper pattern of a paraganglioma.\nWhy correct: High-resolution CT and contrast MRI before any intervention. Imaging defines type and safety before treatment.\nHigh-yield: Phelps sign (loss of bone between carotid canal and jugular bulb) suggests glomus jugulare. Screen for catecholamine secretion and familial SDH mutations. Fisch or Glasscock-Jackson classification. Management options include surgery, sometimes after embolisation, radiotherapy for large or elderly cases, and observation.\nExam trap: Lower cranial nerve palsies indicate jugular foramen involvement.\nRevision takeaway: Red pulsating mass: image, never biopsy.",
+      "w": [
+        "Incising over a vascular mass is dangerous. In contrast, in the tested case: Paragangliomas are highly vascular and arise from glomus bodies along Jacobson or Arnold nerves.",
+        "This delays diagnosis of a tumour. In contrast, in the tested case: Blanching pulsatile retrotympanic mass suggests glomus tumour (Brown sign).",
+        "Biopsy of a paraganglioma can cause severe bleeding. In contrast, in the tested case: CT shows bony boundaries and MRI may show the salt-and-pepper pattern of a paraganglioma."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Cummings Otolaryngology: Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-063",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During stapes surgery, the footplate is fixed at its anterior margin. Which anatomical site is the classic starting point of this pathology?",
+      "o": [
+        "Fossula post fenestram",
+        "Petrotympanic (Glaserian) fissure",
+        "Fissula ante fenestram",
+        "Fissure of Hyrtl"
+      ],
+      "a": 2,
+      "x": "Core concept: Otosclerosis is abnormal bone remodelling of the otic capsule.\nMechanism: The fissula ante fenestram, a small cleft just anterior to the oval window containing connective tissue and cartilaginous remnants, is where active spongy foci usually begin. Extension fixes the anterior footplate to the window margin. Vascular, spongy bone first replaces the dense endochondral layer (otospongiosis) and later becomes sclerotic. When the focus crosses the annular ligament, the footplate can no longer move and air conduction worsens progressively.\nWhy correct: Fissula ante fenestram. It is immediately anterior to the oval window.\nHigh-yield: Involvement of the cochlear endosteum adds sensorineural loss. Histological otosclerosis is far commoner than clinical disease. Aetiological associations include autosomal dominant inheritance with incomplete penetrance, female sex, hormonal change and measles virus. Tympanometry and reflex testing help separate it from other causes of conductive loss with a normal drum.\nExam trap: Active foci may give a flamingo-pink blush over the promontory (Schwartze sign).\nRevision takeaway: Anterior footplate fixation begins at the fissula ante fenestram.",
+      "w": [
+        "This smaller, inconstant cleft behind the oval window can be involved but is not the usual origin.",
+        "This transmits the chorda tympani and anterior tympanic vessels and is not an otic capsule focus.",
+        "Hyrtl fissure connects hypotympanum with the posterior fossa and is unrelated to otosclerosis. In contrast, in the tested case: Otosclerosis is abnormal bone remodelling of the otic capsule."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Cummings Otolaryngology: Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-064",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Electrocochleography is being interpreted in a patient with suspected endolymphatic hydrops. Which statement about the recorded potentials is correct?",
+      "o": [
+        "The cochlear microphonic follows the stimulus waveform, while the compound action potential arises from the auditory nerve",
+        "The summating potential is an all-or-none discharge arising from the auditory nerve fibres",
+        "The compound action potential is generated by vibration of the tectorial membrane alone",
+        "The cochlear microphonic is the resting positive potential maintained by the stria vascularis"
+      ],
+      "a": 0,
+      "x": "Core concept: Sound produces distinct cochlear and neural electrical responses.\nMechanism: The microphonic is an alternating receptor potential, largely from outer hair cells; the summating potential is a sustained shift; the action potential is all-or-none neural firing. Hydrops alters basilar membrane mechanics and enlarges the SP relative to AP.\nWhy correct: The cochlear microphonic follows the stimulus waveform, while the compound action potential arises from the auditory nerve. Each potential is matched to its correct generator.\nHigh-yield: A raised SP/AP ratio (commonly above about 0.4) supports hydrops.\nExam trap: In auditory neuropathy the microphonic persists with absent or abnormal neural response; it reverses with stimulus polarity, unlike neural waves.\nRevision takeaway: CM mimics sound; SP is a shift; AP is the nerve.",
+      "w": [
+        "The summating potential is a direct-current shift generated mainly by hair cells. In contrast, in the tested case: The microphonic is an alternating receptor potential, largely from outer hair cells; the summating potential is a sustained shift; the action potential is all-or-none neural firing.",
+        "It is the synchronous firing of many nerve fibres, essentially wave I of BERA. In contrast, in the tested case: The cochlear microphonic follows the stimulus waveform, while the compound action potential arises from the auditory nerve.",
+        "That resting voltage is the endocochlear potential, present without sound. In contrast, in the tested case: The cochlear microphonic follows the stimulus waveform, while the compound action potential arises from the auditory nerve."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Cummings Otolaryngology: Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-065",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman with a recent attack of Meniere disease has her audiogram recorded. Which pattern is most typical early in the disease?",
+      "o": [
+        "Fluctuating low-frequency sensorineural loss producing an upsloping curve",
+        "Fixed high-frequency loss producing a steep downsloping curve",
+        "Notched loss at 4000 Hz with normal low frequencies",
+        "Conductive loss with a Carhart notch at 2000 Hz"
+      ],
+      "a": 0,
+      "x": "Core concept: Meniere disease causes episodic vertigo, fluctuating hearing loss, tinnitus and aural fullness.\nMechanism: Endolymphatic hydrops initially affects apical mechanics and function, giving low-frequency loss. With repeated attacks, the loss becomes flat and permanent. The apical basilar membrane is broad and compliant, so it is readily displaced by raised endolymph pressure. Hearing often dips around attacks and recovers in between during the early years.\nWhy correct: Fluctuating low-frequency sensorineural loss producing an upsloping curve. An ascending audiogram is the early signature.\nHigh-yield: Recruitment is present and diplacusis common. Glycerol test or electrocochleography (raised SP/AP ratio) supports hydrops. Attacks last 20 minutes to 12 hours. Vestibular function on the affected side gradually declines.\nExam trap: Lermoyez variant shows improved hearing with vertigo, and Tumarkin crises are sudden drop attacks without loss of consciousness.\nRevision takeaway: Early Meniere: rising curve. Fluctuating low-frequency sensorineural loss producing an upsloping curve.",
+      "w": [
+        "This suggests presbycusis or ototoxicity. In contrast, in the tested case: Fluctuating low-frequency sensorineural loss producing an upsloping curve.",
+        "This is noise-induced injury. In contrast, in the tested case: Endolymphatic hydrops initially affects apical mechanics and function, giving low-frequency loss.",
+        "This indicates stapes fixation. In contrast, in the tested case: Lermoyez variant shows improved hearing with vertigo, and Tumarkin crises are sudden drop attacks without loss of consciousness."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Cummings Otolaryngology: Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-066",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Middle ear transmission is normally reduced just before and during a person's own loud vocalisation. A woman with a proximal facial palsy instead finds her own voice and other low-pitched sounds uncomfortably loud. Which protective mechanism has been lost?",
+      "o": [
+        "Stapedius relaxation, which normally increases ossicular stiffness during loud sound",
+        "Tensor tympani contraction through the facial nerve, which attenuates mainly high-frequency sound",
+        "Medial olivocochlear inhibition carried to the cochlea by fibres of the facial nerve trunk",
+        "Stapedius contraction, which stiffens the chain and attenuates mainly low-frequency sound"
+      ],
+      "a": 3,
+      "x": "Core concept: The acoustic and pre-vocalisation reflexes reduce middle ear transmission.\nMechanism: The stapedius pulls the stapes head posteriorly, tilting the footplate and increasing impedance, mostly below about 2 kHz. It is also activated just before one's own voice. Facial palsy proximal to its branch abolishes this and causes hyperacusis.\nWhy correct: Stapedius contraction, which stiffens the chain and attenuates mainly low-frequency sound. It matches both the frequency effect and the nerve lesion.\nHigh-yield: The reflex latency means it gives poor protection against impulse noise such as gunfire.\nExam trap: Reflex thresholds are about 70-100 dB above hearing threshold in normal ears.\nRevision takeaway: Stapedius (VII) damps low tones; its loss causes hyperacusis.",
+      "w": [
+        "The muscle stiffens the chain by CONTRACTING; relaxation would not protect. In contrast, in the tested case: Stapedius contraction, which stiffens the chain and attenuates mainly low-frequency sound.",
+        "Tensor tympani is supplied by the mandibular division of V, not VII, and protective attenuation is chiefly of low frequencies.",
+        "Olivocochlear efferents travel with the vestibular nerve into the cochlea, not with the facial trunk."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Cummings Otolaryngology: Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-068",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Six hours after stapedotomy a patient develops vertigo, falling hearing and nystagmus; later a positive fistula sign appears. What complication is most likely?",
+      "o": [
+        "Benign positional vertigo of the posterior canal",
+        "Perilymph fistula at the oval window",
+        "Injury of the chorda tympani",
+        "Delayed facial nerve oedema"
+      ],
+      "a": 1,
+      "x": "Core concept: A leak of perilymph disturbs both cochlear and vestibular function.\nMechanism: An incomplete seal around the prosthesis or excessive footplate trauma allows perilymph to escape; pressure changes then act directly on the membranous labyrinth. The oval window is opened during stapedotomy and relies on a mucosal or graft seal around the piston. Raised CSF or middle ear pressure from straining or nose blowing can break that seal.\nWhy correct: Perilymph fistula at the oval window. Vertigo with hearing loss and pressure sensitivity localise to a window leak.\nHigh-yield: Also consider reparative granuloma and a long prosthesis. Some postoperative unsteadiness is common and settles quickly, so the warning features are progression, fluctuation and falling bone conduction. Serous labyrinthitis is the main differential.\nExam trap: Management: head elevation, avoid straining, and exploration if symptoms persist or hearing deteriorates.\nRevision takeaway: Post-ear surgery vertigo plus deafness: fistula.",
+      "w": [
+        "BPPV does not cause progressive sensorineural loss or a fistula sign. In contrast, in the tested case: Vertigo with hearing loss and pressure sensitivity localise to a window leak.",
+        "This causes taste disturbance only. In contrast, in the tested case: The oval window is opened during stapedotomy and relies on a mucosal or graft seal around the piston.",
+        "This causes facial weakness, not vertigo and hearing loss. In contrast, in the tested case: Vertigo with hearing loss and pressure sensitivity localise to a window leak."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Scott-Brown's Otorhinolaryngology Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-069",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with acute unilateral vestibular hypofunction is asked to march in place with eyes closed during an Unterberger (Fukuda) stepping test. Which interpretation is most accurate?",
+      "o": [
+        "The direction of rotation cannot reliably establish the side of vestibular hypofunction",
+        "Rotation always occurs toward the weaker labyrinth",
+        "Rotation always occurs toward the intact labyrinth",
+        "A normal stepping test rules out unilateral vestibular hypofunction"
+      ],
+      "a": 0,
+      "x": "Core concept: The Fukuda or Unterberger stepping test has limited reliability for lateralizing a peripheral vestibular deficit.\nMechanism: Asymmetric vestibular input can influence postural reflexes, but step rotation depends on acuity, compensation and other sensory and motor influences. Patients with verified unilateral dysfunction may rotate toward the weaker side, toward the intact side, or show little deviation.\nWhy correct: The direction of rotation cannot reliably determine the affected side. Particularly in the acute stage, objective examination and appropriate vestibular testing are required.\nHigh-yield: A conventional expectation of ipsilesional postural deviation must not be mistaken for a dependable localization test.\nExam trap: Patients may rotate toward either side or show little deviation.\nRevision takeaway: Stepping-test direction is not a reliable lateralizing sign.",
+      "w": [
+        "Patients may rotate toward either side or show little deviation. In contrast, in the tested case: Patients with verified unilateral dysfunction may rotate toward the weaker side, toward the intact side, or show little deviation.",
+        "Reverse rotation can also occur. In contrast, in the tested case: Patients with verified unilateral dysfunction may rotate toward the weaker side, toward the intact side, or show little deviation.",
+        "A lack of deviation does not rule out hypofunction. In contrast, in the tested case: The Fukuda or Unterberger stepping test has limited reliability for lateralizing a peripheral vestibular deficit."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; https://pubmed.ncbi.nlm.nih.gov/21986145/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-070",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child with acute otitis media has severe pain that suddenly eases as blood-stained discharge appears. Otoscopy shows pulsatile discharge from a small anteroinferior perforation. What is the pulsation due to and which stage is this?",
+      "o": [
+        "Carotid aneurysm in the stage of resolution",
+        "Exposed dural pulsation in coalescent mastoiditis",
+        "Glomus tumour pulsation in the stage of complication",
+        "Transmitted arterial pulsation of inflamed mucosa in the stage of suppuration with perforation"
+      ],
+      "a": 3,
+      "x": "Core concept: Acute otitis media passes through tubal occlusion, presuppuration, suppuration, resolution or complication.\nMechanism: Pus under pressure causes ischaemic necrosis of the pars tensa, rupture and relief of pain. Each pulse in the hyperaemic mucosa lifts fluid at the small opening (lighthouse sign). Intense hyperaemia makes the oedematous mucosa beat with each arterial pulse. With only a small opening, this movement is visible as a flickering point of reflected light in the discharge.\nWhy correct: Transmitted arterial pulsation of inflamed mucosa in the stage of suppuration with perforation. Timing and appearance fit early drainage.\nHigh-yield: Persistence of discharge beyond about 2-3 weeks suggests mastoiditis. Most such perforations heal spontaneously. Common organisms: S. pneumoniae, H. influenzae, M. catarrhalis.\nExam trap: Treatment includes systemic antibiotics, analgesia, gentle cleaning and keeping the ear dry, with review to confirm that the perforation heals and hearing returns.\nRevision takeaway: Lighthouse sign: acute suppuration draining. Transmitted arterial pulsation of inflamed mucosa in the stage of suppuration with perforation.",
+      "w": [
+        "This is exceedingly rare and resolution has no pulsating pus. In contrast, in the tested case: Pus under pressure causes ischaemic necrosis of the pars tensa, rupture and relief of pain.",
+        "Coalescent mastoiditis develops after weeks and does not present as a pinhole perforation. In contrast, in the tested case: Transmitted arterial pulsation of inflamed mucosa in the stage of suppuration with perforation.",
+        "A glomus tumour is a chronic vascular mass and does not follow acute infection. In contrast, in the tested case: Transmitted arterial pulsation of inflamed mucosa in the stage of suppuration with perforation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-071",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 2-year-old with profound bilateral sensorineural hearing loss gets no benefit from 6 months of hearing aids. MRI shows normal cochleae and cochlear nerves. Which statement about management is correct?",
+      "o": [
+        "Auditory brainstem implant",
+        "Adenoidectomy with grommets",
+        "Bone-anchored hearing aid",
+        "Cochlear implantation, preferably bilateral, with auditory-verbal therapy"
+      ],
+      "a": 3,
+      "x": "Core concept: Cochlear implants bypass damaged hair cells and stimulate spiral ganglion neurons.\nMechanism: The electrode array is placed in the scala tympani. Early implantation uses the period of greatest auditory plasticity. The device converts sound into coded electrical pulses delivered at different places along the cochlea, so it needs a functioning nerve but not functioning hair cells.\nWhy correct: Cochlear implantation, preferably bilateral, with auditory-verbal therapy. Anatomy is suitable and aids have failed.\nHigh-yield: Vaccinate against pneumococcus before surgery. External parts: microphone, speech processor, transmitter; internal: receiver-stimulator and electrodes. Screen for long QT (Jervell and Lange-Nielsen) and vision. Candidacy assessment includes audiology, imaging, development, family expectation and fitness for anaesthesia.\nExam trap: Meningitis warning signs should be explained to parents.\nRevision takeaway: Implant early; therapy matters as much.",
+      "w": [
+        "This is for absent cochlear nerves or inaccessible cochleae. In contrast, in the tested case: Cochlear implantation, preferably bilateral, with auditory-verbal therapy.",
+        "These treat effusion and cannot restore cochlear function. In contrast, in the tested case: Cochlear implants bypass damaged hair cells and stimulate spiral ganglion neurons.",
+        "This helps conductive or single-sided loss, not bilateral profound sensorineural loss. In contrast, in the tested case: Cochlear implantation, preferably bilateral, with auditory-verbal therapy."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Cummings Otolaryngology: Head and Neck Surgery; Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-072",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a patient with left vestibular schwannoma, pure tone thresholds are nearly normal but contralateral and ipsilateral stapedial reflexes show rapid decay on left stimulation. Which statement best explains this?",
+      "o": [
+        "Outer hair cell loss causes recruitment and therefore reflex decay",
+        "The stapedius muscle fatigues because of facial nerve compression on the right",
+        "Ossicular discontinuity on the left allows the muscle to slip",
+        "The diseased auditory nerve cannot sustain firing, so the reflex falls by half within seconds"
+      ],
+      "a": 3,
+      "x": "Core concept: Reflex decay testing is a sign of retrocochlear adaptation.\nMechanism: A tone 10 dB above reflex threshold is held for 10 seconds at 500 or 1000 Hz. A fall of amplitude by more than half within that time is abnormal. The reflex requires continuous synchronised neural input to the brainstem. A compressed nerve adapts abnormally fast, so the muscle relaxes although the tone is still present.\nWhy correct: The diseased auditory nerve cannot sustain firing, so the reflex falls by half within seconds. Decay follows the stimulated, diseased nerve.\nHigh-yield: Higher frequencies decay even in normal ears, so they are not used. MRI remains essential. The sign can appear while pure tone thresholds are still almost normal.\nExam trap: It is not specific and can occur with brainstem lesions or myasthenic disorders.\nRevision takeaway: Reflex decay at 500-1000 Hz: retrocochlear.",
+      "w": [
+        "Recruitment lowers the reflex sensation level; it does not cause abnormal decay. In contrast, in the tested case: Reflex decay testing is a sign of retrocochlear adaptation.",
+        "The abnormality follows LEFT stimulation, which implicates the left afferent limb. In contrast, in the tested case: A compressed nerve adapts abnormally fast, so the muscle relaxes although the tone is still present.",
+        "Discontinuity abolishes the recorded reflex in that probe ear rather than causing decay on stimulation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Cummings Otolaryngology: Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-073",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A temporal bone surgeon must avoid the jugular bulb during a hypotympanic approach. A bony dehiscence over a high bulb is most likely to be mistaken on otoscopy for which condition?",
+      "o": [
+        "Glomus tympanicum tumour",
+        "Tympanosclerosis of the pars tensa",
+        "Cholesterol-rich attic cholesteatoma",
+        "Congenital cholesteatoma of the anterosuperior quadrant"
+      ],
+      "a": 0,
+      "x": "Core concept: A dehiscent high jugular bulb presents as a bluish mass behind the lower drum.\nMechanism: The bulb lies below the floor of the hypotympanum, normally covered by bone. If the bone is deficient, the vein bulges into the middle ear, causing a blue retrotympanic mass and sometimes venous tinnitus. Both conditions lie below or behind the lower half of the drum and transmit a bluish or reddish colour. A venous bulb usually gives a continuous hum that changes with neck compression, whereas a paraganglioma gives arterial, pulse-synchronous tinnitus, but otoscopy alone cannot reliably separate them.\nWhy correct: Glomus tympanicum tumour. A blue or red mass inferiorly raises both vascular anomaly and paraganglioma.\nHigh-yield: Never biopsy a retrotympanic vascular mass. CT distinguishes a dehiscent bulb, aberrant carotid artery and glomus tumour. An accidental breach of a high bulb causes brisk low-pressure bleeding, controlled by packing and head elevation. The right bulb is usually larger and higher than the left.\nExam trap: Glomus tumours cause pulsatile tinnitus and may show Brown sign (blanching with positive pressure).\nRevision takeaway: Blue behind the drum: image before touching.",
+      "w": [
+        "Tympanosclerosis appears as chalky white plaques in the drum. In contrast, in the tested case: Both conditions lie below or behind the lower half of the drum and transmit a bluish or reddish colour.",
+        "Attic cholesteatoma lies behind the pars flaccida and looks white, not blue in the posteroinferior quadrant.",
+        "This is a white pearl anterosuperiorly, the wrong colour and location. In contrast, in the tested case: Both conditions lie below or behind the lower half of the drum and transmit a bluish or reddish colour."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Cummings Otolaryngology: Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-075",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A man sustains a blow to the ear in wrestling and develops a tense fluctuant swelling of the lateral pinna. Why does failure to drain and compress it promptly risk permanent deformity?",
+      "o": [
+        "Clot obstructs the lymphatic drainage of the lobule, producing chronic lymphoedema",
+        "Blood lifts perichondrium from cartilage, cutting off its nutrition and provoking fibrocartilage formation",
+        "The great auricular nerve is compressed, leading to neurogenic atrophy of the cartilage",
+        "Blood collects between skin and perichondrium and releases enzymes that progressively digest the underlying cartilage"
+      ],
+      "a": 1,
+      "x": "Core concept: Auricular cartilage is avascular and depends entirely on its perichondrium.\nMechanism: Shearing separates the perichondrium, and blood fills the space. The deprived cartilage undergoes necrosis, while the lifted perichondrium lays down irregular new fibrocartilage. Infection adds perichondritis and further collapse. The lateral surface of the pinna is vulnerable because its skin is tightly bound to perichondrium with little subcutaneous tissue, so shearing force passes straight to the cartilage interface. A potential space there fills readily and reaccumulates if not compressed.\nWhy correct: Blood lifts perichondrium from cartilage, cutting off its nutrition and provoking fibrocartilage formation. Restoring perichondrium-cartilage contact restores nutrition.\nHigh-yield: Treatment: incision or aspiration under asepsis, pressure dressing or through-and-through bolsters and antibiotic cover. Perichondritis spares the lobule, which helps to distinguish it from cellulitis; Pseudomonas is the usual organism. Always examine the drum, facial nerve and hearing after ear trauma, and review within a few days for reaccumulation.\nExam trap: Early treatment gives a far better cosmetic result than late excision of organised tissue.\nRevision takeaway: Cauliflower ear follows perichondrial separation. Blood lifts perichondrium from cartilage, cutting off its nutrition and provoking fibrocartilage formation.",
+      "w": [
+        "The lobule has no cartilage and is not usually involved; lymphoedema does not explain cauliflower ear.",
+        "Cartilage does not depend on nerve supply for survival. In contrast, in the tested case: Auricular cartilage is avascular and depends entirely on its perichondrium.",
+        "The collection is classically deep to the perichondrium; the problem is loss of blood supply, not enzymatic digestion by blood."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-077",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A man with CSOM develops sudden severe vertigo, vomiting and rapidly progressive profound deafness with nystagmus beating to the healthy side and no fever or neck stiffness. What is the diagnosis?",
+      "o": [
+        "Serous labyrinthitis",
+        "Otogenic meningitis",
+        "Circumscribed labyrinthitis",
+        "Diffuse suppurative labyrinthitis"
+      ],
+      "a": 3,
+      "x": "Core concept: Suppurative labyrinthitis destroys the membranous labyrinth.\nMechanism: Pus fills the perilymph, hair cells die and vestibular tone is lost, producing destructive nystagmus away from the diseased ear and permanent deafness. Toxins and then bacteria enter through a fistula or the windows. Once the sensory epithelium is destroyed, the unopposed healthy labyrinth drives the eyes, which explains the direction of nystagmus.\nWhy correct: Diffuse suppurative labyrinthitis. Total loss plus paretic nystagmus indicates suppuration.\nHigh-yield: Watch for meningitis through the cochlear aqueduct or internal meatus. Treat with intravenous antibiotics and mastoid surgery; late labyrinthitis ossificans may follow.\nExam trap: The vertigo settles over weeks by compensation even though hearing does not return, so improving dizziness must not be mistaken for resolution of infection.\nRevision takeaway: Serous: partial. Suppurative: total. Total loss plus paretic nystagmus indicates suppuration.",
+      "w": [
+        "Serous disease causes partial, often reversible loss, usually with irritative nystagmus to the affected side.",
+        "Meningitis would cause fever and meningeal signs. In contrast, in the tested case: Watch for meningitis through the cochlear aqueduct or internal meatus.",
+        "This causes episodic vertigo with a positive fistula sign and preserved hearing. In contrast, in the tested case: The vertigo settles over weeks by compensation even though hearing does not return, so improving dizziness must not be mistaken for resolution of infection."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-079",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 70-year-old has bilateral symmetrical high-frequency loss with speech discrimination much poorer than his thresholds predict. Which histopathological type of presbycusis (Schuknecht) best fits?",
+      "o": [
+        "Cochlear conductive, due to stiffening of the basilar membrane",
+        "Sensory, due to basal hair cell loss",
+        "Neural, due to loss of spiral ganglion neurons",
+        "Strial (metabolic), due to atrophy of the stria vascularis"
+      ],
+      "a": 2,
+      "x": "Core concept: Schuknecht patterns link audiogram shape to pathology.\nMechanism: Losing many neurons degrades the coding of speech even when pure tones can still be detected, so discrimination suffers disproportionately (phonemic regression). Pure tone detection needs only a few functioning fibres, whereas understanding speech requires many fibres firing with precise timing. Neuronal loss therefore shows up on word recognition before the audiogram changes much.\nWhy correct: Neural, due to loss of spiral ganglion neurons. Disproportionately poor discrimination points to neural loss.\nHigh-yield: Asymmetry needs MRI. Rehabilitation uses hearing aids, communication strategies and cochlear implantation when aided speech scores are poor. Mixed forms are common. Older patients may have central processing decline as well.\nExam trap: Counselling should cover slow clear speech, visual cues and reduction of background noise, since amplification alone may disappoint.\nRevision takeaway: Sensory: steep. Strial: flat. Neural: poor words.",
+      "w": [
+        "This type gives a gently sloping loss with discrimination related to the slope. In contrast, in the tested case: Neural, due to loss of spiral ganglion neurons.",
+        "Sensory presbycusis gives an abrupt high-frequency loss with discrimination fairly preserved. In contrast, in the tested case: Neural, due to loss of spiral ganglion neurons.",
+        "Strial type gives a flat audiogram with good discrimination. In contrast, in the tested case: Losing many neurons degrades the coding of speech even when pure tones can still be detected, so discrimination suffers disproportionately (phonemic regression)."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Cummings Otolaryngology: Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-080",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with a transverse fracture proximal to the geniculate ganglion has facial palsy. Which finding would NOT be expected if the lesion were instead just above the stylomastoid foramen?",
+      "o": [
+        "Deviation of the angle of the mouth toward the normal side",
+        "Reduced lacrimation on the affected side",
+        "Loss of forehead wrinkling on the affected side",
+        "Inability to close the eye tightly on the affected side"
+      ],
+      "a": 1,
+      "x": "Core concept: Branches leave the facial nerve in sequence, allowing topographic localisation.\nMechanism: The greater superficial petrosal nerve (lacrimation) leaves at the geniculate ganglion, the nerve to stapedius from the mastoid segment, then the chorda tympani (taste, salivation). A lesion just above the stylomastoid foramen spares these and produces only motor weakness. Parasympathetic fibres for the lacrimal gland travel in the nervus intermedius to the geniculate ganglion and leave as the greater superficial petrosal nerve to the pterygopalatine ganglion. Anything distal to that exit cannot reduce tear production, although motor fibres remain interrupted.\nWhy correct: Reduced lacrimation on the affected side. Lacrimation is preserved with distal lesions.\nHigh-yield: Schirmer test, stapedial reflex and taste testing are classical topodiagnostic tools, though imaging and electrodiagnosis now guide management. Watery eye with a distal lesion is from poor lid pump function. A difference in wetting of more than about 25-30 percent on Schirmer testing is usually regarded as significant.\nExam trap: With any level of palsy, incomplete eye closure makes lubrication and taping essential.\nRevision takeaway: Dry eye places the lesion at or proximal to the geniculate ganglion.",
+      "w": [
+        "Orbicularis oris and the elevators are paralysed with either lesion. In contrast, in the tested case: A lesion just above the stylomastoid foramen spares these and produces only motor weakness.",
+        "A lower motor neuron lesion at either level affects the frontalis. In contrast, in the tested case: A lesion just above the stylomastoid foramen spares these and produces only motor weakness.",
+        "Motor fibres to orbicularis oculi pass through the whole intratemporal course, so eye closure fails with either lesion."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-081",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A newborn fails distortion product OAE screening at 24 hours of age; there are no risk factors. What is the most appropriate next step?",
+      "o": [
+        "Repeat screening after clearing canal debris or later, then automated BERA if it still fails",
+        "Reassure and discharge because early failures are always false",
+        "Record permanent bilateral deafness and refer directly for hearing aid fitting and cochlear implant work-up",
+        "Perform visual reinforcement audiometry immediately"
+      ],
+      "a": 0,
+      "x": "Core concept: Screening results need confirmation before diagnosis.\nMechanism: OAE is highly affected by canal debris and residual middle ear fluid in the first day of life. Rescreening reduces false referrals; persistent failure requires neural assessment and then diagnostic BERA by 3 months. An emission is a very weak sound travelling backward from the cochlea through the ossicles to a microphone in the canal, so minor obstruction can abolish it even when the cochlea is normal.\nWhy correct: Repeat screening after clearing canal debris or later, then automated BERA if it still fails. A staged pathway avoids both false labelling and missed loss.\nHigh-yield: Follow 1-3-6 timelines. Impedance testing in young infants needs a high-frequency (1000 Hz) probe tone. An OAE pass requires a reasonably healthy middle ear and functioning outer hair cells.\nExam trap: Explain to parents that a referral result is not a diagnosis, but ensure the appointment is booked, because loss to follow-up is the commonest failure of screening programmes.\nRevision takeaway: Fail once: rescreen; fail again: BERA.",
+      "w": [
+        "Some failures are true losses; follow-up is essential. In contrast, in the tested case: Explain to parents that a referral result is not a diagnosis, but ensure the appointment is booked, because loss to follow-up is the commonest failure of screening programmes.",
+        "One failed screen is often due to vernix or fluid and does not diagnose hearing loss.",
+        "This behavioural test needs an infant of about 6 months or more. In contrast, in the tested case: Rescreening reduces false referrals; persistent failure requires neural assessment and then diagnostic BERA by 3 months."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Joint Committee on Infant Hearing Position Statement (2019). Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-082",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "CT of a patient with a pars flaccida retraction shows soft tissue in Prussak space. Which finding most favours cholesteatoma over simple inflammatory mucosa?",
+      "o": [
+        "Sclerotic poorly pneumatised mastoid alone",
+        "Uniform opacification of mastoid cells with intact septa",
+        "Erosion and blunting of the scutum",
+        "Air-fluid level in the mesotympanum"
+      ],
+      "a": 2,
+      "x": "Core concept: CT diagnoses cholesteatoma by mass effect and bone erosion.\nMechanism: The scutum is a sharp spur forming the lateral wall of the attic; an expanding sac erodes it early and displaces ossicles medially. Fluid and mucosa fill spaces without moving or destroying structures, whereas a cholesteatoma has its own expanding margin and osteolytic perimatrix. Coronal images show the scutum best.\nWhy correct: Erosion and blunting of the scutum. Focal erosion with a mass is characteristic.\nHigh-yield: Check tegmen, lateral canal, facial canal and sigmoid plate. CT cannot reliably separate tissue types without erosion; DWI MRI can. CT also gives the roadmap for a low tegmen, forward sigmoid and facial nerve dehiscence.\nExam trap: Absence of erosion does not exclude a small early sac, so otomicroscopy remains essential.\nRevision takeaway: Blunt scutum is an early sign.",
+      "w": [
+        "This reflects longstanding disease but does not prove keratin sac. In contrast, in the tested case: The scutum is a sharp spur forming the lateral wall of the attic; an expanding sac erodes it early and displaces ossicles medially.",
+        "This is non-specific fluid or mucosa. In contrast, in the tested case: Fluid and mucosa fill spaces without moving or destroying structures, whereas a cholesteatoma has its own expanding margin and osteolytic perimatrix.",
+        "This suggests effusion or acute infection. In contrast, in the tested case: Fluid and mucosa fill spaces without moving or destroying structures, whereas a cholesteatoma has its own expanding margin and osteolytic perimatrix."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Cummings Otolaryngology: Head and Neck Surgery; EAONO/JOS Joint Consensus Statements on Middle Ear Cholesteatoma (2017). Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-083",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a canal wall down mastoidectomy, which step most helps prevent a chronically discharging cavity?",
+      "o": [
+        "Lowering the facial ridge and creating an adequate meatoplasty",
+        "Retaining overhanging cortical edges to preserve contour",
+        "Packing the cavity permanently with gelatin sponge",
+        "Leaving a high facial ridge to protect the nerve and keeping the meatus narrow to exclude water"
+      ],
+      "a": 0,
+      "x": "Core concept: A self-cleaning cavity needs good shape and access.\nMechanism: The ridge is lowered to the level of the nerve, the cavity saucerised, the tip managed and the meatus widened so epithelium can line it and air can circulate. An open cavity has a large surface that depends on migrating epithelium and airflow to stay dry. Sumps behind a high ridge and a narrow entrance trap keratin and moisture.\nWhy correct: Lowering the facial ridge and creating an adequate meatoplasty. Both measures remove the main causes of a wet cavity.\nHigh-yield: Other causes: residual cholesteatoma, exposed tubal opening and granulations. Patients need lifelong cavity cleaning and must avoid cold water which can provoke vertigo. Canal wall down offers lower recurrence and better exposure at the cost of water precautions, periodic cleaning and more difficult hearing aid fitting.\nExam trap: Cavity obliteration can reduce these problems.\nRevision takeaway: Low ridge, wide meatus, dry ear.",
+      "w": [
+        "Overhangs trap debris; the cavity should be saucerised. In contrast, in the tested case: The ridge is lowered to the level of the nerve, the cavity saucerised, the tip managed and the meatus widened so epithelium can line it and air can circulate.",
+        "Permanent packing would harbour infection. In contrast, in the tested case: An open cavity has a large surface that depends on migrating epithelium and airflow to stay dry.",
+        "A high ridge forms a sump and a narrow meatus prevents aeration. In contrast, in the tested case: The ridge is lowered to the level of the nerve, the cavity saucerised, the tip managed and the meatus widened so epithelium can line it and air can circulate."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Scott-Brown's Otorhinolaryngology Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-084",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 25-year-old woman with bilateral conductive loss that worsened in pregnancy hears better in noisy places. Rinne is negative, drums normal and stapedial reflexes absent. She declines surgery. What is the best advice?",
+      "o": [
+        "Cochlear implantation is the first alternative",
+        "A hearing aid is an effective alternative, with periodic audiometry",
+        "A two-year course of sodium fluoride will reverse the established footplate fixation",
+        "No option exists other than stapedotomy"
+      ],
+      "a": 1,
+      "x": "Core concept: Otosclerosis can be managed with surgery or amplification.\nMechanism: Good cochlear reserve means amplified sound is heard clearly. Hearing in noise improves (paracusis Willisii) because others raise their voices and the patient hears less of the low-frequency noise. Air-conduction aids overcome the mechanical block, and because discrimination is preserved, patients often gain very well. Surgery remains available later if she changes her mind.\nWhy correct: A hearing aid is an effective alternative, with periodic audiometry. It respects choice and gives good benefit.\nHigh-yield: Stapedotomy is contraindicated in the only hearing ear (relative), active infection, perforation and hydrops.\nExam trap: Counsel that the condition may progress, including a cochlear component, and arrange review after future pregnancies or sooner if hearing changes.\nRevision takeaway: Otosclerosis: aid or stapedotomy. A hearing aid is an effective alternative, with periodic audiometry.",
+      "w": [
+        "Implants are reserved for severe-profound sensorineural involvement. In contrast, in the tested case: Counsel that the condition may progress, including a cochlear component, and arrange review after future pregnancies or sooner if hearing changes.",
+        "Fluoride may stabilise active cochlear foci but does not mobilise a fixed stapes. In contrast, in the tested case: Counsel that the condition may progress, including a cochlear component, and arrange review after future pregnancies or sooner if hearing changes.",
+        "Amplification works well for conductive loss. In contrast, in the tested case: Air-conduction aids overcome the mechanical block, and because discrimination is preserved, patients often gain very well."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Cummings Otolaryngology: Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-086",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Otoscopy shows a retracted pars tensa draped onto the incus and stapes but the drum can still be lifted by pneumatic pressure. Using Sade grading, what is this?",
+      "o": [
+        "Grade III",
+        "Grade I",
+        "Grade IV",
+        "Grade II"
+      ],
+      "a": 3,
+      "x": "Core concept: Sade grading describes pars tensa retraction.\nMechanism: Persistent negative pressure thins the fibrous layer. Contact with the incus or incudostapedial joint defines grade II; contact with the promontory grade III; fixed adherence grade IV. The thinned drum loses its middle fibrous layer and becomes progressively draped over middle ear structures. Pneumatic otoscopy or nitrous oxide inflation shows whether it can still be lifted.\nWhy correct: Grade II. Contact with incus and stapes without promontory adhesion is grade II.\nHigh-yield: Tos grading applies to pars flaccida. Monitor for keratin accumulation and ossicular erosion; consider grommet or cartilage tympanoplasty.\nExam trap: Retraction over the incudostapedial joint can erode the long process of incus and create a natural myringostapediopexy with surprisingly good hearing.\nRevision takeaway: I free, II incus, III promontory, IV stuck.",
+      "w": [
+        "Grade III is retraction onto the promontory without adhesion. In contrast, in the tested case: Contact with incus and stapes without promontory adhesion is grade II.",
+        "Grade I is mild retraction without contact with the incus. In contrast, in the tested case: Contact with incus and stapes without promontory adhesion is grade II.",
+        "Grade IV is adhesion to the promontory (adhesive otitis). In contrast, in the tested case: Contact with the incus or incudostapedial joint defines grade II; contact with the promontory grade III; fixed adherence grade IV."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-087",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A syringing procedure in an adult provokes bradycardia and coughing. A second patient with herpes zoster oticus has vesicles in the concha. Which pairing best identifies the nerve responsible for the reflex and the ganglion reactivated in Ramsay Hunt syndrome?",
+      "o": [
+        "Great auricular nerve; second cervical dorsal root ganglion",
+        "Auricular branch of vagus; geniculate ganglion",
+        "Auriculotemporal nerve; trigeminal ganglion",
+        "Tympanic branch of glossopharyngeal nerve; inferior petrosal ganglion"
+      ],
+      "a": 1,
+      "x": "Core concept: Nerve supply of the external ear explains both reflexes and dermatomal disease.\nMechanism: Arnold nerve supplies part of the concha and the posterior and inferior canal and drum, so stimulation can cause cough, syncope or bradycardia. Varicella zoster latent in the geniculate ganglion reactivates to cause painful vesicles with lower motor neuron facial palsy. Afferents from the canal reach the nucleus of the tractus solitarius and spinal trigeminal nucleus, which connect with vagal motor neurons, producing cough and slowing of the heart. The geniculate ganglion holds cell bodies of facial sensory fibres, including a small cutaneous supply to the concha.\nWhy correct: Auricular branch of vagus; geniculate ganglion. Vagal afferents explain the reflex and the geniculate ganglion the syndrome.\nHigh-yield: Ramsay Hunt syndrome may involve VIII with vertigo and deafness. It has a worse facial prognosis than Bell palsy; treat early with antivirals and corticosteroids and protect the eye. Vesicles may also appear on the anterior tongue or palate.\nExam trap: Zoster sine herpete gives the same palsy without a rash and should be considered when Bell palsy is unusually painful.\nRevision takeaway: Cough on canal touch: X. Vesicles plus palsy: geniculate zoster.",
+      "w": [
+        "The great auricular nerve supplies the skin over the lower pinna and mastoid and has no vagal reflex function.",
+        "The auriculotemporal nerve supplies the anterior canal and pinna but does not mediate vagal reflexes, and trigeminal zoster is not Ramsay Hunt syndrome.",
+        "Jacobson nerve supplies the middle ear mucosa, not the external canal, and is not the source of Ramsay Hunt syndrome."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; Cummings Otolaryngology: Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-088",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child with trismus, painful limb spasms and risus sardonicus has a chronically discharging ear and incomplete immunisation. What should be part of immediate management?",
+      "o": [
+        "Topical neomycin drops alone",
+        "Human tetanus immunoglobulin, metronidazole, aural debridement and control of spasms",
+        "Radical mastoidectomy before stabilisation",
+        "Tetanus toxoid alone, because active immunisation neutralises circulating toxin"
+      ],
+      "a": 1,
+      "x": "Core concept: Otogenic tetanus arises when Clostridium tetani grows in an infected ear.\nMechanism: Tetanospasmin blocks release of inhibitory transmitters. Antitoxin neutralises unbound toxin, antibiotic and debridement remove the source, and supportive care controls spasms and airway. Spores germinate in devitalised, anaerobic tissue with pus. The toxin travels up motor nerves to inhibitory interneurons, and short cranial nerve pathways make trismus an early feature.\nWhy correct: Human tetanus immunoglobulin, metronidazole, aural debridement and control of spasms. It addresses toxin, source and spasms together.\nHigh-yield: Trismus must be distinguished from peritonsillar abscess. Nurse in a quiet, dim room and watch for laryngospasm and autonomic instability. Benzodiazepines are the mainstay for spasms, with airway support as required.\nExam trap: The disease does not confer immunity, so give toxoid at a different site.\nRevision takeaway: Ear can be the portal of tetanus.",
+      "w": [
+        "Local drops cannot neutralise toxin and are potentially ototoxic. In contrast, in the tested case: Antitoxin neutralises unbound toxin, antibiotic and debridement remove the source, and supportive care controls spasms and airway.",
+        "Surgery before airway and spasm control is unsafe. In contrast, in the tested case: Antitoxin neutralises unbound toxin, antibiotic and debridement remove the source, and supportive care controls spasms and airway.",
+        "Toxoid takes weeks to act and does not neutralise existing toxin. In contrast, in the tested case: Antitoxin neutralises unbound toxin, antibiotic and debridement remove the source, and supportive care controls spasms and airway."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-092",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A person locates a 250 Hz tone and a 6 kHz tone in the horizontal plane. Which cue pairing is predominantly used?",
+      "o": [
+        "Interaural time or phase difference for 250 Hz and interaural level difference for 6 kHz",
+        "Efferent olivocochlear inhibition for both frequencies",
+        "Interaural level difference from head shadow for 250 Hz and interaural time or phase difference for 6 kHz",
+        "Spectral shaping by the pinna for 250 Hz and bone conduction delay for 6 kHz"
+      ],
+      "a": 0,
+      "x": "Core concept: The duplex theory of sound localisation.\nMechanism: The head casts an acoustic shadow only for wavelengths smaller than itself, producing level differences at high frequencies. Low-frequency waves allow phase-locked timing comparison. The medial superior olive processes time differences and the lateral superior olive level differences. The maximum time delay across the adult head is well under 1 ms, yet neurons of the medial superior olive can resolve differences of microseconds through coincidence detection. At 6 kHz the wavelength is about 6 cm, much smaller than the head, creating a clear shadow.\nWhy correct: Interaural time or phase difference for 250 Hz and interaural level difference for 6 kHz. Each cue matches the physics of its frequency range.\nHigh-yield: Single-sided deafness severely impairs localisation and speech understanding in noise. CROS aids overcome head shadow but do not restore binaural localisation; cochlear implants or bilateral hearing can.\nExam trap: Vertical and front-back localisation depend on spectral changes produced by the pinna, so canal-occluding hearing aids can disturb them.\nRevision takeaway: Low frequency: time. High frequency: level.",
+      "w": [
+        "Efferents modulate the cochlea but do not supply the spatial code. In contrast, in the tested case: CROS aids overcome head shadow but do not restore binaural localisation; cochlear implants or bilateral hearing can.",
+        "Long wavelengths bend around the head, so level differences are negligible at low frequency. In contrast, in the tested case: Interaural time or phase difference for 250 Hz and interaural level difference for 6 kHz.",
+        "Pinna cues operate at high frequencies, and bone conduction delay is not a localisation cue."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Cummings Otolaryngology: Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-093",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which explanation best accounts for a primary acquired attic cholesteatoma in an adult with no previous perforation?",
+      "o": [
+        "Persistence of the epidermoid formation in the anterosuperior quadrant",
+        "Invagination of the pars flaccida from tubal dysfunction, with failure of epithelial migration",
+        "Implantation of squamous epithelium into the middle ear by an unrecognised traumatic blast perforation",
+        "Epithelial ingrowth through a central perforation"
+      ],
+      "a": 1,
+      "x": "Core concept: The retraction pocket (invagination) theory of Wittmaack.\nMechanism: Negative pressure draws the thin pars flaccida into Prussak space; keratin cannot migrate out of the narrow-necked pocket and accumulates. The pars flaccida lacks an organised fibrous layer and yields readily to negative pressure. Normal drum epithelium migrates outward and clears itself; a deep pocket defeats this and becomes infected.\nWhy correct: Invagination of the pars flaccida from tubal dysfunction, with failure of epithelial migration. It matches an attic lesion with no prior perforation.\nHigh-yield: Other theories: basal cell hyperplasia (Ruedi), metaplasia (Sade) and epithelial migration (Habermann). More than one may act. Secondary acquired disease follows a pre-existing perforation, usually marginal or large.\nExam trap: Early pockets that can be fully visualised may be watched or reinforced.\nRevision takeaway: Primary acquired: retraction. Invagination of the pars flaccida from tubal dysfunction, with failure of epithelial migration.",
+      "w": [
+        "This explains congenital cholesteatoma. In contrast, in the tested case: Negative pressure draws the thin pars flaccida into Prussak space; keratin cannot migrate out of the narrow-necked pocket and accumulates.",
+        "A blast injury would implicate implantation or secondary acquired disease. In contrast, in the tested case: Secondary acquired disease follows a pre-existing perforation, usually marginal or large.",
+        "This is the migration theory for secondary acquired disease, not an intact drum. In contrast, in the tested case: Secondary acquired disease follows a pre-existing perforation, usually marginal or large."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-094",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Which statement best explains the importance of long-term follow-up after surgery for pediatric cholesteatoma?",
+      "o": [
+        "Sclerotic mastoid confines disease and makes follow-up unnecessary",
+        "Keratin is absent in childhood disease",
+        "Children have immature osteoclasts, so bone erosion is slower and residual disease is uncommon",
+        "Young age, extensive disease and eustachian tube dysfunction may increase recurrence risk, requiring close long-term follow-up"
+      ],
+      "a": 3,
+      "x": "Core concept: Pediatric cholesteatoma can recur or persist after apparently successful surgery; recurrence risk is not uniform.\nMechanism: Poor ventilation and retraction, extensive disease and young age can contribute to recurrence. Pneumatization and biological behavior may vary between individuals; the precise contribution of these factors remains debated.\nWhy correct: Young age, disease extent and eustachian tube dysfunction are relevant risk factors, so long-term surveillance is important.\nHigh-yield: Individualize otoscopic and audiologic follow-up and consider appropriate non-EPI diffusion MRI or second-look surgery.\nExam trap: Hearing and educational development matter as well as disease control.\nRevision takeaway: Pediatric cholesteatoma warrants long-term surveillance, especially in younger patients with extensive disease.",
+      "w": [
+        "Sclerosis does not eliminate recurrence risk. In contrast, in the tested case: Young age, disease extent and eustachian tube dysfunction are relevant risk factors, so long-term surveillance is important.",
+        "Keratin is a defining component at all ages. In contrast, in the tested case: Young age, disease extent and eustachian tube dysfunction are relevant risk factors, so long-term surveillance is important.",
+        "Pediatric cholesteatoma can be destructive and recurrent. In contrast, in the tested case: Young age, disease extent and eustachian tube dysfunction are relevant risk factors, so long-term surveillance is important."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: EAONO/JOS Joint Consensus Statements on Middle Ear Cholesteatoma (2017); https://pmc.ncbi.nlm.nih.gov/articles/PMC10159641/; https://pmc.ncbi.nlm.nih.gov/articles/PMC10856742/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-095",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child with CSOM develops fever, headache, neck stiffness and photophobia, raising concern for otogenic bacterial meningitis. Which general statement about diagnosis and urgent treatment is correct?",
+      "o": [
+        "CSF glucose is typically raised",
+        "Antimicrobials should always be withheld until lumbar puncture is completed",
+        "Start urgent empiric intravenous antibiotics; obtain cranial imaging before lumbar puncture if signs suggest a space-occupying lesion or dangerously raised intracranial pressure",
+        "Immediate mastoidectomy should precede antibiotic therapy"
+      ],
+      "a": 2,
+      "x": "Core concept: Bacterial meningitis is a life-threatening intracranial complication of otitis media.\nMechanism: Inflammation of the meninges can cause headache, neck stiffness and photophobia. CSF usually shows neutrophilic pleocytosis, raised protein and reduced glucose. Suspected coexisting abscess or raised intracranial pressure may make lumbar puncture unsafe.\nWhy correct: Begin effective intravenous antibiotics promptly, taking blood cultures when feasible without delaying treatment. Cranial imaging before lumbar puncture is indicated when clinical risk factors suggest intracranial mass effect or raised pressure, not routinely in all meningitis.\nHigh-yield: Focal neurological deficits, markedly impaired consciousness, papilloedema or other risk factors require assessment for imaging and LP safety.\nExam trap: Antibiotics and stabilization take priority; arrange specialist source control as appropriate.\nRevision takeaway: Suspected bacterial meningitis: prompt intravenous antibiotics and safe diagnostic timing.",
+      "w": [
+        "Glucose is generally reduced in bacterial meningitis. In contrast, in the tested case: CSF usually shows neutrophilic pleocytosis, raised protein and reduced glucose.",
+        "Antibiotic treatment must not be delayed if LP is deferred. In contrast, in the tested case: Cranial imaging before lumbar puncture is indicated when clinical risk factors suggest intracranial mass effect or raised pressure, not routinely in all meningitis.",
+        "Antibiotics and stabilization take priority; arrange specialist source control as appropriate. In contrast, in the tested case: Begin effective intravenous antibiotics promptly, taking blood cultures when feasible without delaying treatment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery; https://www.ncbi.nlm.nih.gov/books/NBK614844/; https://www.ncbi.nlm.nih.gov/books/NBK604183/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-097",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient turns her head abruptly to the right. Which statement about the horizontal canals is correct?",
+      "o": [
+        "The right canal is excited by ampullofugal endolymph flow and the left canal is correspondingly inhibited",
+        "The right canal is excited by ampullopetal flow and the left is inhibited",
+        "The left canal is excited by ampullopetal flow and the right is inhibited",
+        "Both horizontal canals are excited by ampullopetal flow"
+      ],
+      "a": 1,
+      "x": "Core concept: Semicircular canals work as push-pull pairs detecting angular acceleration.\nMechanism: Endolymph lags behind head movement. In the right horizontal canal it flows toward the ampulla, bending hair cells toward the kinocilium and raising firing. The eyes move left; fast phases beat right. Head rotation moves the bony canal at once, while inertia holds the fluid back, deflecting the cupula. The brain reads the difference in firing between the two sides as head velocity and drives the eyes in the opposite direction.\nWhy correct: The right canal is excited by ampullopetal flow and the left is inhibited. Rightward turn excites the right horizontal canal.\nHigh-yield: Ewald laws: eye movements occur in the plane of the stimulated canal; excitation is stronger than inhibition in the horizontal canal for ampullopetal flow. Otoliths sense linear acceleration.\nExam trap: The head impulse test exploits the asymmetry: inhibition from the healthy side cannot code a fast turn toward a damaged canal, so a catch-up saccade appears.\nRevision takeaway: Turn right, right fires. The right canal is excited by ampullopetal flow and the left is inhibited.",
+      "w": [
+        "Ampullofugal flow excites the VERTICAL canals, but inhibits the horizontal canal. In contrast, in the tested case: The right canal is excited by ampullopetal flow and the left is inhibited.",
+        "During rightward rotation, inertial lag moves endolymph toward the right ampulla and away from the left.",
+        "The canals are mirror images, so one rotation produces opposite effects. In contrast, in the tested case: Ewald laws: eye movements occur in the plane of the stimulated canal; excitation is stronger than inhibition in the horizontal canal for ampullopetal flow."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Cummings Otolaryngology: Head and Neck Surgery; Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-otology-original-098",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has scanty foul-smelling discharge, an attic crust and a marginal perforation. Why should the crust be removed under magnification rather than dismissed?",
+      "o": [
+        "Removal is needed only to allow pressure equalisation",
+        "It is always a harmless wax plug that protects the drum",
+        "It indicates healed otitis media requiring no further check",
+        "It may conceal an attic perforation with keratin and unsafe disease"
+      ],
+      "a": 3,
+      "x": "Core concept: An attic crust is cholesteatoma until proven otherwise.\nMechanism: Dried keratin and discharge cover the mouth of the sac. Anaerobic infection in retained keratin causes the odour. The attic is partly hidden by the scutum and the discharge there is often scanty, so a small dried plug may be the only visible sign of an extensive sac.\nWhy correct: It may conceal an attic perforation with keratin and unsafe disease. The concealed lesion can erode bone silently.\nHigh-yield: Aural polyps and granulations also hide disease. Scanty foul discharge, marginal or attic perforation, granulations and pearly flakes distinguish the squamosal type from the mucosal type, which gives profuse mucoid odourless discharge.\nExam trap: Do not avulse a polyp; it may be attached to ossicles or facial nerve.\nRevision takeaway: Clean the attic before calling an ear safe.",
+      "w": [
+        "The crust does not control middle ear pressure. In contrast, in the tested case: An attic crust is cholesteatoma until proven otherwise.",
+        "Wax is not produced on the drum, so an attic crust is suspicious. In contrast, in the tested case: The attic is partly hidden by the scutum and the discharge there is often scanty, so a small dried plug may be the only visible sign of an extensive sac.",
+        "Healed disease does not give foul discharge. In contrast, in the tested case: Scanty foul discharge, marginal or attic perforation, granulations and pearly flakes distinguish the squamosal type from the mucosal type, which gives profuse mucoid odourless discharge."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "User-supplied otology original (PYQ-concept-inspired); references supplied with item: Dhingra PL & Dhingra S. Diseases of Ear, Nose and Throat & Head and Neck Surgery. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "User-supplied ENT Otology practice batch",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
