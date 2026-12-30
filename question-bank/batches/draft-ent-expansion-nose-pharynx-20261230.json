@@ -1,0 +1,1450 @@
+{
+  "batch_id": "draft-ent-expansion-nose-pharynx-20261230",
+  "subject": "ENT",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "ent-expansion-20261230-nose-001",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An asymptomatic volunteer undergoes repeated bilateral rhinomanometry while seated. Over several hours, resistance in the right nostril increases as resistance on the left decreases, then the pattern reverses. Examination shows no fixed anatomical obstruction. Which process best accounts for this observation?",
+      "o": [
+        "Progressive unilateral septal cartilage displacement alternating between sides",
+        "Physiological nasal cycle from reciprocal autonomic changes in mucosal vascular engorgement",
+        "Intermittent bilateral olfactory nerve conduction block",
+        "Synchronous complete loss of respiratory ciliary motility"
+      ],
+      "a": 1,
+      "x": "Core concept: Normal nasal airflow and resistance can fluctuate spontaneously as vascular mucosa on the two sides undergoes alternating congestion and decongestion.\nMechanism: Autonomic modulation of capacitance vessels affects turbinate blood volume, with relative vasoconstriction improving patency and vascular engorgement increasing resistance.\nWhy correct: The reciprocal, reversible changes in rhinomanometry without a fixed lesion reflect the physiological nasal cycle rather than progressive unilateral mechanical obstruction.\nHigh-yield: The extent and duration of the cycle vary among people and can be influenced by body posture, sleep and other physiological factors.\nExam trap: A single unilateral airflow measurement does not necessarily establish permanent obstruction because the examination may capture one phase of normal cycling.\nRevision takeaway: Recognize alternating vascular changes as a normal explanation for changing relative unilateral resistance, particularly when symptoms and anatomy are otherwise reassuring.",
+      "w": [
+        "Septal cartilage deviation generally produces a relatively fixed anatomical relationship; it does not predictably move back and forth over hours.",
+        "Olfactory conduction affects odor perception, not the reciprocal changes in mucosal volume and airway resistance documented on serial rhinomanometry.",
+        "Ciliary motility transports mucus along epithelial surfaces; loss of that function would not account for alternating vascular nasal airway patency."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Measuring and Characterizing the Human Nasal Cycle — https://pmc.ncbi.nlm.nih.gov/articles/PMC5053491/ ; Airway Anatomy, Physiology, and Inflammation — https://pmc.ncbi.nlm.nih.gov/articles/PMC7122617/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-002",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After prior maxillary antrostomy a patient develops persistent drainage. Endoscopy shows mucus leaving the natural maxillary ostium and immediately passing back into the sinus through a separate posterior accessory opening. Which mechanism best explains recurrent symptoms?",
+      "o": [
+        "Retention because sinus cilia transport mucus exclusively toward the sinus floor",
+        "Complete ostial closure due to circumferential postoperative scarring",
+        "Reverse lacrimal drainage into the maxillary antrum through the inferior meatus",
+        "Mucociliary recirculation between two separate patent maxillary ostia"
+      ],
+      "a": 3,
+      "x": "Core concept: Mucociliary transport within the maxillary sinus normally directs secretions toward its natural drainage opening rather than relying only on gravity.\nMechanism: An accessory opening that remains separate from the natural ostium can create a path for expelled mucus to re-enter the sinus.\nWhy correct: The observed exit and return of mucus through two distinct patent openings establish the recirculation phenomenon as the likely mechanism.\nHigh-yield: Postoperative sinus assessment must consider the relationship of natural and surgically created openings, not merely whether an opening appears widely patent.\nExam trap: A sinus may drain poorly despite visible ostial patency when the transport geometry fails to direct mucus onward toward normal clearance.\nRevision takeaway: Identify two-opening recirculation when endoscopy demonstrates mucus traveling out through one pathway and returning through another separate maxillary opening.",
+      "w": [
+        "Normal maxillary mucociliary transport directs mucus toward the natural ostium even against gravity, not exclusively toward the dependent sinus floor.",
+        "Both openings are visibly patent with demonstrable mucus movement, so a completely closed drainage pathway cannot explain the described loop.",
+        "The nasolacrimal duct opens in the inferior meatus and is anatomically distinct from the two demonstrated maxillary sinus drainage openings."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Investigation of the accessory maxillary ostium: a congenital variation or acquired defect? — https://pmc.ncbi.nlm.nih.gov/articles/PMC8404514/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-003",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After a deceleration head injury, a patient has complete bilateral anosmia despite patent olfactory clefts, preserved basic taste, and unremarkable intracranial MRI apart from subtle anterior skull-base changes. Which level of the olfactory pathway is especially vulnerable to direct shearing at this site?",
+      "o": [
+        "Olfactory receptor axons traversing foramina of the cribriform plate",
+        "Postganglionic sympathetic fibers entering the nasal mucosa",
+        "Chorda tympani fibers traveling across the middle ear",
+        "Trigeminal sensory fibers in the infraorbital canal"
+      ],
+      "a": 0,
+      "x": "Core concept: Olfactory receptor neurons send fine axonal bundles through small openings in the cribriform plate to reach the anterior cranial fossa olfactory bulbs.\nMechanism: During abrupt acceleration or deceleration, motion of the brain relative to the fixed skull base can stretch or disrupt these delicate axons.\nWhy correct: Persistent bilateral smell loss despite unobstructed odorant access and compatible trauma suggests direct olfactory pathway injury rather than purely conductive congestion.\nHigh-yield: Posttraumatic olfactory dysfunction can also follow olfactory bulb or cortical contusion, so a single mechanism cannot explain every patient after trauma.\nExam trap: Preserved basic gustation does not exclude olfactory injury because taste and smell use different receptor systems before their higher sensory integration.\nRevision takeaway: Recognize cribriform plate axonal shearing as an important peripheral neural mechanism of bilateral posttraumatic anosmia with a patent nasal airway.",
+      "w": [
+        "Sympathetic fibers regulate nasal vasculature, but they do not carry primary olfactory receptor signals through the cribriform plate to the bulbs.",
+        "Chorda tympani injury changes anterior lingual gustation, whereas the stated problem is bilateral olfactory loss with preserved basic taste sensation.",
+        "Infraorbital fibers mediate maxillary facial sensation and cannot explain disruption of odor detection after an anterior skull-base deceleration injury."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Head trauma and olfactory function — https://pmc.ncbi.nlm.nih.gov/articles/PMC6051255/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-004",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A preoperative coronal sinus CT reports a 10 mm vertical separation between the fovea ethmoidalis and cribriform plate on the right and 2 mm on the left. Which combination correctly interprets the Keros classification and relative anterior skull-base risk?",
+      "o": [
+        "Right type I, left type III; longer lateral lamella on the left",
+        "Bilateral type II because the average depth is 6 mm",
+        "Right type III, left type I; longer thin lateral lamella on the right",
+        "Bilateral type I because both cribriform plates remain intact"
+      ],
+      "a": 2,
+      "x": "Core concept: Keros classification describes the vertical depth of the olfactory fossa relative to the adjacent ethmoid roof on coronal anatomical imaging.\nMechanism: Greater depth creates a longer thin lateral lamella of the cribriform region, increasing the amount of vulnerable skull-base bone during nearby intervention.\nWhy correct: A depth of ten millimeters falls in the deepest category, type III, whereas two millimeters corresponds to the shallow type I category.\nHigh-yield: The sides may differ substantially, so anatomical risk should be evaluated separately rather than inferred from a single midline description.\nExam trap: The classification characterizes geometry in intact bone and does not require a defect or preexisting cerebrospinal fluid leak to be present.\nRevision takeaway: Use separate side-specific olfactory fossa depths, and identify a long vulnerable lateral lamella when the depth is increased.",
+      "w": [
+        "The right-sided measurement is substantially larger and belongs to type III; reversing the sides reverses both categories and anatomical interpretation.",
+        "Averaging measurements conceals clinically relevant asymmetry; Keros classification is based on the measured olfactory fossa depth on each individual side.",
+        "An intact skull base does not determine its Keros category, which depends on depth of olfactory fossa rather than current bone injury."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Computed tomography scans of paranasal sinuses before functional endoscopic sinus surgery — https://pmc.ncbi.nlm.nih.gov/articles/PMC3198264/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-005",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After endoscopic ethmoid surgery, a patient rapidly develops a tense proptotic orbit, ophthalmoplegia and declining vision. The operative record describes recent injury to an artery crossing from the medial orbit into the anterior ethmoid region. What is the most concerning resulting mechanism?",
+      "o": [
+        "Delayed obstruction of the nasolacrimal duct causing isolated epiphora",
+        "Arterial bleeding into the confined orbit producing an orbital compartment syndrome",
+        "Retained nasal mucus causing reversible allergic eyelid edema",
+        "Slow remodeling of the floor of the orbit producing enophthalmos"
+      ],
+      "a": 1,
+      "x": "Core concept: The anterior ethmoidal vascular pathway crosses near the medial orbit and can be encountered when evaluating anterior ethmoid skull-base anatomy.\nMechanism: Arterial injury can lead to bleeding into the orbital compartment, which has limited capacity to accommodate rapidly increasing blood volume.\nWhy correct: Rapid proptosis, a tense orbit, restricted eye movements and worsening vision after arterial injury indicate a threatening orbital pressure increase.\nHigh-yield: Orbital compartment syndrome can compromise ocular and optic nerve perfusion, requiring immediate recognition and urgent action by the responsible clinical team.\nExam trap: Not all postoperative orbital swelling has the same implication; decreased vision and tense rapid swelling distinguish a potential compartment emergency from mild edema.\nRevision takeaway: After sinus intervention, rapidly progressive tense proptosis with visual impairment should raise concern for a vision-threatening orbital hematoma.",
+      "w": [
+        "Nasolacrimal obstruction produces tearing but does not ordinarily produce rapid tense proptosis, ophthalmoplegia and a decline in visual function.",
+        "Allergic eyelid edema may cause swelling but the sudden postoperative progression following arterial damage makes intraorbital hemorrhage a more direct explanation.",
+        "Orbital floor remodeling generally develops gradually and changes globe position over time, rather than rapidly increasing pressure after vascular injury."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Functional Endoscopic Sinus Surgery: Indications and Complications in the Ophthalmic Field — https://pmc.ncbi.nlm.nih.gov/articles/PMC3273939/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-006",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with a sinonasal malignancy develops cheek, upper lip and lower eyelid numbness. Contrast MRI shows enhancing thickening of the infraorbital nerve that extends posteriorly into the pterygopalatine fossa. Which skull-base opening would lie next along the affected V2 pathway toward the middle cranial fossa?",
+      "o": [
+        "Foramen ovale",
+        "Superior orbital fissure",
+        "Hypoglossal canal",
+        "Foramen rotundum"
+      ],
+      "a": 3,
+      "x": "Core concept: The maxillary division of the trigeminal nerve conducts facial and sinonasal sensation and can serve as a pathway for malignancy spreading along nerves.\nMechanism: The infraorbital nerve continues posteriorly toward the pterygopalatine fossa, where V2 communicates cranially through the foramen rotundum.\nWhy correct: The distribution of numbness and imaging continuity along the infraorbital branch identify the V2 pathway toward its characteristic cranial exit.\nHigh-yield: Nerve enlargement, enhancement and loss of normal adjacent fat planes can support suspicion of perineural tumor spread, although mimics must be considered.\nExam trap: Foramen ovale belongs primarily to V3, while the superior orbital fissure transmits several orbital nerves including components of V1.\nRevision takeaway: Trace an abnormal infraorbital nerve to the pterygopalatine fossa and foramen rotundum when evaluating proximal maxillary nerve involvement.",
+      "w": [
+        "Foramen ovale transmits the mandibular trigeminal division, which serves lower facial and masticatory territories rather than the described infraorbital V2 pathway.",
+        "The superior orbital fissure carries ophthalmic division components and ocular motor nerves but is not the cranial exit of the main V2 trunk.",
+        "The hypoglossal canal transmits cranial nerve XII for tongue motor innervation, anatomically unrelated to the infraorbital sensory route described."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "The maxillary sinus: physiology, development and imaging anatomy — https://pmc.ncbi.nlm.nih.gov/articles/PMC6951102/ ; Mimics of perineural tumor spread in the head and neck — https://pmc.ncbi.nlm.nih.gov/articles/PMC8631026/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-007",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Multiplanar CT demonstrates that the superior uncinate process attaches laterally to the lamina papyracea; the ethmoid infundibulum ends blindly above. Which frontal drainage route is expected with this configuration?",
+      "o": [
+        "Medial to the uncinate process into the middle meatus",
+        "Lateral to the uncinate into the terminal ethmoid infundibulum",
+        "Through the superior meatus alongside posterior ethmoid drainage",
+        "Through the inferior meatus alongside the nasolacrimal duct"
+      ],
+      "a": 0,
+      "x": "Core concept: The frontal recess drainage pattern depends in part on the variable superior attachment of the uncinate process within the lateral sinonasal wall.\nMechanism: When the uncinate attaches laterally to the lamina papyracea, the infundibulum can end as a superior terminal recess rather than receiving frontal drainage.\nWhy correct: The described configuration directs frontal outflow medially to the uncinate and toward the middle meatus rather than into the blind infundibulum.\nHigh-yield: Alternative superior attachments to the skull base or middle turbinate can produce drainage patterns involving the lateral side of the uncinate.\nExam trap: Frontal sinus anatomy should be assessed individually because complex surrounding ethmoid cells can alter relationships beyond a simplified textbook diagram.\nRevision takeaway: Associate a lateral uncinate attachment with medial frontal drainage and distinguish the terminal infundibular recess from the frontal sinus pathway.",
+      "w": [
+        "A lateral frontal route into the infundibulum is associated with alternative superior uncinate attachments; this infundibulum terminates blindly in the stem.",
+        "Posterior ethmoid cells drain toward the superior meatus, but this route does not describe the expected frontal recess outflow configuration.",
+        "The inferior meatus contains distal nasolacrimal drainage and does not normally convey frontal sinus mucus through the described uncinate relationship."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "A Comparative Study of Two Different Uncinectomy Techniques: Swing-Door and Classical — https://pmc.ncbi.nlm.nih.gov/articles/PMC3846214/ ; Rhinology — https://pmc.ncbi.nlm.nih.gov/articles/PMC7120294/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-008",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with obesity and previous pressure-type headaches develops confirmed spontaneous cranial CSF rhinorrhea without trauma. Imaging shows a skull-base defect and partially empty sella. The headaches improve while the leak is active but recur after repair. Which contributor specifically needs evaluation to reduce the risk of ongoing pressure-related problems?",
+      "o": [
+        "Primary vasomotor rhinitis causing secretion of sinus mucus",
+        "Unilateral lower motor neuron trigeminal injury lowering intracranial pressure",
+        "Underlying raised intracranial pressure, including idiopathic intracranial hypertension",
+        "Normal nasal cycle generating intermittent pressure within the cranial CSF compartment"
+      ],
+      "a": 2,
+      "x": "Core concept: Spontaneous cranial cerebrospinal fluid leaks can be associated with a chronic increase in intracranial pressure that stresses susceptible skull-base regions.\nMechanism: An active leak may partially decompress the cranial compartment, masking headache or other features of the underlying intracranial pressure disorder.\nWhy correct: Empty sella, relevant symptom history and recurrence of pressure-type headaches after anatomical closure support evaluation for an underlying elevated-pressure contributor.\nHigh-yield: Assessment requires exclusion of secondary causes and appropriate specialist evaluation because imaging features alone do not establish idiopathic intracranial hypertension.\nExam trap: A repaired defect does not necessarily resolve the initiating pressure physiology, and elevated pressure can threaten visual function or repair durability.\nRevision takeaway: Consider intracranial pressure evaluation with appropriate follow-up when spontaneous skull-base leaks occur in patients with suggestive clinical and imaging features.",
+      "w": [
+        "Vasomotor rhinitis can produce watery nasal fluid but does not explain confirmed CSF leakage through a skull-base defect with pressure-related findings.",
+        "Trigeminal sensory injury may alter facial sensation but is not a mechanism for the characteristic raised-pressure association of a spontaneous cranial CSF leak.",
+        "The physiological nasal cycle regulates mucosal vascular volume; it does not account for altered intracranial pressure following closure of a CSF fistula."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Contemporary Approach to the Diagnosis and Management of Cerebrospinal Fluid Rhinorrhea — https://pmc.ncbi.nlm.nih.gov/articles/PMC4896656/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-009",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient reports nasal congestion and rhinorrhea that began eight days ago. Symptoms improved noticeably on days four and five, but new purulent drainage, unilateral facial pressure and fever then developed. Which clinical pattern most strongly supports presumed acute bacterial rhinosinusitis?",
+      "o": [
+        "Duration shorter than ten days automatically excluding bacterial illness",
+        "Worsening after initial improvement during an acute upper respiratory illness",
+        "Purulent color alone proving a bacterial pathogen regardless of clinical course",
+        "Any short-lived fever at onset establishing bacterial sinus infection"
+      ],
+      "a": 1,
+      "x": "Core concept: Most acute upper respiratory illnesses and acute rhinosinusitis episodes are viral, so the chronology of symptoms assists in identifying possible bacterial superinfection.\nMechanism: Inflammation and impaired clearance during a viral illness can create conditions for secondary bacterial disease after the original symptoms begin improving.\nWhy correct: The return of more severe local and systemic symptoms after a clear early improvement represents the double-worsening pattern used in clinical diagnostic criteria.\nHigh-yield: Persistent appropriate symptoms without improvement for at least ten days provide another pattern, but that duration is not required for double worsening.\nExam trap: Colored discharge can occur during viral inflammation, and its appearance alone is not sufficient to establish microbiologic or bacterial causation.\nRevision takeaway: Focus on persistent nonimprovement or secondary clinical deterioration rather than using secretion color or isolated fever as the sole diagnostic criterion.",
+      "w": [
+        "The ten-day persistence criterion is one diagnostic pathway, but illness that worsens after initial improvement may meet a separate pattern earlier.",
+        "Discharge color reflects inflammatory processes and can occur with viral infection; it does not establish bacterial etiology in isolation.",
+        "A brief fever during initial viral symptoms is not sufficient to distinguish uncomplicated viral disease from presumed acute bacterial rhinosinusitis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO-HNSF, Adult Sinusitis Update, 2025, Summary of Guideline Key Action Statements — https://www.entnet.org/wp-content/uploads/2025/07/CPG_ASU_SummaryGuide_V3.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-010",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient reports daily nasal blockage and facial pressure for four months. Endoscopy during the symptomatic period shows no polyps, middle meatal edema or purulence, and a well-performed CT demonstrates normally aerated sinuses. What is the best interpretation under standard adult chronic rhinosinusitis diagnostic principles?",
+      "o": [
+        "Duration greater than twelve weeks establishes chronic rhinosinusitis regardless of objective findings",
+        "Facial pressure specifically establishes isolated bacterial sinus disease despite normal imaging",
+        "Normal endoscopy automatically establishes chronic rhinosinusitis without nasal polyps",
+        "Symptoms alone do not objectively confirm chronic rhinosinusitis; investigate competing causes"
+      ],
+      "a": 3,
+      "x": "Core concept: Chronic rhinosinusitis requires a compatible duration of relevant symptoms together with objective evidence that sinonasal inflammatory disease is present.\nMechanism: Persistent obstruction and pressure can arise through other nasal or non-sinonasal conditions, so duration by itself does not establish inflammatory sinus pathology.\nWhy correct: Normal symptomatic-period endoscopy and normally aerated sinuses fail to provide the objective inflammation needed to confirm chronic rhinosinusitis in this assessment.\nHigh-yield: A diagnosis should be reassessed in context, including potential rhinitis, anatomical obstruction or alternative causes of facial pain as appropriate.\nExam trap: The absence of polyps is not equivalent to confirmation of nonpolypoid chronic rhinosinusitis because the underlying inflammatory diagnosis must still be established.\nRevision takeaway: Use duration and symptom pattern to raise suspicion, then require objective corroboration before assigning a chronic rhinosinusitis diagnosis.",
+      "w": [
+        "Duration establishes chronicity of the complaint but cannot establish sinonasal inflammation without corresponding examination or imaging evidence in this patient.",
+        "Facial pressure is nonspecific and can occur in disorders outside the sinuses, particularly when objective testing does not support inflammatory sinus disease.",
+        "Nonpolypoid chronic rhinosinusitis still requires objective evidence of inflammation; finding no polyps or other abnormalities does not establish that diagnosis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO-HNSF, Adult Sinusitis Update, 2025, Summary of Guideline Key Action Statements — https://www.entnet.org/wp-content/uploads/2025/07/CPG_ASU_SummaryGuide_V3.pdf",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-011",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An 11-year-old has bilateral nasal polyps, recurrent sinopulmonary infections and pancreatic exocrine insufficiency. A properly collected quantitative sweat chloride result is 78 mmol/L. Which interpretation is most appropriate?",
+      "o": [
+        "The sweat chloride result excludes cystic fibrosis because it exceeds the normal range",
+        "Primary ciliary dyskinesia is confirmed by the abnormal sweat chloride alone",
+        "The result and multisystem phenotype strongly support cystic fibrosis; confirm by recommended additional testing",
+        "Isolated allergic nasal polyposis explains pancreatic insufficiency and the sweat abnormality"
+      ],
+      "a": 2,
+      "x": "Core concept: Cystic fibrosis affects epithelial ion transport and secretion hydration in the respiratory tract and other organs, producing characteristic multisystem manifestations.\nMechanism: Abnormal CFTR function impairs chloride and associated electrolyte transport, including sweat duct salt reabsorption, resulting in elevated measured sweat chloride.\nWhy correct: Nasal polyposis combined with recurrent airway infection, pancreatic insufficiency and sweat chloride above the diagnostic threshold strongly supports the suspected condition.\nHigh-yield: A positive sweat result should be confirmed according to established diagnostic recommendations, such as repeat testing or independent appropriate molecular evaluation.\nExam trap: Nasal polyps alone are nonspecific, and other illnesses may affect sweat measurements, so interpreting the complete phenotype and quality-controlled testing is essential.\nRevision takeaway: Consider systemic secretory disorders when pediatric nasal polyps accompany lower respiratory disease and pancreatic insufficiency rather than treating them as isolated rhinitis.",
+      "w": [
+        "A sweat chloride of 78 mmol/L is above the diagnostic threshold consistent with cystic fibrosis, rather than a normal or excluding measurement.",
+        "Primary ciliary dyskinesia also causes chronic sinopulmonary infections, but it is not diagnosed by abnormal sweat chloride and pancreatic insufficiency favors cystic fibrosis.",
+        "Allergic nasal polyposis may coexist, but an isolated allergic disorder cannot account for exocrine pancreatic dysfunction and an elevated sweat chloride."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Cystic Fibrosis Foundation, Sweat Test Clinical Care Guidelines — https://www.cff.org/medical-professionals/sweat-test-clinical-care-guidelines ; Incidence and evolution of nasal polyps in children and adolescents with cystic fibrosis — https://pmc.ncbi.nlm.nih.gov/articles/PMC9450666/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-012",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient develops profuse watery rhinorrhea shortly after eating hot spicy meals. There is no itching, wheeze, generalized urticaria or lip swelling, and symptoms reliably resolve once meals end. Which pathway best explains the isolated nasal manifestation?",
+      "o": [
+        "Sensory-triggered cholinergic reflex increasing parasympathetic nasal gland secretion",
+        "Food allergen-specific IgE activation producing a systemic immediate allergic response",
+        "Repeated topical adrenergic receptor activation causing medication rebound",
+        "Mechanical aspiration of food into the paranasal sinuses"
+      ],
+      "a": 0,
+      "x": "Core concept: Gustatory rhinitis is a stimulus-associated nonallergic rhinorrhea phenotype that occurs during or shortly after ingestion of particular foods in susceptible individuals.\nMechanism: Sensory receptor activation by substances such as capsaicin can drive a reflex parasympathetic response that stimulates secretion from nasal submucosal glands.\nWhy correct: The reproducible watery discharge confined to eating, without other allergic features, fits a localized neural secretory mechanism rather than systemic food allergy.\nHigh-yield: Anticholinergic effects on nasal secretion help explain why selected patients with predominant watery rhinorrhea may respond to targeted intranasal medication.\nExam trap: Food-triggered nasal symptoms do not automatically establish IgE-mediated food allergy, and other symptoms and timing are central to phenotyping the reaction.\nRevision takeaway: Recognize isolated meal-associated watery nasal secretion as a reflex phenomenon when it lacks a broader clinical allergic response.",
+      "w": [
+        "IgE-mediated food reactions can cause rhinitis, but isolated transient discharge after spicy foods without associated allergic manifestations favors gustatory rhinitis.",
+        "Rhinitis medicamentosa follows prolonged topical vasoconstrictor exposure and presents mainly as recurrent congestion rather than immediate meal-linked watery discharge.",
+        "Eating does not routinely deliver material into paranasal sinuses, and mechanical food entry would not explain the consistent transient secretory reflex."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "V Brazilian Consensus on Rhinitis – 2024 — https://pmc.ncbi.nlm.nih.gov/articles/PMC11497470/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-013",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has repeated immediate sneezing, itching and rhinorrhea during exposure to house dust mite. Skin prick testing and serum allergen-specific IgE remain negative, but a supervised standardized nasal allergen provocation test reproducibly induces objective nasal obstruction and symptoms. Which phenotype is best supported?",
+      "o": [
+        "Systemic IgE-mediated allergic rhinitis with positive systemic sensitization testing",
+        "Rhinitis medicamentosa",
+        "Purely irritant-associated nonallergic rhinopathy without allergen-specific response",
+        "Local allergic rhinitis"
+      ],
+      "a": 3,
+      "x": "Core concept: Local allergic rhinitis describes an allergic-type response within the nasal mucosa even when routine testing does not demonstrate systemic sensitization.\nMechanism: Localized allergen-specific immune activity can produce mucosal inflammation and reproducible symptoms after nasal exposure despite negative skin or circulating specific IgE tests.\nWhy correct: A compatible exposure history and positive standardized nasal allergen challenge support this local phenotype in the absence of systemic markers.\nHigh-yield: The nasal provocation test should be interpreted with suitable controls and specialized assessment to distinguish specific responses from nonspecific nasal hyperreactivity.\nExam trap: Negative systemic sensitization tests do not exclude every form of allergen-related nasal disease, although they remain useful in conventional evaluation.\nRevision takeaway: Recognize local allergic rhinitis when objective nasal challenge supports a localized response despite negative conventional systemic allergy testing.",
+      "w": [
+        "Conventional demonstrable systemic sensitization would require supportive systemic test findings, which remain negative despite the positive nasal challenge here.",
+        "Medication rebound follows prolonged topical vasoconstrictor use and does not account for the reproducible specific nasal allergen challenge response described.",
+        "Nonallergic irritant-associated symptoms can overlap clinically, but a controlled allergen-specific nasal response favors a local allergic mechanism in this case."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "A Precision Medicine Approach to Rhinitis Evaluation and Management — https://pmc.ncbi.nlm.nih.gov/articles/PMC7099688/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-014",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Following controlled nasal allergen exposure, a sensitized participant develops immediate sneezing followed several hours later by sustained nasal blockage. Nasal samples during this later period demonstrate inflammatory cell recruitment. Which cellular change best corresponds to the delayed allergic response?",
+      "o": [
+        "Complete elimination of inflammatory cells after transient mast-cell activation",
+        "Eosinophil recruitment and type 2 inflammatory signaling in the nasal mucosa",
+        "Neutrophilic destruction of nasal cartilage from acute bacterial infection",
+        "Direct epithelial invasion by broad pauciseptate fungal hyphae"
+      ],
+      "a": 1,
+      "x": "Core concept: Allergic rhinitis includes an early response after allergen exposure and a later inflammatory phase that may sustain nasal symptoms.\nMechanism: Immediate mediator release from activated mast cells contributes rapidly, while chemokine and cytokine signaling promotes subsequent eosinophilic and other inflammatory cell recruitment.\nWhy correct: Persistent congestion hours after the immediate symptoms, together with observed inflammatory recruitment, fits the delayed phase of allergic mucosal inflammation.\nHigh-yield: Eosinophils are important contributors but not the only cells involved; late allergic responses also reflect complex interactions among local immune and structural cells.\nExam trap: Persistent edema does not prove secondary bacterial infection simply because it develops later than the initial sneezing and itching episode.\nRevision takeaway: Think mast-cell mediator effects early and recruited type 2 inflammatory cells later when interpreting the biphasic allergic nasal response.",
+      "w": [
+        "The delayed phase reflects ongoing inflammation rather than complete disappearance of immune cells after the initial rapid mast-cell-mediated reaction.",
+        "Bacterial cartilage destruction is a different invasive process and does not follow predictably from the controlled allergen exposure described.",
+        "Angioinvasive fungi produce tissue necrosis through direct infection, not the reproducible delayed inflammatory response of a sensitized nasal mucosa."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Eosinophils from Physiology to Disease: A Comprehensive Review — https://pmc.ncbi.nlm.nih.gov/articles/PMC5829361/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-015",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with a recent nasal vestibular furuncle develops high fever, painful bilateral orbital swelling, chemosis and multiple ocular motor deficits. Contrast venous imaging demonstrates a septic thrombus in the cavernous sinus. Which venous route most directly links the original facial lesion to this intracranial complication?",
+      "o": [
+        "External jugular vein directly entering the superior sagittal sinus",
+        "Lacrimal drainage duct transmitting pus into the cavernous sinus lumen",
+        "Angular and ophthalmic venous connections to the cavernous sinus",
+        "Posterior nasal lymphatics directly entering the cavernous sinus"
+      ],
+      "a": 2,
+      "x": "Core concept: Superficial facial and nasal venous pathways communicate with deeper orbital and intracranial venous structures, creating a possible route for infection spread.\nMechanism: Septic thrombophlebitis may propagate through connections between angular and ophthalmic veins and the cavernous sinus, involving sensitive neurovascular structures.\nWhy correct: The recent vestibular infection followed by orbital signs and multiple ocular motor deficits is consistent with this anatomically connected venous process.\nHigh-yield: Cavernous sinus thrombosis can become bilateral and cause severe systemic and neurological illness; recognition prompts urgent specialist management and appropriate imaging.\nExam trap: The pathway represents venous spread rather than tear drainage or direct lymphatic transport into an intracranial venous space.\nRevision takeaway: Connect suppurative nasal or facial infection with ophthalmic venous drainage and cavernous sinus involvement when orbital neurological signs emerge.",
+      "w": [
+        "The external jugular vein drains toward the lower cervical venous system rather than directly connecting the nasal vestibule to the superior sagittal sinus.",
+        "The lacrimal duct conveys tears into the nasal cavity; it does not provide the described direct venous communication with the cavernous sinus.",
+        "Lymphatic pathways drain regional tissues toward nodes but do not directly convey nasal lymph into the cavernous venous sinus lumen."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Infections and foreign bodies in the ear, nose and throat — https://pmc.ncbi.nlm.nih.gov/articles/PMC7143588/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-016",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A teenager has gradually progressive unilateral obstruction and a smooth pale mass hanging behind the soft palate. CT shows a continuous nonaggressive lesion occupying the maxillary sinus and passing through an ostial opening toward the posterior choana. Which lesion is most likely?",
+      "o": [
+        "Sphenochoanal polyp",
+        "Antrochoanal polyp",
+        "Juvenile nasopharyngeal angiofibroma",
+        "Frontal sinus mucocele"
+      ],
+      "a": 1,
+      "x": "Core concept: An antrochoanal polyp contains a component arising from maxillary sinus mucosa and another extending toward the posterior nasal airway.\nMechanism: Growth of polypoid tissue through a natural or accessory maxillary ostial opening permits extension from the antrum into the middle meatus and choana.\nWhy correct: The imaging continuity from the occupied maxillary sinus to the posterior choana identifies the antral source in this gradually obstructing lesion.\nHigh-yield: Identifying the sinus component and attachment is important when planning treatment because residual antral disease can contribute to subsequent recurrence.\nExam trap: Not all choanal polyps originate in the maxillary sinus; localization of their sinus of origin distinguishes several anatomically similar lesions.\nRevision takeaway: Use the maxillary origin plus posterior choanal extension to recognize an antrochoanal polyp rather than labeling every pale choanal mass identically.",
+      "w": [
+        "A sphenochoanal polyp arises in the sphenoid sinus and extends posteriorly; the demonstrated maxillary origin is inconsistent with that diagnosis.",
+        "Angiofibroma is a highly vascular posterior nasal tumor with a characteristic origin and enhancement pattern, unlike this smooth nonaggressive antral lesion.",
+        "A frontal mucocele originates in an obstructed frontal sinus and enlarges that cavity rather than extending from the maxillary antrum through an ostium."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Antrochoanal polyp: analysis of 200 cases — https://pmc.ncbi.nlm.nih.gov/articles/PMC2689564/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-017",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A toddler has a small central pit on the nasal dorsum with intermittent sebaceous discharge and a hair protruding from the skin opening. Which diagnosis and planning issue best fit these findings?",
+      "o": [
+        "Congenital nasal dermoid sinus; assess possible intracranial extension with appropriate imaging",
+        "Inflammatory nasal polyp; no assessment of a deep tract is necessary",
+        "Juvenile angiofibroma; the external midline pit is its usual site of origin",
+        "Atrophic rhinitis; the hair-bearing tract represents generalized mucosal gland loss"
+      ],
+      "a": 0,
+      "x": "Core concept: Congenital nasal dermoid lesions may appear as a midline cyst, sinus tract or external pit related to abnormal development during embryogenesis.\nMechanism: A dermoid tract can contain skin appendages and extend deeply through nasal structures, sometimes reaching the anterior cranial compartment.\nWhy correct: The midline pit with protruding hair and intermittent sebaceous material strongly supports a congenital dermoid sinus rather than an ordinary intranasal polyp.\nHigh-yield: Preoperative CT or MRI can help establish bony and soft tissue extension, with multidisciplinary assessment when intracranial involvement is suspected.\nExam trap: A small external opening may underestimate the total extent of the tract, so superficial appearance alone cannot establish that deeper extension is absent.\nRevision takeaway: Recognize a congenital midline hair-bearing nasal sinus and determine its anatomical extent before definitive management.",
+      "w": [
+        "Inflammatory nasal polyps originate from mucosal tissues within the sinonasal cavity and do not characteristically create a congenital hair-bearing external pit.",
+        "Juvenile angiofibroma typically presents as a highly vascular posterior nasal mass in adolescent boys, not a toddler’s midline skin sinus.",
+        "Atrophic rhinitis causes diffuse intranasal mucosal change and crusting, rather than a focal congenital tract with hair and sebaceous discharge."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Otolaryngologic Disorders — https://pmc.ncbi.nlm.nih.gov/articles/PMC7158341/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-018",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A superior nasal cavity tumor abuts the cribriform plate. Biopsy shows nests of small round blue cells, a fibrillary background and pseudorosettes; tumor cells express synaptophysin, with S100-positive sustentacular cells at the lobular periphery. Which tumor best matches this histologic and anatomical combination?",
+      "o": [
+        "Sinonasal squamous cell carcinoma",
+        "Inverted papilloma",
+        "Nasal extranodal NK/T-cell lymphoma",
+        "Olfactory neuroblastoma (esthesioneuroblastoma)"
+      ],
+      "a": 3,
+      "x": "Core concept: Olfactory neuroblastoma is a malignant neuroectodermal tumor associated with the region of the olfactory neuroepithelium in the superior nasal cavity.\nMechanism: Histological architecture can include nests or lobules of primitive cells, neural fibrillary material and varying patterns of rosette formation.\nWhy correct: The combination of superior olfactory-region location, neuroendocrine marker expression and peripheral sustentacular cells strongly supports olfactory neuroblastoma in this differential.\nHigh-yield: Tumor classification requires an integrated histological and immunophenotypic evaluation because other sinonasal small round cell neoplasms may share individual microscopic features.\nExam trap: S100 staining of supporting cells at the periphery does not mean that the entire lesion is a diffuse S100-expressing melanocytic tumor.\nRevision takeaway: Recognize the combined neural architecture, supportive immunophenotype and superior nasal location rather than relying on a single positive marker.",
+      "w": [
+        "Squamous carcinoma usually shows epithelial differentiation and appropriate cytokeratin expression, rather than this characteristic neurofibrillary lobular pattern with sustentacular cells.",
+        "Inverted papilloma exhibits inward epithelial proliferation and preserved epithelial architecture, not primitive neuroblastoma cells with rosettes and neural stroma.",
+        "Extranodal NK/T lymphoma commonly displays lymphoid phenotype and destructive angiocentric features, not the described neuroectodermal lobules and sustentacular cell distribution."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Olfactory Neuroblastoma — https://pmc.ncbi.nlm.nih.gov/articles/PMC2811627/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-019",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with longstanding nasal obstruction develops progressive extensive granulation tissue in the nasal passages. Biopsy shows large foamy histiocytes containing gram-negative bacilli and abundant plasma cells with Russell bodies. Which diagnosis is supported by this characteristic combination?",
+      "o": [
+        "Rhinosporidiosis",
+        "Granulomatosis with polyangiitis",
+        "Rhinoscleroma",
+        "Allergic fungal rhinosinusitis"
+      ],
+      "a": 2,
+      "x": "Core concept: Rhinoscleroma is a chronic bacterial granulomatous disorder caused by Klebsiella rhinoscleromatis that predominantly involves upper respiratory mucosal structures.\nMechanism: In the granulomatous stage, foamy histiocytes harboring bacteria and plasma cells with cytoplasmic immunoglobulin inclusions can dominate the pathological pattern.\nWhy correct: The bacilli-containing Mikulicz-type cells and Russell bodies in chronic proliferative nasal disease strongly support rhinoscleroma among the stated options.\nHigh-yield: Earlier catarrhal and later sclerotic stages may lack prominent characteristic histiocytes, so culture and histopathological context remain relevant when samples differ.\nExam trap: Rhinosporidiosis also causes chronic proliferative lesions, but its diagnostic tissue structures are sporangia containing many endospores rather than bacillus-filled macrophages.\nRevision takeaway: Identify rhinoscleroma through its chronic inflammatory stages and the characteristic histological combination rather than diagnosing it from nasal obstruction alone.",
+      "w": [
+        "Rhinosporidiosis produces characteristic large endospore-containing sporangia in affected tissue, not foamy histiocytes containing the bacterial organisms described in this biopsy.",
+        "Granulomatosis with polyangiitis features necrotizing granulomatous inflammation and vasculitis; bacteria-filled Mikulicz cells with Russell bodies indicate a different specific disorder.",
+        "Allergic fungal rhinosinusitis features eosinophilic mucin and extramucosal fungal material instead of the plasma cell and bacillus-containing macrophage pattern shown."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Rhinoscleroma: a detailed histopathological diagnostic insight — https://pmc.ncbi.nlm.nih.gov/articles/PMC4555743/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-020",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with chronic crusting and nasal obstruction also has bilateral hilar adenopathy and violaceous plaques over the nose and cheeks. Nasal biopsy reveals well-formed nonnecrotizing granulomas; extensive clinical evaluation excludes mycobacterial and fungal disease. Which systemic diagnosis is most consistent?",
+      "o": [
+        "Necrotizing granulomatosis with polyangiitis as established by any granuloma",
+        "Sinonasal sarcoidosis with associated cutaneous involvement",
+        "Rhinoscleroma with bacteria-filled Mikulicz cells",
+        "Allergic fungal rhinosinusitis with eosinophilic mucin"
+      ],
+      "a": 1,
+      "x": "Core concept: Sarcoidosis is a multisystem granulomatous inflammatory disease that may affect respiratory mucosa, skin and thoracic lymphatic structures among other organs.\nMechanism: Granulomatous infiltration of nasal mucosa can impair patency and produce crusting, while compatible skin findings and thoracic disease support systemic involvement.\nWhy correct: Nonnecrotizing granulomas combined with the described thoracic and cutaneous phenotype, after exclusion of important infectious mimics, favors sinonasal sarcoidosis.\nHigh-yield: Histological granulomas alone are not disease-specific, so microbiology, systemic findings and appropriate clinical evaluation are needed for diagnostic confidence.\nExam trap: Necrotizing vasculitic respiratory disease can resemble sinonasal sarcoidosis clinically but requires assessment for its own specific pathological and systemic features.\nRevision takeaway: Connect sinonasal granulomatous inflammation to multisystem findings and exclude infections rather than assuming every granuloma represents one universal disorder.",
+      "w": [
+        "Granulomatosis with polyangiitis may resemble sarcoidosis, but the nonnecrotizing histology and compatible hilar and skin findings better support the stated alternative.",
+        "Rhinoscleroma produces characteristic bacterially associated granulomatous inflammation with Mikulicz cells, which are not described in this multisystem pattern.",
+        "Allergic fungal rhinosinusitis is dominated by eosinophilic allergic mucin in the sinus lumen, not multisystem nonnecrotizing granulomas and hilar adenopathy."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Non-infectious Inflammatory Lesions of the Sinonasal Tract — https://pmc.ncbi.nlm.nih.gov/articles/PMC4746140/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-021",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An immunocompetent patient from an endemic region presents after months of progressive unilateral sinonasal symptoms and proptosis. Tissue biopsy demonstrates fibrotic granulomatous inflammation with multinucleated giant cells and sparse Aspergillus-type hyphae invading the submucosa. Which fungal disease classification is best supported?",
+      "o": [
+        "Chronic granulomatous invasive fungal rhinosinusitis",
+        "Acute invasive fungal rhinosinusitis with predominant angioinfarction",
+        "Allergic fungal rhinosinusitis without tissue invasion",
+        "Noninvasive maxillary fungal ball"
+      ],
+      "a": 0,
+      "x": "Core concept: Granulomatous invasive fungal rhinosinusitis is a slowly progressive tissue-invasive infection distinguished by prominent granulomatous inflammation and often relatively sparse fungal elements.\nMechanism: The host inflammatory response produces granulomas and fibrosis within involved mucosa, while local spread can compromise nearby orbital or other adjacent structures.\nWhy correct: The months-long course, relatively immunocompetent host, sparse invading hyphae and giant-cell granulomas support this chronic granulomatous invasive category.\nHigh-yield: Aspergillus species, including Aspergillus flavus in some endemic settings, are associated with this phenotype; careful histology and microbiology guide classification.\nExam trap: Distinguish chronic granulomatous tissue invasion from eosinophilic noninvasive mucin and acute angioinvasive necrosis because they represent clinically different fungal disorders.\nRevision takeaway: When slow invasive disease contains prominent granulomas and scant tissue fungal elements, recognize the chronic granulomatous form rather than assuming allergic disease.",
+      "w": [
+        "Acute invasive disease progresses much more rapidly and often produces vascular invasion and infarction rather than the described slowly evolving fibrotic granulomas.",
+        "Allergic fungal sinus disease may cause expansion and proptosis, but by definition its organisms do not invade the surrounding mucosa.",
+        "A fungal ball consists of concentrated extramucosal fungi without tissue invasion or the described prominent invasive granulomatous inflammatory response."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Pathology of Fungal Rhinosinusitis: A Review — https://pmc.ncbi.nlm.nih.gov/articles/PMC4746136/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-022",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A CT reviewed during endoscopic skull-base surgery planning demonstrates an asymmetrical intersphenoidal septum inserting onto a thin bony prominence along the lateral sphenoid wall that overlies the cavernous internal carotid artery. Which implication best explains why recognizing this variant is important?",
+      "o": [
+        "The septum reliably defines a safe midline regardless of insertion",
+        "Lateral sphenoid septa are unrelated to the position of vascular structures",
+        "The septum shields the carotid artery from all transmitted mechanical forces",
+        "Mechanical force on the septum can be transmitted to the vulnerable carotid canal at its attachment"
+      ],
+      "a": 3,
+      "x": "Core concept: Sphenoid sinus pneumatization and intersinus septation are variable, creating diverse anatomical relationships with critical adjacent skull-base structures.\nMechanism: An eccentric sphenoid septum may terminate on a carotid canal prominence, so disruption can transmit mechanical force directly to its bony covering.\nWhy correct: The CT demonstrates exactly this attachment, making the adjacent carotid artery a significant anatomical concern during regional operative assessment.\nHigh-yield: A septum cannot be assumed to lie in the true midline or to separate the intracranial structures into symmetrical safe compartments.\nExam trap: Critical vascular and neural relationships should be reviewed on multiplanar imaging rather than relying only on the apparent position of a sinus partition.\nRevision takeaway: Recognize lateral sphenoid septal attachment to the carotid prominence as a relevant vascular risk variant rather than an incidental midline landmark.",
+      "w": [
+        "The septum is asymmetric and attached laterally in this case, so it cannot serve automatically as a reliable midline structure.",
+        "Sphenoid septa can insert directly onto bony prominences covering the carotid artery, making their position relevant to local vascular anatomy.",
+        "A septum may transmit force to its bony canal insertion instead of functioning as a universal protective barrier for the artery."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Sphenoid sinus septations and their interconnections with parasphenoidal internal carotid artery protuberance — https://pmc.ncbi.nlm.nih.gov/articles/PMC7020725/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-nose-023",
+      "s": "ENT",
+      "t": "Nose and paranasal sinuses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A symptom-free adult undergoes imaging for dental planning. CT incidentally shows a smooth dome-shaped lesion arising from the maxillary sinus floor, with preserved sinus volume, a patent ostium and no bone remodeling or extension. Which interpretation best fits?",
+      "o": [
+        "Expansile maxillary mucocele with progressive enlargement",
+        "Antrochoanal polyp extending through the maxillary ostium",
+        "Incidental maxillary mucous retention cyst-like lesion",
+        "Silent sinus syndrome with inward collapse of the antral walls"
+      ],
+      "a": 2,
+      "x": "Core concept: Mucous retention cyst-like opacities commonly appear as smooth dome-shaped localized lesions along maxillary sinus mucosal surfaces, often as incidental radiological findings.\nMechanism: Local retained secretion or mucosal fluid accumulation can create a rounded lesion without obstructing the entire natural sinus drainage pathway.\nWhy correct: The asymptomatic presentation, smooth contour, preserved antral volume and patent ostium favor a localized retention lesion over an expansile or contracting sinus disorder.\nHigh-yield: Imaging features should be interpreted with symptoms and dental assessment when relevant; an incidental cyst-like opacity does not automatically require intervention.\nExam trap: A mucocele involves whole-sinus expansion from impaired drainage, and silent sinus syndrome involves volume loss and inward remodeling rather than a localized dome.\nRevision takeaway: Differentiate incidental focal sinus-floor domes from expansile or atelectatic processes by assessing the ostium and changes in surrounding bony boundaries.",
+      "w": [
+        "A mucocele usually expands the obstructed sinus and may remodel surrounding walls; the maintained sinus volume and patent ostium argue against it.",
+        "An antrochoanal polyp extends beyond its maxillary component through a sinus opening into the nasal cavity or choana, which is absent here.",
+        "Silent sinus syndrome involves contraction of the maxillary cavity with altered bony walls and often globe displacement, not a localized nonexpansile floor lesion."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Paranasal Sinus Anatomic Variations Accompanying Maxillary Sinus Retention Cysts: A Radiological Analysis — https://pmc.ncbi.nlm.nih.gov/articles/PMC5839524/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-001",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A developmental anatomist examines an early fetal epithelial recess at the future lateral oropharyngeal wall. Later in development, lymphocytes populate the surrounding mesenchyme and the epithelial structures become branching crypts. Which embryonic structure forms the epithelial component of the palatine tonsil?",
+      "o": [
+        "Second pharyngeal pouch endoderm",
+        "First pharyngeal cleft ectoderm",
+        "Third pharyngeal pouch dorsal wing",
+        "Fourth pharyngeal arch mesoderm"
+      ],
+      "a": 0,
+      "x": "Core concept: The epithelial scaffold and lymphoid component of the palatine tonsil arise through different developmental processes within the lateral pharyngeal region.\nMechanism: Endodermal cells of the second pharyngeal pouch proliferate and contribute to tonsillar crypt epithelium, while surrounding tissue subsequently acquires lymphoid elements.\nWhy correct: The location, branching epithelial crypts and subsequent lymphoid colonization identify developing palatine tonsil epithelium derived from second pouch endoderm.\nHigh-yield: Pharyngeal pouches are internal endodermal outgrowths, whereas pharyngeal clefts represent external ectodermal invaginations with different derivatives.\nExam trap: Do not assign mature lymphocytes to the same epithelial lineage just because lymphoid tissue and crypts become anatomically intermingled.\nRevision takeaway: Remember the second pharyngeal pouch as the epithelial origin of the palatine tonsil and distinguish it from the developing lymphoid population.",
+      "w": [
+        "The first pharyngeal cleft contributes to external auditory canal development rather than the internal endodermal epithelium of palatine tonsillar crypts.",
+        "The dorsal component of the third pouch contributes to inferior parathyroid development and does not form the palatine tonsillar epithelial recess.",
+        "Arch mesoderm contributes principally to muscular and supporting structures associated with an arch, rather than producing the second pouch endodermal epithelium."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Anatomy, Head and Neck, Tonsils — https://www.ncbi.nlm.nih.gov/books/NBK539792/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-002",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A six-year-old develops five episodes of fever, pharyngitis, cervical adenitis and small oral aphthae. Each episode lasts several days and recurs at remarkably similar intervals; growth and examination are normal between attacks. Repeated throat cultures are negative. Which diagnosis is most likely?",
+      "o": [
+        "Repeated episodes of infectious mononucleosis",
+        "Persistent group A streptococcal tonsillitis",
+        "Periodic fever, aphthous stomatitis, pharyngitis and adenitis syndrome",
+        "Chronic granulomatous tonsillitis from tuberculosis"
+      ],
+      "a": 2,
+      "x": "Core concept: PFAPA is a childhood periodic fever syndrome characterized by recurrent inflammatory episodes, commonly including pharyngitis, cervical adenitis and oral aphthous ulceration.\nMechanism: Dysregulated innate immune inflammatory signaling is implicated, giving rise to stereotyped febrile inflammatory flares rather than an ongoing untreated bacterial infection.\nWhy correct: The predictable episodes, unaffected growth, complete wellness between attacks and negative bacterial testing support PFAPA over a continuously active infectious disorder.\nHigh-yield: The precise duration and interval may vary, and alternative causes of recurrent fever, including cyclic neutropenia, warrant exclusion where clinically indicated.\nExam trap: A red pharynx during a febrile episode is not proof of streptococcal infection; the longitudinal pattern can be more discriminating.\nRevision takeaway: Recognize recurring short febrile attacks with aphthae, adenitis and pharyngitis followed by well intervals as a classical PFAPA presentation.",
+      "w": [
+        "Infectious mononucleosis usually produces a more sustained illness with systemic features rather than repeated similar short episodes and symptom-free intervals.",
+        "Group A streptococcal infection can recur, but repeated negative cultures together with aphthae and striking periodicity favor an inflammatory periodic fever syndrome.",
+        "Granulomatous tuberculosis would generally produce persistent local or constitutional manifestations rather than recurrent self-limited febrile events with complete wellness in between."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Periodic fever, aphthous stomatitis, pharyngitis and cervical adenitis syndrome: an update — https://pmc.ncbi.nlm.nih.gov/articles/PMC13605919/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-003",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with an adherent gray pharyngeal membrane and neck swelling develops cardiac conduction abnormalities despite treatment directed against the organism. Which molecular action best explains the major systemic toxicity associated with the pharyngeal infection?",
+      "o": [
+        "Cleavage of presynaptic SNARE proteins with failure of acetylcholine release",
+        "ADP-ribosylation of elongation factor 2 causing inhibition of cellular protein synthesis",
+        "Activation of adenylate cyclase causing increased intestinal cyclic AMP",
+        "Direct binding to membrane cholesterol to form a nonspecific cytolytic pore"
+      ],
+      "a": 1,
+      "x": "Core concept: Toxigenic Corynebacterium diphtheriae can produce both local pharyngeal disease and systemic toxin-mediated injury, particularly affecting myocardium and peripheral nerves.\nMechanism: The enzymatically active toxin fragment modifies eukaryotic elongation factor 2 by ADP-ribosylation, interrupting protein elongation and thereby damaging susceptible cells.\nWhy correct: The adherent pharyngeal membrane followed by cardiac conduction abnormalities is characteristic of diphtheritic toxin effects, matching the inhibition of cellular translation.\nHigh-yield: Antimicrobial therapy addresses bacterial replication, whereas antitoxin neutralizes toxin that has not yet entered susceptible host cells; urgent specialist management is necessary.\nExam trap: The mechanism is often confused with other classic bacterial exotoxins that primarily alter neurotransmission, second-messenger signaling or membrane integrity.\nRevision takeaway: Link pharyngeal diphtheria with elongation factor 2 inactivation and systemic myocardial or neurologic toxicity, not merely local mucosal inflammation.",
+      "w": [
+        "SNARE cleavage and impaired acetylcholine release describe botulinum toxin action, which produces a different pattern of neuromuscular impairment rather than diphtheritic myocarditis.",
+        "Adenylate cyclase activation and excess cyclic AMP are typical of cholera toxin effects, not the protein synthesis inhibition implicated here.",
+        "Cholesterol dependent pore formation describes certain cytolysins, while diphtheria toxin instead enzymatically modifies a specific translation elongation factor within host cells."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Medical Microbiology, Corynebacterium Diphtheriae — https://www.ncbi.nlm.nih.gov/sites/books/NBK7971/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-004",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A nine-year-old has fever, exudative tonsils and tender anterior cervical nodes without cough or rhinorrhea. A conventional rapid antigen detection test for group A streptococcus is negative. Which next diagnostic step is recommended for this symptomatic child?",
+      "o": [
+        "Measure antistreptolysin O immediately as the definitive acute diagnostic test",
+        "Exclude streptococcal pharyngitis permanently without any culture",
+        "Use a nasopharyngeal bacterial culture to determine the cause of tonsillitis",
+        "Obtain a backup throat culture for group A streptococcus"
+      ],
+      "a": 3,
+      "x": "Core concept: Clinical findings alone cannot reliably distinguish group A streptococcal pharyngitis from other causes when overt viral features are absent in a symptomatic child.\nMechanism: Conventional rapid antigen detection assays have high specificity but imperfect sensitivity, so a negative result can miss genuine pediatric streptococcal infection.\nWhy correct: In symptomatic children aged three years or older, a negative rapid antigen test should be backed up with an appropriately obtained throat culture.\nHigh-yield: Detecting genuine streptococcal pharyngitis matters because appropriate treatment reduces transmission and risk of complications including acute rheumatic fever in susceptible populations.\nExam trap: Routine backup culture after a negative test is generally not advised in adults, in whom acute rheumatic fever is very uncommon.\nRevision takeaway: Differentiate pediatric and adult follow-up of negative rapid antigen results, and avoid substituting a delayed antibody marker for direct acute diagnostic testing.",
+      "w": [
+        "Antistreptolysin O titers reflect a host antibody response to preceding infection and are not the preferred way to establish an acute sore throat diagnosis.",
+        "A negative conventional rapid antigen assay does not exclude infection with certainty in symptomatic children, owing to the assay sensitivity limitations.",
+        "A nasopharyngeal bacterial culture samples the wrong anatomical site for conventional microbiologic confirmation of group A streptococcal pharyngitis in this setting."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "CDC, Clinical Guidance for Group A Streptococcal Pharyngitis — https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-005",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 41-year-old has sudden neck pain, painful swallowing and restricted neck motion. Temperature is 37.4 °C. CT shows a smooth nonenhancing prevertebral fluid collection and an amorphous calcific focus immediately anterior to C1–C2, without gas or a rim-enhancing abscess. Which diagnosis is most likely?",
+      "o": [
+        "Odontogenic parapharyngeal abscess with anterior neck spread",
+        "Retropharyngeal abscess requiring immediate operative drainage solely on CT fluid detection",
+        "Acute calcific tendinitis of the longus colli muscle",
+        "Cervical vertebral tuberculosis with destructive spondylodiscitis"
+      ],
+      "a": 2,
+      "x": "Core concept: Calcific longus colli tendinitis is an inflammatory mimic of deep neck infection that may present with marked neck discomfort and painful swallowing.\nMechanism: Hydroxyapatite deposition in the superior oblique fibers of the longus colli near the upper cervical spine triggers adjacent inflammatory edema and effusion.\nWhy correct: The characteristic high cervical amorphous calcification combined with nonenhancing fluid and absent destructive change strongly supports this noninfectious tendinitis pattern.\nHigh-yield: CT is particularly useful for identifying calcification; diagnosis requires interpreting imaging with the clinical condition rather than treating every retropharyngeal fluid collection alike.\nExam trap: A deep neck infection remains important to exclude in an unwell patient, but sterile inflammation may also generate substantial prevertebral edema.\nRevision takeaway: When odynophagia and neck stiffness accompany C1–C2 prevertebral calcification without an enhancing abscess wall, consider longus colli calcific tendinitis.",
+      "w": [
+        "An odontogenic abscess usually has a plausible dental source and infectious findings rather than highly characteristic hydroxyapatite deposition near the C1–C2 region.",
+        "Fluid in the retropharyngeal region is not invariably an abscess, especially when no enhancing wall exists and typical longus colli calcification is identified.",
+        "Cervical spinal tuberculosis would more often present with progressive symptoms and vertebral or disc destructive changes, which the stem specifically excludes."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Retropharyngeal calcific tendinitis: a case series and literature review — https://pmc.ncbi.nlm.nih.gov/articles/PMC9121432/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-006",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 12-year-old has progressive unilateral tonsillar enlargement over six weeks, with visible mucosal irregularity, ipsilateral firm persistent cervical nodes and unexplained weight loss. There is no current febrile pharyngitis. Which interpretation should principally direct further evaluation?",
+      "o": [
+        "Possible tonsillar lymphoma requiring prompt specialist investigation and tissue diagnosis",
+        "Physiological asymmetry requiring no follow-up because paediatric tonsillar enlargement is invariably benign",
+        "Typical uncomplicated recurrent bacterial tonsillitis requiring repeated empiric antibiotics alone",
+        "A diagnosis of PFAPA established by the enlarged tonsil and cervical nodes"
+      ],
+      "a": 0,
+      "x": "Core concept: Unilateral tonsillar asymmetry in children has many benign explanations, but additional mucosal, nodal and constitutional abnormalities increase concern for underlying neoplasia.\nMechanism: A malignant lymphoid proliferation may expand one tonsil, alter its surface and involve regional cervical lymph nodes, producing progressive asymmetric findings.\nWhy correct: The rapid progression, visible irregularity, persistent firm nodes and weight loss are red flags that warrant prompt lymphoma-focused specialist assessment.\nHigh-yield: Asymmetry in isolation without suspicious clinical features can occur in healthy children, so risk assessment must integrate the entire physical examination.\nExam trap: Do not equate any unilateral tonsil with lymphoma, but do not dismiss persistent asymmetry when associated with multiple additional abnormal findings.\nRevision takeaway: Progressive unilateral tonsillar enlargement with suspicious cervical lymphadenopathy or systemic symptoms requires careful investigation rather than routine infection treatment alone.",
+      "w": [
+        "Benign asymmetry is common, but the accompanying mucosal changes, nodal findings and constitutional symptoms prevent reassurance without additional specialist assessment.",
+        "Repeated empiric antibiotics alone would fail to establish the diagnosis of the progressively abnormal tonsillar tissue and firm persistent lymph nodes.",
+        "PFAPA produces stereotyped recurrent febrile attacks with wellness between them, not steadily enlarging irregular unilateral tonsillar tissue with unexplained weight loss."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Assessing asymmetrical tonsils in children: an evidence-based review for primary care — https://pmc.ncbi.nlm.nih.gov/articles/PMC10824352/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-007",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult has slowly progressive fullness of the lateral oropharyngeal wall. MRI demonstrates an encapsulated prestyloid parapharyngeal mass, with no intervening fat plane between the lesion and the deep parotid lobe, and a connecting component through the stylomandibular interval. Which origin is favored?",
+      "o": [
+        "Vagal schwannoma originating in the carotid sheath",
+        "Cervical sympathetic chain schwannoma",
+        "Primary retropharyngeal lymphadenopathy confined to the midline",
+        "Deep-lobe parotid salivary neoplasm extending into the prestyloid space"
+      ],
+      "a": 3,
+      "x": "Core concept: Prestyloid and poststyloid parapharyngeal compartments have different contents, allowing cross-sectional imaging findings to suggest the origin of a deep neck mass.\nMechanism: Deep-lobe parotid tumors may extend medially through the stylomandibular interval into the prestyloid parapharyngeal compartment and compress the adjacent pharyngeal wall.\nWhy correct: The direct parotid continuity and absence of an intervening fat plane favor a salivary neoplasm arising from the deep parotid component.\nHigh-yield: Poststyloid lesions more often arise from neurovascular structures, with characteristic relationships to the carotid artery and internal jugular vein on imaging.\nExam trap: A lateral oropharyngeal bulge describes the displacement produced by a lesion and does not by itself establish its precise anatomical origin.\nRevision takeaway: Use prestyloid compartment location together with continuity through the stylomandibular interval to recognize a probable deep parotid salivary tumor.",
+      "w": [
+        "A vagal schwannoma arises from a poststyloid neurovascular structure and typically demonstrates relationships to carotid vessels instead of continuity with parotid tissue.",
+        "A sympathetic chain schwannoma generally arises in the poststyloid region and does not account for the demonstrated direct linkage with the deep parotid lobe.",
+        "Retropharyngeal lymphadenopathy occurs in a different anatomical space and would not typically have a connecting component through the lateral stylomandibular interval."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Parapharyngeal space tumors: a diagnostic and therapeutic challenge — https://pmc.ncbi.nlm.nih.gov/articles/PMC4293994/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-008",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An infection initially identified in the posterior compartment of the parapharyngeal space enlarges near the carotid sheath. Although oral examination now shows only subtle swelling, repeated imaging reveals narrowing and irregularity of the adjacent carotid artery. Which complication best accounts for these findings?",
+      "o": [
+        "Isolated compression of the nasolacrimal duct",
+        "Contiguous infectious arterial wall injury involving the carotid system",
+        "Primary obstructive disease of the maxillary sinus ostium",
+        "Inflammation limited to the superficial palatine tonsil crypt epithelium"
+      ],
+      "a": 1,
+      "x": "Core concept: The posterior parapharyngeal compartment contains important neurovascular structures and lies close to the carotid sheath, making infections potentially dangerous despite limited visible oral swelling.\nMechanism: Inflammation may extend to major vessel walls, causing infectious arteritis, thrombosis or pseudoaneurysmal change depending on the severity and anatomical progression.\nWhy correct: Direct arterial contour abnormality adjacent to the expanding infection supports a vascular complication rather than disease restricted to superficial pharyngeal structures.\nHigh-yield: Contrast-enhanced cross-sectional imaging and urgent multidisciplinary assessment may be necessary when deep-space infection shows a concerning relationship to major vessels.\nExam trap: Do not judge the severity of posterior compartment infection exclusively by visible tonsillar displacement because this compartment may show less conspicuous oropharyngeal findings.\nRevision takeaway: Remember major carotid vascular complications as a hazard of posterior parapharyngeal infection near the neurovascular compartment.",
+      "w": [
+        "Nasolacrimal duct obstruction can cause epiphora but is anatomically remote from the posterior parapharyngeal carotid sheath and cannot explain arterial changes.",
+        "Maxillary ostial obstruction affects sinonasal drainage pathways rather than directly accounting for infectious irregularity of a major cervical artery.",
+        "Disease confined to tonsillar crypt epithelium is superficial and cannot explain abnormal arterial contour beside a documented expanding posterior compartment infection."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "MSD Manual Professional, Parapharyngeal Abscess — https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/parapharyngeal-abscess",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-009",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient treated for EBV-associated nonkeratinizing nasopharyngeal carcinoma has a previously undetectable plasma EBV DNA level. During surveillance, serial quantitative assays become reproducibly elevated, although endoscopic findings are indeterminate. Which interpretation is most appropriate?",
+      "o": [
+        "Definitive proof of recurrence at the same nasopharyngeal site regardless of imaging",
+        "Evidence that the original tumor must have been HPV-related rather than EBV-associated",
+        "A possible molecular signal of recurrent disease requiring corroborative clinical and imaging evaluation",
+        "An expected meaningless result because circulating tumor-associated viral DNA has no potential surveillance role"
+      ],
+      "a": 2,
+      "x": "Core concept: Circulating plasma Epstein–Barr virus DNA is a useful adjunctive biomarker in many patients with EBV-associated nasopharyngeal carcinoma, particularly nonkeratinizing tumors.\nMechanism: Tumor-associated release of viral DNA into plasma may reflect residual or recurrent tumor burden and can change with treatment response.\nWhy correct: Repeatedly rising levels after prior clearance are concerning for persistent or recurrent disease and warrant evaluation rather than establishing recurrence on their own.\nHigh-yield: Local or distant recurrence may require different investigations, and biomarker performance varies by assay, tumor context and clinical setting.\nExam trap: A molecular marker cannot independently show where disease is located or replace an appropriate examination, imaging and tissue confirmation where indicated.\nRevision takeaway: Use serial plasma EBV DNA as a potentially informative surveillance adjunct in EBV-associated nasopharyngeal carcinoma, not a stand-alone localization test.",
+      "w": [
+        "A raised plasma marker cannot distinguish local recurrence from distant disease or other explanations, so the precise site must not be asserted without evaluation.",
+        "The marker is being applied to a documented EBV-associated cancer; a rise does not transform that cancer into a different viral tumor category.",
+        "Plasma EBV DNA has established potential value in response assessment and disease monitoring, even though no biomarker is perfect in isolation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Surveillance tools for detection of recurrent nasopharyngeal carcinoma: an evidence-based review and recommendations — https://pmc.ncbi.nlm.nih.gov/articles/PMC9479477/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-010",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After an operation close to the upper cervical vagus, a patient develops a newly nasal voice and asymmetrical soft-palate elevation. During phonation the left palate fails to elevate, with the uvula drawn rightward. Which muscle and motor pathway most directly account for this asymmetry?",
+      "o": [
+        "Left levator veli palatini through the vagal pharyngeal plexus",
+        "Right tensor veli palatini through the mandibular nerve",
+        "Left stylopharyngeus through the glossopharyngeal nerve",
+        "Right mylohyoid through the nerve to mylohyoid"
+      ],
+      "a": 0,
+      "x": "Core concept: The soft palate elevates during speech and swallowing to separate the nasopharynx from the lower pharyngeal air and alimentary passages.\nMechanism: Levator veli palatini provides major elevating force and receives motor fibers through the pharyngeal plexus associated with the vagus nerve.\nWhy correct: Left-sided weakness with the uvula drawn toward the stronger right side after a high vagal injury is compatible with impaired left palatal elevation.\nHigh-yield: Tensor veli palatini is the notable exception to vagally mediated soft-palate innervation because its motor supply comes from the mandibular trigeminal division.\nExam trap: Uvula direction should be interpreted with movement of the soft palate and clinical context rather than used alone to localize every palatal abnormality.\nRevision takeaway: Connect an acquired unilateral vagal motor deficit with ipsilateral levator weakness and contralateral pull by the relatively preserved palatal musculature.",
+      "w": [
+        "The right tensor primarily tenses the palate and helps open the auditory tube; this choice also incorrectly selects the clinically stronger side.",
+        "Left stylopharyngeus does receive glossopharyngeal motor innervation but primarily elevates the pharynx and cannot account most directly for the specific palatal weakness.",
+        "Mylohyoid supports the oral floor and hyoid mechanics, rather than providing the chief elevating muscle action of the soft palate during phonation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Anatomy, Head and Neck, Palate — https://www.ncbi.nlm.nih.gov/books/NBK557817/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-011",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has a cranial nerve lesion confined to the motor root of the mandibular division of the trigeminal nerve. Palatal elevation remains substantial, but physiological opening of the cartilaginous auditory tube during swallowing is impaired. Which muscle is most directly denervated in this process?",
+      "o": [
+        "Levator veli palatini",
+        "Palatopharyngeus",
+        "Superior pharyngeal constrictor",
+        "Tensor veli palatini"
+      ],
+      "a": 3,
+      "x": "Core concept: Tensor veli palatini tenses the soft palate and has an important active role in opening the cartilaginous auditory tube during swallowing.\nMechanism: Its motor supply derives from the mandibular division of the trigeminal nerve, unlike most other muscles of the soft palate and pharynx.\nWhy correct: An isolated V3 motor lesion can therefore impair tensor function and tube-opening mechanics while relatively preserving vagally mediated palatal elevation.\nHigh-yield: This special innervation pattern reflects differing developmental associations of palatal muscles and provides a useful anatomical localization in cranial neuropathies.\nExam trap: Do not assume that every muscle contributing to swallowing or palatal movement must receive motor fibers from the vagal pharyngeal plexus.\nRevision takeaway: Identify tensor veli palatini as the distinct V3-supplied palatal muscle particularly associated with active opening of the cartilaginous auditory tube.",
+      "w": [
+        "Levator veli palatini raises the palate and has vagal motor supply through the pharyngeal plexus, which remains intact in this lesion.",
+        "Palatopharyngeus participates in pharyngeal and palatal movement, but its pharyngeal plexus supply is not selectively interrupted by mandibular trigeminal motor damage.",
+        "The superior pharyngeal constrictor receives vagal motor fibers and principally contributes to coordinated pharyngeal contraction rather than this specific V3-dependent action."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Anatomy, Head and Neck, Palate — https://www.ncbi.nlm.nih.gov/books/NBK557817/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-012",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with chronic halitosis has normal dental examination. Discrete, firm white-yellow concretions repeatedly emerge from deep palatine tonsillar crypts. There is no acute fever or surrounding cellulitis. Which mechanism best explains the malodor?",
+      "o": [
+        "Sterile keratin plugs blocking all olfactory receptor activity",
+        "Microbial biofilms within retained crypt material producing volatile sulfur compounds",
+        "Extracellular diphtheritic toxin causing persistent fishy odor",
+        "Direct reflux of gastric acid through a patent tonsillar embryonic fistula"
+      ],
+      "a": 1,
+      "x": "Core concept: Tonsilloliths are mineralized or partially mineralized concretions arising in tonsillar crypts, commonly containing retained organic debris and diverse bacterial communities.\nMechanism: Biofilm-associated organisms can metabolize retained organic material and generate volatile sulfur-containing compounds that contribute to unpleasant breath in some affected patients.\nWhy correct: The recurrent discrete crypt concretions, absence of acute infection and persistent halitosis are consistent with this local biofilm and debris mechanism.\nHigh-yield: Oral malodor has multiple possible contributors, so dental, periodontal and other causes should still be considered before attributing symptoms entirely to tonsilloliths.\nExam trap: White crypt concretions should not automatically be treated as acute exudative pharyngitis or interpreted as a confluent adherent pharyngeal membrane.\nRevision takeaway: Recognize tonsillolith-associated halitosis as an effect of retained crypt material and microbial metabolic products, not necessarily acute bacterial tonsillitis.",
+      "w": [
+        "A sterile keratin plug would not explain bacterial generation of odor compounds, and blockage of olfactory receptors is not the cause of external malodor.",
+        "Diphtheritic toxin acts by inhibiting protein synthesis and is not the usual explanation for intermittent discrete calcific crypt concretions in an otherwise well patient.",
+        "The clinical examination localizes debris to tonsillar crypts and offers no evidence of a congenital fistula conducting gastric contents into palatine tonsil tissue."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Tonsillolith: A polymicrobial biofilm — https://pmc.ncbi.nlm.nih.gov/articles/PMC4529540/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-013",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Several weeks after a dental procedure, an adult notices a rapidly developed crater-like ulcer of the posterior hard palate. Biopsy reveals lobular salivary gland necrosis and squamous metaplasia of ducts, with preserved overall glandular lobular architecture and no infiltrative atypical epithelial nests. Which diagnosis best fits?",
+      "o": [
+        "Invasive oral squamous cell carcinoma",
+        "Adenoid cystic carcinoma arising from minor salivary gland",
+        "Necrotizing sialometaplasia",
+        "Oral lichen planus with isolated reticular change"
+      ],
+      "a": 2,
+      "x": "Core concept: Necrotizing sialometaplasia is a benign reactive disorder of salivary gland tissue that may create an ulcer clinically resembling a malignant oral lesion.\nMechanism: Local ischemia is thought to precipitate salivary lobular injury, necrosis and reactive squamous metaplasia of ductal or acinar structures.\nWhy correct: The characteristic combination of necrosis, ductal metaplasia and preserved lobular architecture supports a reactive process rather than destructive epithelial invasion.\nHigh-yield: The posterior palate is a common site because minor salivary glands are abundant; adequate histologic sampling is needed when the clinical appearance is suspicious.\nExam trap: Rapid ulcer development and squamous metaplasia do not themselves establish malignancy, because benign reactive lesions may mimic carcinoma microscopically and clinically.\nRevision takeaway: Remember preservation of salivary lobular organization amid necrosis and metaplasia as a distinguishing clue to necrotizing sialometaplasia.",
+      "w": [
+        "Invasive squamous cell carcinoma demonstrates destructive infiltrative epithelial growth rather than reactive ductal metaplasia confined to preserved salivary gland lobular architecture.",
+        "Adenoid cystic carcinoma typically exhibits malignant myoepithelial and ductal patterns, often with perineural invasion, rather than this benign ischemic reactive pattern.",
+        "Oral lichen planus is an interface mucositis affecting surface epithelium and cannot directly account for lobular minor salivary gland necrosis and metaplasia."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Necrotizing sialometaplasia: A diagnostic dilemma! — https://pmc.ncbi.nlm.nih.gov/articles/PMC4589711/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-014",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 46-year-old has slowly progressive difficulty swallowing solids, angular cheilitis and a smooth sore tongue. Blood tests confirm severe iron deficiency. Contrast examination demonstrates a thin anterior mucosal web in the proximal cervical esophagus. Which longer-term disease association is classically important?",
+      "o": [
+        "Increased risk of nasopharyngeal angiofibroma",
+        "Inevitable development of a benign vagal schwannoma",
+        "Exclusive risk of gastric signet-ring carcinoma with no pharyngeal association",
+        "Increased risk of squamous cell carcinoma of the upper aerodigestive tract"
+      ],
+      "a": 3,
+      "x": "Core concept: Plummer–Vinson syndrome classically combines iron deficiency anemia, dysphagia and a proximal esophageal web, often alongside manifestations of iron deficiency in the oral mucosa.\nMechanism: Chronic nutritional deficiency may alter epithelial integrity and pharyngoesophageal function, although the full pathogenesis of the syndrome remains incompletely understood.\nWhy correct: The constellation is highly suggestive of Plummer–Vinson syndrome, which has a recognized association with hypopharyngeal and upper esophageal squamous cell carcinoma.\nHigh-yield: Evaluation should address the underlying reason for iron deficiency and assess dysphagia appropriately; new or worsening symptoms merit careful clinical reassessment.\nExam trap: Do not confuse a thin cervical esophageal web with a pharyngoesophageal diverticulum or assume that resistance to solids establishes benign disease in every case.\nRevision takeaway: Connect iron deficiency, proximal esophageal web and dysphagia with the classical upper aerodigestive squamous malignancy association of Plummer–Vinson syndrome.",
+      "w": [
+        "Juvenile nasopharyngeal angiofibroma has a distinct demographic and vascular presentation and is not the classical malignancy association of iron deficiency with esophageal webs.",
+        "Vagal schwannoma is an unrelated benign peripheral nerve sheath neoplasm, and the syndrome does not inevitably produce such lesions over time.",
+        "Gastric signet-ring carcinoma is not the characteristic association; the relevant exam association involves squamous malignancy in the upper aerodigestive tract."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Plummer-Vinson Syndrome — https://www.ncbi.nlm.nih.gov/books/NBK538306/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-015",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A brass musician reports painless lateral neck swelling only when playing. Dynamic CT during the provoking maneuver reveals an air-filled sac passing through the thyrohyoid membrane with direct continuity to the lateral pharyngeal lumen rather than the laryngeal ventricle. Which diagnosis is best supported?",
+      "o": [
+        "Acquired pharyngocele",
+        "Internal laryngocele originating in the laryngeal saccule",
+        "Cystic degeneration in a carotid body tumor",
+        "Second branchial cleft cyst with continuous pharyngeal air entry as its usual feature"
+      ],
+      "a": 0,
+      "x": "Core concept: A pharyngocele is an uncommon protrusion involving the pharyngeal mucosal wall, often becoming apparent when intrapharyngeal pressure increases during a provoking maneuver.\nMechanism: Repeated elevated pharyngeal pressure may contribute to an acquired protrusion through a vulnerable region, such as the thyrohyoid membrane adjacent to the hypopharynx.\nWhy correct: The dynamic air-containing sac and its origin directly from the pharyngeal lumen distinguish this lesion from an expansion of the laryngeal saccule.\nHigh-yield: Intermittent neck masses may be undetectable on routine static examination, so demonstrating their communication and response to pressure is useful for anatomical characterization.\nExam trap: The presence of air or Valsalva-dependent enlargement does not by itself identify a laryngocele; the precise point of communication is decisive.\nRevision takeaway: Identify a dynamic pharyngocele by its direct pharyngeal communication and distinguish it from similarly air-filled laryngeal lesions by anatomical origin.",
+      "w": [
+        "A laryngocele originates from the laryngeal ventricular saccule, but this imaging explicitly places the air-containing connection within the separate pharyngeal lumen.",
+        "A carotid body tumor originates at the carotid bifurcation and generally appears as a vascular soft tissue mass rather than a dynamic communicating air sac.",
+        "A typical branchial cleft cyst is fluid filled and does not repeatedly inflate with instruments via a visible lateral pharyngeal communication."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Imaging of Pharyngocele: An Occupational Overuse Syndrome — https://pmc.ncbi.nlm.nih.gov/articles/PMC10468261/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-016",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 52-year-old has bilateral lace-like non-scrapable white striae along the buccal mucosa and intermittent burning. Biopsy shows basal keratinocyte injury and a dense band of lymphocytes immediately beneath the epithelium, without dysplasia. Which pathological process is most consistent?",
+      "o": [
+        "Pseudomembranous candidiasis with superficial fungal plaques",
+        "Oral hairy leukoplakia from productive epithelial EBV infection",
+        "T-cell-mediated oral lichen planus with interface injury",
+        "Necrotizing sialometaplasia of the buccal salivary glands"
+      ],
+      "a": 2,
+      "x": "Core concept: Oral lichen planus is a chronic immune-mediated mucosal inflammatory disorder that can produce characteristic bilateral reticular white markings and sometimes painful erosions.\nMechanism: T lymphocyte-associated injury at the epithelial connective tissue interface targets basal keratinocytes and produces characteristic histologic inflammatory changes beneath the affected epithelium.\nWhy correct: The bilateral lace-like striae together with basal interface damage and a superficial lymphocytic band strongly favor oral lichen planus.\nHigh-yield: Clinical and histologic correlation is important to distinguish true oral lichen planus from lichenoid drug reactions, contact reactions and potentially dysplastic lesions.\nExam trap: Not every non-scrapable white patch is leukoplakia; the symmetrical reticular pattern and interface pathology provide a more specific diagnostic direction.\nRevision takeaway: Recognize Wickham-like reticular oral striae with lichenoid interface injury and seek appropriate follow-up for persistent symptomatic or changing lesions.",
+      "w": [
+        "Pseudomembranous candidiasis commonly produces removable plaques and may show fungal elements, rather than a bilateral reticular pattern with basal interface injury.",
+        "Hairy leukoplakia usually involves corrugated lateral tongue plaques associated with EBV and immunosuppression, unlike this symmetrical buccal interface mucositis.",
+        "Necrotizing sialometaplasia concerns reactive necrosis and metaplasia of minor salivary gland tissue, not a primarily superficial lichenoid epithelial immune injury."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Oral lichen planus: An updated review — https://pmc.ncbi.nlm.nih.gov/articles/PMC11661046/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-017",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 72-year-old nonsmoking woman has progressive multifocal white plaques involving gingiva and other oral mucosal sites. The lesions recur after treatment, slowly become thick and verrucous, and serial biopsies show evolving epithelial abnormalities. Which interpretation best reflects the longitudinal disease process?",
+      "o": [
+        "A static frictional keratosis that resolves once a single irritant is removed",
+        "Proliferative verrucous leukoplakia, a disorder with substantial malignant transformation risk",
+        "Transient pseudomembranous candidiasis confined to superficial detachable plaques",
+        "An isolated oral papilloma that typically remains a solitary localized lesion"
+      ],
+      "a": 1,
+      "x": "Core concept: Proliferative verrucous leukoplakia is an unusually persistent and progressive oral potentially malignant disorder that may become multifocal over an extended clinical course.\nMechanism: Lesions can evolve from relatively flat keratosis to thickened verrucous areas and dysplasia or carcinoma, often with recurrences despite previous local treatment.\nWhy correct: The older patient, increasing number of involved oral sites, progressive surface changes and recurrence over time favor this diagnosis over static keratosis.\nHigh-yield: A definitive clinical impression depends substantially on longitudinal behavior and multiple biopsies, since early histology may be nonspecific or relatively bland.\nExam trap: Absence of smoking does not make this pattern harmless, and a single initially nondysplastic biopsy does not exclude later malignant transformation.\nRevision takeaway: Recognize progressive, recurrent multifocal oral leukoplakia as a high-risk clinical pattern requiring long-term oral specialist evaluation and appropriately repeated tissue assessment.",
+      "w": [
+        "Frictional keratosis is associated with local mechanical irritation and is not expected to progressively involve multiple sites and recur as verrucous plaques.",
+        "Pseudomembranous candidiasis usually creates removable superficial plaques and would not explain progressive recurrent thickened keratotic lesions with evolving epithelial histologic abnormalities.",
+        "A solitary papilloma may have a warty surface but does not account for the multifocal recurrent progression characteristic of this particular disorder."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Proliferative Verrucous Leukoplakia: An Expert Consensus Guideline for Standardized Assessment and Reporting — https://pmc.ncbi.nlm.nih.gov/articles/PMC8134585/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-018",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During a pharmacology review of analgesia after pediatric adenotonsillectomy, a trainee encounters a child with the CYP2D6 ultrarapid-metabolizer phenotype. Which consequence most directly explains the danger of administering codeine in this situation?",
+      "o": [
+        "Complete inability to form morphine from codeine, causing only therapeutic failure",
+        "Excessive conversion of codeine into an inactive sulfonated product by gastric acid",
+        "Selective inhibition of peripheral opioid receptors without any effect on ventilation",
+        "Accelerated conversion of codeine to morphine with potentially severe respiratory depression"
+      ],
+      "a": 3,
+      "x": "Core concept: Codeine is an opioid whose effects partly depend on metabolism to the active compound morphine, making its exposure variable across CYP2D6 phenotypes.\nMechanism: Ultrarapid CYP2D6 metabolism can generate unexpectedly high morphine concentrations from conventional codeine exposure and thereby increase the risk of respiratory suppression.\nWhy correct: A child recovering from adenotonsillar airway surgery may be particularly vulnerable to opioid-related respiratory effects, making accelerated morphine formation the central concern.\nHigh-yield: Codeine is contraindicated for pain management following tonsillectomy or adenoidectomy in patients younger than eighteen years under relevant US safety restrictions.\nExam trap: Do not confuse ultrarapid metabolism with poor metabolism, which instead typically produces less morphine and reduced analgesic effect from codeine.\nRevision takeaway: Associate CYP2D6 ultrarapid codeine metabolism with dangerous morphine exposure and recognize why pediatric post-adenotonsillectomy codeine use is contraindicated.",
+      "w": [
+        "Poor metabolizers form relatively little morphine, whereas the ultrarapid phenotype provided in this question raises concern about excessive active metabolite formation.",
+        "The major relevant metabolic reaction is hepatic CYP2D6-mediated conversion to morphine, rather than gastric acid producing an inactive sulfonated compound.",
+        "Morphine acts at central opioid receptors and may suppress ventilatory drive, rather than acting only on peripheral receptors without respiratory consequences."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Codeine Therapy and CYP2D6 Genotype — https://www.ncbi.nlm.nih.gov/books/NBK100662/ ; AAP, Opioid Prescribing for Acute Pain Management in Children and Adolescents in Outpatient Settings — https://publications.aap.org/pediatrics/article/154/5/e2024068752/199482/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-019",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with unilateral odynophagia, muffled speech and edema around one tonsil is being evaluated by an ENT clinician. Clinical examination cannot determine whether a drainable peritonsillar collection exists. Which finding would most directly establish an abscess rather than inflammatory cellulitis?",
+      "o": [
+        "Recovery of purulent material from the peritonsillar collection at clinician-performed diagnostic aspiration",
+        "Ipsilateral referred ear pain in the absence of otitis media",
+        "Erythema of the soft palate without a demonstrable fluid collection",
+        "A raised neutrophil count in peripheral blood without local imaging or sampling"
+      ],
+      "a": 0,
+      "x": "Core concept: Peritonsillar inflammatory disease encompasses cellulitis and abscess, which can produce overlapping symptoms and similar visible swelling during oropharyngeal examination.\nMechanism: An abscess represents localized purulent material within a discrete infected space, whereas cellulitis denotes diffuse tissue inflammation without an established pus collection.\nWhy correct: Purulent aspirate obtained from the suspected peritonsillar collection provides direct evidence of the defining feature of an abscess rather than cellulitis alone.\nHigh-yield: Failure to aspirate pus once does not invariably exclude an abscess; further clinical assessment or imaging may be required if concern persists.\nExam trap: Pain, fever, neutrophilia and referred otalgia may be present with either condition, and these signs alone do not prove a drainable collection.\nRevision takeaway: Differentiate peritonsillar abscess from cellulitis by evidence of localized purulence rather than relying solely on overlapping symptoms or inflammatory laboratory findings.",
+      "w": [
+        "Referred otalgia reflects shared sensory innervation and may occur with both diffuse peritonsillar inflammation and a true pus-containing abscess.",
+        "Palatal erythema indicates local inflammation but cannot by itself demonstrate that pus has localized within a potentially drainable peritonsillar cavity.",
+        "Neutrophilia supports an inflammatory or infectious process, but lacks the anatomical specificity needed to distinguish a localized collection from cellulitis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "MSD Manual Professional, Peritonsillar Abscess and Cellulitis — https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/peritonsillar-abscess-and-cellulitis",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-020",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Videofluoroscopy in a patient with neuromuscular dysphagia shows timely swallow initiation and effective laryngeal closure during bolus passage. Contrast remains in both pyriform sinuses after the swallow and enters below the vocal folds as respiration resumes. Which mechanism best explains the aspiration?",
+      "o": [
+        "Pre-swallow aspiration exclusively from delayed pharyngeal initiation",
+        "Aspiration during the swallow from demonstrated failure of glottic closure",
+        "Post-swallow aspiration from retained pharyngeal residue",
+        "Isolated esophageal reflux into the pharynx several minutes after swallowing"
+      ],
+      "a": 2,
+      "x": "Core concept: Oropharyngeal swallowing safety depends on temporally coordinated bolus transport and airway protection as well as effective removal of material from the pharynx.\nMechanism: Weak pharyngeal propulsion or inadequate upper esophageal sphincter opening can leave material behind that enters the airway when normal breathing resumes.\nWhy correct: Contrast is explicitly seen pooling after otherwise timely swallowing, then moving below the vocal folds, making post-swallow residue the demonstrated aspiration mechanism.\nHigh-yield: Bolus consistency, extent of residue and timing relative to swallow movements are useful when identifying swallowing physiology on videofluoroscopy.\nExam trap: A cough that occurs after a swallow should not automatically be attributed to failure of airway closure during the swallow itself.\nRevision takeaway: Localize aspiration by directly observed temporal sequence: material persisting in pharyngeal recesses can become an airway hazard after the swallow.",
+      "w": [
+        "Delayed initiation would allow premature pharyngeal bolus entry before coordinated protection, while this recording documents timely initiation and aspiration occurring afterward.",
+        "Aspiration during the swallow would coincide with bolus passage and defective airway protection, but the study demonstrates effective closure until the swallow completes.",
+        "No retrograde esophageal episode is shown; the contrast entering the airway comes directly from immediately observed pyriform sinus pharyngeal residue."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Fluoroscopic Evaluation of Oropharyngeal Dysphagia: Anatomy, Technique, and Common Etiologies — https://pmc.ncbi.nlm.nih.gov/articles/PMC4331119/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-021",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Following treatment of an oropharyngeal lesion, a patient has dysphagia. Videofluoroscopy shows poor posterior excursion of the tongue base with a gap between it and the posterior pharyngeal wall, while upper esophageal sphincter opening is adequate. Which consequence is most directly explained by the observed abnormality?",
+      "o": [
+        "Failure of velopharyngeal closure caused directly by loss of lip seal",
+        "Inefficient pharyngeal bolus propulsion with persistent vallecular residue",
+        "Absent relaxation of the upper esophageal sphincter as the demonstrated primary defect",
+        "Loss of mastication from denervation of all mandibular division motor muscles"
+      ],
+      "a": 1,
+      "x": "Core concept: Posterior tongue-base movement contributes to pressure generation and bolus clearance during the pharyngeal phase of swallowing through contact with the posterior pharyngeal wall.\nMechanism: When retraction is reduced, propulsive forces can be inadequate, allowing bolus material to remain particularly within the vallecular region after swallowing.\nWhy correct: The actual movement deficit is visualized and upper esophageal sphincter opening is preserved, making impaired tongue-base propulsion a suitable explanation for residual vallecular material.\nHigh-yield: Vallecular residue is not specific to one muscular problem in every patient, so full movement analysis and clinical context remain important.\nExam trap: Do not infer a primary sphincter disorder solely from dysphagia when imaging instead reveals a distinct upstream pharyngeal propulsion deficit.\nRevision takeaway: Associate impaired tongue-base contact with inefficient pharyngeal pressure generation and propensity for vallecular residue in a physiologically compatible swallowing study.",
+      "w": [
+        "Lip seal affects anterior oral containment and is not the direct cause of the observed gap between tongue base and posterior pharyngeal wall.",
+        "Upper esophageal sphincter opening is documented as adequate, making primary sphincter relaxation failure inconsistent with the provided dynamic examination findings.",
+        "Mastication depends on mandibular trigeminal motor muscles, but the observed isolated tongue-base retraction deficit does not establish diffuse mandibular motor denervation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ASHA, Videofluoroscopic Swallow Study — https://www.asha.org/practice-portal/resources/videofluoroscopic-swallow-study/ ; Fluoroscopic Evaluation of Oropharyngeal Dysphagia — https://pmc.ncbi.nlm.nih.gov/articles/PMC4331119/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-phar-022",
+      "s": "ENT",
+      "t": "Pharynx and tonsils",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An older adult has a slowly enlarging exophytic verrucous gingivobuccal mass. A superficial biopsy contains thick keratin and bland squamous epithelium, but a deeper specimen reveals broad bulbous epithelial projections with pushing margins into underlying tissue and minimal cytologic atypia. Which diagnosis best integrates these findings?",
+      "o": [
+        "A single benign squamous papilloma with no stromal interface abnormality",
+        "Basal cell carcinoma of the adjacent facial skin",
+        "Oral lichen planus with interface lymphocytic mucositis",
+        "Oral verrucous carcinoma"
+      ],
+      "a": 3,
+      "x": "Core concept: Verrucous carcinoma is a well-differentiated squamous malignancy whose bland cytologic appearance may conceal clinically significant locally destructive growth at its epithelial stromal interface.\nMechanism: Exophytic thickening and excessive keratinization accompany broad pushing epithelial projections, so deep tissue sampling is critical for appropriately evaluating the tumor boundary.\nWhy correct: The progressively enlarging verrucous oral mass together with a broad pushing interface and minimal atypia is consistent with oral verrucous carcinoma.\nHigh-yield: Adequate multisite sampling may also be needed to identify conventional invasive squamous carcinoma components within a clinically verrucous lesion because these have different implications.\nExam trap: Do not rely solely on a superficial bland specimen for reassurance when clinical features indicate a persistent enlarging warty oral lesion.\nRevision takeaway: Remember that verrucous carcinoma may look cytologically bland and is distinguished by its growth architecture on an adequately deep representative biopsy.",
+      "w": [
+        "A benign papilloma generally has finger-like epithelial fronds with fibrovascular cores and does not usually demonstrate the described broad deeper pushing tumor interface.",
+        "Basal cell carcinoma of facial skin originates from cutaneous basal-type epithelial cells and cannot explain this particular oral squamous growth architecture.",
+        "Oral lichen planus typically shows basal damage with a lichenoid inflammatory band, rather than the broad pushing epithelial invasion of verrucous carcinoma."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Oral Verrucous Carcinoma: A Diagnostic and Therapeutic Challenge — https://pmc.ncbi.nlm.nih.gov/articles/PMC10039467/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}

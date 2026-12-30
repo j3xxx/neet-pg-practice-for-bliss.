@@ -1,0 +1,490 @@
+{
+  "batch_id": "draft-ent-final-otitis-vestibular-20261230",
+  "subject": "ENT",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "ent-final-20261230-otit-001",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 3-year-old has febrile acute otitis media confirmed by pronounced tympanic bulging and simultaneous purulent conjunctivitis. There is no medication allergy. When initiating an antibiotic, which choice most directly accounts for the increased likelihood of a beta-lactamase-producing bacterial pathogen in this combined syndrome?",
+      "o": [
+        "Amoxicillin alone regardless of conjunctival findings",
+        "Amoxicillin-clavulanate",
+        "Topical antifungal drops alone through the intact membrane",
+        "A macrolide selected solely because the child is under four years old"
+      ],
+      "a": 1,
+      "x": "Core concept: Conjunctivitis-otitis syndrome combines middle-ear infection with purulent bacterial conjunctivitis and is associated particularly with nontypeable Haemophilus influenzae.\nMechanism: Some causative organisms produce beta-lactamase, which can hydrolyze amoxicillin; clavulanate inhibits many relevant beta-lactamase enzymes and broadens coverage.\nWhy correct: Concurrent purulent conjunctivitis is a recognized indication for additional beta-lactamase coverage when initiating antibiotic treatment for acute otitis media.\nHigh-yield: Recent amoxicillin exposure and a history of recurrent acute otitis unresponsive to amoxicillin may also influence the recommended initial antibiotic.\nExam trap: A bulging membrane establishes acute middle-ear disease, but the associated conjunctival syndrome helps refine empirical antimicrobial selection rather than proving an organism.\nRevision takeaway: Use clinically relevant associated infection patterns to guide antimicrobial choice rather than selecting treatment solely by the child’s age.",
+      "w": [
+        "Amoxicillin is commonly appropriate first-line treatment for uncomplicated acute otitis media, but concurrent purulent conjunctivitis favors beta-lactamase coverage in this scenario.",
+        "Topical antifungal preparations do not address the likely bacterial middle-ear infection behind an intact membrane or bacterial purulent conjunctivitis.",
+        "A macrolide may be considered in certain allergy situations, but young age alone does not establish that preference or negate beta-lactamase considerations."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "American Academy of Pediatrics, AOM Symptom Severity and Treatment Options. https://eqipp.aap.org/courses/antibiotics/mn/clinical-guide/popups/aom-symptom-severity-and-treatment-options",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-otit-002",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 5-year-old completes prescribed antibiotics for well-documented acute otitis media. At reassessment two weeks later, fever and otalgia have resolved and neither tympanic membrane is bulging, but visible amber middle-ear fluid remains with reduced membrane mobility. What is the most appropriate interpretation of this finding?",
+      "o": [
+        "Persistent serous fluid alone proves antibiotic-resistant acute bacterial infection",
+        "Repeat and escalate antibiotics until all fluid has disappeared",
+        "Residual otitis media with effusion does not by itself establish antibiotic treatment failure",
+        "The remaining effusion establishes coalescent mastoiditis even without mastoid signs"
+      ],
+      "a": 2,
+      "x": "Core concept: Middle-ear effusion can remain after the painful inflammatory phase of acute otitis media has resolved, due to persistent mucosal and tubal dysfunction.\nMechanism: Fluid clearance and pressure normalization may take longer than resolution of an acute infection, leaving abnormal mobility without renewed acute inflammation.\nWhy correct: The child has clinically improved, with no ongoing pain, fever or significant bulging; residual effusion alone therefore does not establish treatment failure.\nHigh-yield: Persistent effusion warrants appropriate surveillance and hearing evaluation according to duration and developmental risk, rather than repeated antibiotics directed only at fluid.\nExam trap: Do not use persisting abnormal tympanic mobility as a surrogate for resistant bacterial disease when the other findings have resolved.\nRevision takeaway: Distinguish resolution of acute infection from the slower restoration of normal middle-ear aeration and sound transmission.",
+      "w": [
+        "Residual fluid can remain after successful treatment; evidence of ongoing acute symptoms and inflammation is needed before declaring bacterial treatment failure.",
+        "Additional antibiotics do not necessarily accelerate clearance of nonacute effusion and should not be routinely escalated solely to normalize membrane mobility.",
+        "Coalescent mastoiditis requires a different clinical and structural evaluation, and asymptomatic residual middle-ear effusion alone does not establish mastoid bone destruction."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "American Academy of Pediatrics, AOM Symptom Severity and Treatment Options. https://eqipp.aap.org/courses/antibiotics/mn/clinical-guide/popups/aom-symptom-severity-and-treatment-options",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-otit-003",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 17-month-old has bilateral moderate tympanic bulging with new mild ear pain. Fever is below 39°C, the child is otherwise well and diagnosis of bilateral acute otitis media is secure. According to the age and severity categories in the AAP guideline, which initial management is recommended rather than routine observation alone?",
+      "o": [
+        "Provide appropriate antibiotic therapy with pain control because definite bilateral AOM occurs in a child younger than 24 months",
+        "Withhold antibiotics in every nonsevere case regardless of age and laterality",
+        "Use topical antibiotics alone despite the intact tympanic membranes",
+        "Perform immediate bilateral mastoid surgery because both ears are affected"
+      ],
+      "a": 0,
+      "x": "Core concept: Pediatric acute otitis media treatment recommendations integrate age, diagnostic certainty, laterality, symptom severity and the availability of reliable follow-up.\nMechanism: Younger children with bilateral confirmed infection are more likely to benefit from immediate antibiotic treatment than some older or unilateral nonsevere groups.\nWhy correct: The patient is between six and twenty-three months and has definite bilateral disease, fulfilling the group for recommended immediate antimicrobial treatment.\nHigh-yield: Some nonsevere unilateral cases in this younger age range may be considered for observation with appropriate follow-up, depending on guideline conditions.\nExam trap: Nonsevere does not automatically mean observation is appropriate, because age and whether both ears are involved alter the treatment recommendation.\nRevision takeaway: Apply pediatric AOM decision criteria together, especially the younger bilateral subgroup and the requirement for adequate pain management.",
+      "w": [
+        "Observation may be appropriate for selected nonsevere unilateral or older patients, but this specific age and bilateral pattern favor antibiotic treatment.",
+        "Topical therapy is appropriate for selected otorrhea through tubes or defects, but cannot effectively treat routine acute middle-ear infection behind intact membranes.",
+        "Mastoidectomy is reserved for certain mastoid or other complications, not uncomplicated acute middle-ear inflammation simply because both ears are affected."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "American Academy of Pediatrics, AOM Symptom Severity and Treatment Options. https://eqipp.aap.org/courses/antibiotics/mn/clinical-guide/popups/aom-symptom-severity-and-treatment-options",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-otit-004",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with longstanding malodorous middle-ear drainage has friable polypoid tissue protruding through a marginal tympanic membrane defect. Behind the polyp, microscopic assessment reveals retained keratinous material. Which consideration is most important before treating the visible tissue as an isolated benign aural polyp?",
+      "o": [
+        "An occult cochlear fracture must be the sole cause of the polyp",
+        "Presence of visible granulation excludes associated keratinizing disease",
+        "Every polyp from a perforation is a nasopharyngeal angiofibroma",
+        "Underlying middle-ear cholesteatoma may sustain chronic inflammation and disease beyond the visible polyp"
+      ],
+      "a": 3,
+      "x": "Core concept: An aural polyp is protruding granulation or inflammatory tissue that may arise from deeper chronic middle-ear pathology and traverse a membrane defect.\nMechanism: Persistent infection and inflammation associated with retained keratin can produce reactive tissue, so the visible polyp may obscure a more extensive epithelial lesion.\nWhy correct: Malodorous drainage, marginal membrane disruption and underlying keratin warrant evaluation for a cholesteatoma complicating chronic middle-ear disease.\nHigh-yield: Microscopic evaluation, imaging and appropriate sampling may be needed depending on the extent and atypical features of the mass.\nExam trap: The word polyp describes visible morphology and does not guarantee that the underlying disease is limited to superficial benign inflammatory tissue.\nRevision takeaway: Investigate the source of chronic aural granulation, particularly when associated keratin or destructive pathology may be hidden.",
+      "w": [
+        "Cochlear fractures occur with suitable trauma and inner-ear injury but cannot account for every chronic draining middle-ear granulation lesion.",
+        "Granulation commonly coexists with inflammatory or keratinizing middle-ear disease; its presence cannot accurately exclude cholesteatoma behind the visible tissue.",
+        "Juvenile nasopharyngeal angiofibroma originates in a different anatomical region and is not the expected explanation for middle-ear keratin and aural granulation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Merck Manual Professional, Cholesteatoma. https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/middle-ear-and-tympanic-membrane-disorders/cholesteatoma",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-otit-005",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A survivor of head and neck cancer radiation has had exposed necrotic bony external canal tissue and intermittent otorrhea for five months, several years after treatment. Specialist pathology excludes recurrent cancer. Which underlying process is particularly suggested by this delayed nonhealing irradiated bone?",
+      "o": [
+        "Acquired benign external canal exostosis from cold water exposure",
+        "Osteoradionecrosis of the temporal bone",
+        "A new membranous labyrinth retraction pocket",
+        "Uncomplicated serous middle-ear effusion with no bone injury"
+      ],
+      "a": 1,
+      "x": "Core concept: Osteoradionecrosis is a delayed adverse effect of radiation in which irradiated bone becomes devitalized and fails to heal normally.\nMechanism: Radiation-associated vascular, cellular and connective tissue injury can compromise bone repair and promote chronic exposure, necrosis and secondary inflammation.\nWhy correct: Years-later persistently exposed nonhealing temporal bone within the treated radiation field, with recurrent neoplasm excluded, supports osteoradionecrosis.\nHigh-yield: Secondary infection can complicate the necrotic area; appropriate evaluation distinguishes radiation damage from persistent tumor or primary invasive otitis.\nExam trap: The long interval after oncologic treatment does not exclude radiation injury, since temporal bone osteoradionecrosis may emerge years later.\nRevision takeaway: In irradiated patients, recognize persistent exposed bone as a specific delayed healing disorder requiring specialist assessment.",
+      "w": [
+        "Exostoses represent smooth benign bony enlargement rather than persistently exposed devitalized tissue following radiation-related tissue and vascular damage.",
+        "A retraction pocket develops in tympanic membrane structures, whereas this finding is prolonged exposed necrotic external canal bone.",
+        "Serous effusion is middle-ear fluid without suppuration or bone devitalization and cannot explain the persistent necrotic irradiated canal tissue."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Osteoradionecrosis of the Temporal Bone: A Case Series. https://pmc.ncbi.nlm.nih.gov/articles/PMC4134375/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-otit-006",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After microscopic removal of a posterior mesotympanic cholesteatoma, the surgeon uses an angled endoscope to inspect a deep retrotympanic recess extending medial to the descending facial nerve. A residual keratin focus is found within that recess. Which location commonly accounts for such hidden residual disease?",
+      "o": [
+        "Prussak’s space lateral to the malleus neck",
+        "Hypotympanic jugular bulb recess exclusively",
+        "Sinus tympani",
+        "Incisura terminalis of the cartilaginous external canal"
+      ],
+      "a": 2,
+      "x": "Core concept: The sinus tympani is a variable deep retrotympanic recess that can be difficult to visualize during conventional microscopic middle-ear procedures.\nMechanism: Its relationship medial to the descending facial nerve and variable depth can conceal epithelial debris from a straight-line microscopic view.\nWhy correct: Discovery by angled inspection within the deep posterior recess supports sinus tympani as the site of residual epithelial disease.\nHigh-yield: The facial recess and anterior epitympanum may also conceal cholesteatoma, and endoscopic visualization can complement microscopy when appropriate for disease clearance.\nExam trap: An apparently clear middle ear at direct inspection does not ensure that every hidden anatomical recess is free of retained epithelium.\nRevision takeaway: Identify deep retrotympanic recesses when assessing why cholesteatoma can persist following otherwise extensive surgical clearance.",
+      "w": [
+        "Prussak’s space lies laterally in the epitympanum and may contain attic disease, not this deep posterior recess medial to the facial nerve.",
+        "The hypotympanum is inferior near the jugular bulb; it does not represent the particular hidden retrotympanic recess described in the stem.",
+        "The incisura terminalis is in external auricular cartilaginous anatomy and does not form a deep retrotympanic middle-ear recess harboring residual cholesteatoma."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Role of endoscopy in surgical management of cholesteatoma: A systematic review. https://pmc.ncbi.nlm.nih.gov/articles/PMC7691841/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-otit-007",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After eradication of destructive middle-ear disease, surgical assessment finds the malleus and incus absent, the stapes superstructure eroded and only a mobile intact stapes footplate remaining. Which reconstructive concept can bridge the tympanic membrane to the remaining functioning oval-window element?",
+      "o": [
+        "A partial replacement prosthesis supported by the missing stapes capitulum",
+        "Myringoplasty alone with no linkage to a sound-transmitting structure",
+        "A piston used to address primary stapes footplate fixation",
+        "Total ossicular replacement prosthesis coupled to the mobile footplate"
+      ],
+      "a": 3,
+      "x": "Core concept: Ossiculoplasty restores mechanical coupling between the tympanic membrane and the oval-window interface when inflammatory or erosive disease has damaged native ossicles.\nMechanism: The required prosthesis configuration depends on which structures remain functional, particularly whether a usable stapes superstructure is present.\nWhy correct: Because only the intact mobile footplate remains, a total replacement prosthesis is designed to bridge the reconstructed tympanic membrane to that structure.\nHigh-yield: Successful hearing restoration also depends on middle-ear aeration, control of underlying disease, stable coupling and cochlear function.\nExam trap: A partial prosthesis usually relies on a usable stapes head or superstructure and cannot obtain that planned support when it has eroded.\nRevision takeaway: Choose ossicular reconstruction by the available distal support, not simply the total number of ossicles damaged.",
+      "w": [
+        "A partial prosthesis relying on the stapes head needs a functional superstructure, specifically absent through disease erosion in the presented findings.",
+        "Membrane repair alone restores the barrier but cannot recreate effective coupling to a distant mobile footplate when the intervening chain has disappeared.",
+        "A stapedotomy piston is designed for selected fixation pathology rather than rebuilding a missing ossicular chain onto an already mobile footplate."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Principles of partial and total ossicular replacement, multicenter study. https://pmc.ncbi.nlm.nih.gov/articles/PMC13002688/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-otit-008",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An infant with an unrepaired cleft palate has recurrent bilateral effusion despite absence of a nasopharyngeal mass. Which deficient physiological mechanism most directly contributes to persistent failure of middle-ear ventilation in this setting?",
+      "o": [
+        "Reduced contraction-related opening of the cartilaginous eustachian tube due to abnormal palatal muscle anatomy, especially tensor veli palatini function",
+        "Failure of the stapedius muscle to withdraw the stapes from the vestibule",
+        "Inability of the outer cochlear hair cells to pump air into the middle ear",
+        "Permanent occlusion of the tympanic membrane by excess cerumen at the external meatus"
+      ],
+      "a": 0,
+      "x": "Core concept: The cartilaginous eustachian tube normally opens during swallowing through coordinated actions of adjacent palatal muscles, especially the tensor veli palatini.\nMechanism: Cleft palate anatomy alters muscular insertion and effective tubal dilation, limiting pressure equalization and mucociliary clearance of middle-ear secretions.\nWhy correct: Repeated bilateral effusion without obstructing nasopharyngeal mass is consistent with functional ventilation impairment from abnormal palatal muscle mechanics.\nHigh-yield: Children with cleft palate have increased risk of persistent effusion and conductive hearing impact, requiring appropriate otologic and developmental hearing surveillance.\nExam trap: The problem is not simply bacterial recurrence; underlying anatomical dysfunction can sustain effusion after an acute inflammatory episode has settled.\nRevision takeaway: Associate cleft palate middle-ear disease with ineffective active eustachian tube opening and the resulting prolonged ventilation deficit.",
+      "w": [
+        "Stapedius modulates ossicular transmission during acoustic reflex activation; it does not provide the muscular opening of the cartilaginous eustachian tube.",
+        "Cochlear outer hair cells amplify basilar membrane motion and have no role in active middle-ear ventilation through the nasopharyngeal connection.",
+        "Cerumen occurs in the external auditory canal and cannot anatomically explain bilateral fluid accumulating medial to intact tympanic membranes."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Dissecting eustachian tube dysfunction: From phenotypes to endotypes. https://pmc.ncbi.nlm.nih.gov/articles/PMC10115295/; AAO-HNSF Otitis Media with Effusion guideline. https://doi.org/10.1177/0194599815623467",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-vest-001",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 72-year-old reports progressive unsteadiness and several falls over the previous year. Appropriate testing shows bilateral horizontal video head impulse gains of 0.70 and 0.72, with preserved hearing and no better explanatory neurological disorder. Which Bárány classification most closely fits this chronic syndrome of milder bilateral impairment?",
+      "o": [
+        "Definite severe bilateral vestibulopathy by the horizontal vHIT threshold",
+        "Presbyvestibulopathy",
+        "Unilateral acute vestibular neuritis",
+        "Acute horizontal canal BPPV"
+      ],
+      "a": 1,
+      "x": "Core concept: Presbyvestibulopathy is a chronic vestibular syndrome with mild bilateral vestibular functional decline in older adults, accompanied by clinically relevant balance dysfunction.\nMechanism: Age-related reduction of sensory and neural vestibular performance may interact with declining visual, proprioceptive and musculoskeletal function to impair gait stability.\nWhy correct: The patient is older than sixty, has longstanding unsteadiness and repeated falls, and has bilateral gains between severe loss and normal values.\nHigh-yield: Consensus criteria specify a mild bilateral deficit range, including horizontal vHIT gains greater than 0.6 and less than 0.8.\nExam trap: Not every age-related vestibular symptom establishes presbyvestibulopathy; competing medical, neurological or functional explanations must still be assessed.\nRevision takeaway: Differentiate mild chronic bilateral age-associated dysfunction from more severe bilateral vestibulopathy by symptoms, age and objective laboratory thresholds.",
+      "w": [
+        "The horizontal vHIT threshold for definite bilateral vestibulopathy is below 0.6 on both sides; the demonstrated values are milder than that.",
+        "Acute unilateral vestibular neuritis causes a sustained recent syndrome with a predominant one-sided deficit, not chronic symmetric mild vestibular deterioration.",
+        "BPPV is characteristically gravity-position provoked and brief; the chronic unsteadiness and bilateral dynamic gain abnormalities require a different classification."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Bárány Society, Presbyvestibulopathy diagnostic criteria. https://pmc.ncbi.nlm.nih.gov/articles/PMC9249286/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-vest-002",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 62-year-old with years of unexplained dry cough develops progressive gait ataxia, distal sensory neuronopathy and severely reduced bilateral vestibulo-ocular gains. Cerebellar ocular motor abnormalities are also evident. Which multisystem disorder and genetic cause are most strongly suggested?",
+      "o": [
+        "Isolated unilateral vestibular neuritis from presumed viral inflammation",
+        "Meniere disease from unilateral endolymphatic hydrops alone",
+        "CANVAS associated with biallelic pathogenic RFC1 repeat expansions",
+        "Autosomal dominant NF1 with isolated unilateral conductive hearing loss"
+      ],
+      "a": 2,
+      "x": "Core concept: CANVAS combines cerebellar ataxia, sensory neuronopathy and bilateral vestibular areflexia as a progressive multisystem disorder, often presenting later in adult life.\nMechanism: Pathogenic biallelic repeat expansions in RFC1 account for many affected patients and may generate a broader disease spectrum than the full classical triad.\nWhy correct: The combined cerebellar, sensory and vestibular deficits, together with a preceding chronic cough, constitute a characteristic phenotype warranting genetic assessment.\nHigh-yield: Multiple balance systems fail simultaneously, so clinical manifestations may be more profound than those from a peripheral vestibular deficit alone.\nExam trap: The longstanding cough may precede obvious neurological progression, making it a relevant clue rather than automatically an unrelated historical symptom.\nRevision takeaway: When bilateral vestibular areflexia accompanies sensory neuronopathy and cerebellar signs, consider an RFC1-related multisystem syndrome.",
+      "w": [
+        "An isolated unilateral inflammatory vestibular injury cannot explain bilateral areflexia, chronic sensory neuronopathy, cerebellar deficits and the characteristic antecedent cough.",
+        "Meniere disease may impair vestibular and auditory function but does not unify a progressive cerebellar and peripheral sensory neuronal phenotype.",
+        "NF1 produces a different spectrum of neurocutaneous and neural tumors, not the characteristic later-life RFC1-associated triad with chronic cough."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Cerebellar ataxia, neuropathy and vestibular areflexia syndrome (CANVAS): from clinical diagnosis towards genetic testing. https://pmc.ncbi.nlm.nih.gov/articles/PMC11006361/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-vest-003",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 20-year-old has attacks of vertigo, dysarthria and truncal ataxia lasting several hours following exertion. Between episodes, persistent downbeat nystagmus is documented. A parent had similar attacks beginning in adolescence. Which disorder best unifies the familial pattern and interictal central ocular motor abnormality?",
+      "o": [
+        "Episodic ataxia type 2 associated with CACNA1A dysfunction",
+        "Posterior canal BPPV due to displaced otoconia",
+        "Definite unilateral Meniere disease from endolymphatic hydrops",
+        "Alternobaric vertigo from unequal transient middle-ear pressures"
+      ],
+      "a": 0,
+      "x": "Core concept: Episodic ataxia type two is a familial neurological channelopathy characterized by paroxysmal cerebellar dysfunction and often persistent ocular motor abnormalities between episodes.\nMechanism: Pathogenic CACNA1A variants affect a voltage-gated calcium channel subunit important in synaptic signaling, particularly within cerebellar neuronal systems.\nWhy correct: Hours-long exertion-associated ataxia with dysarthria, interictal downbeat nystagmus and a compatible family history favors the described central channelopathy.\nHigh-yield: Some patients have associated migraine features, making careful attention to cerebellar signs and genetic assessment important when classifying recurrent vertigo.\nExam trap: Duration alone overlaps several peripheral and migraine disorders; a persistent interictal central sign and familial ataxia carry additional localization value.\nRevision takeaway: Recurrent vertigo with inherited episodic cerebellar dysfunction and interictal nystagmus should prompt consideration of an episodic ataxia syndrome.",
+      "w": [
+        "Posterior canal BPPV causes short gravity-provoked spells with characteristic transient ocular responses, not exertion-mediated hours-long cerebellar attacks with dysarthria.",
+        "Meniere disease may cause vertigo lasting hours but does not ordinarily cause familial episodic cerebellar ataxia and persistent interictal downbeat nystagmus.",
+        "Alternobaric vertigo depends on asymmetric pressure-change exposure and does not explain interictal cerebellar ocular signs or inherited exertion-triggered ataxia."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Treatable cerebellar ataxias, episodic ataxia type 2 section. https://pmc.ncbi.nlm.nih.gov/articles/PMC8298807/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-vest-004",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with an established systemic autoimmune disorder develops progressive fluctuating sensorineural hearing impairment in both ears over two months, with imbalance and episodic dizziness. Audiometry confirms bilateral changing sensorineural thresholds, and no ototoxic exposure or structural middle-ear lesion explains the course. Which process should feature prominently in specialist evaluation?",
+      "o": [
+        "Isolated acute otitis externa confined to external canal skin",
+        "Primary otosclerotic stapes fixation as the exclusive explanation",
+        "Classical posterior canal BPPV without associated auditory deficit",
+        "Autoimmune inner-ear disease associated with systemic immune-mediated dysfunction"
+      ],
+      "a": 3,
+      "x": "Core concept: Autoimmune inner-ear disease involves suspected immune-mediated impairment of cochlear and sometimes vestibular structures, resulting in a potentially fluctuating progressive sensory disorder.\nMechanism: Inflammatory injury may affect labyrinthine function and can occur as an isolated manifestation or in association with a systemic autoimmune condition.\nWhy correct: The subacute changing bilateral sensorineural thresholds and vestibular symptoms in a patient with autoimmune disease make this process important to investigate.\nHigh-yield: There is no universally definitive standalone diagnostic test; the course, alternate etiologies, specialist assessment and treatment response inform the diagnosis.\nExam trap: The presence of imbalance does not automatically imply Meniere disease, especially with rapidly progressive bilateral auditory impairment and systemic immune context.\nRevision takeaway: Investigate immune-mediated mechanisms when bilateral subacute sensorineural decline accompanies vestibular symptoms and established systemic autoimmunity.",
+      "w": [
+        "External canal inflammation causes pain, itching or conductive obstruction rather than progressive bilateral sensorineural threshold fluctuation and vestibular dysfunction.",
+        "Stapes fixation primarily alters conductive transmission and cannot be assumed to explain changing bilateral cochlear thresholds with a systemic autoimmune context.",
+        "BPPV presents with distinct transient positional vertigo and does not independently cause changing bilateral sensorineural hearing over several weeks."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Autoimmune inner ear disease (AIED): A diagnostic challenge. https://pmc.ncbi.nlm.nih.gov/articles/PMC6213300/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-vest-005",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "While using a virtual-reality simulator with no physical rotation of the body, a learner develops steadily increasing nausea, pallor, visual strain and disorientation. Symptoms subside after the visual simulation stops, with no persistent auditory or neurological deficit. Which classification best describes the episode?",
+      "o": [
+        "Mal de débarquement syndrome because symptoms begin solely after motion ceases",
+        "Visually induced motion sickness caused by the provocative visual stimulus",
+        "Vestibular paroxysmia due to recurrent brief ephaptic nerve discharges",
+        "Definite Meniere disease because sensory conflict always produces hydrops"
+      ],
+      "a": 1,
+      "x": "Core concept: Motion sickness syndromes may be provoked by physical motion or by visual motion exposure even in the absence of substantial actual head movement.\nMechanism: Discordant sensory estimates of movement can contribute to autonomic and perceptual symptoms when visually generated motion conflicts with other spatial inputs.\nWhy correct: The provocative simulator and increasing symptoms during exposure, followed by recovery once the visual stimulus stops, fit visually induced motion sickness.\nHigh-yield: Symptoms may include nausea, thermoregulatory changes, drowsiness, dizziness or ocular discomfort, with variability between individuals and inducing stimuli.\nExam trap: Mal de débarquement differs in timing by beginning after passive-motion exposure ends and characteristically improving temporarily during renewed passive motion.\nRevision takeaway: The timing of symptoms relative to the stimulus differentiates visual motion sickness from persistent post-motion oscillatory disorders.",
+      "w": [
+        "Mal de débarquement begins after cessation of motion and persists beyond the expected adjustment period, unlike symptoms building during visual exposure.",
+        "Vestibular paroxysmia causes frequent stereotyped episodes lasting seconds to under a minute, rather than gradual simulator-related autonomic and visual symptoms.",
+        "Meniere disease requires a separate characteristic audio-vestibular history and qualifying hearing findings; simulator-related sensory conflict does not establish endolymphatic hydrops."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Bárány Society, Motion sickness diagnostic criteria. https://pmc.ncbi.nlm.nih.gov/articles/PMC9249300/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-vest-006",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During cervical vestibular evoked myogenic potential testing, raw right-sided amplitude is half the left despite symmetric stimulus delivery and equivalent hearing. Electromyographic monitoring reveals that the participant activated the right sternocleidomastoid only half as strongly as the left. Which step is most appropriate before labeling a unilateral saccular deficit?",
+      "o": [
+        "Interpret raw lower amplitude as definitive evidence of irreversible ipsilateral vestibular nerve loss",
+        "Ignore the muscle contraction because cervical VEMP is a direct cochlear action potential",
+        "Correct or match background muscle activation and compare normalized responses using appropriate laboratory norms",
+        "Increase the acoustic intensity without recording or controlling muscle activation"
+      ],
+      "a": 2,
+      "x": "Core concept: Cervical VEMP represents a vestibulocollic response recorded through surface electromyography over an actively contracting sternocleidomastoid muscle.\nMechanism: Response amplitude depends partly on background muscle activation, since the vestibular-induced change is measured against ongoing motor activity.\nWhy correct: Markedly different contractions can create apparent interaural raw amplitude asymmetry even when vestibular sensory inputs are comparable between the two ears.\nHigh-yield: Matched activation or appropriate normalization with laboratory reference limits reduces this technical influence and makes response comparison more interpretable.\nExam trap: An amplitude ratio should not be equated directly with a lesion when stimulus delivery and recording-side muscle conditions have not both been controlled.\nRevision takeaway: Verify and normalize sternocleidomastoid activation before using raw cervical VEMP asymmetry for vestibular localization.",
+      "w": [
+        "The smaller raw amplitude is potentially explained by weaker muscle activation; concluding an irreversible nerve deficit before controlling that variable is unjustified.",
+        "Cervical VEMP records a muscle response driven predominantly by vestibular pathways and is fundamentally affected by the sternocleidomastoid activation level.",
+        "Changing stimulus intensity without ensuring comparable muscle conditions fails to address the explicitly demonstrated confound and risks an uninterpretable comparison."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Toward Optimizing VEMP: Normalization Reduces the Need for Strong Neck Muscle Contraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC5849506/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-final-20261230-vest-007",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An otherwise young adult develops abrupt severe occipitocervical pain followed hours later by persistent vertigo, dysarthria and ipsilateral limb ataxia. The patient has no infectious ear symptoms. Which vascular pathology must be urgently considered rather than assuming a benign peripheral vestibulopathy on the basis of age?",
+      "o": [
+        "Primary isolated anterior cerebral artery aneurysm without posterior symptoms",
+        "Benign pressure-induced alternobaric vertigo after an unreported dive",
+        "Carotid body paraganglioma causing chronic local compression",
+        "Vertebral artery dissection with posterior circulation ischemia"
+      ],
+      "a": 3,
+      "x": "Core concept: Vertebral artery dissection can compromise posterior circulation blood flow or produce thromboembolic complications, resulting in acute brainstem or cerebellar dysfunction.\nMechanism: Injury or spontaneous tearing of arterial wall layers may create an intramural hematoma, luminal narrowing and subsequent ischemia or distal embolization.\nWhy correct: Severe new occipitocervical pain followed by vertigo, cerebellar incoordination and speech disturbance is a concerning posterior circulation dissection pattern.\nHigh-yield: The presentation requires urgent cerebrovascular evaluation even in younger adults without typical age-related atherosclerotic risk or evidence of primary ear disease.\nExam trap: Young age and dramatic vestibular symptoms do not safely exclude stroke when focal neurological deficits and new neck pain accompany them.\nRevision takeaway: Consider arterial dissection in acute posterior circulation neurological symptoms preceded by severe new occipitocervical pain.",
+      "w": [
+        "An isolated anterior cerebral territory problem does not best explain this cluster of posterior fossa signs and new severe occipitocervical pain.",
+        "Alternobaric vertigo is linked to transient ambient pressure differences and should not explain persistent dysarthria and limb ataxia with severe neck pain.",
+        "Carotid body paraganglioma typically develops as a slowly growing neck mass rather than producing this abrupt posterior circulation ischemic syndrome."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Cervical Artery Dissection: A Review of the Epidemiology, Pathophysiology, Treatment, and Outcome. https://pmc.ncbi.nlm.nih.gov/articles/PMC4604565/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,1162 @@
+{
+  "batch_id": "draft-ent-expansion-larynx-head-emergency-20261230",
+  "subject": "ENT",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "ent-expansion-20261230-lary-001",
+      "s": "ENT",
+      "t": "Larynx and voice",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "MRI of a supraglottic squamous carcinoma confined to the larynx shows definite invasion of the pre-epiglottic fat. Both vocal folds remain mobile, and no tumor extends through cartilage. Which primary tumor category applies?",
+      "o": [
+        "T1",
+        "T2",
+        "T3",
+        "T4a"
+      ],
+      "a": 2,
+      "x": "Core concept: Laryngeal cancer T categories differ by subsite and are determined by both extent of anatomical involvement and functional features such as fixation.\nMechanism: The pre-epiglottic space is a deep fat-containing compartment that may harbor tumor spread beyond the superficial mucosal boundaries of a supraglottic lesion.\nWhy correct: Invasion of this space establishes T3 supraglottic disease even when vocal fold movement is preserved and there is no extralaryngeal extension.\nHigh-yield: Accurate interpretation of sectional imaging is essential because superficial endoscopy alone may underestimate deep laryngeal tumor extent.\nExam trap: Normal motion does not rule out T3 disease if a qualifying deep space or inner thyroid cortex is involved.\nRevision takeaway: Remember that supraglottic T3 criteria are alternatives: fixation is one criterion but does not need to accompany invasion of the pre-epiglottic space.",
+      "w": [
+        "T1 requires a lesion limited to one supraglottic subsite with normal mobility; definite deep pre-epiglottic space invasion exceeds that category.",
+        "T2 describes more extensive mucosal involvement without fixation, but it does not supersede a qualifying deep space invasion that establishes T3.",
+        "T4a requires more advanced local spread such as invasion through the outer thyroid cartilage or extension beyond the larynx, which is absent."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "National Cancer Institute PDQ: Laryngeal Cancer Treatment, AJCC 8th ed. primary T definitions https://www.ncbi.nlm.nih.gov/books/NBK65746/table/CDR0000062922__578/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-lary-002",
+      "s": "ENT",
+      "t": "Larynx and voice",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 12-mm glottic squamous cell carcinoma involves both true vocal folds through the anterior commissure. The folds have normal mobility, and no supraglottic or subglottic extension is present. What is the AJCC primary classification?",
+      "o": [
+        "T1b",
+        "T1a",
+        "T2",
+        "T3"
+      ],
+      "a": 0,
+      "x": "Core concept: Early glottic cancer staging considers whether one or both vocal folds are involved, whether mobility is normal, and whether adjacent subsites are affected.\nMechanism: The anterior commissure permits a glottic mucosal lesion to cross to the opposite vocal fold without necessarily invading deep laryngeal structures.\nWhy correct: Involvement of both true vocal folds with normal mobility and disease confined to the glottis is classified as T1b.\nHigh-yield: The greatest diameter alone is insufficient to distinguish T1a from T1b because their key distinction is unilateral versus bilateral fold involvement.\nExam trap: Anterior commissure involvement does not automatically upstage a lesion to T4 unless there is separately demonstrated qualifying advanced invasion.\nRevision takeaway: For an early glottic lesion, read the exact laterality and mobility findings before assigning the subcategory of T1.",
+      "w": [
+        "T1a denotes involvement of only one vocal fold with normal mobility, contrary to the bilateral mucosal involvement explicitly described here.",
+        "T2 would require supraglottic or subglottic extension or impaired vocal fold mobility, neither of which is present in this vignette.",
+        "T3 requires fixation or qualifying deep extension such as paraglottic involvement or inner thyroid cartilage invasion, not isolated anterior commissure crossing."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "National Cancer Institute PDQ: Laryngeal Cancer Treatment, AJCC 8th ed. primary T definitions https://www.ncbi.nlm.nih.gov/books/NBK65746/table/CDR0000062922__578/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-lary-003",
+      "s": "ENT",
+      "t": "Larynx and voice",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Following thoracic surgery, one vocal fold is immobile. An initial laryngeal examination cannot distinguish denervation from cricoarytenoid joint fixation. Which investigation can specifically evaluate whether voluntary motor recruitment is impaired?",
+      "o": [
+        "Flexible laryngoscopy with phonation alone",
+        "Videostroboscopy measurement of mucosal wave asymmetry",
+        "CT evaluation of cricoarytenoid joint anatomy",
+        "Laryngeal electromyography"
+      ],
+      "a": 3,
+      "x": "Core concept: Vocal fold immobility describes a physical finding, whereas vocal fold paralysis specifically implies dysfunction of the neural motor supply.\nMechanism: Laryngeal electromyography samples activity within intrinsic muscles and can detect abnormal motor unit recruitment or denervation rather than merely documenting absent movement.\nWhy correct: It can help distinguish neurogenic paralysis from mechanical causes such as arytenoid fixation or dislocation and provides information relevant to prognosis.\nHigh-yield: Endoscopic inspection remains necessary for identifying structural lesions and abnormal movement patterns, with electromyography offering complementary physiologic information when indicated.\nExam trap: Do not assume that every immobile fold seen on flexible laryngoscopy represents an injured recurrent laryngeal nerve.\nRevision takeaway: When the differential is a neural motor deficit versus a fixed mobile joint, electromyography tests the neural muscular component directly.",
+      "w": [
+        "Flexible laryngoscopy documents immobility and appearance but often cannot distinguish denervation from fixation when these look similar on endoscopic inspection.",
+        "Videostroboscopy assesses the vibratory behavior and closure of vocal folds but does not measure motor units or establish the cause of immobility.",
+        "CT may detect joint abnormalities or structural displacement, but anatomical imaging does not specifically test recruitment of intrinsic laryngeal motor units."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Clinical Practice Guideline: Management of Unilateral Vocal Fold Paralysis https://pmc.ncbi.nlm.nih.gov/articles/PMC7669319/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-lary-004",
+      "s": "ENT",
+      "t": "Larynx and voice",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with unexplained left unilateral vocal fold paralysis has no preceding neck or thoracic surgery. The laryngeal mucosa is normal. Which imaging coverage is most appropriate to assess a possible lesion along the left recurrent laryngeal nerve and vagus?",
+      "o": [
+        "Only the oral cavity and hard palate",
+        "From the skull base through the thoracic aortic arch region",
+        "Only the external ear and temporal bone",
+        "Only the segment of thyroid immediately adjacent to the vocal folds"
+      ],
+      "a": 1,
+      "x": "Core concept: Unexplained unilateral vocal fold paralysis can reflect a lesion anywhere along the ipsilateral vagus or recurrent laryngeal nerve pathway.\nMechanism: The left recurrent laryngeal nerve descends into the thorax and loops near the aortic arch before ascending toward the larynx.\nWhy correct: Imaging extending from the skull base through the aortic arch region evaluates the relevant left-sided neural course for occult structural pathology.\nHigh-yield: When no clear surgical cause is present, searching the full appropriate course is important rather than assuming a lesion within the visible larynx.\nExam trap: The analogous right-sided recurrent nerve has a different thoracic looping relationship, so coverage must account for the affected side.\nRevision takeaway: For unexplained vocal fold paralysis, think beyond the larynx itself and trace the full ipsilateral vagal and recurrent laryngeal pathways.",
+      "w": [
+        "Imaging only the oral cavity misses most of the vagus and recurrent laryngeal nerve course, including the left thoracic loop.",
+        "Temporal bone imaging would focus on auditory structures and would not adequately assess mediastinal lesions that may cause left recurrent nerve dysfunction.",
+        "Thyroid region imaging may identify local disease but omits proximal vagal and intrathoracic pathology, which are important in unexplained left-sided paralysis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Clinical Practice Guideline: Management of Unilateral Vocal Fold Paralysis https://pmc.ncbi.nlm.nih.gov/articles/PMC7669319/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-lary-005",
+      "s": "ENT",
+      "t": "Larynx and voice",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a laryngeal physiology experiment, selective stimulation of an intrinsic muscle produces outward rotation of the arytenoid vocal process and opens the rima glottidis. Which muscle is being activated?",
+      "o": [
+        "Posterior cricoarytenoid",
+        "Lateral cricoarytenoid",
+        "Thyroarytenoid",
+        "Transverse arytenoid"
+      ],
+      "a": 0,
+      "x": "Core concept: Intrinsic laryngeal muscles regulate glottic opening, closure and tension by producing specific movements of the arytenoid cartilages and vocal folds.\nMechanism: The posterior cricoarytenoid pulls the muscular process posteriorly and rotates the vocal process laterally, abducting the true vocal fold.\nWhy correct: This muscle is the principal and only intrinsic abductor of the true vocal folds, enabling glottic widening during inspiration.\nHigh-yield: Its bilateral dysfunction can critically impair inspiratory airflow despite relatively preserved ability to generate phonation by other muscle actions.\nExam trap: The lateral cricoarytenoid also acts on the arytenoid but rotates it in the opposite direction to achieve adduction.\nRevision takeaway: Remember that posterior cricoarytenoid equals abduction, while closure of the glottis involves the coordinated activity of several other intrinsic muscles.",
+      "w": [
+        "Lateral cricoarytenoid contraction produces arytenoid rotation toward adduction and therefore narrows rather than enlarges the membranous glottic gap during phonation.",
+        "Thyroarytenoid primarily adjusts vocal fold configuration and tension and assists adduction, rather than producing the characteristic lateral rotation responsible for abduction.",
+        "Transverse arytenoid approximates the arytenoid cartilages and helps close the posterior glottis, the opposite of the observed opening during stimulation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls: Anatomy, Head and Neck, Larynx Vocal Cords https://www.ncbi.nlm.nih.gov/books/NBK535342/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-lary-006",
+      "s": "ENT",
+      "t": "Larynx and voice",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient can approximate the anterior membranous vocal folds during phonation but has a persistent triangular posterior glottic gap. Which intrinsic laryngeal musculature normally contributes most directly to closure between the arytenoid cartilages?",
+      "o": [
+        "Cricothyroid",
+        "Posterior cricoarytenoid",
+        "Interarytenoid muscles",
+        "Thyroepiglottic fibers"
+      ],
+      "a": 2,
+      "x": "Core concept: Complete glottic closure involves both medial approximation of membranous vocal folds and closure of the cartilaginous portion between the arytenoids.\nMechanism: Interarytenoid muscle contraction draws the arytenoid cartilages toward one another and helps eliminate a posterior glottic gap during protective closure and phonation.\nWhy correct: The transverse and oblique arytenoid components are directly relevant to posterior glottic closure, unlike the sole abductor or primary pitch-adjusting muscle.\nHigh-yield: A persistent posterior gap may have functional or structural causes; this item isolates the anatomical muscle action rather than diagnosing an individual disorder.\nExam trap: The ability to adduct the anterior portions does not guarantee that the cartilaginous portion of the glottis will close completely.\nRevision takeaway: Separate closure of the posterior glottis by interarytenoid action from the membranous vocal fold adduction accomplished predominantly by other muscles.",
+      "w": [
+        "Cricothyroid tilts the laryngeal cartilages to elongate and tense the vocal folds, rather than directly approximating the arytenoid bodies posteriorly.",
+        "Posterior cricoarytenoid actively abducts the vocal folds, widening the glottic airway instead of closing the posterior gap during protective closure.",
+        "Thyroepiglottic fibers are involved with changes in laryngeal inlet configuration, but they are not the primary muscles approximating the arytenoid cartilages."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls: Anatomy, Head and Neck, Larynx Vocal Cords https://www.ncbi.nlm.nih.gov/books/NBK535342/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-lary-007",
+      "s": "ENT",
+      "t": "Larynx and voice",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A singer develops abrupt persistent dysphonia after a single forceful performance. Endoscopy shows a discrete unilateral pedunculated lesion on the vibrating margin with no matching contralateral lesion and no posterior contact ulcer. Which benign lesion is most likely?",
+      "o": [
+        "Paired phonotraumatic nodules",
+        "Arytenoid contact granuloma",
+        "Diffuse bilateral Reinke edema",
+        "Vocal fold polyp"
+      ],
+      "a": 3,
+      "x": "Core concept: Phonotraumatic benign vocal fold lesions differ in the distribution, location and manner in which they disrupt vibration of the true folds.\nMechanism: A localized injury may produce a focal edematous or hemorrhagic lesion within the superficial vibrating tissue, sometimes with a pedunculated appearance.\nWhy correct: A discrete unilateral lesion occurring after a forceful phonatory episode is more typical of a polyp than symmetric nodules or diffuse edema.\nHigh-yield: Persistent dysphonia requires visualization of the larynx, and selected lesions may require tissue assessment to exclude more concerning pathology.\nExam trap: A history of heavy voice use cannot by itself separate nodules from polyps; the focal unilateral morphology is the stronger clue.\nRevision takeaway: Associate classic paired anterior-mid junction nodules with repetitive phonotrauma and focal unilateral polyps with localized injury to the fold.",
+      "w": [
+        "Nodules typically develop as bilateral lesions at corresponding points of maximal collision; a solitary pedunculated lesion without a matching side is less typical.",
+        "Contact granulomas arise characteristically near the posterior vocal process, not as a discrete lesion in the vibrating membranous margin described here.",
+        "Reinke edema involves diffuse expansion of the superficial lamina propria, often affecting wider areas of both folds rather than one polypoid focus."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "MSD Manual Professional: Vocal Fold Polyps, Nodules, and Granulomas https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/laryngeal-disorders/vocal-fold-polyps-nodules-and-granulomas; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-lary-008",
+      "s": "ENT",
+      "t": "Larynx and voice",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A laryngectomy survivor chooses to learn a speech method without a surgically placed prosthesis or external sound generator. Short utterances are produced by releasing previously insufflated air from the upper esophagus. Which mode of rehabilitation is being used?",
+      "o": [
+        "Tracheoesophageal prosthetic speech",
+        "Esophageal speech",
+        "Electrolaryngeal speech",
+        "Conventional glottal phonation"
+      ],
+      "a": 1,
+      "x": "Core concept: Total laryngectomy removes the normal vocal fold sound source, so communication rehabilitation requires acquisition of an alternative source of acoustic vibration.\nMechanism: In esophageal speech, air is introduced into the esophagus and released, vibrating the pharyngoesophageal segment before articulation shapes the resulting sound.\nWhy correct: The described method does not require surgically created tracheoesophageal airflow or an external vibrating device, making esophageal speech the best answer.\nHigh-yield: The relatively small esophageal air reservoir can limit phrase length and loudness compared with methods using pulmonary airflow.\nExam trap: The sound-generating segment is shared with some prosthetic methods, but the distinguishing clue is how the driving air reaches that segment.\nRevision takeaway: Differentiate esophageal speech from tracheoesophageal speech by the source and route of air rather than confusing both with vocal fold vibration.",
+      "w": [
+        "Tracheoesophageal prosthetic speech directs pulmonary air through a surgically created tract and one-way prosthesis to drive pharyngoesophageal vibration, unlike the described method.",
+        "An electrolarynx provides externally generated mechanical vibration rather than relying on stored and released esophageal air as its primary source of sound.",
+        "Conventional glottal phonation requires intact vibrating true vocal folds, which have been removed during total laryngectomy and cannot generate the described speech."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ASHA Practice Portal: Communication After Total Laryngectomy https://www.asha.org/practice-portal/clinical-topics/head-and-neck-cancer/communication-after-total-laryngectomy/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-lary-009",
+      "s": "ENT",
+      "t": "Larynx and voice",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After a partial supraglottic laryngectomy, instrumental swallowing assessment demonstrates that a patient benefits from a specially coached forceful breath-hold maneuver that improves closure at the laryngeal entrance. Which named strategy most specifically aims to recruit enhanced supraglottic closure?",
+      "o": [
+        "Super-supraglottic swallow",
+        "Mendelsohn maneuver",
+        "Masako maneuver",
+        "Head rotation toward the stronger side"
+      ],
+      "a": 0,
+      "x": "Core concept: Swallowing rehabilitation uses compensatory maneuvers selected according to the patient's demonstrated physiological deficit and individual ability to perform them safely.\nMechanism: An effortful breath hold during the super-supraglottic swallow promotes enhanced closure at the laryngeal entrance, including anterior movement of arytenoid structures.\nWhy correct: The specified goal of augmented supraglottic airway protection distinguishes this maneuver from techniques primarily targeting hyolaryngeal elevation or pharyngeal clearance.\nHigh-yield: Such maneuvers should be selected and evaluated under specialist swallowing assessment rather than prescribed indiscriminately for every patient following laryngeal surgery.\nExam trap: The ordinary supraglottic breath hold and the more effortful super-supraglottic technique are related, but the latter is intended to augment entrance closure.\nRevision takeaway: Identify the physiologic target of each swallow maneuver instead of assuming all exercises correct the same underlying swallowing abnormality.",
+      "w": [
+        "Mendelsohn maneuver aims to prolong hyolaryngeal elevation and facilitate upper esophageal sphincter opening, not primarily enhance closure of the supraglottic entrance.",
+        "Masako tongue-hold exercise targets posterior pharyngeal wall and tongue base interaction; it is not the described effortful breath-hold airway protection maneuver.",
+        "Head rotation can redirect bolus flow in appropriately selected unilateral pharyngeal impairment, but it is not a forceful glottic closure maneuver."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ASHA Practice Portal: Adult Dysphagia https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-lary-010",
+      "s": "ENT",
+      "t": "Larynx and voice",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient recovering from laryngeal surgery has food residue associated with reduced duration of hyolaryngeal excursion and brief upper esophageal sphincter opening on videofluoroscopy. Which supervised maneuver specifically targets prolonged elevation during the swallow?",
+      "o": [
+        "Supraglottic swallow",
+        "Tongue-hold exercise",
+        "Alternating solids and liquids as the only intervention",
+        "Mendelsohn maneuver"
+      ],
+      "a": 3,
+      "x": "Core concept: Effective swallowing requires coordinated upward and forward hyolaryngeal excursion, which contributes to airway protection and opening of the upper esophageal sphincter.\nMechanism: The Mendelsohn maneuver involves voluntarily prolonging peak laryngeal elevation, thereby targeting the duration of hyolaryngeal excursion during swallowing.\nWhy correct: It is the relevant targeted maneuver for the described physiologic impairment, provided specialist assessment establishes that the patient can perform it safely.\nHigh-yield: Instrumental swallowing assessment helps evaluate whether these maneuvers actually improve bolus transit or airway safety in a particular patient.\nExam trap: A strategy improving airway closure may not correct reduced duration of sphincter opening, even when both problems occur in the same patient.\nRevision takeaway: Match prolonged hyolaryngeal elevation and upper esophageal sphincter opening to the Mendelsohn maneuver, distinct from breath holding before swallowing.",
+      "w": [
+        "The supraglottic swallow uses voluntary breath holding for airway protection and does not specifically target prolongation of peak laryngeal elevation.",
+        "Tongue-hold exercise primarily targets pharyngeal wall and tongue base function, not the duration of hyolaryngeal excursion and sphincter opening specified here.",
+        "Alternating food consistencies can be a compensatory strategy for some patients but does not specifically train prolonged elevation at the peak of swallowing."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ASHA Practice Portal: Adult Dysphagia https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-head-001",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A lateral oral tongue carcinoma measures 1.6 cm. The pathologist reports depth of invasion of 8 mm, no adjacent structure invasion, and negative regional nodes. Which primary T category applies under AJCC eighth-edition oral cavity staging?",
+      "o": [
+        "T1",
+        "Tis",
+        "T3",
+        "T2"
+      ],
+      "a": 3,
+      "x": "Core concept: Oral cavity carcinoma T staging incorporates both greatest tumor dimension and depth of invasion, allowing greater discrimination within apparently small surface lesions.\nMechanism: Depth of invasion measures infiltration below the reconstructed level of adjacent normal mucosal basement membrane rather than the overall thickness of the mass.\nWhy correct: A tumor not exceeding two centimeters with depth of invasion greater than five millimeters is classified as T2 when no other T-upstaging criterion applies.\nHigh-yield: Nodal status contributes to separate N staging and stage grouping, but does not alter the primary tumor category in this question.\nExam trap: Do not apply a size-only classification to oral cavity carcinoma because the depth criterion may upstage a small lesion despite negative nodes.\nRevision takeaway: For a lesion under two centimeters, actively check whether depth of invasion is above or below the five millimeter boundary.",
+      "w": [
+        "T1 requires diameter no greater than two centimeters and depth no greater than five millimeters; the latter criterion is exceeded here.",
+        "Carcinoma in situ has not invaded through the epithelial basement membrane, whereas an eight millimeter depth of invasion confirms invasive disease.",
+        "T3 criteria are not met by this small tumor with eight millimeters invasion and no qualifying large dimension or advanced local involvement."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "National Cancer Institute PDQ: Lip and Oral Cavity Cancer Treatment https://www.cancer.gov/types/head-and-neck/hp/adult/lip-mouth-treatment-pdq; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-head-002",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "The greatest diameter of a floor-of-mouth squamous cell carcinoma is 3.1 cm, with pathological depth of invasion 13 mm. There is no invasion of cortical bone, facial skin or adjacent deep spaces. Assign the primary T category.",
+      "o": [
+        "T2",
+        "T3",
+        "T4a",
+        "T4b"
+      ],
+      "a": 1,
+      "x": "Core concept: An oral cavity squamous carcinoma can receive a higher T classification when deep infiltration is present even if its greatest dimension is relatively modest.\nMechanism: For lesions measuring over two but no more than four centimeters, invasion exceeding ten millimeters is an important criterion defining T3.\nWhy correct: The reported tumor measures within this size interval and has depth greater than ten millimeters without qualifying adjacent structure invasion, establishing T3.\nHigh-yield: The depth measurement reflects invasive behavior and must not be substituted by tumor thickness, especially for ulcerated or exophytic lesions.\nExam trap: Neither deep infiltration beyond ten millimeters alone in every size group nor the clinical impression of a bulky lesion automatically establishes T4.\nRevision takeaway: Read tumor diameter, depth of invasion, and specific adjacent structure involvement together before categorizing an oral cavity primary.",
+      "w": [
+        "T2 would apply to a tumor in this diameter range only when its depth does not exceed ten millimeters, unlike the described pathology.",
+        "T4a includes certain advanced local structure involvement or size-depth combinations; a 3.1 cm lesion with the stated negative structural findings is T3.",
+        "T4b requires very advanced extension such as skull base or masticator space involvement or carotid encasement, which is specifically absent here."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "National Cancer Institute PDQ: Lip and Oral Cavity Cancer Treatment https://www.cancer.gov/types/head-and-neck/hp/adult/lip-mouth-treatment-pdq; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-head-003",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During surveillance of an oral white plaque, a new sharply demarcated red velvety focus develops at its margin on the ventrolateral tongue. It persists after removal of local irritants. Which feature most increases concern about an underlying high-grade dysplastic process?",
+      "o": [
+        "Development of the persistent red component in a previously white lesion",
+        "The absence of pain while chewing",
+        "The patient's ability to scrape away normal adjacent debris",
+        "Symmetry of normal sublingual papillae elsewhere"
+      ],
+      "a": 0,
+      "x": "Core concept: Oral potentially malignant disorders can appear as nonremovable white plaques, red velvety patches or mixed red and white lesions on mucosal surfaces.\nMechanism: A persistent unexplained red component may reflect epithelial abnormality with relatively little keratin covering underlying vascular tissue and is associated with higher malignant potential.\nWhy correct: The newly developed persistent erythroplakic focus is particularly concerning and warrants directed specialist examination and appropriate biopsy to assess the actual histology.\nHigh-yield: Clinical color changes alone cannot establish dysplasia grade, and apparently asymptomatic lesions can already contain clinically important pathology.\nExam trap: The lack of pain is not reassuring enough to disregard a red or mixed lesion in a higher-risk mucosal region.\nRevision takeaway: A red component in a persistent unexplained oral lesion should raise concern for dysplasia or carcinoma and trigger tissue evaluation.",
+      "w": [
+        "Many premalignant as well as malignant mucosal lesions are initially painless, so absence of chewing discomfort cannot establish a lower malignancy risk.",
+        "Removal of superficial debris from surrounding normal mucosa does not characterize the persistent abnormal red patch or its potential underlying epithelial atypia.",
+        "Normal symmetric sublingual papillae are unrelated to the development of the persistent focal red lesion and do not predict its histological severity."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls: Smokeless Tobacco Oral Pathology https://www.ncbi.nlm.nih.gov/books/NBK573058/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-head-004",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An elderly patient has a persisting indurated lateral tongue ulcer despite elimination of a sharp dental edge several weeks earlier. No active oral infection is identified. Which diagnostic step is necessary to establish whether malignant invasion is present?",
+      "o": [
+        "Repeat empirical antifungal treatment for six months",
+        "Consider the disappearance of surface pain diagnostic of benignity",
+        "Obtain a representative tissue biopsy for histopathology",
+        "Perform pure-tone audiometry before assessing the mucosa"
+      ],
+      "a": 2,
+      "x": "Core concept: A persistent oral ulcer with induration and failure to heal after correction of a plausible irritant requires evaluation for oral squamous malignancy.\nMechanism: Invasive carcinoma can infiltrate the subepithelial tissues, producing palpable firmness even when the mucosal surface appears to resemble a traumatic ulcer.\nWhy correct: Histopathologic examination of representative tissue is needed to establish or exclude malignant epithelial invasion and inform subsequent cancer staging if present.\nHigh-yield: Risk factors and clinical appearance guide suspicion, but the definitive diagnosis cannot be made from symptoms or visual inspection alone.\nExam trap: An apparent mechanical explanation does not exclude malignancy when the lesion persists despite correction of that suspected cause.\nRevision takeaway: For a suspicious nonhealing indurated oral lesion, prioritize tissue diagnosis rather than repeated unverified empiric treatment or indefinite observation.",
+      "w": [
+        "Antifungal therapy is not a substitute for evaluating a suspicious persistent indurated ulcer when there is no evidence of active fungal infection.",
+        "Pain may vary independently of tumor infiltration, so improvement in discomfort does not provide a histologic diagnosis or exclude underlying malignancy.",
+        "Audiometry assesses auditory thresholds and cannot determine whether an oral mucosal ulcer contains invading malignant squamous epithelial cells on histological assessment."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "MSD Manual Professional: Oral Squamous Cell Carcinoma https://www.msdmanuals.com/professional/oncology/tumors-of-the-head-and-neck/oral-squamous-cell-carcinoma; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-head-005",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient develops several small nodules in a previous parotid surgical bed years after a benign mixed tumor was removed by simple enucleation. Which microscopic feature of the original lesion most plausibly explains this pattern?",
+      "o": [
+        "A true capsule with no tissue extensions",
+        "Pseudocapsular defects and microscopic extensions beyond the apparent tumor margin",
+        "A mandatory circulating leukemic component",
+        "Early hematogenous metastasis inherent in all benign mixed tumors"
+      ],
+      "a": 1,
+      "x": "Core concept: Pleomorphic adenoma is a benign salivary neoplasm with epithelial and myoepithelial components and distinctive heterogeneous stromal differentiation.\nMechanism: Its apparent fibrous pseudocapsule may be incomplete, with tumor pseudopodia or satellite foci extending beyond the grossly visible boundary.\nWhy correct: Simple enucleation can leave microscopic tumor behind or disrupt the lesion, resulting in recurrent often multinodular disease within the surgical bed.\nHigh-yield: Adequate surgical clearance must account for this microscopic behavior while preserving uninvolved facial nerve structures when feasible.\nExam trap: The term benign indicates histological behavior but does not imply that the tumor can always be shelled out without recurrence.\nRevision takeaway: Remember the relationship between an incomplete pseudocapsule, microscopic projections, inadequate removal and multifocal recurrence of pleomorphic adenoma.",
+      "w": [
+        "A completely intact true capsule without extensions would not explain residual microscopic tissue outside the apparent mass after simple enucleation.",
+        "A circulating leukemic component is unrelated to the local recurrence mechanism of a benign epithelial and myoepithelial salivary gland neoplasm.",
+        "Hematogenous spread is not an inherent feature of every ordinary benign pleomorphic adenoma; localized recurrence after inadequate excision has another explanation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls: Pleomorphic Adenoma https://www.ncbi.nlm.nih.gov/books/NBK430829/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-head-006",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A painless palatal minor salivary gland lesion contains cystic spaces lined by variable mixtures of mucous, squamoid and intermediate epithelial cells. The lesional component is malignant on histology. Which tumor fits this combined cellular composition?",
+      "o": [
+        "Pleomorphic adenoma",
+        "Adenoid cystic carcinoma",
+        "Warthin tumor",
+        "Mucoepidermoid carcinoma"
+      ],
+      "a": 3,
+      "x": "Core concept: Mucoepidermoid carcinoma is a malignant salivary epithelial tumor that may arise in both major and minor salivary glands.\nMechanism: Variable mixtures of mucin-producing cells, epidermoid cells and intermediate cells create solid and cystic patterns of differing proportions and histologic grades.\nWhy correct: The specific combination of the three cell populations in a malignant salivary lesion is characteristic of mucoepidermoid carcinoma.\nHigh-yield: Lower-grade tumors may have a prominent cystic component, whereas more aggressive lesions often contain greater solid areas and other adverse histological features.\nExam trap: Cystic architecture alone is not diagnostic of a benign lesion because malignant salivary neoplasms may display substantial cyst formation.\nRevision takeaway: Identify the mucous, epidermoid and intermediate cell triad when distinguishing mucoepidermoid carcinoma from alternative salivary gland histologies.",
+      "w": [
+        "Pleomorphic adenoma has epithelial and myoepithelial components often associated with chondromyxoid stroma, not the characteristic malignant three-cell composition described here.",
+        "Adenoid cystic carcinoma typically shows tubular, cribriform or solid architecture with basaloid cells and may demonstrate prominent perineural invasion.",
+        "Warthin tumor consists of oncocytic epithelial formations associated with lymphoid stroma and does not characteristically contain the described malignant three-cell mixture."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "NCI PDQ: Salivary Gland Cancer Treatment https://www.ncbi.nlm.nih.gov/books/NBK65952/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-head-007",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child has a recurrent midline neck cyst centered near the hyoid after a previous simple cyst removal. A tract remnant is suspected. Which structure is classically included with the cyst and tract during definitive Sistrunk treatment?",
+      "o": [
+        "Central portion of the hyoid bone",
+        "Entire cricoid cartilage",
+        "Ipsilateral thyroid lobe in every case",
+        "Both submandibular glands"
+      ],
+      "a": 0,
+      "x": "Core concept: Thyroglossal duct cysts arise along the developmental descent pathway of thyroid tissue from the tongue base into the anterior neck.\nMechanism: The persistent tract has a close and sometimes branching relationship with the hyoid bone, making removal of only the visible cyst prone to recurrence.\nWhy correct: The Sistrunk operation includes the cyst, associated tract or central suprahyoid tissue, and central segment of the hyoid bone to improve clearance.\nHigh-yield: Normal functioning thyroid tissue should be established before definitive elective surgery, and associated infection is addressed appropriately.\nExam trap: Do not confuse the hyoid with laryngeal framework cartilages; removing the incorrect structure can result in major functional injury.\nRevision takeaway: A thyroglossal cyst recurrent after simple excision illustrates why removal of the hyoid-related tract segment is central to the definitive procedure.",
+      "w": [
+        "The cricoid cartilage supports the airway and is not the embryologic tract landmark excised during a standard Sistrunk procedure for this cyst.",
+        "Routine removal of an ipsilateral thyroid lobe is not part of the standard Sistrunk procedure for an uncomplicated thyroglossal duct cyst.",
+        "The submandibular glands are situated laterally and have no necessary connection to the persistent midline thyroid descent tract being excised."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls: Thyroglossal Duct Cyst https://www.ncbi.nlm.nih.gov/books/NBK519057/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-head-008",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child has a midline neck swelling moving upward with swallowing and tongue protrusion. Ultrasonography confirms a likely thyroglossal duct cyst but fails to visualize normal thyroid tissue in its expected lower neck position. What must be clarified before excision?",
+      "o": [
+        "Whether there is a communicating cutaneous fistula that must be excised",
+        "Whether the lesion is arising below or above the hyoid",
+        "Whether the suspected lesion contains the patient's only functioning thyroid tissue",
+        "Whether infection must be treated before elective surgery"
+      ],
+      "a": 2,
+      "x": "Core concept: Thyroglossal duct anomalies may contain ectopic thyroid tissue because they originate from the developmental pathway followed during thyroid descent.\nMechanism: Failure to demonstrate orthotopic thyroid tissue raises concern that thyroid tissue within the anomalous tract or another ectopic location may be functionally essential.\nWhy correct: Additional thyroid assessment, with appropriate biochemical and imaging evaluation, is indicated before removing tissue that may represent the patient's sole functioning thyroid.\nHigh-yield: The usual diagnostic and operative pathway changes when a normally positioned gland is absent or uncertain rather than clearly present on assessment.\nExam trap: The classic movement of the lesion with tongue protrusion supports its tract relationship but does not establish the location of functioning thyroid tissue.\nRevision takeaway: Confirm that functioning thyroid tissue has been properly identified before removing a suspected thyroglossal lesion, particularly when routine imaging fails to show it.",
+      "w": [
+        "A communicating fistula may affect surgical planning but does not address the possibility of removing the only functioning thyroid tissue.",
+        "Location relative to the hyoid helps characterize the tract and guide excision, not establish the presence of other functional thyroid tissue.",
+        "Active infection is important before elective surgery but cannot explain or resolve the critical finding of absent normally positioned thyroid tissue."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls: Thyroglossal Duct Cyst https://www.ncbi.nlm.nih.gov/books/NBK519057/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-head-009",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A young adult has gradually progressive dysphagia and a midline vascular-appearing mass at the tongue base. Ultrasound fails to demonstrate a normal cervical thyroid gland. Which investigation most directly evaluates whether the tongue-base lesion represents functioning ectopic thyroid?",
+      "o": [
+        "Contrast enhanced neck CT alone",
+        "Thyroid radionuclide scintigraphy",
+        "Fine needle aspirate from the mass without functional assessment",
+        "Serum thyroid function testing alone"
+      ],
+      "a": 1,
+      "x": "Core concept: Ectopic thyroid tissue can occur at the tongue base when embryonic thyroid descent fails, and it may be the only functioning thyroid tissue.\nMechanism: A radionuclide taken up by functioning thyroid cells permits visualization of functional thyroid tissue independently of its abnormal anatomical location.\nWhy correct: Scintigraphy can demonstrate activity at the tongue base and assess whether additional functioning tissue is present in the expected cervical region.\nHigh-yield: A vascular-appearing tongue-base mass should be investigated appropriately before invasive tissue procedures because bleeding and loss of function are potential concerns.\nExam trap: An empty thyroid bed on ultrasound increases suspicion but cannot independently demonstrate that the oral mass actively traps thyroid radiotracer.\nRevision takeaway: Connect a midline tongue-base mass plus an absent cervical thyroid gland with lingual thyroid and functional thyroid imaging.",
+      "w": [
+        "Contrast CT can characterize anatomy and extent but does not directly demonstrate tracer uptake and the distribution of functioning thyroid tissue.",
+        "Cytology may identify thyroid cells but cannot establish the distribution of functioning tissue; a vascular lingual lesion also requires careful procedural planning.",
+        "Thyroid function tests indicate systemic endocrine function but do not establish which anatomical tissue produces thyroid hormones or where it is situated."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Lingual thyroid https://pmc.ncbi.nlm.nih.gov/articles/PMC4555932/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-head-010",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After a submandibular operation, a patient has asymmetric depression of the lower lip when showing the lower teeth. Forehead wrinkling, eye closure and sensation of the chin remain intact. Which neural branch is most likely affected?",
+      "o": [
+        "Mental nerve",
+        "Temporal branch of facial nerve",
+        "Lingual nerve",
+        "Marginal mandibular branch of facial nerve"
+      ],
+      "a": 3,
+      "x": "Core concept: Facial nerve branches provide regional motor innervation to the muscles of facial expression, with partially variable branching patterns in the lower face.\nMechanism: The marginal mandibular branch travels near the inferior mandibular margin and supplies important lower lip depressor muscles, making it vulnerable during nearby surgery.\nWhy correct: Selective lower lip weakness with preserved upper facial movement and intact cutaneous chin sensation points to an affected marginal mandibular motor branch.\nHigh-yield: The sensory mental nerve has a different distribution and function despite its proximity to some lower facial structures.\nExam trap: A regional postoperative facial motor deficit must be localized to the affected movement rather than assumed to represent complete facial nerve palsy.\nRevision takeaway: After surgery near the submandibular region, associate isolated lower lip depression weakness with marginal mandibular branch dysfunction.",
+      "w": [
+        "Mental nerve injury impairs sensation of the lower lip or chin but does not directly paralyze the lower lip facial expression muscles.",
+        "The temporal branch primarily contributes to upper facial movements, so its dysfunction would not selectively explain preserved forehead movement with lower lip weakness.",
+        "Lingual nerve injury affects general sensation of the anterior tongue and associated fibers but does not supply the lower lip depressor muscles."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls: Facial Nerve Trauma https://www.ncbi.nlm.nih.gov/books/NBK553095/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-emer-001",
+      "s": "ENT",
+      "t": "ENT emergencies and instruments",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During a supervised communication assessment with a tracheostomized patient, a conventional one-way speaking valve is considered. The patient still requires fully inflated cuff ventilation and cannot tolerate cuff deflation. What is the decisive contraindication to attaching this valve?",
+      "o": [
+        "Inspired gas would be unable to enter the tracheostomy tube",
+        "The valve would prevent vocal fold adduction by direct mechanical contact",
+        "Expired gas cannot exit adequately because the valve closes and the cuff obstructs the alternate route",
+        "The valve would stimulate the cochlear nerve and cause tinnitus"
+      ],
+      "a": 2,
+      "x": "Core concept: A conventional tracheostomy speaking valve permits inspiration through the tube but closes during expiration, redirecting exhaled air through the upper airway.\nMechanism: When the cuff remains inflated, the surrounding tracheal passage is sealed and expiration cannot escape around the tube through the upper airway.\nWhy correct: Attaching a one-way valve in these circumstances risks trapped gas and life-threatening inability to exhale, so the proposed use is contraindicated.\nHigh-yield: Safe valve assessment requires adequate upper airway patency, cuff deflation where applicable, respiratory tolerance and trained multidisciplinary supervision.\nExam trap: A valve that appears to allow inhalation normally can still create a severe emergency if its expiratory route is obstructed.\nRevision takeaway: For speaking valves, consider both directions of airflow and remember the danger of occluding expiration with an inflated tracheostomy cuff.",
+      "w": [
+        "A conventional speaking valve opens for inspiration through the tube; the central danger in this scenario instead concerns the blocked expiratory route.",
+        "The valve is attached to the tracheostomy and does not physically touch or prevent adduction of the patient's true vocal folds.",
+        "The cochlear nerve mediates hearing and is not the structure involved in expiratory airflow obstruction caused by an inflated tracheostomy cuff."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "National Tracheostomy Safety Project: One-way valves and ventilators https://tracheostomy.org.uk/healthcare-staff/vocalisation/one-way-valves-and-ventilators; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-emer-002",
+      "s": "ENT",
+      "t": "ENT emergencies and instruments",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A newly tracheostomized patient develops increasingly tenacious secretions and recurrent crusting despite adequate systemic hydration. Which physiological function has been bypassed by the new respiratory route?",
+      "o": [
+        "Upper airway warming, humidifying and filtering of inspired air",
+        "Alveolar carbon dioxide diffusion across the pulmonary membrane",
+        "Central chemoreceptor response to arterial carbon dioxide",
+        "Oxygen binding to hemoglobin within erythrocytes"
+      ],
+      "a": 0,
+      "x": "Core concept: During normal breathing the nose and conducting upper airway condition inspired air by warming, filtering and adding moisture before it enters lower airways.\nMechanism: A tracheostomy bypasses much of this conditioning pathway, exposing lower airway mucosa to relatively cold and dry gas if humidification is inadequate.\nWhy correct: Impaired humidification promotes thick viscous secretions, crust formation and impaired mucociliary clearance, accounting for the clinical pattern.\nHigh-yield: Appropriate humidification is a fundamental part of tracheostomy care because retained secretions may obstruct the tube even with adequate systemic fluid intake.\nExam trap: Do not assume that systemic hydration alone replaces the humidifying function of the nasal and upper airway mucosal surfaces.\nRevision takeaway: Remember the association between bypassed upper airway conditioning, thickened secretions and the need for appropriate tracheostomy humidification.",
+      "w": [
+        "Alveolar carbon dioxide transfer continues through the pulmonary gas exchange surface and is not the upper airway conditioning function lost by tracheostomy.",
+        "Central chemoreceptors still respond to carbon dioxide related changes; the bypassed upper airway does not directly account for loss of this central mechanism.",
+        "Hemoglobin oxygen binding remains a property of red blood cells and is not normally performed by mucosa bypassed during tracheostomy breathing."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "National Tracheostomy Safety Project: Humidification https://tracheostomy.org.uk/healthcare-staff/basic-care/humidification; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-emer-003",
+      "s": "ENT",
+      "t": "ENT emergencies and instruments",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During flexible endoscopic evaluation of swallowing, the camera briefly loses its view at the exact moment of pharyngeal contraction, then reveals colored liquid below the vocal folds once the view returns. What is the important technical limitation illustrated?",
+      "o": [
+        "The instrument cannot visualize the larynx at any stage",
+        "Transient white-out prevents direct continuous visualization at the moment of the swallow",
+        "Color contrast cannot be used during any endoscopic swallowing evaluation",
+        "Endoscopy directly measures esophageal sphincter pressure instead of airway entry"
+      ],
+      "a": 1,
+      "x": "Core concept: Flexible endoscopic evaluation of swallowing visualizes pharyngeal and laryngeal structures, secretions, and material before and after the pharyngeal swallow.\nMechanism: During swallowing, pharyngeal tissue approximation and reflected light may momentarily obscure the endoscopic view, creating the characteristic white-out interval.\nWhy correct: The clinician may identify material below the vocal folds after this interval, but the precise instant of its passage may not have been observed directly.\nHigh-yield: Videofluoroscopic assessment can provide complementary information about dynamic bolus movement when the timing or mechanism cannot be fully assessed endoscopically.\nExam trap: White-out is an expected limitation of the technique and not in itself proof of aspiration or instrument malfunction.\nRevision takeaway: Remember what FEES can assess before and after the swallow and why the brief white-out limits continuous visualization during pharyngeal closure.",
+      "w": [
+        "FEES provides valuable visualization of the laryngeal structures before and after swallowing, so it is not globally unable to visualize the larynx.",
+        "Appropriate food coloring may aid identification of material during FEES; it is not the inherent explanation for the briefly obscured image.",
+        "The procedure uses a flexible endoscope for visualization and does not directly provide manometric measurement of upper esophageal sphincter pressure."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ASHA: Flexible Endoscopic Evaluation of Swallowing https://www.asha.org/practice-portal/resources/flexible-endoscopic-evaluation-of-swallowing/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-emer-004",
+      "s": "ENT",
+      "t": "ENT emergencies and instruments",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with dysphagia needs bedside repeated assessment of secretion pooling, laryngeal penetration and fatigue over a prolonged meal. Transport to radiology is difficult. Which instrumental technique is particularly suited to these specific assessment needs?",
+      "o": [
+        "Videofluoroscopic swallowing study",
+        "Modified static barium esophagram",
+        "Standard rigid esophagoscopy under general anesthesia",
+        "Flexible endoscopic evaluation of swallowing"
+      ],
+      "a": 3,
+      "x": "Core concept: Instrumental swallowing assessments offer complementary information, and the best technique depends on the clinical question, patient tolerance and logistical constraints.\nMechanism: A flexible transnasal endoscope can repeatedly visualize the pharynx and larynx without fluoroscopic radiation, allowing bedside assessment of secretions and swallowing behavior.\nWhy correct: FEES is particularly useful for assessing secretion management, penetration or aspiration evidence, and changes with repeated swallows when transport is impractical.\nHigh-yield: Its limitations include white-out during pharyngeal swallowing and inability to directly visualize oral and esophageal bolus phases.\nExam trap: Do not assume that the absence of ionizing radiation makes FEES superior for every question; bolus transit in other phases may require alternative imaging.\nRevision takeaway: Select FEES when direct pharyngeal and laryngeal visualization, secretion assessment and repeated bedside observations are particularly valuable.",
+      "w": [
+        "Videofluoroscopy dynamically assesses oral and pharyngeal swallowing but requires imaging facilities and radiation, making repeated prolonged bedside meal assessment less suitable.",
+        "A conventional esophagram focuses on the esophageal lumen and transit rather than repeated direct laryngeal assessment of secretions and swallowing fatigue.",
+        "Rigid esophagoscopy is invasive and assesses esophageal pathology rather than supplying a practical repeated bedside observation of swallowing physiology during eating."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ASHA: Flexible Endoscopic Evaluation of Swallowing https://www.asha.org/practice-portal/resources/flexible-endoscopic-evaluation-of-swallowing/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-emer-005",
+      "s": "ENT",
+      "t": "ENT emergencies and instruments",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with a lower molar infection develops bilateral firm submandibular swelling, elevation of the tongue and progressive swallowing difficulty. Which potential complication of the floor-of-mouth process takes priority over determining the exact causative bacterial species?",
+      "o": [
+        "Rapid compromise of the upper airway",
+        "Acute rupture of the tympanic membrane",
+        "Complete bilateral facial nerve paralysis",
+        "Isolated conductive hearing loss from an ear canal obstruction"
+      ],
+      "a": 0,
+      "x": "Core concept: Ludwig angina is a rapidly progressive infection of the submandibular and related floor-of-mouth spaces, frequently arising from an odontogenic source.\nMechanism: Brawny tissue edema and inflammatory induration elevate and displace the tongue, with possible additional edema of adjacent upper airway structures.\nWhy correct: These anatomical changes can critically compromise the airway, so prompt assessment and coordinated airway planning take priority alongside infection management.\nHigh-yield: Imaging and microbiological investigation may help characterize the source but should not delay immediate management when airway compromise is evolving.\nExam trap: A lack of discrete fluctuant abscess does not exclude a dangerous infection because extensive cellulitic swelling itself can cause obstruction.\nRevision takeaway: Link bilateral boardlike floor-of-mouth swelling and tongue elevation after dental infection to the risk of rapidly progressive upper airway obstruction.",
+      "w": [
+        "Tympanic membrane rupture involves the middle ear or external trauma and is not the major immediate danger of bilateral submandibular infection.",
+        "The facial nerve supplies facial expression muscles, but bilateral complete facial paralysis does not account for the dangerous tongue displacement and floor swelling.",
+        "External ear canal obstruction causes conductive impairment and is unrelated to the rapidly evolving threat from this deep floor-of-mouth infection."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "MSD Manual Professional: Submandibular Space Infection https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/submandibular-space-infection; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-emer-006",
+      "s": "ENT",
+      "t": "ENT emergencies and instruments",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A stable child with fever, neck stiffness and posterior pharyngeal fullness has equivocal lateral neck imaging. The clinical team needs to distinguish a retropharyngeal abscess from inflammatory edema and map its extension. Which modality is most appropriate for that question?",
+      "o": [
+        "Routine tympanometry",
+        "Unenhanced skull radiography alone",
+        "Contrast-enhanced neck CT",
+        "Spirometry with a bronchodilator challenge"
+      ],
+      "a": 2,
+      "x": "Core concept: Retropharyngeal infection can produce deep posterior pharyngeal swelling, while the differentiation between cellulitis and a localized collection may require cross-sectional imaging.\nMechanism: CT with intravenous contrast can depict fluid collections, enhancement patterns and relationships to surrounding structures, helping assess the extent of infection.\nWhy correct: In the stated stable patient, contrast-enhanced neck CT is an appropriate next investigation when the initial radiographic assessment is indeterminate.\nHigh-yield: Airway status must be evaluated before transport or imaging because severe retropharyngeal infection may lead to upper airway obstruction.\nExam trap: A widened prevertebral soft tissue shadow alone cannot reliably establish that a drainable collection exists, especially when technique or positioning is suboptimal.\nRevision takeaway: When clinical stability permits, cross-sectional imaging can clarify whether a deep neck infection is a collection or diffuse inflammatory process.",
+      "w": [
+        "Tympanometry evaluates middle ear pressure and mobility, not the presence or anatomical extension of a deep posterior pharyngeal space collection.",
+        "Unenhanced skull radiography alone provides inadequate soft tissue characterization for distinguishing a retropharyngeal abscess from inflammatory edema and assessing its extent.",
+        "Bronchodilator spirometry evaluates airflow reversibility in appropriate respiratory disease settings and does not anatomically localize a presumed retropharyngeal infection."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "MSD Manual Professional: Retropharyngeal Abscess https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/retropharyngeal-abscess; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-emer-007",
+      "s": "ENT",
+      "t": "ENT emergencies and instruments",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An alert adult abruptly develops coughing while eating but can still speak clearly between effective forceful coughs and has adequate air movement. Which current basic life support principle best fits this stage of foreign body airway obstruction?",
+      "o": [
+        "Perform a blind finger sweep immediately regardless of visible material",
+        "Encourage continued effective coughing with close observation for deterioration",
+        "Begin chest compressions despite continued responsiveness and effective coughing",
+        "Prevent further coughing by asking the patient to hold their breath"
+      ],
+      "a": 1,
+      "x": "Core concept: Foreign body airway obstruction varies in severity and the presence of effective coughing or speech indicates that some airflow remains available.\nMechanism: An effective cough generates positive expiratory pressure that can help clear obstructing material without unnecessary interruption of the protective response.\nWhy correct: Current adult basic life support recommendations support allowing effective coughing during mild obstruction while observing closely for signs of severe obstruction.\nHigh-yield: If coughing becomes ineffective or the person cannot speak or breathe adequately, the approach changes to emergency management for severe obstruction.\nExam trap: Distinguish partial obstruction with effective cough from severe obstruction rather than applying every rescue maneuver to anyone who coughs after eating.\nRevision takeaway: An effective cough is an important protective airway mechanism, and deterioration in airflow or responsiveness requires prompt recognition and escalation.",
+      "w": [
+        "Blind finger sweeps can push an object farther into the airway and are not appropriate when no accessible object is visible.",
+        "Chest compressions are used in the appropriate unresponsive resuscitation context rather than initiating them in this alert patient with effective air movement.",
+        "Suppressing cough removes a potentially effective mechanism for foreign body clearance without addressing the underlying obstruction or allowing deterioration monitoring."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "American Heart Association Adult Basic Life Support 2025 https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-emer-008",
+      "s": "ENT",
+      "t": "ENT emergencies and instruments",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A first-aid training examination based on the 2025 AHA adult basic life support guidance describes an alert adult of ordinary body habitus with severe choking, inability to speak and ineffective cough. Emergency response has been activated. Which initial sequence matches this guideline?",
+      "o": [
+        "Encourage oral water intake and observe for ten minutes",
+        "Use abdominal thrusts only, without any preceding back blows, for every case",
+        "Perform repeated blind oral finger sweeps until the object is found",
+        "Alternate sets of five back blows followed by five abdominal thrusts while severe obstruction persists and responsiveness is maintained"
+      ],
+      "a": 3,
+      "x": "Core concept: Severe foreign body airway obstruction requires immediate emergency response because air exchange is inadequate and the patient can rapidly become unresponsive.\nMechanism: Current AHA adult guidance recommends alternating back blows and abdominal thrusts as methods intended to create forces that help dislodge obstructing material.\nWhy correct: The sequence of five back blows followed by five abdominal thrusts applies to the specified responsive adult without special modifications described in the scenario.\nHigh-yield: If the patient becomes unresponsive, the resuscitation approach changes; pregnancy or inability to encircle the abdomen can also require modified interventions.\nExam trap: Do not assume the older commonly taught single-maneuver sequence precisely matches the explicitly stated newer guideline.\nRevision takeaway: Current examination questions specifying a guideline year require attention to updated management sequences and the distinction between responsive and unresponsive choking.",
+      "w": [
+        "Oral water cannot reliably relieve severe airway obstruction and may delay the necessary emergency response when speaking and effective coughing are absent.",
+        "Abdominal thrusts remain part of the current recommended sequence, but this answer omits the preceding alternating back blows specified in the guideline.",
+        "Blind finger sweeps risk further lodging the obstruction and are not recommended as a routine means of clearing an invisible foreign body."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "American Heart Association Adult Basic Life Support 2025 https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-emer-009",
+      "s": "ENT",
+      "t": "ENT emergencies and instruments",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "After witnessed choking on a nut, a toddler develops persistent unilateral wheeze. Expiratory radiography shows the affected lung remains relatively hyperinflated compared with the opposite lung. Which mechanism best explains the asymmetric film?",
+      "o": [
+        "Partial bronchial obstruction with a check-valve pattern of air trapping",
+        "Complete lobar bronchial obstruction with immediate total lung re-expansion",
+        "Diffuse bilateral bronchospasm as the exclusive mechanism",
+        "Primary blockage of both pulmonary arteries"
+      ],
+      "a": 0,
+      "x": "Core concept: A bronchial foreign body can produce different radiographic patterns depending on whether obstruction is partial, complete, or allows asymmetric airflow through the narrowed passage.\nMechanism: A check-valve effect permits air to enter during inspiration but restricts its exit during expiration, resulting in localized excess retained lung volume.\nWhy correct: The combination of witnessed choking, localized wheeze and unilateral expiratory hyperinflation indicates focal airway obstruction with air trapping rather than generalized disease.\nHigh-yield: Some aspirated objects are radiolucent, so indirect radiographic evidence and clinical history may be more informative than seeing the object itself.\nExam trap: Complete obstruction with distal absorption of trapped gas may instead produce atelectasis, which represents a different physiological mechanism.\nRevision takeaway: Associate localized hyperinflation during expiration with partially obstructed expiratory outflow and consider an aspirated bronchial foreign body after sudden choking.",
+      "w": [
+        "Complete bronchial blockage may eventually lead to distal gas absorption and atelectasis rather than the persistent unilateral check-valve hyperinflation described in this question.",
+        "Diffuse bronchospasm may create bilateral hyperinflation, but the abrupt choking event and asymmetric findings point more specifically to localized obstruction.",
+        "Pulmonary arterial obstruction affects perfusion rather than directly acting as a one-way valve that allows inspiratory airflow but traps gas during expiration."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "MSD Manual Professional: Wheezing and Asthma in Infants and Young Children https://www.msdmanuals.com/professional/pediatrics/respiratory-disorders-in-young-children/wheezing-and-asthma-in-infants-and-young-children; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-emer-010",
+      "s": "ENT",
+      "t": "ENT emergencies and instruments",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with recurrent solid food impactions undergoes urgent endoscopy for a current obstruction. Following removal, concentric rings and linear furrows are seen in the esophageal mucosa. Which underlying diagnosis should be specifically investigated with appropriate histological sampling?",
+      "o": [
+        "Achalasia established solely by the presence of visual rings",
+        "Acute epiglottitis",
+        "Eosinophilic esophagitis",
+        "Isolated vocal fold paresis"
+      ],
+      "a": 2,
+      "x": "Core concept: Repeated food bolus impactions suggest an underlying abnormality that should be investigated after treating the acute obstructive episode.\nMechanism: Eosinophilic esophagitis involves chronic immune-mediated esophageal inflammation that can produce remodeling, narrowing, rings and furrows, increasing the risk of solid food impaction.\nWhy correct: The recurrent history and characteristic endoscopic features warrant esophageal biopsy assessment for eosinophilic inflammation rather than making a diagnosis from appearance alone.\nHigh-yield: Other structural causes of dysphagia remain possible, and evaluation should correlate patient history, endoscopy and histologic findings.\nExam trap: The affected swallowing phase is esophageal, and removal of the immediate bolus does not eliminate the need to investigate recurrent impaction.\nRevision takeaway: In repeated solid food obstruction with rings or furrows, specifically consider eosinophilic esophagitis and confirm through appropriate diagnostic evaluation.",
+      "w": [
+        "Achalasia is a motility disorder characterized by impaired lower esophageal sphincter relaxation and altered peristalsis; rings alone cannot establish it.",
+        "Acute epiglottitis affects the supraglottic airway and may impair swallowing, but does not produce recurrent esophageal rings and linear mucosal furrows.",
+        "Isolated vocal fold paresis can cause dysphonia and impaired airway protection but does not explain repeated solid esophageal impaction with mucosal remodeling."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "ACG 2025 Eosinophilic Esophagitis Guideline https://webfiles.gi.org/links/committees/DigitalCommsAndPubs/ACG-EOE-Guidelines-Highlights-2025.pdf; MSD Manual Professional: Esophageal Foreign Bodies https://www.msdmanuals.com/professional/gastrointestinal-disorders/bezoars-and-foreign-bodies/esophageal-foreign-bodies; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-lary-011",
+      "s": "ENT",
+      "t": "Larynx and voice",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with T1aN0M0 glottic squamous carcinoma has normal vocal fold mobility. Tumor board members discuss endoscopic laser excision and definitive radiotherapy. Which general oncologic principle is best supported for this appropriately selected early lesion?",
+      "o": [
+        "Concurrent chemoradiotherapy is required for every T1 glottic primary",
+        "Total laryngectomy is mandatory even when function and local extent favor preservation",
+        "Single-modality definitive surgery or radiation is generally appropriate, with selection individualized",
+        "Observation alone is equivalent to definitive cancer treatment while symptoms remain mild"
+      ],
+      "a": 2,
+      "x": "Core concept: Early stage glottic squamous carcinoma can often be treated using one definitive local modality while seeking to preserve useful laryngeal function.\nMechanism: Endoscopic resection removes the localized lesion, whereas definitive radiotherapy treats the malignant tissue without primary surgical excision.\nWhy correct: Both approaches are established options for properly selected early glottic cancers, and treatment selection involves oncologic, functional and patient-specific considerations.\nHigh-yield: Routine combined treatment may increase treatment-related morbidity without being necessary when adequate control is achievable with a carefully chosen single modality.\nExam trap: Do not extrapolate the management of bulky advanced tumors to every small lesion confined to the glottis with preserved function.\nRevision takeaway: For early glottic carcinoma, remember that definitive radiotherapy and transoral surgery can both be appropriate alternatives rather than automatic combined treatment.",
+      "w": [
+        "Concurrent chemoradiotherapy is used in selected more advanced disease settings and is not mandatory for every early T1 glottic squamous carcinoma.",
+        "A small early tumor with normal mobility does not inherently require removal of the entire larynx when appropriate organ-preserving treatment is available.",
+        "Observation without definitive treatment is not an equivalent oncologic approach for biopsy-proven invasive glottic squamous carcinoma merely because symptoms remain limited."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "National Cancer Institute PDQ: Laryngeal Cancer Treatment (health professional) https://www.cancer.gov/types/head-and-neck/hp/adult/laryngeal-treatment-pdq; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-lary-012",
+      "s": "ENT",
+      "t": "Larynx and voice",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During a laryngectomy survivor's prosthesis assessment, colored liquid is observed leaking into the trachea around the prosthesis flange rather than through its central valve. Which explanation best fits the route of leakage?",
+      "o": [
+        "Inadequate sealing at the interface between the puncture tract and prosthesis",
+        "Failure of the central one-way valve alone despite a perfectly sealed tract",
+        "An intact normal glottis that fails to close during swallowing",
+        "Loss of nasal resonance caused by inferior turbinate hypertrophy"
+      ],
+      "a": 0,
+      "x": "Core concept: Tracheoesophageal speech prostheses permit controlled pulmonary airflow into the pharyngoesophageal region while seeking to prevent esophageal contents entering the trachea.\nMechanism: Leakage may occur through an incompetent central valve or around the prosthesis when the puncture tract and external flange fail to seal adequately.\nWhy correct: Direct observation of liquid passing around rather than through the device localizes the problem to the periprosthetic tissue interface.\nHigh-yield: Specialist evaluation is important because tract enlargement, sizing problems or adjacent disease may require individualized correction and leakage can increase aspiration risk.\nExam trap: These two leakage routes are not interchangeable, so determining the actual pathway is necessary before choosing a management strategy.\nRevision takeaway: Central leakage suggests valve dysfunction; peripheral leakage points toward a problem with sealing around the prosthesis in the tract.",
+      "w": [
+        "A deficient valve chiefly allows contents to pass through its lumen, which is not where the escaping liquid was observed in this case.",
+        "Total laryngectomy removes the normal glottis, so failure of intact vocal fold closure cannot explain the route observed around a voice prosthesis.",
+        "Nasal turbinate enlargement may alter resonance or nasal airflow but cannot account for liquid leaking into the trachea around the prosthesis flange."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Evidence-Based Recommendations in Primary Tracheoesophageal Puncture for Voice Prosthesis Rehabilitation https://pmc.ncbi.nlm.nih.gov/articles/PMC10970215/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-head-011",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Months after extensive posterior triangle lymph node surgery, a patient has a drooping shoulder and weak shoulder shrug. There is impaired scapular upward rotation during arm elevation, with preserved elbow flexion and hand strength. Which deficit primarily explains this postoperative syndrome?",
+      "o": [
+        "Axillary nerve denervation of deltoid",
+        "Median nerve compression in the carpal tunnel",
+        "Isolated hypoglossal nerve injury",
+        "Spinal accessory nerve dysfunction affecting trapezius"
+      ],
+      "a": 3,
+      "x": "Core concept: The spinal accessory nerve supplies the trapezius, which elevates the shoulder and contributes importantly to scapular rotation during overhead movement.\nMechanism: It travels through the posterior cervical triangle and can be injured or stretched during lymph node dissection even when limb motor nerves remain intact.\nWhy correct: A drooping shoulder, weak shrug and altered scapular mechanics after surgery in this region fit impaired trapezius innervation through the accessory nerve.\nHigh-yield: This postoperative deficit may cause substantial shoulder pain and limited overhead function, requiring clinical assessment and appropriate rehabilitation.\nExam trap: Do not classify difficulty elevating the arm as necessarily a deltoid problem when accompanying scapular and shoulder shrug findings localize the weakness.\nRevision takeaway: Following neck dissection, assess shoulder elevation and scapular movement to recognize the characteristic functional consequences of accessory nerve dysfunction.",
+      "w": [
+        "Axillary nerve injury affects deltoid and teres minor and may impair shoulder abduction, but does not best explain isolated weak shrug and scapular rotation.",
+        "Median nerve compression at the wrist causes characteristic hand symptoms and cannot account for a drooping shoulder after posterior cervical surgery.",
+        "Hypoglossal injury affects tongue movement rather than trapezius-driven shoulder elevation or upward rotation of the scapula following a neck dissection."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Clinical Methods: Cranial Nerve XI https://www.ncbi.nlm.nih.gov/books/NBK387/; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-head-012",
+      "s": "ENT",
+      "t": "Head and neck disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A small gingival squamous carcinoma causes only a superficial erosion of the adjacent tooth socket. Cross-sectional imaging excludes invasion through cortical bone into adjacent structures. Which staging principle should be applied?",
+      "o": [
+        "Any radiographic bone erosion automatically establishes T4b disease",
+        "Superficial bone or tooth-socket erosion alone is not sufficient for T4 classification in a gingival primary",
+        "A gingival primary can never reach T4 because it is adjacent to bone",
+        "All oral carcinomas near teeth are automatically T3 irrespective of dimensions or depth"
+      ],
+      "a": 1,
+      "x": "Core concept: Oral cavity T staging incorporates tumor size, depth and local extension, including specific patterns of invasion into adjacent anatomical structures.\nMechanism: True qualifying advanced local bone invasion is distinguished from superficial erosive change near gingival tumors, which may occur without otherwise advanced spread.\nWhy correct: The limited tooth-socket erosion described is specifically insufficient by itself to classify a gingival primary as T4 under AJCC criteria.\nHigh-yield: The primary T category must still be determined from the complete tumor dimensions, depth and other evidence of local extension.\nExam trap: Do not make an automatic T4 classification solely because minimal adjacent bone erosion is seen in a gingival lesion.\nRevision takeaway: Remember the gingival staging exception: superficial tooth-socket erosion alone is not proof of qualifying advanced cortical bone invasion.",
+      "w": [
+        "T4b represents very advanced patterns of spread such as masticator space or skull base involvement, not automatically any minor adjacent bone erosion.",
+        "Gingival malignancies can reach T4 when appropriate criteria for advanced structural invasion or qualifying other extent are met, so adjacency is not protective.",
+        "Location beside teeth alone does not establish T3 because tumor dimensions, depth and actual advanced anatomical spread are necessary staging considerations."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "National Cancer Institute PDQ: Lip and Oral Cavity Cancer Treatment https://www.cancer.gov/types/head-and-neck/hp/adult/lip-mouth-treatment-pdq; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-emer-011",
+      "s": "ENT",
+      "t": "ENT emergencies and instruments",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has persistent focal cervical discomfort and painful swallowing after eating fish. Plain radiographs do not demonstrate a foreign body or free air. Clinical suspicion of a lodged sharp bone remains substantial. Which interpretation of the negative radiograph is most appropriate?",
+      "o": [
+        "A sharp foreign body is ruled out and no reassessment is warranted",
+        "Fish bones can be poorly visible radiographically; further urgent specialist evaluation with appropriate CT or endoscopic assessment is needed",
+        "Oral barium contrast should always precede direct evaluation to coat the suspected bone",
+        "The absence of free air confirms that no penetrating foreign body is present"
+      ],
+      "a": 1,
+      "x": "Core concept: The sensitivity of conventional radiography for foreign bodies depends on radiopacity, size, orientation and overlap with normal anatomic structures.\nMechanism: Fish bones and some other sharp objects may not be reliably identified on plain films despite remaining lodged in an aerodigestive tract compartment.\nWhy correct: Ongoing symptoms with substantial clinical suspicion warrant further appropriate evaluation, which may include CT localization or endoscopy by a specialist.\nHigh-yield: A sharp lodged object may cause wall injury even when early radiography shows neither the object itself nor a visible extra-luminal air collection.\nExam trap: Routine oral contrast studies can complicate subsequent endoscopic evaluation and may carry aspiration risks, so they are not an automatic next investigation.\nRevision takeaway: Negative plain radiographs cannot dismiss a high-risk foreign body when the object has limited radiographic conspicuity and compatible symptoms persist.",
+      "w": [
+        "Some fish bones are difficult to see on radiographs; a normal film cannot safely rule out a suspected retained sharp esophageal object.",
+        "Oral barium coating is not a routine prerequisite to specialist assessment and can obscure subsequent endoscopic retrieval or cause aspiration complications.",
+        "Absence of radiographically visible free air does not exclude a lodged penetrating object or guarantee that injury cannot subsequently develop."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "MSD Manual Professional: Esophageal Foreign Bodies https://www.msdmanuals.com/professional/gastrointestinal-disorders/bezoars-and-foreign-bodies/esophageal-foreign-bodies; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-expansion-20261230-emer-012",
+      "s": "ENT",
+      "t": "ENT emergencies and instruments",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During prolonged positive-pressure ventilation through a cuffed tracheostomy, the cuff is repeatedly overinflated to eliminate leakage. Later endoscopy finds circumferential tracheal mucosal ulceration near the previous cuff contact zone. Which mechanism explains the tissue damage?",
+      "o": [
+        "Interruption of venous drainage solely within the thyroid gland",
+        "Reflex closure of the true vocal folds from exposure to humidified gas",
+        "Sustained cuff pressure impairing tracheal mucosal capillary perfusion",
+        "Isolated stimulation of bronchial beta-2 adrenergic receptors"
+      ],
+      "a": 2,
+      "x": "Core concept: A tracheostomy cuff provides a seal for positive-pressure ventilation but can damage adjacent tracheal tissues if sustained pressure compromises their blood supply.\nMechanism: Excessive cuff contact pressure reduces flow through mucosal capillaries and may cause ischemic ulceration, cartilage damage or delayed fibrotic narrowing.\nWhy correct: The injury localized to the cuff contact zone after repeated overinflation fits pressure-mediated impairment of tracheal perfusion.\nHigh-yield: Appropriate measured cuff pressure and investigation of persistent air leaks reduce the need for uncontrolled overinflation and the associated tissue injury.\nExam trap: An apparently well-sealed ventilatory circuit does not prove that the maintained cuff pressure is safe for the tracheal wall.\nRevision takeaway: Link prolonged excessive cuff pressure to local capillary ischemia and potential later stenosis or other pressure-related complications.",
+      "w": [
+        "Thyroid venous drainage is anatomically distinct from the direct mucosal perfusion impairment at the part of the trachea contacted by the cuff.",
+        "Reflex glottic closure may influence airflow but would not account for ulceration of the tracheal mucosa specifically limited to the cuff contact zone.",
+        "Bronchial beta-2 receptor stimulation generally affects airway smooth muscle tone rather than causing focal pressure-related tracheal mucosal ischemia and ulceration."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "National Tracheostomy Safety Project: Cuff Pressure https://tracheostomy.org.uk/e-learning-files/NTSP_01_003-Basic_Care_Done_Well_lo_pack/d/ELFH_Session_4_11_0/702/tab_975.html; Original concept-aligned educational item; qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
