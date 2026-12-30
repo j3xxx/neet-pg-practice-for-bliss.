@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-27",
+  "base_sha": "ef7b966d3153d7eb93afdfc4673954a2d1c2a29a",
+  "scope": "Two existing registered Physiology batches only; no new questions, authentication, permissions, or manifest changes.",
+  "reviewed": 600,
+  "counts": {
+    "batches": {
+      "question-bank/batches/draft-physiology-cell-homeostasis-owner-20261223.json": {
+        "total": 500,
+        "changed": 422,
+        "difficulty_before": {
+          "Hard": 290,
+          "Moderate": 150,
+          "Easy": 60
+        },
+        "difficulty_after": {
+          "Hard": 500
+        },
+        "new_ids": 0,
+        "changed_key_positions": 0
+      },
+      "question-bank/batches/draft-physiology-hormonal-signaling-owner-20261223.json": {
+        "total": 100,
+        "changed": 81,
+        "difficulty_before": {
+          "Easy": 20,
+          "Hard": 30,
+          "Moderate": 50
+        },
+        "difficulty_after": {
+          "Hard": 100
+        },
+        "new_ids": 0,
+        "changed_key_positions": 0
+      }
+    },
+    "totals": {
+      "changed_distractors": 481,
+      "changed_stems": 423,
+      "changed_explanations": 503,
+      "difficulty_upgraded": 280
+    },
+    "edited": 503,
+    "retained": 97,
+    "correct_longest_before": 52,
+    "correct_longest_after": 17
+  },
+  "medical_clarifications": [
+    {
+      "id": "phys-cellhome-20261223-0036",
+      "clarification": "GJB2-related deafness is mechanistically heterogeneous; revised framing as classical gap-junction potassium recycling hypothesis."
+    },
+    {
+      "id": "phys-cellhome-20261223-0102",
+      "clarification": "Original correction-rate framing can be mistaken for a universally safe rate; revised to focus on clear overcorrection without giving treatment threshold."
+    },
+    {
+      "id": "phys-cellhome-20261223-0132",
+      "clarification": "Albumin-corrected calcium formula is an imperfect estimate; revised stem to supply the intended conventional formula and not substitute for measured ionized calcium."
+    },
+    {
+      "id": "phys-cellhome-20261223-0144",
+      "clarification": "Kwashiorkor oedema is multifactorial; isolate the direct effect of falling albumin."
+    },
+    {
+      "id": "phys-cellhome-20261223-0149",
+      "clarification": "Negative-pressure pulmonary oedema has multiple mechanisms; revised to focus on hydrostatic contribution."
+    },
+    {
+      "id": "phys-cellhome-20261223-0017",
+      "clarification": "Reframed acquired spur cell anaemia versus hereditary skeleton defects."
+    },
+    {
+      "id": "phys-cellhome-20261223-0104",
+      "clarification": "Distinguished steady-state continuous capillary flow from traditional Starling interpretation."
+    },
+    {
+      "id": "phys-cellhome-20261223-0117",
+      "clarification": "Clarified specified correction factor and interpretation without falsely predicting actual sodium."
+    },
+    {
+      "id": "phys-cellhome-20261223-0129",
+      "clarification": "Distinguished osmotic particle counts from charge equivalents."
+    },
+    {
+      "id": "phys-cellhome-20261223-0130",
+      "clarification": "Avoided oversimplified universal H+/K+ exchange mechanism."
+    },
+    {
+      "id": "phys-cellhome-20261223-0134",
+      "clarification": "Specified ideal monovalent-ion assumptions for Gibbs–Donnan formula."
+    },
+    {
+      "id": "phys-cellhome-20261223-0150",
+      "clarification": "Identified conventional Starling model explicitly."
+    },
+    {
+      "id": "phys-cellhome-20261223-0157",
+      "clarification": "Clinical item framed as physiology and initial resuscitation priority, no dosage or correction target; guideline context and individual circumstances matter.",
+      "qualified_review_followup": true
+    },
+    {
+      "id": "phys-cellhome-20261223-0163",
+      "clarification": "Fixed TBW sodium-balance formula made explicitly theoretical; it must not be used as a treatment prescription.",
+      "qualified_review_followup": true
+    },
+    {
+      "id": "phys-cellhome-20261223-0170",
+      "clarification": "Hyperoncotic albumin effect described with intact barrier assumption and transient fluid recruitment, avoiding a blanket sustained-volume claim.",
+      "qualified_review_followup": true
+    },
+    {
+      "id": "phys-cellhome-20261223-0179",
+      "clarification": "Removed overly specific statement about ascitic protein; clinical ascitic protein varies with cause.",
+      "qualified_review_followup": true
+    },
+    {
+      "id": "phys-cellhome-20261223-0189",
+      "clarification": "Distinguished internal sequestration and external mass balance from tracer-accessible TBW; lumen-water conventions vary.",
+      "qualified_review_followup": true
+    },
+    {
+      "id": "phys-cellhome-20261223-0298",
+      "clarification": "Reworded to a tracer disappearance experiment rather than claiming universal direction of bias in all nephrotic syndrome measurements.",
+      "qualified_review_followup": true
+    },
+    {
+      "id": "phys-cellhome-20261223-0381",
+      "clarification": "ClC-7 2Cl-/H+ antiport orientation reversed in original; corrected to Cl- influx/H+ efflux and net -3 luminal charge, with caveat that acidification may not require ClC-7 in all compartments.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10072274/"
+    },
+    {
+      "id": "phys-hormonal-signaling-20261223-045",
+      "clarification": "Original rationale simplistically attributed direct arachidonic acid release to DAG lipase. Corrected to DAG lipase -> 2-AG -> monoacylglycerol lipase -> free arachidonic acid.",
+      "source_url": "https://gedipnet.bicnirrh.res.in/pathway_tree.php?DB=reactome&PN=Arachidonate+production+from+DAG"
+    },
+    {
+      "id": "phys-hormonal-signaling-20261223-001",
+      "clarification": "Clarified claudins are the principal tight-junction sealing strands and occludin is barrier-associated/regulatory rather than co-equal principal sealing protein."
+    },
+    {
+      "id": "phys-hormonal-signaling-20261223-007",
+      "clarification": "Avoided overstating K+ recycling as the exclusive mechanism of GJB2 hearing loss."
+    },
+    {
+      "id": "phys-cellhome-20261223-0415",
+      "clarification": "Localized experimental Ferguson reflex afferent blockade rather than implying epidural analgesia reliably interrupts labor."
+    },
+    {
+      "id": "phys-cellhome-20261223-0429",
+      "clarification": "Clarified mechanism of exertional heat stroke instead of presenting blanket treatment choice."
+    },
+    {
+      "id": "phys-cellhome-20261223-0444",
+      "clarification": "Used urinary Na+ plus K+ to specify electrolyte-free water retention during isotonic saline desalination."
+    },
+    {
+      "id": "phys-cellhome-20261223-0446",
+      "clarification": "Removed categorical inherited heart failure management advice; severity and hemodynamics matter."
+    },
+    {
+      "id": "phys-cellhome-20261223-0455",
+      "clarification": "Specified primary adrenal insufficiency with mineralocorticoid deficiency and AVP mechanism."
+    },
+    {
+      "id": "phys-cellhome-20261223-0477",
+      "clarification": "Clarified early onset of transcapillary refill and slower substantial restoration."
+    },
+    {
+      "id": "phys-cellhome-20261223-0491",
+      "clarification": "Qualified immediate hypoxic ventilatory response in CO exposure; later tissue hypoxia/acidosis may still stimulate breathing."
+    },
+    {
+      "id": "phys-cellhome-20261223-0492",
+      "clarification": "Specified congenital central hypoventilation rather than conflating with primary central sleep apnoea."
+    },
+    {
+      "id": "phys-hormonal-signaling-20261223-061",
+      "clarification": "Distinguished idealized core-to-mantle model from heterogeneous human islet architecture."
+    },
+    {
+      "id": "phys-hormonal-signaling-20261223-098",
+      "clarification": "Distinguished greater FDG trapping from greater GLUT-mediated transport where GLUT expression is similar."
+    }
+  ],
+  "unresolved_answer_ambiguities_identified": [],
+  "qualified_medical_review_status": "pending",
+  "difficulty_status": "Editorial Hard labels, not psychometrically validated. Some items remain single-step or recognition despite more plausible options; no claim of calibrated exam equivalence.",
+  "cross_review": "Three editorial passes spot-reviewed coordinator edits; wording and answer rationale findings applied; all 600 screened by an author/reviewer, not all items independently double-checked.",
+  "reference_checks": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9520402/",
+    "https://doi.org/10.1111/aas.13603",
+    "https://www.ncbi.nlm.nih.gov/books/NBK482447/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK544365/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK541108/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3964327/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10072274/",
+    "https://gedipnet.bicnirrh.res.in/pathway_tree.php?DB=reactome&PN=Arachidonate+production+from+DAG",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2762827/",
+    "https://diabetesjournals.org/diabetes/article/63/1/3/17797/The-cell-EC-axis-How-do-islet-cells-talk-to-each-other",
+    "https://www.ncbi.nlm.nih.gov/books/NBK525983/",
+    "https://www.ncbi.nlm.nih.gov/gene/3630",
+    "https://www.ncbi.nlm.nih.gov/books/NBK1430/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK1427/"
+  ],
+  "checks": {
+    "node scripts/validate-question-bank.mjs": "PASS 5394 unique stems / 121 registered batches; 21 existing potential-paraphrase warnings remain; one baseline physiology warning no longer triggered. This is not exhaustive semantic deduplication.",
+    "node scripts/test-practice-loader.mjs": "PASS all 21 tests",
+    "node scripts/test-practice-topic-aliases.mjs": "PASS 40 checks",
+    "integration_invariants": "PASS all IDs, original answer positions, subject/topic, exam, author/source/rights/review metadata unchanged; four options and three distractor rationales for each revised item.",
+    "actual_bank_loader": {
+      "before": {
+        "state": "ready",
+        "all": 5521,
+        "phys": 1729,
+        "general": 401,
+        "blood": 205,
+        "hard": 1213,
+        "verified": 0,
+        "target": 600
+      },
+      "after": {
+        "state": "ready",
+        "all": 5521,
+        "phys": 1729,
+        "general": 401,
+        "blood": 205,
+        "hard": 1493,
+        "verified": 0,
+        "target": 600
+      },
+      "result": "PASS identical ordered playable IDs, subject/chapters and verified mock count; all 600 target questions playable at Hard difficulty"
+    },
+    "physical_iPhone_Safari": "NOT VERIFIED; no authentication or UI change.",
+    "production": "Not deployed from audit branch; pending PR review."
+  }
+}

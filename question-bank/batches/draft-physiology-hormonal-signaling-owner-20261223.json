@@ -11,12 +11,12 @@
       "id": "phys-hormonal-signaling-20261223-001",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which pair of transmembrane proteins forms the principal sealing strands of an epithelial tight junction?",
+      "q": "An epithelial monolayer shows marked increase in paracellular ion permeability despite preserved intercellular electrical coupling and attachment to basement membrane. Which protein pair is most directly associated with the disrupted apical junction?",
       "o": [
         "Connexins and pannexins",
         "Claudins and occludin",
@@ -24,11 +24,11 @@
         "Integrins and laminins"
       ],
       "a": 1,
-      "x": "Tight junctions (zonula occludens) encircle the apical end of the lateral membrane. Claudins and occludin bind their partners on the next cell and are anchored to actin through ZO proteins; claudins decide how leaky the seal is. Pearl: Clostridium perfringens enterotoxin binds certain claudins. Memory: claudins CLOSE the cleft.",
+      "x": "Claudins form the core tight-junction strands and chiefly determine paracellular selectivity. Occludin is a tight-junction-associated regulator of barrier function. Gap communication and basement membrane attachment are distinct.",
       "w": [
-        "Connexins build gap junction channels for communication, not a paracellular seal.",
-        "These are calcium-dependent cadherins of desmosomes, which give mechanical strength.",
-        "Integrins and laminin mediate attachment of cells to the basal lamina, not cell-to-cell sealing."
+        "Connexins form gap-junction channels; pannexins mainly form plasma-membrane channels, not the sealing strands.",
+        "Desmosomal cadherins provide strong cell–cell attachment rather than controlling selective apical paracellular permeability.",
+        "Integrins bind extracellular matrix proteins including laminins in cell–matrix attachments."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -75,24 +75,24 @@
       "id": "phys-hormonal-signaling-20261223-003",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A 45-year-old has painful oral erosions and flaccid skin blisters. Biopsy shows suprabasal acantholysis with a fishnet pattern of IgG. What is the main autoantigen underlying the oral lesions?",
+      "q": "A patient with painful oral erosions and flaccid skin bullae has suprabasal acantholysis, intercellular IgG on immunofluorescence and an intact dermal–epidermal junction. Which antigen is classically implicated in prominent mucosal disease?",
       "o": [
+        "Desmoglein 1",
         "BP180 (type XVII collagen)",
         "Type VII collagen",
-        "Connexin 43",
         "Desmoglein 3"
       ],
       "a": 3,
-      "x": "This is pemphigus vulgaris. Antibodies to desmoglein 3 (and often desmoglein 1) disrupt desmosomes, so keratinocytes separate from one another. Desmoglein 3 predominates in mucosa. Pearl: Nikolsky sign is positive. Memory: pemphiguS is Superficial, inside the epidermis.",
+      "x": "Pemphigus vulgaris causes antibody-mediated loss of desmosomal adhesion, particularly anti-desmoglein 3 in mucosal disease (with additional Dsg1 involvement in mucocutaneous disease). The suprabasal split reflects acantholysis.",
       "w": [
-        "BP180 is a hemidesmosome protein targeted in bullous pemphigoid, which gives tense subepidermal blisters.",
-        "Type VII collagen forms anchoring fibrils and is targeted in epidermolysis bullosa acquisita.",
-        "Connexin 43 is a gap junction protein and is not the target in autoimmune blistering disease."
+        "Dsg1 is chiefly associated with superficial cutaneous pemphigus and can accompany mucocutaneous PV; it is not the key mucosal antigen.",
+        "BP180 is a hemidesmosomal antigen implicated in subepidermal bullous pemphigoid.",
+        "Type VII collagen is an anchoring fibril antigen associated with epidermolysis bullosa acquisita and subepidermal cleavage."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -107,24 +107,24 @@
       "id": "phys-hormonal-signaling-20261223-004",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "An elderly man has tense, intact blisters. Immunofluorescence shows linear IgG and C3 along the basement membrane. Which anchoring function is disrupted?",
+      "q": "A skin biopsy from an older patient with tense bullae demonstrates a subepidermal split, linear IgG/C3, antibody binding to the roof of salt-split skin and intact cohesion among suprabasal keratinocytes. The lesion most directly disrupts which structural function?",
       "o": [
-        "Attachment of basal keratinocytes to the basal lamina",
-        "Adhesion between neighbouring spinous keratinocytes",
-        "Ionic coupling between adjacent keratinocytes",
-        "Sealing of the apical paracellular space"
+        "Anchorage of basal keratinocytes to basement membrane by hemidesmosomal complexes",
+        "Anchorage of basement membrane to dermis by type VII collagen fibrils alone",
+        "Desmosomal keratin attachment between adjacent suprabasal cells",
+        "Actin linkage between adjacent cells through E-cadherin adherens junctions"
       ],
       "a": 0,
-      "x": "Bullous pemphigoid targets BP180 and BP230 of hemidesmosomes, so the whole epidermis lifts off the dermis. The intact roof explains the tense blister. Memory: pemphigoiD is Deep.",
+      "x": "Bullous pemphigoid classically targets hemidesmosomal components such as BP180/BP230, disrupting basal cell-to-basement-membrane attachment while preserving suprabasal cell cohesion.",
       "w": [
-        "That is the desmosomal defect of pemphigus, which produces flaccid intraepidermal blisters.",
-        "Gap junction failure does not split the dermoepidermal junction.",
-        "Tight junction loss affects barrier permeability rather than causing linear basement membrane deposits."
+        "Type VII collagen disease is a differential cause of subepidermal bullae, but the classically affected hemidesmosomal attachment in bullous pemphigoid is distinct.",
+        "Desmosome failure causes intraepidermal acantholysis, not the described preserved suprabasal cohesion.",
+        "Adherens junctions mediate actin-linked cell–cell adhesion, rather than basal cell–matrix attachment."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -139,24 +139,24 @@
       "id": "phys-hormonal-signaling-20261223-005",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "How many connexin subunits make up one connexon (hemichannel)?",
+      "q": "Connexin monomers of two types are expressed equally and randomly assemble into individual connexons. A connexon functions only if all its subunits are wild type. Assuming the normal subunit count and independent assembly, what fraction of individual connexons remains functional?",
       "o": [
-        "Four",
-        "Five",
-        "Six",
-        "Twelve"
+        "1/16",
+        "1/32",
+        "1/64",
+        "1/4096"
       ],
       "a": 2,
-      "x": "Six connexins surround a central pore to form a connexon; two connexons from apposed cells dock to form one gap junction channel of 12 connexins. It passes ions and molecules up to about 1 kDa. Memory: connexon has 6, the full channel has a dozen.",
+      "x": "Each connexon contains six connexin subunits. With a wild-type probability of 1/2 at each independent assembly step, the fraction of entirely wild-type connexons is (1/2)^6 = 1/64. A complete gap-junction channel has two connexons.",
       "w": [
-        "A connexon is a hexamer; four is the subunit count of some other channels, such as aquaporin assemblies.",
-        "Pentameric structure is typical of nicotinic acetylcholine receptors, not connexons.",
-        "Twelve is the total in a complete channel made of two hemichannels."
+        "This assumes four subunits per connexon.",
+        "This assumes five subunits per connexon.",
+        "This assumes twelve independent subunits, the total for two docked connexons, not one hemichannel."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -171,26 +171,26 @@
       "id": "phys-hormonal-signaling-20261223-006",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A young man has slowly progressive distal weakness with a family pattern showing no male-to-male transmission. A connexin 32 mutation is found. Where is the affected junction most important?",
+      "q": "A male with X-linked distal neuropathy has a GJB1 defect. Electron microscopy shows abnormal radial communication across noncompact regions of myelin despite preserved axonal action potential initiation. Where are the affected connexin channels normally concentrated?",
       "o": [
-        "Between presynaptic and postsynaptic membranes at motor end plates",
-        "Between layers of Schwann cell myelin around paranodes",
+        "Between pre- and postsynaptic membranes at skeletal motor end plates",
+        "Across adjacent layers of Schwann-cell myelin at noncompact regions",
         "Between intercalated discs of ventricular myocytes",
-        "Between supporting cells of the organ of Corti"
+        "Between cochlear supporting cells within the organ of Corti"
       ],
       "a": 1,
-      "x": "Connexin 32 forms reflexive gap junctions across Schwann cell paranodal loops and incisures, giving a short radial path for ions and nutrients. Its loss causes X-linked Charcot-Marie-Tooth disease. Memory: 32 keeps the Schwann cell through-route open.",
+      "x": "GJB1 encodes connexin 32. Gap junctions in noncompact Schwann-cell myelin provide a radial pathway across lamellae; dysfunction can cause X-linked Charcot–Marie–Tooth neuropathy.",
       "w": [
-        "The neuromuscular junction is a chemical synapse using acetylcholine, without connexin coupling.",
-        "Ventricular coupling depends mainly on connexin 43, and weakness of distal limbs would not result.",
-        "This site relies heavily on connexin 26, whose defects cause hearing loss."
+        "The neuromuscular junction uses chemical transmission rather than connexin-32 gap junctions.",
+        "Cardiac gap junctions predominantly use connexins such as Cx43 and are not the characteristic Cx32 neuropathic site.",
+        "Connexin-26/30 disruption is classically associated with cochlear dysfunction rather than X-linked demyelinating neuropathy."
       ],
-      "question_type": "clinical_vignette",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Ganong's Review of Medical Physiology; topic: gap junctions and clinical correlations",
       "rights_status": "original",
@@ -203,24 +203,24 @@
       "id": "phys-hormonal-signaling-20261223-007",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "An infant has non-syndromic sensorineural deafness due to biallelic GJB2 mutations. Which physiological process in the cochlea is chiefly disturbed?",
+      "q": "Biallelic pathogenic GJB2 variants cause congenital nonsyndromic sensorineural hearing loss. Histology shows impaired connexin-mediated coupling between cochlear supporting cells. Which physiological process is classically associated with this coupling?",
       "o": [
-        "Release of glutamate from inner hair cells",
-        "Potassium recycling through supporting cells",
-        "Vibration of the ossicular chain",
-        "Electromotility of outer hair cells"
+        "Ca2+-dependent glutamate release at inner hair-cell ribbon synapses",
+        "Intercellular ionic and metabolic homeostasis, including K+ handling in supporting-cell networks",
+        "Outer hair-cell electromotile shortening through prestin",
+        "Direct mechanotransduction through stereociliary tip-link channels"
       ],
       "a": 1,
-      "x": "GJB2 encodes connexin 26. Gap junctions among supporting and fibrocyte networks help return potassium leaving hair cells toward the stria vascularis, sustaining the high-potassium endolymph. Pearl: GJB2 is a leading cause of genetic non-syndromic hearing loss.",
+      "x": "GJB2 encodes connexin 26, a critical cochlear gap-junction protein. Supporting-cell coupling helps maintain ionic and metabolic homeostasis, historically linked to K+ recycling; the disease can involve broader developmental and metabolic consequences.",
       "w": [
-        "Glutamate release uses ribbon synapses and is not a connexin 26 function.",
-        "Ossicular movement is a middle ear mechanical event and causes conductive loss if impaired.",
-        "Electromotility depends on the motor protein prestin."
+        "Ribbon synapse transmission uses separate Ca2+ channels and vesicle machinery.",
+        "Prestin mediates outer hair-cell electromotility, not connexin-mediated supporting-cell coupling.",
+        "Stereociliary mechanotransduction is a distinct process involving hair-bundle channels and tip links."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -235,24 +235,24 @@
       "id": "phys-hormonal-signaling-20261223-008",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A woman with diffuse-type gastric carcinoma has a germline CDH1 mutation. Loss of which junctional property best explains the discohesive infiltration?",
+      "q": "A diffuse gastric carcinoma with a pathogenic CDH1 variant loses coherent epithelial cell–cell adhesion but retains hemidesmosomal contact with basement membrane. Which molecular linkage is selectively disrupted?",
       "o": [
-        "Keratin attachment to the basal lamina",
-        "Calcium-dependent homophilic adhesion linked to actin",
-        "Passage of second messengers between neighbours",
-        "Restriction of paracellular water movement by claudins"
+        "Integrin–laminin linkage to basal-cell intermediate filaments",
+        "Homophilic E-cadherin engagement linked to the actin cytoskeleton through catenins",
+        "Desmoglein–desmocollin adhesion linked to keratin intermediate filaments",
+        "Claudin-based paracellular seal at the apical junction"
       ],
       "a": 1,
-      "x": "CDH1 encodes E-cadherin of the zonula adherens. It binds E-cadherin on the next cell in a calcium-dependent way and links through catenins to actin. Loss gives single infiltrating signet-ring cells and also raises lobular breast cancer risk. Memory: Cadherins need Calcium.",
+      "x": "CDH1 encodes E-cadherin, a calcium-dependent intercellular adhesion molecule linked via catenins to cortical actin at adherens junctions. Loss promotes discohesive growth.",
       "w": [
-        "That describes hemidesmosomes, which use integrins rather than E-cadherin.",
-        "Second messenger transfer is a gap junction function.",
-        "Claudin-based sealing is not encoded by CDH1."
+        "This relates to cell-to-basement-membrane adhesion, which is retained in the question.",
+        "Desmosomes use different cadherins and intermediate-filament linkages.",
+        "Claudins establish tight-junction barrier properties rather than the CDH1-mediated adhesion defect."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -267,24 +267,24 @@
       "id": "phys-hormonal-signaling-20261223-009",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A young athlete has syncope and ventricular arrhythmia. Imaging shows fibrofatty replacement of the right ventricle, and genetic testing shows a plakophilin-2 mutation. Which structure is primarily affected?",
+      "q": "A young athlete has ventricular arrhythmias and fibro-fatty right ventricular replacement. A pathogenic PKP2 variant disrupts a junction that couples intermediate filaments across cardiomyocytes. Identify the junction.",
       "o": [
-        "Transverse tubules",
-        "Sarcoplasmic reticulum terminal cisternae",
-        "Desmosomes of intercalated discs",
-        "Hemidesmosomes of endocardium"
+        "Fascia adherens",
+        "Gap junction",
+        "Desmosome",
+        "Costamere linking muscle to extracellular matrix"
       ],
       "a": 2,
-      "x": "Arrhythmogenic cardiomyopathy is largely a desmosomal disease (plakophilin, desmoplakin, plakoglobin, desmoglein, desmocollin). Myocytes detach under mechanical stress and are replaced by fibrofatty tissue. Desmosomes link to intermediate filaments, desmin in heart. Pearl: exercise accelerates progression.",
+      "x": "Plakophilin-2 is a major desmosomal plaque protein. Desmosomes provide intermediate-filament-linked mechanical attachment between cardiomyocytes and their disruption is implicated in arrhythmogenic cardiomyopathy.",
       "w": [
-        "T-tubules carry excitation inward and do not contain plakophilin.",
-        "Their calcium-release defects, such as RyR2 mutations, cause arrhythmia without fibrofatty replacement.",
-        "Hemidesmosomes anchor cells to basal lamina and are not the plakophilin-based myocyte junction."
+        "Fascia adherens links actin/myofibrillar force across intercalated discs, not the specific intermediate-filament desmosomal linkage.",
+        "Gap junctions mediate electrical coupling through connexins.",
+        "Costameres mediate force transfer to extracellular matrix rather than the PKP2-containing intercellular junction."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -363,24 +363,24 @@
       "id": "phys-hormonal-signaling-20261223-012",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which epithelium is classically described as leaky, permitting substantial paracellular flow?",
+      "q": "Two renal epithelia are mounted in Ussing chambers. Tissue X has low transepithelial electrical resistance and high paracellular solute permeability; tissue Y has tightly regulated, hormone-dependent transcellular water permeability. Which site best matches X?",
       "o": [
         "Renal proximal tubule",
-        "Renal collecting duct",
-        "Urinary bladder urothelium",
-        "Distal colon"
+        "Cortical collecting duct",
+        "Medullary collecting duct",
+        "Thick ascending limb as a water-permeable segment"
       ],
       "a": 0,
-      "x": "The proximal tubule has low transepithelial resistance and reabsorbs large isosmotic volumes, partly between cells. Tight epithelia generate steep gradients. Memory: proximal is for bulk, distal is for fine control.",
+      "x": "The proximal tubule has leaky tight junctions and substantial paracellular fluid/solute movement during near-isosmotic reabsorption. Collecting duct water permeability is regulated by ADH-dependent aquaporins.",
       "w": [
-        "The collecting duct is a tight, high-resistance epithelium that maintains large gradients.",
-        "Urothelium is very tight so that stored urine does not equilibrate with plasma.",
-        "The distal colon is a relatively tight epithelium with high resistance."
+        "Collecting duct tight junctions provide a more restrictive barrier, with regulated transcellular water permeability.",
+        "Medullary collecting duct water flux is strongly dependent on ADH and selective transport rather than the typical leaky proximal epithelium.",
+        "The thick ascending limb is water-impermeable despite important selective paracellular cation movement."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -395,12 +395,12 @@
       "id": "phys-hormonal-signaling-20261223-013",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which hormone is mainly synthesised on demand from cholesterol and not stored in large amounts in secretory granules?",
+      "q": "A hormone-secreting cell responds to trophic stimulation by mobilising cholesterol, increasing mitochondrial sterol conversion, and releasing its product without rapid fusion of preloaded dense-core granules. Which hormone fits?",
       "o": [
         "Insulin",
         "Cortisol",
@@ -408,11 +408,11 @@
         "Parathyroid hormone"
       ],
       "a": 1,
-      "x": "Steroid hormones are lipid soluble, so they diffuse out once made; secretion is controlled mainly by the rate of synthesis, with StAR-mediated cholesterol delivery as the key acute step. Memory: steroids are made fresh, peptides are pre-packed.",
+      "x": "Cortisol is a cholesterol-derived steroid produced on demand from sterol substrates; steroid output typically involves diffusion following synthesis rather than regulated exocytosis of concentrated hormone granules.",
       "w": [
-        "Insulin is a peptide stored in beta cell granules and released by exocytosis.",
-        "Adrenaline is a tyrosine derivative stored in chromaffin granules.",
-        "PTH is a peptide stored in granules before release."
+        "Insulin is a peptide stored in beta-cell secretory granules.",
+        "Adrenaline is a catecholamine stored in adrenal medullary chromaffin vesicles.",
+        "PTH is a peptide hormone released from regulated secretory stores."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -427,24 +427,24 @@
       "id": "phys-hormonal-signaling-20261223-014",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A healthy pregnant woman has a raised total T4 but normal free T4 and TSH. What is the best explanation?",
+      "q": "In euthyroid pregnancy, rising oestrogen increases synthesis and alters metabolism of thyroxine-binding globulin. After a new steady state, which pattern is expected relative to the prepregnancy state (assuming no other thyroid effects)?",
       "o": [
-        "Primary hyperthyroidism caused by autonomous thyroid hormone secretion",
-        "Raised thyroxine-binding globulin with a normal free fraction level",
-        "Reduced hepatic synthesis of thyroid hormone binding proteins",
-        "Peripheral tissue resistance to the action of thyroid hormone"
+        "Normal total T4 with persistently reduced free T4 and high TSH",
+        "Raised total T4 with free T4 and TSH near their regulated values",
+        "Raised total T4 and persistently elevated free T4 with suppressed TSH",
+        "Low total T4 with normal free T4 because TBG concentration decreases"
       ],
       "a": 1,
-      "x": "Oestrogen increases TBG glycosylation and lowers its clearance. More T4 is bound, TSH transiently rises, and the thyroid makes extra T4 until free T4 returns to normal. Total hormone rises but the active free concentration is unchanged. Pearl: the same principle applies to cortisol-binding globulin.",
+      "x": "More TBG increases the bound T4 pool. Feedback adjusts secretion until free T4 returns near its regulated concentration, so total T4 is higher without sustained elevation of TSH or free hormone.",
       "w": [
-        "This would raise free T4 and suppress TSH.",
-        "Reduced binding proteins would lower total T4.",
-        "Resistance raises free T4 with a non-suppressed TSH."
+        "A falling free hormone would stimulate compensatory hormone production rather than remain the assumed euthyroid steady state.",
+        "Persistent elevated free T4 would indicate excess thyroid hormone action, not just increased binding capacity.",
+        "TBG increases in this setting rather than falling."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -459,24 +459,24 @@
       "id": "phys-hormonal-signaling-20261223-015",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which statement correctly describes the usual action of the thyroid hormone receptor?",
+      "q": "A thyroid-responsive gene has a DNA-bound receptor/corepressor complex under low T3 conditions. After intracellular T3 rises, which receptor event most directly increases transcription of the gene?",
       "o": [
-        "It sits on DNA and exchanges a corepressor for coactivators on binding T3",
-        "It waits in the cytosol bound to heat shock proteins until T4 arrives",
-        "It is a membrane tyrosine kinase that autophosphorylates",
-        "It is a G protein-coupled receptor that raises cAMP"
+        "Exchange of corepressors for coactivators at the DNA-bound thyroid hormone receptor",
+        "Glucocorticoid-like cytosolic HSP complex translocation only after T4 binding",
+        "Autophosphorylation of membrane receptor tyrosine residues",
+        "Gs-coupled activation of adenylyl cyclase followed by CREB phosphorylation"
       ],
       "a": 0,
-      "x": "Thyroid hormone receptors are nuclear, often heterodimerised with RXR on thyroid response elements even without ligand. T3 binding releases corepressors and recruits coactivators, changing transcription. Memory: the T3 receptor is already waiting on the gene.",
+      "x": "Thyroid hormone receptor, commonly in a DNA-bound complex with RXR, changes conformation after T3 binding, releasing corepressor interactions and recruiting coactivators at positively regulated targets.",
       "w": [
-        "This pattern fits glucocorticoid receptors; T3 is the main active ligand for thyroid receptors.",
-        "This describes receptors such as the insulin receptor.",
-        "The genomic actions of thyroid hormone do not use a G protein-coupled receptor."
+        "This describes classical cytosolic steroid receptor behaviour more than thyroid receptor action at the specified DNA complex.",
+        "Receptor tyrosine kinases are unrelated to this nuclear receptor mechanism.",
+        "Some membrane signalling can regulate transcription, but the specified DNA-bound T3 receptor acts via cofactor exchange."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -491,24 +491,24 @@
       "id": "phys-hormonal-signaling-20261223-016",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Before hormone binding, where is the classical glucocorticoid receptor mainly located?",
+      "q": "In a ligand-free cell, a steroid receptor is held in a chaperone complex containing Hsp90. Upon ligand binding it undergoes conformational change and nuclear accumulation. Which resting localisation describes the classical glucocorticoid receptor?",
       "o": [
-        "Outer surface of the plasma membrane",
-        "Cytoplasm, complexed with heat shock proteins",
-        "Mitochondrial matrix bound to cholesterol",
-        "Lumen of the rough endoplasmic reticulum"
+        "Predominantly bound to a thyroid response element with RXR",
+        "Predominantly cytoplasmic, associated with heat-shock chaperones",
+        "A transmembrane receptor with an intracellular tyrosine kinase domain",
+        "Predominantly at a plasma membrane Gs-coupled signalling complex"
       ],
       "a": 1,
-      "x": "The unliganded receptor is held by HSP90 and partners. Cortisol binding releases it; the receptor dimerises, enters the nucleus and binds glucocorticoid response elements. Memory: cortisol collects its receptor in the cytosol.",
+      "x": "The classical unliganded glucocorticoid receptor is largely cytoplasmic in a chaperone complex, though it can shuttle. Hormone binding promotes rearrangement and nuclear action at response elements.",
       "w": [
-        "Surface receptors serve mainly water-soluble hormones.",
-        "Mitochondria are where steroid synthesis begins, not the usual receptor store.",
-        "The ER lumen folds secretory proteins and does not house this receptor."
+        "DNA-bound RXR complexes are characteristic of many type II nuclear receptors such as thyroid receptors.",
+        "The glucocorticoid receptor is an intracellular nuclear-receptor-family protein rather than a receptor tyrosine kinase.",
+        "Classical genomic glucocorticoid signalling is not mediated by a Gs-coupled cell-surface receptor."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -523,24 +523,24 @@
       "id": "phys-hormonal-signaling-20261223-017",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Somatostatin released by islet delta cells inhibits neighbouring beta cells through the interstitial fluid. This mode of signalling is:",
+      "q": "In a perifused pancreatic islet, delta-cell somatostatin suppresses neighbouring beta-cell insulin release despite negligible changes in systemic somatostatin. Cells do not need direct membrane contact. Which mode of communication best fits?",
       "o": [
-        "Autocrine",
-        "Neuroendocrine",
-        "Paracrine",
-        "Juxtacrine"
+        "Autocrine signalling",
+        "Endocrine signalling via systemic circulation",
+        "Paracrine signalling",
+        "Juxtacrine signalling through membrane-bound ligands"
       ],
       "a": 2,
-      "x": "Paracrine signals act on nearby cells of a different type after diffusing through interstitium. Memory: para means alongside.",
+      "x": "Paracrine signals diffuse short distances to nearby cells. Local somatostatin can modulate adjacent endocrine cells without a systemic vascular signal or direct contact.",
       "w": [
-        "Autocrine signals act on the same cell that released them.",
-        "Neuroendocrine signalling is release by a neuron into the blood.",
-        "Juxtacrine signalling needs direct contact between membrane-bound ligand and receptor."
+        "Autocrine action requires the secreting cell to respond to its own signal.",
+        "Endocrine action occurs via the circulation to distant targets, not the local-only pattern.",
+        "Juxtacrine signalling depends on direct membrane contact or membrane-linked ligand interaction."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -555,24 +555,24 @@
       "id": "phys-hormonal-signaling-20261223-018",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A man with metastatic prostate cancer receives a long-acting GnRH agonist continuously. After an initial testosterone surge, levels fall to the castrate range. Why?",
+      "q": "A long-acting GnRH agonist causes a transient androgen surge and then suppression of LH and testosterone when given continuously. Pulsatile administration does not cause the same persistent suppression. What mechanism explains this difference?",
       "o": [
-        "Pituitary gonadotrophs become desensitised to GnRH",
-        "Leydig cells are directly destroyed by the drug",
-        "GnRH agonist competitively blocks testicular LH receptors",
-        "Testosterone synthesis switches to inactive oestradiol"
+        "Loss of pituitary gonadotroph responsiveness to sustained GnRH stimulation",
+        "Competitive blockade of GnRH binding by the infused agonist from the first dose",
+        "Selective inhibition of testicular LH receptors despite maintained LH concentrations",
+        "Direct inhibition of androgen synthesis independent of pituitary LH secretion"
       ],
       "a": 0,
-      "x": "Physiological GnRH is pulsatile. Continuous exposure uncouples and downregulates gonadotroph GnRH receptors, so LH and FSH fall. Pearl: an antiandrogen is given at the start to block the flare. Memory: pulses stimulate, a constant drip silences.",
+      "x": "Continuous GnRH receptor stimulation causes pituitary gonadotroph desensitisation/downregulation after an initial agonist flare, suppressing gonadotropins and downstream gonadal steroid synthesis. Pulsatile input supports secretion.",
       "w": [
-        "The agonist acts on the pituitary and its effect is reversible.",
-        "It is not an LH receptor antagonist.",
-        "No such switch explains the fall; LH drive is lost."
+        "An agonist produces the initial flare; competitive antagonism would not explain that phase.",
+        "Testosterone falls with LH, indicating a central gonadotroph effect rather than the specified testicular receptor lesion.",
+        "The pattern depends on continuity of pituitary stimulation and reduced LH, not direct steroid-enzyme inhibition."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -619,24 +619,24 @@
       "id": "phys-hormonal-signaling-20261223-020",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A child has severe short stature, high serum growth hormone and very low IGF-1 that does not rise after exogenous GH. Which signalling component is normally activated first by this receptor?",
+      "q": "A child has severe growth failure, high GH and low IGF-1 despite exogenous GH. The GH receptor lacks a functional intracellular docking region but binds hormone normally. Which proximal signalling event is normally initiated by this receptor?",
       "o": [
-        "Intrinsic receptor serine kinase",
-        "Membrane guanylyl cyclase",
-        "Gs protein and adenylyl cyclase",
-        "Receptor-associated JAK2"
+        "Autophosphorylation by an intrinsic receptor tyrosine kinase",
+        "Recruitment of a membrane-associated guanylyl cyclase",
+        "Gs activation of adenylyl cyclase",
+        "Activation of receptor-associated JAK2"
       ],
       "a": 3,
-      "x": "This is GH insensitivity (Laron syndrome). The GH receptor lacks intrinsic kinase activity; ligand-bound dimers activate JAK2, which phosphorylates STAT5 to drive IGF-1 transcription. Treatment is recombinant IGF-1. Memory: GH and prolactin use JAK-STAT.",
+      "x": "GH receptor is a cytokine receptor lacking intrinsic kinase activity; ligand-induced rearrangement activates associated JAK2 and downstream STAT signalling, including IGF-1 synthesis.",
       "w": [
-        "Serine-threonine kinase receptors serve the TGF-beta family.",
-        "Guanylyl cyclase receptors serve natriuretic peptides.",
-        "The GH receptor is not G protein coupled."
+        "Insulin and IGF-1 receptors have intrinsic tyrosine kinase activity; GH receptor uses associated JAK2.",
+        "Membrane guanylyl cyclase signalling is associated with natriuretic peptide receptors.",
+        "Gs/cAMP is a GPCR pathway and is not the principal proximal GH receptor mechanism."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -651,24 +651,24 @@
       "id": "phys-hormonal-signaling-20261223-021",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A patient with adrenal insufficiency has hypotension poorly responsive to noradrenaline, improving after hydrocortisone. This illustrates which hormonal interaction?",
+      "q": "Adrenal insufficiency reduces the vascular pressor response to catecholamines; glucocorticoid replacement restores the response without acting as a direct adrenergic agonist. Which endocrine interaction is illustrated?",
       "o": [
-        "Antagonistic action",
-        "Competitive inhibition",
-        "Negative feedback",
-        "Permissive action"
+        "Antagonism between hormones acting through opposing pathways",
+        "Competitive inhibition at catecholamine receptor binding sites",
+        "Negative feedback reducing pituitary trophic hormone output",
+        "Permissive action maintaining responsiveness to a second hormone"
       ],
       "a": 3,
-      "x": "Cortisol has little direct pressor effect at physiological levels but is required for full vascular responsiveness to catecholamines, partly by supporting adrenergic receptor expression and coupling. Pearl: give hydrocortisone in refractory shock with suspected adrenal crisis.",
+      "x": "Glucocorticoids maintain vascular responsiveness to catecholamines (including adrenergic signalling and vascular tone). One hormone supports the full effect of another, a permissive interaction.",
       "w": [
-        "Antagonism would mean cortisol opposed the pressor effect.",
-        "No competition for a shared receptor is involved.",
-        "Feedback regulates hormone secretion and does not describe this target-tissue enhancement."
+        "Antagonism would reduce catecholamine effects rather than restore responsiveness.",
+        "Glucocorticoids do not need to compete with catecholamines for adrenergic receptor binding to produce this effect.",
+        "Feedback on ACTH is a separate adrenal-axis effect and does not describe the target-tissue interaction."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -715,24 +715,24 @@
       "id": "phys-hormonal-signaling-20261223-023",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "How many membrane-spanning alpha helices does a typical G protein-coupled receptor have?",
+      "q": "An orphan receptor activates heterotrimeric G proteins. Epitope mapping shows an extracellular N-terminus and intracellular C-terminus. Between the termini, three distinct extracellular loops and three cytoplasmic loops alternate. How many transmembrane helices best fit this topology?",
       "o": [
         "Four",
-        "One",
-        "Twelve",
+        "Five",
+        "Nine",
         "Seven"
       ],
       "a": 3,
-      "x": "GPCRs are serpentine receptors with an extracellular N-terminus, seven helices and an intracellular C-terminus. Loops and tail interact with G proteins, kinases and arrestin. Memory: seven-pass serpent.",
+      "x": "A simple alternating topology with six intervening loops has seven transmembrane crossings. An extracellular N-terminus and intracellular C-terminus require an odd number of crossings, consistent with the canonical seven-helix GPCR.",
       "w": [
-        "Four-pass topology is seen in proteins such as connexins.",
-        "Single-pass topology is typical of receptor tyrosine kinases.",
-        "Twelve helices are typical of many transporters, including GLUTs."
+        "Four crossings would put both termini on the same side and provide only three intervening loops.",
+        "Five crossings would provide four intervening loops rather than six.",
+        "Nine crossings would provide eight intervening loops, more than observed."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -747,24 +747,24 @@
       "id": "phys-hormonal-signaling-20261223-024",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "What immediately activates a heterotrimeric G protein after its receptor binds an agonist?",
+      "q": "Agonist occupation of a GPCR is normal, but mutant G alpha has been engineered to retain bound GDP even when contacted by activated receptor. Which immediate activating event is prevented?",
       "o": [
-        "Phosphorylation of bound GDP to GTP by the receptor",
-        "Hydrolysis of GTP to GDP on the beta subunit",
-        "Exchange of bound GDP for GTP on the alpha subunit",
-        "Autophosphorylation of the gamma subunit"
+        "Alpha-subunit GTP hydrolysis to GDP",
+        "Dissociation of beta-gamma before nucleotide exchange as an independent obligatory step",
+        "GDP release from alpha followed by GTP binding",
+        "Receptor autophosphorylation creating a phosphotyrosine docking site"
       ],
       "a": 2,
-      "x": "The activated receptor works as a guanine nucleotide exchange factor. GDP leaves, GTP binds, and alpha-GTP and beta-gamma separate functionally to act on effectors. Memory: GTP means Go.",
+      "x": "Active GPCR promotes guanine-nucleotide exchange on G alpha: GDP dissociates, GTP binds, and the G protein changes its effector interactions. GDP retention blocks that upstream step.",
       "w": [
-        "The nucleotide is exchanged, not phosphorylated in place.",
-        "Hydrolysis ends signalling and occurs on alpha.",
-        "Heterotrimeric G proteins are not activated by autophosphorylation."
+        "GTP hydrolysis ordinarily terminates the active cycle, not initiates signalling.",
+        "Functional rearrangement/dissociation of subunits accompanies or follows alpha activation, rather than bypassing nucleotide exchange.",
+        "Tyrosine kinase autophosphorylation is a different receptor mechanism and not the nucleotide exchange event."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -779,24 +779,24 @@
       "id": "phys-hormonal-signaling-20261223-025",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A mutation removes the intrinsic GTPase activity of a G protein alpha subunit. What is the expected result?",
+      "q": "After a brief receptor agonist pulse and complete ligand washout, mutant G alpha still activates its effector. Receptor binding and GDP–GTP exchange are normal, but alpha cannot hydrolyse GTP. Which effect follows?",
       "o": [
-        "Persistent failure of GDP to dissociate from the alpha subunit",
-        "Complete loss of agonist binding by the upstream receptor",
-        "Prolonged effector signalling even after the agonist leaves",
-        "Immediate reassembly of the inactive G protein heterotrimer"
+        "The G protein remains persistently GDP-bound and refractory to agonist",
+        "Effector stimulation ceases immediately when ligand unbinds",
+        "The GTP-bound active alpha state persists, prolonging effector signalling",
+        "GDP-bound alpha rapidly reassociates with beta-gamma after washout"
       ],
       "a": 2,
-      "x": "GTP hydrolysis is the timer that switches alpha off and allows reassembly with beta-gamma. Without it, alpha stays GTP-bound. RGS proteins normally speed this step. Pearl: such activating changes in Gs occur in some somatotroph adenomas.",
+      "x": "G alpha's intrinsic GTPase terminates signalling by hydrolysing GTP to GDP, aided by RGS proteins. Failure of hydrolysis prolongs the active GTP-bound state even after receptor stimulation ends.",
       "w": [
-        "GDP release depends on receptor-driven exchange, not GTPase activity.",
-        "The ligand site is on the receptor and is unaffected.",
-        "Reassembly requires GDP-bound alpha, which cannot form here."
+        "GDP–GTP exchange is specified as intact, so active alpha can form.",
+        "Ligand unbinding does not instantly remove previously bound GTP.",
+        "Reassembly of the inactive heterotrimer is favoured by GDP-bound alpha; hydrolysis is the impaired step."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -811,24 +811,24 @@
       "id": "phys-hormonal-signaling-20261223-026",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A patient's response to a nebulised beta-2 agonist declines after frequent repeated use. Which early event best explains homologous desensitisation?",
+      "q": "Repeated beta-2 agonist exposure reduces the response to beta-2 stimulation in airway smooth muscle within minutes, while another Gs-coupled receptor still signals normally. Which early event best explains receptor-specific desensitisation?",
       "o": [
-        "GRK phosphorylation of the occupied receptor followed by arrestin binding",
-        "Irreversible covalent binding of the agonist to the receptor binding pocket",
-        "Permanent deletion of the receptor gene from airway smooth muscle cells",
-        "Increased synthesis of Gs alpha subunits followed by receptor recycling"
+        "GRK phosphorylation of occupied beta-2 receptors followed by beta-arrestin recruitment",
+        "PKA-dependent phosphorylation broadly blunting multiple unrelated Gs-coupled receptors",
+        "Reduced cellular adenylyl cyclase expression after long-term transcriptional adaptation",
+        "Reduced Gs expression across all receptors sharing that transducer"
       ],
       "a": 0,
-      "x": "G protein-coupled receptor kinases preferentially phosphorylate agonist-occupied receptors. Beta-arrestin then blocks G protein coupling and promotes internalisation. Memory: GRK tags, arrestin arrests.",
+      "x": "Homologous desensitisation targets the occupied receptor: GRK phosphorylation promotes arrestin binding, reducing receptor–G-protein coupling and often promoting internalisation.",
       "w": [
-        "Common beta-2 agonists bind reversibly.",
-        "Desensitisation is reversible and does not alter DNA.",
-        "More Gs would tend to enhance rather than blunt the response."
+        "Broad PKA-mediated desensitisation is more consistent with heterologous effects rather than selectively impaired beta-2 response.",
+        "A global transcriptional decrease in cyclase is relatively slow and would affect other Gs pathways.",
+        "Loss of Gs would impair other Gs-coupled receptors as well."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -843,24 +843,24 @@
       "id": "phys-hormonal-signaling-20261223-027",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Vagal stimulation slows the sinoatrial node within a fraction of a second. Which mechanism provides this rapid direct effect on potassium channels?",
+      "q": "In an isolated SA node, acetylcholine still produces rapid hyperpolarization when adenylyl cyclase activity is clamped, but the response disappears after blocking G protein beta-gamma signaling. Which pathway explains this?",
       "o": [
-        "IP3 from Gq releasing calcium to close potassium channels",
-        "Alpha-s activating PKA to open potassium channels",
-        "Beta-gamma subunits from Gi opening GIRK channels",
-        "Nicotinic receptor cation influx into nodal cells"
+        "Gq-mediated IP3 release leading to closure of nodal potassium channels",
+        "Gs-mediated PKA phosphorylation opening potassium channels",
+        "Gi/o beta-gamma subunits directly opening GIRK channels",
+        "Nicotinic receptor activation directly increasing sodium entry into sinoatrial cells"
       ],
       "a": 2,
-      "x": "Acetylcholine at M2 receptors activates Gi. Freed beta-gamma binds the KACh (GIRK) channel directly, hyperpolarising the pacemaker cell; no diffusible messenger is needed. Alpha-i also lowers cAMP. Memory: beta-gamma goes straight to the gate.",
+      "x": "M2 receptor activation releases Gi/o beta-gamma subunits that directly activate inward rectifier K+ channels (GIRK). This fast response is distinct from Gi-alpha-mediated lowering of cAMP.",
       "w": [
-        "M2 signals through Gi, not Gq.",
-        "Gs belongs to sympathetic beta-1 stimulation and speeds the node.",
-        "Cardiac vagal effects are muscarinic."
+        "This is not the rapid direct M2 receptor–GIRK pathway.",
+        "M2 receptors couple to Gi/o, not Gs, and direct GIRK gating does not require PKA.",
+        "Nodal parasympathetic effector signaling is muscarinic; nicotinic transmission occurs at autonomic ganglia."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -875,24 +875,24 @@
       "id": "phys-hormonal-signaling-20261223-028",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "An asymptomatic man has mild hypercalcaemia, non-suppressed PTH and a urine calcium-to-creatinine clearance ratio below 0.01. What is the underlying defect?",
+      "q": "An asymptomatic adult and several first-degree relatives have lifelong mild hypercalcaemia with PTH inappropriately normal. Renal function and vitamin D status are normal; urine calcium-to-creatinine clearance ratio is 0.006. Which mechanism can explain both PTH and renal findings?",
       "o": [
         "Inactivating variant of the calcium-sensing receptor",
-        "Activating variant of the calcium-sensing receptor",
-        "Autonomous parathyroid adenoma",
-        "Activating variant of the PTH-1 receptor"
+        "Activating CaSR variant with lower calcium threshold for PTH suppression",
+        "Autonomous parathyroid adenoma with normal CaSR signaling in renal tubules",
+        "Activating variant of PTH-1 receptor with autonomous receptor signaling"
       ],
       "a": 0,
-      "x": "Familial hypocalciuric hypercalcaemia raises the set point: parathyroid and kidney sense calcium poorly, so PTH persists and calcium is retained. The CaSR is a GPCR. Pearl: parathyroidectomy is usually not useful. Memory: low urine calcium, leave the glands.",
+      "x": "Familial hypocalciuric hypercalcaemia often reflects inactivating CaSR variants, raising the threshold for PTH suppression and reducing urinary calcium excretion. Low clearance supports but does not alone definitively establish the diagnosis.",
       "w": [
-        "Activation causes autosomal dominant hypocalcaemia.",
-        "Primary hyperparathyroidism usually has a higher urinary calcium ratio.",
-        "This causes hypercalcaemia with suppressed PTH."
+        "This tends to cause hypocalcaemia and relative hypercalciuria.",
+        "It can cause hypercalcaemia and nonsuppressed PTH, but familial lifelong hypocalciuria suggests altered calcium sensing.",
+        "Constitutive PTH receptor activation does not explain the characteristic CaSR-dependent set-point shift in parathyroid and renal cells."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -907,12 +907,12 @@
       "id": "phys-hormonal-signaling-20261223-029",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A male infant has polyuria and hypernatraemia. Urine stays dilute after desmopressin, and maternal male relatives are similarly affected. Which receptor is most likely defective?",
+      "q": "A male infant with X-linked nephrogenic diabetes insipidus has elevated vasopressin. Desmopressin fails to increase principal-cell cAMP, but direct adenylyl cyclase stimulation restores AQP2 insertion. Which receptor is defective?",
       "o": [
         "V2 vasopressin receptor",
         "V1a vasopressin receptor",
@@ -920,13 +920,13 @@
         "Mineralocorticoid receptor"
       ],
       "a": 0,
-      "x": "X-linked nephrogenic diabetes insipidus is due to AVPR2 mutation. V2 normally couples to Gs, raises cAMP and inserts aquaporin-2 into the apical membrane of principal cells. Memory: V2 is for two kidneys and water.",
+      "x": "Collecting duct V2 receptors signal via Gs, adenylyl cyclase and cAMP to promote AQP2 insertion. Restoration by direct stimulation localizes the defect upstream of adenylyl cyclase and is consistent with an AVPR2 defect.",
       "w": [
-        "V1a mediates vasoconstriction through Gq and does not control aquaporin-2.",
-        "It governs uterine contraction and milk ejection.",
-        "Its defect causes salt wasting, not isolated water diuresis."
+        "Mainly signals via Gq in vascular smooth muscle rather than Gs in collecting duct principal cells.",
+        "Primarily signals via Gq and does not mediate the principal vasopressin-induced water-permeability response.",
+        "Regulates sodium retention and potassium secretion but is not the collecting-duct Gs receptor for ADH."
       ],
-      "question_type": "clinical_vignette",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Costanzo, Physiology; topic: renal physiology, water balance",
       "rights_status": "original",
@@ -939,26 +939,26 @@
       "id": "phys-hormonal-signaling-20261223-030",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A girl has precocious puberty, irregular café-au-lait patches and polyostotic fibrous dysplasia. What best explains these findings?",
+      "q": "A girl has irregular cafe-au-lait patches, polyostotic fibrous dysplasia and gonadotropin-independent precocious puberty. Cultured cells from affected bone show persistently high cAMP despite absence of ligand; unaffected skin has normal signaling. What is the molecular defect?",
       "o": [
-        "Germline inactivating mutation of Gs alpha",
-        "Activating mutation of the insulin receptor",
-        "Postzygotic activating mutation of Gs alpha",
-        "Loss of the Gq alpha subunit in all tissues"
+        "Germline loss of Gs alpha signaling with PTH resistance",
+        "Germline activating calcium-sensing receptor mutation",
+        "Postzygotic activating mutation of Gs alpha producing mosaic cAMP activation",
+        "Postzygotic loss of Gq alpha with reduced PLC signaling"
       ],
       "a": 2,
-      "x": "McCune-Albright syndrome arises from a mosaic GNAS mutation that impairs GTP hydrolysis, so affected cells make cAMP without ligand. Endocrine glands behave autonomously. Memory: three Ps: pigmentation, puberty, polyostotic disease.",
+      "x": "McCune–Albright syndrome involves mosaic GNAS activating mutations that persistently stimulate cAMP signaling in affected tissues. Postzygotic mosaicism explains patchy involvement and autonomous endocrine function.",
       "w": [
-        "Inactivation produces hormone resistance, as in pseudohypoparathyroidism type 1a.",
-        "This does not produce this triad.",
-        "The disorder is mosaic gain of Gs function, not global Gq loss."
+        "Loss of Gs function can cause hormone resistance and does not explain mosaic autonomous endocrine activation.",
+        "This tends to cause hypocalcaemia and altered calcium homeostasis, not mosaic fibrous dysplasia.",
+        "Reduced Gq signaling does not account for constitutive cAMP production in affected tissues."
       ],
-      "question_type": "clinical_vignette",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Ganong's Review of Medical Physiology; topic: cell signalling and clinical correlations",
       "rights_status": "original",
@@ -1099,24 +1099,24 @@
       "id": "phys-hormonal-signaling-20261223-035",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which membrane phospholipid is cleaved by phospholipase C to yield IP3 and DAG?",
+      "q": "Gq activation increases cytosolic IP3 and membrane-associated DAG within seconds. Which substrate is consumed directly by the catalytic step generating both messengers?",
       "o": [
         "Phosphatidylinositol 4,5-bisphosphate",
-        "Phosphatidylcholine",
-        "Phosphatidylserine",
-        "Sphingomyelin"
+        "Phosphatidylinositol 3,4,5-trisphosphate",
+        "Phosphatidic acid",
+        "Phosphatidylcholine"
       ],
       "a": 0,
-      "x": "Gq-activated PLC-beta splits PIP2 into water-soluble IP3 and membrane-bound DAG. Memory: PIP2 splits into two messengers.",
+      "x": "Gq activates PLC-beta, which cleaves PIP2 to produce soluble IP3 and membrane-bound DAG. PIP2 is the immediate precursor of both products.",
       "w": [
-        "It can yield DAG by other phospholipases but cannot yield IP3.",
-        "It assists PKC activation but is not the source of IP3.",
-        "Its hydrolysis yields ceramide."
+        "PIP3 is generated by PI3K and functions as a signalling lipid, not the standard PLC precursor of IP3 and DAG.",
+        "Phosphatidic acid can be converted to DAG but cannot provide the inositol trisphosphate head group.",
+        "Phosphatidylcholine can participate in DAG-generating pathways but does not supply IP3."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1131,24 +1131,24 @@
       "id": "phys-hormonal-signaling-20261223-036",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "The principal intracellular target of IP3 is a calcium channel located on the:",
+      "q": "A cell lacking extracellular Ca2+ is activated through Gq. A brief intracellular calcium transient persists but disappears after ER stores are depleted. Which primary channel permits this IP3-dependent response?",
       "o": [
-        "Apical plasma membrane",
-        "Inner mitochondrial membrane",
-        "Endoplasmic or sarcoplasmic reticulum",
-        "Nuclear pore complex"
+        "Orai1 in the plasma membrane",
+        "Voltage-gated Ca2+ channels at the cell surface",
+        "IP3 receptor on the endoplasmic or sarcoplasmic reticulum",
+        "Mitochondrial calcium uniporter"
       ],
       "a": 2,
-      "x": "IP3 diffuses through cytosol and opens IP3 receptors on the ER, releasing stored calcium. Memory: IP3 is the postman to the calcium store.",
+      "x": "IP3 opens IP3 receptors located on intracellular calcium stores, releasing luminal calcium into cytosol even when extracellular calcium is unavailable.",
       "w": [
-        "The classical IP3 receptor releases calcium from internal stores.",
-        "Mitochondrial uptake uses a separate calcium uniporter.",
-        "Nuclear pores permit traffic but are not the IP3 target."
+        "Orai1 mediates store-operated entry from extracellular fluid after depletion.",
+        "Surface voltage-gated channels require available extracellular Ca2+.",
+        "The uniporter primarily drives mitochondrial calcium uptake, rather than IP3-gated release from ER."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1163,24 +1163,24 @@
       "id": "phys-hormonal-signaling-20261223-037",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which combination is required for full activation of a conventional protein kinase C isoform?",
+      "q": "In a lipid-vesicle assay, a conventional PKC isoform translocates after an increase in cytosolic Ca2+. Full catalytic activation requires addition of the physiological membrane lipid activators. Which combination fits?",
       "o": [
-        "Cyclic AMP, calcium and the binding protein calmodulin",
-        "IP3, cyclic GMP and membrane phosphatidylcholine",
-        "Calcium, diacylglycerol and phosphatidylserine",
-        "GTP, ATP and phosphorylated tyrosine residues"
+        "DAG and phosphatidylserine without any calcium requirement",
+        "Calcium, PIP3 and phosphatidic acid",
+        "Calcium, DAG and phosphatidylserine",
+        "Phosphatidylserine alone without calcium or DAG"
       ],
       "a": 2,
-      "x": "Calcium draws conventional PKC to the inner leaflet, where phosphatidylserine and DAG complete activation. Novel isoforms need DAG but not calcium; atypical ones need neither. Memory: conventional PKC needs the Complete set.",
+      "x": "Conventional PKCs require Ca2+ and DAG-dependent membrane recruitment/activation, supported by anionic phospholipid phosphatidylserine. Novel PKCs are generally DAG-responsive without Ca2+ dependence.",
       "w": [
-        "cAMP activates PKA; calmodulin serves other kinases.",
-        "IP3 does not directly bind PKC and cGMP activates PKG.",
-        "These do not constitute the PKC activating signals."
+        "DAG dependence in the absence of a Ca2+ requirement better fits novel PKCs.",
+        "PIP3 and phosphatidic acid are not the classic combination for conventional PKC activation.",
+        "Atypical isoforms differ in their regulatory lipid requirements; conventional isoforms need the described Ca2+/DAG signals."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1195,24 +1195,24 @@
       "id": "phys-hormonal-signaling-20261223-038",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "In vascular smooth muscle, an agonist raises cytosolic calcium through IP3. What directly leads to cross-bridge cycling?",
+      "q": "An alpha-1 agonist raises calcium normally in isolated vascular smooth muscle, but an experimental inhibitor prevents phosphorylation of the regulatory myosin light chain. Which calcium-dependent step is most directly blocked?",
       "o": [
-        "Calcium binding to troponin C",
-        "Activation of myosin light chain phosphatase",
-        "Phosphorylation of phospholamban by calmodulin alone",
-        "Calcium-calmodulin activation of myosin light chain kinase"
+        "Ca2+ binding to troponin C",
+        "Calcium-dependent activation of myosin light-chain phosphatase",
+        "Rho kinase-dependent inhibition of myosin phosphatase independent of calcium",
+        "Calcium-calmodulin-dependent activation of myosin light-chain kinase"
       ],
       "a": 3,
-      "x": "Calcium binds calmodulin, which activates MLCK; phosphorylation of the regulatory myosin light chain allows actin-myosin cycling. Relaxation needs myosin light chain phosphatase. Memory: smooth muscle is a myosin-side switch.",
+      "x": "Ca2+–calmodulin activates MLCK, which phosphorylates regulatory myosin light chains and permits contraction. Other pathways change calcium sensitivity, but this is the immediate Ca2+-dependent myosin kinase step.",
       "w": [
-        "Smooth muscle lacks the troponin system.",
-        "The phosphatase promotes relaxation.",
-        "Phospholamban affects calcium reuptake and does not initiate cross-bridge cycling."
+        "Smooth muscle has no skeletal-muscle-style troponin control system.",
+        "Myosin phosphatase dephosphorylates myosin and generally promotes relaxation.",
+        "Rho kinase regulates myofilament calcium sensitisation largely by inhibiting myosin phosphatase; it is not the specified direct Ca2+-calmodulin activation step."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1227,24 +1227,24 @@
       "id": "phys-hormonal-signaling-20261223-039",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A patient in vasodilatory shock receives vasopressin, and blood pressure rises. The pressor effect mainly uses which receptor and pathway?",
+      "q": "Vasopressin increases vascular tone even when collecting-duct V2 receptors are blocked. Which signalling mechanism remains available in vascular smooth muscle?",
       "o": [
-        "V2 receptor, Gs and cAMP",
-        "V1a receptor, Gq and IP3/DAG",
-        "V1a receptor, Gi and lower IP3",
-        "Natriuretic peptide receptor and cGMP"
+        "V2 receptor–Gs–cAMP",
+        "V1a receptor–Gq–PLC–IP3/DAG",
+        "V1a receptor–Gi–reduced adenylyl cyclase",
+        "V1b receptor–Gq in anterior pituitary corticotrophs"
       ],
       "a": 1,
-      "x": "V1a on vascular smooth muscle couples to Gq, raising calcium and causing vasoconstriction. Its renal V2 counterpart uses Gs. Memory: V1 squeezes Vessels, V2 saves water.",
+      "x": "V1a receptors mediate vasoconstriction through Gq/PLC and intracellular Ca2+ signalling in vascular smooth muscle. V2 mediates antidiuresis via Gs in collecting ducts.",
       "w": [
-        "This pathway mediates water reabsorption.",
-        "V1a is Gq coupled and raises IP3.",
-        "cGMP signalling relaxes vessels and vasopressin does not use it."
+        "This is the blocked renal antidiuretic pathway.",
+        "V1a principally couples to Gq rather than inhibiting adenylyl cyclase via Gi.",
+        "V1b receptors are important in pituitary ACTH responses, not the principal direct vascular receptor."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -1259,24 +1259,24 @@
       "id": "phys-hormonal-signaling-20261223-040",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Phenylephrine instilled into the eye dilates the pupil. Which events occur in the dilator pupillae?",
+      "q": "After topical phenylephrine, a pupil dilates while accommodation remains largely intact. Which receptor and intracellular pathway directly contract the radial dilator muscle?",
       "o": [
-        "Alpha-2 activation of Gs with cAMP rise",
-        "Alpha-1 activation of Gq with IP3-mediated calcium release",
-        "M3 blockade of the ciliary muscle",
-        "Beta-2 activation causing calcium release from the sphincter"
+        "Alpha-2–Gi–reduced adenylyl cyclase in dilator smooth muscle",
+        "Alpha-1–Gq–PLC–IP3-mediated Ca2+ release",
+        "M3–Gq–PLC-mediated Ca2+ release in radial muscle",
+        "Beta-2–Gs–cAMP-mediated radial muscle contraction"
       ],
       "a": 1,
-      "x": "Alpha-1 receptors on radial dilator muscle couple to Gq; calcium rises, the muscle contracts and causes mydriasis without cycloplegia. Memory: HAVe 1 M&M: H1, alpha-1, V1, M1 and M3 use Gq.",
+      "x": "Phenylephrine stimulates alpha-1 receptors on the radial dilator muscle. Gq activates PLC, raises intracellular calcium and produces radial contraction/mydriasis without primary cycloplegia.",
       "w": [
-        "Alpha-2 receptors couple to Gi.",
-        "Phenylephrine is an adrenergic agonist and spares accommodation.",
-        "Pupillary constriction by the sphincter is mainly muscarinic."
+        "Alpha-2 receptors couple to Gi and are not the main postsynaptic phenylephrine target here.",
+        "M3 signalling contracts the sphincter pupillae and ciliary muscle, producing miosis/accommodation rather than this selective radial contraction.",
+        "Beta-2 signalling principally raises cAMP and is not the dominant radial muscle contraction pathway."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -1296,19 +1296,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "After IP3 empties endoplasmic reticulum calcium stores, sustained calcium entry occurs when:",
+      "q": "After brief agonist stimulation a calcium transient persists in Ca2+-free extracellular medium but rapidly decays. Reintroducing extracellular Ca2+ produces a sustained influx, which is lost after STIM1 deletion. Which mechanism normally explains the sustained phase?",
       "o": [
-        "STIM1 senses store depletion and activates Orai1 channels",
-        "Ryanodine receptors in the plasma membrane admit calcium",
-        "SERCA reverses and imports extracellular calcium",
-        "DAG directly opens STIM1 on the Golgi apparatus"
+        "ER luminal Ca2+ depletion activates STIM1 coupling to Orai1 plasma-membrane channels",
+        "IP3 directly opens extracellular Ca2+ entry channels without store sensing",
+        "SERCA directly transports extracellular Ca2+ through the plasma membrane",
+        "Ryanodine receptor activation creates the primary plasma-membrane Ca2+ pore"
       ],
       "a": 0,
-      "x": "STIM1 in the ER membrane senses low luminal calcium, clusters near the plasma membrane and opens Orai1. This store-operated entry refills stores and is vital for T cell activation. Pearl: defects cause immunodeficiency.",
+      "x": "STIM1 senses depleted ER luminal calcium, accumulates at ER–plasma membrane contacts and activates Orai channels that support store-operated calcium entry.",
       "w": [
-        "Ryanodine receptors are on the reticulum, not the plasma membrane.",
-        "SERCA pumps cytosolic calcium into the reticulum.",
-        "STIM1 responds to ER calcium depletion."
+        "This does not account for loss of entry after STIM1 deletion; IP3 principally opens internal-store receptors.",
+        "SERCA pumps cytosolic calcium into ER/SR, rather than transporting calcium through plasma membrane.",
+        "Ryanodine receptors release internal-store calcium and are not the usual plasma-membrane SOCE pore."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1360,19 +1360,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which PLC isoform is typically recruited to a phosphorylated receptor tyrosine kinase through SH2 domains?",
+      "q": "Two receptors generate IP3. One uses Gq, while the other induces phosphotyrosine docking of an enzyme containing SH2 domains. Which enzyme most directly generates IP3 in the second pathway?",
       "o": [
         "PLC-beta",
-        "Phospholipase A2",
+        "PLC-delta",
         "PLC-gamma",
-        "Phospholipase D"
+        "PLC-epsilon"
       ],
       "a": 2,
-      "x": "PLC-gamma has SH2 domains that dock on phosphotyrosines and is then phosphorylated. PLC-beta is the isoform driven by Gq and beta-gamma. Memory: beta for GPCR, gamma for growth factor receptors.",
+      "x": "PLC-gamma contains SH2 domains that recruit it to phosphorylated receptor tyrosine kinase complexes, enabling PLC-catalysed PIP2 cleavage and IP3/DAG formation.",
       "w": [
-        "PLC-beta is mainly activated by G protein subunits.",
-        "It releases arachidonic acid and is not the SH2 PLC isoform.",
-        "It produces phosphatidic acid rather than IP3."
+        "PLC-beta is the classical Gq-activated isoform.",
+        "PLC-delta is regulated mainly by membrane phosphoinositides and calcium rather than canonical RTK SH2 docking.",
+        "PLC-epsilon integrates signals from small GTPases such as Ras/Rap, not the canonical SH2-mediated RTK recruitment mechanism."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1387,24 +1387,24 @@
       "id": "phys-hormonal-signaling-20261223-044",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A phorbol ester produces persistent PKC activation mainly because it:",
+      "q": "A conventional PKC remains membrane-associated and active far beyond the normal decay of agonist-generated DAG after addition of a phorbol ester. Which molecular property best explains this prolongation?",
       "o": [
-        "Mimics diacylglycerol and is degraded slowly",
-        "Mimics IP3 and opens calcium channels",
-        "Blocks ATP binding by the kinase",
-        "Increases adenylyl cyclase activity directly"
+        "The ester acts as a persistent ligand at PKC's DAG-binding C1 domain",
+        "The ester directly activates adenylyl cyclase and raises cAMP",
+        "The ester binds the PKC Ca2+-binding C2 domain in place of calcium",
+        "The ester inhibits all PLC activity, preventing new IP3 and DAG production"
       ],
       "a": 0,
-      "x": "Phorbol esters occupy the DAG-binding C1 domain but persist far longer than DAG. They are classical experimental tumour promoters. Memory: phorbol is a DAG that will not leave.",
+      "x": "Phorbol esters bind PKC C1 domains as relatively persistent DAG mimetics. Their slower removal prolongs signalling in the acute experiment; chronic exposure can additionally downregulate PKC.",
       "w": [
-        "Phorbol esters act at the DAG site, not the IP3 receptor.",
-        "That would inhibit phosphorylation.",
-        "Forskolin, not phorbol ester, is the classical direct cyclase activator."
+        "cAMP signalling through PKA does not account for directly sustained C1-domain occupation.",
+        "The C2 domain mediates calcium-dependent interactions in conventional PKC; phorbol esters act at the DAG site.",
+        "PLC inhibition reduces endogenous second messenger production rather than mimicking DAG at PKC."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1424,19 +1424,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "DAG generated during receptor stimulation can yield a precursor for prostaglandin synthesis. Which product is released?",
+      "q": "PLC-derived DAG contains arachidonate at the sn-2 position. Sequential action of DAG lipase and monoacylglycerol lipase releases which precursor for cyclooxygenase-dependent prostaglandin synthesis?",
       "o": [
-        "Inositol 1,3,4,5-tetrakisphosphate",
+        "2-arachidonoylglycerol",
+        "Phosphatidic acid",
         "Ceramide",
-        "Cholesterol",
-        "Arachidonic acid"
+        "Free arachidonic acid"
       ],
       "a": 3,
-      "x": "DAG lipase can release arachidonic acid from the sn-2 position, feeding cyclooxygenase and lipoxygenase pathways. DAG kinase instead makes phosphatidic acid. Phospholipase A2 is another major source.",
+      "x": "DAG lipase generates 2-arachidonoylglycerol, which monoacylglycerol lipase hydrolyses to free arachidonic acid. The released fatty acid is the cyclooxygenase substrate for prostaglandin synthesis. PLA2 is another major source.",
       "w": [
-        "This is made by phosphorylating IP3, not from DAG.",
-        "Ceramide derives from sphingolipid metabolism.",
-        "DAG breakdown does not produce a sterol."
+        "2-AG is an intermediate after DAG lipase; the subsequent monoacylglycerol lipase step releases the free fatty acid.",
+        "DAG kinase produces phosphatidic acid, a different pathway.",
+        "Ceramide derives primarily from sphingolipid metabolism and is not the required free arachidonate precursor."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1451,24 +1451,24 @@
       "id": "phys-hormonal-signaling-20261223-046",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Acetylcholine relaxes an intact artery but constricts it after endothelial removal. What is the initial endothelial event responsible for relaxation?",
+      "q": "An acetylcholine-stimulated intact artery relaxes, but denuding its endothelium converts that response into contraction. Which endothelial sequence normally initiates relaxation?",
       "o": [
-        "M2-Gi signalling lowers endothelial cAMP",
-        "M3-Gq signalling raises calcium and activates eNOS",
-        "Nicotinic activation releases endothelin",
-        "Endothelial PKC directly phosphorylates smooth muscle actin"
+        "M2–Gi activation decreases endothelial cAMP and directly inhibits smooth-muscle MLCK",
+        "M3–Gq activation raises endothelial Ca2+, activating calmodulin-dependent eNOS",
+        "Endothelial nicotinic receptor activation releases endothelin to activate smooth-muscle sGC",
+        "M3–Gq activates the smooth-muscle Rho kinase pathway, relaxing the vessel"
       ],
       "a": 1,
-      "x": "Endothelial M3 receptors raise IP3 and calcium; calcium-calmodulin activates eNOS. NO diffuses to smooth muscle, activates soluble guanylyl cyclase and raises cGMP. Without endothelium, muscle M3 receptors contract the vessel.",
+      "x": "Endothelial muscarinic signalling increases calcium and activates eNOS through calmodulin. NO diffuses to smooth muscle, activates soluble guanylyl cyclase and raises cGMP, promoting relaxation.",
       "w": [
-        "This does not generate the nitric oxide needed for relaxation.",
-        "Endothelin is a vasoconstrictor.",
-        "PKC cannot act across cells in this way; NO is the diffusible signal."
+        "This is not the characteristic NO-generating endothelial calcium pathway.",
+        "Endothelin is generally vasoconstrictor; NO activates soluble guanylyl cyclase.",
+        "Rho kinase increases smooth-muscle calcium sensitivity and favours contraction rather than explaining endothelial NO-mediated relaxation."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1483,24 +1483,24 @@
       "id": "phys-hormonal-signaling-20261223-047",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Adenylyl cyclase forms cyclic AMP directly from:",
+      "q": "Purified adenylyl cyclase is incubated with labelled nucleotides. After Gs activation, the product contains a 3',5'-cyclic phosphate and adenine. Which substrate provides the corresponding nucleotide directly?",
       "o": [
         "ADP",
-        "5-prime AMP",
+        "5'-AMP",
         "GTP",
         "ATP"
       ],
       "a": 3,
-      "x": "Membrane adenylyl cyclase converts ATP to cAMP and pyrophosphate; it is stimulated by Gs and inhibited by Gi. Memory: cyclase cuts and circles ATP.",
+      "x": "Adenylyl cyclase converts ATP to 3',5'-cAMP with release of pyrophosphate. Phosphodiesterase converts cAMP back to 5'-AMP.",
       "w": [
-        "ADP is not the substrate of adenylyl cyclase.",
-        "5-prime AMP is the product of cAMP breakdown by phosphodiesterase.",
-        "GTP is the substrate of guanylyl cyclase."
+        "ADP is not the specific substrate used to produce cAMP and pyrophosphate.",
+        "5'-AMP is the breakdown product of cyclic AMP, not the cyclase substrate.",
+        "Guanylyl cyclase uses GTP to form cGMP."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1515,24 +1515,24 @@
       "id": "phys-hormonal-signaling-20261223-048",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "How does cAMP activate protein kinase A?",
+      "q": "A mutation removes cAMP-binding domains from PKA regulatory subunits but preserves their interaction with the catalytic subunits. After adenylyl cyclase is stimulated normally, which initiating step is impaired?",
       "o": [
-        "It binds catalytic subunits and joins them to regulatory subunits",
-        "It donates its phosphate to the kinase",
-        "It phosphorylates tyrosine residues of the kinase",
-        "It binds regulatory subunits and frees the catalytic subunits"
+        "cAMP phosphorylation of regulatory subunits by direct phosphate transfer",
+        "Binding of cAMP to catalytic subunits, improving tethering to regulatory subunits",
+        "Autophosphorylation of an intrinsic receptor tyrosine kinase",
+        "cAMP binding to regulatory units, relieving inhibition of catalytic subunits"
       ],
       "a": 3,
-      "x": "Inactive PKA is a tetramer of two regulatory and two catalytic subunits. Four cAMP molecules bind the regulatory pair, releasing active catalytic units that phosphorylate serine and threonine. Memory: cAMP unties the brakes.",
+      "x": "PKA regulatory subunits bind cAMP, changing the regulatory–catalytic interaction and promoting catalytic activity toward serine/threonine substrates. Loss of regulatory cAMP-binding sites blunts this response.",
       "w": [
-        "cAMP binds the regulatory subunits and relieves inhibition.",
-        "Phosphate for substrate phosphorylation comes from ATP.",
-        "cAMP is an allosteric ligand, not a kinase."
+        "cAMP is an allosteric regulator, not the phosphoryl donor for PKA.",
+        "The classical cAMP-binding sites are on the regulatory subunits; enhanced inhibitory tethering is the opposite expected effect.",
+        "PKA activation occurs downstream of cyclic nucleotide signalling, not through an intrinsic receptor kinase."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1547,24 +1547,24 @@
       "id": "phys-hormonal-signaling-20261223-049",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A traveller has profuse rice-water stools. The toxin responsible causes intestinal chloride secretion by which mechanism?",
+      "q": "An enterotoxin produces prolonged intestinal chloride secretion even after its activating receptor signal has ceased. Intracellular cAMP remains high because G alpha s cannot terminate its active state. Which mechanism explains the secretory current?",
       "o": [
-        "Persistent Gs activation raising cAMP and opening CFTR",
-        "Gi activation lowering cAMP and closing CFTR",
-        "Direct inhibition of the basolateral sodium pump",
-        "Membrane guanylyl cyclase activation by the toxin"
+        "Persistent Gs activation elevates cAMP/PKA activity, stimulating CFTR",
+        "Inactivation of Gi directly decreases adenylyl cyclase activity and closes CFTR",
+        "Activation of membrane guanylyl cyclase raises cGMP instead of cAMP",
+        "Activation of phospholipase C primarily raises IP3 with no persistent cAMP effect"
       ],
       "a": 0,
-      "x": "Cholera toxin ADP-ribosylates Gs alpha and blocks its GTPase. High cAMP activates PKA, which phosphorylates CFTR; sodium and water follow. Pearl: oral rehydration works because SGLT1 remains functional.",
+      "x": "Cholera toxin ADP-ribosylates Gs alpha and impairs GTP hydrolysis. Sustained cAMP activates PKA and enhances CFTR-mediated chloride secretion, promoting fluid loss.",
       "w": [
-        "This would reduce secretion.",
-        "Cholera toxin acts on Gs, not the pump.",
-        "This is characteristic of heat-stable enterotoxin of E. coli."
+        "Removing Gi inhibition would tend to raise, not decrease, adenylyl cyclase activity; Gs is the lesion specified.",
+        "Heat-stable enterotoxin of E. coli classically activates guanylyl cyclase C; the lesion here elevates cAMP via Gs.",
+        "PLC/IP3 signalling does not explain the sustained Gs/cAMP abnormality."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -1579,24 +1579,24 @@
       "id": "phys-hormonal-signaling-20261223-050",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A patient with acute decompensated heart failure receives milrinone. Why does cardiac contractility increase?",
+      "q": "Milrinone increases contractile force despite beta-adrenergic receptor blockade. Myocardial cAMP remains elevated without increased cAMP production. Which target is most consistent with this effect?",
       "o": [
-        "Direct stimulation of beta-1 receptors",
-        "Inhibition of the sodium-potassium pump",
-        "Reduced cAMP breakdown by phosphodiesterase 3 inhibition",
-        "Reduced cGMP breakdown by phosphodiesterase 5 inhibition"
+        "Beta-1 receptor agonism",
+        "Na+/K+ ATPase inhibition with altered Na+/Ca2+ exchange",
+        "PDE3 inhibition reducing cAMP hydrolysis",
+        "PDE5 inhibition reducing predominantly cGMP hydrolysis"
       ],
       "a": 2,
-      "x": "Milrinone inhibits PDE3, raising cAMP in myocardium and increasing calcium handling. In vascular smooth muscle the rise in cAMP dilates, so it is an inodilator. Pearl: hypotension and arrhythmias limit use.",
+      "x": "PDE3 inhibition slows myocardial cAMP breakdown, increasing PKA-dependent calcium handling and contractile force independent of direct beta-1 receptor activation. Vascular smooth-muscle cAMP effects also support vasodilation.",
       "w": [
-        "That is how dobutamine acts.",
-        "This is the action of digoxin.",
-        "PDE5 inhibitors such as sildenafil act mainly on vessels, not as this inotrope."
+        "Beta-1 agonism increases cAMP production and is compromised by receptor blockade.",
+        "Digoxin increases intracellular calcium by altering sodium-dependent NCX rather than preventing cAMP hydrolysis.",
+        "PDE5 is chiefly cGMP-specific, so this does not directly explain the sustained cAMP signal."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -1611,26 +1611,26 @@
       "id": "phys-hormonal-signaling-20261223-051",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which event best explains how cAMP can alter transcription of specific genes?",
+      "q": "A reporter gene containing a cAMP response element is induced by forskolin. A mutant PKA cannot release its catalytic subunits when cAMP binds. Which normal event explaining the reporter induction is now blocked?",
       "o": [
-        "cAMP binds DNA response elements as a transcription factor",
-        "PKA catalytic subunits enter the nucleus and phosphorylate CREB",
-        "Adenylyl cyclase moves into the nucleus and methylates histones",
-        "Regulatory subunits of PKA splice messenger RNA"
+        "Epac activation directly phosphorylates CREB through its intrinsic kinase domain",
+        "Free PKA catalytic subunits phosphorylate nuclear CREB",
+        "cAMP activates phosphodiesterase to produce a nuclear transcriptional signal",
+        "PKA regulatory subunits enter the nucleus and phosphorylate CREB"
       ],
       "a": 1,
-      "x": "Phosphorylated CREB recruits CREB-binding protein at cAMP response elements. This gives cAMP slow genomic effects in addition to rapid enzyme effects. Memory: CREB is the cAMP REsponse element Binder.",
+      "x": "Adenylyl cyclase activation raises cAMP. Binding cAMP to regulatory PKA subunits releases catalytic subunits that phosphorylate CREB and facilitate transcription of responsive genes.",
       "w": [
-        "cAMP does not bind DNA directly here.",
-        "Membrane adenylyl cyclase does not perform this role.",
-        "Splicing is not the mechanism of cAMP gene induction."
+        "Epac is an exchange factor for Rap GTPases, not a CREB kinase.",
+        "PDEs hydrolyse cAMP and terminate its signaling.",
+        "The released catalytic subunits mediate phosphorylation."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Boron and Boulpaep, Medical Physiology; topic: regulation of gene expression",
       "rights_status": "original",
@@ -1643,24 +1643,24 @@
       "id": "phys-hormonal-signaling-20261223-052",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "During fasting, glucagon rapidly increases hepatic glycogen breakdown. Which cascade is correct?",
+      "q": "A hepatocyte is exposed to glucagon, but mutation makes phosphorylase kinase insensitive to PKA phosphorylation. Which normal signaling sequence is disrupted?",
       "o": [
-        "Protein phosphatase 1 activates phosphorylase by dephosphorylation",
-        "PKA activates glycogen synthase, which releases glucose",
+        "PKA activates protein phosphatase 1, which dephosphorylates and activates glycogen phosphorylase",
+        "PKA phosphorylates and activates glycogen synthase, leading to glucose release",
         "PKA activates phosphorylase kinase, which activates glycogen phosphorylase",
-        "PKG activates glucokinase to liberate glucose"
+        "PKA directly activates glucose-6-phosphatase, bypassing glycogen phosphorylase"
       ],
       "a": 2,
       "x": "cAMP-PKA phosphorylates phosphorylase kinase, which phosphorylates glycogen phosphorylase. PKA also inactivates glycogen synthase, preventing a futile cycle. Memory: in fasting, phosphorylate to break down.",
       "w": [
-        "Dephosphorylation inactivates glycogen phosphorylase.",
-        "Synthase builds glycogen and is inhibited by PKA.",
-        "Glucokinase phosphorylates glucose and promotes its use or storage."
+        "Protein phosphatase 1 dephosphorylates glycogen phosphorylase toward its less active form.",
+        "PKA-mediated phosphorylation inhibits glycogen synthase and does not cause glycogen breakdown through synthase.",
+        "Release of glucose residues from glycogen requires glycogen phosphorylase."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1739,24 +1739,24 @@
       "id": "phys-hormonal-signaling-20261223-055",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Sympathetic stimulation speeds ventricular relaxation. Which PKA action is chiefly responsible?",
+      "q": "In isolated cardiac myocytes, beta-1 stimulation increases contraction but fails to accelerate sarcoplasmic reticulum Ca2+ reuptake because a regulatory protein lacks its PKA phosphorylation site. Which normal action is missing?",
       "o": [
         "Phosphorylation of phospholamban, relieving SERCA inhibition",
-        "Phosphorylation of phospholamban to stop SERCA activity",
-        "Increase in troponin C affinity for calcium",
-        "Closure of L-type calcium channels"
+        "Phosphorylation of phospholamban increases its inhibition of SERCA",
+        "Phosphorylation of L-type calcium channels increases calcium entry",
+        "Phosphorylation of ryanodine receptors increases systolic calcium release"
       ],
       "a": 0,
       "x": "Phosphorylated phospholamban no longer restrains SERCA2a, so calcium returns to the reticulum faster (lusitropy) and more is available for the next beat. Troponin I phosphorylation also helps.",
       "w": [
-        "Phosphorylation enhances SERCA activity.",
-        "PKA-mediated troponin I phosphorylation lowers calcium sensitivity.",
-        "PKA increases L-type calcium current."
+        "This would slow sarcoplasmic reticulum calcium uptake and relaxation.",
+        "This contributes to inotropy but does not directly accelerate calcium sequestration during relaxation.",
+        "This increases calcium release, whereas accelerated relaxation depends strongly on reuptake."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -1779,16 +1779,16 @@
       "q": "Two hormones raise cAMP in the same cell but produce different responses. Which feature best explains this specificity?",
       "o": [
         "A-kinase anchoring proteins localise PKA signalling complexes",
-        "Each hormone produces a chemically distinct form of cAMP",
-        "PKA phosphorylates a single universal substrate",
-        "cAMP freely equalises instantly, removing local differences"
+        "Different Gs receptors produce different nucleotide isomers of cAMP",
+        "Each activated PKA catalytic subunit can phosphorylate only one substrate in the entire cell",
+        "Unrestricted rapid diffusion equalizes cAMP throughout the cell"
       ],
       "a": 0,
       "x": "AKAPs tether PKA near particular substrates, and phosphodiesterases and phosphatases restrict the spread of signals, creating local microdomains. Memory: same messenger, different postcode.",
       "w": [
-        "cAMP is one molecule whatever the stimulus.",
-        "PKA has many substrates.",
-        "Instant equalisation would abolish rather than explain specificity."
+        "cAMP has the same chemical identity regardless of its initiating receptor.",
+        "PKA can phosphorylate multiple substrates; proximity and compartmentalization influence specificity.",
+        "Compartmentalized cAMP signaling and localized kinase complexes enable selective responses."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1803,26 +1803,26 @@
       "id": "phys-hormonal-signaling-20261223-057",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "An investigator needs to raise cellular cAMP while bypassing hormone receptors. Which agent is most appropriate?",
+      "q": "In a cell with nonfunctional stimulatory Gs and negligible basal cAMP synthesis, adenylyl cyclase is structurally intact. Which agent can directly stimulate formation of cAMP without activating a GPCR or Gs?",
       "o": [
         "Forskolin",
-        "Propranolol",
-        "Phorbol myristate acetate",
-        "Thapsigargin"
+        "Isoproterenol",
+        "Cholera toxin",
+        "IBMX"
       ],
       "a": 0,
-      "x": "Forskolin directly activates most membrane adenylyl cyclase isoforms. A response to forskolin but not hormone places the block upstream of cyclase. Memory: forskolin goes straight for the cyclase.",
+      "x": "Forskolin directly activates susceptible membrane adenylyl cyclase isoforms, bypassing receptors and stimulatory G protein activation. A phosphodiesterase inhibitor prevents degradation rather than directly stimulating synthesis.",
       "w": [
-        "Propranolol blocks beta receptors and tends to prevent cAMP rise.",
-        "It activates PKC by mimicking DAG.",
-        "It inhibits SERCA and raises cytosolic calcium."
+        "A beta-adrenergic agonist raises cAMP through a membrane receptor, which is blocked in the premise.",
+        "It elevates cAMP by modifying Gs, so its effect depends on functional Gs.",
+        "Phosphodiesterase inhibition slows cAMP breakdown; with negligible synthesis it cannot directly activate adenylyl cyclase."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Boron and Boulpaep, Medical Physiology; topic: adenylyl cyclase regulation",
       "rights_status": "original",
@@ -1867,26 +1867,26 @@
       "id": "phys-hormonal-signaling-20261223-059",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which islet cell type secretes somatostatin?",
+      "q": "Selective disruption of a minority endocrine cell population in a pancreatic islet increases release of both insulin and glucagon. Normally its peptide acts locally through inhibitory Gi-coupled receptors. Which cell and peptide provide this inhibitory tone?",
       "o": [
-        "Alpha cells",
-        "Beta cells",
-        "PP cells",
-        "Delta cells"
+        "Alpha-cell glucagon secretion",
+        "Beta-cell insulin secretion",
+        "PP-cell pancreatic polypeptide secretion",
+        "Delta-cell somatostatin secretion"
       ],
       "a": 3,
-      "x": "Delta cells release somatostatin, which restrains insulin and glucagon locally and slows gastrointestinal function. Memory: B for insulin (beta), A for glucagon (alpha), D damps both.",
+      "x": "Islet delta cells release somatostatin, which inhibits neighbouring beta- and alpha-cell secretion through paracrine signaling. Receptor blockade removes that inhibitory tone.",
       "w": [
-        "Alpha cells secrete glucagon.",
-        "Beta cells secrete insulin, C-peptide and amylin.",
-        "PP (F) cells secrete pancreatic polypeptide."
+        "Glucagon generally supports glucose production and can stimulate insulin release; it does not provide the described dual inhibitory tone.",
+        "Insulin is primarily secreted in response to glucose and participates in inhibitory regulation of alpha cells; it is not the delta-cell product described.",
+        "PP cells have distinct exocrine and vagal regulatory effects and are not the principal source of somatostatin."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Ganong's Review of Medical Physiology; topic: endocrine functions of the pancreas",
       "rights_status": "original",
@@ -1899,26 +1899,26 @@
       "id": "phys-hormonal-signaling-20261223-060",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which organ is the principal target of glucagon for raising fasting blood glucose?",
+      "q": "During a short fast, glucagon rises and endogenous glucose production increases. Which organ is the principal direct glucagon target that can release glucose from glycogen to maintain circulating glucose?",
       "o": [
-        "Liver",
-        "Skeletal muscle",
-        "Brain",
-        "Red blood cells"
+        "Liver, via glycogenolysis and glucose-6-phosphate hydrolysis",
+        "Skeletal muscle, where glycogen can directly supply circulating free glucose",
+        "Adipose tissue, where fatty acid oxidation directly generates circulating glucose",
+        "Renal medulla, where glycolysis supplies net glucose release during fasting"
       ],
       "a": 0,
       "x": "Glucagon acts through hepatic Gs-coupled receptors to increase glycogenolysis and gluconeogenesis. It reaches the liver first through the portal vein. Memory: glucagon talks to the liver.",
       "w": [
-        "Muscle lacks meaningful glucagon receptors and glucose-6-phosphatase.",
-        "The brain consumes glucose and is not the source of output.",
-        "Red cells only consume glucose through glycolysis."
+        "Skeletal muscle lacks significant glucose-6-phosphatase and has no major direct glucagon response for systemic glucose output.",
+        "Fatty acids do not yield net glucose in humans; glycerol may supply hepatic glucose production instead.",
+        "Renal gluconeogenesis is mainly cortical; the liver is the major direct glucagon target for fasting glucose output."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Guyton and Hall Textbook of Medical Physiology; topic: insulin, glucagon and diabetes mellitus",
       "rights_status": "original",
@@ -1936,19 +1936,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "In the classical model of islet microcirculation, which pattern allows local regulation of alpha cells by beta cell products?",
+      "q": "In the traditional core-to-mantle model of islet microcirculation (an idealized model, not universal human anatomy), which flow direction could expose alpha cells preferentially to beta-cell secretory products?",
       "o": [
-        "Flow from alpha cells to beta cells through hepatic sinusoids",
-        "Separate arterial supply with no exchange between cell types",
-        "Retrograde flow of bile through islet capillaries",
-        "Flow from the beta cell-rich core towards the peripheral mantle"
+        "Preferential perfusion from alpha-cell mantle to beta-cell core",
+        "Parallel perfusion of core and mantle with no downstream exposure to insulin",
+        "Direct arterial perfusion of mantle cells followed by endocrine-free venous drainage from the core",
+        "From a beta-cell-rich core toward the non-beta-cell mantle"
       ],
       "a": 3,
-      "x": "The classical rodent-based model has blood reaching the beta core first, exposing peripheral alpha and delta cells to high insulin. Human islets are more intermingled and flow patterns vary, so treat this as a model. Memory: core to coat.",
+      "x": "In the classical model, perfusion of the beta-cell core precedes the non-beta-cell mantle, allowing insulin and other beta-cell products to affect alpha cells. Actual human islet architecture and flow are more heterogeneous, so this is a model rather than a universal anatomy claim.",
       "w": [
-        "Hepatic sinusoids are downstream of the islets.",
-        "Islet cells share a rich capillary network and interact.",
-        "Bile does not perfuse islets."
+        "This direction would expose beta cells first to alpha-cell products rather than expose alpha cells first to beta-cell products.",
+        "Without downstream exposure this topology does not explain beta-to-alpha effects through blood flow.",
+        "This does not provide the specified direction of local insulin delivery."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -1995,24 +1995,24 @@
       "id": "phys-hormonal-signaling-20261223-063",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
       "q": "A woman has weight loss, new diabetes, anaemia and a migrating erythematous, eroded rash on the groin. Which investigation best supports the likely diagnosis?",
       "o": [
-        "Plasma vasoactive intestinal peptide",
+        "Fasting plasma pancreatic polypeptide",
         "Fasting serum gastrin",
-        "Urinary 5-hydroxyindoleacetic acid",
+        "Plasma vasoactive intestinal peptide",
         "Fasting plasma glucagon"
       ],
       "a": 3,
       "x": "Necrolytic migratory erythema with diabetes suggests glucagonoma. Markedly raised glucagon supports it; hypoaminoacidaemia and venous thrombosis are associated. Memory: D's: diabetes, dermatitis, deep vein thrombosis.",
       "w": [
-        "This is used for watery diarrhoea syndromes.",
-        "This investigates refractory ulcer disease.",
-        "This investigates carcinoid syndrome."
+        "It may be raised with some pancreatic neuroendocrine tumors but is not the specific marker for the syndrome described.",
+        "Gastrinoma typically presents with acid hypersecretion and peptic ulcer disease, rather than necrolytic migratory erythema.",
+        "VIP excess mainly causes secretory diarrhoea and hypokalaemia."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -2027,24 +2027,24 @@
       "id": "phys-hormonal-signaling-20261223-064",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
       "q": "A pure protein meal does not normally cause marked hypoglycaemia despite stimulating insulin. Why?",
       "o": [
-        "Amino acids suppress glucagon completely",
-        "Insulin released by amino acids has no biological activity",
-        "Amino acids block all GLUT4 transporters",
-        "Amino acids also stimulate glucagon secretion"
+        "Glucagon falls so that hepatic glucose output and glucose uptake decrease together",
+        "Insulin secretion is delayed until amino acid absorption has ended",
+        "Amino acid-induced incretin release prevents hepatic glycogenolysis completely",
+        "Amino acids stimulate glucagon as well as insulin, preserving hepatic glucose output"
       ],
       "a": 3,
       "x": "Arginine and other amino acids raise both hormones. Insulin promotes amino acid uptake, while glucagon maintains hepatic glucose output. Memory: protein calls both.",
       "w": [
-        "Many amino acids are glucagon secretagogues.",
-        "The insulin is fully active.",
-        "No such general block occurs."
+        "Amino acids stimulate, rather than uniformly suppress, glucagon.",
+        "Amino acids can stimulate insulin promptly during absorption.",
+        "Suppression of hepatic output would tend to increase hypoglycaemia risk, not protect against it."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -2059,26 +2059,26 @@
       "id": "phys-hormonal-signaling-20261223-065",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which secretory pattern is most typical of pancreatic polypeptide?",
+      "q": "A mixed-meal test is repeated after pharmacologic vagal cholinergic blockade. The response of pancreatic polypeptide is selectively attenuated. Which normal pattern explains this result?",
       "o": [
-        "Is completely abolished by intake of any mixed or protein-rich food",
-        "Is secreted only by islet beta cells along with stored insulin",
-        "Acts chiefly to stimulate gallbladder emptying after fatty meals",
-        "Rises after a mixed meal through vagal cholinergic stimulation"
+        "Its response to a meal depends principally on GIP acting on beta cells",
+        "Its meal-induced release is enhanced when vagal cholinergic signaling is interrupted",
+        "Its primary physiological action is stimulation of gallbladder contraction through CCK receptors",
+        "Its meal-induced release depends largely on vagal cholinergic stimulation"
       ],
       "a": 3,
       "x": "PP increases after protein-rich meals largely through vagal pathways and inhibits exocrine pancreatic secretion and gallbladder contraction. Pearl: it can be a marker of pancreatic neuroendocrine tumours and vagal integrity.",
       "w": [
-        "Meals raise rather than abolish it.",
-        "It comes from PP (F) cells.",
-        "It tends to inhibit gallbladder contraction."
+        "Pancreatic polypeptide derives chiefly from PP cells, with vagal signaling important in meal responses.",
+        "Vagal blockade attenuates the characteristic pancreatic polypeptide response.",
+        "Pancreatic polypeptide modulates pancreatic and gastrointestinal function; gallbladder contraction is classically stimulated by CCK."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Ganong's Review of Medical Physiology; topic: pancreatic polypeptide",
       "rights_status": "original",
@@ -2091,24 +2091,24 @@
       "id": "phys-hormonal-signaling-20261223-066",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Oral glucose produces a greater insulin response than intravenous glucose giving a matched plasma glucose profile. What accounts for most of this difference?",
+      "q": "Oral and intravenous glucose challenges are matched for plasma glucose. The higher insulin response with oral glucose is exaggerated by inhibiting dipeptidyl peptidase-4. Which pathway best explains this difference?",
       "o": [
-        "Faster hepatic degradation of intravenous glucose",
-        "Secretin-mediated direct inhibition of alpha cells",
+        "Enteral glucose stimulates pancreatic glucagon release which fully accounts for the increased beta-cell response",
+        "The oral load slows renal insulin clearance relative to the intravenous glucose clamp",
         "Release of GLP-1 and GIP from intestine",
-        "Absorption of intact insulin from food"
+        "Portal glucose sensing acts solely through vagal efferents without intestinal hormones"
       ],
       "a": 2,
       "x": "This incretin effect uses gut hormones that raise beta cell cAMP and amplify glucose-dependent secretion. It is blunted in type 2 diabetes. DPP-4 rapidly inactivates incretins, the basis of gliptins.",
       "w": [
-        "Route differences in degradation do not explain amplified insulin release.",
-        "Secretin is not the principal incretin.",
-        "Dietary insulin is digested and does not explain the effect."
+        "The matched glycaemic response is predominantly explained by intestinal incretin signaling.",
+        "Insulin clearance alone is not the established physiological explanation of the incretin effect.",
+        "Neural and portal inputs may contribute, but GLP-1 and GIP explain a major component of the difference."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -2155,26 +2155,26 @@
       "id": "phys-hormonal-signaling-20261223-068",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A patient with severe hyperkalaemia receives regular insulin with glucose. How does insulin lower plasma potassium?",
+      "q": "Within minutes after insulin administration, plasma K+ falls with negligible change in urinary K+ excretion. Which immediate mechanism explains the redistribution?",
       "o": [
-        "Increases renal potassium excretion through glucose diuresis",
+        "Inhibits renal reabsorption of potassium directly through blockade of NKCC2",
         "Shifts potassium into cells by increasing sodium pump activity",
-        "Binds potassium in plasma as a complex",
-        "Exchanges potassium for calcium in the intestine"
+        "Promotes potassium loss through a rapid increase in aldosterone secretion",
+        "Activates outward potassium channels in skeletal muscle leading to net potassium efflux"
       ],
       "a": 1,
       "x": "Insulin increases Na-K ATPase activity and membrane abundance, mainly in muscle and liver. It redistributes potassium but does not remove it from the body. Glucose prevents hypoglycaemia.",
       "w": [
-        "The therapeutic effect is a transcellular shift.",
-        "Insulin does not chelate potassium.",
-        "Intestinal binding requires agents such as potassium binders."
+        "The rapid insulin effect reflects redistribution, not direct loop-diuretic action.",
+        "Renal excretion is not the main immediate action of insulin.",
+        "The observed plasma fall requires net cellular potassium uptake."
       ],
-      "question_type": "clinical_vignette",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Guyton and Hall Textbook of Medical Physiology; topic: potassium balance",
       "rights_status": "original",
@@ -2219,24 +2219,24 @@
       "id": "phys-hormonal-signaling-20261223-070",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "During intense sympathetic activation, insulin secretion is restrained mainly through:",
+      "q": "During sympathetic activation, a beta cell exposed to catecholamines shows Gi-mediated reduction in cAMP and suppressed insulin release. Which receptor mediates this inhibitory response despite concurrent beta-adrenergic signaling?",
       "o": [
-        "Beta-2 receptors on beta cells",
-        "Alpha-2 receptors on beta cells",
-        "M3 receptors on beta cells",
-        "GLP-1 receptors on beta cells"
+        "Beta-2 receptor activation stimulating Gs and increasing beta-cell cAMP",
+        "Alpha-2 adrenergic receptors on beta cells",
+        "Alpha-1 receptor activation stimulating Gq and increasing intracellular calcium",
+        "M3 receptor activation stimulating Gq and potentiating secretion"
       ],
       "a": 1,
       "x": "Alpha-2 receptors couple to Gi, lower cAMP and inhibit exocytosis. Beta-2 stimulation can increase secretion, but the alpha-2 effect dominates during stress. Pearl: phaeochromocytoma can cause hyperglycaemia.",
       "w": [
-        "Beta-2 stimulation tends to increase insulin release.",
-        "M3 activation by vagal fibres increases secretion.",
-        "GLP-1 receptors amplify insulin secretion."
+        "Beta-2 effects generally favor insulin secretion rather than restraint.",
+        "The principal inhibitory catecholamine receptor on beta cells is alpha-2.",
+        "Parasympathetic cholinergic stimulation facilitates meal-associated insulin secretion."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -2251,26 +2251,26 @@
       "id": "phys-hormonal-signaling-20261223-071",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which peptide hormone is stored in beta cell granules and co-secreted with insulin?",
+      "q": "After a meal, a beta-cell-derived peptide co-released with insulin slows gastric emptying, promotes satiety and reduces inappropriate postprandial glucagon secretion. Which peptide is it?",
       "o": [
-        "Glucagon",
-        "Somatostatin",
-        "Amylin",
+        "GLP-1",
+        "C-peptide",
+        "Amylin (islet amyloid polypeptide)",
         "Pancreatic polypeptide"
       ],
       "a": 2,
-      "x": "Amylin (islet amyloid polypeptide) is released with insulin after meals and complements it by limiting glucose appearance in blood. Memory: amylin is insulin's partner.",
+      "x": "Amylin is co-stored and co-secreted from beta cells with insulin. It moderates gastric emptying, suppresses postprandial glucagon and contributes to satiety. C-peptide is also co-secreted but is not responsible for this characteristic physiological profile.",
       "w": [
-        "Glucagon is an alpha cell hormone.",
-        "Somatostatin is a delta cell hormone.",
-        "It is secreted by PP cells."
+        "GLP-1 primarily originates from intestinal L cells and is not the beta-cell granule partner of insulin.",
+        "C-peptide is co-released but the signaling peptide responsible for the stated gastric and satiety actions is amylin.",
+        "This is primarily secreted by PP cells, not co-stored with insulin in beta-cell granules."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Boron and Boulpaep, Medical Physiology; topic: the endocrine pancreas",
       "rights_status": "original",
@@ -2283,24 +2283,24 @@
       "id": "phys-hormonal-signaling-20261223-072",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A nurse has recurrent hypoglycaemia. Plasma insulin is high while C-peptide is suppressed. What is the most likely cause?",
+      "q": "A supervised sample during symptomatic hypoglycaemia shows glucose 38 mg/dL, clearly elevated insulin, suppressed C-peptide and proinsulin, suppressed beta-hydroxybutyrate, and a negative secretagogue screen. What is the most likely mechanism?",
       "o": [
-        "Insulin-secreting beta cell tumour",
-        "Surreptitious sulfonylurea ingestion",
-        "Glucagon-secreting alpha cell tumour",
-        "Surreptitious injection of insulin"
+        "Insulinoma with endogenous insulin and C-peptide secretion",
+        "Sulfonylurea exposure causing endogenous beta-cell insulin release",
+        "Insulin autoimmune syndrome with endogenous insulin secretion and variable measured C-peptide",
+        "Exogenous insulin-mediated hypoglycaemia"
       ],
       "a": 3,
-      "x": "Pharmaceutical insulin contains no C-peptide, and it suppresses the patient's own beta cells. Memory: injected insulin comes without its C.",
+      "x": "Injected insulin suppresses endogenous beta-cell secretion, so C-peptide and proinsulin are low while insulin activity suppresses ketogenesis. Assay detection varies with insulin analogues, but the specified confirmed pattern favors exogenous insulin over endogenous hyperinsulinism.",
       "w": [
-        "Insulinoma raises both insulin and C-peptide.",
-        "Sulfonylureas stimulate endogenous release, so C-peptide is high.",
-        "Glucagonoma tends to cause hyperglycaemia."
+        "An insulinoma normally produces endogenous C-peptide alongside insulin.",
+        "Secretagogues stimulate both insulin and C-peptide release.",
+        "The marked suppression of C-peptide during hypoglycaemia is more typical of exogenous insulin; antibody interference may require separate assessment."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -2315,24 +2315,24 @@
       "id": "phys-hormonal-signaling-20261223-073",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A patient has hypoglycaemia with high insulin and high C-peptide. Which test is essential before localising an insulinoma?",
+      "q": "A supervised hypoglycaemic sample shows high insulin and C-peptide with suppressed beta-hydroxybutyrate. Both insulinoma and sulfonylurea exposure remain possible. Which test directly distinguishes these mechanisms before tumor localization?",
       "o": [
-        "Oral glucose tolerance test with timed insulin",
+        "Insulin autoantibody measurement alone without a secretagogue screen",
         "Plasma or urine screen for insulin secretagogues",
-        "Glycated haemoglobin and fructosamine levels",
-        "Plasma renin activity and aldosterone ratio"
+        "Fasting glucagon measurement as the initial discriminator",
+        "Immediate pancreatic CT before excluding drug-induced insulin secretion"
       ],
       "a": 1,
       "x": "Sulfonylureas and meglitinides reproduce the biochemistry of insulinoma. Sample during hypoglycaemia and screen for these drugs before imaging. Insulin antibodies are also considered in the work-up.",
       "w": [
-        "It is not reliable for separating these causes.",
-        "It cannot identify the source of hyperinsulinaemia.",
-        "Renin does not evaluate hypoglycaemia."
+        "Antibodies may be relevant in selected cases but do not exclude sulfonylurea exposure.",
+        "Glucagon reflects counter-regulatory responses rather than establishing the cause of inappropriate insulin secretion.",
+        "Imaging can find incidental lesions; secretagogue-induced hyperinsulinaemia should be excluded before localization."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -2347,26 +2347,26 @@
       "id": "phys-hormonal-signaling-20261223-074",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which set of effects is characteristic of amylin?",
+      "q": "A peptide released with insulin is administered during a meal challenge. Which combination of responses would identify an amylin-like physiological effect rather than a direct insulin receptor action?",
       "o": [
-        "Faster gastric emptying, more glucagon and greater hunger",
+        "Slower gastric emptying, increased postprandial glucagon and increased satiety",
         "Slower gastric emptying, less glucagon after meals and greater satiety",
-        "Direct translocation of GLUT4 as its main action",
-        "Stimulation of hepatic ketogenesis and lipolysis"
+        "Faster gastric emptying, reduced postprandial glucagon and increased satiety",
+        "Slower gastric emptying, suppressed postprandial glucagon and increased appetite"
       ],
       "a": 1,
       "x": "Amylin acts largely via the brainstem (area postrema) to slow emptying, suppress postprandial glucagon and reduce food intake. Memory: amylin slows the plate.",
       "w": [
-        "These are opposite to amylin's actions.",
-        "That is a principal action of insulin.",
-        "These are not characteristic amylin effects."
+        "Amylin suppresses inappropriate postprandial glucagon rather than raising it.",
+        "Amylin slows gastric emptying.",
+        "Amylin promotes satiety and generally reduces appetite."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Boron and Boulpaep, Medical Physiology; topic: amylin",
       "rights_status": "original",
@@ -2379,24 +2379,24 @@
       "id": "phys-hormonal-signaling-20261223-075",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A patient with type 1 diabetes starts pramlintide before meals along with insulin. Which early risk needs particular counselling?",
+      "q": "A meal-time amylin analogue is combined with insulin in type 1 diabetes. Which early risk arises because glucose delivery and glucagon responses are altered while exogenous insulin continues acting?",
       "o": [
         "Severe hypoglycaemia, often requiring mealtime insulin reduction",
-        "Lactic acidosis from marked blockade of hepatic gluconeogenesis",
-        "Fluid retention from increased renal tubular sodium reabsorption",
-        "Genital mycotic infection from persistent and heavy glycosuria"
+        "Increased risk of ketoacidosis due to direct insulin receptor antagonism",
+        "Acute hyperglycaemia due to increased postprandial glucagon release",
+        "Accelerated gastric absorption causing an early glucose peak before insulin action"
       ],
       "a": 0,
       "x": "Pramlintide is an amylin analogue. Combined with insulin it can provoke severe hypoglycaemia, so mealtime insulin is reduced at initiation. Nausea is common. It should not be mixed in the same syringe.",
       "w": [
-        "This concern is linked to metformin.",
-        "This is typical of thiazolidinediones.",
-        "This is associated with SGLT2 inhibitors."
+        "Pramlintide does not antagonize the insulin receptor.",
+        "Amylin analogues suppress postprandial glucagon release.",
+        "Pramlintide delays gastric emptying rather than accelerates absorption."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -2411,24 +2411,24 @@
       "id": "phys-hormonal-signaling-20261223-076",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
       "q": "Islets from a patient with long-standing type 2 diabetes show extracellular amyloid. The deposit is chiefly derived from:",
       "o": [
-        "C-peptide",
-        "Immunoglobulin light chain",
-        "Serum amyloid A",
+        "Insulin aggregates generated by repeated injections",
+        "Transthyretin from the circulation",
+        "Proinsulin C-peptide cleavage fragments",
         "Islet amyloid polypeptide"
       ],
       "a": 3,
       "x": "Increased demand and abnormal handling favour aggregation of human amylin into fibrils; toxic aggregates contribute to beta cell loss. Memory: amylin makes amyloid.",
       "w": [
-        "C-peptide is not the principal fibril protein of islet amyloid.",
-        "This forms AL amyloid.",
-        "This forms AA amyloid in chronic inflammation."
+        "Local injection-site amyloid can derive from insulin, but pancreatic islet amyloid predominantly derives from IAPP.",
+        "Transthyretin amyloid more commonly affects myocardium and nerves, not typical T2DM islet amyloid.",
+        "IAPP is separately synthesized and co-secreted; C-peptide is not the major islet amyloid precursor."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -2451,16 +2451,16 @@
       "q": "Beta cells release insulin and C-peptide in equimolar amounts, yet peripheral fasting C-peptide molar concentration is several-fold higher. Why?",
       "o": [
         "Insulin undergoes greater hepatic first-pass extraction and faster clearance",
-        "Each proinsulin molecule yields several molecules of C-peptide on cleavage",
-        "Islet alpha cells add a large additional source of circulating C-peptide",
-        "C-peptide is continually regenerated from circulating insulin in the kidney"
+        "C-peptide is stored at a higher molar ratio in beta-cell granules than insulin",
+        "C-peptide undergoes greater hepatic first-pass extraction than insulin",
+        "Insulin has a longer plasma half-life and C-peptide has faster renal clearance"
       ],
       "a": 0,
       "x": "The liver removes about half of portal insulin on first pass, whereas C-peptide is cleared mainly by the kidney and more slowly. Hence C-peptide better reflects secretion. Pearl: renal failure raises C-peptide.",
       "w": [
-        "Each proinsulin yields one of each.",
-        "C-peptide is a marker of beta cell proinsulin processing.",
-        "No such conversion occurs."
+        "Cleavage of proinsulin yields insulin and C-peptide in equimolar amounts.",
+        "Greater extraction would lower systemic C-peptide, not explain its higher concentration.",
+        "Insulin has a shorter half-life; C-peptide persists longer and is substantially renally cleared."
       ],
       "question_type": "conceptual",
       "source_type": "original",
@@ -2480,19 +2480,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A young adult with diabetes has antibodies against ZnT8. What is the normal role of this target?",
+      "q": "A beta-cell protein targeted by type 1 diabetes autoantibodies is absent in cultured cells. Insulin synthesis persists, but granular zinc handling and insulin packaging are altered. Which normal function identifies ZnT8?",
       "o": [
-        "Closure of the ATP-sensitive potassium channel",
+        "Translocation of GLUT transporters to the beta-cell membrane",
         "Transport of zinc into insulin secretory granules",
-        "Phosphorylation of glucose entering the cell",
-        "Cleavage of C-peptide from proinsulin"
+        "Cytosolic zinc export directly into the portal circulation",
+        "ATP-dependent calcium pumping into the endoplasmic reticulum"
       ],
       "a": 1,
       "x": "ZnT8 loads zinc into beta cell granules, supporting insulin crystallisation and hexamer storage. ZnT8 antibodies are a marker of autoimmune diabetes alongside GAD65, IA-2 and insulin antibodies.",
       "w": [
-        "This depends on the Kir6.2 and SUR1 complex.",
-        "Glucokinase performs this step.",
-        "Prohormone convertases and carboxypeptidase E perform processing."
+        "ZnT8 is a zinc transporter, not the glucose-transport trafficking machinery.",
+        "ZnT8 transports zinc into insulin granules.",
+        "SERCA mediates calcium uptake into the ER; ZnT8 supplies granular zinc."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -2507,26 +2507,26 @@
       "id": "phys-hormonal-signaling-20261223-079",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "The human insulin gene is located on which chromosome?",
+      "q": "A neonate with permanent diabetes has a heterozygous variant in the gene encoding preproinsulin that disrupts disulfide-bond formation. GCK and potassium-channel genes are intact. Which chromosomal locus is implicated?",
       "o": [
-        "Chromosome 6",
-        "Chromosome 7",
-        "Chromosome 11",
-        "Chromosome 19"
+        "Chromosome 6p21.3",
+        "Chromosome 7p13",
+        "Chromosome 11p15.5",
+        "Chromosome 19p13.2"
       ],
       "a": 2,
-      "x": "The INS gene is on the short arm of chromosome 11. It encodes a single preproinsulin chain. Memory: insulin has two chains, chromosome 11 shows two ones.",
+      "x": "INS lies on chromosome 11p15.5; dominant mutations affecting its folding can cause neonatal diabetes through beta-cell stress. HLA susceptibility, GCK glucose sensing and INSR signaling are distinct loci and mechanisms.",
       "w": [
-        "Chromosome 6 carries HLA genes linked to type 1 diabetes risk.",
-        "Chromosome 7 carries the glucokinase gene.",
-        "Chromosome 19 carries the insulin receptor gene."
+        "HLA alleles influence autoimmune diabetes susceptibility but do not encode insulin.",
+        "GCK regulates glucose sensing and can cause MODY; it is not the insulin gene.",
+        "INSR encodes the insulin receptor rather than insulin itself."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Ganong's Review of Medical Physiology; topic: insulin structure and biosynthesis",
       "rights_status": "original",
@@ -2539,26 +2539,26 @@
       "id": "phys-hormonal-signaling-20261223-080",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Where is the signal peptide removed from preproinsulin?",
+      "q": "Pulse-labeling newly synthesized preproinsulin reveals conversion to proinsulin before Golgi transit or C-peptide excision. In which compartment does removal of the N-terminal signal peptide occur?",
       "o": [
-        "Nucleus",
-        "Mature secretory granule",
+        "Trans-Golgi network after sorting into secretory vesicles",
+        "Immature dense-core granule during cleavage at dibasic sites",
         "Rough endoplasmic reticulum",
-        "Extracellular fluid"
+        "Cytosol after completion of translation on free ribosomes"
       ],
       "a": 2,
       "x": "The signal peptide directs the nascent chain into the RER, where signal peptidase removes it, giving proinsulin. Memory: PRE leaves in the RER; C leaves in the granule.",
       "w": [
-        "Transcription and splicing occur there, not peptide cleavage.",
-        "Granules are the main site of C-peptide excision.",
-        "Signal peptide removal is completed well before exocytosis."
+        "Preproinsulin loses its signal peptide before reaching the Golgi.",
+        "Granules are the site of proinsulin processing, not initial signal-peptide removal.",
+        "The signal sequence directs nascent preproinsulin to the ER for translocation and cleavage."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Guyton and Hall Textbook of Medical Physiology; topic: insulin chemistry and synthesis",
       "rights_status": "original",
@@ -2571,26 +2571,26 @@
       "id": "phys-hormonal-signaling-20261223-081",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which description of human insulin structure is correct?",
+      "q": "During in vitro refolding of human mature insulin, correct A and B chain length and disulfide configuration must both be restored. Which structure is native?",
       "o": [
-        "A chain 30 and B chain 21 amino acids, with two disulfide bonds",
-        "A chain 21 and B chain 30 amino acids, with three disulfide bonds",
-        "A single chain of 51 amino acids with no disulfide bonds",
-        "Two identical chains joined by peptide bonds"
+        "A chain 21 and B chain 30 residues with two disulfide bonds, both interchain",
+        "A chain 21 and B chain 30 residues, with two interchain and one intrachain disulfide bonds",
+        "A chain 30 and B chain 21 residues with three disulfide bonds",
+        "A chain 21 and B chain 30 residues with three interchain disulfide bonds"
       ],
       "a": 1,
-      "x": "Two bonds link A and B chains (A7–B7, A20–B19) and one lies within the A chain (A6–A11). Total 51 residues. Memory: A is 21, B is 30.",
+      "x": "Mature insulin contains 51 amino acids in the A (21) and B (30) chains. Two disulfide bonds connect the chains and one is intrachain in the A chain.",
       "w": [
-        "Chain lengths are reversed and the bond count is wrong.",
-        "Mature insulin has two linked chains.",
-        "The chains differ and are joined by disulfide bridges."
+        "Insulin also has an intrachain disulfide within the A chain.",
+        "The chain lengths are reversed.",
+        "Only two bonds are interchain; the third lies within the A chain."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Ganong's Review of Medical Physiology; topic: insulin structure",
       "rights_status": "original",
@@ -2603,26 +2603,26 @@
       "id": "phys-hormonal-signaling-20261223-082",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which enzymes mainly convert proinsulin into mature insulin and free C-peptide?",
+      "q": "A beta-cell granule accumulates intact and partially processed proinsulin after disruption of peptide cleavage and removal of residual basic residues. Which normal enzymatic combination produces mature insulin and C-peptide?",
       "o": [
-        "Signal peptidase together with a nuclear DNA polymerase",
-        "Pepsin together with brush border enterokinase",
+        "Signal peptidase followed by prohormone convertase 2 without carboxypeptidase trimming",
+        "Furin and insulin-degrading enzyme as the principal granule processing enzymes",
         "Prohormone convertases 1/3 and 2 with carboxypeptidase E",
-        "Renin together with angiotensin-converting enzyme"
+        "Prohormone convertase 1/3 followed by dipeptidyl peptidase-4"
       ],
       "a": 2,
       "x": "Convertases cut at dibasic sites and carboxypeptidase E trims the exposed basic residues, mainly in maturing granules. C-peptide is then stored and released with insulin.",
       "w": [
-        "Signal peptidase only removes the signal peptide; DNA polymerase replicates DNA.",
-        "These are digestive enzymes.",
-        "These process angiotensin peptides."
+        "Signal peptidase removes the preproinsulin leader before granule processing; C-terminal basic residues must be trimmed.",
+        "Normal mature granule processing is predominantly mediated by PC1/3, PC2 and carboxypeptidase E.",
+        "DPP-4 cleaves incretin peptides; it does not perform the required normal proinsulin basic-residue trimming."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Boron and Boulpaep, Medical Physiology; topic: insulin synthesis",
       "rights_status": "original",
@@ -2674,17 +2674,17 @@
       ],
       "q": "An infant develops permanent insulin-deficient diabetes due to an INS mutation that prevents correct disulfide pairing. What causes progressive beta cell loss?",
       "o": [
-        "Toxic accumulation of excess mature insulin within the beta cell cytoplasm",
+        "Excess mature insulin accumulates in lysosomes because proinsulin cleavage is enhanced",
         "Accumulation of misfolded proinsulin with endoplasmic reticulum stress",
-        "Failure of alpha cells to release glucagon, causing secondary beta cell injury",
-        "Immune destruction of beta cells triggered by antibodies against GLUT4"
+        "Proinsulin is efficiently exported from the ER but accumulates because granule exocytosis is inhibited",
+        "Failure to sense extracellular glucose reduces insulin production without intracellular protein accumulation"
       ],
       "a": 1,
       "x": "Misfolded proinsulin accumulates, can trap normal proinsulin and triggers the unfolded protein response; prolonged stress causes apoptosis. This explains dominant inheritance. Insulin is required.",
       "w": [
-        "Insulin production is deficient.",
-        "The defect is in beta cell protein folding.",
-        "This is monogenic disease, not GLUT4 autoimmunity."
+        "The disulfide folding defect prevents normal maturation rather than increasing mature insulin.",
+        "Incorrect folding usually causes ER retention and unfolded-protein stress.",
+        "A folding mutation creates a toxic protein burden in beta cells, unlike an isolated glucose-sensing defect."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -2706,17 +2706,17 @@
       ],
       "q": "A 3-month-old with diabetes has an activating KCNJ11 mutation. Why may an oral sulfonylurea work?",
       "o": [
-        "It replaces the function of the missing insulin gene in beta cells",
-        "It opens the KATP channel, hyperpolarising the beta cell membrane",
-        "It increases the number of GLUT4 transporters on beta cell membranes",
+        "It activates glucokinase, increasing ATP independently of the mutant channel",
+        "It increases KATP opening and hyperpolarizes the membrane before calcium influx",
+        "It bypasses KATP by directly activating voltage-gated calcium channels regardless of membrane potential",
         "It closes the KATP channel, permitting depolarisation and exocytosis"
       ],
       "a": 3,
       "x": "Mutant Kir6.2 channels stay open despite ATP. Sulfonylureas act on SUR1 to close them; calcium then enters and releases stored insulin. Pearl: many such children can switch from insulin. Synthesis is intact.",
       "w": [
-        "Drugs do not replace genes and INS is intact.",
-        "Opening, as with diazoxide, would reduce secretion.",
-        "Beta cells do not depend on GLUT4 for glucose sensing."
+        "Sulfonylureas act directly at SUR1 rather than primarily increasing glucokinase activity.",
+        "Channel opening hyperpolarizes and reduces calcium entry; closure depolarizes.",
+        "Sulfonylureas close KATP via SUR1; calcium channels open secondarily after depolarization."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -2731,26 +2731,26 @@
       "id": "phys-hormonal-signaling-20261223-086",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "What is a major acute way in which raised glucose increases insulin biosynthesis?",
+      "q": "A brief glucose challenge increases radiolabeled amino acid incorporation into newly synthesized insulin even before INS mRNA abundance changes. Which acute biosynthetic regulation explains the observation?",
       "o": [
-        "Immediate duplication of the INS gene",
-        "Removal of ribosomes from the endoplasmic reticulum",
-        "Conversion of stored glucagon into insulin",
+        "Increased INS gene copy number in beta cells within minutes",
+        "New transcription of INS followed by degradation of pre-existing mRNA as the exclusive acute mechanism",
+        "Increased cleavage of stored proinsulin without any new peptide translation",
         "Enhanced translation of existing preproinsulin mRNA"
       ],
       "a": 3,
       "x": "Within about an hour glucose mainly increases translation; longer exposure also increases transcription and mRNA stability. This replenishes stores after secretion.",
       "w": [
-        "Gene copy number does not change.",
-        "This would reduce synthesis.",
-        "Glucagon cannot be converted to insulin."
+        "Gene amplification does not explain rapid physiological biosynthesis.",
+        "Transcription contributes over time, but acute glucose stimulation includes increased translation of existing transcripts.",
+        "Processing stored proinsulin does not represent new insulin biosynthesis."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Boron and Boulpaep, Medical Physiology; topic: regulation of insulin synthesis",
       "rights_status": "original",
@@ -2763,24 +2763,24 @@
       "id": "phys-hormonal-signaling-20261223-087",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "In mature beta cell granules, insulin is concentrated mainly as:",
+      "q": "A beta-cell granule loses its ability to concentrate zinc following disruption of ZnT8. Which normal insulin storage assembly is most directly impaired?",
       "o": [
-        "Zinc-containing hexamers",
-        "Free active monomers bound to albumin",
-        "Iron-containing tetramers",
-        "Glycogen-bound dimers"
+        "Zinc-coordinated insulin hexamers",
+        "Zinc-free monomers stabilized predominantly by C-peptide binding",
+        "Proinsulin dimers stabilized by disulfide bonds between separate proinsulin molecules",
+        "Mature insulin tetramers coordinated by calcium ions"
       ],
       "a": 0,
       "x": "Six insulin molecules associate around zinc and can crystallise, giving dense cores. After release, dilution dissociates them into active monomers. Memory: six in storage, one in action.",
       "w": [
-        "Albumin binding is not the granule storage form.",
-        "Zinc, not iron, organises insulin storage.",
-        "Insulin is not stored on glycogen."
+        "Stored insulin is concentrated in zinc-coordinated oligomers rather than C-peptide-bound monomers.",
+        "Proinsulin is processed; mature insulin is stored chiefly in noncovalent zinc-associated hexamers.",
+        "Zinc rather than calcium stabilizes the characteristic insulin hexamer."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -2795,24 +2795,24 @@
       "id": "phys-hormonal-signaling-20261223-088",
       "s": "Physiology",
       "t": "Endocrine physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Insulin lispro acts faster than regular insulin because reversing B28 proline and B29 lysine:",
+      "q": "Measurements show similar insulin receptor activity for regular human insulin and lispro once both are monomeric, but lispro enters the circulation faster after subcutaneous injection. Which molecular effect of the B28–B29 swap explains this?",
       "o": [
-        "Promotes precipitation at neutral subcutaneous pH",
-        "Adds a fatty acid chain that binds albumin",
-        "Changes it into an intracellular receptor agonist",
+        "Favours acidic soluble formulations that precipitate at physiological pH, delaying absorption",
+        "Increases albumin binding through covalent acylation of an amino-acid side chain",
+        "Increases receptor-mediated potency without changing oligomer dissociation",
         "Weakens self-association so monomers form quickly"
       ],
       "a": 3,
       "x": "Regular insulin hexamers must dissociate at the injection site. Lispro's sequence change reduces dimer formation and speeds absorption while keeping receptor action. Memory: LisPro = Lys then Pro.",
       "w": [
-        "Precipitation underlies the long action of glargine.",
-        "This is used in detemir and degludec.",
-        "It still acts on the membrane insulin receptor."
+        "This describes a long-acting precipitation strategy, not rapid lispro absorption.",
+        "This describes fatty-acid-linked longer-acting formulations.",
+        "Lispro’s rapid onset predominantly reflects reduced self-association at the injection site."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -2827,12 +2827,12 @@
       "id": "phys-hormonal-signaling-20261223-089",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which glucose transporter is chiefly responsible for insulin-stimulated uptake into skeletal muscle and adipose tissue?",
+      "q": "Cultured myocytes have normal insulin receptor phosphorylation but a mutation prevents the AS160-regulated trafficking of a major intracellular glucose transporter pool. Which carrier fails to increase at the plasma membrane after insulin stimulation?",
       "o": [
         "GLUT4",
         "GLUT1",
@@ -2842,11 +2842,11 @@
       "a": 0,
       "x": "Insulin moves GLUT4 from intracellular vesicles to the plasma membrane. Memory: GLUT4 is kept indoors until insulin knocks.",
       "w": [
-        "GLUT1 provides basal uptake in many tissues.",
-        "GLUT2 is a high-capacity transporter in liver and other sites.",
-        "GLUT3 is important for neuronal uptake."
+        "GLUT1 provides basal transport; it is not the main insulin-recruited transporter in skeletal muscle and adipocytes.",
+        "GLUT2 has tissue-specific roles including liver and does not account for insulin-responsive muscle uptake.",
+        "GLUT3 is prominent in neurons and is not the main insulin-translocated muscle carrier."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Guyton and Hall Textbook of Medical Physiology; topic: insulin and carbohydrate metabolism",
       "rights_status": "original",
@@ -2859,26 +2859,26 @@
       "id": "phys-hormonal-signaling-20261223-090",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Easy",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Fructose crosses the apical membrane of enterocytes mainly through:",
+      "q": "A perfused human intestinal segment absorbs fructose even after luminal Na+ is replaced by choline, but fructose transport falls when a specific apical facilitative carrier is inhibited. Which is the principal carrier under ordinary absorptive conditions?",
       "o": [
         "SGLT1",
-        "GLUT4",
-        "GLUT3",
+        "GLUT2",
+        "GLUT1",
         "GLUT5"
       ],
       "a": 3,
       "x": "GLUT5 is a fructose-specific facilitated transporter; GLUT2 carries much of it out basolaterally. Memory: Five for Fructose.",
       "w": [
-        "SGLT1 carries glucose and galactose with sodium.",
-        "GLUT4 is the insulin-responsive glucose transporter.",
-        "GLUT3 is mainly a glucose transporter."
+        "SGLT1 couples apical sodium entry to glucose and galactose uptake, not fructose uptake.",
+        "GLUT2 chiefly mediates basolateral monosaccharide export in this classic model, rather than the principal apical fructose entry.",
+        "GLUT1 mediates basal glucose uptake but is not the specialized apical fructose transporter."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Guyton and Hall Textbook of Medical Physiology; topic: digestion and absorption",
       "rights_status": "original",
@@ -2891,24 +2891,24 @@
       "id": "phys-hormonal-signaling-20261223-091",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "An infant has seizures and developmental delay. Blood glucose is normal but CSF glucose and CSF lactate are low. Which treatment is most rational?",
+      "q": "An infant with seizures and developmental delay has persistent hypoglycorrhachia, low CSF lactate and normal blood glucose due to SLC2A1 deficiency. Which treatment supplies cerebral energy through a substrate that bypasses the defective blood–brain barrier glucose transporter?",
       "o": [
-        "High-dose insulin therapy",
-        "Fructose-rich diet",
+        "High-carbohydrate feeding aimed at increasing systemic glucose for insulin-mediated brain uptake",
+        "A high-protein diet aimed at bypassing glucose transport by using circulating amino acids as the principal brain fuel",
         "Ketogenic diet",
-        "Long-term strict glucose restriction without ketosis support"
+        "Increasing dietary fructose as the main cerebral replacement fuel"
       ],
       "a": 2,
-      "x": "GLUT1 deficiency limits glucose transfer across the blood-brain barrier. Ketones enter by monocarboxylate transporters and supply an alternative brain fuel. Pearl: low CSF lactate argues against bacterial meningitis.",
+      "x": "GLUT1 deficiency impairs brain glucose entry. A medically supervised ketogenic diet supplies ketone bodies that use monocarboxylate transporters across the blood–brain barrier and provide an alternative oxidative fuel.",
       "w": [
-        "Insulin does not correct GLUT1 and risks hypoglycaemia.",
-        "Fructose does not provide an effective alternative brain fuel here.",
-        "Restriction alone supplies no replacement fuel; a structured ketogenic diet is needed."
+        "Entry of glucose into the brain is impaired by GLUT1 dysfunction and is not normally insulin-dependent.",
+        "Amino acids are not the established main alternative cerebral energy substrate for this transporter deficiency.",
+        "Fructose is not an effective established alternative energy substrate for GLUT1 deficiency."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -2923,24 +2923,24 @@
       "id": "phys-hormonal-signaling-20261223-092",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
       "q": "A child has hepatorenal glycogen accumulation, fasting hypoglycaemia, post-meal hyperglycaemia and proximal tubular dysfunction. Which transporter is defective?",
       "o": [
-        "GLUT4",
-        "GLUT5",
+        "SGLT2",
+        "GLUT1",
         "GLUT2",
-        "SGLT2"
+        "GLUT4"
       ],
       "a": 2,
       "x": "Fanconi-Bickel syndrome is caused by SLC2A2 mutation. Liver cannot exchange glucose properly and proximal tubules accumulate glucose and glycogen, causing Fanconi-type losses. Memory: GLUT2 goes two ways.",
       "w": [
-        "GLUT4 defects would mainly impair insulin-stimulated disposal.",
-        "GLUT5 handles fructose.",
-        "SGLT2 loss causes isolated renal glycosuria without hepatic glycogen storage."
+        "Isolated SGLT2 dysfunction causes renal glucosuria but does not explain hepatic glycogen storage and the characteristic glycemic pattern.",
+        "GLUT1 deficiency predominantly causes neurological manifestations and hypoglycorrhachia.",
+        "This does not explain the proximal tubulopathy and hepatic glycogen accumulation."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
@@ -2955,24 +2955,24 @@
       "id": "phys-hormonal-signaling-20261223-093",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A patient with type 2 diabetes lowers blood glucose with exercise despite insulin resistance. Which explanation is best?",
+      "q": "In insulin-resistant skeletal muscle, insulin-stimulated Akt signaling is blunted, but electrically stimulated contraction still increases surface glucose transporters. Which mechanism best explains this preserved response?",
       "o": [
-        "Contraction recruits GLUT4 through largely insulin-independent signals",
-        "Contraction replaces membrane GLUT4 with the fructose carrier GLUT5",
-        "Exercise increases release of free glucose from muscle into the blood",
-        "Contraction internalises glucose transporters to conserve muscle fuel"
+        "Contraction recruits GLUT4 through partly insulin-independent signaling, including AMPK-linked pathways",
+        "Contraction requires activation of the insulin receptor kinase before any GLUT4 recruitment",
+        "Contraction increases insulin-independent glucose uptake primarily by recruiting hepatic GLUT2 in muscle",
+        "Contraction suppresses AS160-related signaling and retains GLUT4 in intracellular storage vesicles"
       ],
       "a": 0,
       "x": "Muscle contraction moves GLUT4 to the membrane via AMPK and calcium-related pathways. Exercise also improves later insulin sensitivity. Pearl: insulin users may need food or dose adjustment.",
       "w": [
-        "No such isoform substitution occurs.",
-        "Muscle cannot release free glucose meaningfully.",
-        "Uptake increases during exercise."
+        "Contraction can recruit GLUT4 through pathways that do not require insulin receptor activation.",
+        "Skeletal muscle's main regulated glucose transporter remains GLUT4.",
+        "Contraction promotes rather than prevents translocation."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -2987,26 +2987,26 @@
       "id": "phys-hormonal-signaling-20261223-094",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which property makes GLUT3 well suited to neurons?",
+      "q": "A neuronal preparation with unchanged transporter Vmax must maintain glucose entry when extracellular glucose falls. Which kinetic property of GLUT3 most directly preserves a comparatively high fraction of maximum transport?",
       "o": [
         "Low Km and high affinity for glucose",
-        "Very high Km and low affinity",
-        "Absolute dependence on insulin",
-        "Sodium-coupled uphill transport"
+        "High Km enables uptake to remain strongly dependent on high extracellular glucose",
+        "An insulin-dependent intracellular storage pool enables uptake during fasting",
+        "Na+-coupled transport allows uphill accumulation despite low extracellular glucose"
       ],
       "a": 0,
-      "x": "GLUT3 keeps neuronal uptake near maximal across usual interstitial glucose levels, which are lower than plasma. Memory: low Km, keen to bind.",
+      "x": "Neuronal GLUT3 has a low Km, so transport maintains a greater fraction of its maximum rate at low extracellular glucose than a higher-Km carrier with the same Vmax. It is a facilitative glucose transporter and does not require insulin or sodium coupling.",
       "w": [
-        "This would make uptake fall sharply at usual brain glucose levels.",
-        "Neuronal GLUT3 transport does not require insulin.",
-        "GLUT transporters perform facilitated diffusion."
+        "A high Km means lower fractional transport at low substrate concentration.",
+        "Neuronal GLUT3 is primarily a constitutive high-affinity facilitative carrier.",
+        "GLUT3 facilitates gradient-driven transport; it does not couple glucose movement to sodium."
       ],
-      "question_type": "conceptual",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Guyton and Hall Textbook of Medical Physiology; topic: metabolism of carbohydrates",
       "rights_status": "original",
@@ -3019,24 +3019,24 @@
       "id": "phys-hormonal-signaling-20261223-095",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A drug blocks GLUT2 on the basolateral enterocyte membrane. Which immediate effect is most expected?",
+      "q": "A polarized enterocyte monolayer retains intact apical SGLT1 and the sodium gradient, while basolateral GLUT2 is acutely blocked. What is the immediate net transport consequence?",
       "o": [
-        "Loss of the apical sodium-glucose binding site",
-        "Reduced exit of absorbed monosaccharides into blood",
-        "Increased delivery of glucose to portal blood",
-        "Failure of luminal disaccharidases to hydrolyse sugars"
+        "Loss of electrogenic apical Na+-glucose uptake as the primary immediate effect",
+        "Reduced delivery of absorbed monosaccharides across the basolateral membrane",
+        "Increased portal glucose appearance due to a steeper basolateral gradient",
+        "Reduced brush-border sucrose hydrolysis with preserved basolateral sugar transport"
       ],
       "a": 1,
       "x": "Glucose enters by SGLT1 and leaves largely through basolateral GLUT2; fructose also uses GLUT2 for exit. Blocking it raises intracellular sugar and reduces transfer. Memory: in with SGLT, out with GLUT2.",
       "w": [
-        "SGLT1 is a separate apical protein.",
-        "Blocking the exit route decreases delivery.",
-        "Brush border hydrolysis does not depend on basolateral GLUT2."
+        "The apical SGLT1 remains functional initially; the direct defect is basolateral sugar exit.",
+        "Blocking the transporter reduces, rather than increases, the exit rate.",
+        "GLUT2 transport does not directly mediate disaccharidase activity."
       ],
       "question_type": "integrated",
       "source_type": "original",
@@ -3115,26 +3115,26 @@
       "id": "phys-hormonal-signaling-20261223-098",
       "s": "Physiology",
       "t": "General and cellular physiology",
-      "d": "Moderate",
+      "d": "Hard",
       "e": [
         "NEET PG",
         "INI-CET"
       ],
-      "q": "A tumour shows intense uptake on FDG-PET. Which combination best explains tracer accumulation?",
+      "q": "Two tumors have similar perfusion and GLUT expression, but one has markedly higher hexokinase activity and low glucose-6-phosphatase activity. Which transport and metabolic sequence explains its increased FDG retention?",
       "o": [
-        "GLUT5-mediated efflux followed by complete glycolysis of the tracer",
-        "Sodium-coupled uptake followed by incorporation into secreted glycogen",
-        "Increased GLUT transport followed by hexokinase phosphorylation and trapping",
-        "Passive diffusion through membrane lipid followed by binding to DNA"
+        "GLUT-mediated uptake followed by glucose-6-phosphatase-mediated rapid dephosphorylation",
+        "GLUT transport followed by incorporation into glycogen through normal glycolytic intermediates",
+        "GLUT-mediated uptake followed by greater phosphorylation and reduced dephosphorylation of FDG-6-phosphate",
+        "Hexokinase-independent receptor-mediated uptake followed by lysosomal trapping"
       ],
       "a": 2,
-      "x": "FDG enters on glucose transporters (often upregulated GLUT1) and is phosphorylated to FDG-6-phosphate, which proceeds poorly further and is retained. Pearl: high blood glucose competes and lowers uptake.",
+      "x": "FDG enters through GLUT and is phosphorylated to FDG-6-phosphate, which is poorly metabolized further. Higher hexokinase activity and lower glucose-6-phosphatase activity favor intracellular trapping even when perfusion and GLUT abundance are similar.",
       "w": [
-        "FDG retention does not depend on complete glycolysis.",
-        "This does not explain FDG trapping.",
-        "FDG is hydrophilic and is not a DNA tracer."
+        "Rapid dephosphorylation would permit tracer escape and reduce retention.",
+        "FDG-6-phosphate does not readily proceed through normal glycolysis.",
+        "FDG accumulation chiefly involves glucose transporters and intracellular phosphorylation."
       ],
-      "question_type": "clinical_vignette",
+      "question_type": "integrated",
       "source_type": "original",
       "source_reference": "Boron and Boulpaep, Medical Physiology; topic: glucose transport and metabolism",
       "rights_status": "original",
@@ -3152,21 +3152,21 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Which GLUT family member has an important role in renal and intestinal handling of urate?",
+      "q": "A patient has marked isolated renal hypouricaemia, high fractional urate excretion and a loss-of-function variant in a facilitative solute transporter of the GLUT family. Which carrier is deficient?",
       "o": [
-        "GLUT3",
-        "GLUT4",
+        "GLUT1",
+        "GLUT2",
         "GLUT5",
         "GLUT9"
       ],
       "a": 3,
-      "x": "GLUT9 (SLC2A9) is a major urate transporter despite belonging to the glucose transporter family. Loss of function can cause renal hypouricaemia. Memory: GLUT9 manages the purine end-product.",
+      "x": "SLC2A9 encodes GLUT9, an important urate transporter contributing to renal urate reabsorption and systemic urate homeostasis. Loss of function can cause severe renal hypouricaemia.",
       "w": [
-        "GLUT3 is chiefly a high-affinity neuronal glucose transporter.",
-        "GLUT4 is the insulin-responsive glucose carrier.",
-        "GLUT5 mainly transports fructose."
+        "GLUT1 deficiency predominantly impairs glucose delivery to the brain and does not cause the characteristic renal urate-wasting phenotype.",
+        "GLUT2 deficiency causes Fanconi–Bickel syndrome with broad proximal tubular dysfunction rather than the isolated urate defect.",
+        "GLUT5 mediates fructose transport rather than the major urate transport defect described."
       ],
-      "question_type": "conceptual",
+      "question_type": "clinical_vignette",
       "source_type": "original",
       "source_reference": "Boron and Boulpaep, Medical Physiology; topic: transport of urate by the kidney",
       "rights_status": "original",
@@ -3184,19 +3184,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Insulin increases net hepatic glucose uptake after a meal although hepatocytes do not rely on GLUT4. What is the key mechanism?",
+      "q": "After a carbohydrate meal, portal glucose concentration increases and hepatocytes show greater net glucose uptake without increased surface GLUT4. Which intracellular process sustains inward movement through facilitative GLUT2?",
       "o": [
-        "Insulin-dependent insertion of GLUT4 into hepatocytes",
-        "Glucokinase activity keeps intracellular free glucose low",
-        "Active glucose pumping by GLUT2 using ATP",
-        "Increased glucose-6-phosphatase activity"
+        "Recruitment of GLUT4 from a hepatic insulin-responsive vesicle pool",
+        "Increased glucokinase-mediated phosphorylation reduces intracellular free glucose",
+        "Insulin stimulates active uphill transport of glucose via ATP hydrolysis by GLUT2",
+        "Increased glucose-6-phosphatase activity removes intracellular glucose-6-phosphate and favors glucose release"
       ],
       "a": 1,
       "x": "GLUT2 equilibrates glucose both ways. After feeding, portal glucose rises and insulin promotes glucokinase and storage pathways while suppressing glucose production, maintaining an inward gradient.",
       "w": [
-        "GLUT4 is not the main hepatic transporter.",
-        "GLUT2 is facilitated diffusion.",
-        "This would release glucose and is suppressed by insulin."
+        "Hepatocytes mainly use GLUT2, which does not require insulin-induced recruitment.",
+        "GLUT2 is a facilitative bidirectional glucose transporter, not an ATP-driven pump.",
+        "Net uptake is facilitated by intracellular phosphorylation and storage rather than by increasing glucose production."
       ],
       "question_type": "integrated",
       "source_type": "original",
