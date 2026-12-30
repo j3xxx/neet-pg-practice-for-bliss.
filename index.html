@@ -901,7 +901,7 @@ let studyReportReadyUser=null;
 function cloudStatus(message){$("cloudStatus").textContent=message;}
 function queueCloudSave(){if(!cloudClient||!cloudUser)return;clearTimeout(cloudSaveTimer);cloudSaveTimer=setTimeout(saveCloudProgress,1200);}
 async function saveCloudProgress(){if(!cloudClient||!cloudUser||cloudSaving)return;cloudSaving=true;cloudStatus("Saving your latest progress…",true);try{const {error}=await cloudClient.from("user_progress").upsert({user_id:cloudUser.id,progress:saved,updated_at:new Date().toISOString()},{onConflict:"user_id"});if(error)throw error;cloudStatus("Your progress is backed up and syncing.",true);}catch(e){cloudStatus("Cloud save failed: "+(e.message||"Please try again."),false);}finally{cloudSaving=false;}}
-async function loadCloudProgress(){if(!cloudClient||!cloudUser)return;const reportUser=cloudUser.id;studyReportReadyUser=null;if(view==="progress")renderProgress();cloudStatus("Checking your cloud backup…",true);try{const {data,error}=await cloudClient.from("user_progress").select("progress,updated_at").eq("user_id",cloudUser.id).maybeSingle();if(error)throw error;if(data&&data.progress){saved=normalizeProgress(data.progress);try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(storageError){cloudStatus("Cloud backup restored. This browser blocked local saving, but practice answers are still available.",true);}updateStats();renderMoodHome();renderQuestion();cloudStatus("Cloud backup restored. Your progress is synced on this device.",true);}else{await saveCloudProgress();cloudStatus("Your profile is ready. This device’s existing progress has been backed up.",true);}if(cloudUser?.id===reportUser)studyReportReadyUser=reportUser;}catch(e){cloudStatus("Could not load cloud progress: "+(e.message||"Check the database setup."),false);}finally{if(view==="progress")renderProgress();}}
+async function loadCloudProgress(){if(!cloudClient||!cloudUser)return;const reportUser=cloudUser.id;studyReportReadyUser=null;if(view==="progress")renderProgress();cloudStatus("Checking your cloud backup…",true);try{const {data,error}=await cloudClient.from("user_progress").select("progress,updated_at").eq("user_id",cloudUser.id).maybeSingle();if(error)throw error;if(data&&data.progress){saved=normalizeProgress(data.progress);try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(storageError){cloudStatus("Cloud backup restored. This browser blocked local saving, but practice answers are still available.",true);}updateStats();renderMoodHome();renderQuestion();refreshMistakeNotebook(true);cloudStatus("Cloud backup restored. Your progress is synced on this device.",true);}else{await saveCloudProgress();cloudStatus("Your profile is ready. This device’s existing progress has been backed up.",true);}if(cloudUser?.id===reportUser)studyReportReadyUser=reportUser;}catch(e){cloudStatus("Could not load cloud progress: "+(e.message||"Check the database setup."),false);}finally{if(view==="progress")renderProgress();}}
 function updateCloudAccountUI(){
  const signedIn=!!cloudUser;
  document.body.classList.toggle("auth-ready",signedIn);
@@ -1415,7 +1415,7 @@ function answerFeedbackMood(mood,answeredCount,correctCount){
 }
 
 function answer(i){if(answered||!current())return;clearPracticeCountdown();let x=current();answered=true;chosen=i;if(!startedAt){startedAt=Date.now();timerInt=setInterval(()=>{let s=Math.floor((Date.now()-startedAt)/1000);$("timer").textContent=fmtTime(s)},250)}
-let ok=i===x.a;if(!ok)revisionRunMistakes.set(String(x.id),{q:x,i});const planDay=plannerDay();planDay.mcqs=(planDay.mcqs||0)+1;runAnswered++;if(ok)runCorrect++;saved.attempts[x.id]=ok;const prior=saved.reviewCards[x.id]||{streak:0};const streak=ok?(prior.streak||0)+1:0;const intervals=[1,3,7,14,30];const intervalDays=ok?intervals[Math.min(streak-1,intervals.length-1)]:1;saved.reviewCards[x.id]={streak,intervalDays,due:Date.now()+intervalDays*86400000,lastResult:ok};if(!ok&&!saved.mistakes.includes(x.id))saved.mistakes.push(x.id);if(ok)saved.mistakes=saved.mistakes.filter(id=>id!==x.id);persist();session++;[...$("options").children].forEach((b,j)=>{b.disabled=true;if(j===x.a)b.classList.add("correct");else if(j===i)b.classList.add("wrong")});
+let ok=i===x.a;if(!ok)revisionRunMistakes.set(String(x.id),{q:x,i});const planDay=plannerDay();planDay.mcqs=(planDay.mcqs||0)+1;runAnswered++;if(ok)runCorrect++;saved.attempts[x.id]=ok;const prior=saved.reviewCards[x.id]||{streak:0};const streak=ok?(prior.streak||0)+1:0;const intervals=[1,3,7,14,30];const intervalDays=ok?intervals[Math.min(streak-1,intervals.length-1)]:1;saved.reviewCards[x.id]={streak,intervalDays,due:Date.now()+intervalDays*86400000,lastResult:ok,...(!ok?{lastWrongOption:i,lastWrongText:x.o[i]}:{})};if(!ok&&!saved.mistakes.some(id=>String(id)===String(x.id)))saved.mistakes.push(x.id);if(ok)saved.mistakes=saved.mistakes.filter(id=>String(id)!==String(x.id));persist();session++;[...$("options").children].forEach((b,j)=>{b.disabled=true;if(j===x.a)b.classList.add("correct");else if(j===i)b.classList.add("wrong")});
 const cat=studyCatStep(catReactionState,ok);
 const feedbackMood=answerFeedbackMood(cat.mood,runAnswered,runCorrect);
 const reaction={...cat,mood:feedbackMood,message:selectQuestionReaction(feedbackMood,x,i,practiceChapter(x))};
@@ -1596,6 +1596,7 @@ function setView(v,practiceSize=null,reviewQuestion=null){
     startAnotherPracticeSet(practiceSize);
    }
  }else if(v==="bookmarks"||v==="mistakes"||v==="review"){
+   if(v==="mistakes")stopTimer();
    $("listView").classList.remove("hidden");renderList(v);
  }else if(v==="progress"){
    $("progressView").classList.remove("hidden");renderProgress();
@@ -1614,7 +1615,79 @@ function setView(v,practiceSize=null,reviewQuestion=null){
  }else{
    $("exploreView").classList.remove("hidden");renderExplore();
  }
-}function renderList(v){let ids=v==="bookmarks"?saved.bookmarks:v==="mistakes"?saved.mistakes:Object.entries(saved.reviewCards||{}).filter(([id,r])=>r.due<=Date.now()).map(([id])=>id);$("listTitle").textContent=v==="bookmarks"?"Bookmarked questions":v==="mistakes"?"Mistake notebook":"Ready for spaced revision";let items=ids.map(id=>bank.find(x=>String(x.id)===String(id))).filter(Boolean);$("listContent").innerHTML=items.length?items.map(x=>{const r=saved.reviewCards[x.id];const dueLabel=v==="review"&&r?" · "+(r.intervalDays===1?"1-day interval":r.intervalDays+"-day interval"):"";return '<button class="option" style="margin:8px 0" data-id="'+x.id+'"><span class="letter">↗</span><span><b>'+esc(x.s)+' · '+esc(x.t)+'</b><br>'+esc(x.q)+'<small style="display:block;color:var(--muted);margin-top:5px">'+(v==="review"?"Due for review"+dueLabel:v==="mistakes"?"Incorrect answer":"Saved question")+"</small></span></button>" }).join(""):v==="review"?'<div class="empty">You’re all caught up! 🎉 Answer a few questions and this space will bring them back at spaced intervals. Correct answers return in 1, 3, 7, 14 and 30 days; incorrect answers return in 1 day.</div>':'<div class="empty">Nothing here yet. Bookmark questions or review your incorrect answers as you practise.</div>';$("listContent").querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>{setView("practice",null,bank.find(x=>String(x.id)===b.dataset.id))})}
+}function renderList(v){
+ const ids=v==="bookmarks"?saved.bookmarks:v==="mistakes"?saved.mistakes:Object.entries(saved.reviewCards||{}).filter(([id,r])=>r.due<=Date.now()).map(([id])=>id);
+ const root=$("listContent");
+ delete root.dataset.mistakeDetail;
+ $("listTitle").textContent=v==="bookmarks"?"Bookmarked questions":v==="mistakes"?"Mistake notebook":"Ready for spaced revision";
+ const bankById=new Map(bank.map(q=>[String(q.id),q]));
+ const uniqueIds=[...new Set(ids.map(String))];
+ const items=uniqueIds.map(id=>bankById.get(id)).filter(Boolean);
+ const unavailable=uniqueIds.length-items.length;
+ root.innerHTML=items.length?items.map(x=>{
+  const r=saved.reviewCards[x.id];
+  const dueLabel=v==="review"&&r?" · "+(r.intervalDays===1?"1-day interval":r.intervalDays+"-day interval"):"";
+  return '<button type="button" class="option" style="margin:8px 0;min-height:44px" data-id="'+esc(x.id)+'"><span class="letter">↗</span><span><b>'+esc(x.s)+' · '+esc(x.t)+'</b><br>'+esc(x.q)+'<small style="display:block;color:var(--muted);margin-top:5px">'+(v==="review"?"Due for review"+dueLabel:v==="mistakes"?"Read explanation":"Saved question")+'</small></span></button>';
+ }).join(""):v==="review"?'<div class="empty">You’re all caught up! 🎉 Answer a few questions and this space will bring them back at spaced intervals. Correct answers return in 1, 3, 7, 14 and 30 days; incorrect answers return in 1 day.</div>':unavailable&&v==="mistakes"?"":'<div class="empty">'+(v==="mistakes"?"No saved mistakes yet. Incorrect practice answers will appear here automatically.":"Nothing here yet. Bookmark questions as you practise.")+'</div>';
+ if(v==="mistakes"&&unavailable)root.insertAdjacentHTML("beforeend",'<p class="empty" role="status">'+unavailable+' saved mistake(s) '+(practiceBankLoadState==="loading"?"are waiting for question batches to load.":"are unavailable in the loaded question bank. They remain saved; try refreshing later.")+'</p>');
+ root.querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>{
+  const question=bank.find(x=>String(x.id)===b.dataset.id);
+  if(!question)return;
+  if(v==="mistakes")renderMistakeDetail(question);
+  else setView("practice",null,question);
+ });
+}
+function mistakeDistractors(question){
+ const others=question.o.map((_,i)=>i).filter(i=>i!==question.a);
+ const notes=Array.isArray(question.w)?question.w:[];
+ const mappedNotes=String(question.id)==="48"&&notes.length===question.o.length?others.map(i=>notes[i]):notes;
+ const mapped=mappedNotes.length===others.length;
+ return {mapped,rows:mapped?others.map((i,j)=>({i,note:typeof mappedNotes[j]==="string"?mappedNotes[j]:""})):notes.filter(note=>typeof note==="string"&&note.trim()).map(note=>({i:null,note}))};
+}
+function recordedMistakeChoice(question){
+ const card=saved.reviewCards[question.id];
+ if(!card||!Number.isInteger(card.lastWrongOption)||card.lastWrongOption<0||card.lastWrongOption>=question.o.length||card.lastWrongOption===question.a)return null;
+ if(typeof card.lastWrongText==="string"&&card.lastWrongText!==question.o[card.lastWrongOption])return null;
+ return card.lastWrongOption;
+}
+function mistakeRevisionNotes(question,chosen,distractors){
+ const sections=String(question.x||"").split(/\r?\n/).map(line=>line.match(/^\s*(High-yield|Exam trap|Revision takeaway):\s*(.+)$/i)).filter(Boolean);
+ const notes=sections.map(m=>'<p><strong>'+esc(m[1])+':</strong> '+esc(m[2])+'</p>');
+ const trap=chosen===null?null:distractors.rows.find(row=>row.i===chosen&&row.note.trim());
+ if(trap)notes.push('<p><strong>Why your choice was wrong:</strong> '+esc(trap.note)+'</p>');
+ if(!sections.length&&question.x)notes.unshift('<p><strong>Review note:</strong> '+esc(question.x)+'</p>');
+ return '<section class="mistake-notes" aria-labelledby="mistakeNotesTitle"><h5 id="mistakeNotesTitle">Revision notes</h5><p><strong>Remember:</strong> '+esc(question.o[question.a])+'</p>'+notes.join("")+(!notes.length?'<p>Review the full rationale above; there are no separate revision notes recorded for this question.</p>':'')+'</section>';
+}
+function renderMistakeDetail(question,{focus=true}={}){
+ const root=$("listContent"),chosen=recordedMistakeChoice(question),distractors=mistakeDistractors(question);
+ root.dataset.mistakeDetail=String(question.id);
+ const rows=question.o.map((option,i)=>{
+  const correct=i===question.a,wrong=i===chosen;
+  return '<li class="mistake-option'+(correct?' is-correct':wrong?' is-wrong':'')+'"><span class="mistake-letter">'+String.fromCharCode(65+i)+'</span><div><span>'+esc(option)+'</span>'+(correct?'<strong>Correct answer</strong>':wrong?'<strong>Your previous answer</strong>':'')+'</div></li>';
+ }).join("");
+ const reasons=distractors.rows.map(({i,note})=>'<li>'+(i!==null?'<strong>'+esc(practiceOptionLabel(question,i))+'</strong>':'')+'<p>'+esc(note.trim()?note:"No individual explanation is available for this option.")+'</p></li>').join("");
+ root.innerHTML='<article class="mistake-detail"><button type="button" class="btn secondary mistake-back">← All mistakes</button><div class="mistake-meta">'+esc(question.s)+' · '+esc(question.t||"")+'</div><h4 class="mistake-question" id="mistakeDetailHeading" tabindex="-1">'+esc(question.q)+'</h4><ol class="mistake-options">'+rows+'</ol>'+(chosen===null?'<p class="mistake-unknown">Your previous answer was not recorded or no longer matches the stored options.</p>':'')+'<section class="mistake-section" aria-labelledby="mistakeExplanationTitle"><h5 id="mistakeExplanationTitle">Full explanation</h5><p>'+esc(question.x||"No explanation is available for this question.")+'</p></section><section class="mistake-section" aria-labelledby="mistakeDistractorsTitle"><h5 id="mistakeDistractorsTitle">'+(distractors.mapped?"Why the other options are incorrect":"Available option notes")+'</h5>'+(reasons?'<ul class="mistake-reasons">'+reasons+'</ul>':'<p>No individual distractor explanations are available.</p>')+'</section>'+mistakeRevisionNotes(question,chosen,distractors)+(question.reviewStatus==="ai_draft"?'<p class="mistake-unknown">Practice question · medical review pending.</p>':'')+'<div class="mistake-actions"><button type="button" class="btn mistake-retry">Retry question</button><button type="button" class="btn secondary mistake-back">Back to notebook</button></div></article>';
+ root.querySelectorAll(".mistake-back").forEach(b=>b.onclick=()=>{
+  renderList("mistakes");
+  const origin=[...root.querySelectorAll("[data-id]")].find(b=>b.dataset.id===String(question.id));
+  (origin||$("listTitle")).focus({preventScroll:true});
+  (origin||$("listTitle")).scrollIntoView({block:"center"});
+ });
+ root.querySelector(".mistake-retry").onclick=()=>{setView("practice",null,question);$("qText").scrollIntoView({block:"start"});};
+ if(focus){$("mistakeDetailHeading").focus({preventScroll:true});$("mistakeDetailHeading").scrollIntoView({block:"start"});}
+}
+function refreshMistakeNotebook(cloudRestored=false){
+ if(view!=="mistakes")return;
+ const id=$("listContent").dataset.mistakeDetail;
+ if(id!==undefined){
+  // Preserve the open detail on batch loads; when restoring an account, refresh
+  // its recorded answer and never retain a detail not present in that account.
+  if(!cloudRestored)return;
+  const q=bank.find(item=>String(item.id)===id);
+  if(q&&saved.mistakes.some(item=>String(item)===id)){renderMistakeDetail(q,{focus:false});return;}
+ }
+ renderList("mistakes");
+}
 
 
 const clinicalCases=[{"id":"cc-anat-revision-1","subject":"Anatomy","topic":"Neck triangles","level":"Moderate","title":"Shoulder droop after biopsy","vignette":"A patient develops shoulder droop and difficulty shrugging after a lymph node biopsy in the posterior cervical triangle.","vitals":[],"question":"Which nerve was injured?","options":["Spinal accessory nerve","Hypoglossal nerve","Phrenic nerve","Facial nerve"],"answer":0,"why":"The spinal accessory nerve crosses the posterior triangle superficially and supplies trapezius.","distractors":["Correct: The spinal accessory nerve crosses the posterior triangle superficially and supplies trapezius.","Hypoglossal supplies tongue muscles.","Phrenic supplies the diaphragm.","Facial supplies muscles of facial expression."],"takeaway":"Posterior triangle surgery risks CN XI."},{"id":"cc-anat-revision-2","subject":"Anatomy","topic":"Neck triangles","level":"Moderate","title":"Pulsatile neck mass","vignette":"A painless pulsatile mass at the carotid bifurcation is identified on imaging.","vitals":[],"question":"Which triangle contains the bifurcation?","options":["Submental","Carotid","Occipital","Muscular"],"answer":1,"why":"The carotid triangle contains the common carotid bifurcation and carotid sheath structures.","distractors":["Submental contains submental nodes.","Correct: The carotid triangle contains the common carotid bifurcation and carotid sheath structures.","Occipital is part of the posterior triangle.","Muscular contains infrahyoid muscles and thyroid region."],"takeaway":"Localise carotid bifurcation to the carotid triangle."},{"id":"cc-anat-revision-3","subject":"Anatomy","topic":"Cranial nerves","level":"Moderate","title":"Drooping eyelid","vignette":"A patient has ptosis, a dilated pupil and an eye resting down and out.","vitals":[],"question":"Which nerve is affected?","options":["Trochlear","Abducens","Oculomotor","Optic"],"answer":2,"why":"CN III supplies most extraocular muscles, levator palpebrae and pupillary constrictor parasympathetics.","distractors":["CN IV supplies superior oblique.","CN VI supplies lateral rectus.","Correct: CN III supplies most extraocular muscles, levator palpebrae and pupillary constrictor parasympathetics.","CN II carries vision."],"takeaway":"Painful pupil-involving CN III palsy warrants urgent assessment for compression."},{"id":"cc-anat-revision-4","subject":"Anatomy","topic":"Cranial nerves","level":"Moderate","title":"Horizontal diplopia","vignette":"A patient cannot abduct the right eye and reports horizontal diplopia worse on right gaze.","vitals":[],"question":"Which nerve is affected?","options":["Optic","Trochlear","Oculomotor","Abducens"],"answer":3,"why":"CN VI supplies lateral rectus, which abducts the eye.","distractors":["CN II carries vision.","CN IV supplies superior oblique.","CN III supplies most other extraocular muscles.","Correct: CN VI supplies lateral rectus, which abducts the eye."],"takeaway":"Failure of abduction localises to CN VI."},{"id":"cc-anat-revision-5","subject":"Anatomy","topic":"Cranial nerves","level":"Moderate","title":"Tongue deviation","vignette":"Following neck surgery, the tongue deviates right on protrusion and shows right-sided atrophy.","vitals":[],"question":"Which nerve is injured?","options":["Right hypoglossal","Left hypoglossal","Right facial","Left vagus"],"answer":0,"why":"A right lower motor neuron hypoglossal lesion weakens the right genioglossus and causes deviation toward the lesion.","distractors":["Correct: A right lower motor neuron hypoglossal lesion weakens the right genioglossus and causes deviation toward the lesion.","Left hypoglossal injury causes leftward deviation.","Facial nerve supplies facial expression.","Vagus supplies most palatal and laryngeal muscles."],"takeaway":"LMN CN XII lesions cause ipsilateral tongue deviation."},{"id":"cc-anat-revision-6","subject":"Anatomy","topic":"Cranial nerves","level":"Moderate","title":"Hoarseness after thyroidectomy","vignette":"A patient develops hoarseness after thyroid surgery. Laryngoscopy shows unilateral vocal fold immobility.","vitals":[],"question":"Which nerve is most likely injured?","options":["External superior laryngeal","Recurrent laryngeal","Glossopharyngeal","Hypoglossal"],"answer":1,"why":"The recurrent laryngeal nerve supplies intrinsic laryngeal muscles except cricothyroid.","distractors":["External superior laryngeal supplies cricothyroid.","Correct: The recurrent laryngeal nerve supplies intrinsic laryngeal muscles except cricothyroid.","Glossopharyngeal supplies stylopharyngeus and pharyngeal sensation.","Hypoglossal supplies tongue muscles."],"takeaway":"Recurrent laryngeal injury can cause vocal fold paralysis."},{"id":"cc-anat-revision-7","subject":"Anatomy","topic":"Embryology","level":"Moderate","title":"Umbilical discharge","vignette":"A newborn has clear fluid draining from the umbilicus; testing identifies it as urine.","vitals":[],"question":"Which embryonic structure persisted?","options":["Vitelline duct","Umbilical vein","Urachus","Ductus arteriosus"],"answer":2,"why":"A patent urachus maintains a connection between bladder and umbilicus.","distractors":["Vitelline duct connects midgut and yolk sac.","Umbilical vein carries placental blood.","Correct: A patent urachus maintains a connection between bladder and umbilicus.","Ductus arteriosus connects pulmonary artery and aorta."],"takeaway":"Patent urachus causes urinary umbilical discharge."},{"id":"cc-anat-revision-8","subject":"Anatomy","topic":"Embryology","level":"Moderate","title":"Painless rectal bleeding","vignette":"A child has painless lower gastrointestinal bleeding. Imaging suggests ectopic gastric mucosa in an ileal diverticulum.","vitals":[],"question":"Which structure failed to regress?","options":["Allantois","Ductus venosus","Urachus","Vitelline duct"],"answer":3,"why":"Meckel diverticulum results from persistence of the proximal vitelline duct; ectopic gastric mucosa can cause ulceration and bleeding.","distractors":["Allantois contributes to urachal development.","Ductus venosus shunts fetal umbilical blood.","Urachus connects bladder to umbilicus during development.","Correct: Meckel diverticulum results from persistence of the proximal vitelline duct; ectopic gastric mucosa can cause ulceration and bleeding."],"takeaway":"Meckel diverticulum is a vitelline duct remnant."},{"id":"cc-anat-revision-9","subject":"Anatomy","topic":"Embryology","level":"Moderate","title":"Cyanotic newborn","vignette":"A newborn has severe cyanosis and echocardiography shows the aorta arising from the right ventricle and pulmonary trunk from the left.","vitals":[],"question":"Which developmental process is abnormal?","options":["Spiralling of the aorticopulmonary septum","Closure of the posterior neuropore","Midgut rotation","Fusion of palatal shelves"],"answer":0,"why":"Transposition of the great arteries is classically associated with abnormal spiralling of the outflow tract septum.","distractors":["Correct: Transposition of the great arteries is classically associated with abnormal spiralling of the outflow tract septum.","Posterior neuropore defects cause spinal dysraphism.","Midgut rotation defects cause intestinal malrotation.","Palatal shelf fusion defects cause cleft palate."],"takeaway":"Transposition creates parallel circulations."},{"id":"cc-anat-revision-10","subject":"Anatomy","topic":"Embryology","level":"Moderate","title":"Abdominal wall defect","vignette":"A newborn has bowel herniating through the umbilical ring within a membrane-covered sac.","vitals":[],"question":"Which diagnosis fits?","options":["Gastroschisis","Omphalocele","Meckel diverticulum","Patent urachus"],"answer":1,"why":"Omphalocele is a membrane-covered midline herniation at the umbilical ring.","distractors":["Gastroschisis usually lies right of the umbilicus without a covering sac.","Correct: Omphalocele is a membrane-covered midline herniation at the umbilical ring.","Meckel diverticulum is an ileal remnant.","Patent urachus causes urine drainage."],"takeaway":"A covering sac distinguishes omphalocele from typical gastroschisis."},
@@ -2199,6 +2272,7 @@ async function loadRemoteQuestionBank(){
   }finally{
     practiceBankLoadState=incomplete?"partial":"ready";
     updateCount();
+    refreshMistakeNotebook();
     if($("practiceStartOverlay")?.open){
       updatePracticeTopicChoices($("startTopic").value);
       updatePracticeSetupAvailability();
@@ -3798,6 +3872,34 @@ body.auth-ready #blissAiLauncher{bottom:calc(82px + env(safe-area-inset-bottom))
 </style><script>
 (()=>{function mount(){const d=document.getElementById("blissDashboard");if(!d||d.querySelector(".ponnu-goals"))return;const card=document.createElement("section");card.className="ponnu-goals";card.innerHTML='<header><div><small>TODAY’S LITTLE GOALS</small><h3>Make today count.</h3></div><div class="ponnu-goals-ring"><b></b></div></header><div class="ponnu-goals-list"></div><footer><span>Progress, not perfection. ♡</span><button type="button">Edit plan ↗</button></footer>';const buddy=d.querySelector(".ponnu-buddy");if(buddy)buddy.after(card);else d.prepend(card);card.querySelector("button").onclick=()=>setView("planner");let last="";function refresh(){const day=plannerDay(),tasks=day.tasks||[],signature=JSON.stringify(tasks);if(signature===last)return;last=signature;const done=tasks.filter(t=>t.done).length;card.querySelector(".ponnu-goals-ring").style.setProperty("--done",(tasks.length?done/tasks.length*100:0)+"%");card.querySelector(".ponnu-goals-ring b").textContent=done+"/"+tasks.length;const list=card.querySelector(".ponnu-goals-list");list.replaceChildren();tasks.forEach(t=>{const label=document.createElement("label"),input=document.createElement("input"),span=document.createElement("span");input.type="checkbox";input.checked=!!t.done;span.textContent=t.text;input.onchange=()=>{t.done=input.checked;persist();refresh()};label.append(input,span);list.append(label)})}refresh();setInterval(refresh,1500)}mount();if(!document.querySelector(".ponnu-goals")){const o=new MutationObserver(()=>{mount();if(document.querySelector(".ponnu-goals"))o.disconnect()});o.observe(document.body,{childList:true,subtree:true})}})();
 </script>
+<style id="mistake-notebook-detail-styles">
+#listView .mistake-detail{max-width:780px;margin:0 auto;min-width:0;color:var(--text);font-size:16px;line-height:1.65;overflow-wrap:anywhere}
+#listView .mistake-detail button{min-height:44px;white-space:normal}
+#listView .mistake-meta{margin:18px 0 6px;color:var(--muted);font-size:13px;font-weight:700}
+#listView .mistake-question{font-size:clamp(18px,3vw,23px);line-height:1.45;margin:0 0 18px;scroll-margin-top:100px}
+#listView .mistake-options{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+#listView .mistake-option{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);min-width:0}
+#listView .mistake-option>div{min-width:0;flex:1}
+#listView .mistake-letter{font-weight:750;flex:none}
+#listView .mistake-option strong{display:block;font-size:13px;margin-top:3px}
+#listView .mistake-option.is-correct{border:1px solid #5a9e82;background:#20392f;color:#b5f4d2}
+#listView .mistake-option.is-wrong{border:1px solid #a66d76;background:#38262b;color:#ffd0d6}
+#listView .mistake-unknown{font-size:13px;color:var(--muted);margin:10px 0}
+#listView .mistake-section,#listView .mistake-notes{margin-top:25px;padding-top:16px;border-top:1px solid var(--line)}
+#listView .mistake-section h5,#listView .mistake-notes h5{font-size:17px;margin:0 0 10px;line-height:1.4}
+#listView .mistake-section p,#listView .mistake-notes p{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 10px}
+#listView .mistake-reasons{display:grid;gap:14px;list-style:none;padding:0;margin:0}
+#listView .mistake-reasons li{min-width:0;padding:0 0 12px;border-bottom:1px solid var(--line)}
+#listView .mistake-reasons li:last-child{border:0;padding-bottom:0}
+#listView .mistake-reasons strong{display:block;margin-bottom:5px}
+#listView .mistake-notes{background:#f7eddf;color:#423747;border:1px solid #d9c5b9;border-radius:12px;padding:18px;background-image:repeating-linear-gradient(transparent 0,transparent 27px,#dccac04a 27px,#dccac04a 28px)}
+#listView .mistake-notes h5{color:#754b64;font-family:Georgia,serif;font-style:italic;font-size:21px}
+#listView .mistake-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+#listView .mistake-actions button{flex:1;min-width:125px}
+#listView .mistake-detail button:focus-visible,#listView [data-id]:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+#listView .mistake-question:focus{outline:none}
+@media(max-width:420px){#listView .mistake-option{padding:10px;gap:9px}#listView .mistake-notes{padding:14px}#listView .mistake-actions button{flex-basis:100%}}
+</style>
 <script src="./snowfall.js" defer></script>
 </body>
 </html>
