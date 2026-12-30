@@ -1177,6 +1177,33 @@ function renderStudyReaction(reaction,correct){
  const status=r.label||(r.streak>=2?r.streak+" correct in a row":r.mood==="comeback"?"Comeback mode":"");
  return '<div class="study-inline-reaction reaction-'+mood+'">'+(status?'<span class="study-inline-streak">'+esc(status)+'</span>':'')+'<p>'+esc(r.message||"Nicely done, Ponnu!")+'</p></div>';
 }
+// Presentation only: keep the source explanation unchanged and retain every
+// section, continuation, unknown prefix and legacy paragraph.
+function explanationBlocks(value){
+ const source=String(value??"");
+ const headings=[...source.matchAll(/^[ \t]*(Core concept|Mechanism|Why correct|High-yield|Exam trap|Revision takeaway):/gim)];
+ if(!headings.length)return [{heading:"",body:source}];
+ const result=[];
+ if(headings[0].index>0)result.push({heading:"",body:source.slice(0,headings[0].index)});
+ headings.forEach((match,i)=>{
+  const end=headings[i+1]?.index??source.length;
+  result.push({heading:match[0],body:source.slice(match.index+match[0].length,end)});
+ });
+ return result;
+}
+function renderExplanationPaper(value){
+ const blocks=explanationBlocks(value);
+ return '<div class="explanation-paper">'+blocks.map(({heading,body})=>{
+  if(!heading&&!body.trim())return '';
+  return '<div class="explanation-block">'+(heading?'<h6 class="explanation-heading">'+esc(heading.trim())+'</h6>':'')+'<p class="explanation-copy">'+esc(body.trim())+'</p></div>';
+ }).join("")+'</div>';
+}
+function explanationAiAction(){
+ return '<button type="button" class="btn secondary explanation-ai-action" data-explanation-ai>✦ Ask Bliss AI</button>';
+}
+document.addEventListener("click",event=>{
+ if(event.target.closest("[data-explanation-ai]"))document.getElementById("blissAiLauncher")?.click();
+});
 function renderPracticeFeedback(question, picked, reaction){
  const correct=picked===question.a;
  const result=correct?"Correct":"Incorrect";
@@ -1195,9 +1222,9 @@ function renderPracticeFeedback(question, picked, reaction){
   '<h4 id="practiceFeedbackTitle" class="practice-answer-result '+(correct?'is-correct':'is-incorrect')+'">'+result+'</h4>'+
   renderStudyReaction(reaction,correct)+
   '<p class="practice-correct-option"><strong>Correct answer</strong> '+esc(rightAnswer)+'</p>'+
-  '<p class="practice-answer-reason">'+esc(question.x)+'</p>'+
+  renderExplanationPaper(question.x||"No explanation is available for this question.")+
   (items.length?'<h5>'+(mapped?'Why the other options are incorrect':'Notes on the other options')+'</h5><ul class="practice-distractors">'+items.join("")+'</ul>':'')+
-  '</section>';
+  explanationAiAction()+'</section>';
  $("practiceAnswerStatus").textContent=result+". Correct answer "+rightAnswer+".";
 }
 // Keep legacy histories and never cycle a depleted deck. In-memory history
@@ -1429,7 +1456,8 @@ function showRevisionSheet(){
  const groups=new Map();
  for(const {q,i} of revisionRunMistakes.values()){const key=q.s+" · "+q.t;if(!groups.has(key))groups.set(key,[]);groups.get(key).push({q,i});}
  const section=document.createElement("section");section.className="revision-notebook";
- section.innerHTML='<h3>Your revision notes 📚</h3><p>Take your time. No extra test needed.</p>'+[...groups].map(([key,items])=>'<section class="revision-paper"><h4>'+esc(key)+'</h4>'+items.map(({q,i})=>'<article><h5>'+esc(q.q)+'</h5><p class="revision-key">'+esc(q.o[q.a])+'</p><p>'+esc(q.x||"Explanation unavailable.")+'</p>'+(q.w?.[i<q.a?i:i-1]?'<p class="revision-trap"><b>Exam trap:</b> '+esc(q.w[i<q.a?i:i-1])+'</p>':'')+'</article>').join('')+'</section>').join('')+'<small>Based on practice-bank explanations; medical review may be pending.</small>';
+ section.innerHTML='<h3>Your revision notes 📚</h3><p>Take your time. No extra test needed.</p>'+[...groups].map(([key,items])=>'<section class="revision-paper"><h4>'+esc(key)+'</h4>'+items.map(({q,i})=>'<article><h5>'+esc(q.q)+'</h5><p class="revision-key">'+esc(q.o[q.a])+'</p>'+renderExplanationPaper(q.x||"Explanation unavailable.")+(q.w?.[i<q.a?i:i-1]?'<p class="revision-trap"><b>Exam trap:</b> '+esc(q.w[i<q.a?i:i-1])+'</p>':'')+'</article>').join('')+'</section>').join('')+'<small>Based on practice-bank explanations; medical review may be pending.</small>';
+ section.insertAdjacentHTML("beforeend",explanationAiAction());
  card.insertBefore(section,card.querySelector(".finish-actions"));
 }
 function finishSet(){
@@ -1651,8 +1679,8 @@ function recordedMistakeChoice(question){
  return card.lastWrongOption;
 }
 function mistakeRevisionNotes(question,chosen,distractors){
- const sections=String(question.x||"").split(/\r?\n/).map(line=>line.match(/^\s*(High-yield|Exam trap|Revision takeaway):\s*(.+)$/i)).filter(Boolean);
- const notes=sections.map(m=>'<p><strong>'+esc(m[1])+':</strong> '+esc(m[2])+'</p>');
+ const sections=explanationBlocks(question.x).filter(block=>/^(High-yield|Exam trap|Revision takeaway):$/i.test(block.heading.trim()));
+ const notes=sections.map(block=>'<p><strong>'+esc(block.heading.trim())+'</strong> '+esc(block.body.trim())+'</p>');
  const trap=chosen===null?null:distractors.rows.find(row=>row.i===chosen&&row.note.trim());
  if(trap)notes.push('<p><strong>Why your choice was wrong:</strong> '+esc(trap.note)+'</p>');
  if(!sections.length&&question.x)notes.unshift('<p><strong>Review note:</strong> '+esc(question.x)+'</p>');
@@ -1666,7 +1694,7 @@ function renderMistakeDetail(question,{focus=true}={}){
   return '<li class="mistake-option'+(correct?' is-correct':wrong?' is-wrong':'')+'"><span class="mistake-letter">'+String.fromCharCode(65+i)+'</span><div><span>'+esc(option)+'</span>'+(correct?'<strong>Correct answer</strong>':wrong?'<strong>Your previous answer</strong>':'')+'</div></li>';
  }).join("");
  const reasons=distractors.rows.map(({i,note})=>'<li>'+(i!==null?'<strong>'+esc(practiceOptionLabel(question,i))+'</strong>':'')+'<p>'+esc(note.trim()?note:"No individual explanation is available for this option.")+'</p></li>').join("");
- root.innerHTML='<article class="mistake-detail"><button type="button" class="btn secondary mistake-back">← All mistakes</button><div class="mistake-meta">'+esc(question.s)+' · '+esc(question.t||"")+'</div><h4 class="mistake-question" id="mistakeDetailHeading" tabindex="-1">'+esc(question.q)+'</h4><ol class="mistake-options">'+rows+'</ol>'+(chosen===null?'<p class="mistake-unknown">Your previous answer was not recorded or no longer matches the stored options.</p>':'')+'<section class="mistake-section" aria-labelledby="mistakeExplanationTitle"><h5 id="mistakeExplanationTitle">Full explanation</h5><p>'+esc(question.x||"No explanation is available for this question.")+'</p></section><section class="mistake-section" aria-labelledby="mistakeDistractorsTitle"><h5 id="mistakeDistractorsTitle">'+(distractors.mapped?"Why the other options are incorrect":"Available option notes")+'</h5>'+(reasons?'<ul class="mistake-reasons">'+reasons+'</ul>':'<p>No individual distractor explanations are available.</p>')+'</section>'+mistakeRevisionNotes(question,chosen,distractors)+(question.reviewStatus==="ai_draft"?'<p class="mistake-unknown">Practice question · medical review pending.</p>':'')+'<div class="mistake-actions"><button type="button" class="btn mistake-retry">Retry question</button><button type="button" class="btn secondary mistake-back">Back to notebook</button></div></article>';
+ root.innerHTML='<article class="mistake-detail"><button type="button" class="btn secondary mistake-back">← All mistakes</button><div class="mistake-meta">'+esc(question.s)+' · '+esc(question.t||"")+'</div><h4 class="mistake-question" id="mistakeDetailHeading" tabindex="-1">'+esc(question.q)+'</h4><ol class="mistake-options">'+rows+'</ol>'+(chosen===null?'<p class="mistake-unknown">Your previous answer was not recorded or no longer matches the stored options.</p>':'')+'<section class="mistake-section" aria-labelledby="mistakeExplanationTitle"><h5 id="mistakeExplanationTitle">Full explanation</h5>'+renderExplanationPaper(question.x||"No explanation is available for this question.")+'</section><section class="mistake-section" aria-labelledby="mistakeDistractorsTitle"><h5 id="mistakeDistractorsTitle">'+(distractors.mapped?"Why the other options are incorrect":"Available option notes")+'</h5>'+(reasons?'<ul class="mistake-reasons">'+reasons+'</ul>':'<p>No individual distractor explanations are available.</p>')+'</section>'+mistakeRevisionNotes(question,chosen,distractors)+(question.reviewStatus==="ai_draft"?'<p class="mistake-unknown">Practice question · medical review pending.</p>':'')+'<div class="mistake-actions"><button type="button" class="btn mistake-retry">Retry question</button><button type="button" class="btn secondary mistake-back">Back to notebook</button></div>'+explanationAiAction()+'</article>';
  root.querySelectorAll(".mistake-back").forEach(b=>b.onclick=()=>{
   renderList("mistakes");
   const origin=[...root.querySelectorAll("[data-id]")].find(b=>b.dataset.id===String(question.id));
@@ -3899,6 +3927,49 @@ body.auth-ready #blissAiLauncher{bottom:calc(82px + env(safe-area-inset-bottom))
 #listView .mistake-detail button:focus-visible,#listView [data-id]:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
 #listView .mistake-question:focus{outline:none}
 @media(max-width:420px){#listView .mistake-option{padding:10px;gap:9px}#listView .mistake-notes{padding:14px}#listView .mistake-actions button{flex-basis:100%}}
+</style>
+<style id="shared-explanation-notebook-styles">
+/* One paper surface, shared by all three review workflows. */
+#mainPanel .explanation-paper{
+  box-sizing:border-box; width:100%; min-width:0; margin:14px 0 20px;
+  padding:22px 20px; border:1px solid #ddcbbd; border-radius:14px;
+  background:#f7eddf; color:#423747; text-align:left; font-family:inherit;
+  overflow-wrap:anywhere; font-size:16px; line-height:1.65;
+}
+#mainPanel .explanation-paper .explanation-block{margin:0; padding:0; min-width:0}
+#mainPanel .explanation-paper .explanation-block+.explanation-block{border-top:1px solid #dfcdbf; padding-top:14px; margin-top:14px}
+#mainPanel .explanation-paper .explanation-heading{
+  color:#754b64!important; font-size:15px!important; font-weight:800;
+  line-height:1.4; margin:0 0 6px!important; padding:0; background:none; text-transform:none; letter-spacing:0;
+}
+#mainPanel .explanation-paper .explanation-copy{
+  color:#423747!important; font:400 16px/1.65 system-ui,-apple-system,sans-serif!important;
+  margin:0!important; padding:0; white-space:pre-wrap; overflow-wrap:anywhere; text-align:left; max-width:100%;
+}
+#practiceView .practice-feedback{padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;max-width:780px;margin:16px auto 0}
+#practiceView .practice-feedback .practice-answer-result{font-size:19px!important}
+#practiceView .practice-correct-option{border-left:3px solid #83d7ad;padding:10px 12px!important;background:rgba(100,190,140,.08);border-radius:0 9px 9px 0}
+#practiceView .practice-feedback .practice-distractors{list-style:none;padding:0;margin:12px 0 18px;gap:10px}
+#practiceView .practice-feedback .practice-distractors li{border:1px solid var(--line);border-radius:11px;padding:12px;min-width:0;background:var(--panel2);font-size:15px;line-height:1.6}
+#practiceView .practice-feedback .practice-option-label{color:var(--text);font-weight:750;margin-bottom:6px}
+#practiceView .practice-feedback .practice-distractors p{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--text);font-size:15px;line-height:1.6}
+#listView .mistake-section:has(>.explanation-paper){border:0;margin-top:20px;padding:0}
+#mainPanel .revision-paper{background:transparent;color:var(--text);padding:0;border:0;box-shadow:none;font-family:inherit}
+#mainPanel .revision-paper h4{background:transparent;color:var(--text);padding:0;margin:14px 0 10px}
+#mainPanel .revision-paper h5{color:var(--text);line-height:1.4}
+#mainPanel .revision-paper .revision-key{color:var(--mint)}
+#mainPanel .revision-paper .revision-trap{color:var(--text);white-space:pre-wrap;background:var(--panel2);border-left:3px solid var(--pink);padding:10px}
+#mainPanel .revision-paper article+article{border-top:1px solid var(--line);margin-top:22px;padding-top:12px}
+#mainPanel .explanation-ai-action{min-height:44px;margin:10px 0 12px}
+body:has(#mainPanel:not(.hidden) #practiceView:not(.hidden) .practice-feedback) #blissAiLauncher,
+body:has(#mainPanel:not(.hidden) #practiceView:not(.hidden) .revision-notebook) #blissAiLauncher,
+body:has(#mainPanel:not(.hidden) #listView:not(.hidden) .mistake-detail) #blissAiLauncher{visibility:hidden!important}
+@media(max-width:760px){
+ #mainPanel .explanation-paper{padding:17px 13px; border-radius:11px; margin-top:12px}
+ #mainPanel .explanation-paper .explanation-block+.explanation-block{padding-top:13px;margin-top:13px}
+ #mainPanel .explanation-paper .explanation-copy{font-size:16px!important;line-height:1.65!important}
+ #mainPanel .explanation-ai-action{width:100%}
+}
 </style>
 <script src="./snowfall.js" defer></script>
 </body>
