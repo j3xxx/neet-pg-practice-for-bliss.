@@ -175,19 +175,19 @@
         "NEET PG",
         "INI-CET"
       ],
-      "q": "Under AJCC eighth-edition clinical staging, a transcriptionally active HPV-associated oropharyngeal tonsillar carcinoma has three ipsilateral metastatic cervical nodes, measuring 2.0, 4.0 and 5.5 cm. There are no contralateral nodes, and no distant metastases. What is the clinical regional N category?",
+      "q": "The AJCC eighth-edition clinical staging assessment of an HPV-mediated base-of-tongue carcinoma reveals one confirmed ipsilateral metastatic jugular node measuring 2.5 cm and another contralateral metastatic cervical node measuring 4.1 cm. Neither exceeds six centimeters. Which regional nodal category should be assigned?",
       "o": [
         "cN2b",
         "cN3",
-        "cN2",
-        "cN1"
+        "cN1",
+        "cN2"
       ],
       "a": 3,
-      "x": "Core concept: HPV-mediated oropharyngeal squamous carcinoma has an AJCC eighth-edition clinical nodal staging framework distinct from conventional p16-negative head and neck cancer.\nMechanism: For this staging system the critical clinical features include nodal laterality and whether any involved node exceeds six centimeters in greatest dimension.\nWhy correct: Multiple ipsilateral nodes remain cN1 if none exceeds six centimeters, as is true for all three described nodal metastases.\nHigh-yield: Clinical nodal staging should be distinguished from pathological nodal staging after resection, which categorizes HPV-mediated disease differently using the number of nodes.\nExam trap: Do not import the conventional cN2b label for multiple ipsilateral nodes into the explicitly specified HPV-mediated clinical staging system.\nRevision takeaway: For AJCC eighth-edition HPV-mediated oropharyngeal cN staging, ipsilateral-only nodes no larger than six centimeters qualify as cN1.",
+      "x": "Core concept: HPV-mediated oropharyngeal carcinoma has a distinct AJCC eighth-edition clinical nodal staging framework in which nodal laterality and greatest nodal dimension are key features.\nMechanism: Clinical N1 covers ipsilateral-only disease within the size threshold, whereas contralateral or bilateral regional involvement changes the category if no node exceeds that threshold.\nWhy correct: Confirmed nodal metastases on both sides with neither exceeding six centimeters meet the specified clinical cN2 definition, regardless of differing sizes.\nHigh-yield: Pathological nodal staging after surgery is a separate system relying on number of involved nodes, so do not simply transfer its definitions here.\nExam trap: One contralateral metastatic node is sufficient to change the laterality classification even when the ipsilateral node is smaller and the overall nodal number remains low.\nRevision takeaway: For AJCC eighth-edition HPV-mediated clinical N classification, recognize the importance of contralateral or bilateral disease in separating cN1 from cN2.",
       "w": [
-        "cN2b is used in conventional head and neck staging classifications but is not a distinct HPV-mediated eighth-edition clinical N subdivision.",
-        "cN3 requires nodal disease exceeding six centimeters in greatest dimension, and all reported ipsilateral nodes fall below that threshold.",
-        "cN2 under this clinical HPV-mediated system denotes contralateral or bilateral nodal involvement with none larger than six centimeters; neither laterality is present."
+        "cN2b is not an independent subdivision within the specified HPV-mediated clinical staging scheme; conventional head and neck definitions cannot be substituted directly.",
+        "cN3 requires one or more nodes exceeding six centimeters in greatest dimension, unlike the confirmed metastatic nodes measuring 2.5 and 4.1 centimeters.",
+        "cN1 describes one or more ipsilateral nodes within the size threshold, whereas this patient also has a confirmed contralateral metastasis."
       ],
       "question_type": "clinical_vignette",
       "source_type": "original",
