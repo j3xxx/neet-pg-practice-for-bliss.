@@ -1,0 +1,1290 @@
+{
+  "batch_id": "draft-ent-pyqscope-otitis-vestibular-20261230",
+  "subject": "ENT",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "ent-pyqscope-20261230-otit-001",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has eight months of treatment-resistant otorrhea. Otomicroscopy finds pale granulation and two separate central perforations; there is progressive facial weakness with surprisingly little pain. Pulmonary imaging reveals apical cavitation. Routine bacterial cultures have not established a cause. Which additional diagnostic approach best addresses the likely etiology?",
+      "o": [
+        "Repeat a superficial canal bacterial swab alone",
+        "Biopsy middle-ear granulation for histopathology and mycobacterial studies including culture and molecular testing",
+        "Perform tympanometry to diagnose a serous effusion",
+        "Determine serum antineutrophil cytoplasmic antibody titre alone"
+      ],
+      "a": 1,
+      "x": "Core concept: Tuberculous otomastoiditis is an unusual granulomatous infection that can masquerade as conventional chronic suppurative middle-ear disease for months.\nMechanism: Mycobacterial infection produces inflammatory granulation and tissue destruction; involvement of facial nerve and ossicles can accompany extensive middle-ear disease.\nWhy correct: Slow progression, pale granulation, multiple perforations, relative painlessness and lung findings collectively warrant targeted tissue testing for mycobacteria.\nHigh-yield: Histopathological and microbiological evidence can support tuberculosis diagnosis, but individual negative specimens may not exclude a paucibacillary infection.\nExam trap: The classic combination of multiple perforations and painless discharge is neither invariably present nor sufficiently specific to establish tuberculosis without appropriate investigation.\nRevision takeaway: Seek microbiological and pathological confirmation when refractory otitis has a granulomatous pattern and systemic tuberculosis clues.",
+      "w": [
+        "Repeat superficial bacterial culture may detect secondary flora but does not reliably investigate the deeper granulomatous process or identify tuberculosis.",
+        "A tympanometric tracing characterizes ear mechanics; established perforations and granulation indicate a different process that requires etiological tissue testing.",
+        "Autoimmune vasculitis can mimic inflammatory ear disease, but serum testing alone cannot establish or safely exclude the suspected mycobacterial diagnosis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Tuberculous Otomastoiditis: A Diagnostic Dilemma. https://pmc.ncbi.nlm.nih.gov/articles/PMC11552462/; Chronic nasopharyngeal and otitis media tuberculosis. https://pmc.ncbi.nlm.nih.gov/articles/PMC9422855/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-002",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 63-year-old has unilateral chronic dull otalgia despite intermittent extraction of canal keratin. CT shows a focal inferior external auditory canal defect containing sequestrated bone with an adjacent soft-tissue focus; the tympanic membrane is intact. Which diagnosis best fits this focal osseous process?",
+      "o": [
+        "Keratosis obturans",
+        "Postinflammatory medial canal fibrosis",
+        "Diffuse acute otitis externa",
+        "External auditory canal cholesteatoma"
+      ],
+      "a": 3,
+      "x": "Core concept: External auditory canal cholesteatoma is a distinct keratinizing epithelial disorder associated with localized erosive disease of the canal wall.\nMechanism: Accumulated epithelium and inflammation can produce focal periostitis, destruction and sequestration of adjacent bone independently of a tympanic membrane defect.\nWhy correct: Unilateral chronic symptoms and an inferior focal osseous defect with sequestra support canal cholesteatoma over a generalized obstructive keratin plug.\nHigh-yield: The extent of bone erosion determines whether repeated debridement alone is appropriate or more extensive surgical management is required.\nExam trap: Imaging features can overlap squamous carcinoma; atypical or suspicious tissue still warrants careful evaluation and potentially histological assessment.\nRevision takeaway: Keratin plus focal destructive bony erosion strongly favors external canal cholesteatoma rather than uncomplicated keratosis obturans.",
+      "w": [
+        "Keratosis obturans more often produces a dense keratin plug and smooth generalized canal widening without localized sequestration of adjacent bone.",
+        "Medial canal fibrosis is characterized by fibrotic narrowing or obliteration of the medial canal rather than a localized erosive keratin sac.",
+        "Diffuse external otitis affects canal skin and produces tenderness or edema; sequestrated bone requires investigation for more destructive underlying disease."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "External auditory canal cholesteatoma: Clinical and imaging spectrum. https://pmc.ncbi.nlm.nih.gov/articles/PMC8148678/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-003",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 23-year-old with longstanding sinus disease has severe bilateral otalgia and conductive impairment. Both deep canals contain dense circumferential keratin plugs. After specialist clearance, the bony canals are uniformly widened with smooth walls and no focal sequestra. Which ongoing treatment approach is most appropriate for this demonstrated pathology?",
+      "o": [
+        "Periodic specialist aural toilet and follow-up for recurrent keratin accumulation",
+        "Immediate bilateral canal-wall-down mastoidectomy",
+        "Long-term systemic antipseudomonal therapy for proven skull base osteomyelitis",
+        "Bilateral stapedotomy after the canal plugs are removed"
+      ],
+      "a": 0,
+      "x": "Core concept: Keratosis obturans is an accumulation of keratin obstructing the deep external canal, frequently producing substantial pain and conductive hearing impairment.\nMechanism: Impaired epithelial clearance results in tightly packed debris and pressure-related generalized expansion of surrounding bony canal without a focal invasive defect.\nWhy correct: Bilateral plugs with smoothly widened rather than focally eroded canals support keratosis obturans that is amenable to repeated specialist cleaning.\nHigh-yield: The condition may recur, so follow-up is important to maintain canal patency and assess symptoms after removal of obstructing material.\nExam trap: External canal cholesteatoma more typically erodes and sequesters bone, and can require different surgery if disease extends beyond the visible canal.\nRevision takeaway: Treat the demonstrated recurrent obstructive keratin process rather than assuming all keratin-containing ear pathology requires major mastoid surgery.",
+      "w": [
+        "Mastoidectomy addresses disease extending into mastoid or middle-ear spaces; no such extension or destructive lesion is demonstrated in these widened canals.",
+        "Prolonged systemic antimicrobial therapy is appropriate for established invasive infection, not isolated bilateral keratin plugs without evidence of skull base osteomyelitis.",
+        "Stapedotomy treats selected patients with stapes fixation; the visible obstructive keratin explains the current conductive impairment through a different mechanism."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "External auditory canal cholesteatoma: Clinical and imaging spectrum. https://pmc.ncbi.nlm.nih.gov/articles/PMC8148678/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-004",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A wrestler presents after blunt pinna injury with a fluctuant subperichondrial collection over the scapha. The collection is appropriately evacuated. Which additional maneuver most directly reduces the risk of recurrent hematoma and permanent cartilaginous deformity?",
+      "o": [
+        "Routine application of topical corticosteroid to the external auditory canal",
+        "Tympanostomy to equalize pressure across the tympanic membrane",
+        "Appose the perichondrium to cartilage with a suitable monitored compression technique",
+        "Leave the potential space open to prevent pressure on articular cartilage"
+      ],
+      "a": 2,
+      "x": "Core concept: Auricular hematoma separates the perichondrium from underlying cartilage after blunt shearing trauma, compromising the normal nutritional support of relatively avascular cartilage.\nMechanism: Persistent separation and recurrent bleeding can cause cartilage injury followed by fibrocartilage deposition and distortion of the external auricular contour.\nWhy correct: Appropriate compression after evacuation eliminates dead space and supports tissue apposition, reducing recurrence and the subsequent risk of cauliflower ear.\nHigh-yield: Several bolster and suture techniques exist and specialist follow-up is needed to detect recurrence, infection or excessive pressure after treatment.\nExam trap: Removing the collection without preventing reaccumulation does not fully address the mechanism responsible for later deformity of the pinna.\nRevision takeaway: Preserve cartilage nutrition by restoring and maintaining contact with perichondrium after evacuation of an auricular hematoma.",
+      "w": [
+        "Topical canal corticosteroid may reduce local inflammatory symptoms in selected disorders but does not mechanically close the auricular subperichondrial space.",
+        "A tympanostomy tube ventilates the middle-ear cleft; it does not influence bleeding or cartilage-perichondrium separation within the external pinna.",
+        "Leaving a potential space uncompressed permits recurrent fluid accumulation and persistent separation of cartilage from its normal perichondrial blood supply."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls, Auricular Hematoma, NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK531499/; Cauliflower Ear. https://www.ncbi.nlm.nih.gov/books/NBK470424/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-005",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "One week after a high cartilage piercing, a young adult develops painful diffuse swelling of the upper pinna while the soft lobule remains relatively unaffected. The canal and tympanic membrane are normal. Which anatomical feature explains why the lower lobule is spared?",
+      "o": [
+        "The lobule receives blood entirely from the labyrinthine artery",
+        "The lobule lacks the cartilaginous framework and perichondrium involved in this inflammatory process",
+        "The lobule is separated from auricular skin by the tympanic annulus",
+        "The lobule drains via the eustachian tube, preventing bacterial accumulation"
+      ],
+      "a": 1,
+      "x": "Core concept: Auricular perichondritis predominantly involves the connective tissue surrounding auricular cartilage and can develop after traumatic or infectious disruption of its covering.\nMechanism: Cartilage derives nutrition from the adjacent perichondrium; inflammation or an abscess in that plane threatens cartilage integrity if not appropriately managed.\nWhy correct: Relative sparing of the lobule follows its lack of a cartilaginous framework, whereas the pierced upper pinna contains elastic cartilage.\nHigh-yield: Pinna cellulitis can involve soft lobular tissue; marked cartilage-region tenderness after piercing raises concern for perichondrial involvement and possible abscess.\nExam trap: Normal canal findings do not exclude a serious external ear disorder because the infection may be centered on the pinna itself.\nRevision takeaway: Use the distribution of auricular swelling to distinguish cartilage-associated inflammation from a process primarily affecting skin and soft tissue.",
+      "w": [
+        "The labyrinthine artery serves inner-ear structures; auricular tissues receive external arterial supply, so this vessel does not explain lobular sparing.",
+        "The tympanic annulus anchors the tympanic membrane medially and cannot anatomically separate the lower lobule from the adjacent pinna skin.",
+        "The eustachian tube aerates the middle ear and has no drainage connection to the soft pinna or its cartilage covering."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls, Pinna Perichondritis, NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK572081/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-006",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During revision mastoid surgery, the surgeon follows the digastric ridge on the medial mastoid tip to its anterior extent before attempting to identify a descending structure. Which structure is this landmark particularly useful for protecting?",
+      "o": [
+        "Mastoid segment of the facial nerve near its distal exit",
+        "Anterior ethmoidal artery entering the nasal cavity",
+        "Cochlear nerve in the fundus of the internal auditory canal",
+        "Tensor tympani tendon at the cochleariform process"
+      ],
+      "a": 0,
+      "x": "Core concept: Facial nerve safety during mastoid surgery depends on combining consistent anatomical landmarks, especially when inflammation or prior surgery obscures the normal canal.\nMechanism: The digastric ridge corresponds to the digastric muscle attachment and helps orient the surgeon toward the distal descending facial nerve.\nWhy correct: Following the ridge toward its anterior end aids localization of the mastoid facial nerve as it approaches the stylomastoid foramen.\nHigh-yield: Other landmarks include the lateral semicircular canal, short process of incus and posterior bony canal wall; revision anatomy requires extra vigilance.\nExam trap: No single landmark guarantees safety when skull base anatomy is distorted; identifying a likely course is not equivalent to seeing an intact nerve.\nRevision takeaway: Use the digastric ridge with other otologic landmarks to localize and protect the descending facial nerve.",
+      "w": [
+        "The anterior ethmoidal artery lies at the anterior skull base and orbital region, far from the digastric ridge of the mastoid.",
+        "The cochlear nerve traverses the internal auditory canal medial to the labyrinth, not the distal descending canal region approached via the ridge.",
+        "The cochleariform process is a middle-ear landmark for the tensor tympani tendon, rather than a distal mastoid landmark for this approach."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "How to Avoid Facial Nerve Injury in Mastoidectomy? https://pmc.ncbi.nlm.nih.gov/articles/PMC5020572/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-007",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Mastoid exploration in a patient with chronic destructive disease reveals a small fistulous defect within a dural plate bounded by the sigmoid sinus posteriorly, the bony labyrinth anteriorly and the superior petrosal region superiorly. Which intracranial compartment is directly adjacent to this surgical region?",
+      "o": [
+        "Anterior cranial fossa containing the olfactory bulbs",
+        "Middle cranial fossa immediately over the tegmen tympani",
+        "Posterior cranial fossa adjacent to the cerebellum",
+        "Cavernous sinus alongside the pituitary"
+      ],
+      "a": 2,
+      "x": "Core concept: Trautmann’s triangle denotes a presigmoid region of posterior fossa dura encountered in the temporal bone and used as an anatomical surgical landmark.\nMechanism: Its surfaces lie between the labyrinth region and sigmoid sinus, beneath the superior petrosal boundary, creating a route toward posterior fossa contents.\nWhy correct: Destruction of the dural plate in this location establishes a potential path of middle-ear or mastoid infection toward the cerebellar compartment.\nHigh-yield: Tegmen defects instead expose the middle cranial fossa; the location of an erosive defect predicts potential pathways of otogenic intracranial spread.\nExam trap: Not every dural plate encountered during mastoid surgery lies underneath the temporal lobe, because the petrous bone separates cranial fossae.\nRevision takeaway: Relate presigmoid Trautmann triangle erosion to posterior fossa and possible cerebellar complications.",
+      "w": [
+        "The olfactory bulbs and anterior fossa floor are related to the orbit and ethmoid, not the presigmoid mastoid dural surface.",
+        "Middle fossa dura overlies the tegmen and superior temporal bone, whereas the described presigmoid triangle is part of posterior fossa exposure.",
+        "The cavernous sinus is anatomically associated with the sellar region and orbital apex rather than the dural plate between labyrinth and sigmoid sinus."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Anatomy and Surgical Approach of the Ear and Temporal Bone. https://pmc.ncbi.nlm.nih.gov/articles/PMC6081290/; Cerebellar abscess complicating chronic suppurative otitis media. https://pmc.ncbi.nlm.nih.gov/articles/PMC13584026/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-008",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with a longstanding epitympanic cholesteatoma presents with new expressive difficulty, fever and a focal temporal seizure. CT shows the superior bony roof of the involved middle ear is eroded; MRI reveals an adjacent inferior temporal ring-enhancing lesion with restricted diffusion. Which pathway is most directly implicated?",
+      "o": [
+        "Escape through the facial nerve’s stylomastoid exit",
+        "Extension through the lateral mastoid cortex to subperiosteal tissue",
+        "Spread along the external auditory canal into the pinna",
+        "Direct extension through a defect in the tegmen tympani"
+      ],
+      "a": 3,
+      "x": "Core concept: Otogenic brain abscesses can result when persistent middle-ear infection extends through eroded bone or spreads through regional venous channels.\nMechanism: The tegmen tympani is a thin bony boundary between the middle-ear roof and middle cranial fossa beneath the adjacent temporal lobe.\nWhy correct: A superior roof defect alongside an inferior temporal abscess provides compelling anatomical evidence for direct trans-tegmen extension of infection.\nHigh-yield: Temporal lobe and cerebellar abscesses are recognized intracranial consequences of otogenic disease requiring urgent neurological and otologic interdisciplinary care.\nExam trap: An otogenic intracranial abscess need not present with marked otalgia; focal neurological symptoms may dominate over baseline chronic discharge.\nRevision takeaway: Let the site of bony erosion predict which intracranial compartment is threatened by contiguous spread.",
+      "w": [
+        "The stylomastoid foramen is the distal facial nerve exit and does not provide the direct superior route into the adjacent temporal lobe.",
+        "Lateral cortical mastoid erosion leads toward extracranial postauricular tissues, rather than the middle cranial fossa beneath the inferior temporal lobe.",
+        "Extension into the pinna could produce external soft-tissue infection but cannot explain the demonstrated superior middle-ear roof defect and adjacent brain abscess."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Conservative Management of Otogenic Brain Abscess with Surgical Management of Attico Antral Ear Disease: A Review. https://pmc.ncbi.nlm.nih.gov/articles/PMC3392344/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-009",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A child with otomastoiditis has confirmed transverse-sigmoid venous sinus thrombosis and worsening papilledema. Brain imaging excludes an abscess and shows no ventricular enlargement. Specialist evaluation confirms elevated intracranial pressure. Which pathophysiological interpretation best accounts for this syndrome?",
+      "o": [
+        "Primary obstruction of the cerebral aqueduct causing ventricular CSF trapping",
+        "Otitic hydrocephalus caused by raised venous pressure impairing CSF resorption",
+        "Isolated facial nerve inflammation without effects on CSF dynamics",
+        "Perilymph loss causing generalized intracranial hypotension"
+      ],
+      "a": 1,
+      "x": "Core concept: Otitic hydrocephalus is the historical term for intracranial hypertension associated with middle-ear or mastoid infectious disease and related venous outflow impairment.\nMechanism: Thrombosis can increase intracranial venous sinus pressure, reducing the gradient available for CSF resorption and thereby raising intracranial pressure.\nWhy correct: Confirmed venous sinus disease, papilledema and raised pressure without ventriculomegaly match this syndrome rather than mechanical blockage of ventricular flow.\nHigh-yield: Visual compromise can be substantial despite normal ventricular size; management must address the underlying infection, thrombosis and intracranial hypertension with appropriate expertise.\nExam trap: The name hydrocephalus is potentially misleading because dilated ventricles are not required in this otogenic intracranial hypertension syndrome.\nRevision takeaway: In mastoid infection with venous thrombosis and papilledema, pressure may be elevated even when ventricles appear normal.",
+      "w": [
+        "Aqueductal obstruction usually enlarges upstream ventricles; this patient instead has non-dilated ventricles and demonstrated venous obstruction associated with otomastoid disease.",
+        "An isolated facial neuropathy does not explain intracranial pressure elevation, papilledema or the confirmed thrombosis of major intracranial dural sinuses.",
+        "CSF or perilymph leakage may produce other pressure-related syndromes, but generalized hypotension is inconsistent with measured elevated intracranial pressure here."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Otitic hydrocephalus and papilloedema—re-evaluating a treatment paradigm. https://pmc.ncbi.nlm.nih.gov/articles/PMC11885843/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-010",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A febrile patient with chronic suppurative ear disease develops localized tender edema just behind the mastoid over the mastoid emissary region. Venography demonstrates ipsilateral sigmoid sinus thrombosis with contiguous mastoid emissary venous involvement. Which mechanism explains the focal extracranial sign?",
+      "o": [
+        "Rupture through the intact tympanic membrane into the canal",
+        "Medial mastoid tip erosion with a deep cervical collection",
+        "Thrombophlebitis of the mastoid emissary vein communicating with the sigmoid sinus",
+        "Obstruction of the endolymphatic sac in the posterior petrous bone"
+      ],
+      "a": 2,
+      "x": "Core concept: The mastoid emissary vein provides a variable venous connection between the sigmoid sinus and extracranial veins in the posterior mastoid region.\nMechanism: Septic thrombotic inflammation can involve this communication and produce localized posterior mastoid tenderness or edema over the emissary area.\nWhy correct: Venography demonstrates contiguous emissary involvement, providing an anatomical explanation for the clinical Griesinger-type sign seen with otogenic sinus thrombosis.\nHigh-yield: A focal postmastoid sign is neither sensitive nor pathognomonic by itself, and suspected intracranial infection warrants timely appropriate imaging and treatment.\nExam trap: Deep cervical swelling from medial mastoid tip suppuration represents a distinct anatomical route and should not be equated with emissary venous inflammation.\nRevision takeaway: Recognize posterior mastoid edema as a possible external clue to otogenic dural venous thrombosis.",
+      "w": [
+        "Tympanic membrane rupture produces drainage toward the external canal; it does not explain thrombosis tracking through a demonstrated posterior mastoid venous connection.",
+        "Medial mastoid tip erosion causes a deep cervical abscess such as Bezold abscess, not the venous posterior mastoid finding on this imaging.",
+        "Endolymphatic sac pathology can affect inner-ear fluid physiology but has no direct role in localized emissary vein thrombophlebitis during bacterial otomastoiditis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Otogenic Lateral Sinus Thrombosis: Controversies and Current Management Strategies. https://pmc.ncbi.nlm.nih.gov/articles/PMC13302785/; Temporal bone surgical anatomy. https://pmc.ncbi.nlm.nih.gov/articles/PMC6081290/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-011",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has recurrent cholesteatoma after previous canal-wall-up surgery, with deep disease extending through a contracted mastoid and obscured epitympanic recesses. The surgeon considers canal-wall-down tympanomastoidectomy. Which principle best explains the potential advantage of this approach in the selected anatomy?",
+      "o": [
+        "Removal of the posterior bony canal wall permits wider exposure of mastoid and attic disease and a more inspectable cavity",
+        "Removing the stapes footplate stops epithelial growth within inaccessible mastoid recesses",
+        "Maintaining the entire posterior canal wall makes every epitympanic recess directly visible in the external canal",
+        "Obliterating the tympanic membrane prevents spread of all residual keratinizing epithelium"
+      ],
+      "a": 0,
+      "x": "Core concept: Canal-wall-down techniques remove the posterior bony external canal wall to create broad access between the external canal and surgically exteriorized mastoid space.\nMechanism: Widening exposure allows difficult recesses containing cholesteatoma to be addressed and can provide easier clinical inspection of a non-obliterated postoperative cavity.\nWhy correct: An anatomically contracted mastoid and recurrent disease hidden behind an intact wall provide a reason to consider improved exposure in this patient.\nHigh-yield: Technique selection is individualized by disease extent, anatomy, hearing, follow-up feasibility and reconstructive options; open cavities also have maintenance burdens.\nExam trap: No mastoid operation guarantees absence of residual or recurrent disease, so postoperative surveillance remains important regardless of the access strategy.\nRevision takeaway: Choose the surgical configuration by balancing disease clearance, reconstructive goals and the ability to monitor the postoperative ear.",
+      "w": [
+        "Stapes surgery is a hearing-restorative technique for selected fixation disorders and does not provide broad clearance of inaccessible mastoid cholesteatoma.",
+        "An intact posterior canal wall preserves anatomy but may limit direct office visualization of the deep mastoid and hidden epitympanic regions.",
+        "Removing or obliterating the membrane alone does not ensure removal of cholesteatoma epithelium remaining within the middle ear or mastoid recesses."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Anatomy and Surgical Approach of the Ear and Temporal Bone. https://pmc.ncbi.nlm.nih.gov/articles/PMC6081290/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-012",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At follow-up after canal-wall-down mastoid surgery, a patient has a large cavity that cannot be inspected or cleaned because the lateral opening has become narrow. Which intended function of a meatoplasty would most directly address this problem?",
+      "o": [
+        "Restore the normal vestibulo-ocular reflex by reconstructing the semicircular canals",
+        "Isolate the mastoid from the external canal using an intact posterior wall",
+        "Reconstitute the ossicular chain using a prosthesis placed on the stapes",
+        "Create an adequate external meatal opening for cavity ventilation, inspection and clearance"
+      ],
+      "a": 3,
+      "x": "Core concept: Meatoplasty is a reconstructive enlargement of the external auditory meatus often used in open-cavity mastoid surgery to improve access.\nMechanism: A narrow opening relative to cavity size can retain keratin debris or moisture and make routine examination and cleaning more difficult.\nWhy correct: The principal problem described is limited access through the external meatus, so appropriately planned widening addresses the cavity geometry.\nHigh-yield: The final anatomy must balance cleaning and surveillance access against excessive cosmetic alteration or breakdown of surrounding soft-tissue coverage.\nExam trap: Meatoplasty should not be confused with ossiculoplasty, which attempts to improve conductive transmission rather than making a mastoid cavity accessible.\nRevision takeaway: For a poorly accessible open mastoid cavity, assess the relation between its size, epithelial clearance and meatal opening.",
+      "w": [
+        "Vestibular restoration does not result from widening the meatus; vestibular deficits involve labyrinth or central pathways distinct from cavity access.",
+        "Isolating the cavity restores a different surgical configuration and does not achieve the described function of enlarging an existing external meatal opening.",
+        "Ossicular reconstruction addresses interruption of sound transmission; its primary aim is not to permit visualization or periodic cleaning of a mastoid cavity."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Anatomy and Surgical Approach of the Ear and Temporal Bone. https://pmc.ncbi.nlm.nih.gov/articles/PMC6081290/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-013",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has marked pars tensa retraction. The entire retracted membrane is adherent to the cochlear promontory and cannot move away with pneumatic assessment. Under the Sadé classification, which finding separates this state from stage III atelectasis?",
+      "o": [
+        "Contact with the long process of the incus without promontory contact",
+        "Fixed adherence of the membrane to the promontory",
+        "Negative middle-ear pressure without visible retraction",
+        "The presence of smooth isolated attic outer wall erosion"
+      ],
+      "a": 1,
+      "x": "Core concept: Sadé staging distinguishes degrees of pars tensa retraction using the relationship between the membrane and underlying middle-ear structures.\nMechanism: Prolonged poor ventilation can draw the membrane medially, eventually producing contact with promontory and in more advanced cases permanent adherence.\nWhy correct: A membrane fixed against the promontory defines stage IV adhesive otitis rather than the still-mobile contact characteristic of stage III.\nHigh-yield: Stage II indicates contact with ossicular structures in this classification, while initial retraction alone is designated stage I.\nExam trap: Different classifications address pars flaccida and pars tensa retractions; do not apply a grading rule without identifying the named system.\nRevision takeaway: In Sadé staging, mobility distinguishes severe atelectatic promontory contact from established adhesive otitis.",
+      "w": [
+        "Contact limited to the incus describes earlier retraction in the Sadé system rather than fixed adhesion to the cochlear promontory.",
+        "Negative pressure can precede tissue retraction but does not itself differentiate stage III from stage IV in a visibly collapsed membrane.",
+        "Outer attic wall erosion is relevant to classifications of pars flaccida retractions and does not define the stated Sadé stage IV distinction."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Endoscopic Management of Tympanic Membrane Retraction Pockets: A Two Handed Technique with Endoscope Holder. https://pmc.ncbi.nlm.nih.gov/articles/PMC6838262/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-014",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult with a stable dry central tympanic membrane perforation seeks reconstruction. The middle ear is otherwise healthy, the ossicular chain is mobile and continuous, and no mastoid or cholesteatoma disease is present. Which operative principle is sufficient to address the demonstrated defect?",
+      "o": [
+        "Reconstruction of the tympanic membrane without ossicular chain reconstruction",
+        "Removal of malleus and incus and implantation of a total ossicular replacement prosthesis",
+        "Canal-wall-down mastoidectomy with obliteration of all mastoid cells",
+        "Stapedotomy with piston placement into the vestibule"
+      ],
+      "a": 0,
+      "x": "Core concept: Myringoplasty addresses a tympanic membrane defect when the middle-ear conductive apparatus is otherwise functional; type I tympanoplasty likewise preserves the intact ossicular chain.\nMechanism: Closing the membrane perforation can restore effective differential acoustic pressure across the cochlear windows and re-establish a protective middle-ear barrier.\nWhy correct: The patient has an isolated dry membrane defect with normal ossicles, so membrane reconstruction targets the identified source without unnecessary ossicular manipulation.\nHigh-yield: Fascia, cartilage and other graft materials may be selected according to perforation characteristics and individualized reconstructive considerations.\nExam trap: A perforation does not automatically imply chain interruption or a need for a larger mastoid operation in the absence of additional disease.\nRevision takeaway: Identify the damaged component first, then choose the reconstruction that restores that component while preserving healthy structures.",
+      "w": [
+        "Total ossicular replacement is used when the necessary native ossicles are absent or nonfunctional; this chain is specifically intact and mobile.",
+        "Canal-wall-down surgery is an exposure strategy for selected mastoid and middle-ear disease, which is absent in this isolated dry defect.",
+        "Stapedotomy addresses stapes fixation at the oval window; a mobile stapes and isolated membrane perforation do not establish that indication."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Anatomy and Surgical Approach of the Ear and Temporal Bone. https://pmc.ncbi.nlm.nih.gov/articles/PMC6081290/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-015",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 5-year-old has persistent bilateral otitis media with effusion for four months, hearing difficulty and chronic nasal obstruction from enlarged adenoids. Tympanostomy tubes have been selected after assessment. What additional procedure can appropriately address the coexisting obstruction and may reduce recurrence of middle-ear disease?",
+      "o": [
+        "Inferior turbinate cauterization without addressing adenoids",
+        "Palatine tonsillectomy as a substitute for ear ventilation",
+        "Adenoidectomy with tympanostomy tube insertion",
+        "Routine bilateral ossiculoplasty"
+      ],
+      "a": 2,
+      "x": "Core concept: The adenoids are lymphoid tissue near the nasopharyngeal eustachian tube openings and can contribute to impaired middle-ear ventilation.\nMechanism: Adenoid hypertrophy may obstruct aeration physically, while inflammation can further affect tube function and recurrence of middle-ear effusion.\nWhy correct: At age five, with persistent symptomatic bilateral effusion and significant adenoid-related nasal obstruction, adenoidectomy can accompany the already indicated tube procedure.\nHigh-yield: Guidelines allow adjunct adenoidectomy for relevant adenoid symptoms or in children aged at least four years to potentially reduce later recurrence.\nExam trap: Adenoidectomy is not recommended automatically for every young child with an isolated brief effusion, because age and separate indications matter.\nRevision takeaway: Select adenoid intervention by age, nasal symptoms and middle-ear disease history rather than effusion alone.",
+      "w": [
+        "Turbinate procedures can improve selected nasal obstructive disorders but do not address this demonstrated nasopharyngeal adenoid hypertrophy or middle-ear ventilation deficit.",
+        "Palatine tonsil removal addresses oropharyngeal tonsillar pathology and is not a substitute for managing established chronic effusion with planned tube ventilation.",
+        "Ossiculoplasty is intended for chain disruption or dysfunction; the current hearing deficit is associated with chronic middle-ear effusion and adenoid disease."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO-HNSF Clinical Practice Guideline: Tympanostomy Tubes in Children (Update), 2022. https://doi.org/10.1177/01945998211065662",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-016",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A 54-year-old with unilateral pulsatile tinnitus has a richly enhancing red retrotympanic mass. Temporal bone imaging shows a small, broad-based soft-tissue lesion centered on the cochlear promontory with an intact floor of the middle ear and unremarkable jugular foramen. Which anatomical origin is most likely?",
+      "o": [
+        "Jugular bulb paraganglionic tissue extending superiorly through an eroded hypotympanic floor",
+        "A vascular malformation arising from the intracranial sigmoid sinus alone",
+        "Acquired attic cholesteatoma with avascular keratin accumulation",
+        "Tympanic paraganglionic tissue on the promontory along the tympanic plexus"
+      ],
+      "a": 3,
+      "x": "Core concept: Glomus tympanicum is a vascular middle-ear paraganglioma classically associated with paraganglionic tissue along the tympanic nerve plexus on the promontory.\nMechanism: Its growth in the middle-ear cleft can transmit pulsation to auditory structures and produce conductive impairment by disrupting sound transmission.\nWhy correct: A vividly enhancing promontory-centered mass with no jugular foramen involvement supports a tympanic rather than a jugular origin.\nHigh-yield: Other vascular entities can appear behind the tympanic membrane, so imaging is important to establish anatomy before any invasive intervention.\nExam trap: Jugulotympanic tumors may enter through an abnormal middle-ear floor; the absence of such extension supports a primary tympanic lesion here.\nRevision takeaway: Localize retrotympanic vascular masses to their origin using the promontory, hypotympanic floor and jugular foramen.",
+      "w": [
+        "A jugular-origin paraganglioma would typically center around the jugular bulb or foramen with possible erosion of the hypotympanic floor during superior extension.",
+        "An isolated intracranial sigmoid vascular abnormality may cause pulsatile tinnitus but does not explain a discrete enhancing promontory-based middle-ear mass.",
+        "Cholesteatoma is a keratinizing epithelial lesion and typically lacks the intense vascular enhancement expected of this red retrotympanic mass."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "A Compartment-Based Approach for the Imaging Evaluation of Tinnitus. https://pmc.ncbi.nlm.nih.gov/articles/PMC7964158/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-017",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A clinician investigating conductive hearing loss identifies a pulsatile red lesion anteroinferior to an intact tympanic membrane. Temporal bone CT shows absent bony covering of a tubular enhancing structure continuous with the internal carotid artery. Which action appropriately follows from these imaging findings?",
+      "o": [
+        "Proceed with office transtympanic biopsy to confirm a vascular tumor",
+        "Avoid middle-ear instrumentation and obtain specialist vascular-anatomic assessment",
+        "Perform blind tympanocentesis to exclude a hemotympanum",
+        "Perform a diagnostic myringotomy through the red lesion before further imaging"
+      ],
+      "a": 1,
+      "x": "Core concept: An aberrant or dehiscent internal carotid artery may occupy part of the middle-ear space and mimic a vascular retrotympanic neoplasm.\nMechanism: The absence of normal bony separation exposes the arterial wall to potential injury if an instrument enters the middle ear.\nWhy correct: Imaging continuity with the carotid artery establishes a major vascular hazard, so biopsy or other invasive manipulation should be avoided.\nHigh-yield: Pulsatile middle-ear masses warrant characterization of vascular anatomy because multiple lesions can have similar appearances on direct otoscopic inspection.\nExam trap: The presence of a red mass should not automatically lead to tissue sampling when imaging shows a potentially major arterial structure.\nRevision takeaway: For a suspected aberrant carotid in the middle ear, establish vascular anatomy and protect the vessel before considering intervention.",
+      "w": [
+        "A biopsy directed at a structure continuous with the carotid artery carries severe hemorrhagic risk and is not appropriate for differentiating this lesion.",
+        "Blind puncture could penetrate the artery, whereas imaging has already established that the focal red lesion is a potentially dangerous vascular variant.",
+        "Myringotomy through a suspected exposed carotid course could injure a major vessel and must not be used as an exploratory diagnostic step."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "A Compartment-Based Approach for the Imaging Evaluation of Tinnitus. https://pmc.ncbi.nlm.nih.gov/articles/PMC7964158/; Cross Sectional Imaging of the Ear and Temporal Bone. https://pmc.ncbi.nlm.nih.gov/articles/PMC6081284/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-018",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Two head-injury patients have temporal bone fractures. One fracture passes through mastoid air cells and middle ear while sparing the labyrinth; the other traverses the cochlea and vestibule. Which deficit is particularly associated with the second, otic-capsule-violating pattern?",
+      "o": [
+        "Isolated temporary conductive loss from hemotympanum as its characteristic exclusive manifestation",
+        "A type C tympanogram without any possible irreversible auditory deficit",
+        "Immediate severe sensorineural hearing loss reflecting labyrinth disruption",
+        "Posttraumatic external canal wax retention without inner-ear involvement"
+      ],
+      "a": 2,
+      "x": "Core concept: Temporal bone fractures can be classified by whether the dense bony otic capsule containing auditory and vestibular structures is disrupted.\nMechanism: Otic capsule violation can directly injure cochlear or vestibular structures, causing profound sensorineural impairment and increasing the risk of other complications.\nWhy correct: The fracture traversing the cochlea and vestibule creates a direct route of labyrinthine injury and therefore a substantial risk of severe sensorineural loss.\nHigh-yield: Otic capsule-sparing fractures more frequently produce conductive or mixed deficits through hemotympanum or ossicular injury, though exceptions occur.\nExam trap: Older longitudinal and transverse labels alone are less useful for predicting internal ear complications than direct documentation of the affected anatomy.\nRevision takeaway: With temporal bone trauma, assess otic capsule integrity to anticipate the likelihood of major inner-ear functional damage.",
+      "w": [
+        "Hemotympanum may cause temporary conductive impairment, but direct otic capsule disruption particularly threatens cochlear function and is not confined to conductive loss.",
+        "A type C tracing reflects negative middle-ear pressure; it cannot exclude irreversible auditory injury when fracture directly involves cochlear anatomy.",
+        "Canal obstruction can contribute to conductive symptoms but does not account for the severe labyrinthine risk from a fracture through cochlea and vestibule."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Treatment of Temporal Bone Fractures. https://pmc.ncbi.nlm.nih.gov/articles/PMC5023437/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-019",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with temporal bone trauma initially has normal documented facial movements, then develops worsening ipsilateral lower motor neuron facial palsy three days later. Which interpretation best distinguishes this delayed palsy from a paralysis known to be complete at the moment of injury?",
+      "o": [
+        "The delayed deficit proves facial nerve transection and mandates immediate repair regardless of other findings",
+        "Its later onset excludes any relationship to the temporal bone fracture",
+        "Delayed weakness is more compatible with edema or evolving compression than immediate transection, and requires specialist characterization",
+        "All delayed deficits are central corticobulbar palsies because the facial nerve cannot swell within bone"
+      ],
+      "a": 2,
+      "x": "Core concept: Posttraumatic facial nerve palsy can be immediate or delayed, and documenting function early after injury helps infer the mechanism of subsequent weakness.\nMechanism: Delayed deterioration can occur as bleeding, inflammatory edema or compression develops within the relatively rigid intratemporal facial nerve canal.\nWhy correct: Previously intact facial movement makes complete transection at the impact moment less compatible with the subsequent delayed deficit.\nHigh-yield: Severity grading, high-resolution fracture imaging and selected electrodiagnostic studies help a specialist assess potential degeneration and appropriate individualized management.\nExam trap: Timing is clinically useful but not a stand-alone guarantee of nerve continuity or an adequate basis for deciding every subsequent intervention.\nRevision takeaway: Document initial movement accurately and interpret delayed posttraumatic weakness as an evolving nerve injury requiring assessment.",
+      "w": [
+        "Complete transection at impact would usually cause an immediate severe deficit; documented normal initial movement makes that inference less compatible.",
+        "Delayed edema and compression are recognized mechanisms after fracture, so this time course does not exclude trauma-related facial nerve injury.",
+        "Unilateral lower motor neuron weakness can develop within the intratemporal facial canal after injury; it does not automatically imply a central corticobulbar lesion."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Treatment of Temporal Bone Fractures. https://pmc.ncbi.nlm.nih.gov/articles/PMC5023437/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-otit-020",
+      "s": "ENT",
+      "t": "Otitis and ear complications",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient arrives with severe unilateral ear pain and new complete ipsilateral peripheral facial palsy. Careful inspection reveals grouped painful vesicles over the conchal bowl and ipsilateral palate. There is also acute tinnitus and a new sensorineural hearing deficit. Which mechanism best unifies the facial and otologic manifestations?",
+      "o": [
+        "Acute idiopathic facial neuropathy without any identifiable infectious features",
+        "Reactivation of varicella-zoster virus involving the facial nerve region with possible adjacent eighth nerve involvement",
+        "Isolated inflammation of the temporomandibular joint causing referred ear pain",
+        "Sole compression of the chorda tympani nerve by a middle-ear effusion"
+      ],
+      "a": 1,
+      "x": "Core concept: Ramsay Hunt syndrome is herpes zoster involving the facial nerve region, with variable ear, oral, auditory and vestibular manifestations.\nMechanism: Reactivation of latent varicella-zoster virus causes neuritis and vesicular eruption within an involved sensory distribution; additional cranial nerve involvement may occur.\nWhy correct: Painful auricular and palatal vesicles with peripheral facial paralysis and acute auditory symptoms strongly support zoster-associated cranial neuropathy.\nHigh-yield: Prompt specialist evaluation and protection of the exposed eye are important when facial weakness impairs closure; auditory manifestations also require assessment.\nExam trap: An early rash may be absent in some cases, but characteristic vesicles when present distinguish this syndrome from an idiopathic Bell palsy.\nRevision takeaway: Inspect ear canal and oral mucosa carefully in a painful peripheral facial palsy and consider associated audiovestibular involvement.",
+      "w": [
+        "Bell palsy is an idiopathic diagnosis after recognizable etiologies are considered; this characteristic vesicular eruption points toward a specific zoster cause.",
+        "Temporomandibular disorders can produce referred otalgia but do not explain peripheral facial paralysis, painful grouped vesicles and a new sensorineural impairment.",
+        "Chorda tympani carries taste and secretomotor fibers and cannot independently account for complete facial muscle paralysis or vestibulocochlear sensory dysfunction."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "StatPearls, Ramsay Hunt Syndrome, NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK557409/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-001",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with confirmed unilateral Meniere disease continues to have incapacitating vestibular crises despite nonablative treatment and intratympanic therapy. Hearing in the affected ear is already nonusable; contralateral auditory and vestibular function are preserved. Specialist evaluation considers definitive anatomical elimination of the diseased peripheral vestibular apparatus. Which intervention fulfills that goal?",
+      "o": [
+        "Endolymphatic sac decompression as a nonablative procedure",
+        "Cochlear implantation alone with no vestibular intervention",
+        "Surgical labyrinthectomy of the affected ear",
+        "Type I tympanoplasty"
+      ],
+      "a": 2,
+      "x": "Core concept: Labyrinthectomy is an ablative operation intended to abolish unstable vestibular input from one peripheral labyrinth in carefully selected patients with refractory disease.\nMechanism: Eliminating affected vestibular end-organ function removes episodic fluctuating input, after which central compensation must accommodate the resulting unilateral deficit.\nWhy correct: Treatment-resistant active disease with already nonusable hearing supports consideration of labyrinthectomy when the opposite ear has sufficient function.\nHigh-yield: The procedure sacrifices remaining hearing in the operated labyrinth; preoperative assessment and counseling about balance and contralateral disease are essential.\nExam trap: It is not a routine initial treatment for Meniere disease or the preferred option when preservation of significant residual hearing is desired.\nRevision takeaway: Distinguish a definitive vestibular ablative operation from procedures intended to preserve labyrinthine sensory function.",
+      "w": [
+        "Endolymphatic sac decompression aims to avoid direct destruction of the sensory labyrinth and its efficacy is subject to evidence limitations.",
+        "A cochlear implant is an auditory rehabilitation device and does not, by implantation alone, reliably eliminate unstable peripheral vestibular afferent activity.",
+        "Type I tympanoplasty reconstructs the tympanic membrane and is unrelated to definitive vestibular ablation in active end-organ disease."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO-HNSF Clinical Practice Guideline: Ménière’s Disease, Executive Summary, 2020. https://doi.org/10.1177/0194599820909439; Labyrinthectomy and Vestibular Neurectomy for Intractable Vertiginous Symptoms. https://pmc.ncbi.nlm.nih.gov/articles/PMC5375706/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-002",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A specialist discusses a possible surgical intervention for severe refractory unilateral Meniere disease in a patient with useful ipsilateral hearing. The patient asks which ablative vestibular operation is intended to interrupt vestibular afferents while preserving the cochlear nerve. Which response is anatomically correct?",
+      "o": [
+        "Selective vestibular nerve section",
+        "Conventional complete transmastoid labyrinthectomy",
+        "Complete section of the vestibulocochlear nerve including cochlear fibers",
+        "Subtotal petrosectomy obliterating the otic capsule and cochlea"
+      ],
+      "a": 0,
+      "x": "Core concept: Vestibular neurectomy attempts selective deafferentation of the vestibular system while retaining a functional auditory nerve and cochlear sensory apparatus.\nMechanism: The vestibular portion of the eighth cranial nerve is divided while the surgeon seeks to preserve neighboring cochlear and facial nerve structures.\nWhy correct: This approach therefore seeks control of unstable vestibular input without the intentional cochlear sacrifice of traditional labyrinthectomy.\nHigh-yield: It is a specialized intracranial procedure with meaningful surgical and hearing risks, not a guarantee of preserved hearing or universally appropriate first-line treatment.\nExam trap: Ablation of vestibular function and sacrifice of hearing are distinct goals; some interventions target primarily the vestibular component of the eighth nerve.\nRevision takeaway: Vestibular nerve section may be hearing-preserving in intent, whereas conventional labyrinthectomy is hearing-sacrificing.",
+      "w": [
+        "Conventional labyrinthectomy destroys the affected labyrinth and results in hearing loss, making it different from selective interruption of vestibular afferent fibers.",
+        "Division of the whole eighth nerve would eliminate cochlear neural transmission as well as vestibular input and cannot preserve that auditory pathway.",
+        "An extensive procedure including cochlear obliteration would destroy auditory structures and is not a selective vestibular nerve division operation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Labyrinthectomy and Vestibular Neurectomy for Intractable Vertiginous Symptoms. https://pmc.ncbi.nlm.nih.gov/articles/PMC5375706/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-003",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has active unilateral Meniere disease despite noninvasive therapy. She is concerned about a meaningful remaining hearing reserve and prefers to discuss a local pharmacological option that does not intentionally injure vestibular hair cells. Which is the appropriate option to discuss according to the AAO-HNSF guideline?",
+      "o": [
+        "Intratympanic gentamicin because it has no cochlear or vestibular toxicity",
+        "Immediate surgical labyrinthectomy regardless of residual hearing",
+        "Long-term regular use of vestibular suppressants to permanently abolish attacks",
+        "Intratympanic corticosteroid therapy as a nonablative option"
+      ],
+      "a": 3,
+      "x": "Core concept: Intratympanic therapy delivers a drug to the middle ear, where it can reach inner-ear structures through physiological interfaces such as the round window.\nMechanism: Corticosteroid therapy is not intended to destroy vestibular sensory epithelia, whereas gentamicin deliberately uses vestibulotoxic effects to suppress pathological labyrinthine input.\nWhy correct: The patient prioritizes retaining useful function, making intratympanic corticosteroids a reasonable nonablative treatment option to discuss after unsuccessful noninvasive care.\nHigh-yield: The guideline permits offering intratympanic steroid therapy in active disease unresponsive to noninvasive treatment; expectations and risks still require discussion.\nExam trap: Intratympanic gentamicin may control vertigo effectively but it is not guaranteed to spare hearing and represents an ablative chemical strategy.\nRevision takeaway: Distinguish nonablative steroid delivery from chemical vestibular ablation when remaining auditory function is important.",
+      "w": [
+        "Gentamicin damages vestibular hair cells and may damage cochlear function, so it cannot accurately be described as lacking inner-ear toxicity.",
+        "Labyrinthectomy intentionally eliminates the affected labyrinth and sacrifices remaining hearing; it is generally reserved for refractory disease with nonusable hearing.",
+        "Vestibular suppressants provide short-term symptom control during attacks but prolonged regular use does not safely or permanently eliminate the underlying fluctuating pathology."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO-HNSF Clinical Practice Guideline: Ménière’s Disease, Executive Summary, 2020. https://doi.org/10.1177/0194599820909439",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-004",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A surgeon counseling a patient with refractory Meniere disease explains that endolymphatic sac decompression aims for a different biological target than either gentamicin ablation or vestibular neurectomy. Which statement accurately describes its intended target while avoiding overstatement of its evidence?",
+      "o": [
+        "It intentionally sections the cochlear nerve to stop tinnitus",
+        "It exposes the endolymphatic sac in an effort to influence endolymph homeostasis without deliberate sensory ablation, although benefit remains uncertain",
+        "It directly removes all three semicircular canal ampullae to ensure an irreversible vestibular deficit",
+        "It reliably normalizes hearing and cures Meniere disease in every treated patient"
+      ],
+      "a": 1,
+      "x": "Core concept: Endolymphatic sac procedures are nonablative operations aimed at managing the inner-ear fluid environment rather than deliberately destroying vestibular sensory receptors.\nMechanism: Decompression exposes the sac adjacent to the posterior petrous region, with the hypothesis that influencing this structure may alter fluid homeostasis.\nWhy correct: The proposed aim is preservation of labyrinthine function during vertigo management, although clinical success and the precise mechanism remain uncertain.\nHigh-yield: Studies of sac surgery show heterogeneous results and limitations in controls; counseling should acknowledge uncertainty regarding benefit and hearing outcomes.\nExam trap: The association of Meniere disease with endolymphatic hydrops does not prove that a particular sac procedure reliably reverses the disorder.\nRevision takeaway: Think of sac decompression as a proposed function-preserving fluid-targeted procedure, not a guaranteed cure or intentional deafferentation.",
+      "w": [
+        "Cochlear nerve section would sacrifice auditory neural transmission and bears no relation to the intended nonablative fluid-targeted mechanism of sac surgery.",
+        "Removal of vestibular end organs is an ablative labyrinthine operation rather than decompression of the sac with the intent to preserve function.",
+        "Available evidence does not establish universal cure or reliable hearing normalization after sac decompression; counseling should acknowledge uncertainty and potential risks."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Task force of the Brazilian Society of Otology and Brazilian Academy of Neurotology: Menière’s Disease. https://pmc.ncbi.nlm.nih.gov/articles/PMC13683429/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-005",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with established Meniere disease suddenly falls sideways as if shoved, remains conscious throughout, rises immediately, and reports no preceding palpitations or presyncope. Similar unpredictable events have occurred despite typical attacks of vertigo on other days. After alternative neurological and cardiac causes are investigated, which vestibular phenomenon is most likely?",
+      "o": [
+        "Orthostatic syncope due to transient loss of cerebral perfusion",
+        "Tumarkin otolithic crisis",
+        "Cataplexy due to an emotional trigger",
+        "Posterior canal BPPV accompanying each sudden fall"
+      ],
+      "a": 1,
+      "x": "Core concept: Tumarkin otolithic crises are abrupt vestibular drop attacks reported particularly in established Meniere disease, often with no warning and no loss of consciousness.\nMechanism: A sudden abnormal otolithic signal is thought to perturb vestibulospinal control of posture and produce a compelling sensation of being pushed or tilted.\nWhy correct: The sudden directional fall with retained awareness and immediate recovery in a patient with Meniere disease fits this vestibular mechanism.\nHigh-yield: Injury risk can be significant, and syncope, seizures and other sudden-fall disorders require appropriate assessment before attributing episodes to the labyrinth.\nExam trap: Typical long Meniere vertigo attacks need not accompany every drop attack; a sudden fall may occur without a prolonged spinning episode.\nRevision takeaway: In Meniere disease, unexplained abrupt falls with awareness preserved can represent otolithic vestibulospinal events.",
+      "w": [
+        "Syncope involves transient loss of consciousness from global cerebral hypoperfusion; the preserved awareness and investigated alternate causes support a different explanation here.",
+        "Cataplexy is loss of tone often triggered by strong emotions in narcolepsy; the described vestibular sensation and known Meniere context fit another syndrome.",
+        "Posterior canal BPPV is gravity-position triggered and causes characteristic positional nystagmus, not typically spontaneous unpredictable push-like drops while upright."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO-HNSF Clinical Practice Guideline: Ménière’s Disease, Executive Summary, 2020. https://doi.org/10.1177/0194599820909439",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-006",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An awake subject with normal middle and inner ears undergoes right-sided cold caloric irrigation during standard appropriately positioned testing. Which eye movement response correctly distinguishes the initial vestibulo-ocular drift from the corrective fast component?",
+      "o": [
+        "Slow drift left with fast phases right",
+        "Slow drift left with fast phases left",
+        "Slow drift right with corrective fast phases left",
+        "Slow drift right with fast phases right"
+      ],
+      "a": 2,
+      "x": "Core concept: Thermal caloric testing evokes an asymmetry in horizontal canal-related vestibular activity, permitting observation of a vestibulo-ocular response and associated corrective eye movements.\nMechanism: Cold irrigation reduces relative vestibular activity on the tested side in the standard test position, simulating head rotation toward the opposite side.\nWhy correct: A simulated leftward head rotation produces slow eye movement to the right and corrective quick eye movements back to the left.\nHigh-yield: By convention, jerk nystagmus direction refers to its fast component; thus leftward beating follows right cold irrigation in an awake responsive subject.\nExam trap: The familiar cold-opposite warm-same association applies to the fast phase, not the primary slow vestibulo-ocular deflection.\nRevision takeaway: Follow the slow compensatory eye drift first, then label nystagmus by the resetting fast phase.",
+      "w": [
+        "Slow leftward drift and right fast phases would fit standard right warm stimulation rather than suppression of right horizontal canal activity.",
+        "Jerk nystagmus contains antagonistic slow and fast phases; both phases cannot repeatedly move leftward within the described normal corrective mechanism.",
+        "Although cold right irrigation produces a slow rightward deviation, the resetting fast component is opposite rather than again directed to the right."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Bárány Society diagnostic criteria for acute unilateral vestibulopathy. https://pmc.ncbi.nlm.nih.gov/articles/PMC9661346/; The Neurological Exam of a Comatose Patient. https://pmc.ncbi.nlm.nih.gov/articles/PMC7605838/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-007",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a medically assessed comatose patient with intact tympanic membranes, no neuromuscular blockade or relevant sedative confounders, cold irrigation of one ear elicits sustained conjugate eye deviation toward the irrigated side without corrective quick phases. Which interpretation best fits the response?",
+      "o": [
+        "A slow oculovestibular brainstem response is present despite absence of fast resetting saccades in coma",
+        "Absence of a fast phase establishes complete loss of all brainstem vestibular function",
+        "The eyes should deviate away from cold stimulation in coma if any vestibular pathways are preserved",
+        "The response conclusively establishes vestibular schwannoma on the irrigated side"
+      ],
+      "a": 0,
+      "x": "Core concept: Oculovestibular responses assess pathways linking peripheral vestibular receptors to brainstem ocular motor circuits in appropriately selected neurologically unresponsive patients.\nMechanism: Cold stimulation produces a vestibular asymmetry and slow conjugate eye movement toward the irrigated ear when the necessary reflex pathways function.\nWhy correct: Fast resetting phases may be absent when the patient is comatose, while a sustained tonic deviation demonstrates at least the slow reflex component.\nHigh-yield: Interpretation requires careful attention to tympanic integrity, medication effects, temperature, ocular injury and the overall neurological examination.\nExam trap: The awake cold-opposite convention labels nystagmus by fast phases and should not be misapplied to the preserved slow response alone.\nRevision takeaway: A tonic cold-water deviation toward stimulation reflects preserved elements of the vestibulo-ocular reflex in coma.",
+      "w": [
+        "Absent quick reset phases alone do not imply loss of the entire brainstem reflex because a conjugate slow response is demonstrated.",
+        "The tonic response to cold stimulation moves toward the irrigated ear; direction opposite cold describes the fast phase in an awake subject.",
+        "An elicited bilateral ocular motor reflex does not specifically localize a vestibular nerve tumor or explain the cause of the coma."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "The Neurological Exam of a Comatose Patient: An Essential Practical Guide. https://pmc.ncbi.nlm.nih.gov/articles/PMC7605838/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-008",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Bithermal irrigation yields peak slow-phase velocity magnitudes of 25 degrees/s for right warm, 5 for right cool, 15 for left warm and 15 for left cool. Under standard test conditions, calculate unilateral weakness and directional preponderance using the conventional sums.",
+      "o": [
+        "50% right weakness and no directional preponderance",
+        "25% left weakness and 20% leftward directional preponderance",
+        "No unilateral weakness and approximately 33% rightward directional preponderance",
+        "Approximately 33% right weakness with no directional preponderance"
+      ],
+      "a": 2,
+      "x": "Core concept: Caloric asymmetry has two different measures: unilateral weakness compares combined responses from each ear, whereas directional preponderance compares responses grouped by fast-phase direction.\nMechanism: Right warm and left cool produce right-beating nystagmus; left warm and right cool produce left-beating nystagmus in standard awake testing.\nWhy correct: Each ear sums to 30, yielding no unilateral weakness; rightward responses total 40 and leftward 20, so directional preponderance is 20 divided by 60.\nHigh-yield: Directional predominance can reflect spontaneous vestibular tone imbalance and other factors; it should not be treated as equivalent to ear-specific hypofunction.\nExam trap: The larger right warm response is offset by smaller right cool response within the same ear, preserving symmetric combined ear responses.\nRevision takeaway: Group responses by ear to calculate weakness and by fast-phase direction to calculate directional preponderance.",
+      "w": [
+        "Combined right and left responses both equal 30, so substantial right-sided weakness cannot be calculated from these magnitudes.",
+        "The ears have equal combined magnitude, and right-beating responses total 40 versus 20 for left, making both asserted findings incorrect.",
+        "Directional preponderance is approximately 33 percent to the right, but equal ear sums prevent that directional asymmetry from establishing a unilateral weakness."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "American Academy of Audiology Clinical Consensus Statement: Assessment of Vestibular Function in the Pediatric Population, caloric calculation. https://pmc.ncbi.nlm.nih.gov/articles/PMC12648152/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-009",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A woman develops a persistent rocking sensation within a day after disembarking from a long ship journey. Symptoms have continued for six weeks and markedly diminish while she rides as a passenger in a moving car, returning when it stops. There are no brief spinning attacks or aural symptoms. Which syndrome best matches this pattern?",
+      "o": [
+        "Persistent postural-perceptual dizziness with characteristic aggravation by renewed passive motion",
+        "Vestibular migraine with discrete stereotyped attacks of moderate or severe vertigo",
+        "Horizontal canal BPPV caused by persistent otoconia in the ampulla",
+        "Persistent mal de débarquement syndrome"
+      ],
+      "a": 3,
+      "x": "Core concept: Mal de débarquement syndrome is defined by a persistent perception of rocking, bobbing or swaying after cessation of passive-motion exposure.\nMechanism: The syndrome is thought to involve altered central adaptation to motion, although its full mechanism and individual predisposition remain incompletely understood.\nWhy correct: Onset within forty-eight hours of travel ending, motion-induced temporary improvement and persistence beyond one month support the persistent subtype.\nHigh-yield: Patients may also report visual sensitivity or fatigue, but the motion-triggered onset and relief during renewed passive motion are particularly discriminating.\nExam trap: PPPD may resemble this condition phenomenologically, yet passive motion commonly exacerbates PPPD rather than producing the characteristic temporary relief here.\nRevision takeaway: Ask whether renewed passive transport makes rocking dizziness better or worse after prolonged travel exposure.",
+      "w": [
+        "The defining improvement during renewed passive motion after disembarkation favors mal de débarquement rather than the typical motion-aggravated PPPD pattern.",
+        "Vestibular migraine requires qualifying episodic vestibular symptoms and migraine features; the continuous travel-linked oscillatory perception supplies a different signature.",
+        "BPPV produces brief gravity-dependent attacks with characteristic canal-specific nystagmus, not weeks of rocking relieved by being driven in a car."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Bárány Society, Mal de débarquement syndrome diagnostic criteria. https://pmc.ncbi.nlm.nih.gov/articles/PMC9249277/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-010",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has typical reproducible posterior canal canalithiasis: symptoms occur with dependent movement of the affected canal and cease after a brief delay. Once this localization is confirmed and neck limitations have been assessed, which intervention primarily aims to reposition the causative particles rather than simply reproduce the diagnostic response?",
+      "o": [
+        "Repeat Dix-Hallpike testing as the sole definitive treatment",
+        "Epley canalith repositioning maneuver",
+        "Bithermal caloric testing",
+        "Long-term use of a vestibular suppressant instead of repositioning"
+      ],
+      "a": 1,
+      "x": "Core concept: Posterior canal benign positional vertigo commonly results from displaced otoconial particles that enter a semicircular canal and move abnormally with gravity.\nMechanism: A properly matched canalith repositioning maneuver guides those particles along the canal toward a region where they no longer trigger abnormal rotational sensing.\nWhy correct: Epley repositioning addresses the confirmed posterior canal canalithiasis mechanism rather than restricting care to a provocative diagnostic position.\nHigh-yield: Alternative maneuvers can be appropriate depending on involved canal, patient anatomy, cervical mobility and other individual safety limitations.\nExam trap: The Dix-Hallpike test can reproduce posterior canal findings but repeated diagnostic provocation is not synonymous with a structured therapeutic repositioning maneuver.\nRevision takeaway: Once a canal-specific positional disorder is localized, use an appropriately matched therapeutic maneuver to move the particles.",
+      "w": [
+        "Dix-Hallpike testing identifies characteristic posterior canal positional responses but its diagnostic sequence does not necessarily guide particles through therapeutic repositioning positions.",
+        "Caloric testing evaluates low-frequency horizontal canal reflex function; it does not reposition otoconia causing posterior canal positional vertigo.",
+        "Vestibular suppressants may reduce discomfort briefly but do not remove canaliths and are not recommended as routine substitute for repositioning in BPPV."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO-HNSF BPPV guideline (update), 2017. https://doi.org/10.1177/0194599816689667; Benign paroxysmal positional vertigo review. https://pmc.ncbi.nlm.nih.gov/articles/PMC6383320/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-011",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with confirmed left geotropic horizontal canal canalithiasis continues to have brief vertigo on supine turning. No atypical neurological findings are present. Which therapeutic strategy specifically repositions particles through the plane of the implicated horizontal canal?",
+      "o": [
+        "Serial body and head rotations using a Lempert-type barbecue roll",
+        "Epley maneuver chosen solely because every BPPV episode involves the posterior canal",
+        "Repeated cervical vestibular evoked myogenic potential testing",
+        "Isolated caloric stimulation followed by prolonged vestibular suppression"
+      ],
+      "a": 0,
+      "x": "Core concept: Horizontal canal canalithiasis results from free-floating otoconial debris in the lateral semicircular canal, producing transient gravity-dependent horizontal vestibular stimulation.\nMechanism: A barbecue roll maneuver sequentially rotates the body and head so that gravity can carry particles around the horizontal canal toward the utricle.\nWhy correct: The canal and geotropic variant are already confirmed, making a horizontal canal-specific repositioning maneuver an appropriate mechanical treatment strategy.\nHigh-yield: Other lateral canal maneuvers may be considered based on variant and patient mobility; treatment should match the actual canal mechanism.\nExam trap: The common use of posterior canal Epley repositioning does not mean the same sequence efficiently treats every horizontal canal configuration.\nRevision takeaway: Match the direction and plane of vestibular repositioning to the channel shown to contain abnormal debris.",
+      "w": [
+        "Epley is principally designed for posterior canal repositioning; choosing it on the assumption that all BPPV is posterior ignores the demonstrated localization.",
+        "Cervical VEMP is an assessment of vestibulocollic responses and does not physically reposition horizontal canal debris to resolve its gravitational stimulus.",
+        "Caloric testing does not mechanically clear free otoconia and regular prolonged suppressant use does not address the cause of canalithiasis."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO-HNSF BPPV guideline (update), 2017. https://doi.org/10.1177/0194599816689667; Benign paroxysmal positional vertigo review. https://pmc.ncbi.nlm.nih.gov/articles/PMC6383320/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-012",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with previously documented typical posterior canal BPPV has apparent resolution after a repositioning procedure. Three weeks later, short triggered vertigo recurs; there are no new neurological deficits. Which follow-up plan best reflects guideline-based care rather than assuming the original treatment must have permanently cured the condition?",
+      "o": [
+        "Prescribe daily vestibular suppressants indefinitely without reassessing the eye movements",
+        "Arrange immediate irreversible vestibular nerve section",
+        "Repeat focused positional assessment and assess unresolved or recurrent BPPV and alternatives before further treatment",
+        "Reassure that all recurrent episodes must represent unrelated anxiety"
+      ],
+      "a": 2,
+      "x": "Core concept: BPPV may persist, recur or change canal involvement after an initial procedure, so resolution of one episode does not ensure permanent absence of disease.\nMechanism: Additional debris may enter a canal, or residual debris may remain, reproducing gravitational stimulation and characteristic positional eye movement findings.\nWhy correct: Reassessment within the follow-up period can determine whether recurrent canalithiasis remains the explanation and guide an appropriately matched subsequent maneuver.\nHigh-yield: Persistent symptoms also warrant consideration of unresolved BPPV or other peripheral or central disorders, especially if the response becomes atypical.\nExam trap: A previously convincing diagnosis does not exempt the clinician from reassessment when symptoms return or fail to follow the expected pattern.\nRevision takeaway: Reassess recurrent positional vertigo rather than defaulting to medication, surgery or dismissal after a previous successful treatment.",
+      "w": [
+        "Chronic suppressants do not reposition particles and can impede functional recovery; guideline care favors reassessing the recurrent positional findings.",
+        "Vestibular nerve section is an invasive ablative approach inappropriate for typical recurrent BPPV before noninvasive evaluation and targeted repeat treatment.",
+        "Recurrence is a recognized feature of BPPV, so dismissing characteristic new symptoms as anxiety without appropriate vestibular reassessment is not justified."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO-HNSF BPPV guideline (update), 2017. https://doi.org/10.1177/0194599816689667; Benign paroxysmal positional vertigo review. https://pmc.ncbi.nlm.nih.gov/articles/PMC6383320/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-013",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During positional testing, a patient develops brief right torsional upbeating nystagmus with the dependent right-sided head-hanging position. After the response stops, returning upright produces a transient nystagmus component in the opposite direction. What best explains the reversal if the disorder is posterior canal canalithiasis?",
+      "o": [
+        "The first movement injured the vestibular nerve and immediately created a new contralateral lesion",
+        "The otoconia reverse their movement relative to the canal during the transition back upright, changing the direction of cupular deflection",
+        "The semicircular canal stops sensing angular acceleration and begins detecting cochlear sound frequency",
+        "The posterior canal has been anatomically converted into the horizontal canal"
+      ],
+      "a": 1,
+      "x": "Core concept: Canalithiasis involves free-moving dense otoconial particles within an otherwise functioning semicircular canal, leading to abnormal vestibular stimulation during positional changes.\nMechanism: Gravity drives particles through the fluid with relative movement after head repositioning; the associated flow displaces the cupula and alters canal afferent firing.\nWhy correct: Returning upright can reverse particle travel and cupular deflection, creating transient reversal of the originally provoked positional nystagmus.\nHigh-yield: The delay, finite duration and possible reversal of nystagmus are compatible with a mechanical particulate process rather than fixed neural injury.\nExam trap: Opposite-direction nystagmus on returning to sitting need not signify a new lesion on the opposite side or an immediate canal conversion.\nRevision takeaway: Interpret transient reversal during positional change through the motion of particles and the direction of canal cupula stimulation.",
+      "w": [
+        "A new contralateral nerve lesion would not be expected to arise merely with sitting and produce a brief reversible response tied to this transition.",
+        "Semicircular canal hair cells continue to transduce hydrodynamic cupular displacement; the observed reversal does not result from a conversion to auditory frequency encoding.",
+        "Canal anatomy does not transform during a positional test; any particle migration between canals would require a different pattern of provoked nystagmus."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO-HNSF BPPV guideline (update), 2017. https://doi.org/10.1177/0194599816689667; Benign paroxysmal positional vertigo review. https://pmc.ncbi.nlm.nih.gov/articles/PMC6383320/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-014",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Positional testing produces sustained nystagmus that persists for as long as a particular gravity-dependent position is maintained, while a different patient with the same involved canal has a delayed, transient response. In a peripheral particulate mechanism, which difference most directly accounts for the sustained pattern?",
+      "o": [
+        "Transient free movement of debris with no interaction with the cupula",
+        "Complete destruction of vestibular afferents within the involved semicircular nerve",
+        "Primary activation of cochlear outer hair cells during head positioning",
+        "Otoconial attachment or sustained loading of the cupula, making it gravity sensitive"
+      ],
+      "a": 3,
+      "x": "Core concept: Semicircular canal benign positional vertigo may result from free particles within canal fluid or otoconial material altering the mechanical behavior of the cupula.\nMechanism: When particles adhere to or load the cupula, gravity can continue to deflect the receptor while the head remains in the provoking orientation.\nWhy correct: That sustained gravity sensitivity explains a prolonged response in relevant cupulolithiasis patterns better than brief fluid displacement from freely moving particles.\nHigh-yield: Persistent or atypical nystagmus can also occur from central and other peripheral causes, so duration is not independently sufficient for definitive classification.\nExam trap: Do not assume that every persistent positional response is due to cupulolithiasis; assess the vector, neurological context and response to treatment.\nRevision takeaway: Free particle movement tends to produce transient deflection; gravity-loaded cupula can sustain deflection while a provoking position is held.",
+      "w": [
+        "Moving free canal particles generally settle after a finite interval, leading to transient flow instead of ongoing gravity-based stimulation in a fixed position.",
+        "Complete vestibular afferent destruction would prevent that canal from transmitting normal cupular signals rather than producing persistent position-dependent excitation through it.",
+        "Outer hair cells participate in cochlear amplification, not in the canal cupular mechanics underlying gravity-dependent positional vertigo and nystagmus."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO-HNSF BPPV guideline (update), 2017. https://doi.org/10.1177/0194599816689667; Benign paroxysmal positional vertigo review. https://pmc.ncbi.nlm.nih.gov/articles/PMC6383320/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-015",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient is now three weeks beyond the acute phase of unilateral vestibular neuritis. Severe spinning has subsided, but walking and rapid head turns cause visual blur. The patient still takes regular vestibular suppressants and avoids most movement. Which rehabilitation principle most directly supports recovery of dynamic function?",
+      "o": [
+        "Specialist-guided vestibular rehabilitation using graded head-eye and balance exercises to promote adaptation and substitution",
+        "Indefinite complete bed rest to prevent any sensory error reaching the brain",
+        "Continuous scheduled vestibular suppression until the ipsilateral vestibular organ is proven structurally normal",
+        "Avoid all head movements for six months to allow otoconia to reattach spontaneously"
+      ],
+      "a": 0,
+      "x": "Core concept: Central vestibular compensation encompasses processes that reduce the functional consequences of unequal vestibular input after peripheral or central injury.\nMechanism: Graded activities expose the nervous system to manageable retinal slip and postural errors, enabling adaptive responses and effective sensory substitution.\nWhy correct: Persistent movement-related blur and imbalance after the acute phase are appropriate targets for individualized gaze stabilization and balance rehabilitation.\nHigh-yield: Vestibular suppressants have an acute symptomatic role but unnecessary prolonged suppression can interfere with compensation and should be reconsidered by the treating clinician.\nExam trap: Recovery of functional balance does not require complete restoration of the damaged peripheral organ, because central pathways can compensate.\nRevision takeaway: Promote safe progressive movement and gaze stabilization rather than perpetuating avoidant inactivity during vestibular recovery.",
+      "w": [
+        "Prolonged bed rest limits opportunities for adaptive sensory and motor learning and may worsen deconditioning during later vestibular recovery.",
+        "Regular long-term suppressants may impede compensation; continued impairment does not automatically require waiting until all peripheral structural function returns.",
+        "Otoconia relocation is relevant to BPPV, not the gradual adaptation required after a sustained unilateral vestibular nerve injury with dynamic visual symptoms."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "AAO-HNS, Position Statement: Vestibular Rehabilitation. https://www.entnet.org/resource/position-statement-vestibular-rehabilitation/; Bárány Society diagnostic criteria for acute unilateral vestibulopathy. https://pmc.ncbi.nlm.nih.gov/articles/PMC9661346/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-016",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During evaluation of acute unilateral peripheral vestibular hypofunction, a patient exhibits left-beating horizontal-torsional spontaneous nystagmus. The fast phase remains leftward on left gaze, straight ahead and right gaze, but the amplitude is greatest on left gaze. Which named relation best describes the gaze-dependent change?",
+      "o": [
+        "Ewald’s law of horizontal canal excitation as a direct description of gaze holding",
+        "Alexander’s law",
+        "Sherrington reciprocal innervation of ocular antagonist muscles",
+        "The cold-opposite warm-same rule of caloric testing"
+      ],
+      "a": 1,
+      "x": "Core concept: Alexander’s law describes how the intensity of a direction-fixed spontaneous vestibular nystagmus varies with horizontal gaze position relative to its fast phase.\nMechanism: The asymmetric vestibular tone that drives slow drift interacts with ocular motor gaze-holding behavior, increasing nystagmus intensity in the fast-phase direction.\nWhy correct: The leftward fast phase remains constant while intensity rises toward left gaze, directly matching the specified relation.\nHigh-yield: The pattern is compatible with peripheral vestibular hypofunction but is not exclusive to peripheral lesions; assess the overall acute vestibular examination.\nExam trap: Direction-fixed amplitude changes differ from true gaze-dependent reversal of fast-phase direction, which may be a warning sign of central pathology.\nRevision takeaway: Describe both the direction and intensity of nystagmus rather than conflating increasing intensity with actual reversal.",
+      "w": [
+        "Ewald’s laws concern directional canal stimulation and excitatory responses; the stated observation describes changes in nystagmus intensity according to gaze position.",
+        "Reciprocal innervation describes coordinated activation and inhibition of antagonist muscle groups, not this characteristic relation of nystagmus intensity to gaze direction.",
+        "The caloric mnemonic predicts fast-phase direction during thermal stimulation; no irrigation is occurring in the spontaneous nystagmus pattern described."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Diagnosing Stroke in Acute Vertigo: The HINTS Family of Eye Movement Tests. https://pmc.ncbi.nlm.nih.gov/articles/PMC9122512/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-017",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An experiment assesses peripheral vestibular responses during prolonged constant-speed yaw rotation followed by sudden deceleration, and separately during maintained head tilt relative to gravity. Which receptor comparison best explains why the first system primarily responds to changes in rotation whereas the second can signal sustained tilt?",
+      "o": [
+        "The cochlea monitors angular velocity and the external canal detects the fixed gravity vector",
+        "The semicircular canals sense static tilt and the utricular macula exclusively measures sound",
+        "The canals transduce inertial angular motion through cupular deflection; otolith maculae respond to gravito-inertial acceleration via otoconial mass",
+        "The saccule and utricle are devoid of hair cells, so they contribute no vestibular signal during tilt"
+      ],
+      "a": 2,
+      "x": "Core concept: The vestibular labyrinth includes semicircular canals for rotational motion and otolith organs for linear gravito-inertial acceleration, with specialized mechanical receptor arrangements.\nMechanism: Canal endolymph inertia deflects cupula during changing rotational motion, while the weighted otolithic membrane shears macular hair cells with tilt or translation.\nWhy correct: During steady rotation canal responses decline as fluid motion equilibrates, whereas a maintained orientation relative to gravity continues to load the otolith organs.\nHigh-yield: Otolith receptors respond to the combined gravity and linear acceleration vector, so distinguishing translation from tilt requires integration with other sensory information.\nExam trap: The receptors are complementary and neither isolated otolith input nor isolated canal input fully defines actual movement in three-dimensional space.\nRevision takeaway: Relate each vestibular receptor to the mechanical force its hair-cell apparatus transduces.",
+      "w": [
+        "The cochlea encodes acoustic vibrations rather than angular motion, and the external auditory canal does not contain receptors for the gravity vector.",
+        "Canal responses adapt during sustained orientation or steady rotation; utricular hair cells detect gravito-inertial acceleration and are not specialized exclusively for sound.",
+        "The utricular and saccular maculae contain sensory hair cells whose deflection generates neural signals in response to linear gravito-inertial forces."
+      ],
+      "question_type": "conceptual",
+      "source_type": "original",
+      "source_reference": "Acute unilateral vestibulopathy diagnostic criteria and vestibular physiology. https://pmc.ncbi.nlm.nih.gov/articles/PMC9661346/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-018",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with visible middle-ear effusion and a conductive air-bone gap has absent air-conducted cervical VEMP responses on that side despite adequate sternocleidomastoid activation. Horizontal and posterior video head impulse gains are normal. Which next inference is most defensible?",
+      "o": [
+        "An absent air-conducted cVEMP proves an ipsilateral inferior vestibular nerve lesion regardless of conductive pathology",
+        "Normal canal head impulses establish that cVEMP machinery must be defective",
+        "Absent cVEMP proves bilateral vestibulopathy even though only one ear was tested",
+        "Conductive attenuation may abolish the air-conducted response; consider appropriately controlled bone-conducted VEMP testing"
+      ],
+      "a": 3,
+      "x": "Core concept: Cervical VEMP testing measures a sound or vibration-evoked vestibulocollic response recorded from an activated sternocleidomastoid, with important stimulus-delivery dependencies.\nMechanism: Air-conducted sound must reach the vestibular receptors through the external and middle ear; fluid-related attenuation can reduce or eliminate receptor stimulation.\nWhy correct: The demonstrated conductive component can explain absent air-conducted cVEMP even without proven inferior vestibular afferent dysfunction.\nHigh-yield: Bone-conducted stimulation bypasses much of the conductive pathway, although appropriate technique, muscle activation and response norms remain essential for interpretation.\nExam trap: VEMP absence is not inherently proof of a neural lesion when either stimulus transmission or recording conditions are inadequate.\nRevision takeaway: Before localizing an absent VEMP, verify that an adequate effective stimulus could reach the sensory organ.",
+      "w": [
+        "An inferior vestibular lesion can reduce cervical VEMP, but conductive sound attenuation also produces absence and prevents definitive neural localization here.",
+        "Normal canal head impulses and absent cVEMP can coexist because different receptor pathways and stimulus mechanics are assessed by these tests.",
+        "Bilateral vestibulopathy requires bilateral vestibular functional deficits and compatible symptoms, neither of which follows from a single absent sound-evoked cervical response."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Electrode Montage for Bilateral Cervical Vestibular Evoked Myogenic Potential (cVEMP) Testing. https://pmc.ncbi.nlm.nih.gov/articles/PMC11534300/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-019",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient with a growing vestibular schwannoma and nonserviceable ipsilateral hearing elects surgical management after discussion of observation and radiation. The operative team considers a corridor that sacrifices the labyrinth to access the internal auditory canal without a hearing-preservation goal. Which approach has that defining characteristic?",
+      "o": [
+        "Middle cranial fossa approach designed for selected hearing-preservation operations",
+        "Translabyrinthine approach",
+        "Transnasal endoscopic transsphenoidal approach",
+        "Endolymphatic sac decompression without tumor resection"
+      ],
+      "a": 1,
+      "x": "Core concept: Vestibular schwannoma surgery uses different skull base corridors selected according to tumor location, size, residual hearing, patient priorities and operator expertise.\nMechanism: The translabyrinthine corridor passes through labyrinthine structures to expose the internal auditory canal and adjacent cerebellopontine angle.\nWhy correct: Because this route sacrifices labyrinthine hearing, it is particularly considered when useful ipsilateral hearing is already absent and surgery is selected.\nHigh-yield: Middle fossa and retrosigmoid routes can allow hearing preservation in selected cases; no approach universally ensures preservation of other cranial nerves.\nExam trap: The absence of serviceable hearing does not itself mandate surgery because observation and radiosurgery may also be appropriate depending on other factors.\nRevision takeaway: Identify translabyrinthine access by deliberate labyrinth sacrifice and align surgical choice with individualized hearing and tumor goals.",
+      "w": [
+        "The middle cranial fossa route can access selected small tumors while attempting auditory preservation, rather than deliberately destroying the labyrinth.",
+        "Transsphenoidal nasal approaches target sellar and related midline skull base lesions rather than the standard lateral internal auditory canal corridor described.",
+        "Sac decompression is a proposed nonablative treatment for Meniere disease and does not provide the indicated vestibular schwannoma surgical corridor."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Surgical management for large vestibular schwannomas: EANS skull base section consensus. https://pmc.ncbi.nlm.nih.gov/articles/PMC7550309/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-pyqscope-20261230-vest-020",
+      "s": "ENT",
+      "t": "Vestibular disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient has twenty stereotyped spontaneous episodes of spinning per day, each lasting five to twenty seconds and occurring in variable body positions. Positional testing is repeatedly negative. A specialist documents marked improvement with carbamazepine and identifies no better neurological or otologic diagnosis. Which classification best fits the Bárány criteria?",
+      "o": [
+        "Definite vestibular migraine",
+        "Posterior canal BPPV",
+        "Vestibular paroxysmia",
+        "Definite Meniere disease"
+      ],
+      "a": 2,
+      "x": "Core concept: Vestibular paroxysmia is characterized by recurrent stereotyped, exceptionally brief vestibular attacks occurring spontaneously or in certain movement contexts.\nMechanism: Paroxysmal eighth nerve activity possibly related to neurovascular contact and ephaptic transmission is a proposed mechanism, although imaging alone cannot establish disease.\nWhy correct: The many attacks lasting less than a minute, stereotyped phenomenology, appropriate therapy response and absence of a better explanation satisfy diagnostic criteria.\nHigh-yield: Not every nerve-vessel contact on MRI causes symptoms; history and exclusion of mimics such as brainstem paroxysms remain essential.\nExam trap: Medication response supports the diagnosis in the appropriate syndrome but is not independently specific and must be evaluated by a specialist.\nRevision takeaway: Consider vestibular paroxysmia when frequent attacks are measured in seconds rather than minutes or hours.",
+      "w": [
+        "Vestibular migraine episodes usually meet a longer duration criterion or characteristic clusters plus migraine features, none of which is described here.",
+        "Posterior canal BPPV is characteristically triggered by specific gravity-dependent head positions with reproducible positional nystagmus rather than spontaneous variable-position events.",
+        "Meniere disease typically has much longer spontaneous vertigo episodes and fluctuating aural features with qualifying auditory findings; this duration is incompatible."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Bárány Society, Vestibular paroxysmia: Diagnostic criteria. https://pmc.ncbi.nlm.nih.gov/articles/PMC9249278/",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
