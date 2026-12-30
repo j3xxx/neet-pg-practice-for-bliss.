@@ -1,0 +1,490 @@
+{
+  "batch_id": "draft-ent-extra-ear-audiology-20261230",
+  "subject": "ENT",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "id": "ent-extra-20261230-ear-001",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An anatomical model depicts a narrow endolymph-containing conduit leaving the basal cochlear duct and terminating in the inferior otolith organ. Which specific conduit needs to be labeled?",
+      "o": [
+        "Vestibular aqueduct",
+        "Ductus reuniens",
+        "Cochlear aqueduct",
+        "Helicotrema"
+      ],
+      "a": 1,
+      "x": "Core concept: The auditory and vestibular components of the membranous labyrinth contain endolymph and maintain anatomical continuity through narrow channels.\nMechanism: The ductus reuniens provides the short connection between the saccule in the vestibule and the basal end of the cochlear duct.\nWhy correct: Its endpoints, rather than the mere presence of a small lumen, distinguish it from channels carrying perilymphatic or endolymphatic fluid elsewhere.\nHigh-yield: The semicircular ducts communicate with the utricle, whereas the saccule has this separate communication with the cochlear compartment of the membranous labyrinth.\nExam trap: Do not mistake the vestibular or cochlear aqueduct, which are named bony passages, for this narrow membranous saccular connection.\nRevision takeaway: Ductus reuniens connects saccule and cochlear duct; helicotrema instead communicates between the major perilymphatic scalae at the apex.",
+      "w": [
+        "The vestibular aqueduct contains the endolymphatic duct and leads toward the endolymphatic sac, not directly from cochlea to saccule.",
+        "The cochlear aqueduct is associated with the perilymphatic scala tympani and cerebrospinal fluid compartment rather than the membranous saccule.",
+        "The helicotrema connects scala vestibuli and scala tympani at the apex, not the two endolymph-containing sensory compartments described."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): Otologica: The membranous labyrinth, European specialist training in otorhinolaryngology, https://www.otologica.org/; StatPearls: Inner Ear Anatomy and Cochlear Physiology, https://www.ncbi.nlm.nih.gov/books/NBK538335/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-ear-002",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Serial histology from two areas of an intact tympanic membrane reveals well-organized radial and circumferential collagen bundles in one sample but no comparable organized fibrous lamina in the other. Which region is the second sample most likely to represent?",
+      "o": [
+        "Pars flaccida",
+        "Central pars tensa",
+        "Anteroinferior pars tensa",
+        "Posteroinferior pars tensa"
+      ],
+      "a": 0,
+      "x": "Core concept: Regional architecture varies within the tympanic membrane; its large pars tensa has a highly organized collagen framework.\nMechanism: The smaller superior pars flaccida lacks the well-developed arrangement of radial and circumferential fibers characteristic of the pars tensa.\nWhy correct: The histological difference explains why the superior loose segment has distinct mechanical properties and contributes relatively less to conventional acoustic transmission.\nHigh-yield: Pars tensa transmits sound through coordinated motion toward its ossicular attachment, a process supported by its fibrous microarchitecture.\nExam trap: Pars flaccida is not simply a hole or an exclusively epithelial remnant; the distinction concerns its organized fibrous middle layer.\nRevision takeaway: Recognize the regional fiber pattern before inferring the anatomical site or relative mechanical stiffness of an intact tympanic membrane.",
+      "w": [
+        "The central pars tensa has the organized fibrous lamina important in directing acoustic motion toward the attached manubrium structure.",
+        "Although regional fiber orientation varies within pars tensa, the anteroinferior quadrant retains its characteristic fibroelastic architecture rather than the loose attic membrane.",
+        "The posterior inferior quadrant remains within the broad taut membrane and does not have the fundamentally different architecture of pars flaccida."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): The path of a click stimulus from earcanal to umbo, https://pmc.ncbi.nlm.nih.gov/articles/PMC5348280/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-ear-003",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During recordings from single auditory nerve fibers, a 400-Hz pure tone produces spikes at variable cycle numbers but consistently near one preferred phase of the waveform. Which coding property is specifically demonstrated?",
+      "o": [
+        "Cochlear place coding",
+        "Outer hair cell electromotility",
+        "Neural phase locking",
+        "Contralateral acoustic reflex suppression"
+      ],
+      "a": 2,
+      "x": "Core concept: Auditory neurons can represent characteristics of incoming sound through their cochlear place of origin and the timing of discharges.\nMechanism: At relatively low stimulus frequencies, neural spikes preferentially occur near a particular phase of a repetitive acoustic cycle.\nWhy correct: The fiber need not fire during every single cycle to preserve the timing relationship, so the pattern described demonstrates phase locking.\nHigh-yield: Temporal synchrony contributes to processing periodic acoustic signals and is particularly important when the nervous system extracts fine timing cues.\nExam trap: Do not confuse temporal firing precision with the maximum firing rate of one neuron or assume every cycle evokes a spike.\nRevision takeaway: Phase locking means a preferred discharge phase, not necessarily one discharge for each successive cycle of a periodic tone.",
+      "w": [
+        "Place coding depends on spatial location along the cochlea and does not describe the recurring temporal position of individual spikes.",
+        "Electromotility provides active mechanical feedback from outer hair cells but is not the observed timing pattern of auditory nerve discharges.",
+        "The acoustic reflex changes middle ear transmission through muscle action and does not explain phase-specific firing in the recorded fiber."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): Pitch perception, https://pmc.ncbi.nlm.nih.gov/articles/mid/NIHMS411223/; StatPearls: Auditory Pathway, https://www.ncbi.nlm.nih.gov/books/NBK532311/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-ear-004",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "In a cochlear lateral-wall preparation, selective damage is induced in the epithelial cells whose apical surfaces directly contact scala media and participate in potassium secretion. Which strial cell population was targeted?",
+      "o": [
+        "Intermediate cells",
+        "Basal cells",
+        "Spiral ganglion neurons",
+        "Marginal cells"
+      ],
+      "a": 3,
+      "x": "Core concept: The stria vascularis contains specialized marginal, intermediate and basal cellular layers that together maintain a distinctive cochlear ionic environment.\nMechanism: Marginal cells border the lumen of scala media and possess polarized transport machinery that helps regulate potassium delivery into endolymph.\nWhy correct: The defined combination of luminal contact and potassium secretory function identifies marginal cells rather than deeper cells of the lateral wall.\nHigh-yield: Basolateral sodium potassium ATPase and apical potassium transport contribute to the strial system supporting normal hair-cell mechanotransduction.\nExam trap: The complete endocochlear potential depends on coordinated functions of several strial cell types; the marginal population does not produce it alone.\nRevision takeaway: Match the cell to its epithelial position and transport role, while remembering the entire strial network maintains endolymphatic conditions.",
+      "w": [
+        "Intermediate cells are essential participants in the strial electrical environment but do not directly form the luminal epithelial boundary described.",
+        "Basal cells are situated at the outer strial boundary and are not the epithelial population immediately adjacent to scala media.",
+        "Spiral ganglion neurons transmit sensory signals toward the brainstem and are not the potassium secretory epithelial cells of stria vascularis."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): Morphological aspects of transport of potassium ion in the marginal cell, https://pubmed.ncbi.nlm.nih.gov/8383417/; StatPearls: Inner Ear Anatomy and Cochlear Physiology, https://www.ncbi.nlm.nih.gov/books/NBK538335/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-ear-005",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During examination of the internal auditory canal fundus, the surgeon distinguishes a small vertical bony ridge within the superior compartment separating the facial nerve anteriorly from the superior vestibular nerve posteriorly. Which structure is described?",
+      "o": [
+        "Bill's bar",
+        "Transverse crest",
+        "Cochleariform process",
+        "Pyramidal eminence"
+      ],
+      "a": 0,
+      "x": "Core concept: Near the lateral end of the internal auditory canal, bony ridges separate several nerve-bearing compartments into recognizable regions.\nMechanism: The transverse crest divides superior and inferior territories, whereas an additional vertical ridge subdivides the superior portion into anterior and posterior regions.\nWhy correct: Because the named ridge separates the facial and superior vestibular neural compartments specifically, it corresponds to the vertical crest called Bill's bar.\nHigh-yield: Understanding these distinct ridges and the four neural territories helps correlate high-resolution imaging with the anatomical relationships encountered in surgery.\nExam trap: The transverse crest may also be called the falciform crest; that designation should not be substituted for the superior vertical ridge.\nRevision takeaway: Bill's bar separates the facial nerve from the superior vestibular nerve; the transverse crest separates superior from inferior compartments.",
+      "w": [
+        "The transverse crest is oriented horizontally and divides upper and lower regions, not the facial and superior vestibular territories specifically.",
+        "The cochleariform process is a middle ear landmark associated with the tensor tympani tendon rather than a ridge at the canal fundus.",
+        "The pyramidal eminence is a posterior tympanic cavity structure enclosing stapedius and is unrelated to the separation of canal nerve compartments."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): The variations of osseous structure of the internal acoustic canal: an anatomical study, https://pmc.ncbi.nlm.nih.gov/articles/PMC10955313/; Evaluation of Tinnitus and Hearing Loss in the Adult, https://www.ncbi.nlm.nih.gov/books/NBK554328/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-ear-006",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Endoscopic evaluation of a well-aerated mesotympanum shows a poorly aerated epitympanic attic, despite an open aditus to the antrum. The tensor tympani fold is complete. Which additional pathway most plausibly limits ventilation into the attic from below?",
+      "o": [
+        "Round window niche",
+        "Tympanic isthmus",
+        "Facial recess",
+        "Cochlear aqueduct"
+      ],
+      "a": 1,
+      "x": "Core concept: Middle ear compartments are not always freely continuous because mucosal folds and ossicular structures can partition the epitympanic region.\nMechanism: Air may reach the mesotympanum through the pharyngotympanic tube but rely on the tympanic isthmus for communication with the attic.\nWhy correct: With an intact tensor fold and patent distal aditus, selective narrowing at this small passage explains the localized attic aeration problem.\nHigh-yield: The isthmus lies between the tensor tympani tendon anteriorly and the stapedial region posteriorly and has relevance in epitympanic disease.\nExam trap: Do not assume a patent Eustachian tube or open aditus excludes an obstruction within the intermediate epitympanic ventilation pathway.\nRevision takeaway: Local attic ventilation depends on the intervening isthmus and mucosal partitions as well as the overall Eustachian tube function.",
+      "w": [
+        "The round window niche accommodates the cochlear round window membrane and is not the essential path for attic ventilation from mesotympanum.",
+        "The facial recess is a posterior middle ear anatomical corridor and is not the specific ventilation opening in the epitympanic diaphragm.",
+        "The cochlear aqueduct communicates with a perilymphatic compartment rather than carrying air between the aerated middle ear subdivisions in question."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): Endoscopic Assessment of the Isthmus Tympanicum and Tensor Tympani Fold and their Relationship with Mastoid Pneumatization in Chronic Otitis Media, https://pmc.ncbi.nlm.nih.gov/articles/PMC7419103/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-ear-007",
+      "s": "ENT",
+      "t": "Ear anatomy and physiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A temporal bone biomechanical model contains a normal stapes superstructure, but the elastic tissue surrounding its footplate is replaced by rigid material without a break in the ossicular chain. Which normal function is most directly compromised?",
+      "o": [
+        "Pressure equilibration via the Eustachian tube",
+        "Rotation of the incudomalleolar articulation exclusively",
+        "Compliant footplate excursion within the oval window",
+        "Discharge synchrony of cochlear nerve afferents"
+      ],
+      "a": 2,
+      "x": "Core concept: Efficient middle ear transmission depends on mobility of individual ossicles and the special interface between stapes and inner ear fluids.\nMechanism: The annular ligament secures and seals the footplate at the oval window while its compliant properties permit acoustic-driven movement.\nWhy correct: Replacing that ligament with rigid material specifically increases resistance to footplate displacement despite preservation of continuity through the remaining ossicular chain.\nHigh-yield: Such local mechanical stiffness can impair air-conducted sound transfer, illustrating why ossicular fixation and discontinuity both impair hearing through different mechanics.\nExam trap: The question isolates the footplate attachment rather than changing tympanic cavity ventilation, cochlear nerve physiology or the proximal ossicular joints.\nRevision takeaway: The annular ligament is mechanically important because it combines a sealed oval-window interface with the mobility needed for fluid displacement.",
+      "w": [
+        "Eustachian tube function regulates pressure in the air-filled middle ear but is not directly altered by rigid material around the footplate.",
+        "The incudomalleolar articulation remains anatomically preserved in the model; restricted footplate movement is the more immediate consequence of the modification.",
+        "Auditory neural synchrony occurs downstream within the inner ear and nerve and is not the primary mechanical change induced here."
+      ],
+      "question_type": "integrated",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): Mammalian middle ear mechanics: A review, https://pmc.ncbi.nlm.nih.gov/articles/PMC9589510/; StatPearls: Middle Ear Anatomy and Physiology, https://www.ncbi.nlm.nih.gov/books/NBK482338/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-aud-001",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "During programming of a child's cochlear implant, a current pulse delivered through one intracochlear contact produces a reproducible response across other implant electrodes. The response is interpreted as synchronous activity of stimulated cochlear nerve fibers. Which measurement is obtained?",
+      "o": [
+        "Electrically evoked compound action potential",
+        "Transient evoked otoacoustic emission",
+        "Acoustic auditory steady-state response",
+        "Cervical vestibular evoked myogenic potential"
+      ],
+      "a": 0,
+      "x": "Core concept: Cochlear implant contacts can be used both to deliver electrical stimulation and to register activity generated in nearby auditory neural structures.\nMechanism: An electrically evoked compound action potential represents summed synchronous firing of auditory nerve fibers in response to an implant pulse.\nWhy correct: Because the response is recorded from the implanted electrode array itself, it provides objective evidence of peripheral neural activation and is useful during device assessment.\nHigh-yield: Such measurements can inform programming but do not alone establish perceptual threshold, comfort limits or functional speech performance in an individual child.\nExam trap: Conventional acoustically evoked tests depend on an external sound stimulus and should be distinguished from direct implant-electrode stimulation and telemetry.\nRevision takeaway: Recognize the electrical compound neural response as a peripheral cochlear nerve measure that complements rather than replaces behavioral implant programming.",
+      "w": [
+        "Otoacoustic emissions represent acoustic energy arising largely from outer hair cell activity and are recorded using a microphone in the canal.",
+        "An auditory steady-state response is an electrophysiological response to periodically modulated acoustic stimulation, not an implant intracochlear compound nerve measurement.",
+        "Cervical vestibular evoked myogenic potentials assess an otolith-associated vestibulocollic response recorded from neck musculature rather than activated cochlear nerve fibers."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): Electrophysiology and genetic testing in the precision medicine of congenital deafness: A review, https://pmc.ncbi.nlm.nih.gov/articles/PMC7814082/; American Cochlear Implant Alliance Task Force: Recommendations for Determining Cochlear Implant Candidacy in Adults, https://pmc.ncbi.nlm.nih.gov/articles/PMC10914083/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-aud-002",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An adult has longstanding unaidable left deafness and aidable moderate sensorineural hearing loss on the right. A nonimplantable system is desired that both reduces the head-shadow disadvantage from the left side and provides prescribed amplification to the right ear. Which device strategy best fits?",
+      "o": [
+        "Conventional CROS without right-ear amplification",
+        "Right-sided sound generator alone",
+        "Right-ear hearing aid without a transmitter",
+        "BiCROS system"
+      ],
+      "a": 3,
+      "x": "Core concept: Routing systems for asymmetric hearing impairment transfer sound arriving on the unaidable side to the better functioning ear.\nMechanism: When the better ear is itself aidably impaired, the receiving hearing device must also supply amplification to address its own hearing thresholds.\nWhy correct: A BiCROS configuration combines transmission from the unaidable side with appropriately fitted amplification to the better but hearing-impaired side.\nHigh-yield: This can assist access to speech originating near the poorer ear, especially when head shadow otherwise reduces its audibility.\nExam trap: Neither CROS nor BiCROS restores separate usable cochlear input on the deaf side, so binaural localization limitations may remain.\nRevision takeaway: CROS suits unaidable hearing loss with normal contralateral hearing; BiCROS adds amplification when the receiving ear is itself impaired.",
+      "w": [
+        "A conventional CROS fitting aimed at a normal receiving ear does not by itself address the right-sided amplification requirement described.",
+        "A sound generator does not route meaningful acoustic input from the deaf side or correct the receiving ear's frequency-specific hearing deficit.",
+        "A right-ear conventional hearing aid can address that ear's audibility but lacks the left-sided microphone needed for the requested routing."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): Chapter 5: Setting the Hearing Aid Response and Verifying Signal Processing and Features with Real-Ear Probe Microphone Measures, https://pmc.ncbi.nlm.nih.gov/articles/PMC11161215/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-aud-003",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "At a specified hearing aid input setting, the measured ear canal level at 2 kHz is 69 dB SPL without the instrument and 93 dB SPL with the instrument switched on. What is the real-ear insertion gain at that frequency?",
+      "o": [
+        "93 dB",
+        "24 dB",
+        "69 dB",
+        "162 dB"
+      ],
+      "a": 1,
+      "x": "Core concept: Real-ear verification uses probe microphone recordings to measure sound pressure in an individual ear under defined acoustic input conditions.\nMechanism: Real-ear insertion gain is the frequency-specific difference between the aided and unaided ear canal response for the same input stimulus.\nWhy correct: Subtracting the unaided 69 dB SPL from the aided 93 dB SPL gives an insertion gain of 24 dB.\nHigh-yield: This distinction matters because naturally occurring ear canal and pinna acoustics already contribute to the unaided sound pressure response.\nExam trap: Do not equate the insertion gain with the absolute aided output or subtract an unrelated behavioral threshold measured in dB HL.\nRevision takeaway: For equal input levels, real-ear insertion gain equals aided ear canal sound pressure level minus its unaided counterpart.",
+      "w": [
+        "This value is the absolute aided ear canal sound pressure level and includes the acoustic response before hearing aid insertion.",
+        "The unaided response describes the level recorded without the aid and is one term in the required subtraction, not the difference.",
+        "Adding two logarithmic sound pressure values does not calculate the change introduced by a device at the given measurement frequency."
+      ],
+      "question_type": "calculation",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): A Multisite Randomized Controlled Trial Comparing the Effectiveness of Two Self-Fit Methods to the Best-Practices Method of Hearing Aid Fitting, https://pubs.asha.org/doi/10.1044/2024_JSLHR-24-00423; Chapter 5: Setting the Hearing Aid Response and Verifying Signal Processing and Features with Real-Ear Probe Microphone Measures, https://pmc.ncbi.nlm.nih.gov/articles/PMC11161215/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-aud-004",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A diagnostic audiogram marks a masked right-ear air-conduction symbol with its no-response arrow at 105 dB HL at 2 kHz. The available calibrated transducer cannot provide a higher test level at this frequency. How should this entry be interpreted?",
+      "o": [
+        "An exact behavioral threshold of 105 dB HL has been established",
+        "The measured bone threshold is necessarily also 105 dB HL",
+        "No behavioral threshold was obtained up to the available maximum test level",
+        "The cochlear nerve is proven absent"
+      ],
+      "a": 2,
+      "x": "Core concept: Audiometric notation distinguishes a measured detection threshold from an intensity at which a patient could not provide a reliable response.\nMechanism: Each transducer has frequency-dependent output limits, and inability to obtain a response before reaching that limit leaves the threshold unmeasured.\nWhy correct: A no-response symbol therefore records the unsuccessful assessment at the indicated maximum level rather than confirming a measured threshold at that value.\nHigh-yield: Such entries should be clearly identified in plotted data and clinical interpretation, especially when averaging thresholds or planning additional testing.\nExam trap: The recording alone does not determine whether residual hearing exists beyond the measured range or prove any specific anatomical lesion.\nRevision takeaway: Treat a no-response symbol as a test limit without established threshold, rather than as an exact behavioral hearing level.",
+      "w": [
+        "The subject did not detect the presented stimulus, so the given maximum output intensity cannot be designated an established threshold.",
+        "Air and bone conduction measure different transmission pathways and their threshold relationship cannot be deduced from this single unsuccessful recording.",
+        "No response within the available output range can occur in severe auditory impairment from multiple mechanisms and does not prove nerve absence."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): ASHA: Audiometric Symbols, https://www.asha.org/policy/GL1990-00006/; StatPearls: Audiogram Interpretation, https://www.ncbi.nlm.nih.gov/books/NBK578179/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-aud-005",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "An infant's click recording shows an early waveform that reverses polarity when the stimulus changes from rarefaction to condensation. Before classifying this as a cochlear microphonic, which technical maneuver best helps distinguish an acoustic biological response from electrical stimulus artifact?",
+      "o": [
+        "Increase the display gain until the waveform is large",
+        "Compare recordings with the insert-earphone tube open and acoustically blocked",
+        "Accept polarity reversal alone as proof of cochlear origin",
+        "Repeat the test only with alternating polarity and average all responses"
+      ],
+      "a": 1,
+      "x": "Core concept: The cochlear microphonic is an electrical potential related to cochlear hair cell transduction that follows the acoustic waveform polarity.\nMechanism: Electrical interference from the presentation equipment may also track stimulus polarity, producing a superficially similar early waveform during electrophysiological recording.\nWhy correct: Keeping the insert transducer electrically active but blocking acoustic transmission through its tube helps identify whether the recorded response requires sound delivery.\nHigh-yield: A genuine acoustically driven cochlear response should diminish or disappear when the stimulus is properly blocked, whereas electrical artifact may persist.\nExam trap: Polarity comparison is important but not definitive because both biological microphonics and certain electrical artifacts can accompany stimulus reversal.\nRevision takeaway: Establish technical validity through stimulus polarity and acoustic blocking controls before using a microphonic to support an auditory neuropathy assessment.",
+      "w": [
+        "Display scaling can make biological or artifactual signals easier to see without establishing whether their origin is in the cochlea.",
+        "Stimulus artifact may mimic polarity reversal; the early waveform requires an independent acoustic control before its biological origin can be accepted.",
+        "Alternating polarity averaging can cancel a polarity-sensitive microphonic and does not independently demonstrate that the original waveform arose from acoustic stimulation."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): Study of cochlear microphonic potentials in auditory neuropathy, https://pmc.ncbi.nlm.nih.gov/articles/PMC9444760/; StatPearls: Auditory Brainstem Response: Clinical Applications and Interpretation, https://www.ncbi.nlm.nih.gov/books/NBK597358/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-aud-006",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "Several individuals on the maternal side of a family have experienced severe sensorineural hearing loss following ordinary courses of an aminoglycoside antibiotic. Which pharmacogenetic finding is particularly associated with this susceptibility?",
+      "o": [
+        "Pathogenic MT-RNR1 variant",
+        "Autosomal dominant COL4A5 variant exclusively",
+        "Biallelic TECTA variant exclusively",
+        "Hemizygous G6PD variant"
+      ],
+      "a": 0,
+      "x": "Core concept: Certain inherited mitochondrial ribosomal RNA variants increase susceptibility to hearing loss triggered by aminoglycoside exposure, sometimes despite usual drug dosing.\nMechanism: MT-RNR1 encodes mitochondrial 12S ribosomal RNA; specific variants alter susceptibility of mitochondrial translation machinery to this antibiotic class.\nWhy correct: Maternal transmission and repeated family episodes linked to aminoglycoside administration therefore support testing for high-risk variants in this mitochondrial gene.\nHigh-yield: The pharmacogenetic association is variant-specific; drug toxicity can also occur without one of the established MT-RNR1 susceptibility variants.\nExam trap: Do not infer that any variant in this gene necessarily carries equivalent risk or that every exposure will inevitably cause deafness.\nRevision takeaway: Recognize the mitochondrial inheritance clue and characteristic aminoglycoside susceptibility association with pathogenic or high-risk MT-RNR1 alleles.",
+      "w": [
+        "COL4A5-related Alport disease involves basement membrane abnormalities and can cause renal and auditory manifestations, not this typical medication-linked mitochondrial susceptibility.",
+        "TECTA variants affect a component of the tectorial membrane and are associated with hereditary sensorineural loss rather than classical aminoglycoside hypersensitivity.",
+        "G6PD deficiency is associated with susceptibility to oxidative hemolysis and is not the established mitochondrial ribosomal marker of aminoglycoside ototoxicity."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): Clinical Pharmacogenetics Implementation Consortium guideline for the use of aminoglycosides based on MT-RNR1 genotype, https://files.cpicpgx.org/data/guideline/publication/aminoglycosides/2021/34032273.pdf. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-aud-007",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A listener wearing appropriately amplified bilateral hearing aids has difficulty at a dinner table when desired speech arrives from directly ahead and competing noise predominates behind. Which hearing aid feature is designed to improve this spatial signal-to-noise ratio?",
+      "o": [
+        "Increased amplification of all input directions equally",
+        "Higher maximum power output alone",
+        "Lower microphone sensitivity at every frequency and angle",
+        "Directional microphone processing favoring frontal input"
+      ],
+      "a": 3,
+      "x": "Core concept: Speech understanding in noisy environments depends partly on the relationship between the strength of target speech and competing acoustic input.\nMechanism: Directional microphone processing can use spatial arrival patterns to increase the relative contribution of sound from the desired direction.\nWhy correct: In the described front-speech and rear-noise configuration, appropriately oriented directional processing can improve the input signal-to-noise ratio rather than simply increasing overall loudness.\nHigh-yield: Its benefit depends on the acoustic scene, microphone behavior, placement of speakers and noise, and reverberant conditions within the environment.\nExam trap: Do not assume an increase in overall hearing aid gain automatically improves signal-to-noise ratio if both target and noise are amplified.\nRevision takeaway: Directional microphone processing exploits spatial differences to favor target speech over some competing sounds in an appropriate listening configuration.",
+      "w": [
+        "Uniform amplification increases both speech and competing noise together and does not specifically exploit the useful difference in arrival directions.",
+        "Changing maximum output alters allowable amplification levels but does not inherently emphasize target speech relative to noise arriving from behind.",
+        "Reducing sensitivity equally affects target and interference and does not selectively favor the frontal source in the spatial configuration described."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): ASHA Audiology Information Series: Learning About Hearing Aids, https://www.asha.org/siteassets/ais/ais-learning-hearing-aids.pdf; ASHA Practice Portal: Hearing Loss in Adults, https://www.asha.org/practice-portal/clinical-topics/hearing-loss. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "id": "ent-extra-20261230-aud-008",
+      "s": "ENT",
+      "t": "Hearing loss and audiology",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "q": "A patient uses an effective right cochlear implant for profound right deafness. In the left ear, substantial low-frequency acoustic hearing remains and a verified conventional hearing aid improves speech audibility. Which term specifically describes continued combined use of these two devices?",
+      "o": [
+        "Bilateral cochlear implantation",
+        "CROS stimulation",
+        "Bimodal hearing",
+        "Monaural acoustic rehabilitation"
+      ],
+      "a": 2,
+      "x": "Core concept: Some individuals with substantial hearing loss use different technologies in the two ears depending on each ear's residual auditory capacity.\nMechanism: A cochlear implant delivers electrical stimulation in one cochlea while a conventional hearing aid provides acoustic amplification to the contralateral ear.\nWhy correct: The combination of distinct electrical and acoustic input modes on opposite sides is known as bimodal hearing.\nHigh-yield: Useful residual acoustic information, especially lower-frequency cues, may complement electrical input and improve functional listening for suitable individual users.\nExam trap: This arrangement should not be confused with using acoustic and electrical stimulation together in the same implanted ear or with sound routing systems.\nRevision takeaway: Bimodal hearing refers to a cochlear implant on one side and a conventional acoustic hearing aid on the opposite side.",
+      "w": [
+        "Bilateral cochlear implantation requires an implanted electrode system in both ears, which is not present in this user's contralateral ear.",
+        "CROS routes sound from one side toward the opposite receiving ear and does not describe independent acoustic and electrical devices.",
+        "The patient receives useful electrical and acoustic input through opposite ears, so monaural acoustic rehabilitation fails to describe the arrangement."
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original educational question. Independently checked concept reference(s): Updated Guidelines for Best Practice in the Audiological Management of Adults with Severe and Profound Hearing Loss, https://pmc.ncbi.nlm.nih.gov/articles/PMC13709693/; American Cochlear Implant Alliance Task Force: Recommendations for Determining Cochlear Implant Candidacy in Adults, https://pmc.ncbi.nlm.nih.gov/articles/PMC10914083/. Qualified medical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Ponnu’s Practice Library",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ]
+}
