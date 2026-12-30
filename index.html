@@ -1399,6 +1399,11 @@ function selectQuestionReaction(mood,q,picked,chapter){
  const exact=PAIR_ROASTS_V3.filter(rule=>rule.subject===subject&&rule.stem.test(stem)&&rule.wrong.test(wrong)&&(!rule.right||rule.right.test(right))).map(rule=>rule.line);
  const specific=(CONTEXT_ROASTS_V3[subject]||[]).filter(([pattern])=>pattern.test(stem)).map(([,line])=>line);
  if(sensitive||mood==="rescue")return takeUnseenReaction(history,ROAST_GENTLE_V4);
+ const tailored=typeof q.practiceRoast==="string"&&q.practiceRoast.trim();
+ if(tailored){
+  const fresh=takeUnseenReaction(history,[tailored]);
+  if(fresh)return fresh;
+ }
  return takeUnseenReaction(history,exact)||takeUnseenReaction(history,specific)||
   takeUnseenReaction(history,subject==="ENT"?ROAST_ENT_CHAPTER_V4[chapter]:[])||
   takeUnseenReaction(history,ROAST_SUBJECT_V4[subject]||[])||
@@ -2129,7 +2134,10 @@ async function loadRemoteQuestionBank(){
       const results=await Promise.allSettled(group.map(async batch=>{
         const data=await fetchPracticeJSON("./"+batch.path);
         const questions=Array.isArray(data)?data:(Array.isArray(data.questions)?data.questions:[]);
-        return questions.map(q=>({q,status:batch.status}));
+        return questions.map(q=>{
+          const line=data.roasts?.[q?.id];
+          return {q:typeof line==="string"&&line.trim()?{...q,practiceRoast:line.trim()}:q,status:batch.status};
+        });
       }));
       const loaded=results.flatMap(result=>{
         if(result.status==="fulfilled")return result.value;

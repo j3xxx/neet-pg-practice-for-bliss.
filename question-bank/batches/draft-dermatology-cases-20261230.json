@@ -1,0 +1,1992 @@
+{
+  "batch_id": "draft-dermatology-cases-20261230",
+  "subject": "Dermatology",
+  "status": "draft",
+  "rights_status": "pending",
+  "permission_verified": false,
+  "medical_review_status": "pending",
+  "questions": [
+    {
+      "q": "A blood donor has a reactive treponemal chemiluminescence assay and a nonreactive reflex RPR. There is no recorded history of treatment and no recent symptoms. Which laboratory step best resolves the discrepancy before classifying the result?",
+      "o": [
+        "Repeat the original chemiluminescence assay in duplicate",
+        "Order a quantitative serum VDRL only",
+        "Perform TP-PA using a different treponemal antigen format",
+        "Order a peripheral blood treponemal PCR"
+      ],
+      "a": 2,
+      "x": "Core concept: Discordance in reverse sequence screening requires an independent treponemal assessment.\nMechanism: The first assay detects antibodies against treponemal antigens. RPR instead measures reactivity against lipid antigens. Those responses can diverge after remote infection, during early infection, or when screening reactivity is spurious.\nWhy correct: A second treponemal method such as TP-PA helps adjudicate the screening result by asking whether another antigen platform also detects treponemal antibodies.\nHigh-yield: Once corroborated, interpret the pattern alongside documented treatment, examination findings and the interval since the last exposure.\nExam trap: A nonreactive RPR alone cannot separate a remote infection from a false reactive screening assay.\nRevision takeaway: Resolve discordance with an independent treponemal method before assigning a stage.",
+      "w": [
+        "Repeating an identical screen can reproduce the same analytical interference without providing genuinely independent evidence of treponemal antibodies.",
+        "VDRL and RPR both test lipid antigen reactivity, so changing between them leaves the initial treponemal result unconfirmed.",
+        "Peripheral blood PCR lacks an established routine role in adjudicating this asymptomatic reverse screening pattern and may miss infection."
+      ],
+      "id": "derm-20261230-cases-1-01",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/syphilis.htm | Topic scope: Free Deep Decode Part 1, PDF p. 745. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A person with documented adequate treatment of early syphilis three years ago has a new exposure 12 days ago. Examination is normal. EIA and TP-PA are reactive, but RPR is nonreactive. The partner has no known diagnosis. Under CDC reverse screening guidance, which follow-up best assesses early reinfection?",
+      "o": [
+        "Measure a quantitative TP-PA titre tomorrow",
+        "Repeat a nontreponemal test in 2–4 weeks",
+        "Repeat the EIA after 48 hours",
+        "Close the case because RPR excludes reinfection"
+      ],
+      "a": 1,
+      "x": "Core concept: Previous treatment changes how a reactive treponemal test is interpreted.\nMechanism: Treponemal antibodies frequently persist long after effective therapy. A new exposure introduces a separate possibility of early infection before a measurable nontreponemal response has developed.\nWhy correct: After history and examination, repeating the nontreponemal assay in two to four weeks can detect a newly developing antibody response in this setting.\nHigh-yield: Verify prior therapy and review exposure history carefully. A known infected partner may introduce separate indications for presumptive treatment.\nExam trap: Two positive treponemal assays can both reflect the same remote infection and cannot establish when acquisition occurred.\nRevision takeaway: A recent exposure resets the testing timeline despite old treponemal positivity.",
+      "w": [
+        "TP-PA can remain reactive after adequate treatment, and its titre is unreliable for distinguishing past infection from a recent acquisition.",
+        "A second EIA soon afterwards will likely detect persistent antibodies again without distinguishing the old response from a new one.",
+        "The exposure was recent enough that an initial negative RPR could precede development of a measurable nontreponemal response."
+      ],
+      "id": "derm-20261230-cases-1-02",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/syphilis.htm | Topic scope: Free Deep Decode Part 1, PDF p. 745. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient with a recent palmoplantar eruption develops meningitic symptoms. Serum RPR and TP-PA are reactive. CSF shows lymphocytic pleocytosis and elevated protein, but CSF-VDRL is nonreactive. Which interpretation is most accurate?",
+      "o": [
+        "The nonreactive CSF result excludes neurological involvement",
+        "A reactive CSF FTA-ABS alone would prove CNS infection",
+        "The serum RPR titre can replace CSF interpretation",
+        "Neurosyphilis remains possible and CSF FTA-ABS or TP-PA can help"
+      ],
+      "a": 3,
+      "x": "Core concept: The diagnostic value of CSF antibody tests depends on which assay is used.\nMechanism: CSF-VDRL has strong specificity in an uncontaminated specimen but misses some genuine cases. A negative result therefore has limited power to dismiss compatible neurological and inflammatory findings.\nWhy correct: The syndrome, reactive serum tests and abnormal CSF warrant continued evaluation. A CSF treponemal assay can supply additional evidence while other causes of meningitis are considered.\nHigh-yield: A negative CSF FTA-ABS or TP-PA makes neurosyphilis less likely, particularly when the neurological symptoms are nonspecific.\nExam trap: Higher sensitivity of a CSF treponemal assay comes with lower specificity, especially for FTA-ABS.\nRevision takeaway: Interpret CSF results alongside the neurological syndrome and serum evidence.",
+      "w": [
+        "A nonreactive CSF-VDRL has insufficient sensitivity to safely dismiss this combination of neurological symptoms and inflammatory spinal fluid.",
+        "CSF FTA-ABS is sensitive but less specific, so a positive result requires interpretation with the clinical and laboratory context.",
+        "Serum titres provide evidence of systemic infection but cannot establish the cause of inflammation within the central nervous system."
+      ],
+      "id": "derm-20261230-cases-1-03",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/syphilis.htm | Topic scope: Free Deep Decode Part 1, PDF p. 744. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient with a copper-coloured truncal eruption and reactive treponemal and nontreponemal serology reports blurred vision. Ophthalmology confirms posterior uveitis consistent with syphilis. The cranial nerve and general neurological examinations are normal. Which CDC-based action is most appropriate?",
+      "o": [
+        "Initiate ocular syphilis treatment with ophthalmology without waiting for lumbar puncture",
+        "Require a reactive CSF-VDRL before treating ocular involvement",
+        "Treat only the cutaneous stage with single-dose intramuscular benzathine penicillin",
+        "Start ocular corticosteroids alone while monitoring serum RPR"
+      ],
+      "a": 0,
+      "x": "Core concept: Confirmed isolated ocular involvement changes the urgency and regimen of syphilis care.\nMechanism: Treponemal inflammation can affect intraocular structures at any stage of infection. Irreversible visual impairment can result, and ocular involvement may exist even when spinal fluid studies are normal.\nWhy correct: Confirmed eye findings with reactive serology and a normal neurological examination allow prompt specialist treatment using the neurosyphilis regimen without a mandatory preliminary spinal tap.\nHigh-yield: Cranial nerve dysfunction or other neurological abnormalities change the evaluation and warrant CSF assessment.\nExam trap: The concurrent eruption can suggest early systemic infection but does not determine the regimen once ocular disease is established.\nRevision takeaway: Confirmed ocular syphilis requires prompt specialist care even with normal neurology.",
+      "w": [
+        "Waiting for a positive CSF test could delay essential therapy because ocular disease may occur despite normal CSF findings.",
+        "The uncomplicated early syphilis regimen does not provide the recommended treatment for infection involving the eye in this patient.",
+        "Steroids may modify inflammation but cannot eradicate the underlying treponemal infection or replace appropriate systemic antimicrobial therapy."
+      ],
+      "id": "derm-20261230-cases-1-04",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/neurosyphilis.htm | Topic scope: Free Deep Decode Part 1, PDF p. 745. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A newborn has a desquamating rash. Maternal RPR at delivery is 1:8 and TP-PA is reactive. The delivery team sends cord blood for treponemal EIA. Which replacement specimen and test best allow a meaningful initial quantitative comparison under CDC guidance?",
+      "o": [
+        "Neonatal venous serum for VDRL compared with maternal RPR",
+        "Cord serum for RPR compared with maternal RPR",
+        "Neonatal peripheral serum for quantitative RPR in the same laboratory",
+        "Neonatal peripheral serum for quantitative TP-PA"
+      ],
+      "a": 2,
+      "x": "Core concept: Neonatal evaluation requires both the right specimen and comparable serological methods.\nMechanism: Maternal IgG crosses the placenta and can make neonatal treponemal assays reactive. Cord blood can contain maternal blood, and material from the cord can also interfere with testing.\nWhy correct: Quantitative RPR on the infant’s own serum permits comparison with maternal RPR at delivery. Using the same laboratory reduces avoidable variation between measurements.\nHigh-yield: Interpret results alongside the neonatal examination and maternal treatment history. A symptomatic infant requires urgent evaluation regardless of the ratio.\nExam trap: A neonatal titre below the fourfold threshold does not independently exclude congenital disease.\nRevision takeaway: Match the maternal assay and use serum drawn from the newborn.",
+      "w": [
+        "RPR and VDRL titres are not directly interchangeable, even though both methods measure antibodies against lipid antigens.",
+        "Cord sampling risks contamination by maternal blood and interference from Wharton’s jelly, which may distort the neonatal result.",
+        "Passively transferred maternal antibodies can make neonatal TP-PA reactive without telling whether the infant has produced an independent response."
+      ],
+      "id": "derm-20261230-cases-1-05",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm | Topic scope: Free Deep Decode Part 1, PDF p. 745. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient has received recommended ceftriaxone therapy for laboratory-confirmed gonococcal urethritis. Purulent discharge persists on day 6. Administration was observed, sexual re-exposure is excluded and chlamydial NAAT was negative. Which investigation can establish phenotypic resistance before retreatment?",
+      "o": [
+        "Repeat a qualitative gonococcal NAAT alone",
+        "Obtain gonococcal culture with susceptibility testing of recovered isolates",
+        "Quantify intracellular diplococci per neutrophil on smear",
+        "Measure the cycle threshold of the original NAAT"
+      ],
+      "a": 1,
+      "x": "Core concept: Suspected gonorrhoea treatment failure calls for evidence about antimicrobial susceptibility.\nMechanism: A standard amplification assay detects a nucleic acid target in a specimen. Phenotypic susceptibility describes how a viable isolate responds to an antibiotic, which cannot be inferred from that target alone.\nWhy correct: Culture provides an organism for susceptibility testing. Collect appropriate specimens before retreatment where possible and arrange prompt specialist and public health input for suspected resistance.\nHigh-yield: Reinfection commonly explains recurrent symptoms. The observed dose and absence of further exposure make investigation for true treatment failure particularly relevant here.\nExam trap: Other causes of persistent urethritis also merit consideration even when the first infection was confirmed.\nRevision takeaway: Recover a viable isolate when the clinical question concerns phenotypic resistance.",
+      "w": [
+        "A qualitative molecular result detects gonococcal genetic material but gives no measurement of susceptibility to the antibiotic administered.",
+        "Counting organisms seen within inflammatory cells cannot determine the concentration of ceftriaxone required to inhibit a viable isolate.",
+        "The original amplification threshold reflects multiple specimen and assay variables and cannot predict the organism’s response to treatment."
+      ],
+      "id": "derm-20261230-cases-1-06",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm | Topic scope: Free Deep Decode Part 1, PDF p. 725. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient admitted with tenosynovitis, sparse haemorrhagic pustules and a knee effusion has a negative urine gonococcal NAAT. There was recent pharyngeal and rectal exposure. Disseminated gonococcal infection is still suspected. Which collection strategy best supports diagnosis while urgent care proceeds?",
+      "o": [
+        "Repeat first-void urine alone on consecutive mornings",
+        "Send only a swab from the oldest crusted pustule",
+        "Limit cultures to the knee because joint involvement proves the source",
+        "Collect from all exposed mucosal sites and relevant systemic sites including blood and synovial fluid"
+      ],
+      "a": 3,
+      "x": "Core concept: Disseminated gonococcal disease can coexist with clinically silent mucosal infection.\nMechanism: A urine sample evaluates one anatomical compartment. Organisms at other exposed mucosal surfaces can escape that sample, and systemic spread may occur with surprisingly little genital inflammation.\nWhy correct: Obtain cultures and appropriate molecular tests from exposed mucosa and relevant sites of dissemination. Blood and aspirated joint fluid are especially pertinent with fever or effusion.\nHigh-yield: Multiple sampling sites improve the opportunity for microbiological confirmation and recovery of an isolate for susceptibility testing.\nExam trap: The site causing the most dramatic symptom need not be the only useful diagnostic specimen.\nRevision takeaway: Sample exposed mucosa alongside clinically involved systemic sites in suspected dissemination.",
+      "w": [
+        "Serial urine specimens would keep examining the same compartment while leaving two specifically reported exposure sites entirely unsampled.",
+        "Sampling a suitable skin lesion may help, but relying solely on a healing crust overlooks the effusion and exposed mucosa.",
+        "The inflamed joint may reflect bloodstream spread from another site, so a joint specimen cannot replace mucosal evaluation."
+      ],
+      "id": "derm-20261230-cases-1-07",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm | Topic scope: Free Deep Decode Part 1, PDF p. 722. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "An adult completed recommended therapy for uncomplicated gonorrhoea affecting both the urethra and pharynx. Symptoms have resolved and there has been no repeat exposure. Under CDC follow-up guidance, which plan distinguishes confirmation of clearance from screening for reinfection?",
+      "o": [
+        "Pharyngeal test of cure at 7–14 days and retesting for reinfection at about three months",
+        "Urethral test of cure at 7–14 days and throat sampling only if painful",
+        "Immediate NAAT from both sites at 48 hours with no later retesting",
+        "A single retest at three months with no site-specific earlier testing"
+      ],
+      "a": 0,
+      "x": "Core concept: The anatomical site determines whether early confirmation of gonococcal clearance is recommended.\nMechanism: Pharyngeal gonorrhoea is harder to eradicate than uncomplicated urethral infection and frequently produces no symptoms. Clinical improvement in the urethra cannot establish clearance from the throat.\nWhy correct: CDC guidance recommends pharyngeal culture or NAAT seven to fourteen days after initial treatment. Retesting around three months serves a separate purpose by detecting reinfection.\nHigh-yield: An early positive molecular result merits careful interpretation because false positives can occur more often at the start of that interval.\nExam trap: Routine early test of cure is generally unnecessary for appropriately treated uncomplicated urethral infection alone.\nRevision takeaway: Remember the throat clearance check separately from longer term reinfection screening.",
+      "w": [
+        "This plan reverses site priorities because an asymptomatic throat can still harbour infection despite resolution of urethral symptoms.",
+        "Testing at forty-eight hours risks detecting residual genetic material and omits the later check for a new infection.",
+        "Three-month retesting helps identify reinfection but misses the recommended early clearance check for the original pharyngeal infection."
+      ],
+      "id": "derm-20261230-cases-1-08",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm | Topic scope: Free Deep Decode Part 1, PDF p. 640. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A nonpregnant adult took every dose of recommended treatment for chlamydial urethritis. Symptoms resolved, and there has been no sexual contact since diagnosis. An unsolicited repeat NAAT 10 days after completion remains positive. Which conclusion is most defensible?",
+      "o": [
+        "The positive result proves persistent viable chlamydiae",
+        "The result establishes an invasive LGV strain",
+        "Nucleic acid from nonviable organisms can still be detected",
+        "The result proves resistance to the drug used"
+      ],
+      "a": 2,
+      "x": "Core concept: An early post-treatment molecular result can outlast viable chlamydial infection.\nMechanism: Nucleic acid amplification detects target sequences without directly assessing whether an organism remains capable of producing infection. Clearance of those sequences may lag behind effective treatment.\nWhy correct: Ten days is within the interval when residual material can generate a positive test. The result cannot independently establish failure in an asymptomatic adherent patient without re-exposure.\nHigh-yield: Routine test of cure is generally unnecessary after recommended treatment in nonpregnant adults without concerns about adherence, symptoms or reinfection.\nExam trap: A later reinfection screen answers a different question from immediate microbiological clearance.\nRevision takeaway: Avoid treating an early positive molecular result as proof of viability.",
+      "w": [
+        "NAAT may remain reactive to residual target sequences after organism death, so confirming viability requires more than this isolated result.",
+        "A standard positive chlamydial NAAT does not assign a specific serovar, and the clinical picture lacks an invasive syndrome.",
+        "Resistance cannot be inferred from a single early molecular result because that assay supplies no phenotypic drug susceptibility measurement."
+      ],
+      "id": "derm-20261230-cases-1-09",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm | Topic scope: Free Deep Decode Part 1, PDF p. 825. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Three weeks after completing doxycycline for nongonococcal urethritis, a man has persistent discharge with objective urethral inflammation. Adherence is confirmed and he has had no further exposure. Gonococcal, chlamydial and Trichomonas NAATs are negative. There are no ulcers or meatitis. Which targeted NAAT has the strongest indication?",
+      "o": [
+        "Ureaplasma parvum",
+        "Mycoplasma genitalium",
+        "Mycoplasma hominis",
+        "Haemophilus ducreyi"
+      ],
+      "a": 1,
+      "x": "Core concept: Persistent inflammatory urethritis warrants a focused reassessment after standard initial therapy.\nMechanism: Mycoplasma genitalium contributes substantially to recurrent nongonococcal urethritis. Initial doxycycline may lower the organism burden without reliably eliminating the underlying infection.\nWhy correct: The examination confirms continuing inflammation and the history reduces concern for missed doses or reinfection. Negative tests for other common causes make targeted Mycoplasma genitalium testing especially appropriate.\nHigh-yield: When available, resistance information helps guide subsequent therapy. The precise strategy depends on local guidance and available assays.\nExam trap: Symptoms alone without objective inflammation would be a weaker basis for repeated antimicrobial treatment.\nRevision takeaway: Think of Mycoplasma genitalium when documented urethritis persists after initial therapy.",
+      "w": [
+        "Ureaplasma detection may represent carriage, and its association with urethral inflammation is less consistent than that of the preferred organism.",
+        "Sharing the same genus does not confer equivalent evidence for causing recurrent inflammatory urethritis after the standard initial regimen.",
+        "This organism classically causes painful genital ulceration and sometimes suppurative nodes, which do not explain the isolated persistent urethritis here."
+      ],
+      "id": "derm-20261230-cases-1-10",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm | Topic scope: 8 Yr PYQs INI & NEET, PDF p. 3726. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient with rectal pain, tenesmus and bloody discharge after receptive anal exposure has rectal ulcers on proctoscopy. A urine chlamydial NAAT is negative. Invasive chlamydial proctitis is suspected and rapid genotyping is unavailable. Which investigation is most informative now?",
+      "o": [
+        "Repeat urine NAAT after fluid restriction",
+        "Serum chlamydial antibody titre alone",
+        "Routine histology to establish the chlamydial serovar",
+        "Rectal swab for Chlamydia trachomatis NAAT"
+      ],
+      "a": 3,
+      "x": "Core concept: The symptomatic site guides testing when invasive chlamydial infection is suspected.\nMechanism: Rectal infection may occur without urethral involvement. An invasive inflammatory process can produce bleeding, ulcers and tenesmus resembling inflammatory bowel disease even when prominent groin nodes are absent.\nWhy correct: A rectal NAAT establishes whether chlamydial material is present at the affected site. The clinical syndrome guides presumptive management while alternative causes are investigated.\nHigh-yield: Specific molecular typing distinguishes invasive LGV strains from other chlamydial strains but may be unavailable or too slow for immediate decisions.\nExam trap: Routine chlamydial NAAT positivity alone does not establish the serovar.\nRevision takeaway: Test the symptomatic rectum even when urine screening was negative.",
+      "w": [
+        "Improving urine concentration does not correct the anatomical sampling mismatch between urethral testing and inflammation confined to rectal mucosa.",
+        "Serological results lack a sufficiently standardised interpretation for routine confirmation of this syndrome and cannot localise active infection.",
+        "Biopsy may help evaluate inflammatory bowel disease, but routine tissue morphology cannot reliably distinguish individual chlamydial serovars."
+      ],
+      "id": "derm-20261230-cases-1-11",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/lgv.htm | Topic scope: Free Deep Decode Part 1, PDF p. 741. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient with recurrent groups of painful genital erosions had a negative HSV culture from a nearly healed lesion. A fresh vesicle is present today. Which investigation best establishes the cause of this episode and supplies information relevant to recurrence risk?",
+      "o": [
+        "Serum HSV IgM with separate type labels",
+        "Tzanck cytology of the fresh lesion",
+        "Lesion HSV NAAT with typing for HSV-1 and HSV-2",
+        "Serum type-specific HSV-1 IgG alone"
+      ],
+      "a": 2,
+      "x": "Core concept: Direct testing of a fresh lesion can establish the cause and viral type.\nMechanism: Culture requires recoverable virus and becomes less sensitive as lesions heal, particularly during recurrences. Molecular assays can detect viral genetic material with greater sensitivity in active lesions.\nWhy correct: A typed lesion NAAT links the virus to the genital eruption and helps guide counselling because recurrence patterns differ between genital HSV types.\nHigh-yield: The earlier negative culture cannot reliably overrule a compatible recurrent history when the specimen came from a resolving erosion.\nExam trap: Antibodies indicating previous exposure do not necessarily identify the anatomical site of the current outbreak.\nRevision takeaway: Use a fresh lesion for direct detection and viral typing.",
+      "w": [
+        "HSV IgM is unreliable for distinguishing viral types and can reappear during recurrences, making it unsuitable for dating this episode.",
+        "Tzanck cytology may show viral cytopathic changes but lacks adequate sensitivity and cannot reliably distinguish the two HSV types.",
+        "HSV-1 serum antibodies may reflect remote oral infection and cannot independently identify the virus causing this particular genital lesion."
+      ],
+      "id": "derm-20261230-cases-1-12",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/herpes.htm | Topic scope: 8 Yr PYQs INI & NEET, PDF p. 3736. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "An asymptomatic patient had an HSV-2 HerpeSelect EIA after a partner disclosed infection. The last possible exposure was six months ago. The index is 1.6, just above the positive cutoff. Which step best reduces the risk of an erroneous lifelong diagnosis?",
+      "o": [
+        "Confirm with a different method such as Western blot or Biokit",
+        "Use a HerpeSelect immunoblot incorporating the same antigen",
+        "Accept the result because the window period has elapsed",
+        "Order type-specific serum IgM as the decisive test"
+      ],
+      "a": 0,
+      "x": "Core concept: A low positive HSV-2 antibody index warrants scrutiny of assay specificity.\nMechanism: Passing the antibody development window reduces concern about missing an early infection. It does not prevent nonspecific assay reactivity from creating a weak positive result in an uninfected person.\nWhy correct: Confirmation using another validated method reduces the chance that the original analytical limitation will be reproduced. The result should be clarified before definitive diagnostic counselling.\nHigh-yield: The numerical index is an assay signal and cannot quantify current viral replication or transmission risk.\nExam trap: A second product sharing the original assay antigen can reproduce the same false reaction despite a different appearance.\nRevision takeaway: Separate the issue of antibody timing from low positive assay specificity.",
+      "w": [
+        "The shared antigen leaves the confirmatory test vulnerable to the same reactivity that made the original low index uncertain.",
+        "A long interval helps address delayed antibody formation but cannot eliminate false positives caused by imperfect test specificity.",
+        "HSV IgM does not reliably establish virus type or distinguish new infection from reactivation, so it cannot settle this uncertainty."
+      ],
+      "id": "derm-20261230-cases-1-13",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/herpes.htm | Topic scope: 8 Yr PYQs INI & NEET, PDF p. 3736. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Several soft papillomatous perianal lesions regress with standard wart treatment. One dark, firm lesion remains fixed to deeper tissue and bleeds on contact. The patient is immunosuppressed. Which step best addresses the discordant behaviour?",
+      "o": [
+        "Obtain an external swab for high-risk HPV typing",
+        "Biopsy the persistent atypical lesion for histopathology",
+        "Repeat destructive treatment until the entire lesion disappears",
+        "Biopsy a separate soft papule that responded well"
+      ],
+      "a": 1,
+      "x": "Core concept: An atypical lesion in a cluster of apparent warts deserves independent assessment.\nMechanism: Induration, fixation and bleeding raise concern for abnormal growth beneath the visible surface. Immunosuppression further increases concern for neoplastic lesions that can resemble ordinary viral warts.\nWhy correct: Sampling the suspicious lesion preserves tissue architecture for assessment of dysplasia and possible invasion. This distinction directly influences the appropriate next management step.\nHigh-yield: Different processes can coexist in one anatomical region. Response of neighbouring lesions therefore does not settle the diagnosis of the persistent growth.\nExam trap: HPV detection on a surface swab cannot demonstrate how deeply abnormal cells extend.\nRevision takeaway: A fixed bleeding outlier needs tissue diagnosis before further destruction.",
+      "w": [
+        "Detecting an oncogenic HPV type would not show whether the particular fixed lesion contains invasive tumour or only surface changes.",
+        "Further destruction could remove useful diagnostic tissue while delaying recognition of an invasive lesion that requires a different approach.",
+        "The responding papule may be an ordinary wart and cannot establish the histology of its clinically different neighbour."
+      ],
+      "id": "derm-20261230-cases-1-14",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm | Topic scope: 8 Yr PYQs INI & NEET, PDF p. 3678. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient has multiple external genital warts and asks why some lesions reappeared two months after technically successful cryotherapy. Examination shows typical soft papules without atypical features. Which explanation best accounts for early recurrence?",
+      "o": [
+        "Cryotherapy selects for HPV strains resistant to freezing",
+        "Recurrence establishes acquisition from a new partner",
+        "Recurrence proves progression to a high-risk HPV genotype",
+        "Visible lesion clearance can leave infection in surrounding epithelium"
+      ],
+      "a": 3,
+      "x": "Core concept: Treatment of visible anogenital warts does not guarantee elimination of underlying HPV infection.\nMechanism: Local destruction removes clinically apparent proliferating tissue. Viral infection can persist beyond the visible border or within epithelium that appears normal, allowing subsequent clinically apparent growth.\nWhy correct: Early recurrence is therefore compatible with previous successful removal of the original warts. The timing cannot establish a new exposure or identify the source of infection.\nHigh-yield: Recurrences are particularly common during the first three months after treatment. Reassessment should still look for atypical morphology or diagnostic uncertainty.\nExam trap: A recurrent wart does not demonstrate conversion of one viral genotype into another.\nRevision takeaway: Separate clearance of the growth from clearance of viral infection.",
+      "w": [
+        "Freezing damages tissue physically, and routine recurrence is not evidence that HPV has developed an inherited resistance to cold.",
+        "Persistence of infection after visible clearance is sufficient to explain another episode, so no conclusion about partner exposure follows.",
+        "Clinical recurrence alone provides no evidence of a genotype switch or progression to an oncogenic process in these typical papules."
+      ],
+      "id": "derm-20261230-cases-1-15",
+      "s": "Dermatology",
+      "t": "Sexually transmitted infections",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm | Topic scope: 8 Yr PYQs INI & NEET, PDF p. 3563. Original clinical application. | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient being assessed for Hansen disease has a palpable cord ascending obliquely across the superficial surface of sternocleidomastoid towards the parotid. Pinprick over the mandibular angle and lobule is diminished. Which nerve and roots fit both observations?",
+      "o": [
+        "Lesser occipital, predominantly C2",
+        "Great auricular, C2–C3",
+        "Transverse cervical, C2–C3",
+        "Auriculotemporal, V3"
+      ],
+      "a": 1,
+      "x": "Core concept: Enlarged superficial nerves can provide anatomical clues in Hansen disease.\nMechanism: The great auricular nerve emerges near the posterior margin of sternocleidomastoid and crosses its surface towards the ear. It supplies skin over the parotid region, the mandibular angle and part of the external ear, including the lobule.\nWhy correct: An oblique superficial cord ending near the parotid matches the sensory deficit in two territories of the same nerve.\nHigh-yield: The mandibular angle is a useful exception to the general rule that facial sensation travels through the trigeminal nerve.\nExam trap: Root values alone cannot distinguish several cutaneous cervical plexus branches. Trace the course before choosing.\nRevision takeaway: An ear lobule and jaw angle together point to great auricular involvement.",
+      "w": [
+        "The lesser occipital nerve ascends near the posterior border towards the lateral scalp behind the ear, missing the parotid distribution.",
+        "The transverse cervical branch shares these roots but runs forward across the neck to supply anterior cervical skin.",
+        "The auriculotemporal nerve reaches the temple and preauricular area, but its course would not produce this superficial neck cord."
+      ],
+      "id": "derm-20261230-cases-2-01",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://pmc.ncbi.nlm.nih.gov/articles/PMC13201816/ • Concept scope: Free Deep Decode (2018-2026 INICET NEET PG PYQs) Part-1.pdf, PDF p. 102 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient with two anaesthetic plaques and a negative slit-skin smear has documented leprosy-related neuritis with new motor weakness. Using current WHO operational definitions, which category and standard antimicrobial duration apply, apart from urgent management of neuritis?",
+      "o": [
+        "Paucibacillary, 6 months",
+        "Multibacillary, 6 months",
+        "Paucibacillary, 12 months",
+        "Multibacillary, 12 months"
+      ],
+      "a": 3,
+      "x": "Core concept: Operational classification depends on nerve involvement as well as lesions and bacteriology.\nMechanism: A small number of patches does not establish a low treatment category by itself. WHO places patients with nerve involvement in the form of neuritis in the multibacillary group, including those with neuritis accompanying any number of skin lesions.\nWhy correct: The explicit motor deficit attributed to neuritis changes the classification despite the negative smear. The standard WHO multibacillary regimen lasts twelve months.\nHigh-yield: WHO recommends rifampicin, dapsone and clofazimine in both groups. Their standard durations differ.\nExam trap: A negative smear cannot override clinically established nerve involvement. Acute weakness also needs separate urgent evaluation.\nRevision takeaway: Count patches, check the smear, and always assess nerve function.",
+      "w": [
+        "This would fit a limited smear-negative skin presentation without neuritis. The new motor deficit changes the operational classification.",
+        "The classification here is correct, but six months is the standard WHO duration assigned to paucibacillary disease.",
+        "Twelve months is the multibacillary treatment duration. Calling the case paucibacillary overlooks the explicitly documented neurological involvement."
+      ],
+      "id": "derm-20261230-cases-2-02",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.who.int/news-room/fact-sheets/detail/leprosy • Concept scope: Free Deep Decode (2018-2026 INICET NEET PG PYQs) Part-1.pdf, PDF p. 969 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Five anaesthetic lesions, no neuritis and a negative smear initially support one WHO treatment category. A corrected report then confirms bacilli in a lesion. Which component of the standard WHO multidrug prescription changes because of this reclassification?",
+      "o": [
+        "Duration increases while the three drug identities stay the same",
+        "Clofazimine is added without extending treatment",
+        "Rifampicin is replaced by a fluoroquinolone",
+        "Duration and drug identities both remain unchanged"
+      ],
+      "a": 0,
+      "x": "Core concept: A positive skin smear overrides the numerical lesion threshold.\nMechanism: The WHO regimen for susceptible disease uses rifampicin, dapsone and clofazimine for both operational categories. A patient with one to five lesions, no neuritis and a negative smear ordinarily receives six months. Demonstrated bacilli move the patient into the twelve-month category.\nWhy correct: The correction changes the duration from six to twelve months while preserving the same three antimicrobial agents.\nHigh-yield: A report can change the treatment category even if the clinical examination has remained completely stable.\nExam trap: Older teaching may describe a two-drug paucibacillary regimen. The question explicitly uses current WHO guidance.\nRevision takeaway: Positive bacteriology changes the treatment clock despite limited visible disease.",
+      "w": [
+        "Clofazimine already belongs to the current WHO paucibacillary combination, so adding it alone reflects an older treatment framework.",
+        "Detection of organisms establishes bacteriological positivity, but it supplies no evidence of rifampicin resistance requiring a substitute drug.",
+        "The agents remain the same, but continuing the original duration ignores the multibacillary designation triggered by the positive smear."
+      ],
+      "id": "derm-20261230-cases-2-03",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.who.int/news-room/fact-sheets/detail/leprosy • Concept scope: Free Deep Decode (2018-2026 INICET NEET PG PYQs) Part-1.pdf, PDF p. 969 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Several months into multidrug therapy, a patient develops persistent red-brown darkening accentuated over old lesions plus dry polygonal scaling on the shins. There is no fever, jaundice or new sensory loss. Which mechanism best unifies these changes?",
+      "o": [
+        "Transient excretion of an orange drug pigment into secretions",
+        "Oxidative conversion of haemoglobin iron to the ferric state",
+        "Accumulation of a lipophilic riminophenazine in tissues",
+        "Delayed systemic sulfone hypersensitivity with hepatic involvement"
+      ],
+      "a": 2,
+      "x": "Core concept: Progressive pigment change with ichthyosis is a characteristic clofazimine effect.\nMechanism: Clofazimine is a strongly coloured, lipid-soluble riminophenazine that accumulates in tissues, including macrophages. Discolouration becomes apparent over time and can be prominent in infiltrated lesions. Xerosis and acquired ichthyosis can accompany this change.\nWhy correct: The combination of sustained cutaneous darkening, lesion accentuation and polygonal scale points to clofazimine exposure.\nHigh-yield: Pigmentation may take many months to fade after exposure ends. Anticipatory counselling can help patients continue necessary therapy.\nExam trap: Rifampicin also changes colour, so identify the compartment involved and the time course before attributing the effect.\nRevision takeaway: Persistent pigmented scaly skin suggests clofazimine accumulation during treatment.",
+      "w": [
+        "Rifampicin can quickly colour urine and tears orange, but transient secretory staining poorly explains persistent ichthyotic plaques.",
+        "Oxidised haemoglobin can cause cyanosis and a saturation discrepancy during dapsone therapy, without progressive brown scaling over lesions.",
+        "Dapsone hypersensitivity typically produces constitutional illness, a widespread eruption and possible organ injury rather than isolated chronic pigment change."
+      ],
+      "id": "derm-20261230-cases-2-04",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/clofazimine • Concept scope: Free Deep Decode (2018-2026 INICET NEET PG PYQs) Part-1.pdf, PDF p. 651 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Five weeks after starting treatment for Hansen disease, a patient has fever, a diffuse morbilliform eruption, facial oedema, lymphadenopathy, eosinophilia and a marked rise in ALT. Old plaques are unchanged. Which complication is most concerning?",
+      "o": [
+        "Type 1 lepra reaction",
+        "Dapsone hypersensitivity syndrome",
+        "Erythema nodosum leprosum",
+        "Dose-related dapsone haemolysis"
+      ],
+      "a": 1,
+      "x": "Core concept: A delayed systemic drug eruption can mimic inflammatory complications of leprosy.\nMechanism: Dapsone can provoke a multisystem hypersensitivity syndrome within weeks of initiation. Cutaneous inflammation accompanies systemic immune activation, and the liver may be substantially involved. Eosinophilia supports this pattern when present, although it is not obligatory.\nWhy correct: The timing, facial swelling, extensive exanthem, enlarged nodes and hepatitis together favour a severe drug reaction over an isolated flare of Hansen disease.\nHigh-yield: This pattern warrants immediate clinical assessment, withdrawal of the suspected culprit under medical care and evaluation of organ involvement.\nExam trap: Fever during treatment should prompt examination of the eruption itself. Tender nodules and swollen old plaques suggest different mechanisms.\nRevision takeaway: A new widespread exanthem with hepatitis demands a drug history.",
+      "w": [
+        "A reversal reaction concentrates inflammation in pre-existing plaques and nerves, which would poorly explain this eosinophilic systemic exanthem.",
+        "This reaction commonly causes systemic symptoms, but recurrent crops of painful inflammatory nodules are the stronger skin clue.",
+        "Oxidant haemolysis produces anaemia, reticulocytosis and indirect hyperbilirubinaemia. It does not account for the facial oedema and widespread eruption."
+      ],
+      "id": "derm-20261230-cases-2-05",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/dapsone • Concept scope: Free Deep Decode (2018-2026 INICET NEET PG PYQs) Part-1.pdf, PDF p. 651 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "An adult from an endemic area has asymmetric sensory deficits and enlarged peripheral nerves. Multiple examinations reveal no skin lesions and routine skin smears are negative. Specialist assessment attributes the neuropathy to Hansen disease. Which pairing best describes the phenotype and WHO treatment category?",
+      "o": [
+        "Pure neuritic disease, multibacillary",
+        "Pure neuritic disease, paucibacillary",
+        "Indeterminate cutaneous disease, paucibacillary",
+        "Lepromatous disease established by the negative smear"
+      ],
+      "a": 0,
+      "x": "Core concept: Clinical phenotype and operational treatment category answer different questions.\nMechanism: Leprosy can present as isolated peripheral nerve disease without visible skin lesions. Routine skin examination and smear results may therefore fail to reveal the cause. The current WHO treatment classification places pure neuritis in the multibacillary group.\nWhy correct: The absence of visible skin disease defines the neural presentation here. Established leprosy-related nerve involvement determines its operational category.\nHigh-yield: Other causes of asymmetric neuropathy must be considered before making this diagnosis. The stem supplies specialist attribution to remove that ambiguity.\nExam trap: A treatment category need not imply that large numbers of bacilli have actually been demonstrated in skin.\nRevision takeaway: Pure neural involvement can meet the WHO multibacillary treatment definition.",
+      "w": [
+        "This identifies the phenotype accurately, but the absence of skin lesions cannot be used to assign paucibacillary treatment in pure neuritis.",
+        "Indeterminate cutaneous disease usually presents with a poorly defined skin lesion, which repeated examinations have failed to reveal here.",
+        "A negative cutaneous smear cannot prove the lepromatous pole, where abundant demonstrable organisms would ordinarily be expected."
+      ],
+      "id": "derm-20261230-cases-2-06",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://pmc.ncbi.nlm.nih.gov/articles/PMC8078620/ • Concept scope: 8 Yr PYQs INI & NEET.pdf, PDF p. 3539 • https://www.who.int/news-room/fact-sheets/detail/leprosy | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A pregnant patient with multibacillary Hansen disease develops painful nodules, fever and acute iridocyclitis. Severe type 2 reaction is confirmed. Along with urgent ophthalmic care, which systemic anti-inflammatory strategy best fits this setting?",
+      "o": [
+        "Thalidomide after the first trimester",
+        "An NSAID alone until the nodules fade",
+        "Higher-dose clofazimine alone for immediate ocular control",
+        "Specialist-directed systemic prednisolone"
+      ],
+      "a": 3,
+      "x": "Core concept: Pregnancy and threatened vision both affect selection of reaction therapy.\nMechanism: Erythema nodosum leprosum can extend beyond the skin to the eye, nerves and other organs. Active intraocular inflammation risks lasting injury. Systemic corticosteroids can rapidly suppress the inflammatory response while an ophthalmologist directs local ocular treatment.\nWhy correct: The episode has serious organ involvement and requires prompt control. Prednisolone is an appropriate systemic option under coordinated obstetric and specialist supervision.\nHigh-yield: Therapy for a reaction addresses inflammatory injury alongside appropriate antimicrobial care. Clinical monitoring remains essential throughout pregnancy.\nExam trap: Thalidomide is highly teratogenic. Its effectiveness in other patients does not make it acceptable during pregnancy.\nRevision takeaway: Severe ocular ENL in pregnancy requires prompt specialist anti-inflammatory care.",
+      "w": [
+        "Thalidomide is contraindicated during pregnancy. Moving past the first trimester does not establish a safe treatment window.",
+        "An NSAID may help mild cutaneous symptoms in selected patients, but monotherapy is inadequate for active sight-threatening inflammation.",
+        "Clofazimine has a delayed anti-inflammatory effect and cannot be relied upon alone for rapid control of this ocular emergency."
+      ],
+      "id": "derm-20261230-cases-2-07",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.hrsa.gov/sites/default/files/hrsa/hansens-disease/hansens-disease-guide-management.pdf • Concept scope: 8 Yr PYQs INI & NEET.pdf, PDF p. 3653 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "During a leprosy contact survey, an adult household contact has no skin or nerve signs but reports weeks of productive cough, night sweats and weight loss. What should precede any decision on single-dose rifampicin prophylaxis?",
+      "o": [
+        "A negative lepromin test before dispensing prophylaxis",
+        "Immediate prophylaxis with investigation only if symptoms persist",
+        "Evaluation for active tuberculosis before determining eligibility",
+        "A positive skin smear before considering prevention"
+      ],
+      "a": 2,
+      "x": "Core concept: Preventive rifampicin requires screening for active disease and contraindications.\nMechanism: A single preventive dose is intended for eligible contacts without active leprosy or tuberculosis. Persistent cough, constitutional symptoms and weight loss raise concern for pulmonary tuberculosis, which requires its own diagnostic pathway and appropriate multidrug treatment if confirmed.\nWhy correct: The respiratory history changes the immediate priority even though the examination for Hansen disease is reassuring.\nHigh-yield: Contact status establishes a reason for assessment. Eligibility also depends on clinical findings, other contraindications and applicable programme guidance.\nExam trap: A normal skin examination answers only part of the screening question. Respiratory symptoms cannot be ignored.\nRevision takeaway: Screen for active tuberculosis before offering preventive rifampicin to contacts.",
+      "w": [
+        "Lepromin reflects a cellular immune response and cannot establish whether a symptomatic contact has active pulmonary tuberculosis.",
+        "Offering prophylaxis immediately bypasses the required assessment for a second active infection that needs a different treatment approach.",
+        "A positive smear would prompt assessment for established leprosy and therapeutic management, moving the contact outside routine prophylaxis."
+      ],
+      "id": "derm-20261230-cases-2-08",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://iris.who.int/bitstream/handle/10665/332022/9789290227595-eng.pdf • Concept scope: 8 Yr PYQs INI & NEET.pdf, PDF p. 3665 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A newly diagnosed patient has loss of protective sensation in both soles. The right sole has intact skin without deformity. The left has a visible neuropathic ulcer. Eyes and hands are unaffected. What are the WHO right foot, left foot and overall disability grades, respectively?",
+      "o": [
+        "1, 2, 2",
+        "1, 2, 3",
+        "0, 2, 2",
+        "1, 1, 1"
+      ],
+      "a": 0,
+      "x": "Core concept: WHO disability grading separates sensory loss from visible damage.\nMechanism: For hands and feet, loss of protective sensation without visible damage corresponds to grade one. Visible damage such as an ulcer raises that site to grade two. The overall WHO grade records the most severely affected site among both eyes, hands and feet.\nWhy correct: The intact anaesthetic right sole scores one while the ulcerated left sole scores two, giving an overall maximum of two.\nHigh-yield: The eye-hand-foot composite score can instead be calculated by summing individual site grades, which serves a different monitoring purpose.\nExam trap: Do not transfer the addition rule from a composite score to the overall WHO grade.\nRevision takeaway: Grade each site separately and report the highest WHO grade.",
+      "w": [
+        "Three is the sum of the individual site scores here. The overall WHO disability grade cannot exceed two.",
+        "An intact surface does not establish normal function because the right sole has already lost protective sensation.",
+        "The left plantar ulcer is visible damage and raises the score even if there is no fixed bony deformity."
+      ],
+      "id": "derm-20261230-cases-2-09",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://iris.who.int/bitstream/handle/10665/205142/B0330.pdf • Concept scope: 8 Yr PYQs INI & NEET.pdf, PDF p. 3750 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "In a district of 2.4 million residents, 240 people are newly diagnosed with leprosy this year. Twelve already have grade 2 disability at diagnosis. Six previously registered patients also develop grade 2 disability this year. What is the annual new-case grade 2 disability rate per million population?",
+      "o": [
+        "7.5",
+        "50",
+        "100",
+        "5"
+      ],
+      "a": 3,
+      "x": "Core concept: A population rate requires both an eligible numerator and a population denominator.\nMechanism: The indicator counts newly detected leprosy cases who already have grade two disability at diagnosis. Disability developing later among existing patients matters for follow-up but belongs outside this particular numerator. Divide the eligible twelve cases by the district population expressed in millions.\nWhy correct: Twelve divided by 2.4 gives five newly detected cases with grade two disability per million residents.\nHigh-yield: The fraction of all new patients presenting with grade two disability is twelve divided by 240, expressed as a percentage. Its unit differs.\nExam trap: Two calculations happen to give the number five in this district, but their denominators and interpretations differ.\nRevision takeaway: Use disability present at detection over the entire population at risk.",
+      "w": [
+        "Adding the six later events produces eighteen divided by 2.4, incorrectly mixing incident disability in previously diagnosed patients with presentation findings.",
+        "Fifty per thousand describes the fraction among newly diagnosed patients after rescaling, rather than the requested district population rate.",
+        "Dividing all 240 newly detected cases by 2.4 ignores the restriction to those with grade two disability at diagnosis."
+      ],
+      "id": "derm-20261230-cases-2-10",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.who.int/data/gho/data/indicators/indicator-details/GHO/leprosy---new-leprosy-cases-with-g2d-rate-per-1-000-000-population • Concept scope: Free Deep Decode (2018-2026 INICET NEET PG PYQs) Part-1.pdf, PDF p. 969 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient with peripheral nerve involvement from Hansen disease develops a high-stepping gait. Dorsiflexion and eversion are weak, inversion is preserved and the sole has intact sensation. Which lesion best accounts for this combination?",
+      "o": [
+        "Deep fibular nerve after its origin",
+        "Common fibular nerve at the fibular neck",
+        "Superficial fibular nerve after its origin",
+        "Tibial nerve in the popliteal fossa"
+      ],
+      "a": 1,
+      "x": "Core concept: Localise foot drop by testing eversion and inversion separately.\nMechanism: The common fibular nerve divides into a deep branch supplying ankle dorsiflexors and a superficial branch supplying the main evertors. A lesion before this division weakens both actions. Tibialis posterior, supplied by the tibial nerve, can still invert the foot.\nWhy correct: The combined loss of dorsiflexion and eversion with preserved tibial functions points to the common trunk near the fibular neck.\nHigh-yield: Plantar sensation tests a different nerve territory and helps assess whether the neuropathy extends beyond the common fibular distribution.\nExam trap: Foot drop alone could arise from isolated deep branch disease. Weak eversion supplies the additional localisation clue.\nRevision takeaway: Weak dorsiflexion plus weak eversion implicates the shared fibular trunk.",
+      "w": [
+        "An isolated deep branch lesion can cause foot drop but should spare the main evertors innervated through the superficial branch.",
+        "An isolated superficial branch lesion weakens eversion while preserving ankle dorsiflexion through the intact deep fibular nerve.",
+        "A proximal tibial lesion would impair plantar flexion and may disturb sole sensation while leaving the main dorsiflexors intact."
+      ],
+      "id": "derm-20261230-cases-2-11",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://pmc.ncbi.nlm.nih.gov/articles/PMC6664842/ • Concept scope: 8 Yr PYQs INI & NEET.pdf, PDF p. 3539 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A village in eastern India reports few new visceral leishmaniasis cases. Several otherwise well residents have confirmed post-kala-azar dermal leishmaniasis. Why does finding these patients still matter to the local elimination programme?",
+      "o": [
+        "The macules release infectious droplets during ordinary conversation",
+        "Each dermal case proves that visceral treatment failed immediately",
+        "Skin parasites may infect feeding sandflies and sustain transmission",
+        "The lesions identify cattle as the obligatory local parasite reservoir"
+      ],
+      "a": 2,
+      "x": "Core concept: A dermal reservoir can sustain anthroponotic transmission after visceral disease declines.\nMechanism: In the Indian subcontinent, humans are important reservoirs of Leishmania donovani. Parasites may persist in skin after apparent recovery from visceral illness. A competent sandfly feeding on affected skin can acquire infection and later transmit it to another person.\nWhy correct: A person can feel entirely well while retaining epidemiological relevance through the vector. This makes active recognition of dermal disease useful.\nHigh-yield: Programmes targeting visceral disease also need surveillance for its dermal sequelae and appropriate specialist assessment of suspected cases.\nExam trap: A decline in reported visceral cases does not by itself demonstrate interruption of local transmission.\nRevision takeaway: Remember the human skin reservoir and the intervening sandfly vector.",
+      "w": [
+        "The relevant transmission route involves a competent sandfly. Casual conversation and respiratory droplets do not explain this transmission cycle.",
+        "Dermal manifestations may occur after apparent visceral cure, so their presence alone cannot establish immediate failure of visceral therapy.",
+        "The South Asian transmission setting described is primarily anthroponotic. Domestic cattle are not an obligatory reservoir in this cycle."
+      ],
+      "id": "derm-20261230-cases-2-12",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://cdn.who.int/media/docs/default-source/wrindia/kala-azar/7051.pdf • Concept scope: 8 Yr PYQs INI & NEET.pdf, PDF p. 3632 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Ten days after completing appropriate scabies treatment with household contacts treated concurrently, itch is improving slowly. Old papules are flattening and examination shows no new burrows. Which interpretation is best supported?",
+      "o": [
+        "Established resistance to the prescribed scabicide",
+        "Definite reinfestation from household contacts",
+        "Progression to crusted scabies despite lesion regression",
+        "Persistent hypersensitivity to residual mite material"
+      ],
+      "a": 3,
+      "x": "Core concept: Symptoms and mite survival follow different timelines after effective treatment.\nMechanism: Much of the itching results from the host response to mite proteins and other material left within the superficial epidermis. Inflammation may take several weeks to settle after successful eradication. Declining symptoms and flattening old lesions support this explanation.\nWhy correct: The absence of new burrows together with gradual clinical improvement makes residual inflammation the best explanation at this point.\nHigh-yield: New burrows, new characteristic papules or persistent symptoms beyond the expected recovery period warrant reassessment for continuing infestation or another diagnosis.\nExam trap: An early complaint of itch alone does not establish treatment failure or drug resistance.\nRevision takeaway: Follow the evolution of lesions alongside the duration of itching.",
+      "w": [
+        "Drug resistance cannot be inferred solely from residual pruritus within the expected period for post-treatment symptoms to resolve.",
+        "Reinfestation remains possible after a new exposure, but coordinated treatment and improving lesions provide no affirmative evidence for it.",
+        "Crusted scabies would raise concern for substantial hyperkeratotic crusts and heavy infestation, inconsistent with the resolving eruption described."
+      ],
+      "id": "derm-20261230-cases-2-13",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/scabies/about/index.html • Concept scope: 8 Yr PYQs INI & NEET.pdf, PDF p. 3532 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A five-month-old infant has itchy papulovesicles on the soles, palms and scalp. A parent has nocturnal itching with small linear lesions on the wrists and finger webs. Which explanation best reconciles the different distributions?",
+      "o": [
+        "Coincident infantile acropustulosis and adult hand eczema as the leading explanation",
+        "Age-dependent distribution of a shared scabies infestation",
+        "Crusted scabies established solely by infant scalp involvement",
+        "A shared contact allergy restricted to surfaces touching footwear"
+      ],
+      "a": 1,
+      "x": "Core concept: Scabies distribution changes with age, especially during early infancy.\nMechanism: Adult infestation commonly affects the wrists and interdigital spaces. Infants can additionally develop papules, vesicles and pustules on the palms, soles, head and neck. Close physical contact explains how the same condition can affect household members with different distributions.\nWhy correct: The parental nocturnal itch and linear web-space lesions give epidemiological context to the infant's acral and scalp lesions.\nHigh-yield: Examination of an infant suspected of having scabies should include the scalp and entire skin surface, including palms and soles.\nExam trap: Applying the usual adult pattern rigidly can obscure the diagnosis in a young infant.\nRevision takeaway: Infant scalp and palm involvement can fit ordinary household scabies.",
+      "w": [
+        "Infantile acropustulosis can mimic this eruption, but two separate diagnoses explain the suggestive household clustering less economically.",
+        "Scalp involvement can occur in ordinary infantile scabies. Extensive hyperkeratotic crusting would provide stronger evidence for the crusted form.",
+        "A footwear exposure does not readily explain scalp disease in the infant or the parent's characteristic interdigital linear lesions."
+      ],
+      "id": "derm-20261230-cases-2-14",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.cdc.gov/scabies/signs-symptoms/ • Concept scope: 8 Yr PYQs INI & NEET.pdf, PDF p. 3532 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Two patients with chronic grain-discharging foot lesions have comparable soft-tissue disease. One has confirmed Madurella mycetomatis infection and the other Actinomadura madurae. Which comparison best guides definitive specialist management?",
+      "o": [
+        "Combination antibacterials for the first, antifungal therapy for the second",
+        "Identical antifungal therapy for both because both produce grains",
+        "Antifungal therapy with surgical assessment for the first, combination antibacterials for the second",
+        "Excision alone for both because grain formation excludes antimicrobial benefit"
+      ],
+      "a": 2,
+      "x": "Core concept: Mycetoma describes a syndrome with fundamentally different microbial causes.\nMechanism: Madurella is a true fungus producing eumycetoma, whereas Actinomadura is a filamentous bacterium producing actinomycetoma. The similar chronic tissue response and grain drainage conceal important biological differences that determine the appropriate antimicrobial class.\nWhy correct: Fungal mycetoma commonly requires prolonged antifungal treatment and assessment for surgery. Bacterial mycetoma generally responds to appropriate combined antibacterial treatment.\nHigh-yield: The extent of local disease, including any bone involvement, affects prognosis and individual surgical decisions in both groups.\nExam trap: Similar organism names and visible grains can tempt a single treatment approach. Identify the causative group first.\nRevision takeaway: Madurella points to fungal disease and Actinomadura to bacterial disease.",
+      "w": [
+        "This reverses the organism groups. The first is a true fungus while the second belongs to the filamentous bacteria.",
+        "Grain formation occurs with bacterial as well as fungal mycetoma, so the shared clinical appearance cannot establish antifungal susceptibility.",
+        "Surgery may be important for local control, especially in fungal disease, but it does not replace appropriate organism-directed medical therapy."
+      ],
+      "id": "derm-20261230-cases-2-15",
+      "s": "Dermatology",
+      "t": "Leprosy and tropical dermatoses",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.who.int/en/news-room/fact-sheets/detail/mycetoma • Concept scope: 8 Yr PYQs INI & NEET.pdf, PDF p. 3684 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient with psoriasis has several distinct nail changes. Which pair would BOTH count toward the nail bed component of the conventional Nail Psoriasis Severity Index in a single quadrant?",
+      "o": [
+        "Pitting and leukonychia",
+        "Oil-drop discoloration and onycholysis",
+        "Crumbling and splinter haemorrhage",
+        "Red lunular spots and subungual hyperkeratosis"
+      ],
+      "a": 1,
+      "x": "Core concept: The nail bed and matrix are scored as separate anatomical compartments.\nMechanism: The matrix makes the plate, so interrupted keratin formation creates pits or white areas in the emerging nail. Inflammation beneath an existing plate can alter its colour and loosen its attachment.\nWhy correct: A translucent salmon patch localises disease beneath the plate. Separation of the plate from the bed produces onycholysis, placing both findings in the same compartment.\nHigh-yield: A conventional quadrant score records the presence of bed disease once even if several bed signs coexist.\nExam trap: Two findings need not mean two separate anatomical scores.\nRevision takeaway: Inspect plate production separately from attachment and underlying colour.",
+      "w": [
+        "Both pits and true leukonychia reflect disturbed matrix production, so they would count on the matrix side instead.",
+        "Crumbling is a matrix sign, whereas the linear haemorrhage arises from vessels in the underlying nail bed.",
+        "Red lunular spots belong to the matrix category, while subungual keratin accumulation is a nail bed finding."
+      ],
+      "id": "derm-20261230-cases-3-01",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/nail-psoriasis | Concept scope: 8 Yr PYQs INI & NEET.pdf p. 3599 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Following minor trauma, one thumb develops successive crops of sterile periungual pustules over eight months. Its nail progressively disintegrates and radiography shows distal tuft resorption. Which disorder best unifies these findings?",
+      "o": [
+        "Palmoplantar pustulosis",
+        "Herpetic whitlow",
+        "Chronic irritant paronychia",
+        "Acrodermatitis continua of Hallopeau"
+      ],
+      "a": 3,
+      "x": "Core concept: A localised pustular psoriasis phenotype may progressively destroy the nail unit.\nMechanism: Recurrent neutrophilic inflammation starts at the distal digit and can extend beneath the nail. Persistent disease may damage the matrix and eventually involve underlying bone, producing osteolysis.\nWhy correct: Relapsing sterile pustules centred on one nail apparatus with progressive nail loss and distal resorption fit Hallopeau disease particularly well.\nHigh-yield: Minor local injuries sometimes precede the first eruption. More than one digit can become involved as the condition progresses.\nExam trap: Pus around a nail does not establish a bacterial cause. Infection still needs exclusion.\nRevision takeaway: Chronic destructive fingertip pustulosis points toward acrodermatitis continua.",
+      "w": [
+        "Palmoplantar pustulosis favours broader palm and sole surfaces rather than a destructive process beginning in one nail apparatus.",
+        "Herpetic whitlow produces episodes of painful grouped vesicles and is unlikely to cause this sustained destructive pustular pattern.",
+        "Wet work can produce prolonged swollen nail folds and dystrophy, but recurrent sterile pustulosis with osteolysis is atypical."
+      ],
+      "id": "derm-20261230-cases-3-02",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/acrodermatitis-continua-of-hallopeau | Concept scope: 8 Yr PYQs INI & NEET.pdf p. 3559 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A child has recurrent febrile attacks of generalised sterile pustulosis without preceding plaques. Sequencing demonstrates biallelic loss of function in IL36RN. Which molecular change directly follows from this genotype?",
+      "o": [
+        "Loss of competitive inhibition at the IL-36 receptor",
+        "Loss of ligand binding by the IL-36 receptor itself",
+        "Constitutive production of an active IL-36 agonist by the mutant gene",
+        "Defective secretion of the IL-1 receptor antagonist encoded by IL1RN"
+      ],
+      "a": 0,
+      "x": "Core concept: Early recurrent pustular disease can reflect a specific inherited failure of inflammatory regulation.\nMechanism: IL36RN encodes an antagonist that normally occupies the IL-36 receptor without initiating the agonist response. Reduced functional antagonist leaves inflammatory signalling relatively unchecked and favours neutrophil recruitment in the skin.\nWhy correct: The defect removes a brake on receptor activation. It does not require a structurally abnormal receptor or a new activating ligand.\nHigh-yield: Deficiency of the IL-36 receptor antagonist is abbreviated DITRA. Many cases of generalised pustular psoriasis have other genetic backgrounds.\nExam trap: A shared pustular phenotype does not make IL1RN and IL36RN interchangeable.\nRevision takeaway: Read the affected gene as coding for the antagonist.",
+      "w": [
+        "Inactivating the receptor itself would reduce responsiveness to agonists, whereas this disorder permits excessive signalling through the receptor.",
+        "The mutant gene normally specifies a blocking protein. Loss of this protein does not create a new agonist molecule.",
+        "IL1RN deficiency causes a separate autoinflammatory syndrome, often with prominent sterile bone inflammation as well as pustulosis."
+      ],
+      "id": "derm-20261230-cases-3-03",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://pubmed.ncbi.nlm.nih.gov/36843341/ | Concept scope: 8 Yr PYQs INI & NEET.pdf p. 3559 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A 7-year-old has sharply localised plaques of tightly grouped orange follicular papules on knees and elbows with thickened soles. Over two years the trunk stays completely clear. Under the Griffiths classification, which subtype best fits?",
+      "o": [
+        "Type III, classical juvenile",
+        "Type IV, circumscribed juvenile",
+        "Type V, atypical juvenile",
+        "Type II, atypical adult"
+      ],
+      "a": 1,
+      "x": "Core concept: Distribution and evolution help subclassify juvenile pityriasis rubra pilaris.\nMechanism: Follicular keratin accumulation produces rough pointed papules that can merge into plaques. A circumscribed childhood phenotype favours elbows and knees and may include substantial palmoplantar keratoderma despite little involvement elsewhere.\nWhy correct: School-age onset with stable restriction to extensor prominences is characteristic of type IV. Persistently clear trunk skin supplies the crucial longitudinal clue.\nHigh-yield: The juvenile categories include classical, circumscribed and atypical forms. Age alone cannot separate all three.\nExam trap: Do not demand erythroderma or islands of normal skin in a localised phenotype.\nRevision takeaway: Juvenile disease confined to elbows and knees suggests type IV.",
+      "w": [
+        "Classical juvenile disease resembles the spreading classical adult eruption. Persistent restriction to a few extensor sites argues against it.",
+        "Atypical juvenile disease often begins very early and can include widespread ichthyosiform change or prominent scleroderma-like acral thickening.",
+        "The atypical adult category requires a different onset pattern and commonly has more widespread chronic scaling than described here."
+      ],
+      "id": "derm-20261230-cases-3-05",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/pityriasis-rubra-pilaris | Concept scope: 8 Yr PYQs INI & NEET.pdf p. 3734 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "During phototherapy, a patient’s thick plaques flatten. A narrow pale rim appears in previously normal skin immediately outside several residual plaques, precisely tracing their edges. Which term describes the new change?",
+      "o": [
+        "Wolf isotopic response",
+        "Reverse Koebner phenomenon",
+        "Woronoff ring",
+        "Auspitz sign"
+      ],
+      "a": 2,
+      "x": "Core concept: Resolving psoriasis can develop a distinctive pale perilesional halo.\nMechanism: The evolving inflammatory environment can alter pigmentation and vascular appearance immediately around a plaque. The result may be a lighter band tracking the plaque contour as treatment reduces the central inflammation.\nWhy correct: A pale rim surrounding a regressing plaque is termed a Woronoff ring. Its position relative to the remaining plaque matters more than the treatment modality.\nHigh-yield: The sign can appear during improvement following ultraviolet therapy. Its presence alone does not establish permanent pigment loss.\nExam trap: A peripheral halo differs from clearance precisely along a line of mechanical trauma.\nRevision takeaway: A fading plaque outlined in pale skin suggests Woronoff.",
+      "w": [
+        "An isotopic response means a different disease appears at the site of a previously healed dermatosis, without this characteristic halo.",
+        "Reverse Koebner describes lesions clearing at traumatised sites. The change here follows plaque outlines without any corresponding injury pattern.",
+        "Auspitz sign requires pinpoint bleeding on scale removal, whereas this patient has an intact pale border visible without scraping."
+      ],
+      "id": "derm-20261230-cases-3-06",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://pubmed.ncbi.nlm.nih.gov/938074/ | Concept scope: 8 Yr PYQs INI & NEET.pdf p. 3714 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A man taking acitretin for psoriasis develops headache, transient visual obscurations and bilateral disc oedema soon after starting treatment for rosacea. Venous imaging is normal. Which additional drug would most specifically raise concern for a contraindicated combination causing intracranial hypertension?",
+      "o": [
+        "Topical ivermectin",
+        "Oral azithromycin",
+        "Topical metronidazole",
+        "Oral doxycycline"
+      ],
+      "a": 3,
+      "x": "Core concept: Systemic retinoids and tetracyclines share a clinically important neurological risk.\nMechanism: Both drug classes have been associated with raised intracranial pressure. Concurrent use is contraindicated because of the overlapping risk. Pressure transmitted along the optic nerve sheath can produce swelling of the optic disc.\nWhy correct: Doxycycline belongs to the tetracycline group. Adding it to acitretin provides the specific exposure combination suggested by the visual symptoms and papilloedema.\nHigh-yield: Suspected medication-associated intracranial hypertension warrants urgent assessment because persistent pressure can compromise vision.\nExam trap: Headache alone could be nonspecific, but visual obscurations with disc swelling change the urgency.\nRevision takeaway: Check for concurrent tetracyclines when reviewing systemic retinoid exposure.",
+      "w": [
+        "Topical ivermectin is a rosacea treatment with a different pharmacological target and lacks this specific systemic retinoid interaction.",
+        "Azithromycin can be used for inflammatory skin disease, but its macrolide structure places it outside the implicated tetracycline class.",
+        "Topical metronidazole may fit the treatment indication, yet it does not produce the characteristic retinoid and tetracycline combination."
+      ],
+      "id": "derm-20261230-cases-3-07",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=professional&setid=6af396c2-af3e-436d-ba9a-583637495910 | Concept scope: Free Deep Decode (2018-2026 INICET NEET PG PYQs) Part-1.pdf p. 669 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Eight weeks after starting a systemic psoriasis drug, a patient develops fissured lips, diffuse hair shedding and a marked rise in fasting triglycerides. Creatinine and blood counts remain stable. Which agent most coherently explains the whole pattern?",
+      "o": [
+        "Acitretin",
+        "Ciclosporin",
+        "Methotrexate",
+        "Apremilast"
+      ],
+      "a": 0,
+      "x": "Core concept: The combination of mucocutaneous dryness and dyslipidaemia suggests systemic retinoid exposure.\nMechanism: Retinoids modify epithelial differentiation and can alter lipid metabolism. Cheilitis and dry skin commonly accompany systemic exposure, while hair shedding and increased circulating triglycerides can occur during the same treatment course.\nWhy correct: Acitretin explains the simultaneous lip changes, alopecia and laboratory abnormality without requiring separate renal or marrow toxicity.\nHigh-yield: Evaluation of systemic retinoid therapy includes lipid and liver assessment. A substantial triglyceride rise deserves clinical attention even if plaques are improving.\nExam trap: Hair shedding overlaps several therapies and cannot identify the drug by itself.\nRevision takeaway: Dry lips plus increased triglycerides favour an oral retinoid.",
+      "w": [
+        "Ciclosporin can affect lipids, but hypertension, impaired renal function and increased hair growth are more characteristic companion findings.",
+        "Methotrexate may cause hair loss and oral ulceration, but marked hypertriglyceridaemia with dry fissured lips fits retinoids better.",
+        "Apremilast more commonly causes gastrointestinal symptoms and weight loss, which do not explain the combined epithelial and lipid findings."
+      ],
+      "id": "derm-20261230-cases-3-08",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/acitretin | Concept scope: Free Deep Decode (2018-2026 INICET NEET PG PYQs) Part-1.pdf p. 669 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "After starting a psoriasis biologic, an adult develops recurrent oral candidiasis despite normal neutrophil counts. The antibody binds a soluble cytokine directly, sparing its receptor and IL-17F homodimers. Which agent fits best?",
+      "o": [
+        "Brodalumab",
+        "Secukinumab",
+        "Bimekizumab",
+        "Ustekinumab"
+      ],
+      "a": 1,
+      "x": "Core concept: The precise target distinguishes different inhibitors within the IL-17 pathway.\nMechanism: IL-17 signalling supports epithelial antifungal defence by stimulating protective mediators and recruitment of inflammatory cells. Reduced local defence can favour mucocutaneous Candida infection despite a normal circulating neutrophil count.\nWhy correct: Secukinumab directly neutralises IL-17A without directly blocking the receptor or neutralising IL-17F homodimers. This binding profile resolves the ambiguity between the candidate biologics.\nHigh-yield: Oral candidiasis supplies a pathway clue. The molecular binding information identifies the individual agent among these options.\nExam trap: Several drugs in this pathway share infection risks despite different targets.\nRevision takeaway: Separate selective IL-17A binding from receptor or dual blockade.",
+      "w": [
+        "Brodalumab binds the IL-17 receptor A subunit, so it conflicts with the statement that the receptor remains unbound.",
+        "Bimekizumab directly neutralises both IL-17A and IL-17F, making preservation of IL-17F homodimers inconsistent with its binding profile.",
+        "Ustekinumab targets the p40 subunit shared by IL-12 and IL-23, upstream of the specific pathway highlighted by these clues."
+      ],
+      "id": "derm-20261230-cases-3-09",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/interleukin-17-in-inflammatory-skin-disorders and https://dermnetnz.org/topics/bimekizumab | Concept scope: 8 Yr PYQs INI & NEET.pdf p. 3658 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient with longstanding bilateral oral lichenoid changes develops a single indurated ulcer on the lateral tongue that persists for six weeks despite improvement elsewhere. Which investigation directly addresses the most consequential new diagnostic concern?",
+      "o": [
+        "Repeat fungal smear from the contralateral cheek",
+        "Direct immunofluorescence from uninvolved buccal mucosa alone",
+        "Incisional biopsy of the ulcer margin including underlying tissue for histology",
+        "Patch testing to dental amalgam components"
+      ],
+      "a": 2,
+      "x": "Core concept: A changing focal lesion in chronic oral disease requires separate assessment.\nMechanism: Persistent inflammation can cause erosions, but oral lichen planus carries a small risk of malignant transformation. New focal induration raises concern for epithelial invasion into deeper tissues even when surrounding inflammatory lesions respond to treatment.\nWhy correct: Sampling viable epithelium at the lesion edge together with underlying tissue permits assessment of dysplasia and invasion at the concerning site.\nHigh-yield: The lateral tongue warrants careful examination. A persistent lump or ulcer should be evaluated even when a previous biopsy elsewhere established lichen planus.\nExam trap: A known inflammatory diagnosis can distract from an evolving focal malignancy.\nRevision takeaway: Persistent focal induration requires histological assessment of that lesion.",
+      "w": [
+        "A fungal smear might detect concomitant candidiasis, but sampling another site cannot assess invasion beneath the persistent tongue ulcer.",
+        "Immunofluorescence can help classify immune-mediated mucosal disease but cannot by itself determine whether abnormal epithelial cells invade underlying tissue.",
+        "Patch tests may help evaluate contact reactions to restorations, but they provide no architectural information about the suspicious ulcer."
+      ],
+      "id": "derm-20261230-cases-3-10",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/oral-lichen-planus | Concept scope: Free Deep Decode (2018-2026 INICET NEET PG PYQs) Part-1.pdf p. 782 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A person with biopsy-proven cutaneous lichen planus develops a slowly expanding alopecic patch. Where should the clinician sample to maximise detection of active follicular interface injury in suspected lichen planopilaris?",
+      "o": [
+        "Smooth central scar with no follicular openings",
+        "Normal scalp several centimetres beyond the lesion",
+        "The completely hairless portion with the palest surface",
+        "Hair-bearing advancing margin with perifollicular redness and adherent scale"
+      ],
+      "a": 3,
+      "x": "Core concept: Biopsy yield in scarring alopecia depends on finding inflamed follicles still present.\nMechanism: Lichenoid inflammation targets the upper follicular epithelium. As follicles are destroyed and replaced by scar, the original inflammatory pattern can disappear, leaving several causes of end-stage alopecia histologically difficult to separate.\nWhy correct: The active hair-bearing margin provides both residual target structures and visible evidence of ongoing inflammation. Perifollicular erythema and scale guide site selection.\nHigh-yield: Trichoscopy can reveal inflammation around remaining shafts and help map suitable sampling sites before biopsy.\nExam trap: The most dramatic visible baldness can represent the least informative stage of disease.\nRevision takeaway: Sample active perifollicular change where hairs are still present.",
+      "w": [
+        "A central scar may document permanent follicular loss but can lack the inflammatory infiltrate needed to establish its cause.",
+        "Clinically normal distant scalp may retain intact follicles without demonstrating the active interface changes responsible for the expanding patch.",
+        "The palest hairless area often represents advanced fibrosis, so choosing it risks recovering little beyond nonspecific scar tissue."
+      ],
+      "id": "derm-20261230-cases-3-11",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/lichen-planopilaris | Concept scope: 8 Yr PYQs INI & NEET.pdf p. 3675 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient taking a recently introduced medicine develops a widespread itchy eruption of oval plaques with inner trailing scale. No solitary precursor plaque was noticed. Which biopsy feature most strongly tips the differential toward a pityriasis rosea-like drug eruption over conventional pityriasis rosea?",
+      "o": [
+        "Conspicuous eosinophils in the inflammatory infiltrate",
+        "Mild focal epidermal spongiosis",
+        "Small foci of parakeratosis",
+        "A sparse superficial perivascular lymphocytic infiltrate"
+      ],
+      "a": 0,
+      "x": "Core concept: Some medication eruptions reproduce the morphology of pityriasis rosea.\nMechanism: A drug-associated inflammatory response can recruit eosinophils into affected skin. Ordinary pityriasis rosea often has a nonspecific subacute dermatitis pattern, so several common epidermal findings offer limited discrimination between the possibilities.\nWhy correct: Prominent tissue eosinophils add support to the new exposure history. Neither that finding nor absence of a herald patch proves medication causality independently.\nHigh-yield: Review the timing of all medicines and evaluate other plausible causes before assigning a culprit drug.\nExam trap: A missed herald patch can occur in ordinary pityriasis rosea too.\nRevision takeaway: Combine tissue eosinophils with the medication timeline and clinical pattern.",
+      "w": [
+        "Mild spongiosis describes intercellular epidermal oedema and can accompany conventional pityriasis rosea as well as medication eruptions.",
+        "Focal retention of nuclei in surface scale is compatible with ordinary pityriasis rosea and does not specifically implicate medication.",
+        "Superficial lymphocytes around vessels occur in numerous inflammatory eruptions and provide little help distinguishing these two clinical possibilities."
+      ],
+      "id": "derm-20261230-cases-3-12",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/pityriasis-rosea | Concept scope: 8 Yr PYQs INI & NEET.pdf p. 3727 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A woman develops gradually extending grey-brown macules on the neck and temples without preceding palpable plaques. Biopsy shows subtle basal vacuolar change and numerous pigment-laden macrophages in the superficial dermis. Which process best explains the persistent slate hue of lichen planus pigmentosus?",
+      "o": [
+        "Increased epidermal melanin confined to intact basal keratinocytes",
+        "Melanin leakage after interface injury with dermal uptake by macrophages",
+        "Proliferation of dendritic melanocytes throughout the deeper reticular dermis",
+        "Repeated dermal haemorrhage with macrophage accumulation of iron"
+      ],
+      "a": 1,
+      "x": "Core concept: Pigment depth contributes to the colour of acquired macular hyperpigmentation.\nMechanism: Damage at the epidermal basal layer can release melanin into the papillary dermis. Local macrophages ingest the displaced pigment and become melanophages. Dermal pigment can look grey through the overlying skin and persist after inflammation subsides.\nWhy correct: Basal vacuolar injury alongside superficial melanophages directly supports pigment incontinence, even without a remembered phase of raised violaceous lesions.\nHigh-yield: Lichen planus pigmentosus often involves the face and neck. Related acquired pigmentary disorders may have overlapping histology.\nExam trap: A pigmented dermal cell is not necessarily a pigment-producing melanocyte.\nRevision takeaway: Basal damage releases pigment that superficial dermal macrophages retain.",
+      "w": [
+        "Purely epidermal hypermelanosis would not explain the numerous superficial pigment-containing macrophages accompanying basal damage in this biopsy.",
+        "Dermal melanocytosis involves pigment-producing melanocytes within the dermis, whereas this biopsy identifies macrophages containing pigment released after injury.",
+        "Iron accumulation can follow blood leakage, but the described interface injury and melanophages support melanin displacement instead of recurrent bleeding."
+      ],
+      "id": "derm-20261230-cases-3-13",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/lichen-planus | Concept scope: 8 Yr PYQs INI & NEET.pdf p. 3675 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A biopsy from the edge of a sterile pustule shows neutrophils filling spaces between attenuated keratinocytes in the spinous layer, with residual epidermal strands forming a mesh. Which microscopic structure is being described?",
+      "o": [
+        "Pautrier microabscess",
+        "Munro microabscess",
+        "Spongiform pustule of Kogoj",
+        "Civatte body"
+      ],
+      "a": 2,
+      "x": "Core concept: The level and cellular composition of an epidermal collection identify the named structure.\nMechanism: Neutrophils infiltrating viable epidermis accumulate among damaged keratinocytes. Thin residual keratinocyte processes span the collection and create a sponge-like network in the stratum spinosum, characteristic of a spongiform pustule.\nWhy correct: A neutrophil-rich focus with this architecture in spinous epidermis fits Kogoj. Superficial cornified scale is not the sampled compartment.\nHigh-yield: Pustular psoriasis can show conspicuous spongiform collections. Different neutrophilic findings can coexist at separate levels of a single biopsy.\nExam trap: The term microabscess alone does not identify the cell type or anatomical layer.\nRevision takeaway: Spinous epidermis plus neutrophils in a mesh suggests Kogoj.",
+      "w": [
+        "Pautrier collections contain atypical lymphocytes within the epidermis in mycosis fungoides rather than neutrophils among thinned keratinocyte bridges.",
+        "Munro collections also contain neutrophils, but their defining site is the cornified layer above the viable spinous epidermis.",
+        "A Civatte body represents an individual apoptotic keratinocyte associated with interface injury, unlike this multicellular neutrophilic collection."
+      ],
+      "id": "derm-20261230-cases-3-14",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/dermatopathological-terminology | Concept scope: 8 Yr PYQs INI & NEET.pdf p. 3559 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "For years a patient has had exceptionally itchy verrucous plaques on both shins. A deep biopsy shows pronounced irregular epidermal thickening with a lichenoid infiltrate at the tips of rete ridges, wedge-shaped hypergranulosis and apoptotic basal cells. There is no invasive atypical proliferation. Which diagnosis is most likely?",
+      "o": [
+        "Lichen simplex chronicus",
+        "Verrucous carcinoma",
+        "Chronic plaque psoriasis",
+        "Hypertrophic lichen planus"
+      ],
+      "a": 3,
+      "x": "Core concept: Hypertrophic lichen planus can produce extremely thick pruritic pretibial plaques.\nMechanism: Chronic interface inflammation injures basal keratinocytes. Marked reactive epidermal overgrowth and repeated scratching may obscure the classic flat surface of lichen planus, creating a warty plaque that mimics a squamous proliferation.\nWhy correct: The combination of bilateral shin involvement, intense itch and a lichenoid basal injury pattern beneath thick epidermis supports the hypertrophic variant.\nHigh-yield: Clinical change such as new ulceration or rapid focal enlargement in a longstanding plaque deserves renewed assessment and sometimes repeat biopsy.\nExam trap: Pronounced epidermal hyperplasia is a reaction pattern and cannot establish carcinoma by itself.\nRevision takeaway: Seek interface injury beneath a verrucous pretibial plaque.",
+      "w": [
+        "Repeated rubbing explains thickening and itch, but a lichenoid infiltrate with apoptotic basal cells suggests a primary interface disorder.",
+        "Verrucous carcinoma can show little atypia, yet a deep pushing growth pattern would be expected instead of this bilateral lichenoid process.",
+        "Psoriasis typically shows regular epidermal thickening with parakeratosis and reduced granularity rather than wedge-shaped hypergranulosis with basal apoptosis."
+      ],
+      "id": "derm-20261230-cases-3-15",
+      "s": "Dermatology",
+      "t": "Papulosquamous disorders",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/lichen-planus | Concept scope: 8 Yr PYQs INI & NEET.pdf p. 3675 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Two summers after a temporary black tattoo caused blistering, a student develops swollen eyelids and eczematous ear margins one day after her first permanent dark hair dye. The scalp is relatively spared. Which allergen best links the exposures?",
+      "o": [
+        "p-Phenylenediamine",
+        "Ammonium persulfate",
+        "Glyceryl thioglycolate",
+        "Methylisothiazolinone"
+      ],
+      "a": 0,
+      "x": "Core concept: An apparently first hair dye reaction may reflect earlier sensitisation.\nMechanism: Black temporary tattoos may contain added aromatic dye that primes allergen-specific T cells. Re-exposure in an oxidative hair colour can then provoke brisk delayed inflammation, especially on thin eyelid skin and around the ears.\nWhy correct: The earlier tattoo reaction and subsequent delayed hairline eruption point to a shared dark dye intermediate, p-phenylenediamine.\nHigh-yield: A history of cosmetic exposure outside the salon can explain the otherwise puzzling short latency on first recognised use.\nExam trap: Scalp sparing does not exclude hair dye allergy. Look carefully at exposed margins and the face.\nRevision takeaway: Connect black temporary tattoos to later oxidative dye reactions.",
+      "w": [
+        "Persulfates are commonly associated with hair bleaching products and would not readily explain the earlier dark temporary tattoo reaction.",
+        "Glyceryl thioglycolate is a sensitiser associated with permanent waving solutions. A hair colouring history alone does not implicate a perm.",
+        "This preservative can cause cosmetic dermatitis, but the particular pairing of black tattoo and oxidative dye favours a shared dye chemical."
+      ],
+      "id": "derm-20261230-cases-4-01",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/allergy-to-paraphenylenediamine | Topic scope: 8 Yr PYQs INI & NEET PDF p. 3695 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A bricklayer with a relevant positive dichromate patch test changes to cement containing added ferrous sulfate. Hand dermatitis improves but burning still follows prolonged wet work. What was the main purpose of the additive?",
+      "o": [
+        "Reduce soluble chromium VI to chromium III",
+        "Neutralise calcium hydroxide in the entire mix",
+        "Oxidise chromium III to soluble chromate",
+        "Bind cobalt ions selectively in the cement"
+      ],
+      "a": 0,
+      "x": "Core concept: Cement can cause both allergic and direct irritant injury.\nMechanism: Ferrous iron acts as a reducing agent and converts soluble hexavalent chromium to less readily available trivalent chromium. This lowers exposure to the chromate species that efficiently penetrate skin and elicit contact allergy.\nWhy correct: Reduction addresses the allergen identified by the dichromate patch test while leaving important irritant properties of wet cement intact.\nHigh-yield: Wet cement remains strongly alkaline. Residual burning can therefore reflect barrier damage even after allergen exposure falls.\nExam trap: Do not infer that reduced chromate content makes unprotected wet cement contact safe or reverses established sensitisation.\nRevision takeaway: Lower soluble chromate exposure and still protect against alkali.",
+      "w": [
+        "Neutralising the entire mix would target alkalinity, whereas the additive is intended to decrease the availability of allergenic chromate.",
+        "Oxidation would favour the more readily penetrating hexavalent form, moving chromium chemistry in the opposite direction from the desired effect.",
+        "Cobalt can coexist as a cement allergen, but selective cobalt binding would not address the relevant positive dichromate reaction."
+      ],
+      "id": "derm-20261230-cases-4-02",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/chrome-allergy | Topic scope: 8 Yr PYQs INI & NEET PDF p. 3539 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Chronic hand eczema consistently worsens with hydrocortisone ointment. The plain ointment base tests negative. Which positive screening marker would most directly support allergy to a class A corticosteroid in the traditional structural classification?",
+      "o": [
+        "Tixocortol pivalate",
+        "Budesonide",
+        "Clobetasol propionate",
+        "Hydrocortisone butyrate"
+      ],
+      "a": 0,
+      "x": "Core concept: A topical anti-inflammatory drug can itself cause delayed contact allergy.\nMechanism: A sensitised patient can develop eczematous inflammation to the steroid molecule even while its pharmacological action partially suppresses visible inflammation. The net appearance may simply be a stubborn failure to improve.\nWhy correct: Tixocortol pivalate screens for the hydrocortisone group in the traditional classification. A negative vehicle test increases suspicion of the active ingredient.\nHigh-yield: Testing the actual preparation and separate components helps establish clinical relevance. Cross-reactions across groups may complicate future selection.\nExam trap: Similar drug names can obscure structural changes that alter the screening group, particularly esterification of hydrocortisone.\nRevision takeaway: For traditional class A screening, recall tixocortol pivalate.",
+      "w": [
+        "Budesonide is a useful general corticosteroid screening allergen associated with class B, with additional cross-reactions particularly involving class D2.",
+        "Clobetasol propionate serves as a marker for the D1 group, which is structurally distinct from the hydrocortisone group being tested.",
+        "Hydrocortisone butyrate belongs to D2 despite the familiar first word. It is a separate marker and can cross-react with class A."
+      ],
+      "id": "derm-20261230-cases-4-03",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/allergy-to-topical-corticosteroid | Topic scope: 8 Yr PYQs INI & NEET PDF p. 3552 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A theatre nurse switches from latex to nitrile gloves. Itchy plaques still arise the next day and stop abruptly at the cuffs. Latex-specific IgE is negative. Which evaluation most directly tests a shared manufacturing exposure?",
+      "o": [
+        "Patch testing with a rubber accelerator series",
+        "Repeat latex-specific IgE during an active flare",
+        "Skin prick testing with natural latex proteins",
+        "Photopatch testing with the glove material"
+      ],
+      "a": 0,
+      "x": "Core concept: Both natural and synthetic rubber products may contain processing chemicals.\nMechanism: Accelerators used during rubber manufacture can remain in finished gloves. In a sensitised worker, repeated contact triggers delayed T-cell inflammation across the covered skin, even after natural rubber proteins are removed from the exposure.\nWhy correct: A rubber series including thiurams and carbamates targets the shared chemical exposure suggested by persistent glove-shaped eczema.\nHigh-yield: A relevant positive result can guide selection of accelerator-free gloves appropriate for the workplace. Wet work and occlusion may contribute irritant disease as well.\nExam trap: A latex-free label only addresses part of the exposure history. It cannot establish that accelerators are absent.\nRevision takeaway: Delayed glove eczema across materials warrants accelerator assessment.",
+      "w": [
+        "Measuring latex-specific IgE again assesses immediate protein allergy and misses delayed sensitisation to chemicals left in both glove materials.",
+        "A prick test evaluates immediate responses to latex proteins. The next-day plaques under synthetic gloves suggest a different immune mechanism.",
+        "Photopatch testing investigates light-dependent reactions. The rash follows skin covered by an opaque glove, without a light exposure pattern."
+      ],
+      "id": "derm-20261230-cases-4-04",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/allergy-to-rubber-accelerators | Topic scope: 8 Yr PYQs INI & NEET PDF p. 3552 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Four patch test sites are examined after adhesive removal. Which evolution most strongly favours a genuine allergic reaction in a patient with suspected cosmetic dermatitis?",
+      "o": [
+        "Uniform redness at removal fading within twenty minutes",
+        "A sharply glazed patch at removal that rapidly subsides",
+        "Infiltrated erythema at 48 hours progressing to papulovesicles at 96 hours",
+        "Transient whealing within minutes with normal skin on days two and four"
+      ],
+      "a": 2,
+      "x": "Core concept: Patch test interpretation depends on morphology and serial readings.\nMechanism: A delayed cellular response can continue to develop after removal of the test chamber. Recruitment of inflammatory cells produces palpable infiltration, papules and sometimes small vesicles at the allergen site.\nWhy correct: Progression from an infiltrated patch to papulovesicles over subsequent days is a classic crescendo pattern supporting allergic sensitisation.\nHigh-yield: The clinician must still match any positive test to a current or past exposure. Sensitisation alone cannot identify the cause of every rash.\nExam trap: Early redness can reflect tape pressure or irritation. A single immediate reading misses the evolution of delayed reactions.\nRevision takeaway: Read the changing texture and timing together before assigning relevance.",
+      "w": [
+        "Fleeting uniform redness immediately after removing an adhesive chamber is compatible with pressure effects and lacks persistent eczematous inflammation.",
+        "A sharply shiny or glazed area that quickly fades is more typical of irritation, particularly without progressive papules or infiltration.",
+        "A brief wheal suggests an immediate urticarial response. Normal delayed readings do not support a sustained eczematous patch reaction."
+      ],
+      "id": "derm-20261230-cases-4-05",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/patch-tests | Topic scope: 8 Yr PYQs INI & NEET PDF p. 3552 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A food handler develops stinging fissures after starting frequent hand washing. Several coworkers have similar symptoms. Patch tests are unrevealing. Which process best explains a threshold effect as the number of washes per shift increases?",
+      "o": [
+        "Expansion of hapten-specific memory lymphocytes after sensitisation",
+        "Cumulative lipid removal with inadequate barrier recovery",
+        "Immediate cross-linking of allergen-specific IgE on mast cells",
+        "Deposition of circulating immune complexes in superficial vessels"
+      ],
+      "a": 1,
+      "x": "Core concept: Repeated mild irritants can collectively exceed the repair capacity of skin.\nMechanism: Water, detergents and friction remove protective lipids and disrupt the stratum corneum. Short intervals between exposures leave insufficient time for repair, increasing permeability and provoking innate inflammatory signalling.\nWhy correct: The exposure gradient across shifts and similar complaints among coworkers favour cumulative irritant dermatitis. Burning and fissuring fit direct barrier injury.\nHigh-yield: Atopic skin may have a lower tolerance for wet work. Allergic contact dermatitis can coexist and should be reconsidered when avoidance fails.\nExam trap: Negative patch tests alone cannot prove irritation because relevant allergens may have been omitted from the series.\nRevision takeaway: Compare cumulative exposure with the time available for barrier repair.",
+      "w": [
+        "Hapten-specific memory supports allergic contact dermatitis. The dose pattern across several workers favours a common cumulative irritant exposure here.",
+        "IgE-mediated contact urticaria would more typically produce immediate itching and transient wheals with exposure rather than progressively fissured hands.",
+        "Small-vessel immune complex injury tends to produce palpable purpura, which is quite different from a wet-work pattern of fissures."
+      ],
+      "id": "derm-20261230-cases-4-06",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/irritant-contact-dermatitis | Topic scope: 8 Yr PYQs INI & NEET PDF p. 3539 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A baker develops itchy wheals on the wrists within five minutes of handling flour paste. Lesions vanish during the lunch break without scale. Delayed patch readings are negative. Which pairing best evaluates the suspected immunological reaction?",
+      "o": [
+        "Allergic contact dermatitis and a late patch reading",
+        "Photoallergic dermatitis and a paired UVA patch test",
+        "Cumulative irritant dermatitis and a serum total IgE level",
+        "Immediate contact urticaria and supervised skin prick testing"
+      ],
+      "a": 3,
+      "x": "Core concept: Immediate contact reactions and delayed eczema require different tests.\nMechanism: In immunological contact urticaria an allergenic protein can cross-link specific IgE bound to mast cells. Rapid mediator release causes local itch, vasodilation and transient dermal oedema at exposed sites.\nWhy correct: The wheal appears promptly after flour contact and clears within hours. Specialist-supervised prick testing can assess immediate sensitisation when considered safe.\nHigh-yield: A targeted serum specific IgE assay may also help. Exposure history remains essential because a positive sensitisation test needs clinical correlation.\nExam trap: A negative conventional patch test gives little information about immediate responses. Provocation can carry systemic risk and requires appropriate supervision.\nRevision takeaway: Transient contact wheals point toward immediate allergy assessment.",
+      "w": [
+        "A late patch reading can reveal delayed contact allergy, but the rapid disappearance without eczematous change argues against that mechanism.",
+        "Photopatch testing requires a plausible link to ultraviolet exposure. The rapid response occurs specifically during handling of flour paste indoors.",
+        "Total IgE is nonspecific and cannot establish cumulative irritant dermatitis, which more often produces persistent burning, dryness and fissuring."
+      ],
+      "id": "derm-20261230-cases-4-07",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/contact-urticaria | Topic scope: Free Deep Decode Part 1 PDF p. 696 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "An untreated weeping venous dermatitis flare is followed by intensely itchy symmetric papulovesicles on both forearms and the trunk. There are no new medicines or topical products. A distant biopsy shows spongiosis. What best connects these findings?",
+      "o": [
+        "Direct extension of bacterial cellulitis",
+        "Disseminated secondary eczema",
+        "A generalised fixed drug eruption",
+        "Dermatitis herpetiformis"
+      ],
+      "a": 1,
+      "x": "Core concept: An intensely inflamed local eruption can trigger eczema at remote sites.\nMechanism: An immune response to material associated with the primary focus is thought to drive distant inflammation, although the precise pathway remains uncertain. The secondary eruption can be strikingly symmetric and intensely itchy.\nWhy correct: The sequence of lower-leg inflammation followed by remote spongiotic lesions fits autoeczematisation, also called an id reaction. The distant lesions need no direct contact with leg exudate.\nHigh-yield: Examine the legs even when widespread itching dominates the consultation. Addressing the original inflammatory focus is important for sustained improvement.\nExam trap: A spongiotic biopsy supports an eczematous pattern but cannot independently establish the trigger. The clinical timeline supplies that link.\nRevision takeaway: Find the local inflammatory focus behind sudden widespread eczema.",
+      "w": [
+        "Cellulitis generally causes tender spreading warmth and erythema contiguous with infection. It poorly explains symmetric distant itchy spongiotic vesicles.",
+        "Fixed drug eruption usually leaves sharply outlined recurrent sites following medication exposure. Neither the distribution nor the exposure history supports it.",
+        "Dermatitis herpetiformis often affects extensor sites with grouped excoriated vesicles. Neutrophilic papillary changes and granular IgA would support that alternative."
+      ],
+      "id": "derm-20261230-cases-4-08",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/disseminated-secondary-eczema | Topic scope: 8 Yr PYQs INI & NEET PDF p. 4741 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A patient with chronic ankle dermatitis develops a bound-down painful indurated gaiter area. The lower calf narrows above each ankle while the upper calf remains broad. Which tissue change explains the silhouette?",
+      "o": [
+        "Isolated epidermal thickening from scratching",
+        "Superficial dermal deposition of iron alone",
+        "Fibrosing inflammation of subcutaneous fat",
+        "Transient fluid accumulation within epidermal intercellular spaces"
+      ],
+      "a": 2,
+      "x": "Core concept: Chronic venous hypertension can remodel tissue beneath the visible eczema.\nMechanism: Persistent microvascular leakage and inflammation in the lower leg can injure subcutaneous fat. Over time the inflammatory panniculitis progresses to fibrosis, tethering the skin and constricting the distal calf.\nWhy correct: The indurated narrowing beneath a broader calf produces the inverted champagne bottle appearance of chronic lipodermatosclerosis. Fibrosis explains the change in contour and texture.\nHigh-yield: Associated venous disease may also produce oedema, brown pigmentation and ulceration. These findings represent different consequences of longstanding venous hypertension.\nExam trap: A prominent colour change can draw attention away from the depth of disease. Palpable binding indicates involvement beyond the epidermis.\nRevision takeaway: A woody narrow gaiter region suggests subcutaneous venous fibrosis.",
+      "w": [
+        "Repeated scratching produces lichenification with exaggerated skin markings. Epidermal thickening alone does not account for deep tethering and calf narrowing.",
+        "Haemosiderin contributes to brown discolouration after red cell leakage. Pigment alone cannot contract the distal calf into this characteristic shape.",
+        "Intercellular epidermal oedema produces spongiosis and sometimes vesicles in acute eczema. It cannot explain chronic woody subcutaneous induration."
+      ],
+      "id": "derm-20261230-cases-4-09",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/venous-eczema | Topic scope: 8 Yr PYQs INI & NEET PDF p. 4741 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A preschooler with flexural eczema develops vesicles clustering in old eczema sites during a nursery outbreak of hand, foot and mouth disease. Oral ulcers and sole lesions are present. HSV PCR is negative. Which result best confirms the suspected viral cause?",
+      "o": [
+        "Elevated serum total IgE with peripheral eosinophilia",
+        "Staphylococcus aureus isolated from a dry eczematous patch",
+        "Enterovirus RNA detected by RT-PCR from blister fluid",
+        "Positive serum IgG against herpes simplex virus"
+      ],
+      "a": 2,
+      "x": "Core concept: Enteroviral eruptions can preferentially involve previously damaged skin.\nMechanism: In eczema coxsackium, commonly associated with coxsackievirus A6 or A16, vesicles and erosions develop over areas of barrier dysfunction. Acral lesions and oral ulceration can reveal the underlying enteroviral syndrome.\nWhy correct: Detecting enteroviral RNA in a fresh lesion directly links the clinical eruption to the suspected infection. The nursery cluster further strengthens that interpretation.\nHigh-yield: Throat specimens or stool may also support the diagnosis. Some children develop nail shedding several weeks after the acute illness.\nExam trap: The distribution over eczema can resemble eczema herpeticum, which warrants urgent assessment when suspected. A background antibody result cannot identify the active lesion.\nRevision takeaway: Combine acral and oral clues with lesion-based enterovirus testing.",
+      "w": [
+        "Raised IgE and eosinophilia may accompany the child's underlying atopic tendency and do not establish the cause of new vesicles.",
+        "Atopic skin frequently carries staphylococci. Growth from a separate dry area does not explain a nursery outbreak with oral and sole lesions.",
+        "Serum IgG usually reflects past exposure and does not establish active herpes infection in the current crop of skin lesions."
+      ],
+      "id": "derm-20261230-cases-4-10",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/eczema-coxsackium | Topic scope: 8 Yr PYQs INI & NEET PDF p. 3614 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "An older man develops itchy polygonal superficial fissures separated by islands of dry skin on both shins after moving to a heated room and taking long hot showers. There is no oedema or varicosity. Which diagnosis best explains this pattern?",
+      "o": [
+        "Discoid eczema",
+        "Venous eczema",
+        "Ichthyosis vulgaris",
+        "Asteatotic eczema"
+      ],
+      "a": 3,
+      "x": "Core concept: Loss of surface water and lipids can produce a distinctive fissured eczema.\nMechanism: Dry heated air increases evaporative stress while frequent hot washing removes protective surface lipids. In older skin the resulting xerosis can progress to inflammation and fine intersecting cracks in the stratum corneum.\nWhy correct: New bilateral crazy-paving fissures on dry shins after an environmental change strongly suggest eczema craquelé, another name for asteatotic eczema.\nHigh-yield: The legs are a common site, although the trunk and upper limbs can also be affected. A history of bathing and indoor humidity is informative.\nExam trap: Lower-leg location alone is insufficient to infer venous disease. Look for accompanying oedema, pigmentation and other signs of chronic venous hypertension.\nRevision takeaway: Acquired dry riverbed fissures after excessive drying suggest asteatotic eczema.",
+      "w": [
+        "Discoid eczema can accompany xerosis but usually forms discrete round or oval inflammatory plaques rather than a network of superficial cracks.",
+        "Venous dermatitis often involves the ankle region and accompanies swelling or other stasis changes, which are absent in this exposure-linked eruption.",
+        "Ichthyosis vulgaris usually begins much earlier in life and causes persistent fine extensor scaling rather than this newly acquired fissured eczema."
+      ],
+      "id": "derm-20261230-cases-4-11",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/eczema-craquele | Topic scope: 8 Yr PYQs INI & NEET PDF p. 3577 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Several months after apparent recovery from a prolonged anticonvulsant reaction with facial swelling, eosinophilia and hepatitis, a patient develops cold intolerance and constipation. Which investigation most directly addresses a recognised late immune complication?",
+      "o": [
+        "TSH and free thyroxine",
+        "Serum tryptase during a symptom-free interval",
+        "Quantitative C1 inhibitor and C4",
+        "Repeat serum anticonvulsant concentration"
+      ],
+      "a": 0,
+      "x": "Core concept: Drug hypersensitivity syndrome can have consequences after the rash resolves.\nMechanism: The delayed systemic drug reaction known as DRESS involves marked immune dysregulation. Autoimmune disorders, including thyroiditis, can emerge during convalescence even after the culprit medication has been withdrawn and the initial organ injury has settled.\nWhy correct: New cold intolerance and constipation suggest thyroid hypofunction. TSH together with free thyroxine assesses the suspected endocrine consequence directly.\nHigh-yield: A normal skin examination during follow-up does not exclude evolving organ disease. New symptoms should be interpreted in light of the prior systemic reaction.\nExam trap: Distinguish delayed autoimmune sequelae from immediate mediator release and from persistence of the original drug in the bloodstream.\nRevision takeaway: After DRESS, delayed hypothyroid symptoms deserve thyroid function assessment.",
+      "w": [
+        "Baseline tryptase may help evaluate mast cell disorders but would not establish thyroid dysfunction behind this delayed symptom pattern.",
+        "Complement and C1 inhibitor testing addresses selected recurrent angioedema syndromes. The original swelling was part of a systemic drug eruption.",
+        "A concentration months after withdrawal does not evaluate the endocrine consequences of persistent immune dysregulation following the acute episode."
+      ],
+      "id": "derm-20261230-cases-4-12",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/drug-hypersensitivity-syndrome | Topic scope: Free Deep Decode Part 1 PDF p. 634 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "Two days after an antibiotic is introduced, a patient develops fever and hundreds of pinhead nonfollicular pustules beginning in the axillae. Which histological pattern best fits this rapid drug eruption?",
+      "o": [
+        "Suprabasal acantholysis with an intact basal row",
+        "Full-thickness epidermal necrosis with sparse inflammation",
+        "Subcorneal neutrophilic pustules with papillary oedema and scattered eosinophils",
+        "Follicular infundibula distended by neutrophils and keratin"
+      ],
+      "a": 2,
+      "x": "Core concept: Pustule location and the surrounding inflammatory pattern refine the diagnosis.\nMechanism: In acute generalised exanthematous pustulosis, drug-responsive immune cells promote neutrophil recruitment into superficial epidermis. Sterile pustules develop outside follicles and may spread quickly from flexural sites over erythematous skin.\nWhy correct: Superficial pustules with papillary oedema and eosinophils support this drug reaction in the setting of abrupt onset after antibiotic exposure. No single feature is completely specific.\nHigh-yield: Pustular psoriasis can also produce epidermal neutrophil collections. Medication timing, previous episodes and the background epidermal architecture help distinguish the two.\nExam trap: A pustule is a morphological observation. Its contents do not by themselves establish bacterial infection or follicular involvement.\nRevision takeaway: Rapid flexural nonfollicular pustulosis suggests superficial neutrophilic drug inflammation.",
+      "w": [
+        "Suprabasal loss of keratinocyte cohesion suggests pemphigus vulgaris, which more often presents with fragile blisters and painful erosions.",
+        "Confluent epidermal necrosis favours epidermal necrolysis when accompanied by painful skin detachment and mucosal injury instead of superficial pustules.",
+        "A follicle-centred infiltrate would support folliculitis, whereas the stem specifically localises the small pustules outside follicular openings."
+      ],
+      "id": "derm-20261230-cases-4-13",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/acute-generalised-exanthematous-pustulosis | Topic scope: Free Deep Decode Part 1 PDF p. 634 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A solitary round dusky plaque recurs on the left thigh after an intermittent analgesic and leaves a brown mark. After healing, a specialist considers patch testing with the suspected drug. Which approach offers the best chance of a relevant positive response?",
+      "o": [
+        "Test only previously unaffected upper back skin",
+        "Use an immediate prick test at a distant site",
+        "Test the healed residual patch with an appropriate drug preparation",
+        "Use a UVA-irradiated duplicate panel on normal forearm skin"
+      ],
+      "a": 2,
+      "x": "Core concept: Fixed drug reactions can retain a local immunological memory after healing.\nMechanism: Drug-reactive resident memory lymphocytes remain concentrated in previously affected epidermis. Local re-exposure can reactivate this population, explaining the striking recurrence at exactly the same site and the potential usefulness of lesional testing.\nWhy correct: Testing the healed site can reveal reactivity that uninvolved skin fails to show. Selection of a suitable drug preparation and specialist interpretation are essential.\nHigh-yield: Sensitivity varies considerably between drugs. A negative result cannot safely exclude the suspected culprit and should be considered alongside a detailed exposure timeline.\nExam trap: The upper back is convenient for routine contact allergy panels but may lack the relevant local memory in this setting.\nRevision takeaway: For suspected fixed drug eruption, remember the healed lesion itself.",
+      "w": [
+        "Routine unaffected back skin is practical for standard contact testing but may give a negative result despite genuine site-specific drug reactivity.",
+        "Immediate skin prick testing mainly explores a different immune pathway and does not exploit the local epidermal memory of this eruption.",
+        "Paired irradiated testing investigates reactions requiring light exposure. Recurrence on the same thigh after medication alone offers no such clue."
+      ],
+      "id": "derm-20261230-cases-4-14",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/fixed-drug-eruption | Topic scope: 8 Yr PYQs INI & NEET PDF p. 3526 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A child develops fever, migratory itchy wheals that fade with bruise-like colour, and symmetrical knee and hand pain eight days after cefaclor. Urinalysis and complement levels are normal. Which diagnosis best integrates the findings?",
+      "o": [
+        "Serum sickness-like reaction",
+        "Classic immune complex serum sickness",
+        "IgA vasculitis",
+        "Uncomplicated acute urticaria"
+      ],
+      "a": 0,
+      "x": "Core concept: A delayed antibiotic reaction may combine urticarial lesions with prominent joint symptoms.\nMechanism: Serum sickness-like reactions resemble classic serum sickness clinically, but circulating immune complexes and complement consumption are generally absent. Cefaclor is a recognised trigger in children and the mechanism is incompletely defined.\nWhy correct: The exposure interval, shifting pruritic lesions and symmetric arthralgia favour a serum sickness-like reaction. Preserved complement and absence of renal findings add support without independently proving the diagnosis.\nHigh-yield: Determine whether individual lesions migrate or persist. Bruise-like residual colour can follow the initial wheals and may distract from their transient nature.\nExam trap: Normal urinalysis alone cannot exclude early vasculitis. Interpret it with lesion behaviour, distribution and systemic features.\nRevision takeaway: Cefaclor followed by shifting wheals and arthralgia suggests serum sickness-like illness.",
+      "w": [
+        "Classic serum sickness can share fever and joint pain but immune complex formation with complement consumption would be more characteristic.",
+        "IgA vasculitis commonly causes persistent dependent palpable purpura with joint symptoms. Migratory itchy wheals after cefaclor favour another diagnosis.",
+        "Ordinary acute urticaria explains the wheals but does not adequately account for the linked febrile illness with prominent symmetric joint pains."
+      ],
+      "id": "derm-20261230-cases-4-15",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/serum-sickness-like-reaction | Topic scope: Free Deep Decode Part 1 PDF p. 634 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    },
+    {
+      "q": "A chronic leg ulcer is treated with a neomycin and hydrocortisone combination. The surrounding skin briefly improves, then develops spreading weeping eczema. Testing shows a delayed reaction to neomycin alone. Why was recognition initially difficult?",
+      "o": [
+        "The antibiotic induced immediate IgE tolerance to the ointment",
+        "The steroid chemically inactivated all neomycin in the product",
+        "The antibiotic permanently eliminated the responsible memory cells",
+        "The steroid partially suppressed the developing contact reaction"
+      ],
+      "a": 3,
+      "x": "Core concept: Combination topical preparations can obscure allergy to one of their ingredients.\nMechanism: Repeated antibiotic exposure on compromised skin can sensitise local immune cells. A concurrently applied corticosteroid suppresses visible inflammation, so an evolving delayed allergy may initially appear to be improving despite continued exposure.\nWhy correct: The isolated positive neomycin result and the later eczematous spread support contact allergy masked by hydrocortisone. Partial suppression explains the misleading early response.\nHigh-yield: Obtain the complete ingredient list when a treated dermatitis unexpectedly deteriorates. Testing individual ingredients can identify a culprit missed by reviewing the product name alone.\nExam trap: Persistent weeping around an ulcer does not automatically mean antibiotic failure from bacterial resistance. Reassess the morphology and distribution too.\nRevision takeaway: A combination cream can briefly hide allergy to its antibiotic.",
+      "w": [
+        "An immediate IgE process would more typically produce rapid whealing. It does not account for the delayed positive patch reaction here.",
+        "Complete chemical inactivation is inconsistent with ongoing allergen exposure and is unnecessary to explain the initial anti-inflammatory effect of hydrocortisone.",
+        "Neomycin targets susceptible bacteria and does not selectively erase sensitised T cells. The positive delayed test demonstrates persistent immune recognition."
+      ],
+      "id": "derm-20261230-cases-4-16",
+      "s": "Dermatology",
+      "t": "Eczema and drug eruptions",
+      "d": "Hard",
+      "e": [
+        "NEET PG",
+        "INI-CET"
+      ],
+      "question_type": "clinical_vignette",
+      "source_type": "original",
+      "source_reference": "Original practice case. https://dermnetnz.org/topics/allergy-to-neomycin | Topic scope: 8 Yr PYQs INI & NEET PDF p. 3552 | Clinical review pending.",
+      "rights_status": "original",
+      "permission_verified": true,
+      "author": "Practice Studio AI",
+      "medical_review_status": "pending",
+      "publication_status": "draft"
+    }
+  ],
+  "roasts": {
+    "derm-20261230-cases-1-01": "Same test randu thavana cheythaal second opinion aavilla, athu echo aanu. 🔊",
+    "derm-20261230-cases-1-02": "Old antibody screenshot vechu innathe attendance mark cheythallo. 📸",
+    "derm-20261230-cases-1-03": "VDRL-inu miss aakum ennu paranjappo nee athinu full attendance koduthu. 🤦",
+    "derm-20261230-cases-1-04": "Eye specialist report thannittum nee CSF-inte permission letter kaathirikkuaano? 👀",
+    "derm-20261230-cases-1-05": "Question-il matching venam ennu paranju, nee RPR-inu VDRL blind date set cheythu. 😂",
+    "derm-20261230-cases-1-06": "NAAT attendance edukkaan vannatha, nee athine antibiotic viva-kku iruthi. 😂",
+    "derm-20261230-cases-1-07": "Full body case vannappo nee urine sample-inu solo performance koduthu. 🎤",
+    "derm-20261230-cases-1-08": "Throat silent aayappo nee follow-up group-il ninnu remove cheythallo. 🤐",
+    "derm-20261230-cases-1-09": "DNA receipt kittiyappo nee shop ippolum open aanennu karuthi. 🧾",
+    "derm-20261230-cases-1-10": "Same surname Mycoplasma kandappo family motham suspect list-il aakkiyo? 🕵️",
+    "derm-20261230-cases-1-11": "Rectum location share cheythu, nee sample edukkan vere district-il poyi. 📍",
+    "derm-20261230-cases-1-12": "Fresh vesicle live aayi vannittum nee old antibody album thurannu. 📸",
+    "derm-20261230-cases-1-13": "Index 1.6 kandappo nee judgement ezhuthi, appeal court ippozhum open aanu. ⚖️",
+    "derm-20261230-cases-1-14": "Suspicious lesion front row-il irikkumbo nee attendance eduthathu back benchile wart-inu. 😂",
+    "derm-20261230-cases-1-15": "Desktop shortcut delete cheythittu full software uninstall aayi ennu vichaaricho? 💻",
+    "derm-20261230-cases-2-01": "Jaw angle kandappo V3 vilichalle? Aa plot cervical plexus nerathe vaangiyatha.",
+    "derm-20261230-cases-2-02": "Rand patch enni exam kazhinju. Nerve attendance edukkan aarum vannilla.",
+    "derm-20261230-cases-2-03": "Prescription edit cheyyan paranjappo calendar maattiya mathi. Pharmacy motham shuffle cheythallo.",
+    "derm-20261230-cases-2-04": "Urine orange aakkunna drugine skin painting contract koode elpichallo.",
+    "derm-20261230-cases-2-05": "ALT roof-il ethi, eosinophils koode vannu. Nee pazhaya plaque-inu fine adichu.",
+    "derm-20261230-cases-2-06": "Skin-il zero kandappol nerve-inte full case file recycle bin-il itto?",
+    "derm-20261230-cases-2-07": "Question-il urgent ennu paranjappo nee slow-motion treatment select cheythu. Director cut aano?",
+    "derm-20261230-cases-2-08": "Skin check pass aayi. Chest-inte supplementary paper nee kandille?",
+    "derm-20261230-cases-2-09": "Maximum chodichappo total eduthu. Calculator correct, department maari.",
+    "derm-20261230-cases-2-10": "Denominator-inu district muzhuvan venam. Nee OP ticket eduthavare maathram vilichu.",
+    "derm-20261230-cases-2-11": "Rand branch-um offline aanu. Nee oru branch-inte Wi-Fi maathram reset cheythu.",
+    "derm-20261230-cases-2-12": "Sandfly lead role-il undu. Nee casting list-il ninnu thanne cut cheythu.",
+    "derm-20261230-cases-2-13": "Mite checkout cheythu. Immune system review ezhuthunnathinu nee room veendum book cheythu.",
+    "derm-20261230-cases-2-14": "Anchu maasam praayamulla baby-kku adult syllabus vechu valuation nadathiyallo.",
+    "derm-20261230-cases-2-15": "Madurella-yum Actinomadura-yum rhyme cheythennu vechu prescription copy paste aakkalle.",
+    "derm-20261230-cases-3-01": "Nail bed ennu paranjappo matrix-ne koodi kidathiyo? Single room aanu, ponnu.",
+    "derm-20261230-cases-3-02": "Oru thumb maathram attendance ittu. Nee randu palms-inum leave sanction cheythu.",
+    "derm-20261230-cases-3-03": "Brake poyathaanu. Nee engine azhichu nokki. Mechanic bill aarkku kodukkum?",
+    "derm-20261230-cases-3-05": "Elbow-um knee-yum local trip poyi. Nee all-India tour book cheythallo.",
+    "derm-20261230-cases-3-06": "Plaque-inu ring light vare vechu. Ennittum focus vere evideyo poyi.",
+    "derm-20261230-cases-3-07": "Prescription-il randu perum undu. Nee interaction check cheythathu WhatsApp-il aano?",
+    "derm-20261230-cases-3-08": "Lips dry, triglycerides high, ennittum clue pora? Lab report paattu paadano?",
+    "derm-20261230-cases-3-09": "IL-17A maathram vilichu. Nee family package-il F-ineyum kootti.",
+    "derm-20261230-cases-3-10": "Tongue-il aanu clue. Opposite cheek-il enquiry committee vechittu enthu kittaan?",
+    "derm-20261230-cases-3-11": "Follicle interview cheyyan poyittu ellarum resign cheytha branch select cheythu.",
+    "derm-20261230-cases-3-12": "Eosinophils witness box-il vannu. Nee background crowd-inu mic koduthu.",
+    "derm-20261230-cases-3-13": "Melanin downstairs shift cheythu. Nee ippozhum upstairs doorbell adikkuvaano?",
+    "derm-20261230-cases-3-14": "Neutrophils correct building-il ethi. Lift button adichappo ninakku floor maari.",
+    "derm-20261230-cases-3-15": "Lichen planus gym-il poyi bulk cheythappo nee aale marannu.",
+    "derm-20261230-cases-4-01": "Black tattoo flashback thannittum nee interval kazhinju vere cinema kandu. 😂",
+    "derm-20261230-cases-4-02": "Cement mix cheyyan paranjilla, oxidation states enthina mix cheythe? 🧱",
+    "derm-20261230-cases-4-03": "Hydrocortisone surname nokki family tree undakkiyallo. Examiner adoption papers vare vechittundu. 😭",
+    "derm-20261230-cases-4-04": "Glove maatti, villain athe factoryil ninnu next shiftinum vannu. Nee latexine veendum arrest cheythu. 🧤",
+    "derm-20261230-cases-4-05": "Day four vare suspense undayirunnu. Nee trailer kandittu review ittu. 🍿",
+    "derm-20261230-cases-4-06": "Soap lipid ellam kondupoyi. Nee baki undayirunna clue koode kazhuki kalanju. 🫧",
+    "derm-20261230-cases-4-07": "Five minute whealinu four day appointment kodutho? Bakery appozhekkum branch thurakkum. 🥐",
+    "derm-20261230-cases-4-08": "Legil issue thudangi, forearm solidarity strike nadathi. Nee randinum separate FIR ittu. 😂",
+    "derm-20261230-cases-4-09": "Champagne bottle shape clue kitti. Nee labelinte colour mathram vayichu. 🍾",
+    "derm-20261230-cases-4-10": "Hand, foot, mouth moonnum attendance paranju. Nee absent aaya virusinu present koduthu. 😭",
+    "derm-20261230-cases-4-11": "Dry riverbed map thannittu nee vein vazhi boat odichu. 🚣",
+    "derm-20261230-cases-4-12": "Medicine course kazhinju months aayi. Nee ippozhum bloodil athinte location track cheyyuva. 📍",
+    "derm-20261230-cases-4-13": "Questionil nonfollicular ennu bold aakkanam alle? Nee oro pore-ilum vacancy nokki. 🔍",
+    "derm-20261230-cases-4-14": "Exact address thannittum patch test vere district-il deliver cheythallo. 📦",
+    "derm-20261230-cases-4-15": "Wheals maathram kandittu case close cheythu. Knee randum objection paranjathu kettilla? ⚖️",
+    "derm-20261230-cases-4-16": "Creamile oraal scene undakki, mattavan cover cheythu. Nee randinum clean chit koduthu. 🎭"
+  }
+}
