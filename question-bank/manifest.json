@@ -4,10 +4,60 @@
   "target_questions": 17700,
   "currently_embedded_legacy_questions": 87,
   "approved_remote_questions": 0,
-  "draft_candidates": 6509,
+  "draft_candidates": 6687,
   "subject_count": 19,
   "subject_shards": true,
   "batches": [
+    {
+      "batch_id": "draft-ent-uploaded-otology-batch-01-20261230",
+      "subject": "ENT",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-ent-uploaded-otology-batch-01-20261230.json",
+      "question_count": 22
+    },
+    {
+      "batch_id": "draft-ent-uploaded-otology-batch-02-20261230",
+      "subject": "ENT",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-ent-uploaded-otology-batch-02-20261230.json",
+      "question_count": 37
+    },
+    {
+      "batch_id": "draft-ent-uploaded-otology-batch-03-20261230",
+      "subject": "ENT",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-ent-uploaded-otology-batch-03-20261230.json",
+      "question_count": 40
+    },
+    {
+      "batch_id": "draft-ent-uploaded-otology-batch-04-20261230",
+      "subject": "ENT",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-ent-uploaded-otology-batch-04-20261230.json",
+      "question_count": 37
+    },
+    {
+      "batch_id": "draft-ent-uploaded-otology-batch-05-20261230",
+      "subject": "ENT",
+      "status": "draft",
+      "rights_status": "pending",
+      "permission_verified": false,
+      "medical_review_status": "pending",
+      "path": "question-bank/batches/draft-ent-uploaded-otology-batch-05-20261230.json",
+      "question_count": 42
+    },
     {
       "batch_id": "draft-ent-advanced-oncology-20261230",
       "subject": "ENT",
@@ -1650,7 +1700,7 @@
     "practice_pool": "May include original, AI-generated, licensed, open-license and public-domain questions with source labels and appropriate rights checks; unverified items must be clearly labelled.",
     "mock_pool": "Only questions with medical_review_status=approved, publication_status=published, permission_verified=true and documented original or licensed/open/public-domain rights are eligible."
   },
-  "unique_practice_questions": 6636,
+  "unique_practice_questions": 6814,
   "quarantined_batches": [
     {
       "path": "question-bank/batches/draft-multisubject-expansion-009.json",
