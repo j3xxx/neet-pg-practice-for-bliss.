@@ -1515,24 +1515,98 @@ function existingEnglishRoast(question){
  if(/[\u0d00-\u0d7f]/u.test(line)||/\b(?:aanu|aan|alla|aano|aanallo|aayirunnu|aayi|aayallo|alle|entha|enthina|enthu|eda|edi|mole|ponne|nee|nammal|namukk|ninte|nokku|nokki|nokkiyo|cheythu|cheythallo|cheyyaan|cheyyam|cheyyunnu|poyi|poyo|vannu|vannallo|kitti|kittum|undo|undu|illa|illallo|maathram|mathram|mathi|venam|venda|evide|evidunnu|ithu|ithentha|oru|aa|ee|pinne|vere|pole|pidichu|koduthu|kodukkam|kodukkano|kazhinju|ethiyallo|valare|kurachu|adutha)\b|-(?:inu|inte|il|ile|ne|um|ye|ode|kku)\b/i.test(line))return "";
  return line;
 }
+// V6: pair-aware feedback. Never promote a chapter joke, unreviewed imported
+// roast, or motivational fallback to a question-specific roast.
+const ANSWER_PAIR_ROASTS_V6=[
+ {subject:"ENT",stem:/pharyngitis|lemierre/i,right:/fusobacterium necrophorum/i,wrong:/staphylococcus aureus/i,en:["Staph aureus already has a full-time job causing infections. Stop giving it Fusobacterium's Lemierre syndrome shift.","Staph aureus tried to claim the jugular vein case, but Fusobacterium necrophorum has the classic post-pharyngitis paper trail."],ml:["Staph aureus-inu already full duty aanu. Lemierre syndrome-um athinte thalayil vekkaathe; Fusobacterium aanu ivide classic suspect."]},
+ {subject:"ENT",stem:/pharyngitis|lemierre/i,right:/fusobacterium necrophorum/i,wrong:/streptococcus pyogenes/i,en:["Strep pyogenes got the sore throat invitation. The jugular vein thrombosis and septic emboli are Fusobacterium necrophorum's classic calling card."],ml:["Sore throat kandappol Strep pyogenes vannu. Pakshe jugular thrombosis koodi vannappol Fusobacterium-ne vilikkanam!"]},
+ {subject:"ENT",stem:/pharyngitis|lemierre/i,right:/fusobacterium necrophorum/i,wrong:/mycoplasma pneumoniae/i,en:["Mycoplasma pneumoniae saw pulmonary nodules and tried to sneak into a jugular thrombophlebitis question. Fusobacterium necrophorum has the actual booking."],ml:["Lung nodules kandittu Mycoplasma vannu; jugular vein clue Fusobacterium necrophorum-inte address aanu!"]},
+];
+const ANSWER_ROAST_FORMS_V6={
+ en:[
+  (w,r)=>w+" submitted a very confident application for "+r+"'s job. The answer key rejected the transfer.",
+  (w,r)=>"The casting director picked "+w+" for a role written for "+r+". Wrong script.",
+  (w,r)=>w+" tried to gatecrash "+r+"'s viva. Even the examiner checked the guest list.",
+  (w,r)=>"Plot twist: "+w+" was the red herring. "+r+" had the actual evidence.",
+  (w,r)=>w+" brought a great CV to the wrong interview. The position belongs to "+r+".",
+  (w,r)=>"If the answer key had a lost-and-found, "+w+" would be waiting there. This one's "+r+".",
+  (w,r)=>w+" is auditioning for a sequel. The lead in this question is "+r+".",
+  (w,r)=>"The medical textbook did not authorize this crossover: "+w+" in "+r+"'s question.",
+  (w,r)=>w+" arrived with a press release; "+r+" arrived with the evidence.",
+  (w,r)=>"Nice try, "+w+". But the examiner has already stamped "+r+" on this case file.",
+  (w,r)=>w+" sent a connection request to this stem. "+r+" is the confirmed match.",
+  (w,r)=>w+" brought the wrong file to rounds. "+r+" is on today's answer sheet."
+ ],
+ ml:[
+  (w,r)=>w+"-inu ivide duty roster-il peru illa; "+r+" aanu shift-il. 😭",
+  (w,r)=>w+" full confidence-il vannu, pakshe examiner "+r+"-ine aanu vilichath.",
+  (w,r)=>w+" guest appearance aayirunnu; main role "+r+"-inu aanu. 😂",
+  (w,r)=>w+"-inte application vere department-il aanu. Ivide vacancy "+r+"-inu.",
+  (w,r)=>w+" case file eduthu vannu, pakshe "+r+"-inte peru aanu athil.",
+  (w,r)=>w+" audition-il vannu; script already "+r+"-inu koduthu kazhinju.",
+  (w,r)=>w+"-inu wrong address aayi poyi; "+r+" aanu ivide correct answer.",
+  (w,r)=>w+"-ine highlight cheythalum answer key "+r+"-ine maattilla. 😂"
+ ]
+};
+// Domain and clue-specific contrasts: no extra medical claims; both options
+// are drawn directly from the current question, never from another record.
+const ANSWER_CLUE_FORMS_V6=[
+ {pattern:/\b(?:gram stain|culture|agar|bacteri\w*|pathogen|organism|microbe)\b/i,en:(w,r)=>w+" tried to put its name on the lab report. The specimen in this question belongs with "+r+".",ml:(w,r)=>w+" lab report-il peru ezhuthaan vannu; clue "+r+"-ine aanu point cheyyunne."},
+ {pattern:/\b(?:nerve|muscle|artery|vein|foramen|plexus|innervat\w*)\b/i,en:(w,r)=>w+" took the wrong route through the anatomy atlas. The destination on this question is "+r+".",ml:(w,r)=>w+" atlas-il route maari poyi; stop "+r+" aanu."},
+ {pattern:/\b(?:calculate|percentage|ratio|value|how many|how much|mmhg|ml\/min)\b/i,en:(w,r)=>w+" somehow made it through the calculations without the answer key's permission. The result is "+r+".",ml:(w,r)=>w+" calculation-il shortcut eduthu; key-il "+r+" aanu."},
+ {pattern:/\b(?:drug|antagonist|agonist|medication|receptor|pharmac\w*)\b/i,en:(w,r)=>w+" volunteered for the prescription pad before reading the indication. The keyed option is "+r+".",ml:(w,r)=>w+" prescription pad-il kayari; questioninu "+r+" aanu match."},
+ {pattern:/\b(?:ct|mri|ultrasound|radiograph|imaging|x-ray|scan)\b/i,en:(w,r)=>w+" tried to photobomb the scan. The keyed finding is "+r+".",ml:(w,r)=>w+" scan-il photobomb cheythu; key "+r+" aanu."}
+];
+let answerRecentV6=null;
+function answerRecent(){
+ if(answerRecentV6===null){
+  try{const v=JSON.parse(localStorage.getItem(KEY+":answer-roast-recent-v6")||"[]");answerRecentV6=Array.isArray(v)?v.filter(x=>typeof x==="string").slice(-8):[];}catch(_){answerRecentV6=[];}
+ }
+ return answerRecentV6;
+}
+function rememberAnswerForm(id){
+ answerRecentV6=[...answerRecent(),id].slice(-8);
+ try{localStorage.setItem(KEY+":answer-roast-recent-v6",JSON.stringify(answerRecentV6));}catch(_){}
+}
+function roastOption(q,i){
+ const raw=q.o[i];
+ if(typeof raw!=="string"||!raw.trim())return "";
+ const value=raw.trim().replace(/\s+/g," ");
+ return value.length<=85?value:"Option "+String.fromCharCode(65+i)+" ("+Array.from(value).slice(0,78).join("")+"…)";
+}
 function selectQuestionReaction(mood,q,picked,chapter){
  if(!q||!Array.isArray(q.o)||!Number.isInteger(picked)||!Number.isInteger(q.a)||picked<0||q.a<0||picked>=q.o.length||q.a>=q.o.length)return "";
  if(picked===q.a)return takeUnseenReaction("study-feedback-"+mood,STUDY_REACTION_DECKS[mood]);
  const stem=String(q.q||"").replace(/[\u2018\u2019]/g,"'");
  const context=[stem,chapter,...q.o].join(" ");
- // Sensitive questions and low scores: only affectionate study banter, never mock the patient.
  const sensitive=/\b(?:suicid\w*|sexual assault|sexual offences?|rape|child abuse|self.harm|domestic violence|abuse|fatal|death|died|dying|stillbirth|miscarriage|perinatal loss|overdose|homicide|assault|trauma|terminal|malignancy|cancer|carcinoma|emergency|resuscitation|shock|haemorrhage|hemorrhage|severe distress)\b/i.test(context);
- const history="context-roast-v3";
- // Sensitive topics and low scores get encouragement instead of a roast.
- if(sensitive||mood==="rescue")return takeUnseenReaction(history,["One question at a time. The explanation is the next win.","Take your time with the clue; the next question is a fresh start.","This is a useful one to revisit.","A difficult question is a chance to learn something.","Read the rationale, then move on when you are ready.","A small detour. Keep going."]);
- const lang=ROAST_LANGUAGE_SCHEDULE_V5[roastLanguageCount()%ROAST_LANGUAGE_SCHEDULE_V5.length];
- const wrong=String(q.o[picked]||""),right=String(q.o[q.a]||"");
+ // Let the explanation speak for sensitive cases, not a joke or filler.
+ if(sensitive)return "";
+ const wrong=roastOption(q,picked),right=roastOption(q,q.a);
+ if(!wrong||!right||wrong===right)return "";
  const subject=String(q.s||"");
- const exact=PAIR_ROASTS_V3.flatMap((rule,i)=>rule.subject===subject&&rule.stem.test(stem)&&rule.wrong.test(wrong)&&(!rule.right||rule.right.test(right))?(ROAST_PAIR_TEXT_V5[i]?.[lang==="en"?0:1]||[]):[]);
- const topics=ROAST_TOPICS_V5.flatMap(([sub,pattern,en,ml])=>sub===subject&&pattern.test(stem)?(lang==="en"?en:ml):[]);
- const tailored=lang==="en"?existingEnglishRoast(q):"";
- const line=takeUnseenReaction(history,exact)||takeUnseenReaction(history,topics)||takeUnseenReaction(history,tailored?[tailored]:[])||takeUnseenReaction(history,subject==="ENT"?ROAST_ENT_CHAPTER_V5[chapter]?.[lang]||[]:[])||takeUnseenReaction(history,ROAST_SUBJECT_V5[subject]?.[lang]||[]);
- // Never substitute the other language or recycle a joke to satisfy the ratio.
+ const lang=ROAST_LANGUAGE_SCHEDULE_V5[roastLanguageCount()%ROAST_LANGUAGE_SCHEDULE_V5.length];
+ const history="context-roast-v3"; // retain seen history from the prior release
+ const negative=/\b(?:not|except|least|incorrect|false)\b/i.test(stem);
+ const originalWrong=q.o[picked],originalRight=q.o[q.a];
+ // Curated lines require the exact option pair. Negated stems only use the
+ // safe literal option contrast to avoid reversing a clinical assertion.
+ const exact=negative?[]:ANSWER_PAIR_ROASTS_V6.flatMap(rule=>rule.subject===subject&&rule.stem.test(stem)&&rule.wrong.test(originalWrong)&&rule.right.test(originalRight)?rule[lang]:[]);
+ const legacy=negative?[]:PAIR_ROASTS_V3.flatMap((rule,i)=>rule.subject===subject&&rule.stem.test(stem)&&rule.wrong.test(originalWrong)&&rule.right&&rule.right.test(originalRight)?(ROAST_PAIR_TEXT_V5[i]?.[lang==="en"?0:1]||[]).map(line=>line+" ("+wrong+" → "+right+")"):[]);
+ let line=takeUnseenReaction(history,exact)||takeUnseenReaction(history,legacy);
+ if(!line){
+  const forms=ANSWER_ROAST_FORMS_V6[lang].map((fn,i)=>({id:lang+":general:"+i,text:fn(wrong,right)}));
+  if(!negative)ANSWER_CLUE_FORMS_V6.forEach((rule,i)=>{if(rule.pattern.test(stem))forms.unshift({id:lang+":clue:"+i,text:rule[lang](wrong,right)});});
+  const recent=answerRecent();
+  // Prefer relevant clue forms when they are fresh. Otherwise rotate through
+  // unseen pair contrasts; never recycle an exhausted joke just to fill space.
+  const eligible=forms.filter(f=>!recent.includes(f.id));
+  const clue=eligible.filter(f=>f.id.includes(":clue:"));
+  line=takeUnseenReaction(history,clue.map(f=>f.text))||takeUnseenReaction(history,eligible.map(f=>f.text))||takeUnseenReaction(history,forms.map(f=>f.text));
+  if(line){const form=forms.find(f=>f.text===line);if(form)rememberAnswerForm(form.id);}
+ }
+ // Rescue mood now uses the same light, option-focused humor rather than
+ // personal criticism or an unrelated motivational quote.
  if(line)advanceRoastLanguage();
  return line;
 }
