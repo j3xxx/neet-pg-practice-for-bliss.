@@ -1246,175 +1246,8 @@ function takeUnseenReaction(category,lines){
  try{localStorage.setItem(key,JSON.stringify([...seen]));}catch(_){}
  return line;
 }
-// Contextual roast library: every joke requires a subject and literal stem clue.
- // Never use generic wrong-answer templates or repeat an exhausted joke.
-const CONTEXT_ROASTS_V3={
- "Anatomy":[
-  [/\bbrachial plexus\b/i,"Brachial plexus aanu ponne, KSRTC route map alla. Ee detour kandallo. 😭"],
-  [/\b(?:cubital fossa|femoral triangle|carotid triangle|posterior triangle)\b/i,"Oru triangle kandappol nammal nere Bermuda Triangle-il ethiyallo. 💀"],
-  [/\b(?:cranial nerve|oculomotor nerve|trochlear nerve|abducens nerve)\b/i,"Cranial nerves-inte attendance eduthappol absent aaya option-ne vilichallo, edi. 😂"],
-  [/\b(?:rotator cuff|supraspinatus|infraspinatus|teres minor)\b/i,"Rotator cuff question aayirunnu. Nammude answer full 360-degree detour adichu. 😭"]
- ],
- "Physiology":[
-  [/\b(?:homeostasis|negative feedback|positive feedback)\b/i,"Body homeostasis maintain cheyyunnundu, ee answer aanu balance thettichathu. 😂"],
-  [/\b(?:action potential|resting membrane potential|depolarization|depolarisation)\b/i,"Action potential trigger aayi; correct answer ethunnathinu munne nee discharge aayi. 😭"],
-  [/\b(?:oxygen dissociation|bohr effect|haldane effect|2,3.bpg)\b/i,"Oxygen curve shift cheythu, ponnu. Nammal answer key-ye thanne syllabus-inu purathekk shift cheythu. 💀"],
-  [/\b(?:glomerular filtration|gfr|proximal convoluted tubule|loop of henle)\b/i,"Nephron polum selective aanu. Nee distractor-ne reabsorb cheythallo. 😂"]
- ],
- "Biochemistry":[
-  [/\b(?:glycolysis|gluconeogenesis|krebs cycle|citric acid cycle)\b/i,"Metabolic pathway-il oru shortcut eduthatha... pinne Google Maps polum kai kazhuki. 😭"],
-  [/\b(?:enzyme kinetics|michaelis.menten|competitive inhibition|noncompetitive inhibition)\b/i,"Enzyme kinetics question-il distractor-inu affinity aayirunnu full. 💀"],
-  [/\b(?:urea cycle|ammonia metabolism)\b/i,"Urea cycle round adichu vannu; nammude option maathram vazhiyil irangi. 😂"],
-  [/\b(?:dna replication|transcription|translation|polymerase)\b/i,"DNA copy cheyyunna fidelity-yude pakuthi enkilum aa option-nu undaayirunnenkil. 😭"]
- ],
- "Pathology":[
-  [/\b(?:granuloma|granulomatous inflammation)\b/i,"Granuloma organise aayi. Ee answer-inte logic maathram meeting-il vannilla. 😂"],
-  [/\b(?:neoplasia|oncogene|tumor suppressor|tumour suppressor)\b/i,"Aa distractor uncontrolled proliferation nadathi ninte options ellam occupy cheythallo. 💀"],
-  [/\b(?:apoptosis|necrosis|cell injury)\b/i,"Ee distractor-ne eliminate cheyyenda samayam kazhinju ponne; nee athine protect cheythu. 😭"],
-  [/\b(?:histology|biopsy|histopathology|microscopy)\b/i,"Slide microscope-il vechappol clue kandu. Nammude answer maathram vere slide-il aanu. 😂"]
- ],
- "Pharmacology":[
-  [/\b(?:half.life|clearance|volume of distribution|pharmacokinetics)\b/i,"Aa distractor-inte half-life kurayunnilla, ponne. Full persistence. 😭"],
-  [/\b(?:receptor|agonist|antagonist)\b/i,"Distractor receptor-il bind cheythu mole; affinity ithrem undaavumennu karuthiyilla. 💀"],
-  [/\b(?:antibiotic|antimicrobial|beta.lactam|cephalosporin)\b/i,"Drug selection question aanu, pharmacy lucky dip alla ponne. 😂"],
-  [/\b(?:first.pass|bioavailability|loading dose|maintenance dose)\b/i,"Confidence full bioavailable, correct answer key-il ethiyilla. 😭"]
- ],
- "Microbiology":[
-  [/\b(?:gram stain|gram.positive|gram.negative)\b/i,"Gram stain report ready. Distractor maathram culture-il extra growth nadathi. 😂"],
-  [/\b(?:culture medium|culture media|agar|blood culture)\b/i,"Selective media-ilum ee distractor valarnnu, edi. Enthoru survival instinct! 💀"],
-  [/\b(?:polymerase chain reaction|pcr)\b/i,"PCR pole aa distractor-ne amplify cheythu; actual clue single copy aayi poyi. 😭"],
-  [/\b(?:sterilization|sterilisation|autoclave|disinfection)\b/i,"Autoclave correct temperature-il aayirunnu, ee distractor maathram survive cheythu. 😂"]
- ],
- "Forensic Medicine":[
-  [/\b(?:fingerprint|dactylography|ridge pattern)\b/i,"Fingerprint evidence undayirunnu. Nee distractor-ne witness protection-il aakki. 😭"],
-  [/\b(?:consent|medical ethics|professional negligence)\b/i,"Examiner-inu aa option select cheyyaan consent koduthath aaranu ponne? 😂"],
-  [/\b(?:age estimation|ossification center|ossification centre|dental eruption)\b/i,"Age estimation question aanu; answer time travel cheythu vere chapter-il ethiyallo. 💀"],
-  [/\b(?:dental identification|forensic anthropology|identity|identification)\b/i,"Identification question-il distractor fake ID vechu keriyallo. 😂"]
- ],
- "Community Medicine":[
-  [/\b(?:relative risk|odds ratio|case.control|cohort study)\b/i,"Study design question-il distractor full confounder role kalichu. Pinne nee athinu vote-um koduthu. 😭"],
-  [/\b(?:sensitivity|specificity|predictive value)\b/i,"Screening question-il distractor-inu false-positive celebrity status kittiyallo. 💀"],
-  [/\b(?:confidence interval|p.value|standard deviation)\b/i,"Ee answer confidence interval-inu purathaanu, confidence maathram 100%. 😂"],
-  [/\b(?:cold chain|vaccine storage|vaccine vial monitor)\b/i,"Cold chain maintain cheythu; nammude answer-inte connection aanu break aayathu. 😭"]
- ],
- "ENT":[
-  [/\b(?:rinne|weber|tuning fork|audiogram)\b/i,"Correct option vilichittu kelkkaathathu conductive aano sensorineural aano ponnu? 😭"],
-  [/\b(?:vestibular|vertigo|nystagmus|dix.hallpike)\b/i,"Vestibular question-inu answer parayumbol full carousel ride aayallo edi. 😂"],
-  [/\b(?:larynx|vocal cord|vocal fold|recurrent laryngeal)\b/i,"Larynx question-il correct option voice koduthu. Nee distractor-inte concert-il poyi. 💀"],
-  [/\b(?:sinusitis|paranasal sinus|ostiomeatal|nasal septum)\b/i,"Sinus drainage route clear. Ee answer aanu maze-il pettathu. 😭"],
-  [/otoacoustic emissions|cochlear microphonic|auditory brainstem response|\bABR\b|\bOAE\b/i,"OAE present, ABR absent enna attendance sheet kittiyittum nee wrong department-il complaint kodukkunnallo. 😭"],
-  [/tympanometr|tympanogram|acoustic immittance|peak admittance|ear.canal volume/i,"Tympanogram-il graph undallo ponne. Athu wall decoration aayirunno? 💀"],
-  [/air[–-]bone gap|air bone gap|bone thresholds|bone conduction|air conduction/i,"Air conduction, bone conduction randum nokki. Nammude answer maathram wireless aayi vere station-il ethiyallo. 😂"],
-  [/carhart|otosclerosis|stapedotomy|stapes fixation/i,"Stapes fixed aayirunnu; nee logic-um avide cement ittu urappichallo. 😭"],
-  [/pure.tone|audiometry|audiometric|db hl|masked threshold/i,"Audiometry thresholds vare calculate cheythu. Aa option choose cheyyaan maathram oru entrance exam venamayirunnu alle? 💀"],
-  [/speech reception threshold|word recognition|speech discrimination|monosyllabic|spondaic/i,"Speech discrimination test-il question samsaarichu, correct clue background noise-il poyi. 😂"],
-  [/hearing aid|hearing aids|cochlear implant|real.ear|insertion gain/i,"Hearing aid calibration kazhinju ponne. Aa answer-inu tuning cheyyaan vere technician venam. 😭"],
-  [/outer hair cells|inner hair cells|hair.cell|organ of corti|basilar membrane|cochlear histology/i,"Cochlea-yil ethrayo precise arrangement undu. Nammal answer select cheythathu musical chairs pole. 💀"],
-  [/round.window|oval.window|stapes footplate|ossicular chain|ossicular prosthesis|malleus|incus|ossicles/i,"Middle ear-il moonnu bones mathi. Ninte option kandu naalaamathe spare part order cheyyendi varum. 😂"],
-  [/tympanic membrane|pars tensa|pars flaccida|myringoplasty|tympanoplasty/i,"Tympanic membrane vibrate cheyyunnundu. Ee answer kandaal examiner-inu vibration mode activate aavum. 😭"],
-  [/eustachian tube|middle.ear pressure|effusion|middle.ear ventilation/i,"Eustachian tube pressure equalise cheyyum. Nammude option-inte overconfidence equalise cheyyaan aarum ille? 💀"],
-  [/cholesteatoma|keratin debris|retraction pocket|attic retraction/i,"Retraction pocket-il entha ullathennu chodichu. Nammal distractor-ne avide settle cheythu. 😂"],
-  [/external auditory canal|external acoustic meatus|pinna|auricular|ear canal/i,"External canal ninnum thudangi correct location ethendathayirunnu. Nammude answer vazhiyil station maari. 😭"],
-  [/facial nerve|geniculate ganglion|chorda tympani|stapedius/i,"Facial nerve route question aanu. Ee diversion kandaal facial expression automatically change aavum. 😂"],
-  [/head impulse|vhit|vestibulo.ocular reflex|gaze stabilization|gaze stabilisation/i,"Head impulse test-il eyes target-il nilkkanam. Nammude answer target vittu scenery nokkaan poyi. 😭"],
-  [/caloric|jongkees|bithermal|warm irrigation|cold irrigation/i,"Caloric test warmum coldum separate aakki. Nammal option choose cheythappol motham smoothie aakki. 💀"],
-  [/vemp|vestibular evoked myogenic potential|utricular|saccular/i,"VEMP signal evide ninnu vannu ennu chodichu. Nammal source WhatsApp forward pole verify cheyyaathe accept cheythallo. 😂"],
-  [/semicircular canals?|common crus|cupula|otoconia|ampulla/i,"Moonnu semicircular canals enough aanu. Nammude logic extra ring-il chutti. 😭"],
-  [/bppv|epley|semont|roll test|head.hanging|repositioning/i,"Repositioning manoeuvre question-il wrong option-ne correct seat-il reposition cheythallo. 💀"],
-  [/nystagmus|slow.phase|fast.phase|gaze.holding/i,"Eyes direction onnu note cheythaal mathiyaayirunnu. Nammal arrow reverse aakki traffic police-ne vilichu. 😂"],
-  [/endolymph|perilymph|hydrops|meniere|ménière/i,"Inner ear fluid compartments separate aanu ponne. Nammal answer-il oru swimming pool undaakki. 😭"],
-  [/stroboscopy|videostroboscop|mucosal wave|phonation|vocal folds?/i,"Voice test-il vibration pattern nokki. Nammude option playback speed 2x-il poyennu thonnunnu. 💀"],
-  [/cricothyroid|cricoarytenoid|arytenoid|glottic closure|glottis/i,"Laryngeal muscles coordinated aanu. Nammude option choreographer-ne kaanaathe dance thudangi. 😂"],
-  [/nasal septum|septoplasty|turbinate|nasal valve|nasal obstruction/i,"Nasal airflow route identify cheyyaan aayirunnu. Nammude answer bypass road-il ethiyallo. 💀"],
-  [/ostiomeatal|osteomeatal|middle meatus|maxillary sinus|uncinate process|frontal recess/i,"Sinus drainage diagram kandathinu sheshamum GPS recalculating, ponne. 😂"],
-  [/rhinitis|sneezing|rhinorrhea|rhinorrhoea|nasal allergen/i,"Rhinitis clues sneezing pole oronnayi vannu. Nammude option context-inu purathu tissue pole parannu. 😭"],
-  [/tonsillar|palatine tonsil|faucial pillar|palatoglossus|palatopharyngeus/i,"Tonsillar anatomy-il pillar identify cheyyaan aayirunnu. Nammal vere building-inte floor plan eduthu. 😂"],
-  [/cricopharyngeus|pharyngoesophageal|barium swallow|diverticulum/i,"Barium swallow contrast vazhi kaanichu. Nammude choice wrong pocket-il park cheythallo. 😭"],
-  [/parotid|submandibular|salivary duct|stensen|wharton/i,"Salivary duct route follow cheythaal mathi. Ee option vere pipeline connection eduthallo. 😂"],
-  [/pharyngeal arch|branchial arch|embryological|embryologic/i,"Pharyngeal arches count cheythu varumbol nammal syllabus-inu oru extra arch gift cheythu. 😭"]
- ],
- "Ophthalmology":[
-  [/\b(?:refraction|myopia|hypermetropia|astigmatism|pinhole)\b/i,"Refraction question aayirunnu; ee answerinu pinhole vechittum focus kittunnilla. 😭"],
-  [/\b(?:glaucoma|intraocular pressure|aqueous humor|aqueous humour)\b/i,"Glaucoma question-il pressure koodiyathu examiner-inte aanu, ponne. 💀"],
-  [/\b(?:lens nucleus|cataract|lens opacity|lens nuclei)\b/i,"Lens question-il cataract clouding undaayalum ee distractor ithrem convincing aavendathilla. 😂"],
-  [/\b(?:visual field|optic nerve|optic chiasm)\b/i,"Visual field test-il correct option-inu oru blind spot undaayallo, mole. 😭"]
- ],
- "Medicine":[
-  [/\b(?:ecg|electrocardiogram|electrocardiography|qrs complex)\b/i,"ECG-il rhythm kitti, nammude answer-inte rhythm vere paattinu aanu. 😭"],
-  [/\b(?:spirometry|fev1|fvc|pulmonary function test)\b/i,"Spirometry-il effort maximum, answer key-il output zero. 😂"],
-  [/\b(?:anion gap|acid.base|metabolic acidosis|respiratory alkalosis)\b/i,"Acid-base compensate cheyyum, ponne. Ee wrong click-inu compensation illa. 💀"],
-  [/\b(?:thyroid function|tsh|free t4|thyroxine)\b/i,"Thyroid feedback loop joli cheythu. Nammude option-inu feedback off aayirunnu. 😂"]
- ],
- "Surgery":[
-  [/\b(?:hernia|inguinal canal|femoral canal)\b/i,"Hernia question-il distractor wrong compartment-il ninnu protrude cheythallo. 😭"],
-  [/\b(?:suture|suturing|wound healing)\b/i,"Suture question aayirunnu. Logic-inte randu ends join cheyyaan vittupoyi. 😂"],
-  [/\b(?:laparoscopy|laparoscopic|trocar)\b/i,"Laparoscopy camera clear aanu, ee option-inu maathram view vere direction-il. 💀"],
-  [/\b(?:gallstone|cholelithiasis|biliary tree|calot.s triangle)\b/i,"Biliary tree follow cheythappol nammude answer side road-il irangi, edi. 😭"]
- ],
- "Obstetrics & Gynaecology":[
-  [/\b(?:partograph|cervical dilatation|cervical dilation)\b/i,"Partograph-il progress chart cheyyunnundu; nammude answer-inu reverse gear aayallo. 😂"],
-  [/\b(?:menstrual cycle|follicular phase|luteal phase|ovulation)\b/i,"Cycle timing correct aayirunnu. Ee option maathram calendar wrong month-il thurannu. 😭"],
-  [/\b(?:contraception|intrauterine device|oral contraceptive)\b/i,"Distractor-ne prevent cheyyenda question-il nee athinu VIP entry koduthu. 💀"],
-  [/\b(?:bishop score|pelvic diameter|mechanism of labour|mechanism of labor)\b/i,"Mechanism question-il directions undaayirunnu. Nammude option maathram roundabout-il pettu. 😭"]
- ],
- "Paediatrics":[
-  [/\b(?:developmental milestone|development milestones|developmental milestones|gross motor milestone)\b/i,"Milestone question aanu ponne. Distractor maathram ella stage-um skip cheythu final-il keri. 😂"],
-  [/\b(?:growth chart|growth curve|percentile)\b/i,"Growth chart-il percentile nokki. Ee distractor-inte popularity maathram 99th percentile. 😭"],
-  [/\b(?:vaccination schedule|immunization schedule|immunisation schedule)\b/i,"Schedule clear aayirunnu, option-ne date illatha appointment-il vilichallo. 💀"],
-  [/\b(?:primitive reflex|moro reflex|rooting reflex|grasp reflex)\b/i,"Reflex question-il ninte tap aayirunnu fast reflex; rationale ethiyappol late aayi. 😂"]
- ],
- "Orthopaedics":[
-  [/\b(?:fracture|dislocation|reduction)\b/i,"X-ray-il alignment nokki. Nammude answer key-yumaayittulla alignment aanu thettiyathu. 😭"],
-  [/\b(?:bone healing|callus formation|fracture healing)\b/i,"Callus form aavum mole; ee option-inte logic repair cheyyaan time edukkum. 😂"],
-  [/\b(?:meniscus|acl|anterior cruciate ligament|posterior cruciate ligament)\b/i,"Knee stability question-il distractor-ne full free movement koduthallo. 💀"],
-  [/\b(?:joint replacement|arthroplasty|osteotomy)\b/i,"Ee selected option revision-il replacement venam, ponne. Original fit aayilla. 😭"]
- ],
- "Dermatology":[
-  [/\b(?:dermoscopy|dermatoscopy|dermatoscope)\b/i,"Dermatoscope magnification koodiyittum ee option-inu evidence kandilla. 😭"],
-  [/\b(?:psoriasis|auspitz|koebner|koebnerization)\b/i,"Skin pattern kandupidikkaan aayirunnu; distractor-inte pattern aanu nee follow cheythathu. 😂"],
-  [/\b(?:pitted keratolysis|plantar pits|malodorous feet)\b/i,"Kaalile clue avideyundu. Nammude option maathram vere department-il chappal ittu nadakkunnu. 💀"],
-  [/\b(?:wood.s lamp|woods lamp|koh mount|potassium hydroxide)\b/i,"Wood's lamp/KOH clue ready. Distractor-inte confidence-inu separate lamp venam. 😭"]
- ],
- "Psychiatry":[
-  [/\b(?:diagnostic criteria|diagnostic classification|dsm.5|icd.11)\b/i,"Criteria list check cheyyenda question aayirunnu ponne. Distractor interview illaathe shortlist aayi. 😂"],
-  [/\b(?:cognitive behavioural therapy|cognitive behavioral therapy|cbt|psychotherapy)\b/i,"Case vignette read cheythappol distractor-inu extra screen time koduthallo. 😭"],
-  [/\b(?:mental status examination|mental state examination|mse)\b/i,"MCQ assessment-il aa option-ne interview polum cheyyaathe select cheythu. 💀"],
-  [/\b(?:duration criterion|duration criteria|diagnostic duration)\b/i,"Duration criteria aanu chodichathu; distractor-inu maathram unlimited extension koduthu. 😂"]
- ],
- "Anaesthesia":[
-  [/\b(?:mallampati|airway assessment|laryngoscopy)\b/i,"Airway assessment-il view grade cheythu, ee distractor-inu clear passage koduthallo. 😭"],
-  [/\b(?:minimum alveolar concentration|mac value|inhalational anaesthetic|inhalational anesthetic)\b/i,"MAC calculate cheythappol distractor full potency kaanichu. 😂"],
-  [/\b(?:spinal anaesthesia|spinal anesthesia|epidural|regional anaesthesia)\b/i,"Block correct region-il cheyyanam; ee option maathram vere level-il ethiyallo. 💀"],
-  [/\b(?:capnography|capnogram|end.tidal co2|etco2)\b/i,"Capnography waveform clear aayirunnu. Answer key-yude signal aanu miss aayathu. 😭"]
- ],
- "Radiology":[
-  [/\b(?:ct scan|computed tomography|hounsfield)\b/i,"CT slice by slice nokki; nammude option maathram vere series-il undu. 😭"],
-  [/\b(?:mri|magnetic resonance|t1.weighted|t2.weighted)\b/i,"MRI sequence correct aayirunnu. Nammude answer-inte sequence shuffle aayallo. 😂"],
-  [/\b(?:ultrasound|sonography|doppler)\b/i,"Doppler/USG signal kitti. Distractor aanu full noise create cheythathu. 💀"],
-  [/\b(?:x.ray|radiograph|chest radiograph)\b/i,"X-ray-il clue visible aanu. Ee distractor magnification koodi keriyallo, mole. 😭"]
- ]
-};
-const PAIR_ROASTS_V3=[
- {subject:"Dermatology",stem:/\b(?:pitted keratolysis|plantar pits|malodorous feet)\b/i,wrong:/\b(?:folate|folic acid)\b/i,line:"Kaalil kuzhikal, answer-il folic acid. Bacteriakkum vitamin subscription eduthu kodukkuvaano ponne? 😭"},
- {subject:"Dermatology",stem:/mechanic['’]s hands/i,wrong:/anti[- ]type vii collagen/i,right:/jo[- ]?1/i,line:"Mechanic's hands question-il workshop maari poyallo, ponnu. Auto parts catalog alla antibodies. 💀"},
- {subject:"ENT",stem:/cochlear microphonic.*otoacoustic emissions.*ABR/i,wrong:/primary outer hair cell destruction/i,right:/inner hair cell synapse|dyssynchrony/i,line:"OAE full attendance, ABR absent. Nee joli cheytha outer hair cells-ne thanne suspend cheythallo, ponne. 💀"},
- {subject:"ENT",stem:/cochlear microphonic.*otoacoustic emissions.*ABR/i,wrong:/middle ear fluid/i,right:/inner hair cell synapse|dyssynchrony/i,line:"Signal cochlea vare ethiyennu report parayunnu. Nee middle ear-il traffic block undaakkiyallo edi. 😭"},
- {subject:"ENT",stem:/cochlear microphonic.*otoacoustic emissions.*ABR/i,wrong:/medial geniculate/i,right:/inner hair cell synapse|dyssynchrony/i,line:"ABR vare signal kittunnilla. Nee thalamus vare investigation kondupoyi, ponne. CID episode aakkiyo? 😂"},
- {subject:"ENT",stem:/otosclerosis.*masked bone thresholds.*stapedotomy/i,wrong:/regenerat/i,right:/carhart notch/i,line:"Stapedotomy cheythappol hair cells regenerate aayi enno? Ponnu, theatre-il stem cell lab-um undaayirunno? 💀"},
- {subject:"ENT",stem:/tympanometry.*flat tracing.*5\.0\s?mL/i,wrong:/effusion/i,right:/perforation/i,line:"5 mL canal volume kandittum intact membrane enn paranjallo. Aa graph-inu witness protection kodukkanam. 😭"},
- {subject:"ENT",stem:/tympanometry.*flat tracing.*0\.12\s?mL/i,wrong:/aqueduct/i,right:/probe obstruction/i,line:"Probe wall-il pettittundu; nee cochlear aqueduct vare plumber-ne ayachallo ponne. 😂"},
- {subject:"ENT",stem:/incus absent.*stapes head.*preserved/i,wrong:/total ossicular/i,right:/partial ossicular/i,line:"Stapes head avide intact aayi irikkunnu. Nee missing aanu ennu paranju full replacement quotation eduthu! 💀"},
- {subject:"ENT",stem:/stapes superstructure eroded.*mobile intact stapes footplate/i,wrong:/partial replacement/i,right:/total ossicular/i,line:"Missing stapes capitulum-il prosthesis vecholu enno? Interior designer pole invisible support vechu. 😭"},
- {subject:"ENT",stem:/anterolaterally just inferior to the cricopharyngeus/i,wrong:/zenker/i,right:/killian.jamieson/i,line:"Above alla, below ennu stem-il undu. Zenker-ne ground floor-il ninnu basement-ilekku relocate cheythallo. 💀"},
- {subject:"ENT",stem:/mobile stapes footplate.*round.window membrane.*immobilized/i,wrong:/taste pathway/i,right:/fluid displacement/i,line:"Sound transmission questionil taste pathway evide ninnu vannu mole? Ear exam kazhinju food review aano? 😭"}
-];
-// Fallbacks are newly authored standalone jokes, never answer-key restatements.
-const ROAST_SUBJECT_V4={"Anatomy":["Ponnu, atlas open cheythaal mathiyaayirunnu. Nee athinu parallel universe undaakki. 💀","Cadaver-inu mindaan pattilla. Athu nammude advantage aanu. 😭","Gray's Anatomy kandittu Gray's Atlas-ne ignore cheytho edi? 😂","Diagram-il label maariyathalla, nammal map thanne maatti.","Anatomy department-il aa option-inu identity card chodikkendi varum.","Ee answer dissection table-il vechaal first cut-il thanne logic poyene."],"Physiology":["Body feedback loops okke work cheyyunnundu. Aa tap-inu feedback off aayirunnu. 💀","Ponnu, physiological response alla ithu, spontaneous plot twist aanu.","Textbook-inu normal range undu; aa click range-inu purathaanu. 😂","Examiner oru mechanism chodichu. Nammal fan theory ezhuthi.","Edi, ee reasoning-inu calibration cheyyaan BP apparatus mathiyaavilla.","Physiology graph read cheyyunnathinu pakaram nee athinu freestyle interpretation koduthu."],"Biochemistry":["Aa option select cheyyaan ATP kurach adhikam spend cheythallo. Return on investment zero. 😭","Biochemistry pathway padichittu nammude answer shortcut vazhi customs-il pettu.","Ee option-inu enzyme catalyst mathram alla, miracle venam. 💀","Textbook route undu; nee metabolic expressway-il U-turn eduthu.","Ponnu, pathway chart-il artist freedom kurachu control cheyyam.","Ee reaction-inu products undaayi. Mark maathram undaayilla. 😂"],"Pathology":["Ee reasoning microscope-il vechu nokkiyaal artefact ennu report cheyyum. 💀","Pathology slide-inu oru label undaayirunnu. Nee athinu fan-fiction koduthu.","Aa option-inu second opinion chodichaal randamathe pathologistum leave edukkum.","Biopsy alla ponne, ee click-inte rationale aanu section cheyyendathu. 😭","Pathology report: specimen received, explanation missing.","Slide scanner focus aayi. Ee option-inte focus evideyaano."],"Pharmacology":["Ee option prescription-il ezhuthiyaal pharmacist ninte call return cheyyum. 😭","Drug selection alla ponnu ithu, pharmacy mystery box opening aanu.","First check indication, pinne select. Nee order confirmation first aakki. 💀","Confidence overdose aanu; evidence dose missed.","Edi, aa optioninu formulary membership polum illa ee question-il.","Pharmacology textbook-inu adverse reaction report cheyyaan oru reason koodi kitti."],"Microbiology":["Microscope-il nokkaan paranjittu nee option-ne incubator-il valarthi. 😭","Lab report clear aayirunnu. Nammude answer sample mix-up section-il aanu.","Aa optioninu agar plate koduthappo full colony aayi, mark maathram sterile. 💀","Microbiology lab-il ee reasoning label cheyyaathe sample ayachallo.","Culture contamination detect cheyyunna pole aa option-ne detect cheyyendathayirunnu.","Examiner-inu specimen undaayirunnu. Nammal parcel maatti."],"Forensic Medicine":["Edi, ee answer-inte alibi textbook verify cheythilla. 💀","Exhibit A: stem. Exhibit B: completely unrelated plot twist.","Evidence trail follow cheyyam ennu karuthi. Nee courtroom drama direct cheythu.","Ee choice-inu cross-examination undaayaal five seconds polum nilkkilla.","Aa option-ne defend cheyyaan counsel polum adjournment chodikkum. 😂","Case file carefully read cheythaal mathiyaayirunnu. Nammal climactic revelation add cheythu."],"Community Medicine":["Ninte aa click-inu confidence interval calculating alla, confidence audit venam. 💀","PSM lecture-il formula undaayirunnu. Nee survey research-inu pakaram opinion poll nadathi.","Ee choice population representative alla, self-selected surprise sample aanu.","Ponnu, examiner public health chodichu, nee private intuition koduthu. 😭","Data collection kazhinju analysis phase skip cheytho edi?","Ee answer-inu programme implementation before feasibility study aayi."],"ENT":["ENT question-il aa click-inu otoscope vechittum sense kittiyilla. 💀","Correct clue volume full aayirunnu, nammude option noise-cancelling on aakki.","Ponnu, ENT aanu, ee optioninu separate referral letter ezhuthendi varum.","Aa answer ketta tuning fork vibration stop cheythene. 😭","Scope edukkunna examiner-inu clarity undu. Nammal camera upside down pidichu.","ENT diagnosis alla, nammal oru sound-and-light show produce cheythu."],"Ophthalmology":["Ee option-ne Snellen chart-il top line-il ezhuthiyalum correct aavilla. 💀","Ponnu, ophthalmology question aayittu nammude answer focus lock cheyyathe shoot cheythu.","Slit lamp magnification koodiyaalum aa logic-inu visibility illa.","Examiner visual clue koduthu. Nee manual exposure completely maatti. 😂","Aa answer-ne retina specialist-inu referral cheyyaathe notes-il refer cheyyam.","Ee click-inu corrective lens maathram pora, full prescription review venam."],"Medicine":["Ponnu, differential diagnosis list undaakkan paranjilla. Athil ninnu choose cheyyaan aanu. 😭","Ee option-ne rounds-il present cheythaal consultant 'why?' ennu mathram chodikkum.","Case sheet full clues. Answer selection full cinema suspense.","Nammal textbook diagnosis-inu pakaram surprise fourth-act twist koduthu. 💀","Clinical reasoning-nu workup undu. Ee click discharge summary direct ezhuthi.","Aa hypothesis-inu workup start cheyyunnathinu munne evidence leave eduthu."],"Surgery":["Operating theatre checklist-il 'read the question' add cheyyendi varum. 💀","Edi, aa option scrub in cheythu, operation schedule-il athinte perilla.","Surgery answer select cheyyunnathinu munne timeout edukkanamennu textbook paranjathalle. 😂","Ee reasoning suture cheythaalum randu ends meet aavilla.","Ponnu, indication verify cheyyaathe procedure book cheythallo.","Aa option-inu theatre booking kitti. Aa mark-inu discharge."],"Obstetrics & Gynaecology":["OBG-il dates important aanu. Aa answer-inu calendar mathram vere universe-il. 💀","Ponnu, clinical criteria follow cheyyaan aayirunnu. Nammal plot development follow cheythu.","Aa click-inu appointment undaayirunnu, wrong clinic-il aayi.","Case timeline nokkiyaal mathiyaayirunnu. Nee episode order shuffle cheythu. 😭","OBG notes paragraph clear aanu; nammude interpretation extended edition.","Ee selection-inu chart review cheyyaan oru extra round venam."],"Paediatrics":["Paeds question-il aa option confidence growth chart-inu purathekk poyi. 💀","Milestones one by one aanu. Nammude reasoning straight to final exam.","Ponnu, paeds notes-il age check cheyyanam. Nee edition check polum cheythilla.","Ee answer-inu textbook follow-up appointment book cheyyam.","Aa interpretation mobile game pole skip level adichu. 😭","Paediatric chart accurate; option selection went off the plotting paper."],"Orthopaedics":["Ee answer key-yumaayulla alignment reduce cheyyaan traction mathiyaavilla. 💀","Aa option joint-il fit aayilla, pinne force cheythu kayattiyallo edi.","Ortho stem clues ellam fit cheyyanda puzzle aanu. Nammal spare part kond vannu.","Ponnu, anatomical site verify cheyyaathe plaster ittallo. 😭","Ee option-inu orthopaedic assessment alla, logic reconstruction venam.","X-ray report: reasoning shifted without warning."],"Dermatology":["Dermatoscope-il aa answer nokkiyaal pattern 'enthonnu ithu' ennu varum. 💀","Rash morphology identify cheyyaan paranjittu nammal fashion review nadathi.","Ponnu, ee option-inu differential list-il membership renewal kittilla.","Aa click-inu surface confidence undu; dermis vare evidence poyilla. 😭","Derm question-inu clue patchy alla. Nammude interpretation patchy aayi.","Skin lesion classification aanu, surprise makeover alla edi."],"Psychiatry":["Case criteria shortlist undaayirunnu. Nammal audition illaathe option cast cheythu. 💀","Ponnu, vignette analysis aanu task. Netflix episode twist invent cheyyenda.","Ee answer-inu criteria checklist kaanichaal 'not included' stamp veezhum.","Case history full read cheyyaan aayirunnu. Nammal trailer kandu review ezhuthi. 😭","Diagnostic duration check cheyyaan paranjappol nammude click express delivery aayi.","Aa option interview-inu vannu, qualifications chodikkunnathinu munne job kitti."],"Anaesthesia":["Ee answer induction-il poyi; correct rationale recovery room-il ethiyilla. 💀","Ponnu, monitor read cheyyaan undaayirunnu. Nee alarm ignore cheythu next screen-il poyi.","Checklist verify cheyyaathe anaesthesia plan choose cheytha pole aayi.","Ee option-inu pre-op assessment cheythaal postpone cheyyum. 😭","Aa reasoning-inte readings monitor-il intermittent aayirunnu.","Anaesthesia question aanu, mystery package induction alla edi."],"Radiology":["Ee answer-inu scan repeat cheythaalum wrong projection thanne. 💀","Ponnu, image interpretation aanu, abstract art exhibition alla.","Contrast koduthittum aa option-inte logic enhancement kaanunnilla.","Radiology image clear. Nammal zoom cheythathu corner-il. 😭","Report ready aayirunnu; nee vere study open cheythu commentary paranju.","Ee answer-ne PACS-il save cheythaal 'wrong patient' alert varum."]};
-const ROAST_ENT_CHAPTER_V4={"Ear anatomy and physiology":["Middle ear miniature engineering aanu; aa choice jumbo spare part kond vannu. 😂","Cochlea spiral aanu ponne, reasoning merry-go-round alla. 💀","Ear anatomy-il diagram follow cheyyanam. Nammal Google Maps recalculating stage-il aanu."],"Hearing loss and audiology":["Audiology read cheythappol wrong option-inu noise cancellation off aayirunnu ponne. 😭","Ear test report full evidence. Aa click-inu hearing aid subscription venam.","Audiogram-il points plot cheythu; nammude selection plot twist aayi. 💀"],"Otitis and ear complications":["Ear exam-il location important. Nammal option-ne vere ward-il admit cheythallo. 😭","Otoscope clue kaanichu. Nee extra episode kandennu thonnunnu.","Ee ear question-inu spoon of imagination kurachu koodipoyi ponne. 😂"],"Vestibular disorders":["Vestibular MCQ-il balance maintain cheyyaan aayirunnu; answer rollercoaster-il keri. 💀","Semicircular canal-inu round trip mathiyaayirunnu. Nammude option world tour book cheythu.","Vestibular testing direction check cheyyanam. Aa tap GPS off aakki."],"Nose and paranasal sinuses":["Nasal anatomy-il passage narrow aanu; nammude answer bypass road thurannu. 💀","Sinus CT view clear aayirunnu. Nee vere channel tune cheythallo.","Nose question aanu, guesswork-inte smell test alla ponne. 😂"],"Pharynx and tonsils":["Throat anatomy clue avide thanne undu. Ee option vere floor-il audition koduthu.","Pharyngeal map nokkiyaal mathiyaayirunnu. Nammal landmark maari. 😭","Tonsil question-inu full throat-clearing speech oru option koduthu; nee impressed aayi."],"Larynx and voice":["Larynx question audition aanu, distractor-inu judge chair kodukkaaruthu ponne. 💀","Vocal folds sync aayi. Nammude rationale sync error.","Voice question-il correct clue microphone-il undu, nee background singer-ne select cheythu. 😂"],"Head and neck disorders":["Head and neck map-il clue pinpoint cheyyaan aayirunnu. Ee choice satellite view vare zoom out cheythu.","Location identify cheyyaan paranjappol nammude answer PIN code maatti. 😭","Head and neck anatomy-il detour adichu vere junction-il ethiyallo ponne."],"ENT emergencies and instruments":["Instrument tray-il correct item kaanunnundu. Nammude choice Mystery Toolbox edition.","Clinical checklist read cheyyaam; aa option-inu shortcut route vetti. 😭","Examiner instrument-inte purpose chodichu. Nammal toolbox lucky dip nadathi."]};
-const ROAST_GENERAL_V4=["Ponnu, aa option ithrem convincing aanel examiner-inu sales commission kodukkanam. 💀","Edi, nee answer choose cheythathaano, audition illaathe hero cast cheythathaano? 😭","Aa click cheytha speed-inu evidence koode undaayirunnenkil rank one aayene.","Ponnu, answer key-inu plot twist kodukkan nammal hired alla. 😂","Examiner vecha trap-inu red carpet virichu koduthallo edi.","Aa option-ne ithrem defend cheyyaan athinte lawyer polum ready aavilla. 💀","Question vaayichu, option kandu, logic pinne veettil ninnu varatte ennu karuthi alle?","Ee option-inde marketing department-inu raise kodukkanam. Nee instant customer aayi. 😭","Aa click-inte confidence kandu question polum onnu reread cheythene.","Examiner oru clue vechu, nammal athine parking lot-il ittu.","Ee selection-inu sound effect venam: wrong door opened. 😂","Aa answer-inu oru full backstory undaakki koduthu; stem-il budget illaayirunnu.","Ponnu, first thought-vine ithrem VIP treatment kodukkenda.","Question-inte last line vaayikkunnathu optional subscription alla mole. 💀","Ee option-inu entry pass undaayirunnu, final selection letter illaayirunnu.","Nammal aa MCQ-ne surprise guest episode aakkiyallo edi.","Option-ne kaanumbol evidunnu parichayam ennu thonni? Athu distractor-inte profile pic aayirunnu. 😂","Aa tap-inu full action movie entry. Ending maathram flop.","Case clue-ne side character aakki, distractor-inu lead role koduthu.","Ente ponnu, aa option-ne interview cheyyaan polum vittilla. Direct appointment. 😭","Question paper-il budget limited aanu. Extra imagination cut cheyyam.","Aa guess-inu full advance booking, confirmation message vannilla.","Edi, ee MCQ shopping cart alla. First kaanunna item checkout cheyyenda.","Examiner-inte distractor campaign innu viral aayi. Namukk athu unsubscribe cheyyam.","Aa choice-ne select cheythappol option box polum onnu njettikkaanum. 💀","Ponnu, suspense kooduthal venda. Rationale-inte trailer nokkam.","Edi, aa answer-inu full background music. Logic track mute aayirunnu.","Aa option-nu free trial kitti. Subscription cancel cheyyam.","MCQ cheat code: clue vaayikkuka. Nammal secret quest unlock cheythu. 😂","Aa distractor kayyil balloon pidichu vannathaano, ithrem easily convince aayallo."];
-const ROAST_GENTLE_V4=["Aa option-inu innu spotlight kitti; aduthathu nammade turn, ponnu. ❤️","One tap, one plot twist. Scene cut. Next. 😂","Ponnu, aa option-ne guest list-il ninnu remove cheyyam. Next question.","Well played, distractor. Oru round maathram. 😌","Aa MCQ oru curveball aayirunnu. Rematch ready.","Edi, aa click-ne unnecessary cameo aayi consider cheyyam.","Question paper plot twist approved. Next scene nammal ezhuthum.","Aa option oru sneaky little villain aayirunnu. Next.","One surprise guest. Explanation nokki adutha scene-il keram.","That little trap just used up its fifteen seconds of fame.","Aa click-ne archive cheyyam. Concept save cheyyam.","Examiner-inte prank of the day. Next one, mole.","MCQ drama over. Rationale is the useful part.","Aa option-inu tiny victory lap; namukk long game undu.","Ee turn plot twist. Adutha turn comeback. ❤️","Ponnu, aa option-inu kittiya free publicity ivide theernnu.","Edi, wrong door aayirunnu. Correct room ippol ariyaam.","Aa distractor's cameo officially over.","Not our best episode. Still a good lesson.","Wrong turn kazhinju route recalculated. Namukk continue cheyyam.","Just one rogue tap. Next question fresh.","Aa option-inte guest appearance complete. Next.","Examiner got one point for the sneaky trick. Nammal revision point edukkam.","Ponnu, one tiny detour. Next scene ready.","That question got its plot twist. Namukk concept kitti."];
-// Explicitly labelled, original bilingual decks. Track the mix across normal
-// incorrect-answer roasts, not encouragement, correct answers or set summaries.
+// Curated short punchlines only. No generated option quotations, topic-only
+// guesses, imported unreviewed jokes or motivational filler.
 const ROAST_LANGUAGE_SCHEDULE_V5=["en","ml","en","en","ml","en","ml","en","en","ml"];
 let roastLanguageCountV5=null;
 function roastLanguageCount(){
@@ -1427,186 +1260,229 @@ function advanceRoastLanguage(){
  roastLanguageCountV5=roastLanguageCount()+1;
  try{localStorage.setItem(KEY+":roast-language-count-v5",String(roastLanguageCountV5));}catch(_){}
 }
-// Three English and two natural, short Manglish jokes per subject.
-const ROAST_SUBJECT_V5={
-"Anatomy":{en:["The atlas just asked to be removed from the credits.","That option toured the entire body before arriving at the wrong address.","The examiner asked for anatomy, not a deleted scene from Grey's Anatomy."],ml:["Atlas-il location undallo. Pinne enthina Google Maps? 😂","Ee option evide ninn vannu? Anatomy practical-il visitor pass undo?"]},
-"Physiology":{en:["The feedback loop works. The distractor just filed an appeal.","The body maintained homeostasis; the answer key needed a moment.","That option had a mechanism. Unfortunately it belonged to another question."],ml:["Aa option-inu negative feedback kittiyallo. Ini next. 😂","Body ellam regulate cheyyunnu; ee option maathram out of control."]},
-"Biochemistry":{en:["That pathway has more detours than a budget airline.","The ATP invoice arrived. The mark did not.","That enzyme would need a miracle, not a cofactor."],ml:["Ithentha pathway aano Kerala road work aano? 😂","ATP okke waste aayi. Mark evide, ponnu?"]},
-"Pathology":{en:["The microscope is requesting a second opinion on that option.","That distractor submitted itself for histopathology.","The slide was in focus. The option was in a different movie."],ml:["Slide maari vecho? Ee option vere department-il aanu. 😂","Aa option biopsy-kku ayakkam; entha problem ennu nokkatte."]},
-"Pharmacology":{en:["The distractor advertised itself like a drug rep on commission.","Someone check that option's indication before it makes the formulary.","That answer has excellent marketing and questionable efficacy."],ml:["Ee option prescribe cheythaal pharmacist thirichu vilikkum. 😂","Drug rep nalla salesman aanu. Aa option vittallo."]},
-"Microbiology":{en:["That distractor somehow survived the autoclave.","The culture grew a wrong answer. Please send a fresh sample.","The lab technician would like to know who labelled this option."],ml:["Aa option culture cheythu valarthiyathaano? 😂","Lab-il sample maari poyi. Ee option evidunnu kitti?"]},
-"Forensic Medicine":{en:["The distractor has a terrible alibi.","The evidence just requested a different witness.","That option entered the courtroom with a very suspicious identity."],ml:["Ee option-inu alibi undo? CID vilikkatte? 😂","Evidence avide undallo; suspect maathram vere aayi."]},
-"Community Medicine":{en:["That distractor is the confounder they warned us about.","The confidence interval has formally excluded that option.","The data have filed a complaint against the interpretation."],ml:["Confidence 100%, confidence interval vere katha. 😂","Aa distractor-inu screening test pass aayi; diagnosis vere aanu."]},
-"ENT":{en:["The distractor heard its name and showed up uninvited.","The ENT department would like its missing landmark back.","That option went through the wrong passage and still demanded a consultation."],ml:["Aa option ENT-il appointment eduthittundo? 😂","Ear question aanu, enthina vere department-il referral?"]},
-"Ophthalmology":{en:["The distractor had perfect visibility and terrible relevance.","The correct answer was in focus. That option needed a new prescription.","The examiner provided a clinical clue, not an optical illusion."],ml:["Aa option-inu lens maatti kodukkano? Focus vere aanu. 😂","Clue clear aayirunnu. Pinne ee option evide ninn vannu?"]},
-"Medicine":{en:["That option came to rounds with someone else's case sheet.","The differential diagnosis has politely asked that option to leave.","The distractor ordered a whole workup before reading the stem."],ml:["Case sheet vere patient-inte aano? 😂","Aa option rounds-il vannu, consultant thirichu ayachu."]},
-"Surgery":{en:["That option scrubbed in for the wrong operation.","The instrument trolley has more direction than that distractor.","The surgical team is checking the consent form for that plot twist."],ml:["Theatre ready aanu, procedure maathram vere. 😂","Aa option scrub cheythu vannu. Wrong OT, doctor!"]},
-"Obstetrics & Gynaecology":{en:["That distractor arrived for an entirely different appointment.","The question's timeline has officially rejected that option.","The maternity ward would like to know who scheduled this answer."],ml:["Ee option-inu appointment vere divasam aanallo. 😂","Timeline nokkiyo? Aa option nerathe vannu poyi."]},
-"Paediatrics":{en:["That distractor showed up at the wrong developmental milestone.","The growth chart has declined to endorse this option.","The age-specific clue was not a decorative accessory."],ml:["Aa option age group maari poyi, doctor. 😂","Milestone chodichappol vere class-il ethiyallo."]},
-"Orthopaedics":{en:["That option needs alignment before it can bear any marks.","The distractor has fractured its relationship with the stem.","The X-ray department has requested a better angle on that choice."],ml:["Ee option-inu reduction venam, alignment poyi. 😂","Bone avide aanu; answer vere joint-il ethiyallo."]},
-"Dermatology":{en:["That distractor needs a patch test before it comes near this diagnosis.","The morphology did all the work; that option arrived in a disguise.","The dermatoscope has identified an unwanted guest."],ml:["Skin finding avide undu. Aa option facial-inu vannathaano? 😂","Ee option-inu patch test venam; reaction suspicious aanu."]},
-"Psychiatry":{en:["That distractor has a very persuasive campaign manager.","The diagnostic criteria have requested a recount.","The option walked into the wrong diagnostic category and stayed for tea."],ml:["Aa option-inu nalla PR team undu. 😂","Criteria vaayichittu nokku. Option vere story aanu."]},
-"Anaesthesia":{en:["That distractor was very relaxed about the clinical clues.","The monitor recorded a sudden drop in answer accuracy.","The option requested induction but forgot to bring its indication."],ml:["Monitor ellam normal; ee option maathram alarm. 😂","Aa option sedate aayi. Rationale awake aanu."]},
-"Radiology":{en:["That distractor is an incidental finding at best.","The scan was clear. That option wandered into the wrong slice.","The report has marked this choice as an artefact."],ml:["Slice maari nokkiyo? 😂","Aa option CT-il incidental finding aanu. Main diagnosis alla."]}
-};
-// More precise topic clues outrank broad subject banter.
-const ROAST_TOPICS_V5=[
-["Anatomy",/brachial plexus|nerve roots/i,["The brachial plexus is complicated enough without adding a secret branch.","That nerve just got a transfer to a department it has never worked in."],["Brachial plexus aanu; KSRTC route map alla. 😂"]],
-["Anatomy",/cubital fossa|femoral triangle|carotid triangle|posterior triangle/i,["Three sides, one question, and the distractor still found an exit."],["Triangle kandappol Bermuda Triangle vare poyo? 😂"]],
-["Anatomy",/rotator cuff|supraspinatus|infraspinatus|teres minor/i,["The rotator cuff survived. That option did a full 360 and left."],["Rotator cuff chodichu, answer round adichu poyi."]],
-["Physiology",/glomerular filtration|\bgfr\b|proximal convoluted tubule|loop of henle|nephron/i,["The nephron filtered everything except that distractor.","That option got reabsorbed despite having no business in the tubule."],["Nephron polum selective aanu. Ee option engane pass aayi? 😂"]],
-["Physiology",/oxygen dissociation|bohr effect|haldane effect|2,3.bpg/i,["The curve shifted. The distractor shifted to another textbook."],["Curve shift cheythu, pinne answer-um shift cheyyaano? 😂"]],
-["Physiology",/action potential|depolari[sz]ation|membrane potential/i,["That option fired before it reached threshold."],["Threshold ethiyilla; aa option fire cheythallo. 😂"]],
-["Biochemistry",/glycolysis|gluconeogenesis|krebs cycle|citric acid cycle/i,["The cycle is closed. That option took the emergency exit."],["Krebs cycle-il shortcut undo? Ee option undaakki. 😂"]],
-["Biochemistry",/enzyme kinetics|michaelis.menten|competitive inhibition/i,["That distractor has impressive affinity for the wrong question."],["Aa option-inu affinity nalla kooduthal aanu, specificity zero."]],
-["Pharmacology",/half.life|clearance|volume of distribution/i,["The distractor's half-life is suspiciously long."],["Aa option clear aavunnilla. Half-life enthanu? 😂"]],
-["Pharmacology",/agonist|antagonist|receptor/i,["The distractor bound beautifully to the wrong receptor."],["Receptor vere, binding vere. Ee option enthina insist cheyyunne?"]],
-["Microbiology",/culture medium|culture media|agar|culture plate/i,["That distractor grew on the one plate where it wasn't invited."],["Selective media aanu, aa option engane valarnnu? 😂"]],
-["Microbiology",/gram stain|gram.positive|gram.negative/i,["The Gram stain has requested that option stop impersonating a bacterium."],["Gram stain nokkiyo? Ee option costume maari vannu."]],
-["Community Medicine",/sensitivity|specificity|predictive value/i,["The distractor is a textbook false positive."],["False positive-inu full fan club aanu innu. 😂"]],
-["Community Medicine",/relative risk|odds ratio|case.control|cohort/i,["The confounder has somehow become the principal investigator."],["Confounder-ne principal investigator aakkiyallo. 😂"]],
-["ENT",/thornwaldt|tornwaldt|nasopharyng|pharyngeal bursa/i,["The stem gave a midline address; the distractor still called the wrong landlord."],["Nasopharynx-il location clear aanu. Aa option evideya thamasam? 😂"]],
-["ENT",/tympanometry|tympanogram|ear canal volume/i,["The tympanogram was flat. The distractor's confidence was not."],["Graph flat aanu; aa option confidence peak-il. 😂"]],
-["ENT",/otosclerosis|stapedotomy|carhart/i,["The stapes is tiny. The distractor's renovation plan is enormous."],["Stapes-inu renovation mathi, full building maattenda. 😂"]],
-["ENT",/cochlea|cochlear|otoacoustic|auditory neuropathy/i,["The cochlea sent a signal; that option subscribed to the wrong channel."],["Signal kitti, channel maari poyo? 😂"]],
-["ENT",/vestibular|vertigo|semicircular canal/i,["The vestibular system handles balance better than that option handles the clue."],["Balance question-il answer roller coaster-il keri. 😂"]],
-["Ophthalmology",/optic nerve|optic chiasm|visual field/i,["The visual field has a blind spot. The distractor tried to live in it."],["Visual field-il blind spot undu; ee option avide hide cheythu. 😂"]],
-["Ophthalmology",/cataract|lens nucleus|lens cortex/i,["That option arrived with the wrong lens prescription."],["Lens focus maatti nokkatte, aa option clear alla."]],
-["Ophthalmology",/glaucoma|intraocular pressure/i,["The pressure is high. The relevance of that distractor is remarkably low."],["IOP high, ee option relevance low. Ithentha combination? 😂"]],
-["Ophthalmology",/optic cup|optic vesicle|eye embryology/i,["The optic cup is developing on schedule; that option came from a different trimester."],["Optic cup-inte timetable nokkiyo? Aa option late aanu."]],
-["Dermatology",/pitted keratolysis|plantar pits|malodorous feet/i,["The bacteria made holes in the skin; that distractor made holes in the argument."],["Kaalile pits nokku, aa option vere skincare routine aanu. 😂"]],
-["Dermatology",/mechanic['’]s hands/i,["Mechanic's hands, not an invitation to browse an auto-parts catalogue."],["Mechanic's hands aanu, workshop manual edukkanda. 😂"]],
-["Radiology",/\bct\b|computed tomography|mri|magnetic resonance/i,["The scan produced multiple slices, and the distractor still chose the wrong one."],["Scan clear aanu, slice maari poyo? 😂"]],
-["Orthopaedics",/fracture|dislocation/i,["The distractor needs reduction before it can return to the answer sheet."],["Option dislocate aayi. Reduction cheyyatte? 😂"]]
+const CURATED_ROASTS_V7=[
+{"id":"ent-otology-original-009","subject":"ENT","wrong":"Absent otoacoustic emissions with severe tone decay and marked rollover of speech discrimination","right":"Intact stapedial reflexes with abnormally low-threshold cervical VEMP responses","en":"The third window opened; nobody fired the hair cells.","ml":"Third window undu, hair cells-ne enthina suspend cheyyunne?"},
+{"id":"ent-otology-original-009","subject":"ENT","wrong":"Type B tympanogram with normal canal volume","right":"Intact stapedial reflexes with abnormally low-threshold cervical VEMP responses","en":"That third window isn't a middle-ear swimming pool.","ml":"Third window aaneda, middle ear swimming pool alla."},
+{"id":"ent-otology-original-009","subject":"ENT","wrong":"Absent stapedial reflexes with a Carhart notch","right":"Intact stapedial reflexes with abnormally low-threshold cervical VEMP responses","en":"The stapes passed its audition. Leave it alone.","ml":"Stapes reflex undallo, athine enthina lock cheyyunne?"},
+{"id":"ent-otology-original-057","subject":"ENT","wrong":"Type C curve with reflexes present at reduced intensity","right":"Type As curve with absent reflexes, sometimes preceded by an on-off diphasic response","en":"The stapes is stuck, not suffering cabin pressure.","ml":"Stapes anangunnilla, Eustachian tube-ne enthina vilikkunne?"},
+{"id":"ent-otology-original-057","subject":"ENT","wrong":"Type Ad curve with normal reflexes of large amplitude","right":"Type As curve with absent reflexes, sometimes preceded by an on-off diphasic response","en":"A fixed stapes doing gymnastics? That's impressive fiction.","ml":"Anangatha stapes gym-il flexibility class edutho?"},
+{"id":"ent-otology-original-057","subject":"ENT","wrong":"Type B curve with a small canal volume and absent reflexes","right":"Type As curve with absent reflexes, sometimes preceded by an on-off diphasic response","en":"The footplate froze, not the entire tympanogram graph.","ml":"Footplate stuck aanu, graph muzhuvan freeze cheyyanda."},
+{"id":"ent-otology-original-116","subject":"ENT","wrong":"Fixation abolishes the area ratio, which operates only for low frequencies","right":"Fixation adds stiffness, and stiffness impedes low-frequency transmission most","en":"The drum didn't suddenly shrink to a postage stamp.","ml":"Eardrum pettennu postage stamp size aayo, ponnu?"},
+{"id":"ent-otology-original-116","subject":"ENT","wrong":"Fixation adds mass, and added mass impedes low-frequency transmission most","right":"Fixation adds stiffness, and stiffness impedes low-frequency transmission most","en":"Stiffness hates bass. Mass has other musical beef.","ml":"Bass-inodu stiffness-inu aanu adi, mass alla."},
+{"id":"ent-otology-original-116","subject":"ENT","wrong":"Fixation damages apical hair cells, which are coded for low frequencies","right":"Fixation adds stiffness, and stiffness impedes low-frequency transmission most","en":"The stapes needs servicing, not a cochlear haircut.","ml":"Stapes service cheyyanam, cochlea-il haircut venda."},
+{"id":"ent-otology-original-195","subject":"ENT","wrong":"It remains in the midline","right":"To the right ear","en":"Weber saw that forty-decibel gap and picked a side.","ml":"Weber forty gap kandittu neutral aayi nikkumo?"},
+{"id":"ent-otology-original-195","subject":"ENT","wrong":"To neither ear, as it becomes inaudible","right":"To the right ear","en":"The tuning fork hasn't entered silent mode yet.","ml":"Tuning fork silent mode-il ittittu exam ezhuthalle."},
+{"id":"ent-otology-original-195","subject":"ENT","wrong":"To the left ear","right":"To the right ear","en":"Weber followed the bigger gap, not your left turn.","ml":"Weber valiya gap nokki, left turn eduthilla."},
+{"id":"ent-otology-original-207","subject":"ENT","wrong":"A raised reflex sensation level of 150 dB, consistent with a nerve lesion","right":"A reduced reflex sensation level of 40 dB, consistent with cochlear recruitment","en":"Ninety-five MINUS fifty-five. This isn't an addition contest.","ml":"Ninety-five-il ninnu fifty-five kurakkanam, koottanda ponnu."},
+{"id":"ent-otology-original-207","subject":"ENT","wrong":"A normal reflex sensation level of 95 dB, excluding any cochlear damage","right":"A reduced reflex sensation level of 40 dB, consistent with cochlear recruitment","en":"Even the cochlea knows to subtract the hearing threshold.","ml":"Cochlea polum threshold kuraykkum, nee calculator edutho?"},
+{"id":"ent-otology-original-207","subject":"ENT","wrong":"A conductive component of 40 dB, since the reflex can still be recorded","right":"A reduced reflex sensation level of 40 dB, consistent with cochlear recruitment","en":"That forty belongs to recruitment, not an air-bone gap.","ml":"Aa forty recruitment aanu, air-bone gap alla."},
+{"id":"ent-otology-original-249","subject":"ENT","wrong":"A flat trace with a large canal volume","right":"A tall, deep peak of the Ad type","en":"The drum is stretchy, not sporting a secret exit.","ml":"Drum stretchy aanu, athil secret exit illa."},
+{"id":"ent-otology-original-249","subject":"ENT","wrong":"A shallow peak of the As type","right":"A tall, deep peak of the Ad type","en":"That flimsy drum isn't applying for a stiffness award.","ml":"Ithra thin drum stiffness award-inu apply cheytho?"},
+{"id":"ent-otology-original-249","subject":"ENT","wrong":"A normal peak shifted to -300 daPa","right":"A tall, deep peak of the Ad type","en":"The drum stretches; nobody booked a pressure vacation.","ml":"Drum stretchy aanu, pressure-ine vacation ayakkanda."},
+{"id":"ent-20261230-aud-004","subject":"ENT","wrong":"Middle ear effusion behind an intact tympanic membrane","right":"Tympanic membrane perforation","en":"Five millilitres? The middle ear joined the measurement party.","ml":"Five mL kandittu drum intact ennu parayalle."},
+{"id":"ent-20261230-aud-004","subject":"ENT","wrong":"Stapes fixation with normal static pressure","right":"Tympanic membrane perforation","en":"That frozen stapes didn't magically enlarge the canal.","ml":"Stapes freeze aayal canal size aayi valarumo?"},
+{"id":"ent-20261230-aud-004","subject":"ENT","wrong":"An external canal occlusion blocking the probe tip","right":"Tympanic membrane perforation","en":"A blocked probe gives tiny volumes, not penthouses.","ml":"Blocked probe-inu tiny room aanu, penthouse alla."},
+{"id":"ent-20261230-aud-005","subject":"ENT","wrong":"Stapes footplate fixation","right":"Ossicular chain discontinuity","en":"Loose ossicles aren't auditioning for the frozen stapes role.","ml":"Loose ossicles-ine stapes freeze aakkiyallo, ponnu."},
+{"id":"ent-20261230-aud-005","subject":"ENT","wrong":"Persistent middle ear effusion","right":"Ossicular chain discontinuity","en":"Effusion would flatten that graph, not send it skyward.","ml":"Fluid undenkil graph flat, mountain climb alla."},
+{"id":"ent-20261230-aud-005","subject":"ENT","wrong":"Obstructive Eustachian tube dysfunction with negative pressure","right":"Ossicular chain discontinuity","en":"Pressure is fine; the ossicular chain missed its connection.","ml":"Pressure okay aanu, ossicles connection aanu poyathu."},
+{"id":"ent-20261230-aud-006","subject":"ENT","wrong":"New outer hair cells regenerated at 2 kHz","right":"Correction of a mechanical contribution to the Carhart notch","en":"Stapedotomy isn't Hogwarts for growing fresh hair cells.","ml":"Stapedotomy hair transplant clinic alla, ponnu."},
+{"id":"ent-20261230-aud-006","subject":"ENT","wrong":"Surgery restored auditory nerve conduction by decompressing the internal auditory canal","right":"Correction of a mechanical contribution to the Carhart notch","en":"The surgeon freed a bone, not the auditory nerve.","ml":"Surgeon stapes-ne free cheythu, nerve-ne alla."},
+{"id":"ent-20261230-aud-006","subject":"ENT","wrong":"The former 2-kHz threshold represented a temporary noise-induced cochlear lesion","right":"Correction of a mechanical contribution to the Carhart notch","en":"That two-kilohertz dip was mechanical, not concert hangover.","ml":"Carhart notch mechanical aanu, concert hangover alla."},
+{"id":"ent-20261230-aud-007","subject":"ENT","wrong":"Stapes fixation producing low admittance at atmospheric pressure","right":"Negative middle-ear pressure from impaired ventilation, not proof of effusion","en":"The peak moved left; the stapes wasn't handcuffed.","ml":"Peak left-il poyi, stapes-ne arrest cheyyanda."},
+{"id":"ent-20261230-aud-007","subject":"ENT","wrong":"Patent tympanostomy tube causing a flat high-volume tracing","right":"Negative middle-ear pressure from impaired ventilation, not proof of effusion","en":"That graph has a peak. The grommet theory doesn't.","ml":"Graph-il peak undu, flat grommet theory evide?"},
+{"id":"ent-20261230-aud-007","subject":"ENT","wrong":"Ossicular discontinuity producing an excessively tall peak","right":"Negative middle-ear pressure from impaired ventilation, not proof of effusion","en":"The pressure shifted, but the peak didn't get taller.","ml":"Peak shift aayi, height bodybuilding cheythilla."},
+{"id":"oph-revision-20261228-lens-001","subject":"Ophthalmology","wrong":"Defective beta-crystallin dimer exchange","right":"Reduced alpha-crystallin holdase activity","en":"Beta crystallin isn't the designated protein babysitter here.","ml":"Beta-ne chaperone duty-il ittu, Alpha evide poyi?"},
+{"id":"oph-revision-20261228-lens-001","subject":"Ophthalmology","wrong":"Reduced gamma-crystallin surface hydration","right":"Reduced alpha-crystallin holdase activity","en":"Gamma wasn't hired to babysit unfolding proteins.","ml":"Gamma baby-sitter alla, Alpha aanu shift-il."},
+{"id":"oph-revision-20261228-lens-001","subject":"Ophthalmology","wrong":"Defective AQP0 membrane water transport","right":"Reduced alpha-crystallin holdase activity","en":"A water channel isn't a protein anti-clumping bouncer.","ml":"Water channel protein clump-inu security guard alla."},
+{"id":"oph-revision-20261228-lens-002","subject":"Ophthalmology","wrong":"Reduced sodium entry and reduced intracellular osmotic load","right":"Increased intracellular sodium and tendency toward abnormal hydration","en":"Pump stopped; sodium didn't politely wait outside.","ml":"Pump off aayi, sodium purathu wait cheyyilla."},
+{"id":"oph-revision-20261228-lens-002","subject":"Ophthalmology","wrong":"Increased sodium extrusion and fiber dehydration","right":"Increased intracellular sodium and tendency toward abnormal hydration","en":"The pump resigned; sodium didn't suddenly start overtime exits.","ml":"Pump resign cheythu, sodium extra exit edukkumo?"},
+{"id":"oph-revision-20261228-lens-002","subject":"Ophthalmology","wrong":"Increased chloride pumping by the organelle-free central fibers","right":"Increased intracellular sodium and tendency toward abnormal hydration","en":"Those central fibres don't own a chloride pumping factory.","ml":"Central fibres-il organelles illa, factory evideya ponnu?"},
+{"id":"oph-revision-20261228-emb-002","subject":"Ophthalmology","wrong":"Lens fibres and corneal epithelium","right":"Corneal endothelium and trabecular meshwork","en":"The lens has surface ectoderm on its birth certificate.","ml":"Lens-inte birth certificate-il surface ectoderm undallo."},
+{"id":"oph-revision-20261228-emb-002","subject":"Ophthalmology","wrong":"Neural retina and pigment epithelium","right":"Corneal endothelium and trabecular meshwork","en":"Neural crest didn't build that retinal apartment complex.","ml":"Retina optic neuroectoderm aanu, crest flat alla."},
+{"id":"oph-revision-20261228-emb-002","subject":"Ophthalmology","wrong":"Sphincter pupillae and nonpigmented ciliary epithelium","right":"Corneal endothelium and trabecular meshwork","en":"The iris muscles are neuroectoderm's surprising side hustle.","ml":"Iris muscles neuroectoderm aanu, crest-ne vilikkanda."},
+{"id":"oph-revision-20261228-surg-001","subject":"Ophthalmology","wrong":"Nucleus removed with posterior capsule preserved","right":"Crystalline lens removed together with its capsule","en":"The posterior capsule left with the lens. No leftovers.","ml":"Lens-ode capsule-um poyi, leftovers onnum illa."},
+{"id":"oph-revision-20261228-surg-001","subject":"Ophthalmology","wrong":"Anterior capsule opened with cortex retained","right":"Crystalline lens removed together with its capsule","en":"The cryoprobe wasn't performing a capsule-preserving magic trick.","ml":"Cryoprobe capsule save cheyyunna magic wand alla."},
+{"id":"oph-revision-20261228-surg-001","subject":"Ophthalmology","wrong":"Nucleus emulsified with zonular support preserved","right":"Crystalline lens removed together with its capsule","en":"Nobody emulsified a lens with that ancient cryoprobe.","ml":"Cryoprobe phaco machine alla, ponnu."},
+{"id":"oph-revision-20261228-surg-002","subject":"Ophthalmology","wrong":"Cystotome","right":"Irrigating vectis","en":"A cystotome opens capsules, not a nucleus delivery service.","ml":"Cystotome capsule open cheyyum, nucleus delivery alla."},
+{"id":"oph-revision-20261228-surg-002","subject":"Ophthalmology","wrong":"Capsulorhexis forceps","right":"Irrigating vectis","en":"Those forceps aren't secretly a nucleus showerhead.","ml":"Forceps kondu nucleus-ne kulippikkan pattilla, ponnu."},
+{"id":"oph-revision-20261228-surg-002","subject":"Ophthalmology","wrong":"Phaco chopping hook","right":"Irrigating vectis","en":"A chopping hook isn't an irrigating fishing net.","ml":"Chopping hook meenvala alla, irrigation-um illa."},
+{"id":"oph-pyqconcept-20261228-lens-002","subject":"Ophthalmology","wrong":"X: pseudoexfoliation; Y: true exfoliation","right":"X: true exfoliation; Y: pseudoexfoliation","en":"The heat peeled layers; the fibrils crashed another party.","ml":"Heat capsule peel cheythu, fibrils vere case aanu."},
+{"id":"oph-pyqconcept-20261228-lens-002","subject":"Ophthalmology","wrong":"X: anterior lenticonus; Y: posterior lenticonus","right":"X: true exfoliation; Y: pseudoexfoliation","en":"Capsular peeling doesn't give the lens a cone makeover.","ml":"Capsule peel aayi, lens cone aayi maariyilla."},
+{"id":"oph-pyqconcept-20261228-lens-002","subject":"Ophthalmology","wrong":"X: anterior capsular fibrosis; Y: traumatic iris pigment deposition","right":"X: true exfoliation; Y: pseudoexfoliation","en":"Heat delamination isn't decorating the capsule with iris pigment.","ml":"Heat capsule peel cheythu, iris colour paint alla."},
+{"id":"oph-pyqconcept-20261228-anat-002","subject":"Ophthalmology","wrong":"Conventional outflow facility decreases; uveoscleral outflow increases","right":"Conventional outflow facility increases; uveoscleral outflow decreases","en":"Ciliary muscle pulled the meshwork open, not shut.","ml":"Ciliary muscle meshwork thurakkum, shutter adakkilla."},
+{"id":"oph-pyqconcept-20261228-anat-002","subject":"Ophthalmology","wrong":"Conventional outflow facility decreases; uveoscleral outflow decreases","right":"Conventional outflow facility increases; uveoscleral outflow decreases","en":"Both exits closing? The meshwork got a surprise renovation.","ml":"Meshwork thurannallo, randu exit-um lock cheyyanda."},
+{"id":"oph-pyqconcept-20261228-anat-002","subject":"Ophthalmology","wrong":"Conventional outflow facility increases; uveoscleral outflow increases","right":"Conventional outflow facility increases; uveoscleral outflow decreases","en":"The trabecular door opens while uveoscleral traffic slows.","ml":"Trabecular gate open, uveoscleral route-il traffic block."},
+{"id":"ent-20261230-phar-002","subject":"ENT","wrong":"Streptococcus pyogenes","right":"Fusobacterium necrophorum","en":"Strep got the throat cameo, not the jugular sequel.","ml":"Strep throat vare mathi, jugular sequel Fusobacterium-inte."},
+{"id":"ent-20261230-phar-002","subject":"ENT","wrong":"Staphylococcus aureus","right":"Fusobacterium necrophorum","en":"Staph has enough side quests. Leave Lemierre alone.","ml":"Staph-inu work undallo, Lemierre case koode kodukkanda."},
+{"id":"ent-20261230-phar-002","subject":"ENT","wrong":"Mycoplasma pneumoniae","right":"Fusobacterium necrophorum","en":"Mycoplasma took the lung clue and ignored the jugular.","ml":"Lung clue kandittu jugular-ne ghost cheythallo, ponnu."},
+{"id":"anat-head-neck-pdf-002","subject":"Anatomy","wrong":"Lingual nerve (V3)","right":"Glossopharyngeal nerve (IX)","en":"V3 felt the papillae, then stole IX's lunch.","ml":"V3 touch cheythu; taste counter IX aanu, ponnu."},
+{"id":"anat-head-neck-pdf-002","subject":"Anatomy","wrong":"Vagus nerve (X)","right":"Glossopharyngeal nerve (IX)","en":"Vagus went sightseeing too far down the tongue.","ml":"Vagus epiglottis vare; papillae-il IX aanu chef."},
+{"id":"anat-head-neck-pdf-002","subject":"Anatomy","wrong":"Hypoglossal nerve (XII)","right":"Glossopharyngeal nerve (IX)","en":"Twelve can move that tongue, not review dinner.","ml":"XII tongue move cheyyum; food review IX-inu leave cheyyu."},
+{"id":"anat-head-neck-pdf-005","subject":"Anatomy","wrong":"Musculus uvulae","right":"Levator veli palatini","en":"The uvula cannot carry the entire ceiling upstairs.","ml":"Uvula ottaykku soft palate lift cheyyan gym-il poyilla."},
+{"id":"anat-head-neck-pdf-005","subject":"Anatomy","wrong":"Tensor veli palatini","right":"Levator veli palatini","en":"Tensor brought a stretching mat to an elevator job.","ml":"Tensor stretching cheyyum; lift operator levator aanu."},
+{"id":"anat-head-neck-pdf-005","subject":"Anatomy","wrong":"Palatopharyngeus","right":"Levator veli palatini","en":"Palatopharyngeus grabbed the pharynx, not the upstairs button.","ml":"Palatopharyngeus pharynx lift cheyyatte; palate-innu vere lift undu."},
+{"id":"anat-head-neck-pdf-007","subject":"Anatomy","wrong":"Hypoglossal nerve (XII)","right":"Vagus nerve (X)","en":"Twelve drives the tongue; the epiglottis wants another Uber.","ml":"XII tongue-inde driver; epiglottis vere taxi book cheythu."},
+{"id":"anat-head-neck-pdf-007","subject":"Anatomy","wrong":"Glossopharyngeal nerve (IX)","right":"Vagus nerve (X)","en":"Nine missed its stop; this one's vagal territory.","ml":"IX tongue-il irangatte; epiglottis stop X-inu aanu."},
+{"id":"anat-head-neck-pdf-007","subject":"Anatomy","wrong":"Lingual nerve (V3)","right":"Vagus nerve (X)","en":"The lingual nerve's food tour ends before this stop.","ml":"Lingual nerve taste trip epiglottis vare extend cheyyenda."},
+{"id":"anat-head-neck-pdf-009","subject":"Anatomy","wrong":"Chorda tympani","right":"Glossopharyngeal nerve","en":"Chorda brought submandibular saliva to the parotid party.","ml":"Chorda submandibular-il duty; parotid shift IX-inu kodukku."},
+{"id":"anat-head-neck-pdf-009","subject":"Anatomy","wrong":"Otic ganglion","right":"Glossopharyngeal nerve","en":"The ganglion is the relay, not the starting pistol.","ml":"Otic ganglion relay aanu; start line IX-il aanu."},
+{"id":"anat-head-neck-pdf-009","subject":"Anatomy","wrong":"Auriculotemporal nerve","right":"Glossopharyngeal nerve","en":"Auriculotemporal delivers the package; it didn't dispatch it.","ml":"Auriculotemporal delivery boy aanu; parcel IX-il ninnanu."},
+{"id":"anat-neuro-pdf-003","subject":"Anatomy","wrong":"Optic chiasm","right":"Right Meyer's loop","en":"Chiasm removes temporal fields, not just sky corners.","ml":"Chiasm full temporal field edukkum; sky corner mathram alla."},
+{"id":"anat-neuro-pdf-003","subject":"Anatomy","wrong":"Right dorsal optic radiation","right":"Right Meyer's loop","en":"Dorsal radiation serves the floor; the ceiling just vanished.","ml":"Dorsal radiation floor nokkum; ceiling poyath vere route."},
+{"id":"anat-neuro-pdf-003","subject":"Anatomy","wrong":"Right optic tract","right":"Right Meyer's loop","en":"That optic tract would take half, not a slice.","ml":"Optic tract half field edukkum; oru slice mathram alla."},
+{"id":"anat-neuro-pdf-004","subject":"Anatomy","wrong":"Superior colliculus","right":"Edinger-Westphal nucleus","en":"Superior colliculus tracks the target; don't give it miosis.","ml":"Colliculus target nokkatte; pupil close cheyyan EW undu."},
+{"id":"anat-neuro-pdf-004","subject":"Anatomy","wrong":"Paramedian pontine reticular formation","right":"Edinger-Westphal nucleus","en":"PPRF looks sideways; tiny pupils aren't its department.","ml":"PPRF side-il nokkum; pupil size maattan alla."},
+{"id":"anat-neuro-pdf-004","subject":"Anatomy","wrong":"Medial longitudinal fasciculus","right":"Edinger-Westphal nucleus","en":"MLF coordinates eyes, not the pupil's dimmer switch.","ml":"MLF eyes sync cheyyum; pupil dimmer EW-inte aanu."},
+{"id":"anat-neuro-pdf-009","subject":"Anatomy","wrong":"Superior salivatory nucleus","right":"Nucleus ambiguus","en":"Saliva's supervisor accidentally applied for the voice coach job.","ml":"Salivary nucleus saliva nokkatte; mic Ambiguus-inu kodukku."},
+{"id":"anat-neuro-pdf-009","subject":"Anatomy","wrong":"Nucleus of the solitary tract","right":"Nucleus ambiguus","en":"Solitary nucleus tastes the menu, doesn't sing it.","ml":"Solitary nucleus taste nokkum; stage Ambiguus-inu vidaam."},
+{"id":"anat-neuro-pdf-009","subject":"Anatomy","wrong":"Dorsal motor nucleus of vagus","right":"Nucleus ambiguus","en":"Dorsal motor vagus handles viscera, not karaoke vocals.","ml":"Dorsal vagus viscera nokkatte; karaoke vere nucleus-inu."},
+{"id":"anat-neuro-pdf-010","subject":"Anatomy","wrong":"Interventricular foramen of Monro","right":"Arachnoid granulations","en":"Monro's a passageway, not the CSF recycling depot.","ml":"Monro passage aanu; CSF recycle cheyyan granulations undu."},
+{"id":"anat-neuro-pdf-010","subject":"Anatomy","wrong":"Foramen of Magendie","right":"Arachnoid granulations","en":"Magendie's an exit door, not the drainage invoice.","ml":"Magendie exit door aanu; CSF absorption counter alla."},
+{"id":"anat-neuro-pdf-010","subject":"Anatomy","wrong":"Cerebral aqueduct","right":"Arachnoid granulations","en":"The aqueduct transports CSF; it isn't the final drain.","ml":"Aqueduct canal aanu; final venous drainage avide alla."},
+{"id":"mp-hard-20261227-002","subject":"Physiology","wrong":"No current occurs because chloride is a passive ion","right":"Cl− enters and causes an outward conventional current","en":"Passive chloride didn't sign a no-current peace treaty.","ml":"Passive chloride aanu; current edukkathe leave-il alla."},
+{"id":"mp-hard-20261227-002","subject":"Physiology","wrong":"Cl− leaves and causes an inward conventional current","right":"Cl− enters and causes an outward conventional current","en":"Chloride found the entrance; your arrows missed the sign.","ml":"Chloride inside varum; arrow door-inde side maatti."},
+{"id":"mp-hard-20261227-002","subject":"Physiology","wrong":"Cl− enters and causes an inward conventional current","right":"Cl− enters and causes an outward conventional current","en":"Chloride entering sends conventional current in the other direction.","ml":"Negative chloride kayari; conventional current opposite direction aanu."},
+{"id":"ar-hard-20261227-006","subject":"Physiology","wrong":"Selective beta-1 blockade","right":"Selective beta-2 blockade","en":"Beta one handles cardiac drama; this vessel wants beta two.","ml":"Beta one heart-il duty; vessel beta two-ne vilikkunnu."},
+{"id":"ar-hard-20261227-006","subject":"Physiology","wrong":"Combined alpha-1 and beta-2 blockade","right":"Selective beta-2 blockade","en":"Block both and you've cancelled the entire vascular party.","ml":"Randu receptors block cheythaal vascular party cancel aayi."},
+{"id":"ar-hard-20261227-006","subject":"Physiology","wrong":"Selective alpha-1 blockade","right":"Selective beta-2 blockade","en":"Alpha blockade removed the contraction you were trying to rescue.","ml":"Alpha block cheythappol contraction thanne logout aayi."},
+{"id":"ar-hard-20261227-009","subject":"Physiology","wrong":"CYP21A2 in the smooth endoplasmic reticulum","right":"CYP11A1 on the inner mitochondrial membrane","en":"Twenty-one hydroxylase arrived before cholesterol even left mitochondria.","ml":"Twenty-one hydroxylase SER-il wait cheyyatte; mitochondria first aanu."},
+{"id":"ar-hard-20261227-009","subject":"Physiology","wrong":"CYP11B2 in the cytosol","right":"CYP11A1 on the inner mitochondrial membrane","en":"Aldosterone synthase arrived for the opening act, several steps early.","ml":"Aldosterone synthase finale-il varatte; first scene aanu ithu."},
+{"id":"ar-hard-20261227-009","subject":"Physiology","wrong":"CYP19A1 in the mitochondrion","right":"CYP11A1 on the inner mitochondrial membrane","en":"Aromatase gatecrashed cholesterol's mitochondrial opening ceremony.","ml":"Aromatase estrogen party-il poyaal mathi; cholesterol first step vere."},
+{"id":"rt-hard-20261227-004","subject":"Physiology","wrong":"Na+ passes through a separate ATP-gated pore","right":"The transport cycle carries zero net charge","en":"NKCC2 is a four-ion carpool, not an ATP tollbooth.","ml":"NKCC2 carpool aanu; ATP gate avide illa."},
+{"id":"rt-hard-20261227-004","subject":"Physiology","wrong":"Water flow carries an equal and opposite electrogenic current","right":"The transport cycle carries zero net charge","en":"Water got blamed for electrical accounting it never performed.","ml":"Water-inu current bill kodukkenda; ions balance cheythu."},
+{"id":"rt-hard-20261227-004","subject":"Physiology","wrong":"Chloride entry opposes potassium entry in direction","right":"The transport cycle carries zero net charge","en":"Chloride and potassium ride together; opposite charges cancel fares.","ml":"Chloride K-ode orumichu kayarum; charge balance aayi."},
+{"id":"rt-hard-20261227-008","subject":"Physiology","wrong":"Blockade of the ENaC sodium pore","right":"Inhibition of NKCC2 from the tubular lumen","en":"ENaC lives downstream; loop diuretics missed that postcode.","ml":"ENaC downstream-il aanu; loop diuretic route maattenda."},
+{"id":"rt-hard-20261227-008","subject":"Physiology","wrong":"Blockade of TRPV5 from the lumen","right":"Inhibition of NKCC2 from the tubular lumen","en":"TRPV5 is calcium security, not the loop's salt gate.","ml":"TRPV5 calcium nokkatte; loop salt gate NKCC2 aanu."},
+{"id":"rt-hard-20261227-008","subject":"Physiology","wrong":"Inhibition of Na+/H+ exchange from the interstitium","right":"Inhibition of NKCC2 from the tubular lumen","en":"NHE works mostly upstream; the loop wants its own transporter.","ml":"NHE upstream duty-il; loop NKCC2-ne aanu vilichath."},
+{"id":"draft-autogen-pilot-chatgpt-respiratory-20261209-diffusion-barrier","subject":"Physiology","wrong":"It increases because the diffusion path is longer","right":"It decreases because diffusion distance increases","en":"Oxygen doesn't gain speed from a longer obstacle course.","ml":"Oxygen-inu extra membrane thickness shortcut alla, ponnu."},
+{"id":"draft-autogen-pilot-chatgpt-respiratory-20261209-diffusion-barrier","subject":"Physiology","wrong":"It remains unchanged because blood flow is identical","right":"It decreases because diffusion distance increases","en":"Same blood flow doesn't magically demolish a thickened membrane.","ml":"Blood flow same aanu; membrane wall automatic poliyilla."},
+{"id":"draft-autogen-pilot-chatgpt-respiratory-20261209-diffusion-barrier","subject":"Physiology","wrong":"It becomes an ATP-dependent transport process","right":"It decreases because diffusion distance increases","en":"Oxygen diffusion didn't suddenly download a sodium pump subscription.","ml":"Oxygen membrane cross cheyyan ATP subscription eduthittilla."},
+{"id":"draft-autogen-pilot-chatgpt-respiratory-20261209-co2-solubility","subject":"Physiology","wrong":"Binding of carbon dioxide to the heme iron atom","right":"Greater solubility of carbon dioxide in respiratory fluids","en":"Heme iron is oxygen's seat; CO2 prefers elsewhere.","ml":"Heme iron oxygen-inte seat aanu; CO2 vere irikkum."},
+{"id":"draft-autogen-pilot-chatgpt-respiratory-20261209-co2-solubility","subject":"Physiology","wrong":"ATP-dependent transport of carbon dioxide across the alveolar epithelium","right":"Greater solubility of carbon dioxide in respiratory fluids","en":"The alveolus doesn't send CO2 an ATP invoice.","ml":"Alveolus CO2-inu ATP bill ayakkunnilla."},
+{"id":"draft-autogen-pilot-chatgpt-respiratory-20261209-co2-solubility","subject":"Physiology","wrong":"Lower solubility of carbon dioxide than oxygen","right":"Greater solubility of carbon dioxide in respiratory fluids","en":"CO2 dissolves better; you've swapped the contestants' swimming medals.","ml":"CO2 nannayi dissolve cheyyum; swimming medal maari poyi."},
+{"id":"draft-autogen-pilot-chatgpt-respiratory-20261209-haldane","subject":"Physiology","wrong":"Oxygenation increases hemoglobin affinity for carbon dioxide","right":"Oxygenation reduces hemoglobin carriage of carbon dioxide","en":"Oxygen boards hemoglobin; CO2 gets off at the lungs.","ml":"Oxygen Hb-il kayarum; CO2 lungs-il irangum."},
+{"id":"draft-autogen-pilot-chatgpt-respiratory-20261209-haldane","subject":"Physiology","wrong":"Oxygenation changes carbon dioxide into oxygen","right":"Oxygenation reduces hemoglobin carriage of carbon dioxide","en":"Turning CO2 into oxygen? Plants would like royalties.","ml":"CO2 oxygen aakkunnathu plants-inte side hustle aanu."},
+{"id":"draft-autogen-pilot-chatgpt-respiratory-20261209-haldane","subject":"Physiology","wrong":"Oxygenation prevents carbon dioxide diffusion across the respiratory membrane","right":"Oxygenation reduces hemoglobin carriage of carbon dioxide","en":"Oxygenation doesn't put a barricade across CO2's exit.","ml":"Oxygen kayariyal CO2 exit door lock aavilla."},
+{"id":"owner177-102","subject":"Surgery","wrong":"Type IV collagen","right":"Type III collagen","en":"Basement membrane turned up for the wrong building project.","ml":"Basement membrane vannu, pakshe site granulation tissue aanu."},
+{"id":"owner177-102","subject":"Surgery","wrong":"Type II collagen","right":"Type III collagen","en":"Cartilage sent its architect to a wound repair site.","ml":"Cartilage engineer wound repair site-il wrong posting aanu."},
+{"id":"owner177-102","subject":"Surgery","wrong":"Type VII collagen","right":"Type III collagen","en":"Anchoring fibrils arrived before checking the construction brief.","ml":"Anchoring fibrils site-il vannu, blueprint vere aayirunnu."},
+{"id":"owner177-106","subject":"Surgery","wrong":"Popliteal nodes","right":"Axillary nodes","en":"Breast lymph took a spectacular detour behind the knee.","ml":"Breast lymph-inu knee vare sightseeing tour aayirunno?"},
+{"id":"owner177-106","subject":"Surgery","wrong":"Inguinal nodes","right":"Axillary nodes","en":"Groin nodes are not accepting breast drainage transfers.","ml":"Axilla address undayittum groin vare delivery poyo?"},
+{"id":"owner177-106","subject":"Surgery","wrong":"Occipital nodes","right":"Axillary nodes","en":"Breast lymph did not book a scalp appointment.","ml":"Scalp nodes-inu breast lymphinte parcel vannathengane?"},
+{"id":"owner177-111","subject":"Obstetrics & Gynaecology","wrong":"All pregnant patients develop hemolysis","right":"Plasma volume increases proportionally more than red cell mass","en":"The red cells survived; plasma just brought extra guests.","ml":"RBC ok aanu; plasma extra guests konduvannu."},
+{"id":"owner177-111","subject":"Obstetrics & Gynaecology","wrong":"Red cell mass normally falls to zero","right":"Plasma volume increases proportionally more than red cell mass","en":"Zero red cells? That is not a dilution calculation.","ml":"RBC zero aakki plasma maths cheyyano, calculator pavam."},
+{"id":"owner177-111","subject":"Obstetrics & Gynaecology","wrong":"Maternal plasma volume consistently contracts","right":"Plasma volume increases proportionally more than red cell mass","en":"Plasma expanded. Your volume calculation hit reverse gear.","ml":"Plasma volume koodi, calculation reverse gear-il poyi."},
+{"id":"owner177-116","subject":"Obstetrics & Gynaecology","wrong":"Systemic suppression of LH by estrogen","right":"Local copper-associated inflammatory effects impair sperm function and fertilization","en":"Copper did not secretly enroll in hormone therapy.","ml":"Copper IUD hormone therapy course join cheythittilla."},
+{"id":"owner177-116","subject":"Obstetrics & Gynaecology","wrong":"Permanent surgical occlusion of fallopian tubes","right":"Local copper-associated inflammatory effects impair sperm function and fertilization","en":"That tiny device is not a tubal ligation surgeon.","ml":"Copper IUD-inu tubal surgery license kittiyittilla."},
+{"id":"owner177-116","subject":"Obstetrics & Gynaecology","wrong":"Increased sperm motility through cervical mucus","right":"Local copper-associated inflammatory effects impair sperm function and fertilization","en":"Copper is not sponsoring a sperm Formula One team.","ml":"Copper sperm race-inu sponsor alla, reverse aanu."},
+{"id":"owner177-121","subject":"Paediatrics","wrong":"Skipping with alternating feet","right":"Standing while holding furniture","en":"Walking hasn't launched; skipping is already announcing the sequel.","ml":"Walking release aayilla, skipping already sequel announce cheythu."},
+{"id":"owner177-121","subject":"Paediatrics","wrong":"Hopping on one foot","right":"Standing while holding furniture","en":"One-foot hopping tried to skip the furniture tutorial.","ml":"Furniture pidichu nilkkaan mumbu hopping class venda."},
+{"id":"owner177-121","subject":"Paediatrics","wrong":"Running with coordinated turns","right":"Standing while holding furniture","en":"The toddler tutorial does not start with rally driving.","ml":"Walking tutorial kazhinjittilla, rally driving pinne mathi."},
+{"id":"owner177-124","subject":"Paediatrics","wrong":"It consists exclusively of preformed antibodies","right":"It contains an inactivated toxin that induces antitoxin immunity","en":"That's borrowed immunity; the toxoid runs its own training.","ml":"Ready-made antibodies alla, toxoid immune training class aanu."},
+{"id":"owner177-124","subject":"Paediatrics","wrong":"It provides no antigen-specific immune memory","right":"It contains an inactivated toxin that induces antitoxin immunity","en":"Immune memory missed the memo about getting fired.","ml":"Toxoid training kazhinju memory leave eduthittilla."},
+{"id":"owner177-124","subject":"Paediatrics","wrong":"It contains a pathogen that replicates in the host","right":"It contains an inactivated toxin that induces antitoxin immunity","en":"Toxoid is retired toxin, not a microbial photocopier.","ml":"Toxoid retire cheytha toxin aanu, replication duty illa."},
+{"id":82,"subject":"Psychiatry","wrong":"Neuroleptic malignant syndrome","right":"Tardive dyskinesia","en":"The long-term movement timeline is not an acute syndrome.","ml":"Long-term movement clue acute syndrome-il fit aavilla."},
+{"id":82,"subject":"Psychiatry","wrong":"Acute dystonia","right":"Tardive dyskinesia","en":"Acute dystonia got the calendar invite several months early.","ml":"Acute dystonia calendar-il timing maari vannallo."},
+{"id":82,"subject":"Psychiatry","wrong":"Akathisia","right":"Tardive dyskinesia","en":"Restlessness is not the same choreography as tardive movements.","ml":"Restlessnessum tardive movementum same dance step alla."},
+{"id":"owner177-153","subject":"Psychiatry","wrong":"Free association alone","right":"Exposure and response prevention","en":"OCD's ritual loop needs interruption, not a free podcast.","ml":"Ritual loop cut cheyyanam, free podcast venda."},
+{"id":"owner177-153","subject":"Psychiatry","wrong":"Systematic avoidance","right":"Exposure and response prevention","en":"Avoidance just renewed the fear cycle's annual subscription.","ml":"Avoidance fear cycle-inu yearly subscription renew cheythu."},
+{"id":"owner177-153","subject":"Psychiatry","wrong":"Sleep restriction alone","right":"Exposure and response prevention","en":"Sleep schedules are not ritual-loop repair kits.","ml":"Sleep timetable maattiyaal ritual loop automatic cut aavilla."},
+{"id":84,"subject":"Anaesthesia","wrong":"Oropharyngeal airway","right":"Cuffed endotracheal tube","en":"That airway opens the corridor, but locks no door.","ml":"Airway open cheyyum, pakshe door lock kittilla."},
+{"id":84,"subject":"Anaesthesia","wrong":"Nasopharyngeal airway","right":"Cuffed endotracheal tube","en":"The nasal shortcut forgot to install an aspiration barrier.","ml":"Nasal shortcut-il cuff security guard missing aanu."},
+{"id":84,"subject":"Anaesthesia","wrong":"Simple face mask","right":"Cuffed endotracheal tube","en":"A face mask isn't a passport-controlled tracheal border.","ml":"Face mask outside security aanu, trachea seal alla."},
+{"id":85,"subject":"Anaesthesia","wrong":"Increases local blood flow and speeds systemic absorption","right":"Produces local vasoconstriction and may prolong the block","en":"Adrenaline narrowed the road; you opened extra lanes.","ml":"Adrenaline road narrow aakki, answer extra lanes thurannu."},
+{"id":85,"subject":"Anaesthesia","wrong":"Reverses sodium-channel blockade","right":"Produces local vasoconstriction and may prolong the block","en":"The sodium channels did not get an eviction notice.","ml":"Sodium channel block-inu eviction notice onnum vannittilla."},
+{"id":85,"subject":"Anaesthesia","wrong":"Guarantees absence of systemic toxicity","right":"Produces local vasoconstriction and may prolong the block","en":"Adrenaline is not a toxicity-proof extended warranty.","ml":"Adrenaline toxicity-kku lifetime warranty card alla."},
+{"id":18,"subject":"Radiology","wrong":"Right upper lobe","right":"Right middle lobe","en":"The silhouette sign points downstairs, not upstairs.","ml":"Silhouette clue middle floor aanu, top floor alla."},
+{"id":18,"subject":"Radiology","wrong":"Right lower lobe","right":"Right middle lobe","en":"The heart border didn't relocate next to the diaphragm.","ml":"Heart border diaphragm-inde veetilekku shift cheythittilla."},
+{"id":18,"subject":"Radiology","wrong":"Left lower lobe","right":"Right middle lobe","en":"Wrong side of the chest; the label was right.","ml":"Right heart border kandittu left-il search cheyyunne?"},
+{"id":86,"subject":"Radiology","wrong":"Ultrasound","right":"CT","en":"Those sound waves never applied for an X-ray license.","ml":"Sound waves X-ray license apply cheythittilla, ponnu."},
+{"id":86,"subject":"Radiology","wrong":"MRI","right":"CT","en":"Magnets are powerful, but they aren't tiny X-ray machines.","ml":"Magnet strong aanu, X-ray machine aayittilla."},
+{"id":86,"subject":"Radiology","wrong":"Both ultrasound and MRI","right":"CT","en":"Sound and magnets formed the wrong radiation committee.","ml":"Soundum magnetum ionising radiation committee-il members alla."},
+{"id":"owner177-055","subject":"Forensic Medicine","wrong":"To eliminate the need for correct specimen labeling","right":"To preserve traceability of possession and handling","en":"Chain of custody cannot read an unlabeled specimen's mind.","ml":"Custody chain-inu specimen label illathe mind reading ariyilla."},
+{"id":"owner177-055","subject":"Forensic Medicine","wrong":"To replace laboratory quality control","right":"To preserve traceability of possession and handling","en":"A custody log is not the lab's quality manager.","ml":"Custody log lab quality manager posting eduthittilla."},
+{"id":"owner177-055","subject":"Forensic Medicine","wrong":"To guarantee a particular legal outcome","right":"To preserve traceability of possession and handling","en":"The specimen log is not a courtroom fortune teller.","ml":"Specimen log court result predict cheyyunna jyothishan alla."},
+{"id":"owner177-056","subject":"Forensic Medicine","wrong":"Rib count","right":"Pelvis","en":"Counting ribs is not the pelvis's secret competitor.","ml":"Rib count cheythittu pelvis-ne competition-il tholppikkan nokkalle."},
+{"id":"owner177-056","subject":"Forensic Medicine","wrong":"Distal phalanges alone","right":"Pelvis","en":"Tiny finger bones are not the whole skeletal detective squad.","ml":"Finger bones-inu full forensic detective squad duty venda."},
+{"id":"owner177-056","subject":"Forensic Medicine","wrong":"Number of lumbar vertebrae","right":"Pelvis","en":"Lumbar arithmetic cannot replace the pelvis's anatomical clues.","ml":"Lumbar counting kondu pelvis clue replace aavilla."},
+{"id":54,"subject":"Biochemistry","wrong":"DNA helicase","right":"DNA ligase","en":"Helicase unzips DNA; it didn't bring the superglue.","ml":"Helicase zip thurakkum, ottikkan Fevicol vere undu."},
+{"id":54,"subject":"Biochemistry","wrong":"Primase","right":"DNA ligase","en":"Primase started the group project, ligase finished it.","ml":"Primase opening ceremony kazhinju; closing ligase-inte aanu."},
+{"id":54,"subject":"Biochemistry","wrong":"Topoisomerase","right":"DNA ligase","en":"Topoisomerase untangles cables, not Okazaki's broken pieces.","ml":"DNA tangles maattan topoisomerase, pieces ottikkan alla."},
+{"id":42,"subject":"Biochemistry","wrong":"Fructose-1-phosphate","right":"Galactitol","en":"Galactose ordered cataracts; fructose crashed the wrong party.","ml":"Galactose-inte lens aanu, fructose enthina guest aayi vannathu?"},
+{"id":42,"subject":"Biochemistry","wrong":"Sorbitol","right":"Galactitol","en":"Sorbitol brought its diabetic ID to galactosaemia.","ml":"Sorbitol diabetes ID kaanichu; ivide galactose department aanu."},
+{"id":42,"subject":"Biochemistry","wrong":"Lactate","right":"Galactitol","en":"Lactate took a wrong turn into the lens.","ml":"Lactate lens-il vannal galactitol evide pokum?"},
+{"id":57,"subject":"Pathology","wrong":"IgE-mediated mast-cell degranulation","right":"Immune-complex deposition with complement activation","en":"IgE brought allergy confetti to an immune-complex meeting.","ml":"IgE allergy party-kku ready; ivide complexes aanu."},
+{"id":57,"subject":"Pathology","wrong":"T-cell-mediated delayed response","right":"Immune-complex deposition with complement activation","en":"T cells arrived fashionably late to the Arthus reaction.","ml":"T cells late aanu; Arthus already programme thudangi."},
+{"id":57,"subject":"Pathology","wrong":"Antibody-mediated receptor stimulation","right":"Immune-complex deposition with complement activation","en":"Receptor stimulation tried to steal the immune-complex spotlight.","ml":"Receptor stimulation alla, immune complexes aanu main scene."},
+{"id":43,"subject":"Pathology","wrong":"IgA nephropathy","right":"Post-streptococcal glomerulonephritis","en":"IgA forgot to wait for the two-week interval.","ml":"IgA-kku randazhcha waiting period onnum ishtamalla."},
+{"id":43,"subject":"Pathology","wrong":"Minimal change disease","right":"Post-streptococcal glomerulonephritis","en":"Minimal change missed the complement drop and granular deposits.","ml":"C3 kuranju; minimal change ithonnum kandilla."},
+{"id":43,"subject":"Pathology","wrong":"Alport syndrome","right":"Post-streptococcal glomerulonephritis","en":"Alport brought a family tree to a postinfectious case.","ml":"Alport family tree eduthu; ivide sore throat clue aanu."},
+{"id":44,"subject":"Pharmacology","wrong":"Angiotensin II","right":"Bradykinin","en":"ACE inhibition sent angiotensin DOWN, not into the cough.","ml":"Angiotensin kuranju, cough-inte parcel bradykinin aanu."},
+{"id":44,"subject":"Pharmacology","wrong":"Aldosterone","right":"Bradykinin","en":"Aldosterone handles salt; leave the coughing to bradykinin.","ml":"Aldosterone uppu nokkatte; cough bradykinin-inte duty aanu."},
+{"id":44,"subject":"Pharmacology","wrong":"Renin","right":"Bradykinin","en":"Renin isn't the culprit behind that ACE-inhibitor soundtrack.","ml":"Renin alla ponnu, bradykinin aanu cough DJ."},
+{"id":58,"subject":"Pharmacology","wrong":"Penicillin-binding proteins","right":"D-Ala-D-Ala termini of peptidoglycan precursors","en":"Vancomycin isn't a penicillin wearing a fake moustache.","ml":"Vancomycin penicillin alla, meesha vechalum maariyilla."},
+{"id":58,"subject":"Pharmacology","wrong":"The 30S ribosomal subunit","right":"D-Ala-D-Ala termini of peptidoglycan precursors","en":"Vancomycin came for the wall, not the ribosome.","ml":"Cell wall-il pani; ribosome-il contractor enthina?"},
+{"id":58,"subject":"Pharmacology","wrong":"DNA gyrase","right":"D-Ala-D-Ala termini of peptidoglycan precursors","en":"Vancomycin isn't moonlighting as a fluoroquinolone.","ml":"Vancomycin-inu gyrase duty kodukkanda, wall pani undu."},
+{"id":6,"subject":"Microbiology","wrong":"Blood agar","right":"Lowenstein–Jensen medium","en":"TB ordered eggs, not a steak on blood agar.","ml":"TB-kku egg medium aanu, blood agar menu alla."},
+{"id":6,"subject":"Microbiology","wrong":"MacConkey agar","right":"Lowenstein–Jensen medium","en":"MacConkey couldn't lactose-ferment its way into this one.","ml":"MacConkey lactose nokkatte; TB-kku egg medium venam."},
+{"id":6,"subject":"Microbiology","wrong":"Thayer–Martin medium","right":"Lowenstein–Jensen medium","en":"Thayer-Martin got a TB invitation meant for Neisseria.","ml":"Thayer-Martin Neisseria party-il aanu; venue maari poyi."},
+{"id":61,"subject":"Microbiology","wrong":"IgA","right":"IgG","en":"IgA booked a breast-milk ticket, not a placental one.","ml":"IgA paalil varum; placenta flight IgG-inte aanu."},
+{"id":61,"subject":"Microbiology","wrong":"IgM","right":"IgG","en":"IgM's pentamer couldn't fit through the placental boarding gate.","ml":"IgM pentamer aanu; placenta boarding pass kittiyilla."},
+{"id":61,"subject":"Microbiology","wrong":"IgE","right":"IgG","en":"IgE brought allergies to a placental immunology question.","ml":"IgE allergy department-il aanu; placenta gate IgG-inte."},
+{"id":27,"subject":"Community Medicine","wrong":"More false positives","right":"Fewer false positives","en":"More false positives? Specificity just cancelled their membership.","ml":"Specificity koodiyal false positives-inu membership illa."},
+{"id":27,"subject":"Community Medicine","wrong":"Lower positive predictive value necessarily","right":"Fewer false positives","en":"PPV didn't get promoted by falling down the stairs.","ml":"False positives kuranju; PPV enthina thazhe chaadunne?"},
+{"id":27,"subject":"Community Medicine","wrong":"More false negatives necessarily","right":"Fewer false positives","en":"False negatives belong to sensitivity's inbox, not specificity's.","ml":"False negatives sensitivity department aanu, specificity alla."},
+{"id":65,"subject":"Community Medicine","wrong":"Risk ratio","right":"Odds ratio","en":"Risk ratio wants follow-up; case-control already knows the ending.","ml":"Risk ratio follow-up chodichu; case-control climax already kandu."},
+{"id":65,"subject":"Community Medicine","wrong":"Incidence rate","right":"Odds ratio","en":"Incidence needs a denominator this study didn't recruit.","ml":"Incidence-inu denominator venam; case-control list mathiyaavilla."},
+{"id":65,"subject":"Community Medicine","wrong":"Number needed to treat","right":"Odds ratio","en":"NNT crashed the observational party without a treatment trial.","ml":"Treatment trial illa; NNT evide ninnu vannu?"},
+{"id":45,"subject":"Medicine","wrong":"Anti-voltage-gated calcium channel","right":"Anti-acetylcholine receptor","en":"LEMS brought calcium channels to a postsynaptic fight.","ml":"Calcium channel presynaptic aanu; ivide postsynaptic scene."},
+{"id":45,"subject":"Medicine","wrong":"Anti-MuSK only in all cases","right":"Anti-acetylcholine receptor","en":"MuSK didn't sign an exclusive contract with myasthenia.","ml":"MuSK-inu myasthenia full monopoly onnum illa."},
+{"id":45,"subject":"Medicine","wrong":"Anti-GQ1b","right":"Anti-acetylcholine receptor","en":"GQ1b got off at the wrong ophthalmoplegia station.","ml":"GQ1b Miller Fisher route aanu; station maari."},
+{"id":71,"subject":"Medicine","wrong":"High cortisol and low ACTH","right":"Low cortisol, high ACTH and often high potassium","en":"The adrenals resigned; cortisol didn't get a promotion.","ml":"Adrenal duty poyi; cortisol-inu promotion engane kitti?"},
+{"id":71,"subject":"Medicine","wrong":"Low cortisol and low ACTH with low potassium","right":"Low cortisol, high ACTH and often high potassium","en":"Low ACTH points upstairs, not at the adrenal gland.","ml":"ACTH kuranjaal upstairs nokku, adrenal-ne vilikkanda."},
+{"id":71,"subject":"Medicine","wrong":"High aldosterone and low renin","right":"Low cortisol, high ACTH and often high potassium","en":"A failing adrenal didn't secretly upgrade its aldosterone factory.","ml":"Adrenal factory down aanu; aldosterone production koodiyilla."},
+{"id":15,"subject":"Orthopaedics","wrong":"Radial nerve","right":"Axillary nerve","en":"Radial nerve lives down the shaft, not upstairs.","ml":"Radial nerve shaft-il aanu; address maari ponnu."},
+{"id":15,"subject":"Orthopaedics","wrong":"Ulnar nerve","right":"Axillary nerve","en":"Ulnar nerve brought elbow problems to a shoulder meeting.","ml":"Ulnar nerve elbow-il aanu; shoulder meeting enthina?"},
+{"id":15,"subject":"Orthopaedics","wrong":"Median nerve","right":"Axillary nerve","en":"Median nerve wandered into the wrong humeral neighbourhood.","ml":"Median nerve-inu shoulder-il wrong address kitti."},
+{"id":35,"subject":"Orthopaedics","wrong":"Axillary","right":"Radial","en":"Axillary lives upstairs; wrist extension lives with radial.","ml":"Axillary shoulder nokkatte; wrist extension radial-inte pani."},
+{"id":35,"subject":"Orthopaedics","wrong":"Median","right":"Radial","en":"Median didn't break the wrist-extension contract; radial did.","ml":"Wrist extension median-inte duty alla, radial absent aanu."},
+{"id":35,"subject":"Orthopaedics","wrong":"Ulnar","right":"Radial","en":"Ulnar brought finger problems to a wrist-drop question.","ml":"Ulnar finger department aanu; wrist drop radial scene."},
+{"id":16,"subject":"Dermatology","wrong":"Pemphigus vulgaris","right":"Bullous pemphigoid","en":"Pemphigus blisters upstairs; basement membrane called pemphigoid.","ml":"Pemphigus upstairs aanu; basement-il pemphigoid thamasikkunnu."},
+{"id":16,"subject":"Dermatology","wrong":"Dermatitis herpetiformis","right":"Bullous pemphigoid","en":"Herpetiformis brought IgA to the IgG basement party.","ml":"Herpetiformis IgA eduthu; basement-il IgG aanu scene."},
+{"id":16,"subject":"Dermatology","wrong":"Pemphigus foliaceus","right":"Bullous pemphigoid","en":"Foliaceus prefers the surface; this blister went underground.","ml":"Foliaceus mukalil aanu; blister basement-il ethiyallo."},
+{"id":36,"subject":"Dermatology","wrong":"BP180","right":"Desmoglein 3","en":"BP180 works downstairs, not in the fishnet department.","ml":"BP180 basement-il aanu; fishnet upstairs-il nokku."},
+{"id":36,"subject":"Dermatology","wrong":"Type VII collagen","right":"Desmoglein 3","en":"Type VII collagen anchors downstairs; desmoglein handles adhesion upstairs.","ml":"Type VII basement-il duty aanu; fishnet vere floor."},
+{"id":36,"subject":"Dermatology","wrong":"Epidermal transglutaminase","right":"Desmoglein 3","en":"Transglutaminase took a wrong turn from dermatitis herpetiformis.","ml":"Transglutaminase DH route-il aanu; ivide fishnet scene."}
 ];
-// Chapter-specific fallbacks for a long ENT revision session.
-const ROAST_ENT_CHAPTER_V5={
-"Ear anatomy and physiology":{en:["The middle ear has three ossicles, not a spare-parts inventory.","The distractor just installed itself on the wrong side of the membrane.","That option took the scenic route through the temporal bone."],ml:["Moonu ossicles aanu. Ee option extra fitting aano? 😂","Membrane-inde side maari poyi; electrician-ne vilikkano?"]},
-"Hearing loss and audiology":{en:["The audiogram was trying its best; the distractor kept interrupting.","The hearing test has identified a very loud wrong answer.","That option has excellent volume and poor signal quality."],ml:["Audiogram nokkiyo? Aa option-inu volume maathram koodi. 😂","Hearing test kazhinju, distractor-inu noise cancellation venam."]},
-"Otitis and ear complications":{en:["The ear examination had an address. The distractor delivered the package next door.","The otoscope has logged a complaint about that guest.","That option turned up to the wrong ear clinic."],ml:["Otoscope clue kaanichallo; aa option vere room-il aanu. 😂","Ear clinic-il aa option appointment maari vannu."]},
-"Vestibular disorders":{en:["The answer was standing still. The distractor took a spinning chair.","That option has excellent rotation and questionable orientation.","The balance system would like the distractor to stop doing cartwheels."],ml:["Balance chodichu; aa option circus-il keri. 😂","Direction nokkiyo? Ee option full U-turn aanu."]},
-"Nose and paranasal sinuses":{en:["That distractor got lost in the sinus floor plan.","The correct landmark was right there; the option booked a connecting flight.","The nasal passage is narrow, but that option found a very creative detour."],ml:["Sinus map-il location undu; aa option vere junction-il aanu. 😂","Nose question-il ee option route maatti poyi."]},
-"Pharynx and tonsils":{en:["The distractor auditioned on the wrong floor of the pharynx.","The throat anatomy diagram would like its coordinates back.","That option did a full speech without addressing the question."],ml:["Pharynx-il floor maari poyi. Lift evide? 😂","Tonsil question-inu aa option full speech paranju. Clue miss aayi."]},
-"Larynx and voice":{en:["The distractor borrowed the microphone without being on the programme.","The vocal folds are in sync; that option is lip-syncing to another song.","That answer has stage presence and the wrong anatomical role."],ml:["Mic kitti, paattu vere. Larynx question aanu! 😂","Aa option audition pass aayi; role maathram vere."]},
-"Head and neck disorders":{en:["The landmark was specific; the distractor gave us an entire postcode.","That option is doing a head-and-neck tour nobody booked.","The map has requested a refund for this particular detour."],ml:["Location identify cheyyaan paranju, aa option world tour poyi. 😂","Landmark avide undu. GPS enthina vere route kaanikkunne?"]},
-"ENT emergencies and instruments":{en:["The instrument tray thinks that option belongs in a different kit.","That distractor walked in with the wrong instrument and a lot of confidence.","The checklist has quietly removed that option from the trolley."],ml:["Instrument tray nokkiyo? Ee option vere kit-il aanu. 😂","Correct instrument avide undu. Toolbox mystery box alla."]}
-};
-const ROAST_PAIR_TEXT_V5=[
-[["Why is folic acid applying for a job in a bacterial foot infection?"],["Bacteriakkum vitamin subscription eduthu kodukkano? 😂"]],
-[["Those are antibodies, not spare parts from the mechanic's workshop."],["Workshop maari poyi; antibodies aanu, spare parts alla."]],
-[["OAE turned up to work. The distractor still fired the outer hair cells."],["OAE present aanu. Joli cheytha cells-ne enthina suspend cheyyunne? 😂"]],
-[["The signal reached the cochlea; that option invented a traffic jam in the middle ear."],["Signal cochlea vare ethi. Pinne middle ear-il block evide?"]],
-[["ABR isn't even responding and that option has already sent a case file to the thalamus."],["ABR absent, investigation thalamus vare poyo? CID aano? 😂"]],
-[["Stapedotomy is not a secret hair-cell regeneration clinic."],["Stapedotomy aano stem cell lab aano? 😂"]],
-[["Five millilitres of canal volume just asked what happened to the intact membrane."],["5 mL volume kandittum membrane intact? Graph-inu shock aayi."]],
-[["A blocked probe, and that option has already hired a plumber for the aqueduct."],["Probe block aayi. Aqueduct-il plumber-ne ayakkano? 😂"]],
-[["The stapes head is still there; that option has ordered a replacement for everything."],["Stapes head avide undu, full replacement enthina?"]],
-[["An invisible stapes head is not a reliable support for a prosthesis."],["Missing stapes head-il prosthesis vekkan engane? Magic aano? 😂"]],
-[["Zenker was above the muscle. The distractor has moved it downstairs."],["Above aanu, downstairs alla. Zenker-ne relocate cheythallo. 😂"]],
-[["Sound transmission and the taste pathway have accidentally swapped question papers."],["Sound chodichappol food review thudangiyo? 😂"]]
-];
-// Existing per-question English lines remain eligible. Unlabelled Manglish
-// is excluded from this mix: the new curated Malayalam lines replace it.
-function existingEnglishRoast(question){
- const line=typeof question.practiceRoast==="string"?question.practiceRoast.trim():"";
- if(!line)return "";
- if(question.practiceRoastLanguage==="en"||question.practiceRoastLanguage==="english")return line;
- if(question.practiceRoastLanguage)return "";
- if(/[\u0d00-\u0d7f]/u.test(line)||/\b(?:aanu|aan|alla|aano|aanallo|aayirunnu|aayi|aayallo|alle|entha|enthina|enthu|eda|edi|mole|ponne|nee|nammal|namukk|ninte|nokku|nokki|nokkiyo|cheythu|cheythallo|cheyyaan|cheyyam|cheyyunnu|poyi|poyo|vannu|vannallo|kitti|kittum|undo|undu|illa|illallo|maathram|mathram|mathi|venam|venda|evide|evidunnu|ithu|ithentha|oru|aa|ee|pinne|vere|pole|pidichu|koduthu|kodukkam|kodukkano|kazhinju|ethiyallo|valare|kurachu|adutha)\b|-(?:inu|inte|il|ile|ne|um|ye|ode|kku)\b/i.test(line))return "";
- return line;
+const CURATED_ROAST_INDEX_V7=new Map();
+for(const record of CURATED_ROASTS_V7){
+ const key=String(record.id);
+ if(!CURATED_ROAST_INDEX_V7.has(key))CURATED_ROAST_INDEX_V7.set(key,[]);
+ CURATED_ROAST_INDEX_V7.get(key).push(record);
 }
-// V6: pair-aware feedback. Never promote a chapter joke, unreviewed imported
-// roast, or motivational fallback to a question-specific roast.
-const ANSWER_PAIR_ROASTS_V6=[
- {subject:"ENT",stem:/pharyngitis|lemierre/i,right:/fusobacterium necrophorum/i,wrong:/staphylococcus aureus/i,en:["Staph aureus already has a full-time job causing infections. Stop giving it Fusobacterium's Lemierre syndrome shift.","Staph aureus tried to claim the jugular vein case, but Fusobacterium necrophorum has the classic post-pharyngitis paper trail."],ml:["Staph aureus-inu already full duty aanu. Lemierre syndrome-um athinte thalayil vekkaathe; Fusobacterium aanu ivide classic suspect."]},
- {subject:"ENT",stem:/pharyngitis|lemierre/i,right:/fusobacterium necrophorum/i,wrong:/streptococcus pyogenes/i,en:["Strep pyogenes got the sore throat invitation. The jugular vein thrombosis and septic emboli are Fusobacterium necrophorum's classic calling card."],ml:["Sore throat kandappol Strep pyogenes vannu. Pakshe jugular thrombosis koodi vannappol Fusobacterium-ne vilikkanam!"]},
- {subject:"ENT",stem:/pharyngitis|lemierre/i,right:/fusobacterium necrophorum/i,wrong:/mycoplasma pneumoniae/i,en:["Mycoplasma pneumoniae saw pulmonary nodules and tried to sneak into a jugular thrombophlebitis question. Fusobacterium necrophorum has the actual booking."],ml:["Lung nodules kandittu Mycoplasma vannu; jugular vein clue Fusobacterium necrophorum-inte address aanu!"]},
-];
-const ANSWER_ROAST_FORMS_V6={
- en:[
-  (w,r)=>w+" submitted a very confident application for "+r+"'s job. The answer key rejected the transfer.",
-  (w,r)=>"The casting director picked "+w+" for a role written for "+r+". Wrong script.",
-  (w,r)=>w+" tried to gatecrash "+r+"'s viva. Even the examiner checked the guest list.",
-  (w,r)=>"Plot twist: "+w+" was the red herring. "+r+" had the actual evidence.",
-  (w,r)=>w+" brought a great CV to the wrong interview. The position belongs to "+r+".",
-  (w,r)=>"If the answer key had a lost-and-found, "+w+" would be waiting there. This one's "+r+".",
-  (w,r)=>w+" is auditioning for a sequel. The lead in this question is "+r+".",
-  (w,r)=>"The medical textbook did not authorize this crossover: "+w+" in "+r+"'s question.",
-  (w,r)=>w+" arrived with a press release; "+r+" arrived with the evidence.",
-  (w,r)=>"Nice try, "+w+". But the examiner has already stamped "+r+" on this case file.",
-  (w,r)=>w+" sent a connection request to this stem. "+r+" is the confirmed match.",
-  (w,r)=>w+" brought the wrong file to rounds. "+r+" is on today's answer sheet."
- ],
- ml:[
-  (w,r)=>w+"-inu ivide duty roster-il peru illa; "+r+" aanu shift-il. 😭",
-  (w,r)=>w+" full confidence-il vannu, pakshe examiner "+r+"-ine aanu vilichath.",
-  (w,r)=>w+" guest appearance aayirunnu; main role "+r+"-inu aanu. 😂",
-  (w,r)=>w+"-inte application vere department-il aanu. Ivide vacancy "+r+"-inu.",
-  (w,r)=>w+" case file eduthu vannu, pakshe "+r+"-inte peru aanu athil.",
-  (w,r)=>w+" audition-il vannu; script already "+r+"-inu koduthu kazhinju.",
-  (w,r)=>w+"-inu wrong address aayi poyi; "+r+" aanu ivide correct answer.",
-  (w,r)=>w+"-ine highlight cheythalum answer key "+r+"-ine maattilla. 😂"
- ]
-};
-// Domain and clue-specific contrasts: no extra medical claims; both options
-// are drawn directly from the current question, never from another record.
-const ANSWER_CLUE_FORMS_V6=[
- {pattern:/\b(?:gram stain|culture|agar|bacteri\w*|pathogen|organism|microbe)\b/i,en:(w,r)=>w+" tried to put its name on the lab report. The specimen in this question belongs with "+r+".",ml:(w,r)=>w+" lab report-il peru ezhuthaan vannu; clue "+r+"-ine aanu point cheyyunne."},
- {pattern:/\b(?:nerve|muscle|artery|vein|foramen|plexus|innervat\w*)\b/i,en:(w,r)=>w+" took the wrong route through the anatomy atlas. The destination on this question is "+r+".",ml:(w,r)=>w+" atlas-il route maari poyi; stop "+r+" aanu."},
- {pattern:/\b(?:calculate|percentage|ratio|value|how many|how much|mmhg|ml\/min)\b/i,en:(w,r)=>w+" somehow made it through the calculations without the answer key's permission. The result is "+r+".",ml:(w,r)=>w+" calculation-il shortcut eduthu; key-il "+r+" aanu."},
- {pattern:/\b(?:drug|antagonist|agonist|medication|receptor|pharmac\w*)\b/i,en:(w,r)=>w+" volunteered for the prescription pad before reading the indication. The keyed option is "+r+".",ml:(w,r)=>w+" prescription pad-il kayari; questioninu "+r+" aanu match."},
- {pattern:/\b(?:ct|mri|ultrasound|radiograph|imaging|x-ray|scan)\b/i,en:(w,r)=>w+" tried to photobomb the scan. The keyed finding is "+r+".",ml:(w,r)=>w+" scan-il photobomb cheythu; key "+r+" aanu."}
-];
-let answerRecentV6=null;
-function answerRecent(){
- if(answerRecentV6===null){
-  try{const v=JSON.parse(localStorage.getItem(KEY+":answer-roast-recent-v6")||"[]");answerRecentV6=Array.isArray(v)?v.filter(x=>typeof x==="string").slice(-8):[];}catch(_){answerRecentV6=[];}
- }
- return answerRecentV6;
-}
-function rememberAnswerForm(id){
- answerRecentV6=[...answerRecent(),id].slice(-8);
- try{localStorage.setItem(KEY+":answer-roast-recent-v6",JSON.stringify(answerRecentV6));}catch(_){}
-}
-function roastOption(q,i){
- const raw=q.o[i];
- if(typeof raw!=="string"||!raw.trim())return "";
- const value=raw.trim().replace(/\s+/g," ");
- return value.length<=85?value:"Option "+String.fromCharCode(65+i)+" ("+Array.from(value).slice(0,78).join("")+"…)";
+const normalizeRoastOptionV7=value=>typeof value==="string"?value.normalize("NFC").trim().replace(/\s+/g," "):"";
+function validShortRoastV7(line){
+ if(typeof line!=="string"||!line.trim())return false;
+ const words=line.trim().split(/\s+/).length;
+ return words>=5&&words<=12&&line.length<=120&&!/[\r\n]/.test(line);
 }
 function selectQuestionReaction(mood,q,picked,chapter){
  if(!q||!Array.isArray(q.o)||!Number.isInteger(picked)||!Number.isInteger(q.a)||picked<0||q.a<0||picked>=q.o.length||q.a>=q.o.length)return "";
  if(picked===q.a)return takeUnseenReaction("study-feedback-"+mood,STUDY_REACTION_DECKS[mood]);
- const stem=String(q.q||"").replace(/[\u2018\u2019]/g,"'");
- const context=[stem,chapter,...q.o].join(" ");
- const sensitive=/\b(?:suicid\w*|sexual assault|sexual offences?|rape|child abuse|self.harm|domestic violence|abuse|fatal|death|died|dying|stillbirth|miscarriage|perinatal loss|overdose|homicide|assault|trauma|terminal|malignancy|cancer|carcinoma|emergency|resuscitation|shock|haemorrhage|hemorrhage|severe distress)\b/i.test(context);
- // Let the explanation speak for sensitive cases, not a joke or filler.
- if(sensitive)return "";
- const wrong=roastOption(q,picked),right=roastOption(q,q.a);
+ // Exact question ID plus exact keyed and selected answer text, even after
+ // option shuffling. If the key or choices change, withhold the old joke.
+ const wrong=normalizeRoastOptionV7(q.o[picked]),right=normalizeRoastOptionV7(q.o[q.a]);
  if(!wrong||!right||wrong===right)return "";
- const subject=String(q.s||"");
+ const context=[q.q,...q.o].join(" ");
+ const sensitive=/\b(?:suicid\w*|sexual assault|sexual offences?|rape|child abuse|self.harm|domestic violence|abuse|fatal|death|died|dying|stillbirth|miscarriage|perinatal loss|overdose|homicide|assault|trauma|terminal|malignancy|cancer|carcinoma|emergency|resuscitation|shock|haemorrhage|hemorrhage|severe distress)\b/i.test(context);
+ if(sensitive)return "";
+ const matches=(CURATED_ROAST_INDEX_V7.get(String(q.id))||[]).filter(r=>r.subject===q.s&&normalizeRoastOptionV7(r.wrong)===wrong&&normalizeRoastOptionV7(r.right)===right);
+ if(!matches.length)return "";
  const lang=ROAST_LANGUAGE_SCHEDULE_V5[roastLanguageCount()%ROAST_LANGUAGE_SCHEDULE_V5.length];
- const history="context-roast-v3"; // retain seen history from the prior release
- const negative=/\b(?:not|except|least|incorrect|false)\b/i.test(stem);
- const originalWrong=q.o[picked],originalRight=q.o[q.a];
- // Curated lines require the exact option pair. Negated stems only use the
- // safe literal option contrast to avoid reversing a clinical assertion.
- const exact=negative?[]:ANSWER_PAIR_ROASTS_V6.flatMap(rule=>rule.subject===subject&&rule.stem.test(stem)&&rule.wrong.test(originalWrong)&&rule.right.test(originalRight)?rule[lang]:[]);
- const legacy=negative?[]:PAIR_ROASTS_V3.flatMap((rule,i)=>rule.subject===subject&&rule.stem.test(stem)&&rule.wrong.test(originalWrong)&&rule.right&&rule.right.test(originalRight)?(ROAST_PAIR_TEXT_V5[i]?.[lang==="en"?0:1]||[]).map(line=>line+" ("+wrong+" → "+right+")"):[]);
- let line=takeUnseenReaction(history,exact)||takeUnseenReaction(history,legacy);
- if(!line){
-  const forms=ANSWER_ROAST_FORMS_V6[lang].map((fn,i)=>({id:lang+":general:"+i,text:fn(wrong,right)}));
-  if(!negative)ANSWER_CLUE_FORMS_V6.forEach((rule,i)=>{if(rule.pattern.test(stem))forms.unshift({id:lang+":clue:"+i,text:rule[lang](wrong,right)});});
-  const recent=answerRecent();
-  // Prefer relevant clue forms when they are fresh. Otherwise rotate through
-  // unseen pair contrasts; never recycle an exhausted joke just to fill space.
-  const eligible=forms.filter(f=>!recent.includes(f.id));
-  const clue=eligible.filter(f=>f.id.includes(":clue:"));
-  line=takeUnseenReaction(history,clue.map(f=>f.text))||takeUnseenReaction(history,eligible.map(f=>f.text))||takeUnseenReaction(history,forms.map(f=>f.text));
-  if(line){const form=forms.find(f=>f.text===line);if(form)rememberAnswerForm(form.id);}
- }
- // Rescue mood now uses the same light, option-focused humor rather than
- // personal criticism or an unrelated motivational quote.
+ const eligible=matches.map(r=>r[lang]).filter(validShortRoastV7);
+ const line=takeUnseenReaction("context-roast-v3",eligible);
+ // Keep the exact 60/40 schedule for displayed jokes. No alternate-language
+ // substitution, repeat, or generic text when an eligible line is missing.
  if(line)advanceRoastLanguage();
  return line;
 }
