@@ -14,19 +14,15 @@ const draw=(run,q,i,mood="tease",chapter=q.t)=>run("selectQuestionReaction("+[mo
 const run=boot(),records=JSON.parse(run("JSON.stringify(CURATED_ROASTS_V7)"));
 const subjects=new Set(records.map(r=>r.subject));
 assert.equal(subjects.size,19);
-const registeredPaths=["question-bank/batches/draft-ent-uploaded-otology-batch-01-20261230.json","question-bank/batches/draft-ent-uploaded-otology-batch-02-20261230.json","question-bank/batches/draft-ent-uploaded-otology-batch-03-20261230.json","question-bank/batches/draft-ent-uploaded-otology-batch-04-20261230.json","question-bank/batches/draft-ent-uploaded-otology-batch-05-20261230.json","question-bank/batches/draft-ent-ear-audiology-20261230.json","question-bank/batches/draft-ent-nose-pharynx-20261230.json","question-bank/batches/draft-ophthalmology-lens-revision-20261228.json","question-bank/batches/draft-ophthalmology-revision-emb-20261228.json","question-bank/batches/draft-ophthalmology-revision-surgery-20261228.json","question-bank/batches/draft-ophthalmology-pyqconcept-lens-20261228.json","question-bank/batches/draft-ophthalmology-pyqconcept-anatomy-20261228.json","question-bank/batches/draft-anatomy-head-neck-pdf-024.json","question-bank/batches/draft-anatomy-neuroanatomy-pdf-021.json","question-bank/batches/draft-physiology-priority-hard-20261227-membrane.json","question-bank/batches/draft-physiology-priority-hard-20261227-adrenal-repro.json","question-bank/batches/draft-physiology-priority-hard-20261227-renal-tubular.json","question-bank/batches/draft-autogen-pilot-chatgpt-respiratory-20261209-screened.json","question-bank/batches/draft-owner177-forensic-medicine-20261209.json","question-bank/batches/draft-owner177-obstetrics-gynaecology-20261209.json","question-bank/batches/draft-owner177-paediatrics-20261209.json","question-bank/batches/draft-owner177-psychiatry-20261209.json","question-bank/batches/draft-owner177-surgery-20261209.json"];
+const registeredPaths=["question-bank/batches/draft-ent-uploaded-otology-batch-01-20261230.json","question-bank/batches/draft-ent-uploaded-otology-batch-02-20261230.json","question-bank/batches/draft-ent-uploaded-otology-batch-03-20261230.json","question-bank/batches/draft-ent-uploaded-otology-batch-04-20261230.json","question-bank/batches/draft-ent-uploaded-otology-batch-05-20261230.json","question-bank/batches/draft-ent-ear-audiology-20261230.json","question-bank/batches/draft-ophthalmology-lens-revision-20261228.json","question-bank/batches/draft-ophthalmology-revision-emb-20261228.json","question-bank/batches/draft-ophthalmology-revision-surgery-20261228.json","question-bank/batches/draft-ophthalmology-pyqconcept-lens-20261228.json","question-bank/batches/draft-ophthalmology-pyqconcept-anatomy-20261228.json","question-bank/batches/draft-ent-nose-pharynx-20261230.json","question-bank/batches/draft-anatomy-head-neck-pdf-024.json","question-bank/batches/draft-anatomy-neuroanatomy-pdf-021.json","question-bank/batches/draft-physiology-priority-hard-20261227-membrane.json","question-bank/batches/draft-physiology-priority-hard-20261227-adrenal-repro.json","question-bank/batches/draft-physiology-priority-hard-20261227-renal-tubular.json","question-bank/batches/draft-autogen-pilot-chatgpt-respiratory-20261209-screened.json","question-bank/batches/draft-owner177-surgery-20261209.json","question-bank/batches/draft-owner177-obstetrics-gynaecology-20261209.json","question-bank/batches/draft-owner177-paediatrics-20261209.json","question-bank/batches/draft-owner177-psychiatry-20261209.json","question-bank/batches/draft-owner177-forensic-medicine-20261209.json","question-bank/batches/draft-dermatology-extended-2-20261230.json","question-bank/batches/draft-dermatology-extended-3-20261230.json","question-bank/batches/draft-owner177-pathology-20261209.json","question-bank/batches/draft-owner177-pharmacology-20261209.json","question-bank/batches/draft-owner177-microbiology-20261209.json","question-bank/batches/draft-owner177-medicine-20261209.json","question-bank/batches/draft-community-epidemiology-005.json","question-bank/batches/draft-community-screening-007.json","question-bank/batches/draft-anatomy-upper-limb-owner-pdf-20261209-a.json","question-bank/batches/draft-anatomy-cv-embryology-pdf-029.json","question-bank/batches/draft-physiology-cardiovascular-pdf-020.json","question-bank/batches/draft-physiology-renal-hard-20261226.json","question-bank/batches/draft-owner-pdf-rotator-cuff-20261209-e.json"];
 let questions;
 if(process.env.ROAST_QA_FIXTURES)questions=JSON.parse(fs.readFileSync(process.env.ROAST_QA_FIXTURES,"utf8"));
 else{
  const manifest=JSON.parse(fs.readFileSync(new URL("../question-bank/manifest.json",import.meta.url),"utf8"));
  const registered=new Set(manifest.batches.map(b=>b.path));
  questions=[];
- for(const prefix of ["let bank=[","const expansionBank=["]){
-  const start=source.indexOf(prefix),end=source.indexOf("\n];",start);
-  assert(start>=0&&end>start);
-  const name=prefix.match(/(?:let|const) (\w+)/)[1];
-  questions.push(...vm.runInNewContext(source.slice(start,end+3)+"\n"+name));
- }
+ const start=source.indexOf("let bank=["),tail=source.indexOf("bank.push(...supplementaryDraftBank008",start),end=source.indexOf("\n",tail);assert(start>=0&&tail>start&&end>tail);
+ questions.push(...vm.runInNewContext(source.slice(start,end)+"\nbank"));
  for(const path of registeredPaths){
   assert(registered.has(path),path+" must be registered");
   const batch=JSON.parse(fs.readFileSync(new URL("../"+path,import.meta.url),"utf8"));
@@ -50,16 +46,20 @@ for(const r of records){
 }
 const values=new Map(),store=storage(values);let rotating=boot(store);
 const served=new Set(),langs=[];
-for(let i=0;i<190;i++){
+const cycleCount=Math.floor(records.length/10)*10;
+for(let i=0;i<cycleCount;i++){
  const r=records[i],q=lookup.get(String(r.id)),count=rotating("roastLanguageCount()");
  const lang=rotating("ROAST_LANGUAGE_SCHEDULE_V5["+count+"%10]");
  const line=draw(rotating,q,q.o.indexOf(r.wrong),i%3===0?"rescue":"tease");
  assert.equal(line,r[lang]);assert(!served.has(line));served.add(line);langs.push(lang);
  if(i%5===0)rotating=boot(store);
 }
-assert.equal(langs.filter(l=>l==="en").length,114);assert.equal(langs.filter(l=>l==="ml").length,76);
+assert.equal(langs.filter(l=>l==="en").length,cycleCount*0.6);assert.equal(langs.filter(l=>l==="ml").length,cycleCount*0.4);
 const sample=lookup.get("ent-20261230-phar-002"),otosclerosis=lookup.get("ent-otology-original-057");
-assert(sample&&otosclerosis);const sampleWrong=sample.o.indexOf("Staphylococcus aureus");
+assert(sample&&otosclerosis);
+const mastoiditis=lookup.get("ent-otology-original-060");assert(mastoiditis);
+for(let i=0;i<mastoiditis.o.length;i++)if(i!==mastoiditis.a){const r=records.find(r=>r.id===mastoiditis.id&&r.wrong===mastoiditis.o[i]);assert(r,"missing mastoiditis wrong choice");assert.equal(draw(boot(),mastoiditis,i),r.en);assert.equal(draw(boot(storage(new Map([[LANG_KEY,"1"]]))),mastoiditis,i),r.ml);}
+const sampleWrong=sample.o.indexOf("Staphylococcus aureus");
 const screenRecord=records.find(r=>r.id==="ent-otology-original-057"&&r.wrong.startsWith("Type C"));
 assert(screenRecord);const screenWrong=otosclerosis.o.indexOf(screenRecord.wrong);
 const fresh=boot();assert.equal(draw(fresh,otosclerosis,screenWrong),screenRecord.en);
@@ -92,7 +92,7 @@ for(const tier of completion)for(const [type,deck] of [["title",tier.titles],["l
 assert.equal(run("answerFeedbackMood('tease',5,1)"),"rescue");
 for(const marker of ["ANSWER_ROAST_FORMS_V6","ANSWER_CLUE_FORMS_V6","ROAST_GENERAL_V4","existingEnglishRoast"])assert(!source.includes(marker),marker);
 for(const match of source.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))if(match[1].trim())new Function(match[1]);
-console.log("CURATED ROAST PASS",JSON.stringify({subjects:subjects.size,questions:new Set(records.map(r=>String(r.id))).size,pairs:records.length,punchlines:lines.size,english:114,manglish:76,allPairsMatched:true,screenshot:true,shuffle:true,changedOptionsSuppressed:true,noGenericFallback:true,repeatAndReload:true,sensitiveSuppressed:true,lengthChecked:true,correctAndCompletion:true,inlineSyntax:true}));
+console.log("CURATED ROAST PASS",JSON.stringify({subjects:subjects.size,questions:new Set(records.map(r=>String(r.id))).size,pairs:records.length,punchlines:lines.size,english:cycleCount*0.6,manglish:cycleCount*0.4,allPairsMatched:true,screenshot:true,mastoiditisAllDistractors:true,shuffle:true,changedOptionsSuppressed:true,noGenericFallback:true,repeatAndReload:true,sensitiveSuppressed:true,lengthChecked:true,correctAndCompletion:true,inlineSyntax:true}));
 const flow=vm.createContext({localStorage:{getItem:()=>null,setItem:()=>{}}});
 vm.runInContext('const KEY="test-flow";\n'+extract("const STUDY_REACTION_DECKS=","function renderStudyReaction")+extract("const reactionMemory=","function fmtTime"),flow);
 vm.runInContext("const pool="+JSON.stringify([sample,{...sample,id:"next"}])+";"+"let answered=false,chosen=null,index=0,startedAt=1,timerInt=null,session=0,runAnswered=0,runCorrect=0;\nconst saved={attempts:{},reviewCards:{},mistakes:[]},revisionRunMistakes=new Map(),catReactionState={correct:0,wrong:0,best:0};\nconst day={mcqs:0},options={children:Array.from({length:4},()=>({disabled:false,marks:[],classList:{add(x){this.owner.marks.push(x)}}}))},nextBtn={};\nfor(const b of options.children)b.classList.owner=b;\nlet feedback=[],writes=0;\nfunction current(){return pool[index]} function clearPracticeCountdown(){} function plannerDay(){return day}\nfunction persist(){writes++} function $(id){return id===\"options\"?options:nextBtn}\nfunction practiceChapter(){return \"Autoimmune blistering and connective tissue disease\"}\nfunction renderPracticeFeedback(q,i,reaction){feedback.push({id:q.id,i,reaction})}",flow);
