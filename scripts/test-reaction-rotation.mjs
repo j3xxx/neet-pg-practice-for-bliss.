@@ -3,69 +3,102 @@ import fs from "node:fs";
 import vm from "node:vm";
 const source=fs.readFileSync(process.argv[2]||new URL("../index.html",import.meta.url),"utf8");
 const extract=(a,b)=>{const i=source.indexOf(a),j=source.indexOf(b,i);assert(i>=0&&j>i,a);return source.slice(i,j)};
-const local=new Map(), store={getItem:k=>local.get(k)||null,setItem:(k,v)=>local.set(k,v)};
-function boot(storage=store){
- const context=vm.createContext({localStorage:storage});
- vm.runInContext('const KEY="ponnu-neetpg-v2";\n'+extract("const STUDY_REACTION_DECKS=","function renderStudyReaction")+extract("const reactionMemory=","function fmtTime"),context);
- return {context,run:code=>vm.runInContext(code,context)};
+const KEY="ponnu-neetpg-v2",LANG_KEY=KEY+":roast-language-count-v5";
+const storage=(values=new Map())=>({getItem:k=>values.get(k)||null,setItem:(k,v)=>values.set(k,v)});
+function boot(store=storage()){
+ const context=vm.createContext({localStorage:store});
+ vm.runInContext('const KEY='+JSON.stringify(KEY)+';\n'+extract("const STUDY_REACTION_DECKS=","function renderStudyReaction")+extract("const reactionMemory=","function fmtTime"),context);
+ return code=>vm.runInContext(code,context);
 }
-let {run}=boot();
-const sample={id:"ent-20261230-phar-002",s:"ENT",q:"A previously healthy 20-year-old develops rigors, unilateral tenderness along the sternocleidomastoid and dyspnea several days after severe pharyngitis. Imaging shows thrombosis of the internal jugular vein and multiple cavitating pulmonary nodules. Which pathogen is most characteristically associated with this syndrome?",o:["Streptococcus pyogenes","Staphylococcus aureus","Mycoplasma pneumoniae","Fusobacterium necrophorum"],a:3};
-const expr=(m,q,i,c="Nose and pharynx")=>"selectQuestionReaction("+[m,q,i,c].map(JSON.stringify).join(",")+")";
-const draw=(m,q=sample,i=1,c)=>run(expr(m,q,i,c));
-const first=draw("rescue");assert.match(first,/Staph aureus/);assert.match(first,/Fusobacterium/i);assert.match(first,/Lemierre|jugular/);
-const second=draw("rescue",sample,0);assert.match(second,/Strep pyogenes/);assert.match(second,/Fusobacterium/);
-const third=draw("tease",sample,2);assert.match(third,/Mycoplasma pneumoniae/);assert.match(third,/Fusobacterium necrophorum/);
-assert.equal(run("roastLanguageCount()"),3);
-({run}=boot());assert.equal(run("roastLanguageCount()"),3);
-const repeated=new Set([first,second,third]);
-for(let i=0;i<18;i++){const line=draw("rescue");if(!line)break;assert(!repeated.has(line));repeated.add(line);assert.match(line,/Staph(?:ylococcus)? aureus/i);assert.match(line,/Fusobacterium/i);}
-assert(repeated.size>=12);
-const fresh=new Map();({run}=boot({getItem:k=>fresh.get(k)||null,setItem:(k,v)=>fresh.set(k,v)}));
-let result=[],recentIds=[];
-for(let i=0;i<60;i++){
- const q={id:"x"+i,s:"Physiology",q:"Calculate the value.",o:["Wrong "+i,"Right "+i,"other","fourth"],a:1};
- const count=run("roastLanguageCount()");
- const lang=run("ROAST_LANGUAGE_SCHEDULE_V5["+count+"%10]");
- const line=draw(i%2?"rescue":"tease",q,0);
- assert(line.includes(q.o[0])&&line.includes(q.o[1]));
- const recent=JSON.parse(fresh.get("ponnu-neetpg-v2:answer-roast-recent-v6"));
- const id=recent.at(-1);assert(id.startsWith(lang+":"));assert(!recentIds.includes(id),"recent form repeats");
- recentIds=[...recentIds,id].slice(-8);result.push(lang);
- if(i%3===0)({run}=boot({getItem:k=>fresh.get(k)||null,setItem:(k,v)=>fresh.set(k,v)}));
+const draw=(run,q,i,mood="tease",chapter=q.t)=>run("selectQuestionReaction("+[mood,q,i,chapter].map(JSON.stringify).join(",")+")");
+const run=boot(),records=JSON.parse(run("JSON.stringify(CURATED_ROASTS_V7)"));
+const subjects=new Set(records.map(r=>r.subject));
+assert.equal(subjects.size,19);
+const registeredPaths=["question-bank/batches/draft-ent-uploaded-otology-batch-01-20261230.json","question-bank/batches/draft-ent-uploaded-otology-batch-02-20261230.json","question-bank/batches/draft-ent-uploaded-otology-batch-03-20261230.json","question-bank/batches/draft-ent-uploaded-otology-batch-04-20261230.json","question-bank/batches/draft-ent-uploaded-otology-batch-05-20261230.json","question-bank/batches/draft-ent-ear-audiology-20261230.json","question-bank/batches/draft-ent-nose-pharynx-20261230.json","question-bank/batches/draft-ophthalmology-lens-revision-20261228.json","question-bank/batches/draft-ophthalmology-revision-emb-20261228.json","question-bank/batches/draft-ophthalmology-revision-surgery-20261228.json","question-bank/batches/draft-ophthalmology-pyqconcept-lens-20261228.json","question-bank/batches/draft-ophthalmology-pyqconcept-anatomy-20261228.json","question-bank/batches/draft-anatomy-head-neck-pdf-024.json","question-bank/batches/draft-anatomy-neuroanatomy-pdf-021.json","question-bank/batches/draft-physiology-priority-hard-20261227-membrane.json","question-bank/batches/draft-physiology-priority-hard-20261227-adrenal-repro.json","question-bank/batches/draft-physiology-priority-hard-20261227-renal-tubular.json","question-bank/batches/draft-autogen-pilot-chatgpt-respiratory-20261209-screened.json","question-bank/batches/draft-owner177-forensic-medicine-20261209.json","question-bank/batches/draft-owner177-obstetrics-gynaecology-20261209.json","question-bank/batches/draft-owner177-paediatrics-20261209.json","question-bank/batches/draft-owner177-psychiatry-20261209.json","question-bank/batches/draft-owner177-surgery-20261209.json"];
+let questions;
+if(process.env.ROAST_QA_FIXTURES)questions=JSON.parse(fs.readFileSync(process.env.ROAST_QA_FIXTURES,"utf8"));
+else{
+ const manifest=JSON.parse(fs.readFileSync(new URL("../question-bank/manifest.json",import.meta.url),"utf8"));
+ const registered=new Set(manifest.batches.map(b=>b.path));
+ questions=[];
+ for(const prefix of ["let bank=[","const expansionBank=["]){
+  const start=source.indexOf(prefix),end=source.indexOf("\n];",start);
+  assert(start>=0&&end>start);
+  const name=prefix.match(/(?:let|const) (\w+)/)[1];
+  questions.push(...vm.runInNewContext(source.slice(start,end+3)+"\n"+name));
+ }
+ for(const path of registeredPaths){
+  assert(registered.has(path),path+" must be registered");
+  const batch=JSON.parse(fs.readFileSync(new URL("../"+path,import.meta.url),"utf8"));
+  questions.push(...(Array.isArray(batch)?batch:batch.questions));
+ }
 }
-assert.equal(result.filter(x=>x==="en").length,36);assert.equal(result.filter(x=>x==="ml").length,24);
-assert.equal(draw("tease",{...sample,q:"Case of sexual assault"},0),"");
-assert.equal(draw("rescue",{...sample,q:"A child died following injury"},0),"");
-assert.equal(draw("tease",sample,9),"");assert.equal(draw("tease",{...sample,o:[null,"b","c","d"]},0),"");
-const neg={...sample,q:"Which is NOT associated with pharyngitis?"};assert(!/Lemierre|jugular/.test(draw("tease",neg,0)));
-const negativeCount=run("roastLanguageCount()");
-assert(draw("pleased",sample,3));assert.equal(run("roastLanguageCount()"),negativeCount);
-const long={...sample,q:"Which option is best?",o:["🧬".repeat(150),"b","c","right".repeat(100)]};const longLine=draw("tease",long,0);assert(longLine.includes("Option A")&&longLine.includes("Option D")&&longLine.includes("…"));
-const html={...sample,q:"Which option?",o:["<img onerror=alert(1)>","b","c","right"]};const htmlLine=draw("tease",html,0);assert(htmlLine.includes("<img"));
+const lookup=new Map(questions.map(q=>[String(q.id),q]));
+const pairKeys=new Set(),lines=new Set();
+for(const r of records){
+ const q=lookup.get(String(r.id));
+ assert(q,"missing source id "+r.id);assert.equal(q.s,r.subject);assert.equal(q.o[q.a],r.right);
+ const wrongIndex=q.o.indexOf(r.wrong);assert(wrongIndex>=0&&wrongIndex!==q.a);
+ const key=JSON.stringify([String(r.id),r.subject,r.wrong,r.right]);assert(!pairKeys.has(key));pairKeys.add(key);
+ for(const [lang,start] of [["en",0],["ml",1]]){
+  const line=r[lang];assert.equal(run("validShortRoastV7("+JSON.stringify(line)+")"),true,line);
+  assert(!lines.has(line.toLowerCase()));lines.add(line.toLowerCase());
+  for(const opt of [r.wrong,r.right])if(opt.split(/\s+/).length>=5)assert(!line.toLowerCase().includes(opt.toLowerCase()),"full option copied");
+  const test=boot(storage(new Map([[LANG_KEY,String(start)]])));
+  assert.equal(draw(test,q,wrongIndex),line,JSON.stringify({id:r.id,lang,wrong:r.wrong}));
+ }
+}
+const values=new Map(),store=storage(values);let rotating=boot(store);
+const served=new Set(),langs=[];
+for(let i=0;i<190;i++){
+ const r=records[i],q=lookup.get(String(r.id)),count=rotating("roastLanguageCount()");
+ const lang=rotating("ROAST_LANGUAGE_SCHEDULE_V5["+count+"%10]");
+ const line=draw(rotating,q,q.o.indexOf(r.wrong),i%3===0?"rescue":"tease");
+ assert.equal(line,r[lang]);assert(!served.has(line));served.add(line);langs.push(lang);
+ if(i%5===0)rotating=boot(store);
+}
+assert.equal(langs.filter(l=>l==="en").length,114);assert.equal(langs.filter(l=>l==="ml").length,76);
+const sample=lookup.get("ent-20261230-phar-002"),otosclerosis=lookup.get("ent-otology-original-057");
+assert(sample&&otosclerosis);const sampleWrong=sample.o.indexOf("Staphylococcus aureus");
+const screenRecord=records.find(r=>r.id==="ent-otology-original-057"&&r.wrong.startsWith("Type C"));
+assert(screenRecord);const screenWrong=otosclerosis.o.indexOf(screenRecord.wrong);
+const fresh=boot();assert.equal(draw(fresh,otosclerosis,screenWrong),screenRecord.en);
+assert.equal(draw(fresh,otosclerosis,screenWrong),screenRecord.ml);
+assert.equal(draw(fresh,otosclerosis,screenWrong),"");
+assert.equal(fresh("roastLanguageCount()"),2);
+const shifted={...otosclerosis,o:[otosclerosis.o[otosclerosis.a],otosclerosis.o[screenWrong],"other","fourth"],a:0};
+assert.equal(draw(boot(),shifted,1),screenRecord.en);
+const changed={...otosclerosis,o:[...otosclerosis.o]};changed.o[screenWrong]="Modified answer";
+assert.equal(draw(boot(),changed,screenWrong),"");
+const wrongKey={...otosclerosis,a:screenWrong};assert.equal(draw(boot(),wrongKey,otosclerosis.a),"");
+assert.equal(draw(boot(),{...otosclerosis,id:"no-curated-joke",practiceRoast:"This is a generic motivational filler."},screenWrong),"");
+assert.equal(draw(boot(),{...otosclerosis,q:"A case involving sexual assault"},screenWrong),"");
+assert.equal(draw(boot(),otosclerosis,99),"");
+const blocked=boot({getItem(){throw Error("blocked")},setItem(){throw Error("blocked")}});
+assert.equal(draw(blocked,otosclerosis,screenWrong),screenRecord.en);
+assert.equal(draw(blocked,otosclerosis,screenWrong),screenRecord.ml);
+assert.equal(draw(blocked,otosclerosis,screenWrong),"");
+const correct=boot();assert(draw(correct,otosclerosis,otosclerosis.a,"pleased"));assert.equal(correct("roastLanguageCount()"),0);
 const render=vm.createContext({document:{addEventListener(){}}});
 vm.runInContext(source.match(/const esc=s=>String\(s\)\.replace\([^\n]+?;\n/)[0]+extract("const STUDY_REACTION_DECKS=","function renderPracticeFeedback"),render);
-const rendered=vm.runInContext("renderStudyReaction({mood:'tease',message:"+JSON.stringify(htmlLine)+"},false)",render);
-assert(rendered.includes("&lt;img")&&!rendered.includes("<img"));
-const bad=boot({getItem(){throw Error("blocked")},setItem(){throw Error("blocked")}}).run;
-const blocked=new Set();
-for(let i=0;i<100;i++){const line=bad(expr("tease",sample,1));if(!line)break;assert(!blocked.has(line));blocked.add(line);}
-assert(blocked.size>=12);assert.equal(bad(expr("tease",sample,1)),"");
-const corrupt=boot({getItem:()=>"{broken",setItem:()=>{}}).run;assert(corrupt(expr("tease",sample,1)));
+assert.equal(vm.runInContext("renderStudyReaction({mood:'tease',message:''},false)",render),"");
+const rendered=vm.runInContext("renderStudyReaction({mood:'tease',message:"+JSON.stringify(screenRecord.en)+"},false)",render);
+assert(rendered.includes(screenRecord.en));
 const completion=JSON.parse(source.match(/const completionRoasts=(\[[^\n]+\]);/)[1]);
 for(const tier of completion)for(const [type,deck] of [["title",tier.titles],["line",tier.lines]]){
  const e="takeUnseenReaction("+JSON.stringify("finish-"+type+"-"+tier.min)+","+JSON.stringify(deck)+")";
  const got=deck.map(()=>run(e));assert.equal(new Set(got).size,deck.length);assert.equal(run(e),"");
 }
-assert.equal(run("answerFeedbackMood('tease',5,1)"),"rescue");assert.equal(run("answerFeedbackMood('tease',5,4)"),"tease");
+assert.equal(run("answerFeedbackMood('tease',5,1)"),"rescue");
+for(const marker of ["ANSWER_ROAST_FORMS_V6","ANSWER_CLUE_FORMS_V6","ROAST_GENERAL_V4","existingEnglishRoast"])assert(!source.includes(marker),marker);
 for(const match of source.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))if(match[1].trim())new Function(match[1]);
-console.log("ROAST PASS",JSON.stringify({lemierreDistractors:3,english:36,manglish:24,moodRescue:true,reload:true,recentRotation:60,blockedStorageUnique:blocked.size,pairExhaustion:true,sensitiveSuppressed:true,invalidOptions:true,negativeStem:true,longOptions:true,htmlEscaped:true,correctAndCompletion:true,inlineSyntax:true}));
+console.log("CURATED ROAST PASS",JSON.stringify({subjects:subjects.size,questions:new Set(records.map(r=>String(r.id))).size,pairs:records.length,punchlines:lines.size,english:114,manglish:76,allPairsMatched:true,screenshot:true,shuffle:true,changedOptionsSuppressed:true,noGenericFallback:true,repeatAndReload:true,sensitiveSuppressed:true,lengthChecked:true,correctAndCompletion:true,inlineSyntax:true}));
 const flow=vm.createContext({localStorage:{getItem:()=>null,setItem:()=>{}}});
 vm.runInContext('const KEY="test-flow";\n'+extract("const STUDY_REACTION_DECKS=","function renderStudyReaction")+extract("const reactionMemory=","function fmtTime"),flow);
 vm.runInContext("const pool="+JSON.stringify([sample,{...sample,id:"next"}])+";"+"let answered=false,chosen=null,index=0,startedAt=1,timerInt=null,session=0,runAnswered=0,runCorrect=0;\nconst saved={attempts:{},reviewCards:{},mistakes:[]},revisionRunMistakes=new Map(),catReactionState={correct:0,wrong:0,best:0};\nconst day={mcqs:0},options={children:Array.from({length:4},()=>({disabled:false,marks:[],classList:{add(x){this.owner.marks.push(x)}}}))},nextBtn={};\nfor(const b of options.children)b.classList.owner=b;\nlet feedback=[],writes=0;\nfunction current(){return pool[index]} function clearPracticeCountdown(){} function plannerDay(){return day}\nfunction persist(){writes++} function $(id){return id===\"options\"?options:nextBtn}\nfunction practiceChapter(){return \"Autoimmune blistering and connective tissue disease\"}\nfunction renderPracticeFeedback(q,i,reaction){feedback.push({id:q.id,i,reaction})}",flow);
 vm.runInContext("answer(1); answer(1);",flow);
 const outcome=JSON.parse(vm.runInContext("JSON.stringify({runAnswered,runCorrect,session,writes,mcqs:day.mcqs,feedback,marks:options.children.map(b=>b.marks),mistakes:saved.mistakes})",flow));
-assert.equal(outcome.runAnswered,1);assert.equal(outcome.runCorrect,0);assert.equal(outcome.session,1);assert.equal(outcome.writes,1);assert.equal(outcome.mcqs,1);assert.equal(outcome.feedback.length,1);assert.match(outcome.feedback[0].reaction.message,/Staph(?:ylococcus)? aureus/);assert.deepEqual(outcome.marks,[[],["wrong"],[],["correct"]]);assert.deepEqual(outcome.mistakes,[sample.id]);
+assert.equal(outcome.runAnswered,1);assert.equal(outcome.runCorrect,0);assert.equal(outcome.session,1);assert.equal(outcome.writes,1);assert.equal(outcome.mcqs,1);assert.equal(outcome.feedback.length,1);assert.equal(outcome.feedback[0].reaction.message,records.find(r=>r.id===sample.id&&r.wrong===sample.o[1]).en);assert.deepEqual(outcome.marks,[[],["wrong"],[],["correct"]]);assert.deepEqual(outcome.mistakes,[sample.id]);
 vm.runInContext("index=1; answered=false; answer(3);",flow);
 assert.equal(vm.runInContext("runAnswered",flow),2);assert.equal(vm.runInContext("runCorrect",flow),1);assert.equal(vm.runInContext("feedback[1].reaction.mood",flow),"comeback");
 console.log("ANSWER FLOW PASS (mock DOM)",JSON.stringify({wrongAndCorrectFeedback:true,doubleTapSingleCount:true,correctWrongHighlight:true,progressWrite:true}));
